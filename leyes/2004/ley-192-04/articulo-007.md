@@ -1,0 +1,1 @@
+ARTICULO 7.- El Municipio de Jaquimeyes estara integrado por el Distrito Municipal Palo Alto con sus secciones y paries, asi como 10s paries: Campo de Caiia del CEA, El Salado de 10s Cucuses, La Bomba, La Cortadera, Busu, El Limon, Puerto Alejandro, La Hierba de Guinea y El Babor.
