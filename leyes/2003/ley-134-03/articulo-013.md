@@ -1,0 +1,1 @@
+ARTICULO 13.- Los miembros del Consejo de Administracihn de la Corporacihn no percibirin remuneracihn alguna por el desempeiio de sus funciones como tales, aunque si podran recibir las dietas que fije el propio Consejo. ATRIBUCIONES DEL PRESIDENTE DEL CONSEJO DE ADMINISTRACION

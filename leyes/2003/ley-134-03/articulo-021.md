@@ -1,0 +1,1 @@
+ARTICULO 21.- Los lineamientos normativos que desarrolle en su rol de direccihn el Consejo de Administracihn deberan promover la equidad respecto de 10s intereses y valores culturales diversos que caracterizan a la poblacihn meta en toda la Republica Dominicana y en las principales ciudades de ultramar donde habitan grandes cantidades de dominicanos y dominicanas.

@@ -1,0 +1,1 @@
+ARTICULO 15.- El Vicepresidente del Consejo de Administracihn tendra como funcihn el sustituir a1 Presidente en el ejercicio de las funciones que le confiere la presente ley, en cas0 de ausencia o incapacidad de este. ATRIBUCIONES DEL SECRETARIO
