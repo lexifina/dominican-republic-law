@@ -1,0 +1,1 @@
+Artículo 22.- La remisión de la información calificada como reservada, deberá realizarse en un sobre lacrado con la inscripción "Información Reservada", incluyendo copia del acta del Consejo de Administración o de Directores que aprobó la calificación respectiva y la sustentación del probable perjuicio que le ocasionaría al emisor su divulgación prematura.
