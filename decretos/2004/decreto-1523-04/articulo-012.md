@@ -1,0 +1,1 @@
+ARTICULO 12.- Las operaciones de endeudamiento externo e interno cuya negociacihn o contratacihn se hayan realizado a1 margen de lo dispuesto en el presente Decreto podran ser declaradas nulas de acuerdo a1 ordenamiento legal vigente para estos efectos.
