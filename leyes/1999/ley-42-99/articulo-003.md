@@ -1,0 +1,1 @@
+Articulo 3.- El Distrito Municipal de Jaibhn, quedara instituido con el nombre de Jaibhn, como poblacihn principal, y tendra como Secciones Pueblo Nuevo, Prestiles y Gurabo Afuera, con sus respectivos Parajes.
