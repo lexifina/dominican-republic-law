@@ -1,0 +1,1 @@
+ARTICULO 2.- El Distrito Municipal de Los Toros estara comprendido por las secciones Las Guanabanas, Sajanoa, Tabara Abajo y Oregano Chiquito, y sus correspondientes parajes: Rabo la Puerca y Los Cambrones.
