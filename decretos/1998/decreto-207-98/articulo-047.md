@@ -1,0 +1,1 @@
+Artículo 47.- Ninguna desestimación que recaiga sobre una solicitud con derecho de preferencia podrá surtir efecto si antes no se ha cumplido el procedimiento dispuesto en los Artículos 156 y 157 de la Ley.
