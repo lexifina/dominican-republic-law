@@ -1,0 +1,1 @@
+Art. 73.- Las instituciones de educación superior que evidencien deficiencias en la evaluación quinquenal tendrán, conforme al grado y naturaleza de las limitaciones encontradas, hasta tres años para superarlas, según el procedimiento establecido en el reglamento correspondiente.
