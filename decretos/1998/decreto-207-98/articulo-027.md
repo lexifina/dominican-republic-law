@@ -1,0 +1,1 @@
+Artículo 27.- Para los otorgamientos de las concesiones, la resolución es la regla de conformidad con el Artículo 101 de la Ley; los contratos bajo los Artículos 19, 102, 103 y 104 de la Ley son la excepción.
