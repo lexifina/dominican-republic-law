@@ -1,0 +1,1 @@
+Art. 162.- Las infracciones que se deriven de las violaciones a la presente ley serán de la competencia de los tribunales ordinarios, siguiendo el procedimiento establecido en el derecho común propio de cada infracción y de acuerdo a su naturaleza.
