@@ -1,0 +1,1 @@
+Artículo 8.- En la imposición de las sanciones se considerarán la naturaleza y circunstancias de la infracción, antecedentes de! infractor, así como los perjuicios originados a los clientes y al prestigio de la profesión.
