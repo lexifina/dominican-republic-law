@@ -1,0 +1,1 @@
+ARTICULO 19.- La presente ley deja sin efecto las exenciones del Impuesto Sobre la Renta e ITBIS, contempladas en la Ley No.6-04, del 11 de enero del 2004, Ley Orgánica del Banco de Fomento de la Vivienda y la Producción.
