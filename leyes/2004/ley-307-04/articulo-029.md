@@ -1,0 +1,1 @@
+ARTICULO 29.- Solo se consideraran elegibles para ejecutar convenios de acuerdo de co-manejo a las organizaciones comunitarias y privadas no comunitarias, constituidas sin fines de lucro de acuerdo a la Ley No. 520 y sus modificaciones.
