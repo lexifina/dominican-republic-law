@@ -1,0 +1,1 @@
+Articulo 51.- Responsabilidad principal. Es responsable principal quien recibe del Estado un pago sin causa real o licita, o en exceso de su derecho, o no liquida en el period0 previsto, anticipos, prestamos o cualquier otra clase de fondos.
