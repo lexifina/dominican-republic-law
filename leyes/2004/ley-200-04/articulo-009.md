@@ -1,0 +1,2 @@
+Artículo 9. El incumplimiento de los plazos establecidos en el artículo anterior, asimismo, cualquier conducta que violente, limite, impida, restrinja u obstaculice el derecho de acceso a la información de acuerdo a lo que establece la presente ley, constituirá para el funcionario una falta grave en el ejercicio de sus funciones, sin perjuicio de la aplicación del régimen sancionatorio que corresponda.
+SILENCIO ADMINISTRATIVO
