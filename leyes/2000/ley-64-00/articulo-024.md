@@ -1,0 +1,3 @@
+Artículo 24.- Para garantizar el diseño y eficaz ejecución de las políticas, planes, programas y proyectos relativos al medio ambiente y los recursos naturales, habrá un sistema con funciones de formulación, orientación y coordinación denominado Sistema Nacional de Gestión Ambiental y de Recursos Naturales.
+
+Párrafo.- El Sistema Nacional de Gestión Ambiental y Recursos Naturales constituye el conjunto de orientaciones, normas, actividades, recursos, proyectos, programas e instituciones que hacen posible la aplicación, ejecución, implantación y puesta en marcha de los principios, políticas, estrategias, y disposiciones adoptados por los poderes públicos relativos al medio ambiente y los recursos naturales.
