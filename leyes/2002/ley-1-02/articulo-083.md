@@ -1,0 +1,1 @@
+ARTICULO 83.- La Comisión tendrá su domicilio en la capital de la República. Tendrá jurisdicción nacional en las materias objeto de la presente ley y estará sujeta a la fiscalización de la Contraloría General de la República.
