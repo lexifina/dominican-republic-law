@@ -1,0 +1,5 @@
+Art. 95.- Se adoptarán las siguientes orientaciones en relación a los profesionales, auxiliares y técnicos del sector salud:
+a) La contratación para ocupar cargos será realizada por concurso de oposición, en base a los criterios de idoneidad para el desempeño eficiente del cargo, de acuerdo con la reglamentación correspondiente. La contratación del personal médico se hará de acuerdo a lo estipulado por la ley 6097, del 13 de noviembre de 1962, con sus modificaciones y sus reglamentos, o por las disposiciones legales o reglamentarias que al efecto se dicten.
+b) Los salarios y retribuciones financieras de los profesionales, auxiliares y técnicos de las instituciones del Sistema Nacional de Salud serán uniformes y equitativos. Tendrán como bases objetivas los resultados de estudios técnicos sobre clasificación y valoración de cargos, costos de vida, naturaleza y características del cargo, jornada de trabajo y evaluación del desempeño y otras condiciones que determinen los reglamentos.
+SECCIÓN II
+DEL ESCALAFÓN, DERECHOS E INCENTIVOS

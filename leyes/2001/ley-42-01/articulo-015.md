@@ -1,0 +1,2 @@
+Art. 15.- El Consejo Nacional de Salud será la expresión nacional de la cogestión de la salud pública y basará su legitimidad en la representación delegada de las instituciones integradas al Sistema Nacional de Salud.
+Párrafo.- El Consejo Nacional de Salud fungirá como un espacio de concertación para la asesoría en la formulación de la política de salud. Su seguimiento en la ejecución y evaluación contará con los recursos físicos y financieros, así como con el apoyo técnico y administrativo que requiera en función de la citada ley y sus reglamentos.
