@@ -1,0 +1,1 @@
+Articulo 11.- El Instituto establecera las coordinaciones necesarias con la Direcci6n de Saneamiento Ambiental de la Secretarfa de Estado de Salud Publica y Asistencia Social, en 10 que atafie a la protecci6n del medio ambiente.
