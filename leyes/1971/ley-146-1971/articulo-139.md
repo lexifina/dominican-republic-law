@@ -1,0 +1,1 @@
+Art. 139.- Las solicitudes de concesiones de exploración y de explotación así como las de autorizaciones para instalación de plantas de beneficio, deberán ser presentadas ante la Dirección General de Minería por el interesado o por un apoderado que acredite su mandato mediante acto auténtico o legalizado por notario.

@@ -1,0 +1,1 @@
+Art. 51.- Los concesionarios de explotación tendrán derecho de acceso al área de su concesión según lo indicado en el Artículo 64, dentro del perímetro de su concesión, con la obligación de indemnización indicada en los artículos 181 y 182.
