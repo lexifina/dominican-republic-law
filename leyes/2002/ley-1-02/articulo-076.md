@@ -1,0 +1,1 @@
+ARTICULO 76.- Cuando la Comisión determine una medida definitiva que sea superior a la provisional que se hubiese pagado o garantizado, no habrá lugar al cobro del excedente. En caso contrario, se procederá a la devolución de los derechos provisionales recaudados en exceso del monto fijado por la medida definitiva.
