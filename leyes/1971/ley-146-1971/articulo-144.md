@@ -1,0 +1,6 @@
+Art. 144.- A la solicitud el peticionario agregará:
+
+
+1.- El plano de la concesión que solicita en original y cinco (5) copias con los datos señalados en el artículo anterior, excepto de los incisos Nos. 6 y 7 levantado en escala, desde 1:5,000 hasta 1:20,000, indicando el norte magnético o astronómico el perímetro de la concesión en líneas llenas, las concesiones colindantes en líneas punteadas y detalles topográficos fundamentales en esquema, como ríos, cumbres, farallones, caminos, quebradas, lagos, y cuanto elemento topográfico fisionomice claramente la región pedida.
+2.- Una copia de la parte del mapa topográfico en escala 1:50,000 indicando la localización geográfica del área de la concesión, especificando el nombre, número, serie y edición de las hojas correspondientes. En caso de no existir estos mapas topográficos en la región o no estar disponibles, podrá adjuntarse un mapa de orientación indicando la localización de la concesión en la República Dominicana.
+3. Dos (2) recibos de pago de una Colecturía de Rentas Internas de diez pesos oro (RD$10.00) para cubrir el pago del registro del otorgamiento de la concesión en la Dirección General de Minería y su publicación en la Gaceta Oficial. En caso de que la concesión no fuere otorgada, estos valores serán considerados gastos de trámite.
