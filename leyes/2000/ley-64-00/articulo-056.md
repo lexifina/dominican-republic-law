@@ -1,0 +1,1 @@
+Artículo 56.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales, en coordinación con la Secretaría de Estado de Educación, llevará a cabo programas de educación ambiental -formal y no formal- con la participación de instituciones públicas y privadas que realizan actividades educativas.

@@ -1,0 +1,1 @@
+Artículo 1.- La presente ley tiene por objeto establecer las normas para la conservación, protección, mejoramiento y restauración del medio ambiente y los recursos naturales, asegurando su uso sostenible.

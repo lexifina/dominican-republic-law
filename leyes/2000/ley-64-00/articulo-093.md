@@ -1,0 +1,1 @@
+Artículo 93.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales, en coordinación con la Secretaría de Estado de Obras Públicas y los ayuntamientos, reglamentará el control de emisiones de gases y ruidos dañinos y contaminantes provocados por vehículos automotores, plantas eléctricas, otros motores de combustión interna, calderas y actividades industriales.
