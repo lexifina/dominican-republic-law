@@ -1,0 +1,1 @@
+Articulo 102.- La proyecci6n y construccibn de edificios destinados a establecimientos carcelarios se hari teniendo en cuenta, en la medida de lo posible, 10s programas y especificaciones de la autoridad penitenciaria.
