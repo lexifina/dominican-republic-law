@@ -1,0 +1,1 @@
+Artículo 191.- Las bolsas de productos existentes podrán utilizar en su razón social el término “bolsa”, aunque hasta el momento sólo hayan realizado operaciones de contado, a fin de que vayan creando la plataforma necesaria para operar con contratos de futuros y derivados, en el entendido de que estarán sujetas a la supervisión de la Superintendencia.

@@ -1,0 +1,2 @@
+Artículo 54.- La Superintendencia practicará la inspección y vigilancia a las personas físicas y jurídicas a que se refiere la Ley y el presente Reglamento, a través de visitas ordinarias, especiales y de investigación, conforme a la necesidad del propio mercado.
+Párrafo: Las visitas se practicarán por orden expresa de la Superintendencia, debiendo notificarse por escrito a las personas físicas o jurídicas correspondientes. Las mismas deben realizarse en el horario de trabajo de la persona física o jurídica visitada.
