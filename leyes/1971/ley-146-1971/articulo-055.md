@@ -1,0 +1,1 @@
+Art. 55.- No podrá instalarse una planta de beneficio en lugares en los cuales el funcionamiento de la misma, a juicio de la Secretaria de Estado de Salud Pública y Asistencia Social, pueda afectar la salubridad de la región.

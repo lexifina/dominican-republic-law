@@ -1,0 +1,1 @@
+Art. 184.- Antes de aceptarla renuncia, la Dirección General de Minería examinará el Registro Público de Derechos Mineros para ver si existen o no acreedores, socios o arrendatarios de la concesión. Si los hubiere, los emplazará para que en el término de quince (15) días hagan valer sus derechos. Si estos derechos fueren fundados podrá desestimar la renuncia.

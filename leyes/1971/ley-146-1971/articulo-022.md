@@ -1,0 +1,1 @@
+Art. 22.- Toda persona física o jurídica, nacional o extranjera, con excepción de las indicadas en el artículo 13, tienen derecho a efectuar libremente reconocimientos superficiales en todo el territorio de la República, fuera de las áreas sobre las cuales existan concesiones de exploración o explotación otorgadas con las limitaciones contenidas en esta ley.
