@@ -1,0 +1,3 @@
+ARTICULO 7.- Cada uno de los organismos, instituciones y entidades descriptos en el Artículo 1 y en el Artículo 4, párrafo único, de la LGLAIP, deberá informar a través de publicaciones oficiales, páginas de Internet y todo otro medio de difusión a su alcance, la designación de sus respectivos Responsables de Acceso a la Información, indicando su nombre, su ubicación física, teléfono, fax y correo electrónico, así como la ubicación física, teléfono, fax, páginas de Internet y correos electrónicos de las Oficinas de Acceso a la Información.
+
+Estos datos deben ser actualizados y aparecer de modo permanente en el sitio de Internet del área correspondiente.
