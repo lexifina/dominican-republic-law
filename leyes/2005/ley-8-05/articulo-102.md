@@ -1,0 +1,1 @@
+ARTICULO 102.- Competencia para asuntos jurisdiccionales. El Tribunal de Jurisdicción Original es el competente para conocer de todos los asuntos que se susciten en virtud de la Ley de Condominios relacionados con los derechos, cargas y gravámenes registrados, salvo excepciones previstas en esta ley. CAPÍTULO III PUBLICIDAD REGISTRAL

@@ -1,0 +1,1 @@
+ARTICULO 67.- Mora judicial. Una vez el expediente queda en estado de fallo el Tribunal tiene un plazo de sesenta (60) días para dictar sentencia. PARRAFO.- Por causas justificadas el Presidente del Tribunal Superior de Tierras podrá prorrogarlo hasta por treinta (30) días. CAPÍTULO XI PUBLICIDAD Y NOTIFICACIÓN

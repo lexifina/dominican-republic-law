@@ -1,0 +1,1 @@
+ARTICULO 69.- Publicidad de la mensura. El agrimensor designado, en su carácter de oficial público de la jurisdicción, comunicará por escrito con acuse de recibo, previo al inicio de los trabajos de campo, a los colindantes, ocupantes, reclamantes e interesados del inmueble objeto a mensurar.

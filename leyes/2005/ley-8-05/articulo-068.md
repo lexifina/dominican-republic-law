@@ -1,0 +1,1 @@
+ARTICULO 68.- Publicidad. Es toda actuación que tiene por finalidad poner en conocimiento del público un proceso y todas las acciones emanadas de esta Jurisdicción en relación con los mismos. Las precisiones en lo referente a las medidas de publicidad para cada caso son las establecidas por la vía reglamentaria.

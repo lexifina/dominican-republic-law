@@ -1,0 +1,1 @@
+ARTICULO 118.- Contradicción en levantamiento. En los casos en que hubiera contradicción entre dos o más actos de levantamiento parcelario relativos a la misma porción de terreno, primará aquel que haya sido ejecutado de conformidad con los principios y disposiciones de la presente ley y sus reglamentos.
