@@ -1,0 +1,1 @@
+Art. 23.- Los fondos que ingresen por legados, donaciones o servicios prestados a cualquier institución pública o mixta prestadora de servicios de salud, pasarán a ser partes de los fondos privativos de la institución y se destinarán a financiar servicios propios de la misma.

@@ -1,0 +1,4 @@
+Art. 146.- El incumplimiento de cualquier medida administrativa de carácter preventivo dará lugar a la cancelación de los registros o autorizaciones otorgadas por la SESPAS o a la suspensión temporal de los mismos, cuando el titular de una autorización o un registro sólo deba corregir deficiencias y
+hacer modificaciones, siempre que haya procedido de buena fe y no sea reincidente.
+Párrafo I.- La suspensión no procederá respecto de las violaciones a los preceptos del control de sustancias controladas, psicofármacos o cualquier droga capaz de producir dependencia en las personas, caso en el cual procederá la cancelación del registro.
+Párrafo II.- Toda resolución de suspensión o cancelación de registro o de autorización deberá ser notificada a las autoridades competentes para conferir patentes o licencias.
