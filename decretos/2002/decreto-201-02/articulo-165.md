@@ -1,0 +1,1 @@
+Artículo 165.- Las administradoras de fondos mutuos o abiertos y fondos cerrados de inversión, deberán solicitar la inscripción en el Registro de los fondos que administrarán, acompañada del Reglamento Interno del fondo de que se trate y el prospecto de colocación.
