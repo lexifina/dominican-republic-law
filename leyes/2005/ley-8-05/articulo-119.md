@@ -1,0 +1,1 @@
+ARTICULO 119.- Variación de la superficie. La variación de la superficie producto de un levantamiento parcelario más preciso no da derecho a reclamo por la diferencia, salvo lo previsto en el Código Civil.
