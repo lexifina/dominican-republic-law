@@ -1,0 +1,1 @@
+Artículo 189.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales ejercerá en lo adelante las demás funciones que, en materia de protección del medio ambiente y los recursos naturales venían desempeñando las instituciones que le han sido transferidas.
