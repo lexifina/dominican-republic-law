@@ -1,0 +1,1 @@
+ARTICULO 1.- El Distrito Municipal La Cienaga, perteneciente a1 Municipio de Barahona, Provincia Barahona, queda elevado a la categoria de municipio, con el nombre de Municipio La Cienaga; su cabecera sera el pueblo de La Cienaga.
