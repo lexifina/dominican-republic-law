@@ -1,0 +1,1 @@
+ARTICULO 5.- El paraje La Guama queda eregido en seccihn. Estara integrada por 10s parajes Monte Grande, El Arroyhn, Los Corocitos, La Palmita, El Guayuyal, El Aguacate, El Pilhn, Los Cueros y El Ranchito.
