@@ -1,0 +1,1 @@
+Art. 11.- Es obligatoria la tuberculización y la seroaglutinación Brucelia abortus de todas las vacas lecheras. Estas pruebas deberán ser practicadas por Médicos Veterinarios y deben efectuase por lo menos cada 6 meses o cuando el servicio Nacional de Salud lo estime conveniente.
