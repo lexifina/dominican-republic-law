@@ -1,0 +1,1 @@
+ARTICULO 1.- Por la presente ley, el Instituto del Tabaco de la Republica Dominicana (INTABACO) queda investido de personalidad juridica. Tendra su patrimonio propio y emitira sus obligaciones, con facultades para contratar, demandar y ser demandado a su nombre y derecho.
