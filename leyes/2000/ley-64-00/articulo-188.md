@@ -1,0 +1,1 @@
+Artículo 188.- Además de las otras funciones que le asigna la ley y los reglamentos, la Secretaría de Estado de Medio Ambiente y Recursos Naturales ejercerá, en lo relacionado con el medio ambiente y los recursos naturales, las funciones que no hayan sido expresamente atribuidas por la ley a otra institución.
