@@ -1,0 +1,1 @@
+Artículo 3.- Se crea, dentro de la Estructura del Departamento de Sanidad animal de la Dirección General de Ganadería (DIGEGA) la División de Acreditación, siendo sus funciones el desarrollo, control y seguimiento de las actividades indispensables al establecimiento y funcionamiento regular del SNA.
