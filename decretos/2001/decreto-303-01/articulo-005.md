@@ -1,0 +1,1 @@
+ARTICULO 5.- El Director de la Oficina Nacional de Propiedad Industrial y el Director de la Oficina Nacional de Derecho de Autor son miembros de pleno derecho, con voz y sin voto, de la Comisión Nacional para la Protección de los Derechos de Propiedad Intelectual.
