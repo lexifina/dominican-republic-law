@@ -1,0 +1,1 @@
+ARTICULO 15.- Antes de iniciar la construccihn, y una vez obtenidas las autorizaciones requeridas para tal fin, todos 10s proyectos de infraestructura deberin presentar una garantia o fianza bancaria para cubrir 10s gastos de recuperacihn ambiental, si, por negligencia del promotor, se causare cualquier daiio a1 medio ambiente.
