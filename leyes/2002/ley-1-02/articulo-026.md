@@ -1,0 +1,6 @@
+ARTICULO 26.- Si en el mercado nacional existieren productos vinculados a los exportadores o a los importadores o se verifique una situación en la que sean ellos mismos importadores del producto objeto de investigación, o de un producto similar procedente de terceros países, la expresión “rama de producción nacional” podrá excluir a esos productores y la misma se aplicará en referencia a los productores restantes.
+PARRAFO I.- Los vínculos entre productores nacionales y exportadores podrán determinarse partiendo de las situaciones descritas a continuación..
+a) Si uno de ellos ejerce control efectivo directo o indirecto sobre el otro;
+b) Si ambos, directa o indirectamente, están controlados por un tercero;
+c) Si juntos controlan, directa o indirectamente, a una tercera persona, siempre que existan razones para creer o sospechar que el efecto de la vinculación es de tal naturaleza que motiva de parte del productor considerado un comportamiento diferente del comportamiento de los productores no vinculados.
+PARRAFO II.- A los efectos del presente artículo, se considerará que una persona controla a otra cuando la primera esté jurídica u operativamente en situación de imponer limitaciones o de dirigir a la segunda.
