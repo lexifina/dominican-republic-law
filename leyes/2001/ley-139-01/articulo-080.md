@@ -1,0 +1,1 @@
+Art. 80.- Las instituciones acreditadoras son asociaciones privadas, de carácter nacional, sin fines de lucro, autónomas, creadas de conformidad con las leyes nacionales, cuyo propósito fundamental es contribuir con el mejoramiento de las instituciones de educación superior a través del autoestudio y la acreditación.

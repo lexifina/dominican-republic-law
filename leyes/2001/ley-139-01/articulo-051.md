@@ -1,0 +1,1 @@
+Art. 51.- En el caso de que a una institución de educación superior le sea revocado su reconocimiento por la SEESCT, o por una sentencia que haya adquirido la autoridad de la cosa juzgada, la SEESCT tomará medidas académico-administrativas convenientes y oportunas para salvaguardar los intereses académicos.

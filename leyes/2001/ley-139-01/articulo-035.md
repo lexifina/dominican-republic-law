@@ -1,0 +1,1 @@
+Art. 35.- Para cumplir con su misión, la Secretaría de Estado de Educación Superior, Ciencia y Tecnología realizará, a través de sus organismos, las siguientes funciones: a) Formulación de políticas públicas en las áreas de educación superior, ciencia y tecnología; b) Planeación; c) Promoción; d) Evaluación, supervisión y ejecución.

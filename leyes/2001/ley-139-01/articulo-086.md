@@ -1,0 +1,1 @@
+Art. 86.- La SEESCT dispondrá, periódicamente, la realización de diagnósticos del Sistema Nacional de Educación Superior, Ciencia y Tecnología, a fin de ofrecer a la sociedad en general, a los organismos del Estado y a los investigadores, informaciones cuantitativas y cualitativas relevantes para la toma de decisiones y para el desarrollo de las ciencias sociales.

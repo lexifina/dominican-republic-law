@@ -1,0 +1,1 @@
+Art. 29.- El Sistema Nacional de Educación Superior, Ciencia y Tecnología deberá: a) Establecer políticas claras de incentivo para la creación y puesta en funcionamiento de estas instituciones de transferencia que hagan posible la articulación de los entornos científicos, tecnológicos y productivos; b) Establecer un reglamento que norme su creación y funcionamiento.

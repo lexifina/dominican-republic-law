@@ -1,0 +1,1 @@
+Art. 69.- La Secretaría de Estado de Educación Superior, Ciencia y Tecnología creará incentivos para que las instituciones de educación superior desarrollen procesos de autoevaluación que garanticen el logro de sus fines, metas y objetivos, así como la calidad de los servicios que ofrecen.

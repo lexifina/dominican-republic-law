@@ -1,0 +1,1 @@
+Art. 97.- El CONESCT hará recomendaciones y coordinará con las dependencias estatales responsables: a) Una política estatal de endeudamiento externo para las entidades de educación superior, ciencia y tecnología; b) Una política de contratación de servicios que privilegie las universidades y centros de investigación.

@@ -1,0 +1,1 @@
+Art. 20.- El conjunto de instituciones que se articulen para cumplir con estos objetivos constituyen los componentes del Sistema Nacional de Educación Superior, Ciencia y Tecnología. Estas instituciones pueden ser de origen y naturaleza pública, privada o mixta. CAPÍTULO III DEL SISTEMA NACIONAL DE EDUCACIÓN SUPERIOR, CIENCIA Y TECNOLOGÍA

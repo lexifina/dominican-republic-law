@@ -1,0 +1,1 @@
+Art. 77.- Las evaluaciones externas realizadas por instituciones privadas, integradas por pares académicos tienen como propósito la acreditación de las instituciones de educación superior. CAPÍTULO VIII DE LA ACREDITACIÓN DE LAS INSTITUCIONES DE EDUCACIÓN SUPERIOR

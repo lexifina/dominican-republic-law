@@ -1,0 +1,1 @@
+Art. 55.- El Sistema Nacional de Educación Superior, Ciencia y Tecnología debe generar una cultura que propicie y desarrolle la calidad como un proceso continuo e integral, así como el establecimiento de políticas públicas encaminadas a su búsqueda.

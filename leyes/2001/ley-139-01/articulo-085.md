@@ -1,0 +1,1 @@
+Art. 85.- El Sistema Nacional de Información de la Educación Superior, la Ciencia y la Tecnología recogerá y pondrá a la disposición de la sociedad los resultados de las evaluaciones quinquenales realizadas por la SEESCT, así como las realizadas por el Sistema Nacional de Acreditación, además de las estadísticas anuales de las instituciones del sistema.

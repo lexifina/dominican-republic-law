@@ -1,0 +1,1 @@
+Art. 41.- Se crea la Asamblea de Rectores y Directores de Instituciones de Educación Superior, Ciencia y Tecnología, como un órgano de consulta entre las autoridades de la Secretaría de Estado de Educación Superior, Ciencia y Tecnología y las instituciones del sistema.

@@ -1,0 +1,1 @@
+Art. 70.- Se establecen las siguientes evaluaciones externas para las instituciones de educación superior: a) Las que realiza la SEESCT; b) Las que realizan instituciones evaluadoras privadas reconocidas, integradas por pares académicos.

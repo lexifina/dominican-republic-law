@@ -1,0 +1,1 @@
+Art. 43.- Para la creación de una institución de educación superior, así como de extensiones de las existentes, las entidades interesadas solicitarán a la Secretaría de Estado de Educación Superior, Ciencia y Tecnología su aprobación como tal. Dicha solicitud deberá estar acompañada de los documentos establecidos por el reglamento elaborado por el CONESCT para tales fines.

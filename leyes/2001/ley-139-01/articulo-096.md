@@ -1,0 +1,1 @@
+Art. 96.- Para la administración de los fondos destinados a estudiantes, instituciones, proyectos de investigación, innovación o invención, se privilegiará a entidades especializadas en el financiamiento de la educación.
