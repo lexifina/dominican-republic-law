@@ -1,0 +1,1 @@
+Artículo 32.- El impuesto sobre la renta aplicado a la minería está regulado por la Ley 11 -92 del 15 de mayo de 1992 que crea el Código Tributario, el cual derogó, de manera expresa, los Artículos 123, 125, 126, 127, y 128 de la Ley.
