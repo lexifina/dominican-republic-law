@@ -1,0 +1,1 @@
+Artículo 54.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales, sobre la base de los resultados de las inspecciones, dictará las medidas necesarias para corregir las irregularidades encontradas, notificándolas al interesado y otorgándole un plazo prudente para su regularización.

@@ -1,0 +1,1 @@
+Artículo 165.- Se crea la Procuraduría para la Defensa del Medio Ambiente y los Recursos Naturales, como rama especializada de la Procuraduría General de la República. La Procuraduría para la Defensa del Medio Ambiente y los Recursos Naturales ejercerá la representación y defensa de los intereses del Estado y la sociedad en esta materia.

@@ -1,0 +1,1 @@
+Artículo 67.- Las empresas que implanten el sistema de gestión ambiental dentro de los principios de las normas ISO-14000 ó cualquier otro sistema extra de protección y garantía ambiental, serán beneficiadas de acuerdo al reglamento elaborado para tales fines.

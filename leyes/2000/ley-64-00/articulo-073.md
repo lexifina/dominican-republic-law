@@ -1,0 +1,1 @@
+Artículo 73.- Los recursos provenientes del pago de multas serán utilizados, prioritariamente, para el financiamiento de proyectos de educación, de recuperación y mejoramiento de la calidad ambiental.
