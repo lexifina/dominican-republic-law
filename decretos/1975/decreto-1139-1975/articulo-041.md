@@ -1,0 +1,3 @@
+Art. 41.- Inmediatamente después de pasteurizada y enfriada la leche y crema a una temperatura no superior de 5° C., pasara al envase, ya sea directamente o por medio de estanques cerrados que la protejan del medio y que aseguren el mantenimiento de la temperatura indicada. El envasado deberá realizarse dentro de la misma planta.
+La máquina envasadora estará cubierta con una tapa metálica y el envasado y cierre de las botellas o envases de la leche pasteurizada será automático.
+La leche crema envasada será mantenida en cámara de refrigeración a una temperatura no superior a 5° C., hasta el momento de su despacho.

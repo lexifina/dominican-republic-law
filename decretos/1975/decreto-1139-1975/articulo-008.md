@@ -1,0 +1,1 @@
+Art. 8.- Todo establo, de cualquier tipo que sea, deberá tener una sala destinada a almacenar, lavar y desinfectar los utensilios empleados en la ordena, y expendido de la leche junto a ella y debidamente aislada, habrá una sección destinada al enfriamiento de la leche.
