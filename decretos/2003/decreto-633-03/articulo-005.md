@@ -1,0 +1,1 @@
+ARTÍCULO 5.- a) Asesorar a la Secretaría y al Consejo Nacional de Educación Superior, Ciencia y Tecnología, b) Promover el desarrollo, la calidad y la equidad en el Sistema Nacional de Educación Superior, Ciencia y Tecnología, c) Facilitar la articulación y coordinación del Sistema Nacional de Educación Superior, Ciencia y Tecnología.
