@@ -1,0 +1,1 @@
+Articulo 15.- Durante el periodo de tratamiento se intentari la rehabilitacion del recluso, mediante la instruction, el trabajo, la asistencia espiritual, la disciplina, la practica de ejercicios y de sanos pasatiempos y demis mktodos que la naturaleza del cas0 aconseje.
