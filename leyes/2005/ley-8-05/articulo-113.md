@@ -1,0 +1,1 @@
+ARTICULO 113.- Infracciones en materia inmobiliaria. Las infracciones que se pueden cometer en la Jurisdicción Inmobiliaria son las mismas contempladas en el derecho común y conllevan las mismas sanciones.

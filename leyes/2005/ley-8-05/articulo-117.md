@@ -1,0 +1,1 @@
+ARTICULO 117.- Tasas por servicios. La Suprema Corte de Justicia establecerá las tasas por los servicios que preste la Jurisdicción Inmobiliaria y éstas serán fijadas por la vía reglamentaria. La recaudación que se obtenga será utilizada exclusivamente para el mantenimiento y la sostenibilidad de la Jurisdicción Inmobiliaria.

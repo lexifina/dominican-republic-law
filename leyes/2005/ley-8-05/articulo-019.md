@@ -1,0 +1,1 @@
+ARTICULO 19.- Funciones de la Secretaría de los Despachos Judiciales. Las funciones de la Secretaría son las establecidas en la Ley de Organización Judicial para los secretarios judiciales y aquellas que explícitamente les confiere esta ley y sus reglamentos. TÍTULO III LOS PROCEDIMIENTOS ANTE LA JURISDICCIÓN INMOBILIARIA CAPÍTULO I PROCESO DE SANEAMIENTO
