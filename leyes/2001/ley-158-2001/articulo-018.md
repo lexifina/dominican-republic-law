@@ -1,0 +1,7 @@
+ARTICULO 18.- Los incentivos otorgados por la presente ley se pierden:
+1. Cuando una empresa o inversionista incumple con las leyes, normas y reglamentos que regulan la actividad turistica, segun dictamine la Secretaria de Estado de Turismo.
+2. Cuando una empresa o inversionista incumple con 10s lineamientos y normas establecidos en el Plan de Ordenamiento Territorial de la zona en donde se ejecuta su inversion, s e g h dictamine la Secretaria de Estado de Medio Ambiente y Recursos Naturales.
+3. Cuando las practicas de una empresa son daiiinas a1 medio ambiente y 10s recursos naturales y las autoridades ambientales establecen la existencia de un delito ambiental, s e g h la Ley General sobre Medio Ambiente y Recursos Naturales, No. 64-00, del 18 de agosto del 2000, sus reglamentos, normas y leyes sectoriales.
+PARRAFO I.- Para la imposicion de una sancion que implique la suspension de 10s incentivos, la Secretaria de Estado de Medio Ambiente y Recursos Naturales, o la Secretaria de Estado de Turismo, segun el caso, deberan emitir una resolucion a1 respecto recomendando a la Secretaria de Estado de Finanzas, la suspension de 10s incentivos otorgados.
+PARRAFO 11.- Las sanciones mencionadas en 10s parrafos precedentes son independientes de cualesquiera otras de orden civil o penal, impuestas por las leyes dominicanas y, particularmente, por la Ley General sobre Medio Ambiente y Recursos Naturales, No. 64-00, del 18 de agosto del 2000.
+DE LA ESPECIALIZACION DE LOS FONDOS PARA LA PROMOCION TURISTICA
