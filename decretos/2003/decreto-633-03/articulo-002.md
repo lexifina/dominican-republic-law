@@ -1,0 +1,1 @@
+ARTÍCULO 2.- La Asamblea de Rectores es un organismo público constituido por los rectores y directores de las instituciones de educación superior, ciencia y tecnología públicas y privadas, cuya misión es contribuir al buen desarrollo de la educación superior, ciencia y tecnología del país para incrementar la calidad de la educación superior, la ciencia y la tecnología.
