@@ -1,0 +1,1 @@
+ARTICULO 4.- El Centro de Exportacihn e Inversion de la Republica Dorninicana (CEI-RD) sera una entidad con caracter estatal, autonomia administrativa y financier% patrimonio propio y personalidad juridica. El CEI-RD tendra capacidad juridica para contraer derechos y obligaciones y sera inembargable.
