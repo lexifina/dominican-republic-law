@@ -1,0 +1,1 @@
+ARTICULO 53.- Los comentarios deben realizarse por escrito, pudiendo acompañarse la documentación que el interesado estime pertinente. En caso de invocarse la representación de una persona física o jurídica, la presentación debe hacerse personalmente con el objeto de acreditar la personalidad jurídica.
