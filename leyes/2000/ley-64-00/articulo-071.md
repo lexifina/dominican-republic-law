@@ -1,0 +1,1 @@
+Artículo 71.- Se crea el Fondo Nacional para el Medio Ambiente y Recursos Naturales, para desarrollar y financiar programas y proyectos de protección, conservación, investigación, educación, restauración y uso sostenible, con personería jurídica, patrimonio independiente y administración propia, y con jurisdicción en todo el territorio nacional.

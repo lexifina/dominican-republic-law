@@ -1,0 +1,3 @@
+Artículo 109.- Es responsabilidad del Estado garantizar que los asentamientos humanos sean objeto de una planificación adecuada, que asegure una relación equilibrada con los recursos naturales que les sirven de soporte y entorno.
+
+Párrafo.- Será responsabilidad de los ayuntamientos municipales y del Distrito Nacional, exigir los estudios ambientales correspondientes a los proponentes de proyectos de desarrollo y expansión urbana y suburbana, en su área de influencia, en coordinación con la Secretaría de Estado de Medio Ambiente y Recursos Naturales, sin los cuales no podrán otorgarse autorizaciones ni permisos a nuevas obras civiles y de desarrollo, ni a modificaciones de las existentes.
