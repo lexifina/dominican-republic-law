@@ -1,0 +1,3 @@
+Artículo 14.- CONSIDERACIONES GENERALES SOBRE EL SISTEMA DE PRODUCCION PECUARIA. El sistema de producción orgánica pecuaria debe adaptarse a las condiciones agroecológicas locales. Para ello requiere desarrollar las prácticas adecuadas y sostenibles que incluyan los modelos silvopastoriles y el aprovechamiento de la biodiversidad potencial para la alimentación pecuaria.
+Párrafo I.- En ausencia de regulaciones específicas, este reglamento se remite válidamente, de forma equivalente, a las normativas ya existentes a nivel internacional.
+Párrafo II.- El Consejo Nacional de Agricultura Orgánica, conforme a sus funciones, buscará las instancias e informaciones correspondientes para fortalecer la orientación específica de estas normas pecuarias.
