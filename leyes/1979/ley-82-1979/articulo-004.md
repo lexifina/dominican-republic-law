@@ -1,0 +1,3 @@
+Art. 4.- Los funcionarios obligados bajo esta ley, deber&n someter esos inventarios en duplicado a1 Tesorero Nacional, dentro del plazo seKalado en el Articulo 1. Dicho Tesorero Nacional deberd abstenerse de ordenar 10s pagos de 10s sueldos de 10s funcionarios hasta tanto ellos hayan cumplido con el requisit0 indicado en este Articulo. Cuando 10s pagos 10s haga otro organismo o persona que no sea el Tesorero Nacional, la obligaci6n indicada corresponderfi a ellos.
+
+/Art. 5.- El Tesorero Nacional remitiri4 una copia de cada inventario al Procurador General de la Repdblica, donde 10s terceros podriin obtener sin costo copias de 10s mismos.
