@@ -1,0 +1,1 @@
+ARTICULO 18.- A los fines de la presente ley, se considera como daño importante el impacto adverso que sufre una rama de producción nacional a consecuencia de las importaciones afectadas por “dumping” o cualquier tipo de subvención específica en los términos descritos en la presente ley y su reglamento.
