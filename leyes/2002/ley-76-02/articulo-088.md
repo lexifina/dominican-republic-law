@@ -1,0 +1,1 @@
+ARTICULO 88.- Funciones. El ministerio público dirige la investigación y practica u ordena practicar las diligencias pertinentes y útiles para determinar la ocurrencia del hecho punible y su responsable.
