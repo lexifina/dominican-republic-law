@@ -1,0 +1,1 @@
+Artículo 383.- Igualmente, cuando un producto que hubiese sido aceptado por la SESPAS se expendiese o suministrase al público en condiciones distintas de las que sirvieron de base para su registro y con infracción de las disposiciones del Código de Salud Pública o de este Reglamento previa comprobación.
