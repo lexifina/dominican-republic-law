@@ -1,0 +1,1 @@
+Art. 5.- La presente ley se aplicará a los objetivos indicados en el artículos 1ero., sin distinción de fecha de arribo al país, siempre que a la fecha de su vigencia no hayan sido liquidados y pagados los impuestos correspondientes.

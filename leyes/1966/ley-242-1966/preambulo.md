@@ -1,0 +1,7 @@
+Ley No. 242, que reduce a un solo tipo de impuesto los gravámenes que afectan la maquinaria industrial o agrícola, equipos y repuestos. G. O. No. 8988, Junio 4, 1966. Modificada por la Ley 282 en su artículo 1ro. y párrafo. G. O. No. 8992, junio 29, 1966.
+HECTOR GARCIA GODOY Presidente Provisional de la República Dominicana
+En Nombre de la República
+CONSIDERANDO: que precisa ajustar las disposiciones del Arancel de Importación y Exportación a los lineamientos que imparta el Consejo Nacional de Desarrollo, a los programas de crecimiento agrícola e industrial del país y que al efecto procede la eliminación de impuestos que gravan directa o indirectamente las maquinarias y equipos agrícolas e industriales indispensables para el desarrollo económico del país y que, por otra parta no implican una disminución sensible en la percepción de rentas por el Estado;
+CONSIDERANDO: que en estado actual de la legislación existen numerosos gravámenes a la importación de maquinarias, los cuales de hecho, no son asumidos por los importadores, acogidos al sistema de exoneraciones, lo que da ocasión a dilatadas tramitaciones en perjuicio de dichos importadores, sin que por otra parte, esto represente beneficio alguno para el fisco, situación que se corrige con la adopción de un sistema único de tributación que no grava sensiblemente al importador;
+VISTO el artículo 2 del Acto Institucional dicto la siguiente
+LEY QUE REDUCE A UN SOLO TIPO DE IMPUESTO LOS GRAVAMENES QUE AFECTAN LA MAQUINARIA INDUSTRIAL O AGRICOLA, EQUIPOS Y REPUESTOS

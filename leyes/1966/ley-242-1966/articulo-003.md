@@ -1,0 +1,1 @@
+Art. 3.- El Consejo Nacional de Desarrollo queda especialmente facultado para realizar clasificaciones y calificaciones sobre los diversos tipos de industria existentes y al efecto señalar al Ejecutivo la conveniencia de aumentar o disminuir los gravámenes creados por la presente ley, a fin de ajustar la tribulación fiscal a los requerimientos de desarrollo del país.

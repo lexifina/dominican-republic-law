@@ -1,0 +1,3 @@
+Art. 7.- Queda expresamente derogado el Párrafo I del articulo 5 de la Ley NO.4 sobre Incentivo Industrial, de fecha 8 de octubre de 1963 así como el articulo 2 de la Ley No.527, de fecha 4 de diciembre de 1964, y en general cualquier disposición que le sea contraria.
+DADA y PROMULGADA en el Palacio Nacional, Santo Domingo, Distrito Nacional, Capital de la Republica Dominicana, a los treinta y un días del mes de mayo del año mil novecientos sesenta y seis, años 123° de la Independencia y 103° de la Restauración.
+Publíquese en la Gaceta Oficial y en un periódico de amplia circulación nacional, para su conocimiento y cumplimiento.
