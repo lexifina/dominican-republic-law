@@ -1,0 +1,1 @@
+Articulo 36.- Comunicacion permanente. En el transcurso del examen, 10s auditores gubernamentales mantendran constante comunicacion con 10s servidores de la entidad u organismo auditado, dandoles oportunidad para que presenten pruebas o evidencias documentadas e informacion verbal pertinente a 10s asuntos sometidos a examen.
