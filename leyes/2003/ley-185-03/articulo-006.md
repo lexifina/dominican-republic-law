@@ -1,0 +1,1 @@
+ARTICULO 6.- Los limites territoriales del Distrito Municipal de El Higuerito son 10s siguientes: A1 Norte: Municipio de Moca, A1 Sur: Provincia La Vega, A1 Este: Municipio de Moca, y A1 Oeste: Seccion La Ortega, Moca.

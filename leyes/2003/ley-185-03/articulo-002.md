@@ -1,0 +1,1 @@
+ARTICULO 2.- El Paraje Reparadero, correspondiente a la jurisdiccihn territorial del municipio de Moca, provincia Espaillat, queda erigido en seccihn y estara integrada por 10s parajes: Reparadero, Reparadero Arriba y Los Beatos.
