@@ -1,0 +1,1 @@
+Art. 2.- El Parque Zoológico Nacional será parte integral del programa de áreas verdes de la ciudad de Santo Domingo, destinado a la preservación de la naturaleza y al fomento de la educación, la investigación y la cultura.
