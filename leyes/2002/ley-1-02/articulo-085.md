@@ -1,0 +1,4 @@
+ARTICULO 85.- La Comisión estará integrada por cinco miembros o comisionados designados por un periodo de cuatro años por el Poder Ejecutivo. Previamente a su juramentación, deberán ser ratificados por el Congreso Nacional. Los comisionados podrán ser designados y ratificados por un segundo período y solamente podrán ser removidos de sus funciones por faltas graves o mala conducta, a iniciativa del Poder Ejecutivo.
+PARRAFO I.- Antes de proceder a la ratificación de los candidatos propuestos, el Congreso Nacional deberá efectuar consultas públicas acerca de la competencia o idoneidad de los mismos.
+
+PARRAFO II.- Los comisionados podrán apoderar a la Suprema Corte de Justicia de un recurso contra la decisión ejecutiva de revocación de su mandato, que será conocido y fallado en Cámara de Consejo por el pleno del alto tribunal.

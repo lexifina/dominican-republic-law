@@ -1,0 +1,1 @@
+ARTICULO 88.- Las decisiones tomadas por la Comisión podrán ser recurridas ante el Tribunal Superior Administrativo dentro de los treinta (30) días de dictadas. Los reglamentos de aplicación de la presente ley decidirán cuándo la apelación de una decisión tendrá o no efecto suspensivo.
