@@ -1,0 +1,1 @@
+ARTICULO 71.- Las medidas de salvaguarda provisionales y definitivas sólo se aplicarán en la cuantía y durante el período necesario para prevenir la amenaza de daño o para reparar el daño grave y facilitar el ajuste.

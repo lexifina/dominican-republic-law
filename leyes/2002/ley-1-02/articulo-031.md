@@ -1,0 +1,3 @@
+ARTICULO 31.- Cuando las importaciones de un producto procedentes de más de un país sean objeto simultáneamente de investigaciones en materia de derechos “antidumping” o de subvenciones, la Comisión, salvo circunstancias especiales, evaluará acumulativamente los efectos de esas importaciones atendiendo a su papel e importancia dentro de la competencia entre productos importados y nacionales similares. A tales fines, las autoridades procederán de estricta conformidad con lo establecido en los Artículos 3.3 del Acuerdo “Antidumping” y 15.3 del Acuerdo sobre Subvenciones y Medidas Compensatorias de la OMC.
+TITULO III
+DEL PROCEDIMIENTO
