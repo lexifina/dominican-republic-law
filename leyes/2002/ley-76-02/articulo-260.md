@@ -1,0 +1,1 @@
+ARTICULO 260.- Alcance de la Investigación. Es obligación del ministerio público extender la investigación a las circunstancias de cargo y también a las que sirvan para descargo del imputado, procurando recoger con urgencia los elementos probatorios y actuando en todo momento conforme a un criterio objetivo.
