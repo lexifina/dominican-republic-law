@@ -1,0 +1,2 @@
+ARTICULO 16.- A 10s efectos de organizar y mantener actualizados 10s registros de ejecucion presupuestaria y de la deuda publica directa e indirecta y su integracion a1 sistema de contabilidad gubernamental, todas las instituciones deberan atender 10s requerimientos de informacion en 10s plazos que estipule para cada cas0 la Secretaria de Estado de Finanzas y el Secretariado Tecnico de la Presidencia.
+CAPITULO I11 Procedimiento para la solicitud y otorgamiento de avales, fianzas y garantias por el Gobierno Central.
