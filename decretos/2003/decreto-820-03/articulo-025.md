@@ -1,0 +1,2 @@
+Artículo 25.- MARCA NACIONAL. Las personas individuales o jurídicas que produzcan o procesen productos nacionales, que cumplan con los requisitos descritos en este reglamento, tendrán derecho al uso de la marca nacional de acuerdo a las estipulaciones, procedimientos, requerimientos y condiciones que el Consejo Nacional de Agricultura Orgánica establezca para tales efectos. Esta deberá registrarse ante la Oficina Nacional de la Propiedad Industrial de la Secretaría de Estado de Industria y Comercio.
+CAPITULO VII ALMACENAMIENTO Y TRANSPORTE
