@@ -1,0 +1,1 @@
+Artículo 47.- La Superintendencia cobrará tarifas fijas, basándose en las resoluciones del Consejo emitidas en base al artículo 20 de la Ley, por expedición de certificaciones relativas a la información mantenida en el Registro, así como cualesquiera otros servicios que ofrezca, pagaderas en el momento en que se presente la solicitud.

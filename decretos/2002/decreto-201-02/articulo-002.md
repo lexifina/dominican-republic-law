@@ -1,0 +1,1 @@
+Artículo 2.- El objeto fundamental del presente Reglamento es normar los aspectos básicos que intervienen en el desarrollo de las actividades del mercado de valores en la República Dominicana, conforme a lo establecido en la Ley.
