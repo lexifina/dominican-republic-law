@@ -1,0 +1,1 @@
+Artículo 81.- La obligación de informar a la Superintendencia y a las bolsas, por parte de los emisores de valores, nacionales y extranjeros, sobre cualquier modificación de los datos inscritos en el Registro, así como cualquier otra información importante para su divulgación al público, comprende desde la inscripción del valor en el Registro hasta la redención total del mismo.

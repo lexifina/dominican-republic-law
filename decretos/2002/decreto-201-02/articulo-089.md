@@ -1,0 +1,1 @@
+Artículo 89.- Las bolsas como entidades autorreguladoras, deben reglamentar sus actividades y las de sus asociados, vigilando su estricto cumplimiento. La Superintendencia podrá delegar en las bolsas, una o más de las facultades que la Ley y el presente Reglamento le confiere respecto a los puestos de bolsa miembros de las mismas.
