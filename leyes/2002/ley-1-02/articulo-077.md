@@ -1,0 +1,1 @@
+ARTICULO 77.- Si al finalizar la investigación, la Comisión llegara a una determinación afirmativa respecto a la aplicación de una medida de salvaguarda, publicará su informe en los términos señalados en el Artículo 59. El Gobierno de la República Dominicana notificará esta decisión al Comité de Salvaguardas de la OMC y a las partes interesadas.
