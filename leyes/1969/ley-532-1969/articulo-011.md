@@ -1,0 +1,1 @@
+Art. 11. - El Estado proveerá la asistencia técnica y financiera en las zonas rurales con ayuda especializada para que los habitantes del campo tengan servicios de salud eficiente, recreación y cultura apropiadas.

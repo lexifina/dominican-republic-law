@@ -1,0 +1,2 @@
+Art. 31.- El Estado, por medio de sus instituciones bancarias, dará facilidades a los particulares para financiar la construcción de nuevos sistemas de riego, o de abrevaderos, pozos, diques y canales, así como la conservación de los ya existentes. Las instituciones bancarias considerarán las solicitudes, de conformidad con sus respectivas regulaciones internas.
+Párrafo.- El Instituto Nacional de Recursos Hidráulicos proveerá asistencia técnica gratuita a los particulares interesados en la construcción de las obras a que se refiere este artículo.

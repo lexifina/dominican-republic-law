@@ -1,0 +1,1 @@
+Art. 54.- La Dirección General de Rentas Internas, para el mejor control de los vehículos beneficiados por la presente ley, expedirá placas y matriculas especiales que con las letras AP (Agropecuario), determinen su uso exclusivo.

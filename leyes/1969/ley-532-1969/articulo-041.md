@@ -1,0 +1,3 @@
+Art. 41.-No podrán acogerse a los beneficios de esta ley en cuanto a la asistencia crediticia ni en cuanto a los beneficios fiscales establecidos en los artículos 56 y 57, los extranjeros ni las sociedades o compañías constituidas en el extranjero, ni las sociedades o compañías constituidas de acuerdo con las leyes de la República, cuando los socios o accionistas extranjeros tengan en estas últimas una participación que exceda del cuarenta y nueve por ciento (49%) del capital suscrito y pagado.
+
+Párrafo.- Se exceptúan de las prescripciones de este artículo los extranjeros con una residencia no interrumpida de cinco años por lo menos en la República.

@@ -1,0 +1,1 @@
+Art. 19.- El Estado prestará con preferencia la asistencia técnica y financiera para la construcción, reconstrucción y mejoramiento de aquellas vías de comunicación en las cuales participen las organizaciones de base u otros beneficiarios aportando mano de obra, recursos económicos y cualquier otro tipo de ayuda.

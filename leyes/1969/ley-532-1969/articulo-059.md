@@ -1,0 +1,1 @@
+Art. 59.- Las compañías de seguros establecidas en el país podrán reservar un porcentaje de sus beneficios netos para el establecimiento del Seguro Agrícola y Ganadero de acuerdo con la presente ley, todo lo cual estará sujeto a la correspondiente reglamentación que al efecto disponga la Superintendencia General de Seguros.

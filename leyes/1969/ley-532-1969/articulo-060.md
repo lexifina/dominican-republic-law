@@ -1,0 +1,1 @@
+Art. 60.- El Seguro Agrícola tiene por objeto resarcir al agricultor cuando menos de las inversiones necesarias y directas efectuadas en su cultivo para obtener la cosecha cuando esta se pierda total o parcialmente.

@@ -1,0 +1,5 @@
+Art. 40.- Los organismos que por su naturaleza tengan que financiar programas de desarrollo o conceder préstamos a organizaciones de base de interés colectivo, administrarán los recursos que se destinen a los antedichos propósitos, disponiéndose que, cuando sea conveniente, tanto para los usuarios del crédito como para el Estado, se utilizarán los servicios del Banco Agrícola de la República Dominicana como fideicomisario de los fondos a prestarse. El organismo especializado se responsabilizar de la tramitación del préstamo y la supervisión del mismo siendo función exclusiva del Banco Agrícola de la República Dominicana la custodia, desembolso y cobro de los recursos en fideicomiso.
+
+Párrafo 1.- El Banco Agrícola de la República Dominicana agilizará los trámites necesarios para atender con urgencia las solicitudes de crédito dándole preferencia a los préstamos de menor cuantía. Dichos préstamos no tendrán cargo alguno por concepto de gastos de peritajes.
+
+Párrafo II.- Para los fines de esta ley se considerarán préstamos de menor cuantía los que no excedan de RD$ 1,000.00 (mil pesos Oro).

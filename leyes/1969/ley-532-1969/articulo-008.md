@@ -1,0 +1,1 @@
+Art.8.-Todos los organismos públicos que laboren en el sector agrícola y ganadero deberán prestar gratuatamente a los productores agrícolas y ganaderos que lo soliciten, la asistencia técnica necesaria.

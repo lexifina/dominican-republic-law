@@ -1,0 +1,1 @@
+Art. 27.- Los usuarios provistos de un título de agua no podrán ser privados de los derechos que el mismo le confiere a menos que por razones de interés social o necesidad pública, el Poder Ejecutivo considere necesario modificarlo, o por el abandono o no uso de las aguas por el tiempo previsto en la Ley No. 5852, de fecha 29 de marzo de 1962, y sus modificaciones.

@@ -1,0 +1,1 @@
+Art. 14.- La Secretaria de Estado de Agricultura hará estudios para determinar por zonas los cultivos y crianzas más apropiados para las tierras labrantías del país de conformidad con sus características ecológicas, climáticas y topográficas, a fin de que los agricultores puedan obtener la información necesaria para el mejor aprovechamiento de los cultivos y de los suelos.

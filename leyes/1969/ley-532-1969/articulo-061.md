@@ -1,0 +1,1 @@
+Art. 61.- El Seguro Ganadero tiene por objeto resarcir al ganadero cuando menos de las inversiones efectuadas en el ganado, cuando el mismo perezca por enfermedad o accidente, pierda su función específica o se enferme.

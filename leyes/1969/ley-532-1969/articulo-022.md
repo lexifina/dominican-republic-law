@@ -1,0 +1,1 @@
+Art. 22.- El Estado promoverá la utilización de todas las fuentes de aguas públicas, sean estas superficiales o subterráneas, que en una u otra forma puedan ser usadas para fines domésticos, de riego agropecuario y generación de energía.

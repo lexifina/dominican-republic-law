@@ -1,0 +1,1 @@
+Art. 71.- El modelo de solicitud de póliza y de los demás documentos relativos al contrato de Seguro Agrícola y Ganadero requerirán para su validez, ser aprobados por la Superintendencia de Seguros, y la Secretaría de Estado de Agricultura.

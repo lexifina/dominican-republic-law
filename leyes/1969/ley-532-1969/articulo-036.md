@@ -1,0 +1,1 @@
+Art. 36.- El Comité Nacional de Promoción Agrícola y Ganadera auspiciará la instalación, desarrollo y mejoramiento de los servicios eléctricos y telefónicos para aquellas áreas del país donde no existan estos servicios o los mismos se consideren insuficientes.

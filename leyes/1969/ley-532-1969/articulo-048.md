@@ -1,0 +1,1 @@
+Art. 48.- Quedan liberadas de los demás impuestos fiscales y municipales, así como del depósito previsto en la ley N°448, de fecha 19 de octubre de 1964, todas las mercancías señaladas en los artículos 46 y 47 de la presente ley.

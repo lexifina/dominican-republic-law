@@ -1,0 +1,1 @@
+Art. 18.- Los organismos públicos, ya sean estatales o municipales, encargados de la construcción de caminos vecinales, coordinarán entre sí sus programas, a fin de hacer más eficaces los esfuerzos que realizan.

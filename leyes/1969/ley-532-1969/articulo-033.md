@@ -1,0 +1,1 @@
+Art. 33.- Las empresas de utilidad pública encargadas de los servicios de energía eléctrica y telefónica, cuando estén en condiciones de hacerlo, estarán en la obligación de suministrar estos servicios a los solicitantes, siempre que estos cumplan con los pagos establecidos y convenidos al respecto.

@@ -1,0 +1,1 @@
+Art. 44.- El Estado y sus instituciones autónomas de crédito, estimularán por todos los medios, el crédito agrícola y ganadero por parte de la Banca Privada, tratando de que las autoridades bancarias pertinentes favorezcan sustancialmente los créditos destinados a esos propósitos.

@@ -1,0 +1,1 @@
+Art. 34.- El Gobierno propenderá dentro de sus posibilidades, a que el uso de los servicios eléctricos y telefónicos lleguen al mayor número de agricultores y ganaderos, y fijará una tarifa especial para el pago de la energía eléctrica, usada en la producción agrícola y pecuaria sujetándose a los compromisos financieros contraídos con entidades nacionales o Internacionales.

@@ -1,0 +1,1 @@
+Art. 9.- Los organismos públicos, en la elaboración de sus presupuestos, darán prioridad a las partidas presupuestarias que tiendan a ampliar y a mejorar los programas de asistencias que los mismos presten a los productores agrícolas y ganaderos, así como a lograr su coordinación, a fin de que la asistencia técnica adecuada llegue hasta el productor en forma oportuna y eficiente.

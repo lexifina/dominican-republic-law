@@ -1,0 +1,1 @@
+Art. 76.- El Estado consignará, anualmente en la ley de Ingresos y Gastos Públicos, la suma de RD$50,000.00 que será destinada a la celebración de las Ferias Ganaderas, Agrícolas y de implementos y maquinarias afines a la explotación agropecuaria.

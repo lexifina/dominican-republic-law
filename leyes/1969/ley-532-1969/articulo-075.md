@@ -1,0 +1,2 @@
+Art. 75.- El término de expresión agrícola y ganadero o agropecuaria comprende, a los fines de esta ley, la agricultura, la ganadería, la avicultura, la apicultura, la piscicultura, la floricultura, la horticultura y la fructicultura. En las actividades agro-industriales y pecuario-industriales se considerará que la parte agropecuaria concluye cuando los productos son colocados en los vehículos que han de transportarlos a la planta industrial.
+Párrafo.- Las instalaciones conexas que sean necesarias a las explotaciones agropecuarias se consideran que forman parte de éstas.

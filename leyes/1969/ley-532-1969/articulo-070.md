@@ -1,0 +1,1 @@
+Art. 70.- En el Seguro Ganadero, la cobertura no excederá del noventa por ciento (90%) del valor comercial del animal asegurado en el momento de la contratación a juicio de las instituciones aseguradoras.

@@ -1,0 +1,1 @@
+Art. 79.- Se establece un impuesto adicional de consumo interno de un dos por ciento (2%) sobre los valores FOB de todos los artículos suntuarios, los que serán determinados por el Poder Ejecutivo. Este impuesto queda especializado para cubrir los gastos que origine la aplicación de la presente ley.

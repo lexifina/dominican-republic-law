@@ -1,0 +1,1 @@
+Art. 17.-El Estado incrementará la construcción de los caminos vecinales indispensables para integrar la red de comunicaciones que contribuyan al desarrollo socio-económico y permitan el disfrute de los servicios públicos a los medios rurales más apartados, y propiciará el mantenimiento de los ya existentes.
