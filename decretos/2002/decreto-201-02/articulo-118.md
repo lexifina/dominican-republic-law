@@ -1,0 +1,1 @@
+Artículo 118.- El régimen de constitución de garantías, tipos y manejo de las mismas, deberá estar definido en los reglamentos internos de las bolsas, de la Cámara de Compensación y de las compañías que se constituyan para ofrecer los servicios de depósito centralizado de valores, los cuales deberán ser previamente aprobados por la Superintendencia.

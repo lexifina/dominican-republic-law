@@ -1,0 +1,1 @@
+Artículo 43.- En adición a las disposiciones de la Ley, en cuanto a las funciones del Superintendente y del Intendente, el Estatuto Orgánico conferirá a cada una de las estructuras contempladas en el organigrama de la Superintendencia, su principal objetivo en el ámbito de acción de esta institución y las funciones generales de cada una.
