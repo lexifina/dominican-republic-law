@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccion de Jaibon, municipio de Laguna Salada, provincia Valverde, queda elevada a la categoria de Distrito Municipal con el nombre de Distrito Municipal de Jaibon. Su sede sera la villa del mismo nombre. Estara integrado por el territorio actual de la seccion de Jaibon, con sus parajes.
