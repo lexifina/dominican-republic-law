@@ -1,0 +1,1 @@
+ARTICULO 132.- El Abogado del Estado. A partir de la puesta en vigencia de esta ley las funciones del Abogado del Estado serán asumidas por la Comisión Inmobiliaria dentro de los ciento ochenta días (180) de la promulgación y publicación de la presente ley.
