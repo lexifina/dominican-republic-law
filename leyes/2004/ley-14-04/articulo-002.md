@@ -1,0 +1,1 @@
+ARTICULO 2.- El Distrito Municipal Nizao-Las Auyamas, estara integrado pro las secciones: Las Cumbres, El Higuito y Las Auyamas Arriba, con sus parajes correspondientes, y 10s parajes El Maco, El Alto, La Pringamoza, Pino Moncho, Los Guazaros, El Callejon, El Rincon, Pie de la Loma, Caiiada Mala, Barrio Los Viudos, Barrio El Progreso, Las Auyamas, La Marca, La Verea y La Nuez.
