@@ -1,0 +1,2 @@
+Artículo 172.- Queda prohibido el expendio de los alimentos grasos que dan más de un 1% de agua y un 1% de acidez, expresadas en ácido oleico, como también el de aquellos que estén rancios, alterados y que contengan materias extrañas, sustancias antisépticas y restos de tejidos vegetales o anímales.
+PÁRRAFO I.- Se exceptúan de ésta disposición general, la acidez del aceite de oliva y el contenido de agua de la margarina, de acuerdo con los artículos 142, acápite a), y 149, acápite a), respectivamente, del presente reglamento.

@@ -1,0 +1,1 @@
+Artículo 91.- Denomínase "aguardiente" al producto alcohólico obtenido por fermentación y destilación de jugos, macerado o a cocción vegetal, con treinta y ocho grados (38°) como mínimo y cincuenta y cuatro grados (54°) como máximo de volumen de alcohol a quince grados (15° C).
