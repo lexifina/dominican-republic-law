@@ -1,0 +1,1 @@
+Artículo 60.- Dentro del año de la promulgación de la presente ley, la Secretaría de Estado de Medio Ambiente y Recursos Naturales, en coordinación con los organismos e instituciones pertinentes, procederá a elaborar y poner en ejecución el programa permanente de investigación científica y tecnológica ambiental para el desarrollo sostenible.
