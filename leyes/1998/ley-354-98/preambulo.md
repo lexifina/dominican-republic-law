@@ -1,0 +1,13 @@
+Ley No. 354-98 que eleva la Secci6n Pedro Corto, del Municipio de San Juan de la Maguana, a la categoria de Distrito Municipal.
+(G.0.9996, del 15 de agostode 1998).
+EL CONGRESO NACIONAL En Nombre de la Rep6biica
+Ley No.354 -98
+CONSIDERANDO: Que la Constituci6n de la Repdblica Dominicana consagra en su Art. 37, ordinal 6, sobre atribuciones del Congreso Nacional: Crear o suprimir provincias, municipios y otras divisiones politicas del territorio y determinar todo lo concerniente a sus limites y organizacibn, previo estudio que demuestre la conveniencia social, politica y econ6mica justificativa del cambio;
+CONSIDERANDO: Que el municipio de San Juan de la Maguana, provincia San Juan, se encuentra la Seccidn Pedro Corto, con una poblaci6n con m h de ocho mil habitantes, cruzada por la carretera SBnchez, la recta m h larga del pais que conduce desde el municipio de San Juan de la Maguana a1 municipio de Las Matas de Farfin;
+CONSIDERANDO: Que la Secci6n Pedro Corto del municipio de San Juan de la Maguana posee en su urbana mis de 900 viviendas, escuela primaria y secundaria de 12 aulas, clinica rural, destacamento de la Policia Nacional, oficina de la Secretm’a de Estado de Agricultura, centro comunal, iglesia cat6lica y evangklica, parque recreativo, telkfono pbblico, oficinas de la Junta de Regantes de la Presa de Sabaneta, acueducto, luz elkctrica, farmacia, ferreterfa, talleres de maquinaria y herreria, tres factorfas de arroz, granja de pollos, centro lechero CODAL, una gallera, la compaiiia Amkrica-Avicola, el Canal de Jose Joaquin Puello, con capacidad para irrigar alrededor de cuarenta mil tareas de tierras, almackn de 10s productores con capacidad para almacenar diez mil quintales;
+
+
+-1517-
+CONSIDERANDO: Que la Secci6n Pedro C o r t ~del municipio de San Juan de la Maguana tiene un desarrollo agropecuario y cultural ejemplar, produciendo m b de cincuenta mil quintales de habichuelas, cuarenta mil quintales de arroz, cuarenta y cinco mil quintales de batata, treinta y cinco mil quintales de yuca, veinticinco mil quintales de maiz, ochocientos huacales de tomates, ciento cincuenta mil de leche diarios, ademb. poseen varias organizaciones de: Ganaderos, Inc., Parceleros, Mujeres Campesinas sin Tierras, clubes culturales, liga deportiva de baseball, soft-ball, voleibol. baloncesto, ajedrez, domin6 y un Patronato Pro-Desarrollo que auspicia todos 10s aiios las fiestas patronales del Patr6n San Pedro, ap6stol en la comunidad;
+VISTO la Ley No. 5220 del 21 de septiembre de 1959 sobre Divisi6n Territorial de la Repliblica Dominicanas y sus modificaciones.
+HA DADO AL SIGUINETE LEY:
