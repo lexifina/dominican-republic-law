@@ -1,0 +1,4 @@
+Artículo 27.- EXPORTACION E IMPORTACION. Las empresas exportadoras de productos agrícolas orgánicos procesados o no transformados estarán sujetas al sistema de control indicado en este reglamento y deberán cumplir con las siguientes estipulaciones:
+a) Cumplir con los requisitos descritos en los artículos 20 a 24 del presente reglamento.
+b) La exportación de productos mencionados en el artículo 1 de este reglamento deberá contar con un certificado de control otorgado por la autoridad de control, en el que se indique que los productos han sido obtenidos por un método de producción y sistema de control, en el que se aplican normas equivalentes a las del país de destino.
+c) La importación de productos definidos como orgánicos en el artículo 3 de este reglamento, deberá contar con un certificado otorgado por la autoridad de control del país de origen cuyas normas sean equivalentes a las del presente reglamento.
