@@ -1,0 +1,1 @@
+Artículo 8.- El criterio de prevención prevalecerá sobre cualquier otro en la gestión pública y privada del medio ambiente y los recursos naturales. No podrá alegarse la falta de una certeza científica absoluta como razón para no adoptar medidas preventivas y eficaces en todas las actividades que impacten negativamente el medio ambiente, conforme al principio de precaución.

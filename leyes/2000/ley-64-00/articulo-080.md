@@ -1,0 +1,1 @@
+Artículo 80.- Serán objeto de normativas y controles por la Secretaría de Estado de Medio Ambiente y Recursos Naturales, todos los procesos, las maquinarias y equipos, insumos, productos y desechos, cuya fabricación, importación, exportación, uso o manejo, pueda deteriorar el medio ambiente, los recursos naturales, o afectar la salud humana.
