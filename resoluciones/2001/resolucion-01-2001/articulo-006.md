@@ -1,0 +1,2 @@
+Articulo 6. Los costos de digitación de hojas topográficas será de RD$500.00 para poblados y RD$1,000.00 para carreteras y caminos y se entregará en una (1) semana, para curvas de nivel será de RD$3,000.00 y el tiempo de entrega será de tres (3) semanas
+Dada en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, a los catorce (14) días del mes de marzo del año dos mil uno (2001).
