@@ -1,0 +1,1 @@
+Artículo 2- Se define la acreditación como el instrumento técnico legal que permite, bajo la supervisión y control de la SEA, la prestación de servicios oficiales por parte del sector privado de determinados servicios que habían sido hasta ahora de atribución y atención exclusiva del Estado.
