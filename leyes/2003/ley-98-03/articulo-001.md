@@ -1,0 +1,1 @@
+ARTICULO 1.- La Oficina para la Promocihn de Inversiones de la Republica Dorninicana (OPI-RD), creada mediante Decreto No. 109-97, del 27 de febrero de 1997, queda incorporada a1 Centro Dominicano de Promocihn de Exportaciones (CEDOPEX), y se denominara en lo adelante, Centro de Exportacihn e Inversion de la Republica Dorninicana (CEI-RD).
