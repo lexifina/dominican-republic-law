@@ -1,0 +1,1 @@
+ARTICULO 58.- El procedimiento abreviado consiste en la publicación en un periódico de circulación nacional y, de contarse con la posibilidad, en el respectivo sitio de Internet, de un proyecto de norma, indicándose que de no recibirse observaciones al mismo en un plazo perentorio, el texto publicado constituirá la redacción definitiva de ese proyecto.

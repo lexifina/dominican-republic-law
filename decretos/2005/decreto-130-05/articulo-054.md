@@ -1,0 +1,1 @@
+ARTICULO 54.- Cuando la Autoridad Convocante lo considere conveniente, podrá invitar a rondas de consulta a personas u organizaciones que por sus incumbencias o especiales capacidades técnicas puedan suministrar opiniones calificadas respecto del proyecto de decisión que se impulsa.
