@@ -1,0 +1,1 @@
+Art. 4.­ La importancia de carne debidamente procesada, debidamente salada, debidamente curada, debidamente esterilizada por calor, puede permitirse cuando proceda de los países en referencia únicamente en el caso en que sea preparada sin huesos.

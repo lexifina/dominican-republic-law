@@ -1,0 +1,1 @@
+Art. 8.­ La introducción de equinos (Caballos, Mulas y Asnos) procedentes de los países afectados por la Fiebre Aftosa (Glosopeda y el Rinderpest estará sujeta a un permiso especial previo de la Secretaría de Agricultura.

@@ -1,0 +1,1 @@
+Art. 6.­ Se prohíbe la importación de productos de origen animal tales como huesos molidos, harina de carne, residuo de grasas y productos, similares utilizables como fertilizantes o alimentos de ganado, para cualquier otro propósito, cuando procedan de los países afectados por las enfermedades indicadas.

@@ -1,0 +1,1 @@
+Art. 5.­ Queda prohibida la introducción de pelos y de cueros sin curtir de ganado vacuno, porcino, ovino, caprino, o de otras clases de rumiantes, y todas clase de lana, pelos pezuñas, huesos, cueros, de toda clase de animales que procedan de los países afectados por las enfermedades indicadas anteriormente.

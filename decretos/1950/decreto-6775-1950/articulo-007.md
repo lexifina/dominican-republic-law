@@ -1,0 +1,1 @@
+Art. 7.­ Se prohíbe la importación de sustancias de origen vegetal como heno, pajas, y toda clase de forrajes, plantas vivas o muertas o parte de las mismas procedentes de los países donde existe la Fiebre Aftosa o Glosopeda y el Rinderpest (Peste Bovina).

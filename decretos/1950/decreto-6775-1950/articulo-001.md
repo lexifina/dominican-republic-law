@@ -1,0 +1,1 @@
+Art. 1.­ Se prohíbe la importación de ganado bovino, porcino, caprino, y en general toda clase de rumiantes domésticos o salvajes procedentes de los países infectados por la Fiebre Aftosa (Glosopeda) y Rinderpest (Peste Bovina).

@@ -1,0 +1,1 @@
+Art. 3.­ Igualmente queda prohibida la importación de los países en referencia, de carnes frescas, enfriadas o congeladas, órganos, sangre fresca o desecada, glándulas o secreciones de cerdos y rumiantes, así como productos biológicos veterinarios.

@@ -1,0 +1,1 @@
+Art. 14.­ Se derogan el Decreto No. 5223 del 9 de julio de 1948, publicado en la Gaceta Oficial No. 6816; el Decreto No. 5814, del 22 de mayo de 1949, publicado en la Gaceta Oficial No. 6910; y el Decreto No. 6740, del 9 de agosto de 1950 publicado en la Gaceta Oficial No. 7162.
