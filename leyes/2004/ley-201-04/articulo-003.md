@@ -1,0 +1,1 @@
+ARTICULO 3.- El municipio de Villa Hermosa estara delimitado de la siguiente manera: a1 Este, el municipio de La Romana; a1 Oeste, el rio Cumayasa; a1 Norte, el municipio de Guaymate y a1 Sur, el Mar Caribe y el Distrito Municipal de Cumayasa.
