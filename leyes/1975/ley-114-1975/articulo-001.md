@@ -1,0 +1,1 @@
+Art. 1.-Se instituye, por medio de la presente ley, el Parque Zoológico Nacional, como centro destinado al fomento de la educación, la investigación y la cultura, en lo que concierne a las ciencias biológicas en general, así como a la preservación de la fauna nacional.

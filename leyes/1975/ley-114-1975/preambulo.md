@@ -1,0 +1,7 @@
+Ley N°114. que instituye el Parque Zoológico Nacional, como centro destinado al fomento de la educación, la investigación y la cultura, en lo que concierne a las ciencias biológicas en general, así como a la preservación de la fauna nacional.
+EL CONGRESO NACIONAL En Nombre de la República
+NUMERO 114
+CONSIDERANDO: Que ha sido política prioritaria del Gobierno la creación de instituciones científicas, culturales y educativas destinadas a la preservación y el desarrollo de los recursos de diverso orden que constituyen el patrimonio nacional;
+CONSIDERANDO: Que para la defensa y el desarrollo del importante sector del patrimonio nacional que está constituido por la fauna del país, amenazada en la actualidad por distintos factores y circunstancias, ha sido planeado y constituido en el Distrito Nacional en una zona de excelentes atributos y de gran belleza natural, un conjunto de obras con características que corresponden a las de los más modernos centros existentes en otros países, destinados a la protección de la fauna y que, en consecuencias pueden servir adecuadamente como asiento del Parque Zoológico Nacional;
+CONSIDERANDO: Que para la mejor realización de los fines y propósitos de la creación del Parque Zoológico Nacional, es conveniente confiar su dirección, administración y operación a un organismo de educación superior que cuente con los recursos científicos y técnicos necesarios al efecto y ofrezca garantías de seriedad y eficacia en su gestión.
+HA DADO LA SIGUIENTE LEY:
