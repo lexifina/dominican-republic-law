@@ -1,0 +1,1 @@
+ARTICULO 223.- Citación. En los casos en que es necesaria la presencia del imputado para realizar un acto, el ministerio público o el juez, según corresponde, lo cita a comparecer, con indicación precisa del hecho atribuido y del objeto del acto.
