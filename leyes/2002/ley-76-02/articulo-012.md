@@ -1,0 +1,1 @@
+ARTICULO 12.- Igualdad entre las Partes. Las partes intervienen en el proceso en condiciones de igualdad. Para el pleno e irrestricto ejercicio de sus facultades y derechos, los jueces deben allanar todos los obstáculos que impidan la vigencia o debiliten este principio.
