@@ -1,0 +1,2 @@
+ARTICULO 5.- En virtud del principio de publicidad, cualquier norma preexistente o futura, general o especial, que directa o indirectamente regule el derecho de acceso a la información o sus excepciones y limitaciones, deberá siempre interpretarse de manera consistente con los principios sentados en la LGLAIP y este reglamento, y siempre del modo más favorable al acceso a la información.
+CAPITULO II AUTORIDADES DE APLICACION DE LA LEY

@@ -1,0 +1,1 @@
+ARTICULO 27.- La máxima autoridad ejecutiva de un organismo, institución o entidad puede, de oficio y en cualquier momento, hacer cesar la clasificación como reservada de una información, ya sea por la modificación de las condiciones existentes al momento de la clasificación, o por haberse tratado de una clasificación arbitraria o infundada.
