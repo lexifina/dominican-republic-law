@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO.. Los parajes siguientes: Los Robles, Juan Lopez Arriba y El Salitre, todos pertenecientes a la jurisdiccihn territorial de la Seccion Juan Lopez Abajo, Provincia Espaillat, quedan elevados a la categoria de SECCION y pertenecen a la jurisdiccihn territorial del DISTRITO MUNICIPAL DE JUAN LOPEZ.
