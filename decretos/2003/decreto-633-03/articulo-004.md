@@ -1,0 +1,1 @@
+ARTÍCULO 4.- En virtud de la Ley, es atributo de la Asamblea de Rectores y Directores servir como órgano de consulta a las autoridades de la Secretaría de Estado y las instituciones del Sistema Nacional de Educación Superior, Ciencia y Tecnología. CAPITULO II DE LA MISIÓN, FINES Y OBJETIVOS
