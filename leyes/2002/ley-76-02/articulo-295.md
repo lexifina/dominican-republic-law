@@ -1,0 +1,1 @@
+ARTICULO 295.- Acusación Alternativa o Subsidiaria. En la acusación, el ministerio público o el querellante pueden señalar, alternativa o subsidiariamente, las circunstancias del hecho que permitan calificar el comportamiento del imputado como una infracción distinta, a fin de posibilitar su correcta defensa.

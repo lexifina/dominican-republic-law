@@ -1,0 +1,1 @@
+ARTICULO 291.- Reserva.- Si contra el imputado no se ha solicitado una medida de coerción ni la realización de un anticipo de prueba, el ministerio público dispone el secreto total o parcial de las actuaciones, siempre que sea indispensable para el éxito de un acto concreto de investigación.

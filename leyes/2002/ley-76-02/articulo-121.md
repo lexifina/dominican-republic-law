@@ -1,0 +1,1 @@
+ARTICULO 121.- Oportunidad. El escrito de constitución en actor civil debe presentarse ante el ministerio público durante el procedimiento preparatorio, antes de que se formule la acusación del ministerio público o de la víctima, o conjuntamente con ésta.

@@ -1,0 +1,1 @@
+ARTICULO 10.- Dignidad de la Persona. Toda persona tiene derecho a que se respete su dignidad personal y su integridad física, psíquica y moral. Nadie puede ser sometido a torturas ni a tratos crueles, inhumanos o degradantes.
