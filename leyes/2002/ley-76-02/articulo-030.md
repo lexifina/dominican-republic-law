@@ -1,0 +1,1 @@
+ARTICULO 30.- Obligatoriedad de la Acción Pública. El ministerio público debe perseguir de oficio todos los hechos punibles de que tenga conocimiento, siempre que existan suficientes elementos fácticos para verificar su ocurrencia. La acción pública no se puede suspender, interrumpir ni hacer cesar, sino en los casos y según lo establecido en este código y las leyes.
