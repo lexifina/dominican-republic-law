@@ -1,0 +1,3 @@
+Art. 1.- (Modificado por el Decreto No. 1044 de fecha 8 de Marzo del 1967. G. O. 9826, Marzo 22, 1967). Queda prohibida la exportación de madera de procedencia nacional, cual que sea la especie o variedad de ésta, y la forma en que la misma pueda ser separada. Se exceptúan de la prohibición contenida en este artículo el guayacán y el almácigo procedentes de las provincias del sur de la República que determine previamente la Dirección General Forestal.
+Párrafo.- Sin embargo, las maderas preparadas para ser exportadas que, a la fecha de la publicación del presente decreto, se encontraren en los puertos o muelles, de la República, podrán ser exportadas, previa comprobación de esa circunstancia por las autoridades aduaneras.
+1
