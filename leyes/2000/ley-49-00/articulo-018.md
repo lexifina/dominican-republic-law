@@ -1,0 +1,1 @@
+Articulo 18.- DESARROLLO INTEGRAL.- Todos 10s y las jovenes dominicanos/as residentes en el territorio nacional tienen derecho a1 desarrollo integral en 10s terminos en que ha sido definido en el articulo cinco de la presente ley.
