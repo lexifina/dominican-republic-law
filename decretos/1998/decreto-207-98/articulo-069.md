@@ -1,0 +1,2 @@
+Artículo 69.- La Dirección General de Minería procederá a recabar toda la información relativa a las exploraciones de las Reservas Fiscales Mineras vigentes en la actualidad, a fin de presentar sus recomendaciones al Poder Ejecutivo, vía la Secretaría de Estado de Industria y Comercio.
+Dado en Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, a los tres (3) días del mes de junio del año mil novecientos noventa y ocho, año 155 de la Independencia y 135 de la Restauración.
