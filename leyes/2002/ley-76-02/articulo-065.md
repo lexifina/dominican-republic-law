@@ -1,0 +1,1 @@
+ARTICULO 65.- Excepciones. Los procedimientos por hechos punibles de acción privada siguen las reglas de la conexidad, pero no pueden ser acumulados con procedimientos por hechos punibles de acción pública.
