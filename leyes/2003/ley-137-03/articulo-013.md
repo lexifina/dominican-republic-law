@@ -1,0 +1,1 @@
+ARTICULO 13.- Para el desarrollo de las politicas, programas y otros, con miras a prevenir y combatir la trata de personas, se podra recurrir a la cooperacihn intemacional. como a 10s sectores de la sociedad civil.
