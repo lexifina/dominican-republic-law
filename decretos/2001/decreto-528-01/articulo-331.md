@@ -1,0 +1,1 @@
+Artículo 331.- Al término de la vigencia del permiso para la venta temporal, el vendedor estará obligado a retirarse del área asignada, dejándola en las mismas condiciones físicas en que le fue entregada. '
