@@ -1,0 +1,1 @@
+ARTICULO 1.- El paraje de San Jose, actualmente de la seccion Guayabal, del municipio de San Jose de Los Llanos, provincia de San Pedro de Macoris, queda elevado a la categoria de seccion y estara constituida por 10s parajes: Cruce de Boca Chica, La Luisa, Plumita, Peso a1 Medio, La Redonda y La Mula.
