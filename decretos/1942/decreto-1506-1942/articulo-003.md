@@ -1,0 +1,8 @@
+Art. 3.- En el proceso para extraer cáscara de mangle se observaran los requisitos indicados a continuación. La inobservancia de cualquier de estos requisitos determinara la cancelación de permisos que con tal fin se hubieren expedido:
+a) Se descortezaran únicamente los árboles completamente sellados.
+b) Solo cuando sea absolutamente necesario se cortara el árbol para extraerle la corteza; en este caso, el árbol será cortado a un metro de altura por lo menos y se tomaran todas las precauciones a fin de que al caer perjudique lo menos posible la población circundante; de no ser así el árbol solo se descortezara en pie y se le dejara en esta forma hasta tanto se seque y…. por si mismo.
+c) De cada tres árboles completamente desarrollados, se … uno, y se dejaran dos intactos.
+1
+
+
+d) Se efectuara el aprovechamiento sin causar daños a los…. de mangle ni a los arbolitos jóvenes de esa u otra especie hasta producir claros huecos en el bosque por medio de cortes, apaleos o por cualquier otro procedimiento; e) Cada persona o corporación de disfrute de permiso para…corteza de mangle facilitara el acceso al sitio de las infracciones al agente del Servicio Forestal que se lo requiere, suministrara las informaciones que le solicite, le mostrará documentación que ampare dichas operaciones y atenderá sus impresiones en lo concerniente al sistema de aprovechamiento adoptado; f) Cuando el Servicio Forestal avise a una persona o corporación dedicada a la extracción de cáscara de mangle que dicho aprovechamiento no puede llevarse mas adelante sin perjuicio de fauna o la flora, la persona o corporación notificada deberá suspender sus operaciones a los siete días, a mas tarda para ser notificada.

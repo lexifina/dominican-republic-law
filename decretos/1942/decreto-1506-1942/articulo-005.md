@@ -1,0 +1,2 @@
+Art. 5.- La infracción de cualquiera de las disposiciones establecidas en el presente reglamento, será sancionada además de…….. con lo que dispone el artículo 3 de la Ley No. 227, de febrero de 1940.
+Dado en Ciudad Trujillo, Distrito de Santo Domingo, Capital de la República Dominicana, a los 10 días del mes de febrero del mil novecientos cuarenta y dos. Años 97 de la Independencia y de la Restauración y 12 de la Era de Trujillo.
