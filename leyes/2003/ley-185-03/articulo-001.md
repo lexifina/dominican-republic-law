@@ -1,0 +1,1 @@
+ARTICULO 1.- El Paraje Las Guasumas, correspondiente a la jurisdiccihn territorial del municipio de Moca, provincia Espaillat, queda erigido en seccihn, y estara integrada por 10s parajes: Tierra Dura, Bonagua Abajo y Las Guasumas.
