@@ -1,0 +1,1 @@
+Articulo 2. Los mapas temáticos nacionales a escala 1:500,000, se entregaran en una (1) semana y su costo variará de la manera siguiente: RD$1,500.00 el mapa de Uso y Cobertura de la Tierra 1992-96; RD$1,000.00 el mapa de Pendientes; y de RD$800.00 cada uno, los mapas de URP, capacidad, zonas de vida, geología y asociaciones de suelos.
