@@ -1,0 +1,1 @@
+Art. 45.- La Secretaría de Estado de Educación Superior, Ciencia y Tecnología evaluará la documentación presentada y procederá a formular sus recomendaciones. Hará las observaciones de lugar, si las hubiere, a la parte interesada, dándole el plazo establecido por los reglamentos para que ésta realice los ajustes pertinentes al proyecto.

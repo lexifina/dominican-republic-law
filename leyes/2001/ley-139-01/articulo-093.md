@@ -1,0 +1,1 @@
+Art. 93.- Los programas o fondos especiales señalados en el artículo precedente estarán constituidos, además de los aportes presupuestarios del Estado, por las donaciones o contribuciones de particulares, los recursos externos que fueren gestionados, los fondos que fueren captados del ahorro nacional bajo diversas modalidades y los recursos que generen los mismos fondos.

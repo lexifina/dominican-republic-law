@@ -1,0 +1,1 @@
+Art. 37.- El Consejo estructurará el sistema administrativo interno de esta Secretaría de Estado, en función de las necesidades y características de desarrollo del sector, siempre dentro del marco establecido por las leyes que rigen el funcionamiento de las Secretarías de Estado y la administración pública en general.

@@ -1,0 +1,1 @@
+Art. 50.- Las instituciones de educación superior, así como las de ciencia y tecnología, podrán ser clausuradas, total o parcialmente, definitiva o temporalmente debido al no cumplimiento de sus estatutos, infracciones a los principios éticos, desconocimiento de su misión y objetivos, o por manifiesto incumplimiento de esta ley.
