@@ -1,0 +1,3 @@
+ARTICULO 152.- Queja por Retardo de Justicia. Si los jueces no dictan la resolución correspondiente en los plazos establecidos en este código, el interesado puede requerir su pronto despacho y si dentro de las veinticuatro horas no lo obtiene, puede presentar queja por retardo de justicia directamente ante el tribunal que debe decidirla.
+
+El tribunal que conoce de la queja resuelve directamente lo solicitado o emplaza a los jueces para que lo hagan dentro de las veinticuatro horas de devueltas las actuaciones. Si es necesario para resolver, el tribunal puede ordenar que se le envíen las actuaciones. Si los jueces insisten en no decidir, son reemplazados inmediatamente, sin perjuicio de su responsabilidad personal.
