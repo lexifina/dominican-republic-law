@@ -1,0 +1,6 @@
+Artículo 39.- OBLIGACIONES DE LAS AGENCIAS CERTIFICADORAS. Las agencias certificadoras oficialmente acreditadas deberán:
+a) Asegurar que se apliquen a las empresas sujetas al sistema de control, las medidas de inspección especificadas en el Anexo VI a este reglamento.
+b) Facilitar el acceso a sus oficinas e instalaciones a la autoridad designada de supervisión para fines de fiscalización y a efectos de la verificación aleatoria de sus operadores.
+c) Dar acceso a la información necesaria y asistencia a la autoridad de control para el cumplimiento de sus obligaciones de conformidad con estas directrices.
+d) Enviar cada año a la autoridad de control una lista detallada de los operadores y operadoras sujetos al sistema de su control en el año precedente, incluyendo el listado de sanciones emitidas.
+e) Cumplir de manera permanente con todas las disposiciones de la Norma ISO 65, tomando en cuenta explícitamente los requisitos referente a la confiabilidad, el trato igual, la imparcialidad en los contratos con el propio personal y con los operadores, evitando cualquier conflicto de interés que pueda surgir por la participación en actividades de producción, asesoramiento y comercialización de productos orgánicos, insumos o ingredientes usados en los procesos de elaboración. No debe existir participación en empresas que persigan los fines descritos.
