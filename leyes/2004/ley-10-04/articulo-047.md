@@ -1,0 +1,1 @@
+Articulo 47.- Responsabilidad administrativa. La responsabilidad administrativa de 10s servidores publicos de las entidades y organismos sujetos a esta ley, se establecera por inobservancia de las disposiciones legales y reglamentarias y por el incumplimiento de sus atribuciones, facultades, funciones y deberes o estipulaciones contractuales, que les compete.
