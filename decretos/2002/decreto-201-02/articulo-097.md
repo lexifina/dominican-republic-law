@@ -1,0 +1,1 @@
+Artículo 97.- La autorización para operar como bolsa, debe ser publicada por ésta en uno o más periódicos de amplia circulación nacional y exhibida permanentemente en el local de la bolsa, en lugar visible al público.
