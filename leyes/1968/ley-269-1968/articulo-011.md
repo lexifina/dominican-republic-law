@@ -1,0 +1,1 @@
+Art. 11.- Las violaciones a las previsiones de la presente ley, serán sancionadas con multa de RD$ 10.00 (DIEZ PESOS ORO) a RD$ 500 (QUINIENTOS PESOS ORO) o con prisión de 10 (diez) días a 6 (seis) meses, o con ambas penas a la vez.

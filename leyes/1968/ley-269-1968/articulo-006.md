@@ -1,0 +1,1 @@
+Art. 6.- Después de separado el ganado reservado para el consumo nacional, el excedente podrá ser exportado de conformidad con un permiso que será otorgado, sin costo alguno, por una Comisión integrada por el Secretario de Estado de Agricultura, quien presidirá, y seis (6) miembros que serán designados por el Poder Ejecutivo.

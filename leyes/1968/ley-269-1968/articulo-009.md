@@ -1,0 +1,3 @@
+Art. 9.- Solo podrá exportarse el ganado caprino macho. Toda res hembra que no sea apta para crianza, quedara incluida en el porcentaje de exportación que fije la Comisión.
+Párrafo I.- El peso mínimo de ganado vacuno macho en pie que podrá exportarse es de 350 kilos brutos por unidad, y el del ganado vacuno hembra de 300 kilos brutos por unidad.
+Párrafo II.- Cuando haya demanda para exportar ganado de raza, de carne o de leche, la Comisión podrá otorgar el permiso necesario para la exportación, previa determinación de la cantidad de ganado de estos tipos, necesarios para el incremento de la producción de leche y carne del país.

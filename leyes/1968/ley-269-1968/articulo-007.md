@@ -1,0 +1,1 @@
+Art. 7.- La Comisión tendrá las siguientes atribuciones: a) Canalizar las ofertas de ventas presentadas por los ganaderos nacionales, así como las aceptaciones y contraofertas de las casas extranjeras compradoras de ganados en pie o en bandas; b) Otorgar permisos a base de la mejor cotización; y c) Regularizar el orden de venta del ganado.
