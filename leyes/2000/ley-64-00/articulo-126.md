@@ -1,0 +1,1 @@
+Artículo 126.- Todas las aguas del país, sin excepción alguna, son propiedad del Estado y su dominio es inalienable, imprescriptible e inembargable. No existe la propiedad privada de las aguas ni derechos adquiridos sobre ellas.
