@@ -1,0 +1,9 @@
+ARTICULO 9.- Se modifica el Artículo 314, de la Ley No.11-92, del Código Tributario, para que diga de la siguiente manera:
+
+“Art. 314.- Pago de Anticipos
+
+A partir del año fiscal 2006 todos los contribuyentes del impuesto sobre la renta que fueren personas jurídicas pagarán sus anticipos en base a doce cuotas mensuales equivalentes al cien por ciento (100%) del impuesto sobre la renta liquidado en el período anterior. Para el caso de las personas físicas y sucesiones indivisas domiciliadas en el país, en tanto sus ingresos no provengan de actividades comerciales e industriales, estarán obligadas a efectuar pagos a cuenta del impuesto relativo al ejercicio en curso, equivalente al cien por ciento (100%) del impuesto liquidado en su ejercicio anterior, en los meses y porcentajes siguientes: sexto mes, cincuenta por ciento (50%); noveno mes, treinta por ciento (30%), y duodécimo mes, veinte por ciento (20%). Cuando sus ingresos provengan de actividades comerciales e industriales, el anticipo se pagará como si éstas fueran personas jurídicas. De las sumas a pagar por concepto de anticipos se restarán los saldos a favor que existieren, si no se hubiere solicitado su compensación o
+
+reembolso. Las sociedades de capital podrán compensar el crédito proveniente de la distribución de dividendos en efectivo con los anticipos a pagar, previa información a la administración.
+
+Párrafo.- (Transitorio). Las empresas que durante el año fiscal 2004 realicen los pagos por concepto de anticipo en base al uno punto cinco por ciento (1.5%) de sus ingresos brutos, pagarán durante el año fiscal 2005, por concepto de los mismos, un monto igual a los anticipos liquidados durante el año fiscal 2004. Dichos pagos no estarán sujetos a ningún tipo de deducciones por concepto de saldo a favor. Los anticipos que se encontraren pendientes de pago durante los meses del año calendario 2004, se pagarán de acuerdo al sistema vigente antes de la publicación de la presente ley”.
