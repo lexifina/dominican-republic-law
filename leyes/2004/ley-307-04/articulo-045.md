@@ -1,0 +1,2 @@
+ARTICULO 45.- El CODOPESCA adoptara medidas para limitar el esfuerzo en las pesquerias que lo requieran, a fin de evitar su sobreexplotacion, y podra establecer el Total Admisible de Capturas (TAC) para las especies, en las areas y durante el tiempo que se determine, para asegurar la proteccion de las poblaciones pesqueras y la sostenibilidad de su explotacion.
+CAPITULO XIV ESPECIES PROTEGIDAS Y EXPLOTACION DE RECURSOS NO PESQUEROS
