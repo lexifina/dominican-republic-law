@@ -1,0 +1,1 @@
+Articulo 86.- Se llaman medidas de sujeci6n aquellas que tienen por objeto asegurar la persona del recluso, a fin de evitar su fuga, el daiio de su persona, o el de terceros. En ninghn cas0 podrin usarse las medidas de sujecion como castigo de 10s reclusos.
