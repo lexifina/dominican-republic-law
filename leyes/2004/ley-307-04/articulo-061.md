@@ -1,0 +1,1 @@
+ARTICULO 61.- El CODOPESCA establecera las prohibiciones, Vedas, limitaciones de tamaiio y cantidad de las capturas y otras medidas que Sean necesarias para la conservacihn y proteccihn de 10s recursos biolhgicos acuaticos. En todo caso, queda prohibida la captura de ejemplares en gestacihn, es decir, con huevos adheridos, o en epoca de desove.
