@@ -1,0 +1,3 @@
+Artículo 1.- OBJETIVO. Normar la producción, la transformación, el empaque, el
+etiquetado, el almacenamiento, el transporte, la comercialización, la exportación y la importación de los productos que a continuación se indican, y que lleven o vayan a llevar indicaciones referentes al sistema de agricultura orgánica: a) Productos agrícolas vegetales transformados y no transformados; b) Productos pecuarios transformados y no transformados; c) Productos hidrobiológicos transformados y no transformados; y d) Productos destinados a la alimentación humana o animal, compuestos esencialmente
+por uno o más ingredientes de origen vegetal y/o animal.
