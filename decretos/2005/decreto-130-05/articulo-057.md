@@ -1,0 +1,1 @@
+ARTICULO 57.- En aquellos casos en que, por tratarse de una norma de trascendencia menor o por existir urgencia en el dictado de la norma, se considere necesario, se aplicará un procedimiento abreviado de consulta.
