@@ -1,0 +1,1 @@
+Artículo 81.- Las disposiciones legales que establezcan las normas de calidad ambiental deberán fijar los cronogramas de cumplimiento, que incluirán plazos pertinentes fijados por reglamentos específicos para caracterizar los efluentes, emisiones o impactos ambientales y para realizar las acciones o introducir los cambios en los procesos o tecnologías para ajustarse a las normas.
