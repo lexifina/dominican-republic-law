@@ -1,0 +1,1 @@
+Art. 87.- Toda declaratoria de utilidad pública requerirá un Decreto del Poder Ejecutivo, quedando facultado el concesionario para realizar la expropiación, de acuerdo con la Ley del Dominio Eminente, según el procedimiento autorizado en favor del Estado y demás instituciones públicas.

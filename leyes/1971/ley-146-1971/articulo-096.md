@@ -1,0 +1,1 @@
+Art. 96.- La caducidad ocasiona la extinción de los derechos de concesiones de exploración y de explotación y se produce por las causas que se señalan en esta ley mediante documento expreso de la autoridad competente
