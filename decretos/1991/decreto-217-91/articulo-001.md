@@ -1,0 +1,42 @@
+Articulo 1.- Se prohibe la importaci6n, elabaraci6n, formulaci6n, comercializaci6n y uso de los siguientes plaguicidas agroquimicos, par haberse comprobado fehacientemente su alta peligrosidad a la salud humana y al medio ambiente:
+
+ALDICARB
+
+EDB (DIBROMOETANO)
+
+
+CANFLECOR (TOXAFENO)
+
+HCH (HEXACLORO CICLO HEXANO)
+
+CLORDANO
+
+BHC (HEXACLORO BENZENO)
+
+HEPTACLORO
+
+LINDANO (ISOMER GAMMA DEL HCH)
+
+CLORDIMEFORM
+
+PARAQUAT
+
+DBCP (DIBROMO CLOROPROPANO) PARATION
+
+DDT (DICLORO DIFENIL TRICLORO METIL PARATION
+
+ETANO)
+
+2, 4, 5-T (ACIDO TRICLOROFENOXI
+
+ACETICO)
+
+ALDRIN
+
+DIELDRIN
+
+SALES MERCURIALES
+
+ENDRIN
+
+ACETATO DE FENIL MERCURIO
