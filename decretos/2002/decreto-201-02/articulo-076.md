@@ -1,0 +1,1 @@
+Artículo 76.- Las firmas de auditores externos de los emisores, de las bolsas y de los demás participantes del mercado de valores, así como las personas físicas auditoras de los mismos, no podrán mantener directa o indirectamente intereses económicos con los directores, funcionarios y accionistas de tales empresas, ni deberán estar subordinados en cualquier forma a ellos.
