@@ -1,0 +1,1 @@
+ARTICULO 32.- Los organismos comprendidos en la LGLAIP deberán implementar un sistema de administración de la información que facilite el acceso público de la información clasificada como reservada cuando se hubiere vencido el plazo o producido el evento establecido para su apertura al acceso público.
