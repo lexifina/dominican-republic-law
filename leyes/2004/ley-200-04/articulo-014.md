@@ -1,0 +1,1 @@
+Artículo 14. El acceso público a la información es gratuito en tanto no se requiera la reproducción de la misma. En todo caso las tarifas cobradas por las instituciones deberán ser razonables y calculadas, tomando como base el costo del suministro de la información.
