@@ -1,0 +1,1 @@
+Articulo 7.- Queda suprimida la Cornision Nacional de Saneamiento Ecologico creada mediante el Decreto No. 226-90, del 5 de julio de 1990, y sus atribuciones pasaran a ser desarrolladas por el Instituto Nacional de Proteccion Ambiental.
