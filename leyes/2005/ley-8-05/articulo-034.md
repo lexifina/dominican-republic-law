@@ -1,0 +1,1 @@
+ARTICULO 34.- Causas. Las causas que de acuerdo al derecho común pueden dar motivo a la inhibición o a la recusación de un juez, se aplican igualmente a los jueces de la Jurisdicción Inmobiliaria. ________________________________________________________________________
