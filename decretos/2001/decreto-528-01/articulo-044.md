@@ -1,0 +1,1 @@
+Artículo 44.- En el etiquetado podrá presentarse cualquier información o representación gráfica, así como materia escrita, impresa o gráfica, siempre que no esté en contradicción con los requisitos obligatorios del presente Reglamento, incluidos los referentes a la declaración de propiedades.

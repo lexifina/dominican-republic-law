@@ -1,0 +1,1 @@
+Artículo 36.- Etiquetado cuantitativo de los ingredientes. Cuando el etiquetado de un alimento destaque la presencia de uno o más ingredientes valiosos y/o caracterizantes, o la descripción del alimento produzca el mismo efecto, se deberá declarar el porcentaje final del ingrediente (m/m) una vez fabricado.
