@@ -1,0 +1,1 @@
+Art. 58.- El expendio o distribución de leche pasteurizada solo podrá hacerse en los envases reglamentarios, cerrados e inviolables, que se consulta en este presente reglamento y en el día que indican las tapas de dichos envases.
