@@ -1,0 +1,1 @@
+ARTÍCULO 18.- El Centro de Operaciones de Emergencias (COE) es el órgano operativo de la CNE, responsable de promover y mantener la coordinación y operación conjunta entre los diferentes niveles, jurisdicciones y funciones de las instituciones involucradas en el manejo y atención de emergencias y desastres en el país.
