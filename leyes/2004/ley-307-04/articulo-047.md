@@ -1,0 +1,1 @@
+ARTICULO 47.- Se prohibe la destruccion, extraccion y comercializacion en las aguas territoriales de la Republica Dominicana de todas las especies de corales vivos o muertos. La extraccion solo se hara previo permiso de la Secretaria de Estado de Medio Ambiente y Recursos Naturales.

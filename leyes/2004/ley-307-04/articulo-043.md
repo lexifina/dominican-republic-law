@@ -1,0 +1,1 @@
+ARTICULO 43.- En las aguas marinas o dulces que se encuentren dentro de 10s limites de areas naturales protegidas, toda actividad pesquera debera contar con el permiso correspondiente de la Secretaria de Estado de Medio Ambiente y Recursos Naturales, o institucihn rectora de las ireas protegidas y debera ser coordinada con el CODOPESCA, quien otorgara la licencia de pesca.
