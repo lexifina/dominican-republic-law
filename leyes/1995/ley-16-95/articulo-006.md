@@ -1,0 +1,1 @@
+Art. 6.- Los inversionistas y empresas o sociedades en que participen los inversionistas extranjeros, o que sean propietarios, tendrán los mismos derechos y obligaciones que las leyes conﬁeren a los inversionistas nacionales, salvo las excepciones previstas en esta ley o en leyes especiales.
