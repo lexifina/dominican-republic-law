@@ -1,0 +1,1 @@
+Art. 2.- Ninguna persona podrá producir, elaborar, envasar, almacenar, transportar, vender u ofrecer en venta, leche si no esta provisto de un permiso expedido por las autoridades de Salud Pública; la que deberá exhibir a requerimiento de la Autoridad Sanitaria.
