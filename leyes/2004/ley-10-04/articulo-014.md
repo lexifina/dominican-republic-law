@@ -1,0 +1,1 @@
+Articulo 14.- Separacion. Los miembros de la Camara de Cuentas solo podran ser separados de sus cargos durante el ejercicio de su mandato por el Senado de la Republica, en virtud de decision motivada, por incumplimiento de sus responsabilidades o por la comision de graves irregularidades, previo estricto respeto del derecho de defensa.
