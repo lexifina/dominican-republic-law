@@ -1,0 +1,1 @@
+Artículo 75.- Los auditores que soliciten la inscripción en el Registro, deberán contar con una experiencia de por lo menos cinco (5) años, en auditoría de empresas. Además, deberán poseer reconocida solvencia moral.

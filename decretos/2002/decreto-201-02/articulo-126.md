@@ -1,0 +1,1 @@
+Artículo 126.- Las bolsas, las Cámaras de Compensación y las compañías que ofrezcan el servicio de depósito centralizado de valores, deberán acogerse a las atribuciones establecidas en los capítulos IV y V del Título III de la Ley, así como a las normas descritas en el presente Reglamento.
