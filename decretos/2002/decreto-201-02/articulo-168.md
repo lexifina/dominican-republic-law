@@ -1,0 +1,1 @@
+Artículo 168.- Las operaciones relativas al patrimonio de la administradora de fondo se contabilizarán separadamente de las del fondo que administre. Asimismo, sin perjuicio de lo estipulado en el literal j) del artículo 106 de la Ley, cuando administre más de un fondo, las operaciones de cada uno de ellos se contabilizarán separadamente.

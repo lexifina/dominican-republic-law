@@ -1,0 +1,1 @@
+Artículo 36.- Una vez designados seis (6) de los miembros del Consejo, éstos sesionarán de acuerdo a lo previsto en el artículo 36 de la Ley, para conformar las ternas de los candidatos para la elección del Superintendente e Intendente, y las remitirán al Poder Ejecutivo, vía la Junta Monetaria, siguiendo el mismo procedimiento señalado en el artículo 31 del presente Reglamento.
