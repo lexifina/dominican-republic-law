@@ -1,0 +1,1 @@
+ARTICULO 5.- Las disposiciones de esta ley son de orden público y de aplicación general, sin perjuicio de lo dispuesto por los tratados o convenios internacionales de los forme parte la República Dominicana.
