@@ -1,0 +1,1 @@
+ARTICULO 103.- Publicidad de la información. La información contenida en los Registros de Títulos es de acceso público para todo aquel interesado en conocer el estado jurídico de un inmueble. La publicidad registral implica informes, certificaciones y consultas. Las precisiones al respecto son establecidas por la vía reglamentaria.
