@@ -1,0 +1,10 @@
+Artículo 23
+
+1.— Todo Estado parte podrá formular en cualquier tiempo
+una demanda de revisión de la presente Convención por medio
+de notificación escrita dirigida al Secretario General de las Nacio-
+nes Unidas.
+
+2.— La Asamblea General de las Naciones Unidas decidirá
+sobre las medidas que deban tomarse, si hubiere lugar, respecto a
+tal demanda.
