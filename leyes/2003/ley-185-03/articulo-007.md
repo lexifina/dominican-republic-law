@@ -1,0 +1,1 @@
+ARTICULO 7.- El Paraje Santa Rosa correspondiente a la jurisdiccihn territorial del Municipio de Moca, Provincia Espaillat, queda erigido en seccion; su cabecera sera el pueblo de Santa Rosa. Estara integrada por 10s parajes: Rincon de 10s Jimenez, La Playita, Los Bretones y La Furnia.
