@@ -1,0 +1,1 @@
+Articulo 19.- SALUD.- Todos 10s y las jovenes dominicanos/as tienen derecho a la atencion en salud en forma democratica y eficiente, conforme a sus necesidades. Es responsabilidad del Estado Dominicano disponer de 10s recursos que fueren necesarios a 10s fines de garantizar este derecho.
