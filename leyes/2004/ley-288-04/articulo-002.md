@@ -1,0 +1,3 @@
+ARTICULO 2.- Se modifica el literal k) del Artículo 287, de la Ley No.1192, del Código Tributario, para que diga de la siguiente manera:
+
+“k) Pérdidas: Las pérdidas que sufrieren las empresas en sus ejercicios económicos serán deducibles de las utilidades obtenidas en los ejercicios inmediatos subsiguientes al de las pérdidas, sin que esta compensación pueda extenderse más allá de tres ejercicios. Sin embargo, en ningún caso serán compensables en el período actual o futuro, las pérdidas provenientes de otras entidades con las cuales el contribuyente haya realizado algún proceso de reorganización después de la publicación de la presente ley”.

@@ -1,0 +1,5 @@
+ARTICULO 15.- Todo contribuyente que en los doce meses posteriores a la entrada en vigencia de la presente ley repatriare hacia la República Dominicana los capitales o fondos que tuviere en el exterior, se le permitirá registrar los mismos dentro de su contabilidad reportada en la DGII, pagando un uno por ciento (1%) del monto repatriado.
+
+De igual manera, los contribuyentes que hasta la fecha no hayan acogido la corrección de su patrimonio dispuesta en el Artículo 1 de la Ley 11-01, del 17 de enero del 2001, podrán hacerlo hasta el 31 de diciembre del 2004, liquidando en la Dirección General de Impuestos Internos el equivalente al uno por ciento (1%) de la diferencia del valor del patrimonio ajustado.
+
+Párrafo.- El efecto que tenga el proceso de corrección de los estados financieros de las personas físicas, jurídicas y negocios de único dueño sobre el valor de los activos de los mismos, no generará efecto fiscal u obligación respecto a los impuestos establecidos en los títulos que conforman el Código Tributario.
