@@ -1,0 +1,1 @@
+ARTICULO 175.- Registros. Los funcionarios del ministerio público o la policía pueden realizar registros de personas, lugares o cosas, cuando razonablemente existan motivos que permitan suponer la existencia de elementos de prueba útiles para la investigación o el ocultamiento del imputado, de conformidad a las normas y previsiones de este código.
