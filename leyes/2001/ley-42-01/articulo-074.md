@@ -1,0 +1,1 @@
+Art. 74.- Las personas que ingresen animales al país deberán demostrar que han cumplido con todas las disposiciones legales relativas a las condiciones de salud de éstos, sin perjuicio de la competencia de la Secretaría de Estado de Agricultura, que es la responsable de establecer y hacer cumplir las medidas de cuarentena.

@@ -1,0 +1,1 @@
+Art. 21.- Los recursos asignados al sector salud deberá responder a las estrategias de racionalización, desconcentración y descentralización del gasto en salud; así como a los requerimientos y acciones consagrados en el Plan Nacional de Salud.
