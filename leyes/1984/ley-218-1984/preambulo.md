@@ -1,33 +1,29 @@
-Ley No. 218, que prohíbe la introducción al país, por cualquier vía, úc excrementos
-humanos o animales, hasuras domiciliarias a municipales y sus derivados, cienos o lodos
-cloacales, tratados o no, así como desechos tóxicos provenientes de procesos industriales
-6.0. No. 9638 del 31 de Mayo de 1984
-EL CONGRESO NACIONAL
+Ley No. 218, que prohibe la introduccih al pais, por cualquier ria, ti; excrementos humatios o animales, basuras domiciliarias o municipales y sus derivados, cienos o lodos cloacales, tratados o no, asi como desechost6xicos provenientesde procesos industriales
+G.O. No. 9638 del 31 de Mayo de 1984
+EL CONGRESO NACIONAL En Nombre de la Rep6blica
 
-En Nombre de la República
-NUMERO: 218
+NUMEKO: 218
 
-CONSIDERANDO: Que es preciso proteger al país de la intro-
-ducción a su territorio de sustancias que pongan en peligro la vida
-y la salud de sus habitantes, así como de su flora y su fauna;
+CONSIDERANDO: Que es precis0 proteger a1 pais de la intro-
 
-CONSIDERANDO: Que en el país se expenden y se usan libre-
-mente fármacos y plaguicidas que, por su alta peligrosidad, han si-
-do prohibidos, no aprobados o descontinuados para uso en los que
-fueron originalmente patentados;
+duccibn a su territorio de sustancias que pongan en peligro la vida
 
-CONSIDERANDO: Que muchos de esos productos y sustan-
-cias pueden causar a la población enfermedades graves o incura-
-bles, epidemias, lesiones permanentes en los sistemas vitales y
-defectos genéticos;
+).
 
-VISTO el Párrafo 17 del Artículo 8 de la Constitución de la Re-
-pública;
+y la salud de sus habitantes, asi como de su flora y su fauna;
 
-VISTA la Ley número 4471, del 29 de mayo de 1966, que ins-
-tituye el Código de Salud Pública;
+CONSIDERANDO: Que en el pais se expenden y se usan libremente firmacos y plaguicidas que, por su alta peligrosidad, han sido prohibidos, no aprobados o descontinuados para us0 en los que fueron originalmente patentados;
 
-VISTA la Ley número 311, del 22 de mayo de 1968, que regu-
-la el manejo de plaguicidas.
+CONSIDERANDO: Que muchos de esos productos y sustancias pueden causar a la poblacibn enfermedades graves o incurables, epidemias, lesiones permanentes en 10s sistemas vitales y defectos gentticos;
+
+VISTO el Pirrafo 17 del Articulo 8 de la Constitucih de la Re-
+
+*
+
+publica;
+
+VISTA la Ley numero 4471, del 29 de mayo de 1966, que instituye el C6digo de Salud Publica;
+
+VISTA la Ley numero 311, del 22 de mayo de 1968, que regula el manejo de plaguicidas.
 
 HA DADO LA SIGUIENTE LEY:
