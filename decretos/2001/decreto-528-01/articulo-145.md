@@ -1,0 +1,1 @@
+Artículo 145.- Serán consideradas inaptos para el consumo los aceites vegetales comestibles que estén rancios, los que contengan materias extrañas, restos de tejidos vegetales y otras impurezas y los que contengan aceites de origen mineral.

@@ -1,0 +1,1 @@
+Artículo 183.- La harina enriquecida con la fórmula anterior será expendida bajo el nombre de HARINA ENRRIQUECIDA, rotulándose como tal. La SESPAS tendrá a su cargo el control de las mezclas enriquecedoras y del producto enriquecido.
