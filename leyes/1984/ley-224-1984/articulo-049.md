@@ -1,0 +1,1 @@
+Articulo 49.- La comunicacion de la medida sc hara a1 recluso, por el director o un representante suyo, mediantc la lectura de la resoluci6n y d e sus fundamentos, eshortandosele a reflesionar sobre su conducta.
