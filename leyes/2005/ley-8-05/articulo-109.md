@@ -1,0 +1,1 @@
+ARTICULO 109.- Designación catastral. Los inmuebles se identifican mediante una designación catastral que es otorgada por la Dirección Regional de Mensuras y Catastro. La Dirección Nacional de Mensuras y Catastro es quien define el formato y la asignación de la designación catastral.
