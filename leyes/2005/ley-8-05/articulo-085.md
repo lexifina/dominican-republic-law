@@ -1,0 +1,1 @@
+ARTICULO 85.- Plazo. Los órganos de la jurisdicción inmobiliaria disponen de quince (15) días para conocer la acción. El ejercicio de la presente acción se regula por la vía reglamentaria. CAPÍTULO V DE LA REVISIÓN POR CAUSA DE FRAUDE

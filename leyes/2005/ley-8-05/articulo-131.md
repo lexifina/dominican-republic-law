@@ -1,0 +1,1 @@
+ARTICULO 131.- La presente ley entrará en vigencia plena en un plazo no mayor de dos (2) años a partir de su promulgación y publicación. Dentro de este período la Suprema Corte de Justicia podrá disponer la entrada en vigencia parcial y progresiva de la misma. ________________________________________________________________________
