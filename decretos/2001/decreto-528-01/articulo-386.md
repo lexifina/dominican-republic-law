@@ -1,0 +1,1 @@
+Artículo 386.- Sin perjuicio de otras medidas legales o reglamentarias, solo se podrá importar productos alimenticios preenvasados dispuestos para su venta al público, cuando se encuentren autorizados e inscritos en el Registro Sanitario de alimentos y en vigencia de acuerdo a las exigencias previstas en este reglamento.

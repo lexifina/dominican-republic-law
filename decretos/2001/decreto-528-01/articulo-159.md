@@ -1,0 +1,1 @@
+Artículo 159.- Se permite agregar, como sustancias preservadoras, el ácido benzoico, el benzoato de sodio o una combinación de ellos, en la proporción máxima de 0.1% (un décimo por ciento) del peso del producto terminado. Con igual finalidad, se podrá emplear el ácido sórbico y el sorbato de potasio.

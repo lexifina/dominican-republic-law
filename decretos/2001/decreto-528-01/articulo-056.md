@@ -1,0 +1,1 @@
+Artículo 56.- Las aguas envasadas, en general, deben envasarse en recipientes apropiados a su naturaleza. Los envases llevarán etiquetas fijas que indicarán, además de las exigencias generales, el nombre del manantial o fuente productora, el número de registro oficial, su ubicación precisa y la transcripción fiel del análisis físico y químico completo otorgado por la SESPAS.
