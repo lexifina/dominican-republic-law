@@ -1,0 +1,1 @@
+ARTICULO 64.- La Comisión, una vez inicie un proceso de investigación, procederá a notificar de inmediato, a través de la Secretaría de Estado de Relaciones Exteriores, a los gobiernos cuyas exportaciones podrían verse afectadas por la aplicación de una medida de salvaguarda. Al mismo tiempo, deberá notificar al Comité de Salvaguarda de la Organización Mundial del Comercio (OMC).
