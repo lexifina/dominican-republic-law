@@ -1,0 +1,1 @@
+Art. 87.- Las leches enteras, semidescremadas y descremadas en polvo, deberán tener una salubridad en agua no inferior a 99% y su acidez no debe ser superior a 0,15% expresada en ácido láctico en el producto reconstituido. Su contenido microbiano no debe ser superior a 30,000 gérmenes por gramo en cultivo en placa; no contener gérmenes del grupo coliforme, hongos ni levaduras.

@@ -1,0 +1,1 @@
+Art. 3.- Para el control de la leche y los productos lácteos en todos los Laboratorios de la Republica, se usaran como métodos oficiales para dicho control, las técnicas normalizadas por el Servicio Nacional de salud.
