@@ -1,0 +1,1 @@
+ARTICULO 43.- La Secretaría de Estado de Educación promoverá la inclusión, en los planes y programas de estudio de todos los niveles educativos, de contenidos relacionados con la transparencia en la administración pública y en la sociedad en general y con el ejercicio del derecho de acceso a la información pública en una sociedad democrática.
