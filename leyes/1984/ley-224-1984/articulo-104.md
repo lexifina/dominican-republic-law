@@ -1,0 +1,1 @@
+Articulo 104.- Cuando se usaren establecimientos antiguos que no cumplan con las condiciones que exige la presente ley, se efectuaran las reparaciones y adaptaciones necesarias a fin de aproximarles en cuanto sea posible a1 cumplimiento de las presentes reglas.
