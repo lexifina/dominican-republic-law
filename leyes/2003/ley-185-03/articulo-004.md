@@ -1,0 +1,1 @@
+ARTICULO 4.- La Seccion El Higiierito, correspondiente a la jurisdiccihn territorial del Municipio de Moca, Provincia Espaillat, queda regida en Distrito Municipal, con el nombre de DISTRITO MUNICIPAL EL HIGUERITO. Su cabecera sera el pueblo de El Higiierito.
