@@ -1,0 +1,1 @@
+Art. 165.- Independientemente de la responsabilidad penal en que pueda incurrir el director técnico de un establecimiento farmacéutico de cualquier naturaleza, éste asume solidariamente, con el propietario del mismo, la responsabilidad civil y administrativa, por incumplimiento de las disposiciones de esta ley.
