@@ -1,0 +1,1 @@
+Artículo 10.- El Estado dispondrá la incorporación de los costos ambientales y el uso de instrumentos económicos para la prevención, corrección y restauración de daños al medio ambiente y para la conservación de los recursos naturales.
