@@ -1,0 +1,1 @@
+Artículo 158.- Toda calificadora de riesgo deberá contar con un Comité, integrado por tres miembros titulares y sus respectivos suplentes, a los que les compete calificar los valores objeto de oferta pública.

@@ -1,0 +1,1 @@
+Artículo 144.- La transformación de títulos a anotaciones en cuenta también puede efectuarse a solicitud de sus titulares, cuando esto sea requisito para su negociación en bolsa. En ese caso, la transformación sólo se realizará respecto de los valores correspondientes a los titulares solicitantes.

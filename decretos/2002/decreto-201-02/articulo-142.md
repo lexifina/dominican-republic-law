@@ -1,0 +1,1 @@
+Artículo 142.- La representación de valores en anotaciones en cuenta será una decisión voluntaria del emisor, susceptible de modificación, conforme a las disposiciones establecidas en este Reglamento y las normas de carácter general que al efecto dicte la Superintendencia.

@@ -1,0 +1,2 @@
+Artículo 48.- El Consejo, al momento de establecer las cuotas, derechos de inscripción, tarifas por servicios prestados, de conformidad con lo previsto en el párrafo III del artículo 20 de la Ley, deberá cuidar que los mismos sean razonables y guarden la debida proporción con los márgenes de las operaciones y que no distorsionen la estructura de precios y comisiones del mercado.
+II.6 DEL ALCANCE DE LA SUPERVISION E INSPECCION
