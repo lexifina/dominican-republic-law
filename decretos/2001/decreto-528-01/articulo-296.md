@@ -1,0 +1,1 @@
+Artículo 296.- Con el nombre de "MAYONESA" se designa una salsa compuesta de yema de huevo, aceite comestible, vinagre, sal y diversos condimentos. No debe contener más de 30% de agua. Se permite usar, como sustancia preservadora, al ácido sorbido en la proporción de 0.15% (quince centésimos por ciento) en peso. Se prohíbe agregar sustancias espesantes y colorantes a la mayonesa.
