@@ -1,0 +1,1 @@
+ARTICULO 26.- Legalidad de la Prueba. Los elementos de prueba sólo tienen valor si son obtenidos e incorporados al proceso conforme a los principios y normas de este código. El incumplimiento de esta norma puede ser invocado en todo estado de causa y provoca la nulidad del acto y sus consecuencias, sin perjuicio de las sanciones previstas por la ley a los autores del hecho.
