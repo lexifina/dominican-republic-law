@@ -1,0 +1,1 @@
+Art. 159.- La Dirección General de Minería a petición del concesionario, podrá corregir administrativamente y, sin perjuicio de tercero, los errores materiales que hubiere en un título minero, siempre que la corrección no afecte la localización ni extensión de la concesión en conformidad con los datos del Registro Público de Derechos Mineros.

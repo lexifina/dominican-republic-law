@@ -1,0 +1,1 @@
+Art. 133.- Los residuos de la explotación y beneficio de substancias minerales se depositarán en terrenos propios del concesionario, y las descargas fluidas de las plantas que se arrojen a la atmósfera o a una vía fluvial, irán desprovistas de toda substancia que pueda contaminar el aire o las aguas en forma y cantidad perjudiciales para la vida animal y vegetal.

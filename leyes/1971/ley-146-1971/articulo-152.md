@@ -1,0 +1,1 @@
+Art. 152.- La Dirección General de Minería si encontrara completa y acorde con las prescripciones de esta ley la solicitud de explotación, le remitirá con su dictamen a la Secretaría de Estado de Industria y Comercio.
