@@ -1,0 +1,2 @@
+Art. 10.- Las infracciones a este Reglamento se castigaran en la forma establecida en el artículo 25 de la Ley No. 4030 promulgada el 15 de enero de 1955 y publicada en la Gaceta Oficial No. 7793 del 19 de enero de 1955, que declara de interés publico la defensa sanitaria de los ganados de la República.
+DADO en Ciudad Trujillo, Distrito Nacional, Capital de la República Dominicana, a los tres días del mes de julio del mil novecientos cincuenta y siete, anos 114º de la Independencia, 94º de la Restauración y 28º de la Era de Trujillo.

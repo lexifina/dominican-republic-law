@@ -1,0 +1,1 @@
+Art. 7.- En las zonas donde opere la campaña garrapaticida, de cueros y despojos de animales parasitados por la garrapata, serán desinfectados, sometiéndolos a la acción de un baño garrapaticida preparado en las mismas proporciones que para el ganado.

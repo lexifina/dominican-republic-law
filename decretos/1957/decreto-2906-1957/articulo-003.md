@@ -1,0 +1,1 @@
+Art. 3.- El personal de la Campaña Garrapaticida de la Secretaría de Estado de Agricultura, queda facultado para penetrar en todas aquellas propiedades donde haya animales susceptibles de ser parasitazos por la garrapata, a efecto de inspeccionarlas disponer el baño de los animales, recoger informes y ordenar las medidas necesarias para el cumplimiento de este Reglamento.

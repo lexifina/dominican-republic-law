@@ -1,0 +1,1 @@
+Art. 1.- Los propietarios, poseedores y tenedores, a cualquier título, de ganados bovinos, equinos, caprinos y ovinos, quedan obligados a someterlos a baños garrapaticidas periódicos, en las épocas, forma y plazo que se fijen por la Secretaria de Estado de Agricultura, hasta que se compruebe la total extinción de la garrapata en la zona correspondiente.

@@ -1,0 +1,1 @@
+Art. 2.- Los propietarios de finca o sus encargados están obligados a suministrar las informaciones que se le requieran sobre la cantidad de animales de las diferentes especies que posean, y a prestar cooperación, con todos los medios a su alcance, para hacer efectivo el cumplimiento del presente Reglamento.
