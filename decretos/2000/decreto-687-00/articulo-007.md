@@ -1,0 +1,1 @@
+ARTICULO 7.- Son atribuciones de la Direccihn Ejecutiva: ayudar a1 Presidente del CONIAF y a1 Comite Tecnico en todas sus funciones. Esta integrada por el Director Ejecutivo y por el personal auxiliar que se considere necesario para su funcionamiento
