@@ -1,0 +1,1 @@
+Art. 106.- El Consejo Nacional de Educación Superior, Ciencia y Tecnología deberá aprobar en un plazo no mayor de 12 meses los reglamentos que complementan esta ley. 107.- Esta ley modifica cualquier disposición legal que le sea contraria.
