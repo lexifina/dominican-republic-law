@@ -1,0 +1,1 @@
+Artículo 36.- La DIGEGA queda facultada para otorgar la acreditación bajo el Código 00, especificado en el Artículo 10 del presente Reglamento, ó reducir a una o más Regionales el campo territorial de ejercicio profesional del veterinario acreditado, acorde con las necesidades técnicas y requerimientos operativos del Módulo de Actividad sobre el que se otorga la acreditación.
