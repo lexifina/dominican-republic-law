@@ -1,0 +1,1 @@
+ARTICULO 425.- Decisiones Recurribles. La casación es admisible contra las sentencias de la corte de apelación, las decisiones que ponen fin al procedimiento, o deniegan la extinción o suspensión de la pena.
