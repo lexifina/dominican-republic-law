@@ -1,0 +1,5 @@
+Artículo 122.- Se prohibe dar a los suelos montañosos con pendientes igual o superior a sesenta por ciento (60%) de inclinación el uso de laboreo intensivo: arado, remoción, o cualquier otra labor que incremente la erosión y esterilización de los mismos, permitiendo solamente el establecimiento de plantaciones permanentes de arbustos frutales y árboles maderables.
+
+Párrafo I.- Se dará preferencia al mantenimiento de la cobertura boscosa nativa, el desarrollo de combinaciones que incluyan cultivos perennes y cobertura, y técnicas agroforestales que garanticen su protección, la producción y el almacenamiento natural de agua.
+
+Párrafo II.- A los suelos con pendiente pronunciada a que se refiere el presente artículo, no les serán aplicadas las disposiciones de las leyes sobre Reforma Agraria, ni podrán ser objeto, a partir de la promulgación de la presente ley, de asentamientos humanos, ni de actividades agrícolas o de otra índole que hagan peligrar la estabilidad edáfica y obras de infraestructura nacional.
