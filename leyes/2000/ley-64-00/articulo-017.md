@@ -1,0 +1,1 @@
+Artículo 17.- Se crea la Secretaría de Estado de Medio Ambiente y Recursos Naturales como organismo rector de la gestión del medio ambiente, los ecosistemas y de los recursos naturales, para que cumpla con las atribuciones que de conformidad con la legislación ambiental en general, corresponden al Estado, con el fin de alcanzar el desarrollo sostenible.
