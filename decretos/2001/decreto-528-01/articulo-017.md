@@ -1,0 +1,1 @@
+Artículo 17.- Se entenderá por "ALIMENTO ALTERADO" aquel que por la acción de causas naturales, tales como humedad, temperatura, aire, luz, enzima, o microorganismos, haya sufrido averías, deterioro o cualquier daño intrínseca.
