@@ -1,0 +1,1 @@
+Art. 84.- La recuperación de la salud comprende aquellas actividades o acciones que conducen a un diagnóstico previo y tratamiento oportuno con la finalidad de curar, mejorar o evitar complicaciones de una enfermedad.

@@ -1,0 +1,8 @@
+Art. 156.- Se consideran crímenes y serán sancionados con penas de dos (2) a diez (10) años de reclusión o multas que oscilarán entre veinticinco y cincuenta veces el salario mínimo nacional establecido por la autoridad legalmente competente para ello o por la ley, las siguientes infracciones:
+1.- Arrojar desechos sólidos contaminantes o sustancias descompuestas, tóxicas o nocivas a los abastos de agua potable destinados al uso y consumo de la población;
+2.- Introducir al país, cultivar o mantener microorganismos, cultivos bacterianos, virus, hongos patógenos y vectores transmisores de enfermedades, sin autorización de la SESPAS o en laboratorios que no reúnan las condiciones necesarias de seguridad que eviten su propagación;
+3.- Alterar, adulterar o contaminar productos destinados al consumo humano, cuando ello ponga en peligro la salud, la integridad física o la vida;
+4.- Introducir animales afectados por enfermedades directa o indirectamente transmisibles a los seres humanos o a los animales;
+5.- Procesar o usar plaguicidas y fertilizantes sin sujetarse a las normas de seguridad para evitar la contaminación de alimentos y objetos, cuando de ello se puedan derivar daños o lesiones de consideración a la salud de terceros;
+6.- Conservar, distribuir, industrializar o entregar el producto o los subproductos de animales muertos o sacrificados por padecer enfermedades zoonóticas, con las excepciones establecidas en la presente ley;
+7.- Ejercer cualesquiera de las profesiones dentro de las ciencias de la salud, sin tener el título universitario o de educación superior que lo acredite para tales funciones, o por carecer del exequátur expedido por el Poder Ejecutivo.

@@ -1,0 +1,5 @@
+Art. 89.- El tratamiento y abordaje de la salud mental y trastornos de la conducta se hará desde una perspectiva integral, que garantice la preservación de los derechos y dignidad de las personas afectadas, además de un tratamiento igualitario respecto a los demás usuarios de servicios sanitarios y sociales.
+Párrafo.- Se deberán potenciar todas las acciones que garanticen la provisión de los servicios de rehabilitación necesarios para una adecuada atención de las personas que padecen enfermedades mentales y/o trastornos de la conducta.
+LIBRO TERCERO DE LOS RECURSOS HUMANOS Y LA CALIDAD DE LOS SERVICIOS DE SALUD
+TÍTULO I DE LOS RECURSOS HUMANOS EN SALUD Art. 90.- Los recursos humanos en salud constituyen la base fundamental del Sistema Nacional de Servicios de Salud. En consecuencia, se declara su formación, capacitación y sus incentivos laborales como prioridades, para que el mismo ofrezca respuestas adecuadas a las necesidades de salud de la población.
+CAPÍTULO I DE LA FORMACIÓN Y CAPACITACIÓN DE LOS RECURSOS HUMANOS EN SALUD
