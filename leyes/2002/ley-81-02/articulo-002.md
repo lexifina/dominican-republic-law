@@ -1,0 +1,1 @@
+ARTICULO 2.- El paraje de Gautier, del municipio de San Jose de Los Llanos, provincia de San Pedro de Macoris, queda elevado a la categoria de Distrito Municipal, con el nombre de Distrito Municipal de Gautier. Comprendera ala seccion de San Jose, con sus parajes de Cruce de Boca Chica, La Luisa, Plumita, Peso a1 Medio, La Redonda y La Mula.
