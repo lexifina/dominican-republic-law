@@ -1,0 +1,1 @@
+Artículo 2.- Este Consejo de Administración en un plazo no mayor de 60 días, contados a partir de la entrada en vigencia del presente Decreto deberá elaborar y someter a la consideración y aprobación del Poder Ejecutivo, un reglamento interno que normará sus actividades.
