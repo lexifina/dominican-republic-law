@@ -1,0 +1,1 @@
+Artículo 5.- Se autoriza al Presidente del Senado, al Presidente de la Cámara de Diputados y al Presidente de la Suprema Corte de Justicia a establecer las unidades administrativas que sean necesarias para el manejo autónomo de sus respectivos presupuestos.
