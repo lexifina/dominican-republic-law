@@ -1,0 +1,1 @@
+Articulo 103.- Los establecimientos deberan contar con las celdas, dormitorios, senricios higiknicos, patios, comedores, talleres, lavanderias, bibliotecas, cocinas, enfermerias, capillas, bodegas, instalaciones de oficina y demas dependencias necesarias para que 10s reclusos puedan llevar una vida digna y recibir el tratamiento adecuado para su rehabilitacion.
