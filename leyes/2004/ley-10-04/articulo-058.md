@@ -1,0 +1,1 @@
+Articulo 58.- Funcion contencioso-administrativa.La Camara de Cuentas continuara desempeiiando las funciones de Tribunal Superior Administrativo hasta que sea aprobada y entre en vigencia una nueva legislacion que asigne estas funciones a otro organismo.
