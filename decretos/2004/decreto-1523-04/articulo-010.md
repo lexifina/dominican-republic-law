@@ -1,0 +1,2 @@
+ARTICULO 10.- El Departamento de Credito Publico de la Secretaria de Estado de Finanzas, tendra como mision adicional a las establecidas en el Decreto No. 1093-04 la siguiente:
+d) Tramitar las solicitudes de 10s organismos publicos para la autorizacion previa por parte del Secretario de Estado de Finanzas y del Secretario Tecnico de la Presidencia, en cas0 de corresponder, de cualquier tramite encaminado a concertar operaciones de credito publico.
