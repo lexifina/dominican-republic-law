@@ -1,0 +1,1 @@
+Artículo 134.- Los efluentes de residuos líquidos o aguas, provenientes de actividades humanas o de índole económica, deberán ser tratados de conformidad con las normas vigentes, antes de su descarga final.

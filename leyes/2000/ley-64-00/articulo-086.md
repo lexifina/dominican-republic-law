@@ -1,0 +1,1 @@
+Artículo 86.- Se prohibe ubicar todo tipo de instalaciones en las zonas de influencia de fuentes de abasto de agua a la población y a las industrias, cuyos residuales, aún tratados, presenten riesgos potenciales de contaminación de orden físico, químico, orgánico, térmico, radioactivo o de cualquier otra naturaleza, o presenten riesgos potenciales de contaminación.
