@@ -1,0 +1,1 @@
+Artículo 84.- La importación de equipos, procesos o sistemas y materiales que utilicen energía atómica o cualquier material radiactivo, será reglamentada por la Secretaría de Estado de Medio Ambiente y Recursos Naturales, en coordinación con la autoridad competente.

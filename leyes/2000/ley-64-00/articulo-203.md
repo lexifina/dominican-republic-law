@@ -1,0 +1,1 @@
+Artículo 203.- (Transitorio).- En tanto se apruebe el próximo proyecto de Presupuesto de Ingresos y Ley de Gastos Públicos, la Secretaría de Estado de Medio Ambiente y Recursos Naturales funcionará con los respectivos fondos de los presupuestos vigentes de las instituciones que se le transfieren.
