@@ -1,0 +1,1 @@
+Artículo 22.- Los trabajos de exploración, explotación y beneficio se entenderán comenzados a los fines del Artículo 69 de la Ley cuando se inicien con visos de continuidad las actividades descritas en los Artículos 27 y 42 de la Ley y 12 y 19 de este Reglamento.
