@@ -1,0 +1,1 @@
+Art. 63.- Para el usufructo del subsuelo podrá usarse el suelo aún no siendo propietario del terreno, ya sea éste el del Estado o de particulares, con la condición de resarcir daños y perjuicios que pudieran ocasionarse durante las operaciones mineras.
