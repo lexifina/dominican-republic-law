@@ -1,0 +1,1 @@
+ARTICULO 216.- Pericia Cultural. En los casos de hechos punibles atribuidos a miembros de un grupo social con normas culturales propias se puede ordenar una pericia para conocer las pautas culturales de referencia y valorar adecuadamente su responsabilidad penal.
