@@ -1,0 +1,4 @@
+Artículo 4.- Las personas que sean sorprendidas tirando basura, desechos o desperdicios de cualquier tipo, del tamaño que fuere, en los lugares públicos, serán condenados a las penas de dos (2) hasta diez (10) días de prisión o multas de quinientos (RD$500.00) a mil (RD$ 1,000.00) pesos, o ambas penas a la vez.
+PARRAFO I.- En caso de reincidencia se aplicará el doble de la multa establecida y el máximo de la prisión prevista en el presente artículo.
+PARRAFO II.- Cuando se trate de infracciones cometidas a esta ley por personas morales o jurídicas, las sanciones de prisión se le aplicarán a sus representantes legales, gerentes, administradores o quien haga sus veces.
+PARRAFO III.- Cuando se determine que se trate de personas físicas o morales dedicadas a ofrecer el servicio privado de acarreo y disposición de desperdicios, la multa podrá ser hasta de diez mil pesos.
