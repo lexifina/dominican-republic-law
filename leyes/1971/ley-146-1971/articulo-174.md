@@ -1,0 +1,1 @@
+Art. 174.- Para proceder a la subasta de una concesión minera o de planta de beneficio, será requisito indispensable la expedición por la Dirección General de Minería, de un Certificado sobre los antecedentes que obren en el Registro Público de Derechos Mineros de su dependencia, con relación a la concesión y afectaciones que aparezcan inscritas en cuanto a la mina.
