@@ -1,0 +1,1 @@
+ARTICULO 70.- Publicidad de las actuaciones. Todas las actuaciones relacionadas con un proceso deben hacerse de conocimiento público por los mecanismos establecidos en esta ley y en la vía reglamentaria.
