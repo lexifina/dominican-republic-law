@@ -1,0 +1,1 @@
+ARTICULO 30.- Se podrán imponer derechos “antidumping” o compensatorios, aunque no se haya demostrado el daño o la amenaza de daño a la producción nacional, cuando las mercancías provengan de un país con el cual la República Dominicana no hubiere suscrito un tratado bilateral especifico o no participare con la República Dominicana de un tratado multilateral sobre la materia.

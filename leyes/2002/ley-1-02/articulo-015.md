@@ -1,0 +1,4 @@
+ARTICULO 15.- Para los productos importados de países con economías que a juicio de la Comisión no funcionan bajo un sistema de mercado, el valor normal será equivalente al precio de venta de un producto similar en un tercer país con economía de mercado de un nivel de desarrollo comparable, destinado a su consumo interno, y que pueda ser considerado como sustituto del país con economía centralmente planificada. Si por alguna razón no fuere posible establecer el precio de venta en los términos explicitados, se podrá considerar como equivalente del valor normal el precio de exportación del país sucedáneo a un tercer país o la reconstrucción del precio de venta para consumo en el mercado interno de dicho país sustituto.
+
+CAPITULO II
+SUBVENCIONES DE LA DETERMINACION DE LA EXISTENCIA DE SUBVENCIONES
