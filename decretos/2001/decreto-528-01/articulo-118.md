@@ -1,0 +1,1 @@
+Artículo 118.- Con la denominación de "CAFE DESCAFEINADO" se entiende únicamente el café que por un tratamiento especial ha sido privado de su cafeína. En todo caso, este producto no debe contener mas de dos centésimas por ciento" (0.02%) de cafeína.

@@ -1,0 +1,1 @@
+Artículo 32.- Los envases de hojalata destinados a conservar alimentos cuya acidez exceda al equivalente de 6 milímetros de hidróxido de sodio centésimo normal, o que contenga salmuera, deberán estar revestidos interiormente con barniz protector (barniz sanitario). Los requisitos que deberá cumplir este barniz serán determinados por la DIGESA para cada tipo de producto.

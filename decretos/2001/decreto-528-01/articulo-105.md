@@ -1,0 +1,1 @@
+Artículo 105.- "Helado de Fruta" o "Helado de Agua" son aquellos preparados con frutas frescas y sanas, jugos de frutas o sabor a frutas, agua y azúcar refinada; puede contener o no un colorante autorizado, estabilizador y ácido.
