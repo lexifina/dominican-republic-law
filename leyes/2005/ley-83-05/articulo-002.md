@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO.. A1 Distrito Municipal de Sabana Alta, le correspondera la Seccihn de Juan Alvarez, con 10s p a r i e s de: Km. 11 y Km. 12, Puente Mijo y Km. 13 y la Seccihn Los Vallaondito con 10s Parajes de Sabana Piedra; Los Cahones y Nicaragua.
