@@ -1,0 +1,3 @@
+ARTICULO 46.- Cómputo de la Prescripción. Los plazos de prescripción se rigen por la pena principal prevista en la ley y comienzan a correr, para las infracciones consumadas, desde el día de la consumación; para las tentativas, desde el día en que se efectuó el último acto de ejecución y, para las infracciones continuas o de efectos permanentes, desde el día en que cesó su continuación o permanencia.
+
+La prescripción corre, se suspende o se interrumpe, en forma individual para cada uno de los sujetos que intervinieron en la infracción. En caso de persecución conjunta de varias infracciones, las acciones penales respectivas que de ellas resultan prescriben separadamente en el término señalado para cada una.
