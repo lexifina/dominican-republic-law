@@ -1,0 +1,1 @@
+ARTICULO 41.- Las pesquerias en las aguas dulces, asi como en las aguas marinas de la Republica Dominicana en un radio de 100Km. de la costa (54 millas nauticas), con excepcihn de 10s bancos de La Plata y de La Navidad, se reservaran a la pesca de subsistencia, artesanal, deportiva y cientifica, quedando prohibida en dicha zona toda actividad pesquera industrial.
