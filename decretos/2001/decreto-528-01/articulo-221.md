@@ -1,0 +1,1 @@
+Artículo 221.- "HARINAS SIMPLES" son aquellas provenientes de una sola especie vegetal y que se encuentran contempladas en el Título VI, Capítulo XIII, " De los Alimentos Farináceos", del presente Reglamento, y que se distribuyen o expenden del acuerdo con el artículo 176, precedente. Su humedad no será superior al 14%.
