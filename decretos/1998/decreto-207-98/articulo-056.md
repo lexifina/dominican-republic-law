@@ -1,0 +1,1 @@
+Artículo 56.- El plazo del Artículo 177 no es un plazo fatal para el oponente, por lo que no se rechazarán oposiciones por el hecho de no haberse presentado dentro del referido plazo, las cuales podrán admitirse, según Ley, aún en el acto de la verificación en el terreno del plano de la concesión.
