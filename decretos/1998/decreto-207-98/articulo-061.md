@@ -1,0 +1,1 @@
+Artículo 61.- Las concesiones mineras sujetas a contratos de arrendamiento, de opción, de riesgo compartido, de hipoteca u otros para cuyo cumplimiento sea esencial la vigencia del derecho concesionario minero, no pueden ser objeto de renuncia total o parcial, salvo acuerdo de las partes.
