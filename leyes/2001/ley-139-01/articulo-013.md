@@ -1,0 +1,1 @@
+Art. 13.- Se reconoce la necesidad de articular el Sistema Nacional de Educación Superior, Ciencia y Tecnología como un instrumento básico para desarrollar la capacidad de innovación que haga posible la competitividad de nuestra sociedad.
