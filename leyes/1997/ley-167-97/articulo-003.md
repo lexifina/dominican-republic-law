@@ -1,0 +1,1 @@
+Articulo 3.- La Liga Municipal Dominicana, la Suprema Corte de Justicia, la Procuraduria General de la Repdblica y el Ayuntamiento del municipio de Santiago tomarin las medidas de lugar para el cumplimientode esta ley.
