@@ -1,0 +1,1 @@
+ARTICULO 1.- El municipio de Villa Isabela, provincia de Puerto Plata, limita a1 Norte, con el Ocean0 Atlintico y el rio Bajabonico; a1 Este, con el rio Bajabonico, el rio Navas y Loma La Atravesada; a1 Sur, con la Cordillera Septentrional, municipio de Los Hidalgos y provincia Valverde; a1 Oeste, con la Cordillera Septentrional, Caiiada de El Papayo y provincia de Monte Cristi.
