@@ -1,0 +1,1 @@
+Art. 14.- Inmediatamente antes de la ordena, se aseara toda la vaca, especialmente sus costados y el cuarto posterior, se fijara la cola en forma conveniente y se levantaran las ubres y se desinfectaran con una solución de cloro.
