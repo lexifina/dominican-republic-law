@@ -1,0 +1,1 @@
+ARTICULO 9.- El Subdirector Ejecutivo sera designado por el Presidente de la Republica, en la misma forma que la efectuada con el Director Ejecutivo. El Subdirector Ejecutivo fungira como sustituto del Director en los casos previstos por el reglamento.
