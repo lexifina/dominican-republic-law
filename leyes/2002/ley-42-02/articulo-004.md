@@ -1,0 +1,1 @@
+ARTICULO 4.- El Distrito Municipal de Cabarete tendra una extension superficial de 41.36 h s 2 . Sus limites territoriales son: a1 Norte, Ocean0 Atlantico; a1 Sur, carretera El Choco; a1 Este, Sabaneta de Yasica, y a1 Oeste, municipio de Sosua.
