@@ -1,0 +1,1 @@
+ARTICULO 3.- El Poder Ejecutivo, la Secretaria de Estado de Interior y Policia, la Procuraduria General de la Republica y la Liga Municipal Dominicana adoptarin las medidas de caracter administrativo para la ejecucion de la presente ley.
