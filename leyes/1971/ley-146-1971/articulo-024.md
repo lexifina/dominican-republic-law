@@ -1,0 +1,1 @@
+Art. 24.- En caso de producirse daños a una propiedad en el curso de un reconocimiento superficial, el dueño u ocupante deberá recibir una justa indemnización siguiendo para ello el procedimiento establecido en los artículos 181 y 182 de esta ley.

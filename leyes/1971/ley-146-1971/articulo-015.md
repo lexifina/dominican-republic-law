@@ -1,0 +1,1 @@
+Art. 15.- Una persona no podrá representar simultáneamente a dos o más personas físicas o jurídicas involucradas en un caso de litis en relación con un mismo terreno, cuando éstas tengan intereses contrarios.

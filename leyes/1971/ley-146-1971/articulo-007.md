@@ -1,0 +1,1 @@
+Art. 7.- La exploración, la explotación y el beneficio de las substancias minerales se consideran de utilidad pública e interés nacional y gozarán de preferencia sobre cualquier otro aprovechamiento del terreno, excepto en los lugares especificados en el articulo 30 de la presente ley.
