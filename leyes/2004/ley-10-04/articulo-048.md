@@ -1,0 +1,15 @@
+Articulo 48.- Responsabilidad civil. La responsabilidad civil de 10s servidores publicos de las entidades y organismos sujetos a esta ley se determinara en correlacihn con el perjuicio econhmico demostrado en la disminucihn del patrimonio sufrido por dichas entidades u organism0 respectivo, debido a su accihn u omisihn culposa.
+
+Parrafo I.- Cuando la Camara de Cuentas compruebe el perjuicio patrimonial e identifique 10s responsables, sin que sea menester esperar la finalizacihn del examen, procurara la restitucihn de 10s bienes o valores, ordenando a la autoridad superior de la entidad adoptar las acciones que correspondan para este fin. Si en el plazo de treinta dias posteriores a la notificacihn formal del hecho la autoridad no procede a dar cumplimiento a las disposiciones emitidas, la Camara de Cuentas procedera a someter el hecho a la accihn de la justicia, mediante resolucihn aprobada por el pleno, de acuerdo con lo que disponga el reglamento elaborado por dicha institucihn.
+
+Parrafo 11.- En 10s casos de 10s dos articulos anteriores, las conclusiones contenidas en las resoluciones emitidas en base a 10s informes de auditoria, estudios e investigaciones especiales de la Camara de Cuentas, quedan constituidas en titulos ejecutorios y como tales serviran de fundamento para que las autoridades competentes, mediante el procedimiento de apremio establecido en el Chdigo Tributario, ejerzan las acciones conducentes a recuperar 10s valores y efectos que correspondan a1 Estado Dominicano y sus instituciones, cuyo patrimonio fuera disminuido por 10s hechos ilicitos que dieron origen a1 daiio causado, sin perjuicio de las indemnizaciones que Sean acordadas por 10s hrganos jurisdiccionales competentes.
+
+Parrafo 111.- El hecho de que el funcionario o empleado haya cesado en sus funciones, no constituye un obstaculo para que la Camara de Cuentas declare la responsabilidad prevista en este articulo y para que las autoridades competentes ejerzan las acciones de recuperacihn y resarcimiento del daiio causado a1 patrimonio publico, para lo cual estas ultimas tienen un plazo de cinco (5) aiios, contado a partir de la resolucihn dictada por el pleno.
+
+Parrafo IV- Los servidores publicos cuya responsabilidad quedare
+
+comprometida en cualquiera de 10s rangos previstos por 10s Articulos 47, 48 y 49 de la presente ley, responderin por el perjuicio causado por su accihn u omisihn, con sus bienes personales mobiliarios o inmobiliarios, titulos, valores, acciones y otros instrumentos, en cualesquiera manos que se encontraren. Como consecuencia de lo anterior, 10s referidos bienes seran transferidos a nombre del Estado Dominicano o de la institucihn de que se trate, con la sola presentacihn de la resolucihn que intervenga o de la sentencia que sea dictada, s e g h sea el caso.
+
+-22
+
+Parrafo V.- Las resoluciones atinentes a la responsabilidad administrativa o civil, prevista en 10s Articulos 47 y 48 de esta ley podran ser recurridas antes el Tribunal Superior Administrativo en el plazo de diez dias contados desde la fecha de su notificacion.
