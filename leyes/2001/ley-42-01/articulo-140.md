@@ -1,0 +1,1 @@
+Art. 140.- Solamente las instituciones de carácter científico y los establecimientos hospitalarios y similares autorizados por la SESPAS, podrán disponer de los cadáveres no reclamados o de órganos de los mismos, para fines docentes y de investigación o de donación de tejidos.
