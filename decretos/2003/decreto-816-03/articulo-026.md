@@ -1,0 +1,1 @@
+Artículo 26.- La Secretaría de Estado de Turismo está facultada acorde a lo dispuesto en el artículo anterior para realizar de oficio el cambio de nombre a aquellos establecimientos que no respondan fielmente a sus actividades o que se estime puedan crear cierta confusión al cliente, sin perjuicio de lo dispuesto por la Legislación de la especie. CAPITULO IV Clasificación

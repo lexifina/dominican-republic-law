@@ -1,0 +1,1 @@
+Artículo 22.- Cuando se produzca una reclamación o queja, el cliente deberá hacer constar en la misma, el nombre, el domicilio y número de cédula de identidad o de su pasaporte, detallando a continuación la naturaleza de la misma.

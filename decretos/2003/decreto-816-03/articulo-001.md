@@ -1,0 +1,1 @@
+Artículo 1.- Serán considerados como restaurantes aquellos establecimientos de servicios que de manera habitual o profesional sirvan al público en general comidas y bebidas, para consumir en el mismo local por un precio determinado. Párrafo.- Dichos establecimientos deberán cumplir con las condiciones y requisitos del presente reglamento y cualesquiera otras disposiciones anexas.

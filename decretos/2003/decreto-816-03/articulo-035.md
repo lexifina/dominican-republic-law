@@ -1,0 +1,1 @@
+Artículo 35.- Aquellos establecimientos cuya estructura, mobiliario y decoración responda a la idea de crear un ambiente típico dominicano o extranjero, podrán adaptar sus instalaciones, mobiliario y presentación del personal de servicio a tal efecto, sin perjuicio de las exigencias técnicas que para cada categoría determinen los artículos anteriores.
