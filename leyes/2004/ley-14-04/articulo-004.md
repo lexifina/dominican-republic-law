@@ -1,0 +1,1 @@
+ARTICULO 4.- El Poder Ejecutivo, la Liga Municipal Dominicana, la Secretaria de Estado de Interior y Policia, y la Procuraduria General de la Republica, adoptaran todas las medidas de caracter administrativo necesarias para la ejecucion de la presente ley.
