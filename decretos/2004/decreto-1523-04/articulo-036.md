@@ -1,0 +1,1 @@
+ARTICULO 36.- A1 final de cada trimestre la Secretaria de Estado de Finanzas publicara en 10s principales medios de comunicacion grafica y a traves de su pagina de internet, un estado de 10s flujos y stocks de la Deuda Publica Interna y Externa, asi como de la Deuda Administrativa y de la Deuda Indirecta del Gobierno Central.
