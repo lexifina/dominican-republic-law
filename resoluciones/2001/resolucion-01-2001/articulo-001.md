@@ -1,0 +1,1 @@
+Articulo 1. Se establece la tarifa que cobrara la Dirección de Ordenamiento Territorial para cubrir los gastos de materiales y servicios que ofrece para satisfacer los requerimientos de instituciones y personas en general.
