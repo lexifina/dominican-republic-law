@@ -1,0 +1,1 @@
+Articulo 1.- La Seccion de Guatapanal, perteneciente a1 municipio de Mao, provincia Valverde, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal de Guatapanal, cabecera de esta jurisdiccion.
