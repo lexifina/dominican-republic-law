@@ -1,5 +1,1 @@
-Artículo 2.— Queda prohibida la fabricación, importación y co-
-mercialización de productos farmacológicos y plasvicidas cuyo uso
-esté vedado, no aprobado o descontinuado, en razón de su pelr
-grosidad, por los organismos sanitarios y de protección ambicn-
-tal en el país donde se haya registrado la patente original.
+Articulo 2.- Queda prohibida la fabricacih, i m p o r t a c i h y comercializaci6n de productos farmacolbgicos y plaquicidns cuyo uso est6 vedado, no aprobado o descontinuado, en razbn de su peligrosidad, por 10s organismos sanitarios y de proteccion ambiental en el pais donde se haya registrado la patente original.
