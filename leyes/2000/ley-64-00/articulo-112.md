@@ -1,0 +1,3 @@
+Artículo 112.- Las obras de ingeniería civil y estructuras, principalmente las viviendas y otros edificios que alojen seres humanos, serán diseñadas y construidas de acuerdo a normas antisísmicas y medidas preventivas contra posibles incendios y con materiales que puedan resistir terremotos y huracanes, además de las previsiones necesarias para minimizar sus daños.
+
+Párrafo.- La Secretaría de Estado de Obras Públicas y Comunicaciones, en coordinación con la Secretaría de Estado de Medio Ambiente y Recursos Naturales, será la responsable de hacer cumplir el presente artículo, para lo cual someterá a la aprobación del Poder Ejecutivo el reglamento correspondiente.
