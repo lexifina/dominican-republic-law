@@ -1,0 +1,3 @@
+ARTICULO 4.- En consecuencia, la parte capital del Articulo 26 (Bis) de la Ley No.5220, sobre Division Territorial de la Republica Dorninicana, agregado por la Ley No.27, del 22 de septiembre de 1982, que creo la provincia de Monseiior Nouel, modificado por la Ley No.39-91, del 30 de noviembre 1991, que elevo el Distrito Municipal de Piedra Blanca a la categoria de municipio, queda modificado para que se lea de la siguiente manera:
+
+“Art. 26 (Bis). La provincia de Monseiior Nouel queda constituida por 10s municipios de Monseiior Nouel, Maimon, Piedra Blanca y por el Distrito Municipal de Sabana del Puerto, con la ciudad de Bonao como cabecera de la provincia”.
