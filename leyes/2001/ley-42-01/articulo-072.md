@@ -1,0 +1,1 @@
+Art. 72.- El propietario o tenedor de animales, o quien maneje productos o subproductos de los mismos, deberá realizar las gestiones de lugar, a fin de evitar la aparición y difusión de las enfermedades transmisibles a la población a través de los animales.

@@ -1,0 +1,1 @@
+Art. 125.- Toda persona tiene derecho a exigir que los alimentos que adquiera o que reciba, a cualquier título, sean sanos y correspondan, en su calidad, naturaleza y seguridad, a las declaraciones contenidas en su rotulación y promoción o a las que el proveedor emita en la venta o entrega.
