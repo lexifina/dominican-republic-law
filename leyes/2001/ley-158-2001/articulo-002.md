@@ -1,0 +1,1 @@
+ARTICULO 2.- Podran acogerse a 10s incentivos y beneficios que otorga la presente legislacihn todas las personas fisicas o morales domiciliadas en el pais que emprendan, promuevan o inviertan capitales en cualesquiera de las actividades indicadas en el Articulo 3 y en 10s polos turisticos y/o provincias y/o municipios descritos en el articulo anterior.
