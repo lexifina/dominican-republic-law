@@ -1,0 +1,2 @@
+Artículo 1.- A partir de la fecha de la publicación del presente Reglamento, queda prohibido contraseñar, marcar o estampar con hierro caliente, soplete, electrocauterio, con cuchilla o con cualquier sustancia química vulnerante, a los ganados cuyas pieles o cueros sean utilizables para curtiembre, fuera de las regiones del cuerpo enumeradas a continuación:
+a) Tabla del cuello (pescuezo); b) Cara Externa de los muslos; c) Región abdominal interior (falda, barriga); d) Cabeza.
