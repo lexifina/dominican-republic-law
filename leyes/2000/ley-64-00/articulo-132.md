@@ -1,0 +1,1 @@
+Artículo 132.- En las cuencas hidrográficas, cuyas aguas sean utilizadas para el abastecimiento público, la Secretaría de Estado de Medio Ambiente y Recursos Naturales establecerá restricciones de uso para garantizar, mantener e incrementar la calidad y cantidad de las aguas.
