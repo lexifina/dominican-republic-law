@@ -1,0 +1,1 @@
+Articulo 1.- Elevar la Secci6n de Pedro Corto, del municipio de San Juan de la Maguana, Provincia San Juan, a la categoria de Distrito Municipal, confomado por las Secciones de: Las Charcas de Mm’a Nova, Punto Caiia, Babor y Mabrijida.
