@@ -1,0 +1,2 @@
+Art. 88.- En caso de urgencia, el Decreto del Poder Ejecutivo que contenga la declaratoria de utilidad pública, podrá autorizar la ocupación de los terrenos que estrictamente necesiten los concesionarios, y fijará provisionalmente el valor de los terrenos a expropiar, valor que deberá ser consignado por el concesionario en favor
+de los propietarios, sin perjuicio de la decisión definitiva que recayere sobre la evaluación de dichos terrenos.
