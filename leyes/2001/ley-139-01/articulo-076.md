@@ -1,0 +1,1 @@
+Art. 76.- El CONESCT, de acuerdo a las atribuciones que le confiere la presente ley y en coordinación con las instituciones que conforman el sistema, elaborará un reglamento que establezca los principios generales que orientan el proceso de evaluación.
