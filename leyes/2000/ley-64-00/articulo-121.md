@@ -1,0 +1,1 @@
+Artículo 121.- Quienes realicen actividades agrícolas, pecuarias o forestales deberán conservar, rehabilitar o incrementar la capacidad productiva de los suelos, utilizando técnicas y métodos de explotación y conservación apropiados, previniendo su degradación o esterilización.
