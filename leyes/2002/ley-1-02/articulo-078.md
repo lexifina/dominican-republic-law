@@ -1,0 +1,1 @@
+ARTICULO 78.- La duración inicial de una medida de salvaguarda no excederá de cuatro (4) años, pudiendo extenderse el plazo de aplicación hasta ocho (8) años, incluyendo en dicho período el lapso de aplicación de cualquier medida provisional, el período de aplicación inicial y toda prórroga del mismo.
