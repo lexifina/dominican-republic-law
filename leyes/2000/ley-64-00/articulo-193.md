@@ -1,0 +1,1 @@
+Artículo 193.- Quedan derogados los incisos f) y o) del Artículo 1, el inciso b) del Artículo 4 y el Artículo 7 de la Ley No.8, del 8 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura.
