@@ -1,0 +1,2 @@
+ARTICULO 56.- El proyecto definitivo, en cuyos fundamentos deberá dejarse constancia de que se realizó un procedimiento consultivo así como de las modificaciones incorporadas al texto como consecuencia de dicho procedimiento, se publicará por el plazo de un (1) día en un medio impreso. También se publicará el proyecto definitivo en el sitio de Internet de la Autoridad Convocante, en caso de contarse con dicho recurso.
+14
