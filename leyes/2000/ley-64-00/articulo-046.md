@@ -1,0 +1,3 @@
+Artículo 46.- Para asegurar que el responsable de la actividad cumpla las condiciones fijadas en la licencia ambiental y el permiso ambiental, la Secretaría de Estado de Medio Ambiente y Recursos Naturales realizará auditorías de evaluación ambiental cuando lo considere conveniente, por sus propios medios o utilizando los servicios de terceros.
+
+Párrafo.- En el programa de manejo y adecuación ambiental se establecerá un programa de automonitoreo, que la persona responsable de la actividad, obra o proyecto deberá cumplir e informar sobre él periódicamente a la Secretaría de Estado de Medio Ambiente y Recursos Naturales. Los resultados del mismo serán cotejados con los informes externos de auditoría ambiental.
