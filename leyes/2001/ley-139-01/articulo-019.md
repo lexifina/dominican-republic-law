@@ -1,0 +1,1 @@
+Art. 19.- Es responsabilidad del Estado la formulación de políticas orientadas al cumplimiento de los objetivos del sistema y la creación de los mecanismos, instrumentos y normativas necesarios para que el mismo se mantenga funcionando, apegado a los objetivos trazados y de conformidad con los valores y normas que se definen como esenciales al mismo.

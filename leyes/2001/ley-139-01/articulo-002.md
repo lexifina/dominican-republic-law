@@ -1,0 +1,1 @@
+Art. 2.- El Sistema Nacional de Educación Superior, Ciencia y Tecnología de la República Dominicana lo componen el conjunto de instituciones que de manera explícita están orientadas al logro de los fines y objetivos de la educación superior y del desarrollo científico y tecnológico del país.
