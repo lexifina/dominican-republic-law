@@ -1,0 +1,1 @@
+Articulo 1.- La Secci6n de Pizarrete, perteneciente a1 Municipio Nizao, Provincia Peravia, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal de Pizarrete, cabecera de esta jurisdicci6n.
