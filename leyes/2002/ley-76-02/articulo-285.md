@@ -1,0 +1,1 @@
+ARTICULO 285.- Diligencias. El ministerio público puede exigir informaciones de cualquier particular o funcionario público, fijando un plazo conforme a las circunstancias del caso, y practicar por sí, o hacer practicar por funcionarios policiales, cualquier clase de diligencias. Debe solicitar la intervención judicial cuando lo establece este código.
