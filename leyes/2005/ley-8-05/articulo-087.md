@@ -1,0 +1,1 @@
+ARTICULO 87.- Competencia. El tribunal competente para conocer de este recurso es el Tribunal Superior de Tierras correspondiente al Tribunal de Jurisdicción Original que dictó la sentencia recurrida.
