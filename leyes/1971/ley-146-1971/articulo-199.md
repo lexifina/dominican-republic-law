@@ -1,0 +1,1 @@
+Art. 199.- Las solicitudes de permisos de exploración y de concesiones de explotación en trámite a la fecha de la publicación de esta ley, deberán ajustarse a las condiciones y requisitos establecidos en la misma.

@@ -1,0 +1,1 @@
+Art. 36.- No será necesario para obtener una concesión de exploración, que se haya descubierto ningún mineral ni que se haya formulado anteriormente la denuncia de minerales a que se refiere el Artículo 25.
