@@ -1,0 +1,2 @@
+ARTICULO 6.- Cuando 10 considere necesario, la Conlisión Nacional para la Protección de los Derechos de Propiedad Intelectual podrá convocar a sus reuniones y auxiliarse de personas, instituciones públicas y privadas que no formen parte del mismo y que estén relacionadas con los derechos de propiedad intelectual.
+DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, a los dos (2) días del mes de marzo del año dos mil uno; años 158 de la Independencia y 138 de la Restauración.
