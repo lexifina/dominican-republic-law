@@ -1,0 +1,3 @@
+ARTÍCULO 42.- En las servidumbres que se ordenen sobre los bienes inmuebles de propiedad privada ubicados en las zona geográfica afectada por desastres, mediante decreto de emergencia u ordenes de ocupación en que ocurran daños, el propietario del bien en cuestión podrá presentar solicitud de indemnización, detallando los daños producidos por la ocupación, demostrando la relación causal entre ambos hechos, la fecha de ocurrencia de los daños y su costo. El propietario afectado deberá presentar la solicitud de indemnización ante la Secretaría Permanente del CNPMR en un plazo máximo de treinta (30) días a partir de la afectación de la cesación de la ocupación por parte de las autoridades.
+
+-33-

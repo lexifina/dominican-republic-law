@@ -1,0 +1,1 @@
+ARTÍCULO 48.- En el supuesto de que por caso fortuito o fuerza mayor el propietario del inmueble no pueda presentar la solicitud indicada, podrá hacerlo su apoderado con poderes suficientes para el acto o bien un pariente hasta primer grado de consanguinidad o afinidad.
