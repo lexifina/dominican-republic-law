@@ -1,0 +1,1 @@
+ARTICULO 3.- El Poder Ejecutivo, la Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia, la Procuraduria General de la Republica y la Junta Central Electoral, adoptaran las medidas que Sean necesarias para la ejecucion de la presente ley.
