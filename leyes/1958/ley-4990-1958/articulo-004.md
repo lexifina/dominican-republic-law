@@ -1,0 +1,1 @@
+Art. 4.- Toda persona que desde el exterior se dirija a la República, deberán declarar ante la compañía de transportación si trae o no consigo vegetales o partes de vegetales, y si los trae, los mismos deberán estar amparados por su correspondiente certificado de fumigación o de Sanidad Vegetal.

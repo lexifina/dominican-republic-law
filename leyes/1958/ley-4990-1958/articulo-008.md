@@ -1,0 +1,1 @@
+Art. 8.- La Secretaría de Estado de Agricultura queda facultada para disponer la prohibición e importación de plantas o partes de plantas de cualquier país, cuando a su juicio, pueda constituir algún peligro en la introducción de plagas o enfermedades para los cultivos, o animales domésticos, así como para suspender esa prohibición cuando el peligro haya pasado.

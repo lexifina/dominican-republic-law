@@ -1,0 +1,1 @@
+Art. 6.- Cualquier vegetal o parte de estos, cuya importación ha sido autorizada por la Secretaría de Estado de Agricultura, deberá estar sana, libre de plagas o síntomas de enfermedades, y no debe contener tierra, aserrín o materias extrañas, a excepción de musgos, previamente desinfectados para su embalaje.

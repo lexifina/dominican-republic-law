@@ -1,0 +1,1 @@
+Art. 17.- La Secretaría de Estado de Agricultura, tendrá facultad para exigir a cualquier compañía marítima o aérea, la fumigación de las naves que lleguen a la República procedentes de aquellos países que se consideran fuentes de plagas perjudiciales a la agricultura. Dicha fumigación se realizará en estos casos siete millas antes de llegar a puerto dominicano.

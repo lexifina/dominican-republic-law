@@ -1,0 +1,1 @@
+Art. 19.- El entomólogo oficial tiene pleno derecho a investigar por sí solo el estado sanitario de cualquier producto que a su juicio pueda estar infectado de plagas y enfermedades peligrosas para la agricultura y en caso de resultado afirmativo el Secretario de Estado de Agricultura deberá dictar cualquier medida preventiva que sea necesaria.

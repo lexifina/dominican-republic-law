@@ -1,0 +1,1 @@
+Art. 18.- Todos los vegetales que sean introducidos al país en violación a esta Ley, serán entregados por las aduanas a los inspectores de Sanidad Vegetal de los respectivos puertos, quienes los confiscarán, dejando constancia de ello, sin perjuicios a las sanciones establecidas por la Ley.

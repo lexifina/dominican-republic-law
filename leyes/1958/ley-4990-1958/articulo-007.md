@@ -1,0 +1,1 @@
+Art. 7.- Toda importación de vegetales deberá venir acompañada de un certificado de examen, expedido por un funcionario del Departamento de Agricultura del país de origen, donde conste que dichos vegetales han sido examinados, encontrándolos libres de plagas o enfermedades.

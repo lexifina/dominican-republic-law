@@ -1,0 +1,1 @@
+Art. 2.- La Secretaría de Estado de Agricultura queda facultada para conceder los permisos correspondientes para la importación en el país, de vegetales o partes de estos cuando, a su juicio, no constituyen peligro alguno para las plantas y los cultivos de la República y que no procedan de países que, por disposiciones haya sido expresamente prohibida.

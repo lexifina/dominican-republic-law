@@ -1,0 +1,2 @@
+Art. 3.- Ninguna compañía marítima o aérea, permitirá en sus naves la transportación de vegetales o partes de éstos, según han sido enumerados, para ser introducidos en la República. Si dicha importación no trae el permiso correspondiente, expedido por el Secretario de Estado de Agricultura. Estos permisos serán expedidos para introducir los vegetales por el puerto que la Secretaría de Estado de Agricultura considere de lugar.
+1

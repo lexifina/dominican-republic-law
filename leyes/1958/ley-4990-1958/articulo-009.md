@@ -1,0 +1,1 @@
+Art. 9.- Asimismo, la Secretaría de Estado de Agricultura, queda facultada para disponer la cuarentena contra cualquier vegetal o partes de estos, cuando a su criterio, dicha cuarentena debe ser necesaria antes de su introducción.
