@@ -1,0 +1,1 @@
+Art. 7.- Los funcionarios que se hubieren enriquecido ilicitamente mientras ejercen sus funciones, con motive u ocasi6n de las mismas, les serin aplicables las penas previstas en 10s Articu10s 174 a 183, ambos inclusive, del C6digo Penal. La prescrip ciBn en esta materia empezarh a comer a partir del dfa de cese en funciones.
