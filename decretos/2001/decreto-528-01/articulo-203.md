@@ -1,0 +1,1 @@
+Artículo 203.- Los pescados podrán transportarse solamente en envases adecuados debidamente acondicionados con hielo trozado o molido. La proporción de hielo no será inferior a 0.5 kilogramo por cada kilogramo de pescado.

@@ -1,0 +1,1 @@
+Artículo 176.- La denominación genérica de "Alimento Farináceo" esta reservada para designar a los productos naturales simples transformados, que se caracterizan por contener materias amiláceas como elementos predominantes, acompañados o no de otros nutrientes, como proteínas, grasas, azúcares y otros.

@@ -1,0 +1,1 @@
+Artículo 462.- Los interesados en obtener certificaciones y cualquier otro documento legal de productos y establecimientos alimentarios deberán solicitarlos al Departamento de Control de Riesgos en Alimentos y Bebidas de la Secretaría de Estado de Salud Pública y Asistencia Social, previo pago de los impuestos correspondientes establecidos.
