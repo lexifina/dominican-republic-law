@@ -1,0 +1,1 @@
+ARTICULO 45.- Administrador y Custodio del Fondo de Garantía de Inmuebles Registrados. La custodia y administración del Fondo de Garantía estará a cargo de un Consejo de Administración designado por la Suprema Corte de Justicia.
