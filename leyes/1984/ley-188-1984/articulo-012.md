@@ -1,0 +1,1 @@
+Articulo 12.- El capital contable del Consejo Estatal del AzGcar quedari aumentado en la suma que se indica en el Articulo lro., de esta ley, desde el momento en que la emision de 10s “Bonos para la Capitalizacion del Consejo Estatal del Azdcar, Serie 1998”, haya sido adquirida.
