@@ -1,0 +1,1 @@
+ARTICULO 8.- Composición. Para conocer de los asuntos de su competencia, el Tribunal Superior de Tierras será integrado por jueces escogidos de acuerdo a los mecanismos establecidos por la vía reglamentaria. CAPÍTULO III TRIBUNALES DE JURISDICCIÓN ORIGINAL

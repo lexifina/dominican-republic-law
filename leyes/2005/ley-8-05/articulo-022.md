@@ -1,0 +1,1 @@
+ARTICULO 22.- Pruebas de la posesión. Se admite todo medio de prueba sobre la posesión, pero la sentencia que adjudique la propiedad no puede fundarse únicamente en la prueba testimonial, pudiendo el juez ordenar cualquier otra medida complementaria.

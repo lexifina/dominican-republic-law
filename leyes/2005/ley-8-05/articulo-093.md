@@ -1,0 +1,1 @@
+ARTICULO 93.- Certificación de registro de derechos reales accesorios. A los titulares y beneficiarios de derechos reales accesorios, cargas, gravámenes y medidas provisionales registradas se les entrega una copia del documento probatorio del derecho con la certificación de inscripción en el Registro de Títulos.

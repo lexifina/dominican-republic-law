@@ -1,0 +1,1 @@
+ARTICULO 83.- Definición. Es la acción que sin pretender afectar un derecho o cuestionar el fondo de una decisión de los tribunales de la Jurisdicción Inmobiliaria se interpone para corregir un error puramente material.
