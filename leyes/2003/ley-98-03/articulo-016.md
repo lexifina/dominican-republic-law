@@ -1,0 +1,1 @@
+ARTICULO 16.- Para la realizacion de sus funciones, el CEI-RD contara con las asignaciones anuales contenidas en el Presupuesto de Ingresos y Ley de Gastos Publicos, asi como de otros aportes de organismos internacionales, gobiernos amigos y organizaciones no gubernamentales, nacionales e internacionales.
