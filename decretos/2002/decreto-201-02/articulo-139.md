@@ -1,0 +1,1 @@
+Artículo 139.- Las entidades que ofrezcan el servicio de depósito centralizado de valores deberán llevar la contabilidad separadamente de la de los depositantes, asimismo deberán llevar una cuenta individual para cada depositante en la cual se registrará por separado, cada clase de los valores depositados.
