@@ -1,0 +1,1 @@
+Articulo 6.- Los intereses de 10s “Bonos para la Capitalizacion del Consejo Estatal del Azbcar, Serie 1998” serin devengados desde la fecha de su emisi6n hasta la fecha de su vencimiento o de su redenci6n anticipada como se indica en esta ley, cuando el aviso de esta redencion se haya publicado en un diario de circulaci6n nacional.
