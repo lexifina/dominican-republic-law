@@ -1,0 +1,1 @@
+ARTICULO 28.- El CODOPESCA regularizark ordenara, supervisara y fomentara; en cogestion con el INDRHI, las actividades de pesca y acuicultura en y alrededor de 10s embalses de las presas construidas y por construirse, asi como en lagos y lagunas en el territorio nacional.
