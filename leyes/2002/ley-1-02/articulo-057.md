@@ -1,0 +1,1 @@
+ARTICULO 57.- Las medidas de salvaguardas son aquellas destinadas a regular las importaciones temporalmente, y tienen por objeto prevenir o remediar un daño grave a una rama de la producción y facilitar el ajuste a los productores nacionales.
