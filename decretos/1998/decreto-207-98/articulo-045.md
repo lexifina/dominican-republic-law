@@ -1,0 +1,9 @@
+Artículo 45.- La autorización previa del Presidente de la República para las concesiones de explotación a que se refiere el Artículo 154, es un requisito procedimental sujeto a la condición de un alinderamiento posterior. Las condiciones de este alinderamiento serán:
+
+
+a) Ejecución en un plazo de treinta (30) días laborables y prorrogables, contados desde la recepción del oficio del Director General de Minería que autoriza los trabajos de conformidad con el literal a) del Artículo 154 de la Ley. La circunstancia de no realizar los trabajos de minería sin ninguna justificación, se considerará desistimiento y en esa virtud, la Dirección General de Minería vía la Secretaría de Estado de Industria y Comercio pedirá al Presidente de la República que retire su autorización al proyecto.
+b) Los trabajos deben hacerse bajo la dirección y responsabilidad de un perito calificado escogido por el solicitante.
+c) El alinderamiento se practicará siguiendo el perímetro aprobado, excepto que el solicitante decida reducir el área.
+d) Los hitos deben presentarse sólidamente construidos y perceptibles, por lo menos, en cada uno de los vértices del perímetro.
+PARRAFO.- Terminada la operación el perito levantará una acta explicando sus métodos y formas en como se relacionó con las coordenadas del Sistema de Mercator. Un ejemplar de esta acta será entregado a la Dirección General de Minería para la inspección que ordena el literal b) del Artículo 154 de la Ley. Aprobado el alinderamiento, se levantará el acta definitiva suscrita por el perito actuante y por el inspector de la Dirección General de Minería que aprueba los trabajos.
+Los gastos por la verificación de limites ordenada por el literal b) del Artículo 154 de la Ley estarán a cargo del solicitante, según la Tabla de Servicios de la Dirección General de Minería.

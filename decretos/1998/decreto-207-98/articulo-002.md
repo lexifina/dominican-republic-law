@@ -1,0 +1,1 @@
+Artículo 2.- La propiedad del Estado con respecto a minerales, se ejerce en el yacimiento entendiendo como tal cualquier acumulación de dichas sustancias, independientemente de su forma y cuantía, localizadas en el suelo y subsuelo del territorio nacional y en el suelo y subsuelo del mar territorial.
