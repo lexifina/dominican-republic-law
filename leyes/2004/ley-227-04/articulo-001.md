@@ -1,0 +1,1 @@
+ARTICULO 1.- El paraje Las Lagunas, de la Seccihn La Siembra, del Municipio Padre Las Casas, Provincia de Azua, queda elevado a Distrito Municipal con el nombre de Distrito Municipal Las Lagunas; su cabecera sera el pueblo Las Lagunas.
