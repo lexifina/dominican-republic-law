@@ -1,0 +1,1 @@
+Art. 11.- El Registro de los productos objeto de la presente ley es intransferible y debera renovarse cada cinco (5) de la presente ley ocasionara derechos de diez pesos oro (RD$5.00) que sera pagado en la misma forma sefialada en el articulo anterior.

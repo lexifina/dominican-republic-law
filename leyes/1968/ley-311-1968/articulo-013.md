@@ -1,0 +1,1 @@
+Art. 13.- Las Aduanas de la Republica no podran entregar a los interesados ninguna partida importada de los productos objeto de la presente ley, si las facturas correspondientes no estan firmadas por el funcionario autorizado del Departamento de Agricultura.

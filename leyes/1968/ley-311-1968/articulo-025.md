@@ -1,0 +1,1 @@
+Art. 25.- Los que haciendo uso imprudente 0 negligente a pesticidas cuasaren a otro una enfermedad 0 imposibilidad de trabaj0 personal 0 la muerte, incurriran en las penas sefialadas en los articulos 317, Y 318 del C6digo Penal.

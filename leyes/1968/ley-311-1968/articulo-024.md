@@ -1,0 +1,1 @@
+Art. 24.- La Violaciones a la presente ley 0 a sus reglamentos, seran sancionados con las penas de multa de veinticinco pesos oro (RD$25.00) a mil pesos oro (RD$l,OOO.OO) 0 prisi6n correccional de diez (10) dias a un (1) afio, 0 ambas penas ala vez.

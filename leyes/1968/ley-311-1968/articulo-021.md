@@ -1,0 +1,1 @@
+Art. 21.- Las autoridades sanitarias estan facultadas para realizar inspecciones y tomar las medidas de lugar, de acuerdo con las disposiciones de la presente ley, en los establecimientos donde se elaboren, preparen, envasen, almacenen, vendan, expongan, manipulen 0 comercie en cualquier forma con pesticidas.

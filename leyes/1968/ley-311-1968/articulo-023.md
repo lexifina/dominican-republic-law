@@ -1,0 +1,1 @@
+Art. 23.- La Secretaria de Estado de Agricultura debera preparar un proyecto de Reglamento para la aplicaci6n de la presente ley, el cual debera someter a la aprobaci6n del Poder Ejecutivo en un termino no mayor de noventa (90) dias.

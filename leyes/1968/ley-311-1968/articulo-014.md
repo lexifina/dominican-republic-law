@@ -1,0 +1,1 @@
+Art. 14.- Cuando un producto que haya sido aceptado por el Departamento de Agricultura se expenda 0 suministre al publico en condiciones distintas de las que sirvieron de base para su registro 0 violando las disposiciones de la presente ley, se ordenara la cancelacion del registro correspondiente.

@@ -1,0 +1,1 @@
+Art. 10.- El registro de cada uno de los productos objeto de la presente le ocasionara derechos de diez pesos oro (RD$1O.00) los cuales seran pagaderos en sellos de Rentas Intemas que deberan ser adheridos al Certificado de Registro Correspondiente.

@@ -1,0 +1,1 @@
+Art. 3.- Todo pesticida y la materia prima de que este compuesto, que se elabare, fraccione, conserve, transporte, expenda 0 exponga, debe satisfacer las exigencias de la presente ley y su venta solo podra ser autorizada par la Secretaria de Estados de Agricultura.

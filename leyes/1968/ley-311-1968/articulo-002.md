@@ -1,0 +1,1 @@
+Art. 2.- Se considerara como elabaradar toda persona, firma comercial establecimiento que prepare pesticidas basicos 0 concentrados en la forma en que estes son ofrecidos al consumidar final. Asimismo, se considera envasadar toda persona, firma comercial 0 establecimiento que envase pesticidas para ofrecerlos en vent a a distribuidares 0 consumidares.
