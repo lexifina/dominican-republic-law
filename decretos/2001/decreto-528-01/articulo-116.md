@@ -1,0 +1,1 @@
+Artículo 116.- El "CAFE MOLIDO" deber ser obtenido de los granos o semillas del café tostado, de las mismas características indicadas en el articulo precedente, y el acto de la molienda debe realizarse en presencia del adquiriente, cuando este lo solicite. Hace excepción de esta última disposición el café que se expenda envasado.

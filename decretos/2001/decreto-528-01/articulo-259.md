@@ -1,0 +1,1 @@
+Artículo 259.- Con el nombre de salchicha tipo Frankfurt o tipo Viena se entiende el embutido cocido, elaborado sobre la base de carne de cerdo o carne de cerdo y vacuno con el agregado de tocino, sal y especies. Al finalizar el proceso se escaldan y se someten al ahumado hasta la obtención del color moreno claro; este producto también puede ser ahumado.
