@@ -1,0 +1,2 @@
+ARTICULO 5.- Pino Herrado esta compuesta por 10s siguientes parajes: La Cumbre, Los Ganchos, Rancho La Cumbre, El Puerto, El Cafe, El Sesenta y Uno (61) y El Dos (2).
+PARRAFO.. Los limites del Distrito Municipal San Jose del Puerto son 10s siguientes: a1 Norte: Piedra Blanca, Provincia Monseiior Nouel, a1 Sur: Puente del rio Basima, a1 Este: Seccihn San Antonio del Municipio de Yamask Provincia Monte Plata y a1 Oeste: San Jose de Ocoa.
