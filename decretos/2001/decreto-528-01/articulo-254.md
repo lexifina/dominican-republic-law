@@ -1,0 +1,1 @@
+Artículo 254.- Se entiende por hamburguesa o bife a la hamburguesa el producto elaborado con carne picada, agregada de sal, glutamato de sodio y ácido ascórbico. Su contenido de grasa no podrá exceder del veinte (20) por ciento. También se conoce con el nombre de Hamburguesa de Soya a la preparada a base de soya en lugar de carne.

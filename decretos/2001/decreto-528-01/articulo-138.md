@@ -1,0 +1,1 @@
+Artículo 138.- Se prohíbe el uso de colorantes no autorizados y de revestimientos que contengan sustancias tóxicas de cualquier naturaleza. Los productos que no cumplan con las condiciones establecidas en este artículo serán considerados no aptos para el consumo.

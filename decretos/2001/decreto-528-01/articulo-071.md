@@ -1,0 +1,1 @@
+Artículo 71.- Se designa con el nombre de "JARABE ARTIFICIAL" a los preparados elaborados total o parcialmente con productos artificiales. Deberán llevar como complemento de su denominación las palabras "Imitación" o "Fantasía" cuando se trata de un producto de su denominación.

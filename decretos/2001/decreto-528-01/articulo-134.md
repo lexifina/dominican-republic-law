@@ -1,0 +1,1 @@
+Artículo 134.- La denominación genérica de "PRODUCTOS DE CONFITERÍA" está reservada para designar a proporciones que contengan azúcares naturales como materia básica o dominante, con ó sin adicción de miel, frutas de estado natural o elaborados, semillas aromas y colorantes permitidos.

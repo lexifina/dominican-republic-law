@@ -1,0 +1,1 @@
+Artículo 104.- "Helado de Fruta con Leche" es aquel preparado sin leche pasteurizada o leche descremada pasteurizada, o leche entera o descremada en polvo, azúcar y frutas frescas y sanas. Si es preparado con leche entera, debe contener veinte (20) gramos de materia grasa de leche por litro de helado, medido a 15° C.

@@ -1,0 +1,1 @@
+Artículo 391.- Podrán exportar productos alimenticios, los fabricantes y los representantes de estos o sus distribuidores que cumplan los requisitos sanitarios legalmente establecidos en este reglamento.

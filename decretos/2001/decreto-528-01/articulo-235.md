@@ -1,0 +1,1 @@
+Artículo 235.- Queda permitido el uso de pectina técnicamente pura en la elaboración de mermeladas y jaleas en una cantidad tal que compense la deficiencia natural de dicha sustancia en las frutas empleadas en esas elaboraciones.

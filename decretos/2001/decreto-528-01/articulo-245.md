@@ -1,0 +1,1 @@
+Artículo 245.- Se entiende por embutido el chacinado, en cualquier estado y forma admitida, que se elabore o que haya sido introducido a presión en un fondo de saco de origen orgánico o inorgánico aprobado para tal fin, aunque en el momento del expendio y/o consumo carezcan del continente.

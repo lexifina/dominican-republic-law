@@ -1,0 +1,1 @@
+Artículo 67.- Las bebidas analcohólicas carbonatadas, los refrescos en fundas plásticas (tipo "esquimalito") y otros similares, como " yumyum" y "frío-frio", deben cumplir los mismos requisitos para el agua de bebida.

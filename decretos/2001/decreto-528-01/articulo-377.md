@@ -1,0 +1,1 @@
+Artículo 377.- El registro sanitario de los productos a que se refiere este Reglamento es intransferible, y deberá renovarse cada cinco (5) años, mediante derechos idénticos en la forma de pago o cuantía señalados en el artículo anterior.

@@ -1,0 +1,1 @@
+Artículo 144.- Las designaciones de "aceites comestibles" y de "aceite de mesa", sin calificaciones suplementarias, corresponden a las mezclas de aceites vegetales puros incluidos en nóminas y definiciones anteriores.

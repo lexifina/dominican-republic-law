@@ -1,0 +1,1 @@
+Artículo 2.- Las disposiciones del presente Reglamento tienen alcance nacional y son de aplicación obligatoria en todos los establecimientos que producen y comercializan alimentos y/o bebidas, así como para toda persona física o jurídica que se dedique a la importación y comercialización de productos alimentarios.

@@ -1,0 +1,2 @@
+Artículo 181.- Por HARINA DE SEGUNDA se entiende el producto obtenido de residuo del cereal limpio, una vez extraída la harina de primera en proporción no mayor de 3% del total del cereal. La harina de segunda deberá responder a los requisitos siguientes:
+a) No tener más de 15% de humedad. b) No tener más de 0.4% de celulosa. c) No tener más de 0.17% de acidez, expresada en ácido sulfúrico. d) No tener menos de 10% de materias nitrogenadas (N x 6.25).

@@ -1,0 +1,1 @@
+Artículo 320.- El diseño y el área de los puestos de expendio serán estandarizados por la Administración Municipal y la Autoridad de Salud correspondiente, de tal manera que cuenten con adecuada presentación y servicios básicos que no ocasionen molestias a la comunidad y que a la vez contribuyan a mantener la limpieza de la ciudad.

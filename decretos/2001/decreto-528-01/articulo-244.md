@@ -1,0 +1,1 @@
+Artículo 244.- Se entiende por chacinados los productos preparados sobre la base de carne y/o sangre, vísceras u otros subproductos animales que hayan sido autorizados para el consumo humano, adicionados o no con sustancias aprobadas a tal fin.

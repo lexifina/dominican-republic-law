@@ -1,0 +1,1 @@
+Artículo 237.- Se permitirá emplear en las conservas de tomates, como sustancia preservadora, el ácido sórbico en la proporción de 0.03 a 0.05 (tres a cinco centésimos por ciento o el sorbato de potasio en la proporción de 0.040 a 0.05% (cuarenta a sesenta y cinco milésimos por ciento), ambas proporciones con relación al peso total del i producto.

@@ -1,0 +1,1 @@
+Artículo 57.- El anhídrido carbónico empleado en la preparación de bebidas debe contener un mínimo de pureza de 98 por ciento, expresado como "C02", y 0.2 por ciento de óxido de carbono (CO), y estará exento de sustancia extrañas.

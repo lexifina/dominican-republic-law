@@ -1,0 +1,6 @@
+Artículo 35.- Es obligatorio colocar etiqueta en el envase de todo alimento preenvasado, en la cual deberá aparecer la siguiente información, según sea aplicable al alimento, excepto cuando expresamente se indique otra cosa en la Norma Técnica Dominicana, NORDOM 53, entre otras:
+a) Nombre del alimento, el cual deberá indicar la verdadera naturaleza del alimento, y normalmente deberá ser específico y no genérico.
+b) Fecha de fabricación, la cual indica cuando el alimento se transforma en el producto final.
+c) Fecha límite de utilización (fecha límite de consumo recomendable). Fecha en la que termina el periodo de garantía después de estar el producto almacenado o colocado en las góndolas o tramos de expendios en las condiciones indicadas. Después de esta fecha no se considerara comercializare el alimento.
+d) La lista de ingredientes deberá ir encabezada o precedida por un título apropiado (ingredientes). Deberán enumerarse todos los ingredientes por orden decreciente de peso inicial (m/m) en el momento de la fabricación del alimento.
+e) Los datos que deben aparecer en la etiqueta, en virtud de la NORDOM 53 o cualquier otra norma oficial, deberán indicarse con caracteres claros, visibles, indelebles y fáciles de leer por el consumidor en circunstancias normales de compra y uso.

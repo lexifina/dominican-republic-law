@@ -1,0 +1,10 @@
+Artículo 135.- En la clasificación de "productos de confitería" están comprendidos principalmente:
+a) Los caramelos elaborados por cocción de almidón con o sin adición de ácido cítrico (caramelos ácidos); con materias aromáticas naturales, miel, frutas al estado natural, o elaborados con materias aromáticas naturales (caramelos de frutas); con esencias artificiales autorizadas (caramelos de fantasía); con leche, crema de leche o mantequilla (caramelos de leche o crema de leche); con miel de abejas (caramelos de miel); con café, cacao o chocolate con rellenos de pulpa de frutas (caramelos rellenos) y otros similares.
+b) Los confites y grageas constituidos por un núcleo central (almendra, frutas, semillas, pastas de azúcar o líquido aromatizado), recubiertos por una capa lisa y dura de azúcar, con o sin adición de materias amiláceas o dextrina (máximo 4%), con o sin adición de colorantes autorizados.
+c) Las pastillas o tabletas, constituidas por pastas azucaradas y aromatizadas, sometidos a la compresión (comprimidos de anís, menta, naranja y otros), o por pastas azucaradas aromatizadas o adicionadas de sustancias diversas (goma arábiga, gelatina, orozu, eucalipto, liquen y otros), con o sin adición de materias amiláceas o dextrina (máxima 4%), con o sin adición de colorantes autorizados.
+27
+
+
+d) Los bombones, constituidos por pulpas de frutas azucaradas y aromatizadas (bombones de frutas o por pastas de azúcar con o sin aromas, rellenos de frutas. semillas licores, recubiertas de chocolate fúndente).
+e) Los turrones obtenidos por cocción de una masa elaborada con azúcar, miel de abejas, claras de huevo y almendras trituradas o molidas (turrón de almendras); con frutas secas abrillantadas y cáscaras de frutas (turrón de frutas); o con pastas de coco (turrón de coco) o con maní tostado en sustitución de las almendras (turrón de maní); o con yemas de huevo (turrón de yemas).
+f) Los mazapanes, obtenidos por cocción de una masa constituida por almendras. azúcar molida y corteza de limón, exclusivamente.

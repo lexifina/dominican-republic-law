@@ -1,0 +1,1 @@
+Artículo 432.- Entiéndese por "MANIPULADOR DE ALIMENTOS" toda persona que trabaje, a cualquier título y aunque sea ocasionalmente, en un local o establecimiento, o en el comercio ambulante, donde se produzcan, almacenen, distribuyan o expendan alimentos.

@@ -1,0 +1,1 @@
+Artículo 251.- En el caso de chacinados cocidos (salchicha tipo Viena-Frankfurt), el porcentaje de agua o hielo adicionado no podrá exceder el veinticinco por ciento (25%) del peso total de la masa. El producto terminado no podrá contener más de setenta y ocho por ciento (78%) de agua.

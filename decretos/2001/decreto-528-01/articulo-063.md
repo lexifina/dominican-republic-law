@@ -1,0 +1,1 @@
+Artículo 63.- Con la denominación de "AGUA TÓNICA", y afines, se entienden las bebidas refrescantes preparadas basadas en extractos o esencias de limón y otras frutas cítricas, agua gasificada simple o agua mineral gasificada, adicionada o no de azúcar o dextrosa y no menos de 13 miligramos de quinina o sus sales por 100 mililitros, calculados en quinina anhídrida.

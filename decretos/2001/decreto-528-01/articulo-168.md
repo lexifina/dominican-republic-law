@@ -1,0 +1,1 @@
+Artículo 168.- Las partes del equipo y los utensilios destinados a la elaboración y planificación de la margarina que entren en contacto con el producto y sus ingredientes, deberán ser de material inoxidable.

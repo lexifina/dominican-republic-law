@@ -1,0 +1,1 @@
+Artículo 387.- Las personas físicas o jurídicas que se dediquen a la importación y comercialización de productos alimenticios deberán estar previamente autorizadas, según lo establecido en el artículo 7 del presente Reglamento.

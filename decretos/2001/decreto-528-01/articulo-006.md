@@ -1,0 +1,1 @@
+Artículo 6.- Sólo se podrá importar, producir, maquilar, envasar, conservar, almacenar, distribuir y comercializar productos alimenticios y bebidas con fines de venta al público cuando hubieren sido registrados previamente en el Departamento de Control de Riegos en Alimentos y Bebidas de la Secretaría de Estado de Salud Pública y Asistencia Social.

@@ -1,0 +1,1 @@
+Artículo 458.- De la inalterabilidad de la fórmula cuantitativa y cualitativa, y de la pureza de las sustancias que componen un producto objeto de control del Departamento de Control de Riesgos en Alimentos y Bebidas, serán responsables el fabricante que haya solicitado el Registro y el representante legal de la empresa distribuidora o fabricante.
