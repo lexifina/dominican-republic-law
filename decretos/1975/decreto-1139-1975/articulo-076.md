@@ -1,0 +1,1 @@
+Art. 76.- El proceso de panificación y envasado de la mantequilla deberá realizarse, de tal manera que en ningún caso el producto este expuesto al contacto con superficies sucias o cualquier otra fuente de contaminación. Se prohíbe la manipulación directa del producto.
