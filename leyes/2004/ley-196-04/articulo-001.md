@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccihn Yaque, del municipio de Bohechio, provincia San Juan, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal de Yaque. Su cabecera sera el pueblo de Buena Vista.
