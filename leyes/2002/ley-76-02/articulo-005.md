@@ -1,0 +1,1 @@
+ARTICULO 5.- Imparcialidad e Independencia. Los jueces sólo están vinculados a la ley. Los jueces deben actuar en forma imparcial y son independientes de los otros poderes del Estado y de toda injerencia que pudiere provenir de los demás integrantes del Poder Judicial o de los particulares.

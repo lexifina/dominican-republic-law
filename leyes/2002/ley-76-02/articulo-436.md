@@ -1,0 +1,1 @@
+ARTICULO 436.- Derechos. El condenado goza de todos los derechos y facultades que le reconocen la Constitución, los tratados internacionales, las leyes y este código, y no puede aplicársele mayores restricciones que las que expresamente dispone la sentencia irrevocable y la ley.

@@ -1,0 +1,1 @@
+ARTICULO 76.- Jurisdicción de Atención Permanente. Corresponde a la Suprema Corte de Justicia dictar las normas prácticas que organicen y aseguren en cada distrito judicial el funcionamiento permanente de oficinas judiciales habilitadas para conocer a cualquier hora del día o de la noche de aquellos casos, procedimientos y diligencias que no admitan demora.
