@@ -1,0 +1,1 @@
+Artículo 123.- Para los efectos de la Ley y este Reglamento, se entiende por liquidación el proceso por el cual se realiza de manera efectiva el traspaso del título negociado y la cancelación de los montos resultantes en la transacción correspondiente.

@@ -1,0 +1,1 @@
+Artículo 21.- El deber u obligación de mantener en reserva la información a que se refiere este capítulo se extiende a los subordinados o terceros de confianza de las personas mencionadas en el artículo 12 de la Ley, debiendo éstas, en consecuencia, velar por la guarda de dicha información respecto de aquellos.

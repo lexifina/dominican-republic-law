@@ -1,0 +1,1 @@
+Artículo 188.- La Junta Monetaria en cumplimiento a las disposiciones del artículo 125 de la Ley, asignará los recursos necesarios a la Superintendencia para que inicie sus operaciones, y aportará el inmueble correspondiente para la localización de sus oficinas.
