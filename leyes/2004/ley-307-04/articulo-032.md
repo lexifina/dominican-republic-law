@@ -1,0 +1,1 @@
+ARTICULO 32.- Las organizaciones de base comunitarias o privadas que deseen establecer convenios de contratos de co-manejo en la modalidad o forma de manejo compartido, para involucrarse en acciones, programas o sub-programas de aprovechamiento sostenible, de educacihn, promocihn y otros, deberan cumplir con las leyes establecidas para tales tipos de organizaciones.
