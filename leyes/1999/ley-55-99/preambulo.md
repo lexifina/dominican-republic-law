@@ -1,0 +1,9 @@
+Ley No. 55-99 que eleva la Seccion Maizal, del municipio de Esperanza, provincia Valverde, a la categoria de Distrito Municipal.
+EL CONGRESO NACIONAL En Nombre de la Republica
+Ley No. 55-99
+CONSIDERANDO: Que la Seccion de Maizal, del municipio de Esperanza, provincia Valverde, ha manifestado en 10s ultimos aiios un enorme crecimiento poblacional, que actualmente se eleva a1 numero de 21,284 habitantes;
+CONSIDERANDO: Que la Seccion de Maizal cuenta con energia electrica, servicios telefonicos y de telecable, de agua potable, clinicas rural y privada, escuela de nivel basico y del nivel medio, parroquia de la iglesia catolica, templos de la Congregacion Mita, Testigos de Jehova y Evangelicos, talleres especializados de costura, tapiceria, centro comunal, instalaciones deportivas, cementerios, talleres de mecanica, ademas tiendas de electrodomesticos, ferreteria, estacion de gasolina, supermercados, farmacias, cine y agencias de telecomunicaciones;
+CONSIDERANDO: Que el Maizal tiene organizaciones socioculturales, tales como: el Club de Leones Internacional, la Fundacion para el Desarrollo de Maizal (FUNDEMAI), Centro de Madres Nuevo Despertar, Pastoral Juvenil Luz y Vida, Boy Scouts, Asociacion de Agricultores El Progreso, Asociacion de Profesores de Maizal, Asociacion de Deportistas de Maizal (ASODEMAI), juntas de vecinos y asociaciones universitarios de Maizal, entre otros;
+CONSIDERANDO: Que la calidad de sus terrenos bajo cultivo y la dedicacion a1 trabajo de sus moradores la han convertido en un gran centro de produccion de tabaco y arroz para la exportacion, yuca, aguacate, batata, maiz, verduras, frutos menores, cafe y cacao y mis de 110,104 tareas de tierras cultivables, en las cuales hay varias fincas dedicadas a la ganaderia.
+VISTA la Ley No. 5220 del 21 de septiembre de 1959, sobre Division Territorial de la Republica Dominicana y sus modificaciones.
+HA DADO LA SIGUIENTE LEY:
