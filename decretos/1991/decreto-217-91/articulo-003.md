@@ -1,0 +1,1 @@
+Articulo 3.- La Secretaria de Estado de Agricultura queda encargada de desarrollar y apoyar investigaciones fito-geneticas para la obtenci6n de variedades resistentes a enfermedades y al ataque de las plagas, y de mayor productividad.
