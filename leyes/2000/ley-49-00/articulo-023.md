@@ -1,0 +1,1 @@
+Articulo 23.- PARTICIPACI0N.- Todos 10s y las jovenes dominicanos/as tienen derecho a la participacion democratica y a integrarse en 10s procesos del desarrollo social en 10s distintos espacios y escenarios economicos, sociales, politicos y culturales que conforman la vida nacional. El Estado velara por el cumplimiento de este derecho.
