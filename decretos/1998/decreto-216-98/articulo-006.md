@@ -1,0 +1,1 @@
+Articulo 6.- Queda suprimida la Cornision Nacional del Medio Ambiente creada mediante el Decreto No. 155-87, del 28 de marzo de 1987, y sus atribuciones pasaran a ser desarrolladas por el Instituto de Proteccion Ambiental.
