@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccion Catalina, del municipio de Bani, provincia Peravia, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal Catalina. Su cabecera sera el pueblo de Catalina.
