@@ -1,0 +1,3 @@
+ARTICULO 13.- Se modifica el Parrafo Segundo del Articulo 7, de la Ley No. 16-95, sobre Inversion Extranjera, del 20 de noviembre de 1995, para que en lo adelante se lea de la siguiente manera:
+“ARTICULO 7.-
+“PARRAFO 11.- Tambien podran repatriar, bajo las mismas condiciones, las obligaciones resultantes de contratos de servicios tecnicos donde se establezcan honorarios por motivos de transferencia tecnologica y/o contratos para la fabricacion local de marcas extranjeras, donde incluyan clausulas de pago de regalias (royalties), siempre que dichos contratos y 10s montos o procedimientos de pagos envueltos hayan sido previamente aprobados por el Centro de Exportacion e Inversion de la Republica Dominicana (CEI-RD)”.
