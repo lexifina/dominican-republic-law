@@ -1,0 +1,1 @@
+Articulo 22.- La capacitación de los veterinarios solicitantes a la Acreditación se desarrollara por módulos de actividad, pudiendo organizarse la sección de modo que puedan incluirse varios módulos (por ejemplo: Los Módulos de Actividad 01-02).
