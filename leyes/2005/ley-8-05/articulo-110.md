@@ -1,0 +1,1 @@
+ARTICULO 110.- Profesionales habilitados. Los actos de levantamiento parcelario son ejecutados por agrimensores y éstos están sometidos al régimen establecido por la presente ley y el Reglamento General de Mensuras y Catastro.

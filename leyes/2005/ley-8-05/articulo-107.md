@@ -1,0 +1,1 @@
+ARTICULO 107.- Desafectación del dominio público. La desafectación del dominio público se hace exclusivamente por ley y tiene como objeto declarar el inmueble como dominio privado del Estado y ponerlo dentro del comercio. TÍTULO VI MODIFICACIONES PARCELARIAS CAPÍTULO I OPERACIONES DE MENSURAS CATASTRALES
