@@ -1,0 +1,1 @@
+Articulo 22.- ACTIVIDADES RECREAT1VAS.- Todos 10s y las jovenes dominicanos/as tienen derecho a la recreacion, la practica del deporte u otras actividades de us0 del tiempo libre que permitan su sano esparcimiento y desarrollo, para lo cual el Estado Dominicano dispondra de 10s recursos que fueren necesarios a 10s fines de garantizar este derecho.
