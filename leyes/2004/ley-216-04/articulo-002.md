@@ -1,0 +1,1 @@
+ARTICULO 2.- El paraje Arroyo Corozo queda elevado a la categoria de Seccion, con el nombre de Seccion Arroyo Corozo y tendra 10s siguientes parajes: Arroyo Corozo, La Tina, Las Caiiitas, Las Cojas, Las Guamas, Las Avispas, Las Lagunitas y El Montazo.
