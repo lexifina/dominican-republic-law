@@ -1,0 +1,1 @@
+Art. 4.- Se prohíbe vender, comprar y exportar los cocos secos que no estén en las condiciones establecidas en el artículo 2 de este Reglamento, así como el uso de medios artificiales para dar el aspecto de coco seco el que no lo es.

@@ -1,0 +1,1 @@
+Art. 8.- Tienen competencia para levantar las actas de las infracciones y hacer los sometimientos correspondientes, los Inspectores de Frutos, los Instructores de Agricultura, los Síndicos Municipales, los Jefes y Oficiales de la Policía Nacional y los Guardabosques.
