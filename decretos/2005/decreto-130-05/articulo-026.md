@@ -1,0 +1,1 @@
+ARTICULO 26.- Todo interesado puede solicitar el cese de a reserva legal sobre información o datos reservados, y las autoridades responsables pueden hacer lugar a dicha petición, de resultar ajustadas a derecho las razones esgrimidas por el solicitante.

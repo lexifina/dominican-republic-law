@@ -1,0 +1,1 @@
+ARTICULO 46.- La obligación del artículo anterior comprende la de habilitar un espacio institucional para la consulta pública, que permita la expresión de opiniones y sugerencias por parte de todo interesado respecto de los mencionados proyectos.
