@@ -1,0 +1,1 @@
+Artículo 160.- La Superintendencia reconocerá como válidos los manuales de calificación depositados en el Registro por las compañías calificadoras, siempre y cuando satisfagan los criterios mínimos establecidos en la Ley y el presente Reglamento.

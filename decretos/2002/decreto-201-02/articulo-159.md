@@ -1,0 +1,1 @@
+Artículo 159.- El Comité tendrá a su cargo la emisión de dictámenes de calificación adoptados por mayoría de votos, para lo cual deberá dar estricto cumplimiento a los criterios mínimos de calificación establecidos en los artículos 85 de la Ley y 157 del presente Reglamento.

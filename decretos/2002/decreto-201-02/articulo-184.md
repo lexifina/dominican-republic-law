@@ -1,0 +1,2 @@
+Artículo 184.- Una vez el Poder Ejecutivo dicte el presente Reglamento, la Junta Monetaria deberá someter en un plazo no mayor de diez (10) días las ternas para el nombramiento del Consejo, conforme al artículo 33 de la Ley y los lineamientos establecidos en este Reglamento.
+Párrafo: Para la conformación del primer Consejo, queda bajo la responsabilidad del Banco Central, la ejecución de los trámites que fueren necesarios para la elección de los cuatro (4) miembros del sector privado y dos (2) del sector público.
