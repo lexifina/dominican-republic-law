@@ -1,0 +1,1 @@
+Articulo 45.- Presuncion de legalidad. Se presume la legalidad de las operaciones y actividades de 10s servidores publicos de las entidades y organismos sujetas a esta ley, a menos que del contenido de las auditorias, estudios e investigaciones especiales practicados por la Cimara de Cuentas resulte lo contrario.
