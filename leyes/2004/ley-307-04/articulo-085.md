@@ -1,0 +1,1 @@
+ARTICULO 85.- Las infracciones leves seran sancionadas con multas de cinco (05) sueldos minimos a treinta (30) sueldos minimos del sector publico y/o penas de prision de tres (3) meses a un (1) aiio, o ambas penas a la vez.
