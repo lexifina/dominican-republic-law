@@ -1,0 +1,1 @@
+Artículo 58.- En el Registro se inscribirá la información pública respecto de los valores, emisores y demás participantes del mercado de valores, regulados por la Ley y el presente Reglamento, con el objeto de poner a disposición del público las informaciones necesarias para la toma de sus decisiones y lograr la transparencia en el mercado de valores.

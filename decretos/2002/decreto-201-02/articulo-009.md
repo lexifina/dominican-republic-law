@@ -1,0 +1,1 @@
+Artículo 9.- Los valores objeto de oferta pública que prevé la Ley y este Reglamento, sólo gozarán del tratamiento fiscal estipulado en los artículos 122, 123 y 124 de la Ley, cuando sean autorizados por la Superintendencia y negociados a través de las bolsas de valores y productos (en lo adelante las bolsas).
