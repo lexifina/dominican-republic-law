@@ -1,0 +1,1 @@
+Articulo 66.- Podri autorizarse el trabajo individual de 10s reclusos en su celda o en departamento especialmente destinados al efecto, cuando asi lo aconseje el tratamiento penitenciario o la carencia o insuficiencia de 10s talleres colectivos.
