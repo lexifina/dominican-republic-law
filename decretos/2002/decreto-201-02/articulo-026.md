@@ -1,0 +1,1 @@
+Artículo 26.- La Superintendencia dispondrá de todos los medios tecnológicos y legales a su alcance, que le permitan realizar una permanente acción de control sobre el uso indebido de la información privilegiada.
