@@ -1,0 +1,1 @@
+Artículo 274.- Toda sustancia que se denomina sal, de acuerdo con la definición del artículo 269, y que no responda por sus cualidades físicas y composición química a alguna de los tipos indicados en este título, será considerada sal industrial y, por consiguiente, estimada no apta para el consumo alimenticio.
