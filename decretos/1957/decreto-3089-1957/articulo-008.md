@@ -1,0 +1,3 @@
+Art. 8.- Las formulas insecticidas o fungicidas, para combatir las plagas y enfermedades del algodón, necesitan el requisito previo de su aprobación por la Secretaría de Estado de Agricultura.
+Párrafo 1.- Los insecticidas o fungicidas, nacionales o extranjeros, deberán tener los indicaciones para su uso en español.
+Párrafo 2.- Los consorcios o entidades algodoneras deberán organizarse en tal forma que puedan mantener un constante control de las siembras hechas por los cultivadores que les estén afiliados, a fin de que puedan prestarles la ayuda necesaria, con la rapidez aconsejada, para combatir las plagas y enfermedades que se presenten y evitar su propagación.

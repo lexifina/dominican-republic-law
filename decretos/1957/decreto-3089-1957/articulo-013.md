@@ -1,0 +1,2 @@
+Art. 13.- La violación de una de las disposiciones de este reglamento, será sancionada de acuerdo con las penas establecidas en el artículo 3 de la ley No. 4751, del 31 de agosto de 1957.
+Dado en Ciudad de Trujillo, Distrito Nacional, Capital de la República Dominicana, a los tres días del mes de septiembre de mil novecientos cincuenta y siete, años 114 de la Independencia, 95 de la Restauración y 28 de la Era de Trujillo.
