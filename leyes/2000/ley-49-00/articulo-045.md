@@ -1,0 +1,1 @@
+Articulo 45.- DE LOS RECURSOS PRIVAD0S.- Se consideran como recursos privados, aquellos provenientes del sector no gubernamental nacional o internacional, de personas fisicas o morales no comprometidos con fondos publicos en 10s paises o lugar de origen. TITULO SEPTIMO DE LA CREACION DE LA SECRETARIA DE ESTADO DE LA JUVENTUD
