@@ -1,0 +1,1 @@
+ARTICULO 3.- Las dependencias creadas por esta ley o las directamente vinculadas a los mecanismos operativos de ella, llevaran a cabo sus actividades en tres áreas especificas, tal y como está definido en el texto de la propia ley: Prevención, Mitigación y la Respuesta y/o Emergencias.
