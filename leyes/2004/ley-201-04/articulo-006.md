@@ -1,0 +1,1 @@
+ARTICULO 6.- Corresponde a la Liga Municipal Dominicana, a la Suprema Corte de Justicia, a la Junta Central Electoral, a la Procuraduria General de la Republica y demas instituciones del Estado, tomar las medidas pertinentes para la ejecucihn de esta ley.
