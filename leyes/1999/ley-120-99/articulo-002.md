@@ -1,0 +1,1 @@
+Artículo 2.- Se prohíbe a los propietarios e inquilinos de hogares y establecimientos comerciales sacar basura, desechos o desperdicios en hora distintas a las establecidas por las disposiciones municipales correspondientes.
