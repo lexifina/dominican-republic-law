@@ -1,0 +1,1 @@
+Artículo 346.- Las hortalizas y verduras deberán lavarse con abundante agua potable circulante, y aquellas que se consumen crudas deben lavarse y desinfectarse en agua clorada o yodada por lo menos durante 15 minutos; para la preparación de agua clorada o yodada se recomienda 5 gotas de cloro o yodo por cada galón de agua.

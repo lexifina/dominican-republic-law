@@ -1,0 +1,1 @@
+Artículo 43.- Las inscripciones en los rótulos deberán ser hechas en forma tal que no desaparezcan bajo condiciones de uso normal, ser fácilmente legibles a simple vista y redactadas en el IDIOMA ESPAÑOL y cualquier otro idioma.

@@ -1,0 +1,5 @@
+Artículo 253.- Son embutidos frescos de acuerdo con las definiciones procedentes, los siguientes chacinados: butifarra, codegun, chorizo fresco, longaniza parrillera y salchicha fresca.
+a) Con el nombre genérico de butifarra se entiende el embutido fresco elaborado sobre la base de carne de cerdo o de cerdo y vacuno con el agregado de tocino sal y especies, cuya pasta sufre un escaldado antes de ser embutido.
+b) Con el nombre genérico de chorizos frescos se entiende el embutido fresco, elaborado sobre la base de carne de cerdo, vacuno, o mezcla de ellas, con la adición de tocino y el agregado o no de aditivo de uso permitido.
+c) Se entiende por longaniza parrillera el embutido fresco, elaborado sobre la base de carne de cerdo, tocino, ají picante, orégano, vino, anís o hinojo y otros aditivos de uso permitido, pudiendo agregar carne de vacuno.
+d) Con el nombre genérico de salchicha fresca se entiende el embutido fresco, elaborado sobre la base de carne de cerdo, y vacuno, con el agregado de tocino, sal, salitre y especias.

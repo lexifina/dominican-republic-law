@@ -1,0 +1,1 @@
+Artículo 120.- Se permite agregar a estos extractos de café Cierta proporción de glúcidos con el objeto de retener el aroma y el sabor del producto, debiendo declararse su proporción en la rotulación. Se prohíbe la adición de aromas artificiales.

@@ -1,0 +1,1 @@
+Artículo 61.- Solamente las bebidas analcohólicas preparadas con jugos de frutas o sus extractos completos se denominarán "Naturales", seguidas del nombre del producto natural que entre en su composición. Quedan comprendidas en esta disposición las bebidas analcohólicas preparadas con vegetales por infusión u otros procedimientos.

@@ -1,0 +1,1 @@
+Artículo 111.- Se prohíbe la tenencia, importación, venta y distribución de te agotado, averiado, alterado, adicionado de colorantes, hojas extrañas y cualquier otra sustancias .ajena a la naturaleza misma del te. Entiéndase por "Té agotado", el té que haya sido privado de cocción o mojadura.

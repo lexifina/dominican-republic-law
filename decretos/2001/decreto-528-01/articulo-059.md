@@ -1,0 +1,2 @@
+Artículo 59.- Son bebidas analcohólicas aquellas en cuya composición entra el agua potable, gasificada o no, adicionada de cualesquiera de las sustancias siguientes; azúcares; jugos de frutas; extractos vegetales permitidos; ácidos orgánicos, tales como ácido cítrico, láctico, tártrico; esencias naturales y colorantes naturales y/o sintéticos autorizados en este Reglamento, ya sea que estén destinadas a usarse directamente o en ilusión (jugos de frutas, naranjas, limonadas, etc.).
+15

@@ -1,0 +1,2 @@
+Artículo 121.- Se prohíbe producir, envasar y expender bajo el nombre de café cualquier otro producto que por su naturaleza no corresponda a su denominación especifica. También se prohíbe la elaboración, tenencia, circulación y expendio de cualquier tipo de café que se encuentre averiado, fermentado, alterado, agotado, colorado artificialmente o que contenga mezclas de otras sustancias o granos extraños, destinados a modificar la coloración y el aspecto o la composición del producto.
+22

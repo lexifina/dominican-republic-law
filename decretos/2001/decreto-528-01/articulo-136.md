@@ -1,0 +1,1 @@
+Artículo 136.- En la fabricación de productos de confitería podrán utilizarse los azúcares naturales y los edulcorantes aptos para el consumo, en cualquier proporción, los cuales deberán ser autorizados por la SESPAS.

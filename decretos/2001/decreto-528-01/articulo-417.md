@@ -1,0 +1,1 @@
+Artículo 417.- El local o establecimiento debe ser a prueba de ratas, y las aberturas de cualquier tipo, por las cuales pueden tener acceso los roedores al local o establecimiento, deberán estar adecuadamente protegidas.

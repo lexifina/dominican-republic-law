@@ -1,0 +1,1 @@
+Artículo 407.- Deberán estar ubicados en lugares convenientemente aislados de cualquier foco de insalubridad ambiental, separados convenientemente de la vivienda y protegidos del medio exterior por cierres adecuados.

@@ -1,0 +1,1 @@
+Artículo 278.- Con el nombre de "SALMUERA" se entiende la solución que contenga un mínimo de 10% de sal comestible, admitiéndose la adición de salitre comercialmente puro hasta la proporción máxima de 10%.

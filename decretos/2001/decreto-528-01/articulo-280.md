@@ -1,0 +1,1 @@
+Artículo 280.- Con la denominación de "ESPECIAS" se comprende a plantas o partes de ellas (raíces, cortezas, hojas, flores, frutas, semillas) que contienen sustancias aromáticas, sápidas y excitantes que se emplean para aderezar y mejorar el gusto de los alimentos y bebidas.

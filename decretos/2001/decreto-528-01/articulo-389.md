@@ -1,0 +1,1 @@
+Artículo 389.- Cuando se trate de importar un producto alimentario como producto terminado o producto elaborado a granel, deberá acompañarse del certificado de calidad de un producto de comercialización internacional expedido por la autoridad reguladora del país de origen.

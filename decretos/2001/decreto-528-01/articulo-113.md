@@ -1,0 +1,1 @@
+Artículo 113.- Queda permitido adicionar a los extractos de té, hidratos de carbono para aroma característico. Estos productos deben contener como medio un (0.5) por de cafeína, y la cantidad de hidratos de carbono agregado debe declararse en la rotulación.

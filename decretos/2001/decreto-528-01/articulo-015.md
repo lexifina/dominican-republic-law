@@ -1,0 +1,1 @@
+Artículo 15.- Se prohíbe denominar o usar en cualquiera forma en rotulación o propaganda, la expresión "alimento enriquecido" o cual para acreditarlo como tal, salvo cuando la sustancia enriquecedor artículo 9 del presente Reglamento haya sido agregada en la forma; SESPAS a través de la unidad técnica correspondiente.

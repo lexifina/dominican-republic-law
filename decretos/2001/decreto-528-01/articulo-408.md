@@ -1,0 +1,1 @@
+Artículo 408.- Deberán contar con espacio suficiente para facilitar la higiene en el almacenamiento de las materias primas, en la elaboración de los productos, en el almacenamiento de los productos terminados y en la salubridad y aseo del personal. El espacio y la distribución de las dependencias serán calificados, en cada caso, por la SESPAS a través de su unidad técnica.

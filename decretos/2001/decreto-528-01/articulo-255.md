@@ -1,0 +1,1 @@
+Artículo 255.- Con el nombre genérico de salami, se entiende el embutido seco, elaborado sobre la base de carne de cerdo o carne de cerdo y vacuno, con el agregado de tocino, sal, salitre, azúcar, especias y vino.

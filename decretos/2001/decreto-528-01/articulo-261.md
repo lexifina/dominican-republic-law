@@ -1,0 +1,1 @@
+Artículo 261.- Se entiende por salchichón de carne el embutido cocido, elaborado con carne vacuno, carne de cerdo y tocino, con el agregado o no de sal, salitre, pimienta blanca molida, nuez moscada, cardamono molido, pimienta de Jamaica, coriandro, gelatina en polvo, pimentón dulce y harina de trigo.

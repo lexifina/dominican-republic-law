@@ -1,0 +1,1 @@
+Artículo 382.- El representante y/o titular de un producto alimenticio está en la obligación de recoger las existencias de dicho producto de mercado nacional si su registro sanitario ha sido cancelado por alguna de las causas señaladas anteriormente.

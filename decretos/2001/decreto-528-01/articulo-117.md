@@ -1,0 +1,1 @@
+Artículo 117.- Con el nombre de "CAFE BARNIZADO" se entiende el café verde normal que ha sido tostado y adicionado de hasta un tres (3) por ciento de materias azucaradas o hasta un uno por ciento (1%) de materias grasas de origen vegetal o animal para la conservación de su aroma.

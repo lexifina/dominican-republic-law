@@ -1,0 +1,1 @@
+Artículo 170.- Se podrán emplear como estabilizadores de la emulsión, como antioxidantes, como sinergistas o como sustancias presentadoras, las mencionadas en los artículos números 150 al 153 del presente reglamento.

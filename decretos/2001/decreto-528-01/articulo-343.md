@@ -1,0 +1,1 @@
+Artículo 343.- Las especies y condimentos se utilizarán preferiblemente naturales y preparados higiénicamente; en caso de utilizarse especies y condimentos preenvasados, deberán tener Registro Sanitario.

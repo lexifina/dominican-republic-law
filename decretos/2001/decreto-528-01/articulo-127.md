@@ -1,0 +1,2 @@
+Artículo 127.- Como sustancias preservadora se permite el empleo de ácido sorbico, en la proporción de 0.08 a 0.2 por ciento, o de sorbato de potasio, en la proporción de 0.105 a 0.26 por ciento, referidas al peso del producto terminado.
+PARRAFO I.- El uso de otras sustancias preservadoras, como edulcorantes artificiales, sólo se podrá hacer con autorización previa de la SESPAS, y en tal caso deberá declararse en la rotulación del producto.
