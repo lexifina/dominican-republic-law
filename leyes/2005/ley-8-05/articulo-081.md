@@ -1,0 +1,1 @@
+ARTICULO 81.- Plazo. El plazo para interponer el recurso de apelación es de treinta (30) días contados a partir de la fecha de la notificación de la sentencia por acto de alguacil. CAPÍTULO III DE LA CASACIÓN

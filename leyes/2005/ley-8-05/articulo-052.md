@@ -1,0 +1,1 @@
+ARTICULO 52.- Procedimiento. El demandante en referimiento debe citar por acto de alguacil de la Jurisdicción Inmobiliaria a la parte demandada para que en el plazo de un (1) día franco comparezca por ante el juez apoderado, quien debe dictar su decisión en un plazo no mayor de quince (15) días contados a partir de la fecha de la audiencia.
