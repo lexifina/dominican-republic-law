@@ -1,0 +1,1 @@
+Articulo 5.- La presente Ley modifica en cuanto sea necesario la Ley No. 5220 del 21 de septiembre de 1959 y sus modificaciones, asi como cualesquiera otras disposicioneslegales que le Sean contrarias.
