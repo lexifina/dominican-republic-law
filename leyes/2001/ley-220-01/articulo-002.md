@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO.. A1 Distrito Municipal El Carreton le corresponderan 10s parajes siguientes: Catalina, Sabana Larga, Los Mayales, Los Pinos, El Guano, La Loma, El Chivo, La Clinica, Las Almendras, San Jose, Arroyo Mingo.
