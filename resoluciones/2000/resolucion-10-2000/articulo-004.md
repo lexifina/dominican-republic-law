@@ -1,0 +1,1 @@
+Artículo 4.- Los veterinarios que formen parte del Sistema Nacional de Acreditación, tendrán las atribuciones y podrán dar las constancias y certificaciones de los actos y procedimientos que la Secretaría de Estado de Agricultura les haya autorizado, bajo las normas especificadas en el presente Reglamento y con el reconocimiento oficial de esta Secretaría de Estado.
