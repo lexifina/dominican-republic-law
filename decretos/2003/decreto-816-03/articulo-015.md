@@ -1,0 +1,1 @@
+Artículo 15.- Los restaurantes serán establecimientos públicos siendo libre de acceso a los mismos, todo ello sin perjuicio del derecho de admisión reservado a los establecimientos para ser ejercido por razones de edad, modalidad, higiene y enfermedad.
