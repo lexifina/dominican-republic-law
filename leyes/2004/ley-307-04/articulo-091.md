@@ -1,0 +1,1 @@
+ARTICULO 91.- El propietario de la embarcacion y, en s u caso, e1 propietario de la instalacion de acuicultura responderan conjunta y solidariamente con 10s anteriores de las sanciones pecuniarias impuestas y de la responsabilidad civil que pudiera derivarse.
