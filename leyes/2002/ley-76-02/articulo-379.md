@@ -1,0 +1,1 @@
+ARTICULO 379.- Juez de la Instrucción. Las funciones de juez de la instrucción son cumplidas por un juez de corte de apelación o de la Suprema Corte de Justicia, según competa, designado especialmente por el presidente de la Corte correspondiente. En caso de apertura a juicio, el juez designado no puede integrar el tribunal.
