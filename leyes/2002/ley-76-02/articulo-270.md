@@ -1,0 +1,1 @@
+ARTICULO 270.- Oportunidad. La querella debe presentarse antes de que se dicte el auto de apertura de juicio. Si la querella es presentada en la audiencia preliminar, deben cumplirse todas las condiciones de forma y de fondo previstos en esa etapa.

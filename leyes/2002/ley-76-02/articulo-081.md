@@ -1,0 +1,1 @@
+ARTICULO 81.- Plazo de la Recusación. La recusación debe presentarse dentro de los tres días de conocerse los motivos y de obtenerse los elementos de prueba que le sirven de fundamento. Cuando la recusación se plantea respecto de los jueces que deban conocer del juicio rige el Artículo 305.

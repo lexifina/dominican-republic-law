@@ -1,0 +1,1 @@
+ARTICULO 343.- Cumplimiento de la Pena en el Extranjero. En el caso de extranjeros provenientes de países con los cuales exista tratados de cooperación judicial o penitenciaria, el tribunal puede ordenar que la pena sea cumplida total o parcialmente en el país de origen o residencia del imputado.

@@ -1,0 +1,1 @@
+ARTICULO 13.- No Autoincriminación. Nadie puede ser obligado a declarar contra sí mismo y todo imputado tiene derecho a guardar silencio. El ejercicio de este derecho no puede ser considerado como una admisión de los hechos o indicio de culpabilidad ni puede ser valorado en su contra.
