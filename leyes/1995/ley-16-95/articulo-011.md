@@ -1,0 +1,1 @@
+Art. 11.- La presente ley deroga la ley número 861, de fecha 22 de julio de 1978, y la ley No. 138 de fecha 24 de junio de 1983. Asimismo se deroga el literal d) del artículo 3 de la ley No. 251, del 11 de mayo de 1964, sobre Transferencias Internacionales de Fondos.
