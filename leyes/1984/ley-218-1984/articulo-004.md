@@ -1,50 +1,65 @@
-Artículo 4.— El Poder Ejecutivo queda encargado de elaborar el
-reglamento correspondiente para dar cabal cumplimiento a lo que
-dispone esta ley.
+Articulo 4.- El Poder Ejecutivo queda encargado dc elaborar el reglamento correspondiente para dar cabal cumplimiento a lo que dispone esta ley.
+DADA en la Sala de Sesiones de la CBmara de Diputados, Palacio del Congreso Nacional, en Santo Doming0 de Guzman, Distrit o Nacional, Capital de la Republica Dominicana, a 10s trece dias del mes de marzo del aiio mil novecientos ochenta y cuatro; aiio 14l o de la Independencia y 1210 de la Restauracion.
 
-DADA en la Sala de Sesiones de la Cámara de Diputados, Pala-
-cio del Congreso Nacional, en Santo Domingo de Guzmán, Distri-
-to Nacional, Capital de la República Dominicana, a los trece días
-del mes de marzo del año mil novecientos ochenta y cuatro; año
-1410 de la Independencia y 1210 de la Restauración.
 
-Hugo Tolentino Dipp
-Presidente
+338
 
-Tony Raful Tejada
-Secretario
+Hugo Tolentino Dipp Presidente
 
-Carlos B. Lalane Martínez
-Secretario
+Tony Raful Tejada Secretario
 
-DADA en la Sala de Sesiones del Senado, Palacio del Congreso
-Nacional, en Santo Domingo de Guzmán, Distrito Nacional, Ca-
-pital de la República Dominicana, a los vemtidós días del mes de
-mayo del año mil novecientos ochenta y cuatro; año 1410 de
-la Independencia y 1210 de la Restauración.
+Carlos B. Lalane Martinez Secretario
 
-Jacobo Majluta Azar
-Presidente
+DADA cn la Sala de Sesiones del Senado, Palacio de1 Congreso
 
-Rafael Fernando Correa Rogers
-Secretario
+*
 
-José Antonio Constanzo Santana
-Secretario
-SALVADOR JORGE BLANCO
+Nacional, en Santo Doniingo de GuLmLn, Distrito Nacional, Ca-
 
-Presidente de la República Dominicana
+pital d e la Kepubliea Dominicana, a loc veintidos dias del nies d e
 
-En ejercicio de Jas atribuciones que me confiere el Artículo 55
-de la Constitución de la República.
+mayo del ario mil novecientos ochcnta y cuatro; aiio 1410 de
 
+la Independencia y 12 l o de la Restauracion.
+
+Jacobo Majluta Azar Presidente
+
+Rafael Fernando Correa Rogers Secretario
+
+Josk Antonio Constanzo Santana Secretario
+
+SALVADOR JORGE BLANC0 Presidente de la Repbblica Dominicana
+En ejercicio de las atribuciones que me confiere el Articulo 55 d e la Cpnstitucion de la Republica.
 PROMULGO la presente Ley, y mando que sea publicada en la
 Gaceta Oficial, para su conocimiento y cumplimiento.
+DADA en Santo Domingo de GuzmLn, Distrito Nacional, Capital d e la Republica Dominicana, a 10s veintiocho (28) dias del mes
 
-DADA en Santo Domingo de Guzmán, Distrito Nacional, Capi-
-tal de la República Dominicana, a los veintiocho (28) días del mes
 
-de mayo del año mil novecientos ochenta y cuatro; año 1410 de la
-Independencia y 1210 de la Restauración.
+339
+de mayo del afio mil novecientos ochenta y cuatro; atio 1410 de la Independencia y 1210 de la Restauracibn.
+SALVADOR JORGE BLANC0
 
-SALVADOR JORGE BLANCO
+Ley No. 219, que concede una pensibn del Estado en favor del seiior LeonidasSencion Reyes
+G.O. No. 9638 del 31 de Mayo de 1984 EL CONGRESO NACIONAL
+En Nombre de la RepGblica
+NUMERO: 219
+
+CONSIDERANDO: Que el setior Leonidas Sencion Reyes sirvi6 en la Administracion Publica durante m&sde 25 afios y ejerci6 funciones como legislador de la Republica durante tres cuatrenios constitucionales:.
+
+CONSIDERANDO: Q u e el senor Senci6n Reyes carece de bienes de fortuna y se encuentra padeciendo quebrantos de salud;
+
+VISTO el Articulo 10 de la Ley No.379, de fecha 11 de diciem-
+
+a
+
+bre de 1981, sobre Pensiones y Jubilaciones Civiles del Estado;
+
+HA DADO LA SIGUIENTE LEY:
+Articulo 1.- Se concede una pension mensual del Estado de RD$800.00 (ochocientos pesos oro), a1 senor Leonidas S e n c i h Reyes.
+Articulo 2.- Dicha pension seri pagada con cargo a1 Fondo de Pensiones y Jubilaciones Civiles del Estado, de la L5y de Gastos Publicos.
+
+DADA en la Sala de Sesiones de la CPmara de Diputados, Pala-
+
+.lr)
+
+cio del Congreso Nacional. en Santo Doming0 de Guzmin, Distri-
