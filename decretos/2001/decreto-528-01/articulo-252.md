@@ -1,0 +1,1 @@
+Artículo 252.- En los chacinados frescos se permite la adición de sustancias amiláceas alimenticias hasta un cinco por ciento (5%) del peso total del producto terminado, reduciéndose esa cifra al tres por ciento (3%) en los chacinados secos. En chacinados cocidos se admite hasta el diez por ciento (10%).
