@@ -1,0 +1,1 @@
+ARTICULO 7.- Los limites del Distrito Municipal de La Siembra son: a1 Norte, la Cordillera Central; a1 Sur, Comunidad La Meseta; a1 Este, 10s limites del Distrito Municipal Guayabal; a1 Oeste, Distrito Municipal Las Lagunas.
