@@ -1,0 +1,2 @@
+ARTICULO 1.- El Distrito Municipal de Fundacion, queda elevado a la categoria de Municipio. Su cabecera sera Fundacion y estara integrado por el Distrito Municipal de Pescaderia, con sus secciones: La Hoya, Hato Viejo, Habanero, La Altagracia y el paraje Los Algodones.
+El Municipio Fundacion limita: a) A1 Norte, con el Distrito Municipal de Jaquimeyes y la Seccion Palo Alto; b) A1 Sur, lo bordean las aguas del Rio Yaque del Sur; c) A1 Este, con el municipio de Barahona; d) A1 Oeste, el Municipio de El Peiion.
