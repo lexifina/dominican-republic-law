@@ -1,0 +1,1 @@
+ARTICULO 433.- Suspensión. Durante la tramitación del recurso, la Suprema Corte de Justicia puede suspender la ejecución de la sentencia recurrida y disponer la libertad provisional del condenado o la aplicación de una medida de coerción.

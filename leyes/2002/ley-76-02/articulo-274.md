@@ -1,0 +1,3 @@
+ARTICULO 274.- Diligencias Preliminares. Los funcionarios de la policía practican las diligencias preliminares dirigidas a obtener y asegurar los elementos de prueba, evitar la fuga u ocultamiento de los sospechosos, recibir las declaraciones de las personas presentes e impedir que el hecho produzca consecuencias ulteriores.
+
+Si la infracción es de acción privada, sólo debe proceder cuando recibe la orden del juez o del ministerio público. Pero si es una infracción dependiente de instancia privada, actúa por la denuncia de la persona autorizada a presentarla, sin perjuicio de las acciones inmediatas para preservar la prueba o impedir que el hecho tenga consecuencias ulteriores.
