@@ -1,0 +1,1 @@
+Artículo 23.- La SESPAS expedirá, por un periodo no mayor de 5 años, el permiso que autorice la fabricación y venta de los productos alimenticios, según lo establecido en el Titulo X, Capítulo I y sus articulados por este Reglamento, pudiendo cancelar tal autorización si se verifica una violación a los reglamentos sanitarios.
