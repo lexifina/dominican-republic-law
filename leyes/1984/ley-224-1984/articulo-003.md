@@ -1,0 +1,1 @@
+Articulo 3.- Kecluso, es toda persona que se encuentre privada de libertad, en virtud de orden emanada de autoridad judicial competente e internada en alguno de 10s establecimientos a que se refiere el Articulo 1.
