@@ -1,0 +1,1 @@
+Art. 109.- Las empresas extranjeras que soliciten concesiones de explotación y de plantas de beneficio deberán constituirse en compañías dominicanas llenando los requisitos pertinentes de las leyes de la República.

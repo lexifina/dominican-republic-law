@@ -1,0 +1,1 @@
+Art. 136.- Cuando el propietario del suelo deseare variar el curso de las aguas corrientes, lo hará saber a los concesionarios mineros de la región. Si éstos, en el transcurso de quince (15) días de su notificación, no se presentaran ante la Dirección General de Minería a reclamar el derecho a utilizarlas, se entenderá que lo renuncian.

@@ -1,0 +1,1 @@
+Art. 34.- Los planos que delimitan las concesiones de exploración y de explotación constituirán figuras rectangulares con ángulos entrantes y salientes a noventa (90) grados, con la orientación que indique el interesado.

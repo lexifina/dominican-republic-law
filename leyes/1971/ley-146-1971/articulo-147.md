@@ -1,0 +1,1 @@
+Art. 147.- Comprobada la existencia del punto de referencia indubitado y fijo, así como del punto de partida del plano de la concesión en el terreno verificado favorablemente el requisito del inciso 7 del Artículo 143 la Dirección General de Minería recabará del solicitante el recibo de pago de la patente establecida en esta ley.
