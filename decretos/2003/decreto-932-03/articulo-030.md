@@ -1,0 +1,1 @@
+ARTICULO 30.- El Fondo Nacional de Prevención, Mitigación y Respuesta constituye un instrumento de financiamiento del Consejo Nacional de PMR en la atención de situaciones de emergencia o prevención de situaciones de peligro de emergencia o de desastres y sus recursos sólo podrán ser utilizados para cumplir con las competencias que ese órgano tiene asignadas.
