@@ -1,0 +1,1 @@
+ARTICULO 24.- El Departamento de Credit0 Publico llevara 10s registros de las autorizaciones previas emitidas por la Secretaria de Estado de Finanzas y, en coordinacion con la Direccion General de Contabilidad Gubernamental, establecera la metodologia para el registro contable de la ejecucion de las operaciones respectivas.
