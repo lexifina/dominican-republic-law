@@ -1,0 +1,1 @@
+Art. 1.- Por el presente queda creado el Instituto de Biología y Nutrición Animal, dependiente de la Secretaría de Estado de Agricultura, cuyos miembros serán nombrados por el Presidente de la República.
