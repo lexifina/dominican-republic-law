@@ -1,0 +1,1 @@
+ARTICULO 42.- Revocación. Si en forma considerable e injustificada, el imputado se aparta de las condiciones impuestas, comete una nueva infracción o incumple con los acuerdos sobre la reparación, el juez, a solicitud del ministerio público, puede ordenar en audiencia, mediante decisión motivada, la revocación de la suspensión condicional y la reanudación del procedimiento.

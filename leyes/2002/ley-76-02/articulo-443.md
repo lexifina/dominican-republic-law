@@ -1,0 +1,1 @@
+ARTICULO 443.- Condiciones Especiales de Ejecución. En los casos en que la sentencia incluye un régimen especial de cumplimiento de la pena, el juez de ejecución vela por que se cumpla satisfactoriamente. El régimen previsto en la sentencia se puede modificar si sobreviniere uno de los casos indicados en el Artículo 342.
