@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Con la excepción de los representantes de la Secretaría de Estado, los miembros de la Asamblea de Rectores y Directores ejercen sus funciones en forma honorífica y gratuita. CAPITULO V DE LAS REUNIONES Y ACUERDOS DE LA ASAMBLEA
