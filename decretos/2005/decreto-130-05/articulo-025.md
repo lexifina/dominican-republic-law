@@ -1,0 +1,1 @@
+ARTICULO 25.- Se excluye de la prohibición de acceso a la información reservada, a aquellos órganos del Estado que deban hacer uso de ella para cumplir sus funciones conforme las leyes, debiendo mantener éstos la reserva respecto de terceros.
