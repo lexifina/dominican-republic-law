@@ -1,0 +1,17 @@
+Ley No 5260, sobre Establecimiento de Empresas Comérciales, o
+Industriales, Registro Mercantil e Mscripción Industrial
+G. O. N9 8428, del 5 de diciembre de 1959.
+
+EL CONGRESO NACIONAL
+En Nombre de la Repúblira
+HA DADO LA SIGUIENTE LEY:
+
+SOBRE ESTABLECIMIENTO DE EMPRESAS
+
+COMERCIALES, O INDUSTRIALES, REGISTRO
+
+MERCANTIL E INSCRIPCION INDUSTRIAL
+NUMPRO 5260
+
+CAPITULO ]
+DE LA INICIACION DE ACTIVIDADES
