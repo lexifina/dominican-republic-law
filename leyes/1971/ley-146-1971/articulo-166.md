@@ -1,0 +1,1 @@
+Art. 166.- Mientras los actos o contratos no se inscriban en el Registro Público de Derechos Mineros no podrán oponerse en contra de terceros. Esta inscripción deberá ser hecha, asimismo, en el Certificado de Título correspondiente cuando se trate de terrenos registrados conforme a la ley del Registro de Tierras.

@@ -1,0 +1,1 @@
+Art. 82.- Los concesionarios de explotación y de plantas de beneficio tienen derecho a constituir, previa indemnización, en terrenos de propiedad ajena las servidumbres superficiales necesarias para las operaciones de su concesión, recabando la autorización correspondiente de la Dirección General de Minería.
