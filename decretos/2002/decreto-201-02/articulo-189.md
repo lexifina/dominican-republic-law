@@ -1,0 +1,2 @@
+Artículo 189.- En cumplimiento con lo dispuesto en el artículo 125 de la Ley, el Contralor del Banco Central determinará los procedimientos que fueren necesarios para llevar a cabo las labores de fiscalización del fondo a que se refiere dicho artículo, debiendo la Superintendencia proporcionarle cuanta información fuere necesaria para tales fines.
+Párrafo: El Superintendente deberá informar a la Contraloría del Banco Central, la colocación de los recursos aportados por el Banco Central en instrumentos de bajo riesgo.
