@@ -1,0 +1,6 @@
+ARTICULO 2.- Esta ley es de aplicacion a todas las actividades de explotacion y/o extraccion de 10s recursos biologicos marinos y acuaticos existentes.
+PARRAFO I.- Todas las modalidades de pesca asi como todas las formas de acuicultura, tanto si estas actividades se realizan con animo de lucro como si no, quedan sometidas a la regulacion establecida en esta ley, sin perjuicio de las reglas especiales que puedan establecerse para cada una de ellas en razon de sus peculiaridades.
+PARRAFO 11.- Las disposiciones relativas a la explotacion y extraccion de 10s recursos biologicos acuaticos se aplicaran a todas las actividades que se realicen en 10s espacios marinos sometidos a la soberania o jurisdiccion de la Republica Dorninicana, tanto por embarcaciones u operaciones pesqueras nacionales, como por embarcaciones de pabellon extranjero admitidas a faenar en aguas dominicanas.
+PARRAFO 111.- Las mismas disposiciones se aplicaran tambien, cuando proceda, a las embarcaciones matriculadas en la Republica Dominicana que faenen en aguas marinas situadas fuera de la jurisdiccion nacional, es decir, en las aguas de alta mar o en las aguas de terceros estados.
+CAPITULO I11 DE LA CREACION DEL CONSEJO DOMINICAN0
+DE PESCA Y ACUICULTURA (CODOPESCA)
