@@ -1,0 +1,1 @@
+Artículo 145.- Los bienes de dominio público marítimo-terrestre o costas pertenecen al Estado Dominicano y, por tanto, son inalienables, imprescriptibles e inembargables. Todo ciudadano tiene el derecho a su pleno disfrute, salvo las limitaciones que impone la seguridad nacional, lo cual será objeto de reglamentación.
