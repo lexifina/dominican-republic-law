@@ -1,0 +1,2 @@
+Artículo 14.- El veterinario acreditado podrá retirarse del Servicio Nacional de Acreditación haciendo la notificación correspondiente por escrito a la Secretaría de Estado de Agricultura, a través de la SubDirección Regional Pecuaria por la cual sometió su solicitud de acreditación, o remitiendo la notificación a los niveles centrales de la Dirección General de Ganadería.
+CAPITULO III DEL PROCESADO DE REACREDITACION
