@@ -1,0 +1,1 @@
+Artículo 411.- La Secretaría de Estado de Salud Pública y Asistencia Social, a través de su unidad técnica en asuntos de alimentos, dispondrá de instalaciones oficialmente aprobadas para la disposición de aguas servidas y excretas en buen funcionamiento.
