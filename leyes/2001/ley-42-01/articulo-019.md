@@ -1,0 +1,1 @@
+Art. 19.- Para que la salud y el bienestar sean realidad se requiere de la movilización organizada de los recursos de la sociedad. La financiación del Sistema Nacional de Salud deberá permitir la prestación de cuidados a todos los ciudadanos, para lo que la SESPAS, como entidad rectora del Sistema Nacional de Salud, garantizará que esto se logre de una forma sostenible.

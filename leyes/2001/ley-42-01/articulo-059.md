@@ -1,0 +1,3 @@
+Art. 59.- Se declara de especial importancia en el ámbito de la salud pública la prevención y el control de los ruidos en los ámbitos colectivos y familiares, como factor de gran trascendencia en la prevención de efectos nocivos para la salud. Se dará cumplimiento a esta disposición a través de la coordinación de la SESPAS con la Secretaría de Estado de Medio Ambiente y Recursos Naturales, los ayuntamientos, autoridades policiales y las comunidades y sus expresiones organizativas, entre otros. Para tales fines se elaborará el reglamento correspondiente.
+TÍTULO II
+DE LA PREVENCIÓN Y CONTROL DE ENFERMEDADES Y ACCIDENTES
