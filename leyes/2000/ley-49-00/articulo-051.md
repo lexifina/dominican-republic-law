@@ -1,0 +1,1 @@
+Articulo 51.- En cada municipio cabecera de provincia, se construira y establecera una Casa de la Juventud, que sera administrada por el Consejo Provincial de la Juventud y que recibira recursos provenientes de la Secretaria de Estado de la Juventud. Las Casas de la Juventud se regiran por un reglamento elaborado por la Secretaria de Estado de la Juventud.
