@@ -1,0 +1,1 @@
+Art. 1.- Los hateros, criadores y ganaderos en general que tengan sus animales en terrenos donde haya canales o acueductos del Estado, pueden utilizar las aguas de éstos, en las necesidades de su crianza, libres del pago de toda tasa, impuesto o contribución.
