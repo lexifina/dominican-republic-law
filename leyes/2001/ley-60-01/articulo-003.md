@@ -1,0 +1,1 @@
+ARTICULO 3.- Los Limones contara con 10s parajes La Trocha, Rabo de Chivo, La Cidra, Barrio La Yagua de la Trocha y Helechal. La seccion Madre Vieja estara compuesta por 10s parajes La Punta, Callejon de 10s Mota, El Tor0 y Alto de Jalisco.
