@@ -1,0 +1,1 @@
+Artículo 5.- El incumplimiento de las condiciones mínimas exigidas en este Reglamento a los Restaurantes, dará lugar a sanciones administrativas, conforme con lo dispuesto en la Ley Orgánica No. 541, en su Artículo 4, Letra q.
