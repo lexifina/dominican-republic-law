@@ -1,0 +1,1 @@
+Artículo 9.- EXCEPCION. Cuando los insumos orgánicos no se puedan producir en la unidad de producción agropecuaria, se podrán utilizar todos aquellos que son permitidos, conforme al listado de la presente reglamentación.
