@@ -1,0 +1,1 @@
+ARTICULO 4.- El municipio de Villa Hermosa tendra un (1) Distrito Municipal, denominado Cumayasa, asi como 10s siguientes sectores urbanos: Reparto Torres, El Pica Piedra, Los Mulos, Piedra linda, Villa Zorrilla, Los Maestros, Villa Progreso, Villa Paraiso, entre otros.
