@@ -1,0 +1,3 @@
+Art. 83.- La Secretaría de Estado de Salud Pública y Asistencia Social (SESPAS), la entidad responsable de la seguridad social y la Secretaría de Estado de Trabajo tendrán la obligación de asegurar el acceso de los trabajadores independientes y ocasionales a la información y educación sobre las medidas contra riesgos a que puedan estar expuestos durante la ejecución de sus trabajos, y les darán información acerca de todas las medidas de prevención destinadas a controlar adecuadamente los riesgos a que pueda estar expuesta la salud propia o la de terceros, de conformidad con las disposiciones de la presente ley y sus reglamentos.
+TÍTULO III
+DE LAS ACCIONES DE RECUPERACIÓN DE LA SALUD
