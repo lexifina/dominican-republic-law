@@ -1,0 +1,1 @@
+ARTICULO 8.- Plazo Razonable. Toda persona tiene derecho a ser juzgada en un plazo razonable y a que se resuelva en forma definitiva acerca de la sospecha que recae sobre ella. Se reconoce al imputado y a la víctima el derecho a presentar acción o recurso, conforme lo establece este código, frente a la inacción de la autoridad.

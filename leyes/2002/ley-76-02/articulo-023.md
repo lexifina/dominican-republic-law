@@ -1,0 +1,1 @@
+ARTICULO 23.- Obligación de Decidir. Los jueces no pueden abstenerse de fallar so pretexto de silencio, contradicción, deficiencia, oscuridad o ambigüedad en los términos de las leyes, ni demorar indebidamente una decisión.

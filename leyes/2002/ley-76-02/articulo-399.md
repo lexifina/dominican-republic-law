@@ -1,0 +1,1 @@
+ARTICULO 399.- Condición de Presentación. Los recursos se presentan en las condiciones de tiempo y forma que se determinan en este código, con indicación específica y motivada de los puntos impugnados de la decisión.
