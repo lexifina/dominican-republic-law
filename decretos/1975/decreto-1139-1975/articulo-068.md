@@ -1,0 +1,1 @@
+Art. 68.- El expendido de las cremas al detalle se hará exclusivamente en los envases originales del productor o fabricantes y su rotulación cumplirá con las exigencias que para envases de alimentos se establece en el presente reglamento.

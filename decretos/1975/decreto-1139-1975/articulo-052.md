@@ -1,0 +1,2 @@
+Art. 52.- Toda planta de pasteurización de leche contra alo menos con el siguiente personal técnico: Un laboratorio y un inspector de producción.
+Los inspectores de producción serán Médicos Veterinarios a tiempo completo. Los laboratoristas deberán acreditar conocimientos técnicos de la especialidad ante el servicio Nacional de Salud con antecedentes que comprueben haber practicado dos anos a lo menos en un laboratorio de esta especialidad.

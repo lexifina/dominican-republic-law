@@ -1,0 +1,3 @@
+Art. 46.- La sección destinada al lavado de los envases de leche pasteurizada, estará contigua a la sala del envase o en lugar próximo, de tal manera que el transporte de las botellas limpias hacerse fácilmente y sin peligro de contaminación.
+La limpieza y tratamiento bactericida de las botellas destinadas al envasado de leche pasteurizada, se hará en forma automática, empleándose procedimientos autorizados por el Servicio Nacional de Salud. La solución para el lavado de botellas no será inferior a 4% (cuatro por ciento) de hidróxido de sodio.
+V.- DE LOS REQUISITOS DE LAS PLANTAS DE PASTEURIZACION.
