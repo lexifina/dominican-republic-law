@@ -1,0 +1,1 @@
+Articulo 25.- Los reclusos se alojaran en celdas o dormitorios individuales o colectivos. Cuando fueren de la segunda clase siempre lo haran en n ~ m e r oimpar, la direccion del establecimiento efectuari la distribucion de las celdas tomando en consideracibn lo dispuesto en el Articulo 7.
