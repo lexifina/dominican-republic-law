@@ -1,0 +1,1 @@
+ARTICULO 400.- Competencia. El recurso atribuye al tribunal que decide el conocimiento del proceso, exclusivamente en cuanto a los puntos de la decisión que han sido impugnados. Sin embargo, tiene competencia para revisar, en ocasión de cualquier recurso, las cuestiones de índole constitucional aun cuando no hayan sido impugnadas por quien presentó el recurso.
