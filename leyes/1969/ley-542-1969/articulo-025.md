@@ -1,0 +1,1 @@
+Art.25.- (TRANSITORIO). A fin de integrar el capital de la Corporación, el Estado aportara a titulo gratuito, las empresas hoteleras, bienes, intereses contratos y acciones que sean o lleguen a ser propiedad del Estado y que la Corporación le reclame por ser útiles a su objeto.

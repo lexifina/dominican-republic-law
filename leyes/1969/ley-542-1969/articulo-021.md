@@ -1,0 +1,1 @@
+Art.21.- La Corporación podrá importar, libre de derechos arancelarios, impuestos, derechos consulares y cualquier recargo o tasa, los útiles, materiales, equipos, maquinarias que sean necesarios para su servicio y finalidad.

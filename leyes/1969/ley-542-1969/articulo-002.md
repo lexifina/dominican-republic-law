@@ -1,0 +1,1 @@
+Art.2.- Esta Corporación tiene por objeto principal coordinar la actividad nacional para el desarrollo de la empresa hotelera y la promoción turística en la República Dominicana, promoviendo la adquisición, construcción, financiamiento, mejoramiento y conservación de empresas hoteleras y turísticas en general.

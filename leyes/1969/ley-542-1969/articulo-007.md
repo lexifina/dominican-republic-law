@@ -1,0 +1,1 @@
+Art.7.- El quórum se formara con la asistencia de seis (6) miembros de la Junta, siempre y cuando uno de ellos sea el Presidente o quien le sustituya. Los acuerdos se tomaran por mayoría de votos. En caso de empate, el voto del Presidente decidirá. De toda sesión se extenderá acta que firmaran todos los miembros presentes o debidamente representados.

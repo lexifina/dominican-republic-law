@@ -1,0 +1,1 @@
+Art.27.- La Corporación entregara al Estado Dominicano el cincuenta por ciento (50%) de sus utilidades, al cierre de cada año económico, las cuales quedaran especializadas como fondos para el desarrollo del turismo.

@@ -1,0 +1,2 @@
+Art.23.- La Corporación tendrá un Auditor, quien será Jefe del Departamento de Contabilidad de la misma y estará encargado de la comprobación y fiscalización internas. Examinará continuamente las operaciones de la Corporación, informando al Presidente y a la Junta de Directores, los resultados de su labor, por lo menos una vez al mes. Deberá refrendar todos los informes económicos que deban ser formulados, publicados o archivados por la Corporación, incluyendo sus balances e informes anuales.
+DISPOSICIONES GENERALES

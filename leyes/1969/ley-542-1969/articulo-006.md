@@ -1,0 +1,1 @@
+Art.6.- La Junta de Directores se reunirá en sesión ordinaria por lo menos una vez al mes, por convocatoria de su Presidente, y extraordinariamente cuando el Presidente lo considere necesario o a requerimiento del Gerente General o de dos (2) de los miembros de la Junta de Directores.
