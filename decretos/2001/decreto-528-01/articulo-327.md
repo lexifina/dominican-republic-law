@@ -1,0 +1,1 @@
+Artículo 327.- Para la obtención del permiso de venta deben cumplirse previamente todos los requisitos contemplados en las disposiciones vigentes de este Reglamento, independientemente de otras exigencias municipales.
