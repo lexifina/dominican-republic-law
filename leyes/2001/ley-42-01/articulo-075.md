@@ -1,0 +1,1 @@
+Art. 75.- Toda instalación que se dedique al sacrificio de animales o a la industrialización de sus carnes o partes aprovechables, deberá contar con la supervisión de un médico veterinario o profesional técnico en la materia. Queda prohibida, asimismo, la industrialización, venta o suministro de animales sacrificados que hayan padecido enfermedades transmisibles a las personas.

@@ -1,0 +1,1 @@
+Art. 43.- Las personas físicas o jurídicas que expendan o suministren agua envasada sólo podrán hacerlo previo cumplimiento de las normas nacionales elaboradas por la SESPAS, la Secretaría de Estado de Industria y Comercio y las instituciones del agua potable del Estado facultadas para ello.

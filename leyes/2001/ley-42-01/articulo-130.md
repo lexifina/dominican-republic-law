@@ -1,0 +1,2 @@
+Art. 130.- Todo alimento o bebida que no se ajuste a las condiciones señaladas en esta ley o sus reglamentaciones será retirado de la circulación, destruido o desnaturalizado por la Secretaría de Estado de Salud Pública, sin desmedro de las atribuciones de otras instituciones competentes, a fin de impedir su consumo, sin más requisito que la sola comprobación de su mala calidad, levantándose acta de su decomiso o destrucción.
+Párrafo.- Los gastos para el cumplimiento de las acciones dispuestas en el presente artículo correrán a cargo del productor o importador.
