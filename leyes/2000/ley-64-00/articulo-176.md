@@ -1,0 +1,5 @@
+Artículo 176.- Cuando cualquiera de los hechos punibles anteriormente descritos se hubieren cometido por decisión de los órganos directivos de una persona jurídica, dentro de la actividad que dicha persona normalmente realiza y con sus propios fondos, en búsqueda de una ganancia o en su propio interés, independientemente de las sanciones a que se haga acreedor el autor inmediato del delito, la persona jurídica será sancionada con multa de cinco mil (5,000) a veinte mil (20,000) salarios mínimos, y de acuerdo con la gravedad del daño causado, la prohibición de realizar la actividad que originó el ilícito (o delito) por un período de un (1) mes a tres (3) años. En caso de daños de gravedad mayor que conllevaren intoxicación de grupos humanos, destrucción de habitats o contaminación irreversible extensa, se prohibirá la actividad o se clausurará el establecimiento de forma definitiva, a discreción del juez.
+
+Párrafo.- La acción judicial derivada de los delitos previstos por la presente ley y leyes complementarias es de orden público y se ejerce de oficio, por querella o por denuncia.
+
+CAPÍTULO V DE LA COMPETENCIA JUDICIAL

@@ -1,0 +1,1 @@
+Artículo 50.- Los datos del sistema nacional de información ambiental serán de libre acceso y se procurará su periódica difusión, salvo los restringidos por las leyes específicas y el reglamento correspondiente.

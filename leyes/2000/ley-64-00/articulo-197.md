@@ -1,0 +1,1 @@
+Artículo 197.- Se modifica la Ley No.487, del 15 de octubre de 1969, y su Reglamento No.2889, del 20 de mayo de 1977, de Control de la Explotación y Conservación de las Aguas Subterráneas, para que donde dice INDRHI, diga Secretaría de Estado de Medio Ambiente y Recursos Naturales.
