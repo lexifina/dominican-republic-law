@@ -1,0 +1,1 @@
+Artículo 10.- Durante los reconocimientos superficiales a que se refiere el literal a) del Artículo 21 de la Ley, podrán retirarse las muestras necesarias para análisis y estudios minerológicos, mediante técnica de cualquier tipo que no alteren la configuración de los terrenos.
