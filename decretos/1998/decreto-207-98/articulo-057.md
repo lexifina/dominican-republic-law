@@ -1,0 +1,1 @@
+Artículo 57.- Cuando la causa de una oposición fuere una superposición o invasión en el área de una concesión, el oponente anexará a su recurso una copia del título minero que lo ampara o aludirá la fe de su registro, incluyendo el plano, así como el recibo de la Dirección de Impuestos Internos sobre el pago del impuesto de superficie o patente minera correspondiente.
