@@ -1,0 +1,1 @@
+ARTICULO 4.- Los limites del Distrito Municipal de Cambita El Pueblecito seran 10s siguientes: A1 Norte, 10s parajes Boca de 10s Dos Rios, La Yabacoa y El Carrao; a1 Sur, 10s parajes Fuente Resoli, Loma Verde, Maricao y Cambita Uribe; a1 Este, las secciones El Tablazo y Cambita Sterling, y a1 Oeste, el municipio de Cambita Garabitos.
