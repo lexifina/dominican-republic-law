@@ -1,0 +1,1 @@
+ARTICULO 1.- Se crea la Comisión Nacional para la Protección de los Derechos de la Propiedad Intelectual con el fin de proponer e implementar la política nacional de lucha contra la violación de los derechos de propiedad intelectual, y coordinar los esfuerzos de las diversas instituciones públicas encargadas de su ejecución.
