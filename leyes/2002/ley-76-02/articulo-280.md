@@ -1,0 +1,1 @@
+ARTICULO 280.- Ejercicio de la Acción Penal. Si el ministerio público decide ejercer la acción penal, practica por sí mismo u ordena a la policía practicar bajo su dirección las diligencias de investigación que no requieren autorización judicial ni tienen carácter jurisdiccional. Solicita al juez las autorizaciones necesarias, conforme lo establece este código.
