@@ -1,0 +1,1 @@
+Artículo 107.- Los intermediarios de valores determinarán libremente las comisiones que cobrarán por las operaciones de intermediación que realicen, las cuales podrán ser monitoreadas por las bolsas y la Superintendencia.

@@ -1,0 +1,3 @@
+Artículo 51.- La Superintendencia velará porque las instituciones del mercado de valores operen conforme a las disposiciones establecidas en la Ley, el presente Reglamento y las normas que dicte al efecto.
+Párrafo I: Para tales fines, la Superintendencia evaluará periódicamente el funcionamiento, los servicios y las operaciones de los participantes del mercado de valores, con el objeto de identificar y prevenir situaciones que puedan poner en peligro su normal funcionamiento.
+Párrafo II: En el caso de las entidades autorreguladoras, la Superintendencia deberá verificar que las mismas posean la suficiente capacidad para detectar los incumplimientos a las disposiciones legales y reglamentarias de las entidades afiliadas, así como establecer las sanciones correspondientes.

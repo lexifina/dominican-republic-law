@@ -1,0 +1,1 @@
+Artículo 85.- La Superintendencia podrá disponer la realización de inspecciones a las personas inscritas, a los efectos de verificar el contenido de la información presentada al Registro, así como que los cambios ocurridos en la misma hayan sido comunicados en los términos y plazos establecidos.

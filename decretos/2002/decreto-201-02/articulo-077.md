@@ -1,0 +1,1 @@
+Artículo 77.- Están inhabilitados para realizar auditorías en empresas participantes del mercado de valores, así como pertenecer a firmas de auditores inscritas en el Registro, los funcionarios y empleados de las Superintendencias de Bancos, Seguros y Valores, de las bolsas, de los intermediarios y demás participantes del mercado.
