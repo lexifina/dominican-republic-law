@@ -1,0 +1,2 @@
+Artículo 368.- Si se presenta una solicitud de registro de un alimento en las condiciones fijadas en este Reglamento, por el fabricante del producto o por su representante legitimo, la SESPAS desestimará cualquiera otra solicitud que por el mismo producto sea presentada por otra persona o institución, extendiéndose en las tramitaciones la exclusividad y responsabilidad de dicho producto al fabricante o representante.
+80

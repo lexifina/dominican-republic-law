@@ -1,0 +1,1 @@
+Artículo 40.- La etiqueta de cualquier alimento que haya sido tratado con radiación ionizante deberá llevar una declaración escrita indicativa del tratamiento cerca del nombre del alimento, usando el símbolo internacional indicativo de que el alimento ha sido irradiado.

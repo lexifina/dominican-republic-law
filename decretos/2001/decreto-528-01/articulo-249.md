@@ -1,0 +1,1 @@
+Artículo 249.- La cantidad máxima de agua que se admite en los chacinados frescos, calculada sobre producto desgrasado, será del setenta y cinco (75%) por ciento. En los mismos productos que hayan sufrido el ahumado, ligeramente cocidos, la cantidad máxima de agua permitida será del sesenta y cinco por ciento (65%).

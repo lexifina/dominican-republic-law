@@ -1,0 +1,1 @@
+Artículo 409.- Los pisos de las diferentes dependencias serán construidos de material sólido que cumpla con las siguientes características: resistente, lavable, impermeable, no poroso ni absorbente. Deberán tener, además, un declive conveniente para un adecuado drenaje.
