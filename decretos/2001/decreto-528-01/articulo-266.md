@@ -1,0 +1,1 @@
+Artículo 266.- Queda permitido agregar a las conservas de carnes, embutidos y productos afines, sin declaración previa, leche, huevos especias, sal, salitre (hasta 1%), cebolla, perejil, ajo, sustancias aromáticas, azúcar y salsa de tomates.
