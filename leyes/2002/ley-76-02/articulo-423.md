@@ -1,0 +1,1 @@
+ARTICULO 423.- Doble Exposición. Si se ordena la celebración de un nuevo juicio en contra de un imputado que haya sido absuelto por la sentencia recurrida, y como consecuencia de este nuevo juicio resulta absuelto, dicha sentencia no es susceptible de recurso alguno.

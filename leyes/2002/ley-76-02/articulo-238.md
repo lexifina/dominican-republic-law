@@ -1,0 +1,3 @@
+ARTICULO 238.- Revisión. Salvo lo dispuesto especialmente para la prisión preventiva, el juez, en cualquier estado del procedimiento, a solicitud de parte, o de oficio en beneficio del imputado, revisa, sustituye, modifica o hace cesar las medidas de coerción por resolución motivada, cuando así lo determine la variación de las condiciones que en su momento las justificaron.
+
+En todo caso, previo a la adopción de la resolución, el secretario notifica la solicitud o la decisión de revisar la medida a todas las partes intervinientes para que formulen sus observaciones en el término de cuarentiocho horas, transcurrido el cual el juez decide.

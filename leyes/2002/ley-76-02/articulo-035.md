@@ -1,0 +1,1 @@
+ARTICULO 35.- Objeción. Dentro de los tres (3) días de haber sido dictada, la víctima y el imputado puede objetar ante el juez la decisión del ministerio público que aplique o niegue un criterio de oportunidad, cuando no se ajuste a los requisitos legales o constituya una discriminación. Presentada la objeción, el juez convoca a las partes a una audiencia.

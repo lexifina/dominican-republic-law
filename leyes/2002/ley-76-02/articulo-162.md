@@ -1,0 +1,1 @@
+ARTICULO 162.- Extradición Pasiva. La solicitud de extradición de una persona que se halle en territorio de República Dominicana debe ser remitida por el Poder Ejecutivo a la Suprema Corte de Justicia para que ésta decida lo que corresponda.
