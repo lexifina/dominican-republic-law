@@ -1,0 +1,1 @@
+Art. 163.- La Dirección General de Minería remitirá la solicitud a la Secretaria de Estado de Industria y Comercio acompañada de un informe en el que incluya recomendaciones para la calificación técnica de la planta propuesta.

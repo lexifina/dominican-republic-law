@@ -1,0 +1,1 @@
+Art. 179.- Toda oposición deberá formularse por escrito indicando las razones en que se funda, acompañada de la documentación que ofrece en prueba. El oponente señalará domicilio para recibir notificaciones.

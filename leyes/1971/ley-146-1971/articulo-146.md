@@ -1,0 +1,1 @@
+Art. 146.- Transcurridos treinta (30) días después de la segunda publicación sin haberse suscitado oposición, la Dirección General de Minería verificará en el terreno la existencia de los puntos de partida y de referencia, el rumbo y distancia entre los mismos.
