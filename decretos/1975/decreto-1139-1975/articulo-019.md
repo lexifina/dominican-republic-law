@@ -1,0 +1,1 @@
+Art. 19.- Una vez filtrada la eche deberá ser enfriada inmediatamente a una temperatura no superior a 10º C., y se mantendrá en estas condiciones durante todo el tiempo que dura su almacenamiento, transporte y expendido.
