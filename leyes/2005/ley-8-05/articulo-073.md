@@ -1,0 +1,1 @@
+ARTICULO 73.- Notificaciones. Todas las actuaciones que por la aplicación de la presente ley requieran de una notificación serán realizadas por actos instrumentados por ministeriales de la Jurisdicción Inmobiliaria. TÍTULO IV RECURSOS ANTE LA JURISDICCIÓN INMOBILIARIA CAPÍTULO I CONTRA ACTUACIONES ADMINISTRATIVAS
