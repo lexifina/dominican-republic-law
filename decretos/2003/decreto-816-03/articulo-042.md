@@ -1,0 +1,1 @@
+Artículo 42.- La "Carta de Bebidas" en los establecimientos clasificados en las categorías de cinco y cuatro tenedores, contendrá marcas de reconocido prestigio nacional o internacional, Párrafo.- Cualesquiera que sean sus categorías, todos los establecimientos estarán obligados a incluir en sus cartas, bebidas de producción nacional.
