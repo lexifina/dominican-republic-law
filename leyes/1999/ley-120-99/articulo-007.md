@@ -1,0 +1,2 @@
+Artículo 7.- Todo ciudadano tendrá la obligación de mantener limpio e higienizado el frente de su residencia o establecimiento y recoger la basura, desecho o desperdicios que se encuentren en su acera.
+PARRAFO.- La Secretaría de Estado de Salud Pública y Asistencia Social, la Secretaría de Estado de Obras Públicas y los ayuntamientos del país desarrollarán una campaña de educación permanente, a fin de concienciar a la ciudadanía en todo el país sobre el contenido de la presente ley.
