@@ -1,0 +1,1 @@
+Artículo 137.- La suspensión de ofertas públicas, de cotización o de las transacciones de valores por la Superintendencia, no afectará la operatividad de las entidades que ofrezcan el servicio de depósito centralizado de valores, las cuales deberán seguir atendiendo las órdenes de depósito, retiro, transferencia, constitución de prendas y otros.
