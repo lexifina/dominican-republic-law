@@ -1,0 +1,1 @@
+ARTICULO 6.- Los limites del Distrito Municipal de Las Lagunas son: A1 Norte, La Cordillera Central; a1 Sur, Comunidad de La Meseta; A1 Este, 10s limites del Distrito Municipal La Siembra; a1 Oeste, El Cajuil.
