@@ -1,0 +1,1 @@
+ARTICULO 74.- Jueces de Ejecución Penal. Los jueces de ejecución penal tienen a su cargo el control de la ejecución de las sentencias, de la suspensión condicional del procedimiento, de la sustanciación y resolución de todas las cuestiones que se planteen sobre la ejecución de la condena.
