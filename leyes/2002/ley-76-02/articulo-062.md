@@ -1,0 +1,1 @@
+ARTICULO 62.- Competencia Universal. En los casos en que los tribunales nacionales conocen de hechos punibles cometidos fuera del territorio nacional, es competente, el Tribunal de Primera Instancia del Distrito Nacional.

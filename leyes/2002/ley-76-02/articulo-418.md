@@ -1,0 +1,3 @@
+ARTICULO 418.- Presentación. La apelación se formaliza con la presentación un escrito motivado en la secretaría del juez o tribunal que dictó la sentencia, en el término de diez días a partir de su notificación. En el escrito de apelación se expresa concreta y separadamente cada motivo con sus fundamentos, la norma violada y la solución pretendida. Fuera de esta oportunidad, no puede aducirse otro motivo.
+
+Para acreditar un defecto del procedimiento el recurso versará sobre la omisión, inexactitud o falsedad del acta del debate o de la sentencia, para lo cual el apelante presenta prueba en el escrito, indicando con precisión lo que pretende probar.
