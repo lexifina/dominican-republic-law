@@ -1,0 +1,2 @@
+Artículo 38.- En la etiqueta, junto al nombre del alimento o muy cerca del mismo, aparecerán las palabras o frases adicionales necesarias para evitar que se induzca a error o engaño al consumidor con respecto a la naturaleza y condición física auténtica del alimento, que incluyen pero no se limitan al tipo de medio de cobertura, la forma de presentación o su condición o el tipo de tratamiento al que se ha sometido; por ejemplo, deshidratación, concentración, reconstitución, ahumado, entre otros.
+10

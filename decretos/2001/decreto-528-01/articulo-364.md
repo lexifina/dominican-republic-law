@@ -1,0 +1,2 @@
+Artículo 364.- Para la obtención del Registro Sanitario correspondiente a un determinado producto, el interesado deberá presentar ante el Departamento de Control de Riesgos en Alimentos y Bebidas, a través de la Dirección Provincial o Municipal de Salud que corresponda, si es en el interior del país, una solicitud mediante comunicación escrita y firmada por el fabricante o representante legal del producto.
+79
