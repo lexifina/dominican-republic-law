@@ -1,0 +1,1 @@
+ARTICULO 302.- Presupuesto para Apertura a Juicio. El auto de apertura a juicio se puede dictar con base en la acusación del ministerio público o la del querellante. Cuando existe una contradicción manifiesta entre ambas acusaciones, el juez indica la disparidad a fin de que el ministerio público y el querellante las adecuen a un criterio unitario.
