@@ -1,0 +1,7 @@
+ARTICULO 17.- Quienes se dedican a la actividad pesquera estaran obligados a cumplir la presente ley y las disposiciones reglamentarias y administrativas adoptadas para su aplicacion; dichas personas deberan:
+a) Ser titulares de una licencia de pesca y faenar a bordo de una embarcacion que posea el permiso correspondiente a la actividad pesquera practicada;
+b) Respetar todas las medidas de conservacion de 10s recursos establecidas conforme a la presente ley y a las disposiciones reglamentarias y administrativas adoptadas para su desarrollo, especialmente las relativas a zonas reservadas o prohibidas, limitaciones de capturas, especies y ejemplares protegidos y artes y medios de pesca prohibidos;
+c) Devolver a las aguas mientras esten todavia vivos y con el menor daiio posible, 10s ejemplares capturados que no respondan a las condiciones de Veda o regulaciones establecidas, no pudiendo dichos ejemplares ser objeto de consumo o comercializacion en n i n g h caso;
+d) Traer a tierra las capturas realizadas y declarar a las autoridades correspondientes del CODOPESCA las especies y cantidades obtenidas;
+e) Cumplir todas las medidas de seguridad establecidas por el CODOPESCA para el ejercicio de la pesca, tanto en lo que afecta a las embarcaciones como a la proteccion de la integridad fisica de 10s pescadores;
+f) Respetar todas las disposiciones relativas a la prohibicion de la contarninacion y otras medidas protectoras de la calidad de las aguas, las zonas costeras y el medio ambiente.
