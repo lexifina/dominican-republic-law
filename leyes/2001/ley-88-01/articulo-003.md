@@ -1,0 +1,1 @@
+ARTICULO 3.- Los Bateyes No.1, 4, 5 e Isabela quedarin elevados a la categoria de Seccihn; el Batey No.2, seguira con la categoria de paraje adscrito a1 Batey o Seccihn Isabela; asimismo el Batey Cuchillo mantendra su categoria de Paraje, adscrito a1 Batey No.4, que en lo adelante quedara elevado a la categoria de Seccihn.
