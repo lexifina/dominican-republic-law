@@ -1,0 +1,3 @@
+ARTICULO 20: Las entidades publicas y cualquier otra organizacion cuyas obligaciones se encuentren avaladas por el Gobierno Central y que atiendan el servicio de su deuda con recursos propios, deberan informar a la Secretaria de Estado de Finanzas el pago efectivo del mencionado servicio en el plazo de tres dias despues de realizada la operacion, adjuntando docurnentacion de respaldo.
+PARRAFO.. Las entidades cuyas obligaciones se encuentren avaladas por el Gobierno Central deberan presentar a la Secretaria de Estado de Finanzas un informe trimestral respecto del estado de situacion de la operacion de credit0 de que se trate.
+CAPITULO IV Procedimiento para el tratamiento de la Deuda Administrativa del Gobierno Central.
