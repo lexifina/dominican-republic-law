@@ -1,0 +1,1 @@
+Art. 1.- La presente ley tiene por objeto la regulación de todas las acciones que permitan al Estado hacer efectivo el derecho a la salud de la población, reconocido en la Constitución de la República Dominicana.
