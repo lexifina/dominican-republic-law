@@ -1,0 +1,4 @@
+Art. 44.- Queda prohibido a toda persona física o jurídica arrojar a los abastecimientos de agua potable destinada al uso y consumo de la población, los desechos sólidos y líquidos o cualquier sustancia descompuesta, tóxica o nociva.
+Párrafo.- La Secretaría de Estado de Salud Pública y Asistencia Social, conjuntamente con la Secretaría de Estado de Medio Ambiente y Recursos Naturales, y las demás instituciones competentes, velará por el cumplimiento de esta disposición mediante la implementación de las medidas administrativas y de seguridad establecidas en la presente ley, sin desmedro de las atribuciones y acciones que la Secretaría de Estado de Medio Ambiente y Recursos Naturales y demás instituciones competentes puedan ejercer, conforme las respectivas leyes que las regulan.
+SECCIÓN III
+DE LA DISPOSICIÓN DE EXCRETAS Y AGUAS SERVIDAS
