@@ -1,0 +1,1 @@
+ARTICULO 9.- Se traspasan a1 Centro de Exportacion e Inversion de la Republica Dominicana (CEI-RD) todas la atribuciones referentes a1 registro de la inversion extranjera, las cuales habian sido asumidas hasta la fecha por el Banco Central de la Republica Dorninicana, de acuerdo a1 regimen establecido por la Ley No. 16-95, sobre Inversion Extranjera, del 20 de noviembre de 1995.
