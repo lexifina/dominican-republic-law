@@ -1,0 +1,1 @@
+ARTICULO 3.- Los parajes de La Llanada Grande y La Gallina, pertenecientes a la seccion El Tablazo del municipio de San Cristobal, asi como El Papayo de la seccion de Cambita Sterling, tambien del municipio de San Cristobal, pasan a integrar el territorio del nuevo Distrito Municipal de Cambita El Pueblecito.
