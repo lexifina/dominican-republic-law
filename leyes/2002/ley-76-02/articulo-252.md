@@ -1,0 +1,1 @@
+ARTICULO 252.- Denuncia Falsa. Cuando el denunciante hubiere provocado el proceso por medio de una denuncia basada en hechos falseados, y así fuere declarado por el juez o tribunal, se le impone el pago total de las costas.

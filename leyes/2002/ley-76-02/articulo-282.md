@@ -1,0 +1,3 @@
+ARTICULO 282.- Intervención del Querellante y de la Víctima. Antes de disponer el archivo invocando las causas previstas en los numerales 4 y 5 del artículo precedente, el ministerio público debe ponerlo en conocimiento del querellante o, en su caso, de la víctima que ha solicitado ser informada y ofrecido su domicilio, para que éstos manifiesten si tienen objeción al respecto; en este caso, deben indicarlo por escrito dentro de los diez días siguientes.
+
+Si el ministerio público decide archivar, no obstante la objeción de la víctima o del querellante, éstos pueden acudir al juez para que proceda al examen de la medida.
