@@ -1,0 +1,1 @@
+ARTICULO 3.- Los recursos humanos y financieros, asi como 10s bienes materiales de la Oficina para la Promocihn de Inversiones de la Republica Dorninicana (OPI-RD) y del Centro Dominicano para la Promocihn de Exportaciones (CEDOPEX) pasaran a1 control del Centro de Exportacihn e Inversion de la Republica Dorninicana (CEIRD).

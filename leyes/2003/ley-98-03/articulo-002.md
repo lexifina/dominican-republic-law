@@ -1,0 +1,1 @@
+ARTICULO 2.- A partir de la promulgacihn de la presente ley, todas las atribuciones de la Oficina para la Promocihn de Inversiones de la Republica Dorninicana (OPI-RD) y del Centro Dominicano para la Promocihn de Exportaciones (CEDOPEX), pasaran a1 control del Centro de Exportacihn e Inversion de la Republica Dorninicana (CEIRD).
