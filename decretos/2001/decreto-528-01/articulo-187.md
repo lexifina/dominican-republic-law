@@ -1,0 +1,2 @@
+Artículo 187.- Con el nombre de " PAN ", sin otra indicación, se entiende el producto obtenido por la coción de una masa hecha de harina, agua potable y sal común, fermentada o no con levadura. El pan deberá presentar las características siguientes:
+a) Homogeneidad perfecta en la masa; b) Coción adecuada; c) Limpio y perfectamente elaborado; d) Humedad no más de 40%; e) Acidez no mayor de 0.25%, expresada en ácido sulfúrico; f) Las demás características químicas corresponderán a las de las harinas de origen.

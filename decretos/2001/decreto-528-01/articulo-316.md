@@ -1,0 +1,1 @@
+Artículo 316.- No se permitirá la ubicación de puestos de venta de alimentos a menos de veinte metros (20 mts) de las puertas de entrada y/o salida, y nunca dentro de los recintos, de centros educativos, hospitales y otros que, por su naturaleza, puedan ser causa de contaminación.

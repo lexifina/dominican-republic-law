@@ -1,0 +1,1 @@
+Artículo 160.- Si la sustancia presentadora se agrega a las fases acuosa y grasa, podrá emplearse 0.03 de sorbato potásico para la fase acuosa, y 0.03 a 0.06% de ácido sórbico para la fase grasa; si esta adición se hace sólo en la fase acuosa, podrá emplearse de 0.07 a 0.1 % de sorbato potásico. Todas estas cantidades deberán estar calculadas sobre el peso total del producto.

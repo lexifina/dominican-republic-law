@@ -1,0 +1,1 @@
+Artículo 3.- Para los efectos del presente Reglamento, donde quiera que figuren las siglas SESPAS se entenderá que se refiere a la Secretaría de Estado de Salud Pública y Asistencia Social; asimismo, donde quiera que figuren las siglas DIGESA se entendí que se refiere a la Dirección General de Salud Ambiental.

@@ -1,0 +1,1 @@
+Artículo 393.- Toda donación de alimento deberá ser realizada a instituciones reconocidas, amparadas por decreto del Poder Ejecutivo, las cuales para su retiro aduanal deberán ser marcadas como donaciones, quedando prohibida su venta.

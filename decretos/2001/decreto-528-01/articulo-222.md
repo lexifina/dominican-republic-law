@@ -1,0 +1,1 @@
+Artículo 222.- Son "HARINAS COMPUESTAS" aquellas resultantes de la mezcla de harinas simples con o sin adición de nutrimientos, tales como, sales minerales, vitaminas y otros, aceptados por la SESPAS a través de su unidad técnica. Su humedad no excederá del 14%.

@@ -1,0 +1,6 @@
+Artículo 381.- El registro otorgado a una empresa para un determinado producto, podrá ser cancelado en los casos siguientes:
+a) Cuando el producto constituya un peligro para la salud de los consumidores o un engaño para el público.
+b) Cuando el producto cambie la fórmula original conque fue registrado.
+c) Cuando se tenga información certificada de que la venta de un determinado producto en el país de origen haya sido prohibida, o cuando al solicitar la renovación del registro, el producto no cumpla los requisitos contemplados en las normas sanitarias para el registro de alimentos.
+d) Cuando se tenga información procedente de entidades nacionales e internacionales de reconocida seriedad científica por la cual se sospeche que existe peligrosidad en el uso del producto o de algunos de sus compuestos para el ser humano.
+e) Cuando en los análisis efectuados como parte del programa de control de calidad post registro del Departamento de Control de Riesgos en Alimentos y Bebidas, se comprobare que este no corresponde a la fórmula conque fue registrado o que no cumple con las condiciones conque fue registrado o que no cumple con las condiciones de calidad necesarias para un producto de esta naturaleza.

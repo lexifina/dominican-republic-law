@@ -1,0 +1,1 @@
+Artículo 243.- Las sopas concentradas no deben contener más de 16% de agua; 18% de cenizas; 10% de materias grasas, ni menos de 4.5% de sustancias nitrogenadas (N total x .25), y estar exentas de gelatina.

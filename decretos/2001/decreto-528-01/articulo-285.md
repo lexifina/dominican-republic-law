@@ -1,0 +1,25 @@
+Artículo 285.-También son especias las que responden a los nombres, definiciones y características siguientes:
+"MENTA PIPERITA" O "MENTA INGLESA", son las hojas y sumidades floridas, sanas, limpias y desecadas de la menta (Mentha Officinalis Hull);
+"MOSTAZA", es el producto resultante de la pulverizacóon de los granos de mostaza negra (Brassica Nigra), parda (Brassica Júncea), blanca (Cinapis Alba), o de la mezcla de estas. La mostaza en polvo debe responder a las características siguientes:
+1. No proceder de granos averiados ni contener productos extraños, cúrcuma, materias amiláceas y esencias de mostaza artificial.
+2. Se reservará la denominación de "mostaza inglesa" al polvo mostaza que responda a los caracteres indicados en este número, y la de "mostaza sarepta o rusa" al polvo de mostaza procedente de brassica júncea, que responda a los mismos caracteres.
+3. La "mostaza líquida o en pasta", llamada también mostaza de mesa, mostaza preparada, mostaza francesa, podrán estar constituida por harina de mostazas, mosto de vino blanco, vinagre, sal, azúcar, ácido cítrico o tartárico, aceite y condimentos que no refuercen ni simulen la coloración amarilla de la materia prima originaria. Deberá contener, por lo menos, 0.10% de esencia de mostaza natural y no más de 75% de agua y 12% de cenizas.
+4. La adición de cúrcuma u otro colorante natural inofensivo obligará a designar el producto con el agregado de "colorado con cúrcuma" o indicando el colorante empleado. Las mostazas preparadas líquidas o en pastas deberán circular en el comercio en perfecto estado de conservación, libres de antisépticos y productos extraños.
+"NUEZ MOSCADA". Con el nombre de nuez moscada se entiende la almendra del grano del "Myristica fragane", desprovista completamente de su envoltura. Se permite el empleo de la cal para recubrir la nuez moscada, con el objeto de preservarla de los insectos, siempre que el peso de la capa de dicha sustancias no exceda del 1 %. El peso de la nuez moscada oscilará alrededor de 5 gramos, y colocada en un vaso con agua no debe irse al fondo. La nuez moscada, entera o en polvo, debe responder a las siguientes características:
+1) No contener mas de 4% de cenizas, 0.5% de materias terrosas, 14% de agua, 12% de celulosa, ni menos de 27% de materias grasas
+2) No presentar "olor a moho", picadura de insectos, ni estar alterada. 3) No estar agotada, ni contener sustancias extrañas, ni tegumentos.
+62
+
+
+"PEREJIL". Son las hojas, sanas, limpias, frescas o secas del Petroselinum Sativum Hoffen;
+"PIMIENTA BLANCA". Es el producto maduro y seco, privado de la parte exterior de supericarpio, procedente del Piper Nigrum. La pimienta blanca, en grano o en polvo, debe responder a las siguientes características:
+1) No contener más de 4% de cenizas, 1% de materias terrosas, 14% de agua, 7% de celulosa, ni menos de 10% de extractos alcohólicos.
+2) No estar alterada, ni averiada, ni contener materias extrañas.
+"PIMIENTA NEGRA". Es el producto incompletamente maduro y seco, proveniente del Piper Nigruna. La pimienta negra, en grano o en polvo, debe responder a las siguientes exigencias:
+1) No contener mas de 7% de cenizas, 1.5% de materias terrosas, 14% de agua, 35% de celulosa, ni menos de 15% de extractos alcohólicos. 2) No estar alterada, ni averiada, ni contener materias extrañas.
+3) La pimienta negra en grano no debe contener más del 5% de pedúnculos y frutos abortados, y debe pesar, por lo menos, 400 gramos por litro de capacidad. "RÁBANO PICANTE" O "RÁBANO SILVESTRE", es la raíz de la Radical Armoracia L; "ROMERO", son las hojas sanas y limpias, frescas o desecadas, del Ros Marinos Officinalis L.; "SALVIA", son las hojas frescas o desecadas de la SALVIA Officinalis L., extracto etéreo; mínimo 1%, celulosa bruta, máximo 25%; cenizas totales, máximo 10% cenizas insolubles en ácido clorhídrico, máximo 1%; "TOMILLO", son las hojas secas y sumidades floridas del Timus vulgaria L., ace esencial, 0.5 a 2.5%; de cenizas totales, máximo 8%; cenizas insolubles en ácido clorhídrico, máximo 2%; "VAINILLA", es el fruto incompletamente maduro, sometido a diversos tratamientos para su desecación; proviene de la Vainilla Planifolia Andrews; agua, máximo 30%; cenizas totales, máximo 6%; materias grasas, entre 6 y 10%; Extracto alcohólico, máximo 46%; vainilla natural, máximo 1.5%. El fruto de la vainilla Pompona Sch, que carece "de vainilla y cuya aroma es diferente del aroma de la vainilla genuina, debe designarse con el nombre de vainilla, sin otra mención complementaria; "PIMENTÓN", el producto denominado pimentón debe estar constituido por el fruto seco y pulverizado del pimentón rojo- (Capsicum Annum, variedad dulce). El pimentón deberá reunir las características siguientes:
+1) Humedad, no más de 14%; cenizas, no más de 10%; extracto etéreo, no más de 18%; celulosa, no más de 20%. 2) No se permitirá la adición de materias amiláceas, conservadoras, ni sustancias colorantes. "AJO", son los bulbos enteros y sanos del Allim Sativum; "BIJA O "URUCUM", son las semillas sanas y maduras de la Bija Orellena; "CEBOLLA", bulbos enteros y sanos del Allim Cepas.
+63
+
+
+CAPITULO III DE LOS CONDIMENTOS

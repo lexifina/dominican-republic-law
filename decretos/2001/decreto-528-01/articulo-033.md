@@ -1,0 +1,1 @@
+Artículo 33.- La pintura, el banizado, la coloración, la decoración, el esmaltado de envases, recipientes y utensilios domésticos debe efectuarse empleando materias primas inocuas perfectamente incorporadas o fijadas de tal modo que se evite en absoluto la contaminación o el deterioro del alimento con el cual se encuentra en contacto directo.

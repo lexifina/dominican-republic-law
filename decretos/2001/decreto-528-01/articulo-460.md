@@ -1,0 +1,1 @@
+Artículo 460.- Podrá haber más de un representante para comercializar un producto, siempre que esté autorizado en el país de origen, y acogiéndose a lo establecido en este Reglamento y las leyes vigentes.

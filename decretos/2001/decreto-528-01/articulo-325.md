@@ -1,0 +1,1 @@
+Artículo 325.- El permiso de venta de alimentos será otorgado conjuntamente por la Administración Municipal y la Autoridad de Salud competente, y será esa la única documentación que autorice la venta en puestos fijos, móviles o temporales.

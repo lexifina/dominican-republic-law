@@ -1,0 +1,1 @@
+Artículo 457.- A los efectos del rotulado y etiquetado de alimentos, los productores nacionales y los importadores están en la obligación de cumplir los requisitos establecidos en la Norma "NORDON 53", dictada por la Dirección General de Normas y Sistemas de Calidad (DIGENOR).

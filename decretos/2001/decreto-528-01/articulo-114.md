@@ -1,0 +1,3 @@
+Artículo 114.- "CAFE", son las semillas sanas y limpias de las diversas variedades del genero coffee, las cuales han sido liberadas de sus tegumentos exteriores. "EL CAFE I VERDE o CRUDO" debe cumplir con las siguientes condiciones.
+No contener más de (10%) de impurezas propias del café (granos deformados, abortados, negros, restos de semillas envolturas, tallos y pedúnculos); 1% de impurezas extrañas; 13% de humedad; 5% de cenizas totales; 1% de cenizas insolubles en ácido clorhídrico al 10%; seis centésimas por ciento (0.6%) de cloruros en cenizas totales.
+No contener menos de setenta y cinco por ciento (0.75%) de cafeína.

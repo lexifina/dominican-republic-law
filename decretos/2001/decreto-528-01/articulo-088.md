@@ -1,0 +1,1 @@
+Artículo 88.- Denomínase "cerveza genuina" a la bebida obtenida por la fermentación alcohólica del mosto preparado de cebada malteada, adicionada a levadura (Saccharonyces cerevisiae) seleccionada, lúpulo y agua potable.

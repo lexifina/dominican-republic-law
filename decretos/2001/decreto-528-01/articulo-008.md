@@ -1,0 +1,1 @@
+Artículo 8.- Los alimentos elaborados con registro vigente podrán entrar al país con el certificado de aptitud sanitaria la nación donde se elaboraron, debidamente legalizados o visados por las autoridades consulares dominicanas y sin perjuicio de las medidas que la Secretaría ordene para verificar tal aptitud para el consumo de la población.

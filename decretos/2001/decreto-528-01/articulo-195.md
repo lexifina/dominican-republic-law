@@ -1,0 +1,1 @@
+Artículo 195.- "Las Levaduras Naturales" no deben contener sustancias extrañas a su composición normal, sustancias conservadoras, ni elementos nocivos. Serán conservadas en sitios frescos y secos. Para asegurar inalterabilidad, se envasarán en recipientes adecuados de metal, vidrio, porcelana, papel pergamino, hojas de aluminio o estaño u otros.

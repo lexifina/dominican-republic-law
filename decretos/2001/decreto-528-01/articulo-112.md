@@ -1,0 +1,1 @@
+Artículo 112.-" Con el nombre de "EXTRACTO DE TE" se entiende el producto obtenido por extracción de té con suficiente cantidad de agua evaporada hasta la consistencia de extracto. El extracto de te debe contener por lo menos un uno por ciento de cafeína.

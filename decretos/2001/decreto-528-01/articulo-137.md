@@ -1,0 +1,1 @@
+Artículo 137.- En los productos comprendidos en el artículo anterior que contengan materias grasas, podrá emplearse como sustancia preservadora el ácido sorbido, en la proporción de 0.08 a 0.20%, o el sorbato de potasio, en proporción de 0.105 a 0.26%.

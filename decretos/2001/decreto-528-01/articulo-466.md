@@ -1,0 +1,3 @@
+Artículo 466.- En la propaganda (oral, radial o escrita) de los productos comestibles, bebidas y similares deberán respetarse las definiciones y demás condiciones del presente Reglamento. No podrá realizarse ningún anuncio sobre composición, propiedades, cualidades, efectos o equivalencias nutritivas de los Productos Dietéticos sin la previa aprobación de las autoridades de la SESPAS.
+PÁRRAFO I.- Queda prohibido hacer propaganda radial, oral o escrita de bebidas alcohólicas aconsejando su consumo por razones de estímulo de bienestar, de salud o de cualquiera otra índole, así como también inducir a fumar empleando cigarrillos o boquillas con filtros, haciendo creer que así resultan inofensivos.
+95

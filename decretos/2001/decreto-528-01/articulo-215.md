@@ -1,0 +1,1 @@
+Artículo 215.- Para fabricar o importar un Alimento de uso médico se requiere autorización previa de la SESPAS a través de su unidad técnica, quien, al concederla, procederá al registro de la misma para los efectos de su venta y distribución.

@@ -1,0 +1,1 @@
+Artículo 193.- La denominación genérica de "levaduras", para panificación y pastelería, está reservada a los productos naturales, artificiales empleados para aumentar la elasticidad y porosidad del pan y de los artículos de pastelería y contribuir a su mejor digestivilidad.

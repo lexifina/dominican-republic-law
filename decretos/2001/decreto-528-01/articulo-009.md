@@ -1,0 +1,1 @@
+Artículo 9.- La Dirección General de Aduanas de la República Dominicana no podrá entregar a los interesados las importaciones para fines comerciales de los productos objeto del presente Reglamento si las facturas correspondientes no están firmadas por el funcionario autorizado de la Secretaría de Estado de Salud Pública y Asistencia Social.

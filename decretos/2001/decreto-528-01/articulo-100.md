@@ -1,0 +1,1 @@
+Artículo 100.- Con el nombre de "Helado" se denomina a la preparación resultante de la congelación de mezcla líquida constituida por productos alimenticios, adicionada o no de agua potable, azúcar y colorantes autorizados. La SESPAS autorizará, en cada caso, el uso de sustancias aromatizantes y espesantes.

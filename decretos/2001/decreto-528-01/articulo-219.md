@@ -1,0 +1,1 @@
+Artículo 219.- La elaboración de los productos a que se refiere el presente Título sólo se hará en fábricas destinadas exclusivamente a ese objeto o en laboratorios y farmacias que cuenten con secciones " ad-hoc" autorizadas por la SESPAS a través de su unidad técnica.

@@ -1,0 +1,1 @@
+Artículo 256.- Son embutidos cocidos, de acuerdo con la definición, los siguientes chacinados: "burzot" en cuero, morcilla, morcilla de hígado, morcillon con lengua, mortadela, pata rellena, salame ruso o tipo polonés, salchicha tipo Frankfurt, salchicha tipo Viena, salchichón con jamón, salchicha de carne sobreasada.

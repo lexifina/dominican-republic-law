@@ -1,0 +1,1 @@
+Artículo 451.- En estos locales o establecimientos sólo se podrán realizar operaciones de fraccionamiento y envasado, quedando prohibida toda operación que signifique modificación, adición, sustracción de sustancias o componentes del producto original. Hacen excepción de esta disposición las sustancias específicas contempladas en el título correspondiente de este Reglamento.

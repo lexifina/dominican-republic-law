@@ -1,0 +1,1 @@
+Artículo 289.- La designación de "VINAGRE DE VINO", o simplemente "VINAGRE", corresponde al producto elaborado únicamente con vinos naturales. Los vinagres derivados de otras bebidas o líquidos alcohólicos llevarán en las rotulaciones de sus envases la declaración de "vinagre" completada con el nombre de la materia prima de origen.
