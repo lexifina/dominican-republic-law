@@ -1,0 +1,1 @@
+Art. 8.- Todos los concesionarios mineros quedan sometidos a la jurisdicción de las leyes y de los tribunales de la República, y cuando se trate de extranjeros, se considerará que han renunciado a toda reclamación diplomática sobre cualquier materia relativa a la concesión.

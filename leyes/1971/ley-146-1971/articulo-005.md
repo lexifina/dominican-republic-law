@@ -1,0 +1,1 @@
+Art. 5.- Las substancias minerales radioactivas también quedan exceptuadas de las disposiciones de esta ley, las cuales podrán explotarse y beneficiarse solamente mediante contratos especiales celebrados con el Estado.
