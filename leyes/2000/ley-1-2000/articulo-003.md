@@ -1,0 +1,1 @@
+Articulo 3.- La Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia y la Procuraduria General de la Republica adoptaran todas las medidas administrativas necesarias para la ejecucion de la presente ley.
