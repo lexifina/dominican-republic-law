@@ -1,0 +1,1 @@
+Articulo 2.- La seccidn Las Caiiitas, comprendida en la jurisdiccidn territorial del Municipio de Sabana de la Mar, Provincia Hato Mayor, queda erigida en Distrito Municipal, con el nombre de Distrito Elupina Corder0 de Las Cafiitas, estarl integrado por la seccibn Magui, y 10s parajes de: Capitin, Manaclitas, Rio Arriba, L a Lissa, Cabezd y La Loma.
