@@ -1,0 +1,1 @@
+Art. 120.- La regalía del cinco por ciento (5%) sobre exportación podrá ser acreditada contra el pago del impuesto sobre la renta del mismo año fiscal. Cualquier exceso de la regalía sobre el impuesto sobre la renta de un año determinado no podrá acreditarse contra el pago del impuesto sobre la renta de años sucesivos.

@@ -1,0 +1,1 @@
+Art. 191.- El Director de Minería o cualquier subalterno que intervenga en la tramitación de un expediente de concesión minera que incurriera en falsedad será pasible de las penas establecidas para esta clase de delitos en el Código Penal.

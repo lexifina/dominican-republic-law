@@ -1,0 +1,1 @@
+Art. 71.- Si por causa de fuerza mayor comprobada, o por las condiciones económicas del mercado, la paralización de los trabajos hubiere de prolongarse más de los plazos establecidos anteriormente, la Dirección General de Minería concederá prórrogas sucesivas por iguales períodos, siempre que el concesionario justifique su solicitud.

@@ -1,0 +1,1 @@
+Art. 19.- Cualquier explotación minera dentro de una zona de reserva fiscal, será otorgada mediante licitación pública y subsiguiente celebración de contratos especiales con el Estado. Las condiciones estipuladas en los contratos no podrán ser menos favorables al interés economice nacional que las establecidas en la presente ley.

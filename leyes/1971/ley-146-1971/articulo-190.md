@@ -1,0 +1,1 @@
+Art. 190.- La resistencia injustificada de los particulares, que impida o tenga por objeto impedir las operaciones encomendadas a los peritos, o a los inspectores, se castigará con prisión de diez (10) días a tres (3) meses y multa de veinticinco pesos oro (RD$25.00) a cien pesos oro (RD$100.00).

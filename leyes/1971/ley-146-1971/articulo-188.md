@@ -1,0 +1,1 @@
+Art. 188.- Los que realicen exploraciones y explotaciones mineras sin tener la concesión o contrato que esta ley requiere, serán castigados con multas de cincuenta pesos oro (RD$50.00) a dos mil pesos oro (RD$2,000.00) y se pronunciará la confiscación de las obras que hayan realizado y de los minerales que se hubiesen extraído.
