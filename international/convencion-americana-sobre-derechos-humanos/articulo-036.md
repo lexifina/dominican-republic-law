@@ -1,0 +1,3 @@
+Artículo 36
+1. Los Miembros de la Comisión serán elegidos a título personal por la Asamblea General de la Organización de una lista de candidatos propuestos por los gobiernos de los Estados miembros.
+2. Cada uno de dichos gobiernos puede proponer hasta tres candidatos, nacionales del Estado que los proponga o de cualquier otro Estado miembro de la Organización de los Estados Americanos. Cuando se proponga una terna, por lo menos uno de los candidatos deberá ser nacional de un Estado distinto del proponente.

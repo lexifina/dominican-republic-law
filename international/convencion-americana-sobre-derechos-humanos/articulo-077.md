@@ -1,0 +1,3 @@
+Artículo 77
+1. De acuerdo con la facultad establecida en el artículo 31, cualquier Estado parte y la Comisión podrán someter a la consideración de los Estados Partes reunidos con ocasión de la Asamblea General, proyectos de protocolos adicionales a esta Convención, con la finalidad de incluir progresivamente en el régimen de protección de la misma otros derechos y libertades.
+2. Cada protocolo debe fijar las modalidades de su entrada en vigor, y se aplicará sólo entre los Estados Partes en el mismo.
