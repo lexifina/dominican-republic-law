@@ -1,0 +1,2 @@
+ARTICULO 52.- En los avisos de Internet deberá constar, además de toda la información mencionada en el artículo precedente, el texto completo de la decisión que se impulsa.
+A efectos de recibir los comentarios y observaciones de los interesados, la Autoridad Convocante habilitará una casilla de correo electrónico ad hoc y una dirección postal, así como también un sector en su página de Internet en la que se irán publicando las opiniones que se reciban.
