@@ -1,0 +1,1 @@
+ARTICULO 102.- Se derogan el literal a) del Decreto No.562-00, de fecha 23 de agosto del aiio 2000; el Decreto No.224-01, de fecha 13 de febrero del aiio 2001 y el Decreto No.1088-01, de fecha 3 de noviembre del aiio 2001.

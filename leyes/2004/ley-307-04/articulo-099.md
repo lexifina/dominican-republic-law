@@ -1,0 +1,2 @@
+ARTICULO 99.- Se modifica el acapite a) del Articulo 16 de la Ley No. 3003, del 12 de julio de 1951, sobre Policia de Puertos y Costas, el que a partir de la prornulgacion de esta ley, regira del modo siguiente:
+“a) Vigilar el litoral de su jurisdiccion y denunciar inmediata y directamente, por la via mas rapida y apropiada a las autoridades correspondientes mas proximas, cualquier anormalidad que observen en las costas o en las aguas territoriales, asi como el transit0 de buques y aeronaves de nacionalidad extranjera”.
