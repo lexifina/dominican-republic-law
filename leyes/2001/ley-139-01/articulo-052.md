@@ -1,0 +1,1 @@
+Art. 52.- La SEESCT tiene facultad para auditar oficinas de registro, archivos y documentos académicos de cualquier institución de educación superior, en caso de evidencia de graves irregularidades que cuestionen la gestión académica de esa institución.
