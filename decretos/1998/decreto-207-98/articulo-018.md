@@ -1,0 +1,1 @@
+Artículo 18.- Las solicitudes de prórroga, bajo el Artículo 41 de la Ley, deben presentarse dentro de los seis (6) meses finales del plazo legal de la exploración, acompañadas de los programas respectivos. El Director General de Minería debe contestarlas dentro de los treinta (30) días siguientes a la fecha de recepción.
