@@ -1,0 +1,1 @@
+Art. 92.- Para el ejercicio profesional en ciencias de la salud y profesiones afines, será necesario haber obtenido el título o grado correspondiente, otorgado por una universidad nacional reconocida por el Estado, y obtener el exequátur del Poder Ejecutivo.
