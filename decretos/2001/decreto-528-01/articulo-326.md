@@ -1,0 +1,1 @@
+Artículo 326.- El permiso de venta tendrá una validez de un (1) año para los puestos fijos o móviles, y para los puestos temporales no será mayor de tres (3) años. Para la renovación de este permiso será indispensable presentar el certificado de participación en cursos de manipulación de alimentos.
