@@ -1,0 +1,1 @@
+Art. 172.- En todo procedimiento judicial, relativo a la inscripción, modificación, rectificación o cancelación de registros, será citada como parte la persona en cuyo perjuicio aparezca el procedimiento.

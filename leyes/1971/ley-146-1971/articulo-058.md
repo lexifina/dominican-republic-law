@@ -1,0 +1,1 @@
+Art. 58.- Los propietarios de plantas de beneficio que adquieran sus materias primas de terceros gozarán de los derechos que esta ley concede a los concesionarios de explotación en la medida que sea necesario para sus propios fines incluyendo el derecho de solicitar la expropiación de terrenos y el de establecer servidumbres.

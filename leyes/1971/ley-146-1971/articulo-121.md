@@ -1,0 +1,1 @@
+Art. 121.- Las plantas de beneficio llamadas de fundición y de refinación, que exporten productos metalúrgicos en forma de compuestos metálicos, de metaloides y de metales no están sujetas al pago de la regalía de exportación del cinco por ciento (5%).

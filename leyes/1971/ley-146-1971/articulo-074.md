@@ -1,0 +1,1 @@
+Art. 74.- Los concesionarios estarán obligados a ejecutar sus trabajos de acuerdo con métodos y técnicas que eviten daños al propietario de] suelo y a los concesionarios colindantes, y si estos se ocasionan están obligados a indemnizar cualquier daño o perjuicio que cause en la realización de dichos trabajos.

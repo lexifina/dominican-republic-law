@@ -1,0 +1,1 @@
+Art. 59.- En cuanto a incentivos fiscales todas las plantas de beneficios, sin excepción disfrutarán de los incentivos prescritos en esta ley. La Ley de Incentivo y Protección Industrial, en consecuencia, no será aplicable a las plantas de beneficio.
