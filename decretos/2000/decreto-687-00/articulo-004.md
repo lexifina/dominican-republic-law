@@ -1,0 +1,1 @@
+ARTICULO 4.- El CONIAF tendra un Comite Tecnico y una Direccihn Ejecutiva que lo asistira en 10s aspectos tecnicos de conduccihn de todas sus funciones y en la administracihn del Fondo de Investigaciones Agropecuarias y Forestales.
