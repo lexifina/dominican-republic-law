@@ -1,0 +1,1 @@
+Artículo 35.- Cada Módulo de Actividad deberá tener su propio Manual de procedimiento Técnico Operativo, indicándose en el mismo los requisitos, normas para el cumplimiento de los objetivos generales y específicos que se persiguen en la política de protección sanitaria de la DIGEGA.
