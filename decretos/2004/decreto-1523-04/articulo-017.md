@@ -1,0 +1,2 @@
+ARTICULO 17.- El Gobierno Central no podra formalizar ningun tipo de aval, fianza o garantia que no este contemplado en las Disposiciones Generales del Presupuesto de Ingresos y Ley de Gastos Publicos o en una ley especifica, a cuyos efectos se deberan especificar las caracteristicas basicas del aval, fianza o garantia autorizado.
+PARRAFO.. Los avales, fianzas y garantias otorgados por el Gobierno Central deberin contar con la autorizacion previa del Secretario de Estado de Finanzas.
