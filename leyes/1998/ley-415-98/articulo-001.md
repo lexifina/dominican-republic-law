@@ -1,0 +1,1 @@
+Articulo 1.- La Seccion de Amina, perteneciente a1 municipio de Mao, provincia Valverde, queda elevada a la categoria de Distrito Municipal, con el nombre :e Distrito Municipal de Amina, cabecera de esta jurisdiccih.
