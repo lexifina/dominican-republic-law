@@ -1,0 +1,2 @@
+Artículo 41.- PROCEDIMIENTOS DE INSPECCION Y CERTIFICACION DE LAS AGENCIAS CERTIFICADORAS. Las agencias certificadoras tienen que presentar sus procedimientos de inspección para los diferentes niveles: producción agrícola, pecuaria, procesamiento y comercialización, demostrando los elementos mínimos exigidos en el Anexo VI de este reglamento. De igual manera, tienen que disponer de procedimientos de certificación claramente detallados, documentados en su Manual de Garantía de Calidad.
+CAPITULO X DISPOSICIONES TRANSITORIAS Y FINALES
