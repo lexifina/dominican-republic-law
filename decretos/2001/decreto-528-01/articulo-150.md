@@ -1,0 +1,2 @@
+Artículo 150.- Sólo podrán comercializarse aquellos alimentos grasos comestibles permitidos en este Reglamento. Se podrán emplear como medios emulsionados, las sustancias que indican a continuación:
+a) Agua potable. b) Crema de leche entera pasteurizada. c) Leche entera pasteurizada. d) Leche descremada pasteurizada. e) Leche entera en polvo, reconstituida. f) Leche descremada en polvo, reconstituida. g) Mezclas de las sustancias indicadas en las letras b), c), d), e) y f) precedentes.
