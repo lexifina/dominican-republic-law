@@ -1,0 +1,2 @@
+Art. 2.­ Los concursos se celebrarán a partir del año 1950 inclusive, conforme a las bases y denominaciones que dicten completamente la Secretaría de Estado de Agricultura, Pecuaria y Colonización y la Secretaría de Estado de Educación y Bellas Artes.
+Dado en Santo Domingo, Capital de la República Dominicana, a los diecinueve días del mes de agosto del año mil novecientos cuarenta y nueve, años 106° de la Independencia, 87° de la Restauración y 20° de la Era de Trujillo.

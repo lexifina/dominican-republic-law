@@ -1,0 +1,1 @@
+Art. 1.­ Se declara de interés púbico la celebración de concursos anuales de repoblación forestal, entre los alumnos de la Escuelas Rudimentarias Rurales y de Emergencia, y los socios de los clubes Agrarios establecidos en la República,
