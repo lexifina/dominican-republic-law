@@ -1,0 +1,1 @@
+Artículo 179.- Son titulares de la acción ambiental, con el solo objeto de detener el daño y obtener la restauración, las personas naturales o jurídicas que hayan sufrido el daño o perjuicio, el Estado Dominicano, por intermedio de la Secretaría de Estado de Medio Ambiente y Recursos Naturales y otros organismos del Estado con atribuciones ambientales.
