@@ -1,0 +1,2 @@
+ARTICULO 3.- Queda derogado el Artículo 5 del Decreto No. 1358-04, de fecha 18 de octubre del 2004, que designó al Lic. Gonzalo Ernesto Ramírez, Subdirector del Plan Renove.
+DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, a los veintiún (21) días del mes de marzo del año dos mil cinco (2005); años 162 de la Independencia y 142 de la Restauración.
