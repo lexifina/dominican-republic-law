@@ -1,0 +1,1 @@
+ARTICULO 2.- Esta Corporacihn queda investida de personalidad juridica, con todos 10s atributos inherentes a tal calidad, y fija su domicilio en la ciudad de Santo Domingo, Distrito Nacional, Capital de la Republica Dominicana.
