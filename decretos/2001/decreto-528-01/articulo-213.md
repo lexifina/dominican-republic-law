@@ -1,0 +1,1 @@
+Artículo 213.- Quedan a su vez comprendidos en el presente título los productos alimenticios que la SESPAS declare incluidos, por estar destinados en forma especial a la alimentación de diabéticos, litiásicos u otros pacientes.
