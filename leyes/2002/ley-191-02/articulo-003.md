@@ -1,0 +1,1 @@
+ARTICULO 3.- La Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia, la Procuraduria General de la Repliblica y la Liga Municipal Dominicana adoptarh las medidas administrativas que consideren de lugar para el fie1 cumplimiento de la presente ley.
