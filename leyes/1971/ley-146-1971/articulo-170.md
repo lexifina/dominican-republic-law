@@ -1,0 +1,1 @@
+Art. 170.- Los derechos que se deriven de actos o contratos relativos a una concesión minera, se acreditarán con la constancia respectiva del Registro Público de Derechos Mineros. Las concesiones y contratos que no estén inscriptos en dicho registro no perjudicaran a terceros.

@@ -1,0 +1,1 @@
+Art. 189.- Al que destruya o cambie de lugar los hitos o señales que, en la superficie del terreno o en el interior de las labores demarquen los límites de una concesión, se le aplicarán las sanciones que establece el Artículo 456 de( Código Penal.

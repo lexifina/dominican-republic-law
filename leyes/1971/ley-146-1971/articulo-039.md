@@ -1,0 +1,1 @@
+Art. 39.- El beneficiario de una concesión de exploración estará obligado a cumplir con las leyes y reglamentos sobre policía, sanidad, trabajo, seguro social y accidentes del trabajo y con las demás que le sean aplicables en razón de sus actividades.

@@ -1,0 +1,1 @@
+Art. 31.- La concesión de exploración da el derecho exclusivo para explorar las substancias minerales que se encuentren dentro del perímetro de la misma, por el término de tres (3) años computables a partir de la fecha de su otorgamiento.
