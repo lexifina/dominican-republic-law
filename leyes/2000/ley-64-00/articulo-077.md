@@ -1,0 +1,1 @@
+Artículo 77.- Todos los organismos del Estado y las instituciones privadas desarrollarán acciones de capacitación para su personal acerca de los planes de contingencia que se adoptarán en caso de desastre ambiental, para lo cual se establecerá la debida coordinación institucional, especialmente con la Defensa Civil.
