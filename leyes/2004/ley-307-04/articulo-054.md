@@ -1,0 +1,1 @@
+ARTICULO 54.- Los titulares de licencias de pesca y captura de langostas y lambi quedan obligados a cumplir con esta ley, a colaborar y participar en 10s programas para hacer mas eficiente el aprovechamiento sostenible del recurso y a facilitar las labores de verificacion del personal del CODOPESCA sobre su captura.
