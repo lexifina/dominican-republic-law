@@ -1,0 +1,9 @@
+Ley No. 100-01 que eleva la Seccion de Guayabo Dulce, del municipio de Hato Mayor del Rey, a la categoria de Distrito Nacional.
+EL CONGRESO NACIONAL
+En Nombre de la Republica
+Ley No. 100-01
+CONSIDERANDO: Que la Seccihn de Guayabo Dulce, del Municipio de Hato Mayor del Rey, Provincia de Hato Mayor, con una poblacihn estimada entre sus diversos parajes en doce mil ciento ochenta y ocho (12,188) habitantes, cuenta con una sustentacihn econhmica que abarca renglones agricolas y especialmente basada en la produccihn de citricos, caiia de azucar, productos agricolas y una creciente produccihn ganadera.
+CONSIDERANDO: Que la Seccihn de Guayabo Dulce muestra una vertiginosa movilidad social y econhmica, con un total de diez (10) centros escolares, con una matricula de 1,972 estudiantes y un comercio dinamico y expansivo que incluye colmados, farmacia, ferreteria y casas de expendio de alimentos, asi como clinicas rurales, boticas populares, centros comunales, instalaciones deportivas, clubes, asociaciones, juntas de vecinos, destacamentos policiales, campamentos de obras publicas, alcantarillado sanitario, instalaciones electricas, etc.
+CONSIDERANDO: Que la elevacihn de la Seccihn de Guayabo Dulce a la categoria de Distrito Municipal, contribuira ostensiblemente a impulsar el desarrollo en la que constituye una progresista comunidad de hombres y mujeres de trabajo, aportando profesionales, deportistas, militares y politicos que han contribuido a1 desarrollo del pais.
+VISTO el Articulo 37, Inciso 6, de la Seccihn 5, de la Constitucihn de la Republica, que otorga facultad a1 Congreso Nacional para crear o suprimir provincias, municipios u otras divisiones politicas del territorio y determinar todo lo concerniente a sus limites y organizacihn, previo estudio que demuestre la conveniencia social, politicas y econhmicas justificativa del cambio.
+HA DADO LA SIGUIENTE LEY:
