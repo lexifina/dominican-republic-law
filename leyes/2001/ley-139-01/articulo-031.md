@@ -1,0 +1,1 @@
+Art. 31.- Las instituciones que conforman el Sistema Nacional de Educación Superior, Ciencia y Tecnología están organizadas como entidades sin fines de lucro. En tal sentido, los ingresos obtenidos como resultado de su gestión deberán ser utilizados para su consolidación y desarrollo.
