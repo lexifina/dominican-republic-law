@@ -1,0 +1,1 @@
+ARTICULO 12.- Se crea el Fondo de Pesca y Acuicultura con las partidas del patrimonio del CODOPESCA descritas en el articulo anterior, el cual sera depositado en una cuenta en el Banco Agricola o en el Banco de Reservas.
