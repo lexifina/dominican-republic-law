@@ -1,0 +1,1 @@
+Artículo 204.- Se considera pescado refrigerado el pescado fresco previamente limpio y eviserado que ha sido sometido a conservación por el frío a temperatura comprendida entre 0 y 5o, durante 48 horas como máximo.
