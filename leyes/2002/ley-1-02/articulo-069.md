@@ -1,0 +1,1 @@
+ARTICULO 69.- En un plazo de treinta (30) días, contados a partir de la publicación de inicio de investigación, el solicitante deberá presentar ante la Comisión un programa de ajuste de la rama de la producción nacional, debidamente justificado y de acuerdo con los objetivos que pretende lograr con la aplicación de la medida solicitada.
