@@ -1,0 +1,1 @@
+Artículo 15.- Los planos de las concesiones deben estar referidos al Sistema Universal de Mercator y al mapa del país a escala 1:50,000. En lo adelante, la Dirección General de Minería empleará la misma edición de planos que utilicen la Dirección Nacional de Parques.
