@@ -1,0 +1,1 @@
+Articulo 5. La interpretación de imágenes de satélites costará RD$1.25 por Km2 y el tiempo de entrega dependerá del grado de detalles requerido, de área a interpretarse y de la accesibilidad de la zona.
