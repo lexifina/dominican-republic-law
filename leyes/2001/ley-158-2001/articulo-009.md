@@ -1,0 +1,1 @@
+ARTICULO 9.- Los expedientes de solicitud de clasificacion de parte de 10s interesados para acogerse a 10s terminos de la presente ley, serin depositados en la oficina del Secretario de Estado de Turismo, la cual llevara un registro de dichas solicitudes en la forma que establezca el reglamento de CONFOTUR.
