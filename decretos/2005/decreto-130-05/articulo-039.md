@@ -1,0 +1,1 @@
+ARTICULO 39.- Si la decisión de la Autoridad Jerárquica Superior tampoco fuere satisfactoria para el solicitante, este podrá recurrir dicha decisión ante el Tribunal Superior Administrativo en el plazo de 15 días hábiles contados a partir de la notificación fehaciente de la decisión de la Autoridad Jerárquica Superior.

@@ -1,0 +1,1 @@
+ARTICULO 35.- Tanto el silencio del órgano requerido como su respuesta fuera de los plazos legales, como la ambigüedad, parcialidad o inexactitud de su respuesta, habilitarán la interposición de los recursos correspondientes.
