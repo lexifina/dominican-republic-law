@@ -1,12 +1,11 @@
-Artículo 1.— Se prohíbe la introducción al país, por cualquier
+Articulo 1.- Se prohibe la introduccibn a1 pais, por cualquier
 
-vía, de excrementos humanos o animales, basuras domiciliarias o
+via, de excrementos humanos o animales, basuras domiciliarias o
 municipales y sus derivados, cienos o lodos cloacales, tratados o
 
-no, así como desechos tóxicos provenientes de procesos industria-
-les, que contengan sustancias que puedan infectar, contaminar y/o
-degradar el medio ambiente y poner en peligro la vida y la salud
-de los habitantes, incluyendo entre ellos mezclas y combinaciones
-químicas, restos de metales pesados, residuos materiales radio-
-activos, ácidos y álcalis no determinados, bacterias, virus, huevos,
-larvas, esporas y hongos zoo y fitopatógenos,
+*
+
+
+337
+
+no, asi como desechos t6xicos provenientes de procesos industriales, que contengan sustancias que puedan infectar, contaminar )r/o degradar el medio ambiente y poner en pcligro la vida y la d u d de 10s hahitantes, incluyendo entre ellos mezclas y combinaciones quimicas, restos de metales pesados, residuos materiales radioactivos, icidos p Acalis no determinados, bacterias, virus, huevos, larvas, esporas y hongos LOO y fitopatbgenos.
