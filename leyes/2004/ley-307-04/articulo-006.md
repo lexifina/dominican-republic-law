@@ -1,0 +1,1 @@
+ARTICULO 6.- El CODOPESCA ejercera sus funciones en coordinacihn con las entidades competentes para la administracihn y manejo de 10s recursos naturales renovables y el medio ambiente, en especial, con la Secretaria de Estado de Medio Ambiente y Recursos Naturales.
