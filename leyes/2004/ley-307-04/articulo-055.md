@@ -1,0 +1,1 @@
+ARTICULO 55.- Las personas fisicas o juridicas con domicilio abierto en el pais que quieran dedicarse a la captura de especies ornamentales, deberin poseer una licencia de pesca otorgada por el CODOPESCA.
