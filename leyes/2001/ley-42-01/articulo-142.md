@@ -1,0 +1,7 @@
+Art. 142.- Corresponde a las autoridades de salud el control del cumplimiento de las disposiciones de esta ley, sus reglamentaciones y demás disposiciones legales que a sus efectos se dicten, y la aplicación de las medidas y los procedimientos que la ley establece para hacerlas efectivas, sin desmedro de las competencias y atribuciones inherentes a las autoridades judiciales y el ministerio público. Párrafo I.- Para los efectos señalados en el artículo anterior, son autoridades de salud: a) El Secretario de Estado de Salud Pública y Asistencia Social (SESPAS) y sus expresiones territoriales; b) El funcionario de más alto nivel de la SESPAS en cada una de las expresiones territoriales creadas en función de la aplicación de sus políticas;
+
+
+c) Sus delegados designados para el control general o particular de las materias y asuntos incluidos en esta ley, o para la solución de casos especiales o situaciones de emergencia.
+Párrafo II.- Los funcionarios que tengan asignadas tareas de control o inspección, se estimarán autoridades de salud sólo para realizar las inspecciones y tomar las medidas preventivas o de seguridad que la ley contempla, de acuerdo con los procedimientos establecidos administrativamente, y tendrán calidad de alguacil, de conformidad con los términos de la ley No. 476, del 2 de noviembre de 1964, que modifica el artículo 1 de la ley 5098, del 20 de marzo de 1959.
+TÍTULO II
+DE LAS MEDIDAS ADMINISTRATIVAS DE CARÁCTER PREVENTIVO Y DE SEGURIDAD
