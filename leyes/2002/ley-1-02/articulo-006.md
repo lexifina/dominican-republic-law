@@ -1,0 +1,2 @@
+ARTICULO 6.- Cualquier situación no prevista en la presente o en su reglamento, se regulará de conformidad con el Acuerdo de Aplicación del Artículo VI (Acuerdo “Antidumping”, AD), el Acuerdo sobre Subvenciones y Medidas Compensatorias (SMC) y el Acuerdo sobre Salvaguarda (SA) de la Organización Mundial del Comercio (OMC).
+PARRAFO.- Los asuntos procesales o las situaciones particulares que no se aborden de manera clara y específica en los mencionados acuerdos de la OMC, serán reglados supletoriamente por la legislación dominicana en materia administrativa o de otra índole.
