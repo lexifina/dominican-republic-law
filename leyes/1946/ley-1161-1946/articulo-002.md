@@ -1,0 +1,3 @@
+Art. 2.- Se considerara que el ganado vacuno hembra no es apto para la procreación en los siguientes casos:
+a) Cuando tenga dañado dos o mas tubos de la urbe; b) Cuando concibe pero por falta de aptitudes físicas no pueda parir
+normalmente o nace muerto el producto de la concepción; c) Cuando no concibe; d) Cuando por su edad o por sus muchos partos no es útil para la crianza; e) Cuando no produce leche suficiente para criar su hijo; f) Cuando sufre de derriengue u otra lesión incurable; g) Cuando por su degeneración notoria no es apropiado para la crianza; y h) Cuando su eliminación convenga a causa de enfermedad incurable.

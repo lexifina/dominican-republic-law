@@ -1,0 +1,1 @@
+Art.4.- Las infracciones a esta ley serán castigadas con multa de RD$25.00 a RD$100.00 por el Alcalde de la Común en que se cometa la infracción. En caso de reincidencia se impondrá además de la multa prisión de seis a sesenta días.
