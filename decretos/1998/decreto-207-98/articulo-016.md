@@ -1,0 +1,5 @@
+Artículo 16.- La opción exclusiva de explotación que consagra el Artículo 35 de la Ley a favor del concesionario de la exploración previa, se ampara en el trabajo y se reivindica a partir de uno o más depósitos en los que, a expensas del concesionario, se justifique una explotación comercial.
+Si al final del quinto y último año de la exploración, por razones intrínsecas del proceso exploratorio, las evaluaciones no llegaren el nivel suficiente para planificar una explotación racional, la opción exclusiva de explotación se prolongará mediante el otorgamiento de una nueva concesión de exploración, cubriendo el o los depósitos inconclusos. Esta concesión debe ser solicitada antes del vencimiento del término.
+La opción exclusiva otorga derecho a reclamación:
+a) Por desestimación no ajustada a la Ley y a este Reglamento.
+b) Frente a los funcionarios actuantes, por revelación y/o usufructo de los estudios deducidos, sin autorización escrita del concesionario, sin perjuicio de las responsabilidades civiles que procedan.
