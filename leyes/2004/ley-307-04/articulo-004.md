@@ -1,0 +1,1 @@
+ARTICULO 4.- El CODOPESCA tendra duracion indefinida y jurisdiccion en todo el territorio nacional y podra establecer estaciones de adrninistracion, investigacion, de extension y servicios pesqueros y desarrollo de la acuicultura en las zonas con mayor potencial pesquero.
