@@ -1,0 +1,2 @@
+ARTICULO 56.- La solicitud de la licencia para la captura de especies ornamentales debe hacerse por escrito y en la misma deben indicarse las especies, 10s sitios, las profundidades, metodos de capturas y cantidades a ser colectadas. Despues que un equipo tecnico del CODOPESCA haya evaluado 10s riesgos ecologicos de la captura, se determinara el otorgamiento o no de la licencia de pesca otorgada por el CODOPESCA.
+PARRAFO.. En aguas marinas ubicadas dentro de 10s limites de las areas protegidas se actuara de acuerdo a lo indicado en la ley que rige esos espacios.
