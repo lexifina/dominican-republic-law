@@ -1,0 +1,1 @@
+ARTICULO 10.- Cada municipio de la provincia de Santo Domingo elegira un sindico y un vicesindico. Tambien elegira un regidor por cada veinticinco mil (25,000) habitantes o fraccihn mayor de doce mil quinientos (12,500), con un minimo de cinco regidores por cada municipio.

@@ -1,0 +1,1 @@
+ARTICULO 11.- Promulgada la presente ley, el Poder Ejecutivo designara el Gobernador Civil, de conformidad con lo establecido en el Articulo 86 de la Constitucihn de la Republica. PARRAFO.. A 10s fines de implementar la presente ley, el Poder Ejecutivo designara las personas que considere necesarias, hasta que se elijan las autoridades, como establece la ley electoral vigente.
