@@ -1,0 +1,3 @@
+ARTICULO 205.- Calidad Habilitante. Los peritos deben ser expertos y tener título, expedido en el país o en el extranjero, habilitante en la materia relativa al punto sobre el cual son llamados a dictaminar, siempre que la ciencia, arte o técnica estén reglamentadas. En caso contrario debe designarse a personas de idoneidad manifiesta.
+
+No rigen las reglas de la prueba pericial para quien declare sobre hechos o circunstancias que conoció directamente aunque utilice para informar las aptitudes especiales que posee en una ciencia, arte o técnica. En este caso se aplican las reglas de la prueba testimonial.

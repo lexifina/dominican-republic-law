@@ -1,0 +1,3 @@
+ARTICULO 186.- Entrega de Cosas y Documentos. Secuestros. Los objetos y documentos relacionados con el hecho punible y los sujetos a confiscación o decomiso, relevantes para la investigación, son individualizados, tomados en depósito y conservados del mejor modo posible, salvo que la ley disponga su destrucción, en cuyo caso siempre se conserva una muestra que permita su examen.
+
+La persona que tenga en su poder objetos o documentos de los señalados precedentemente, está obligada a presentarlos y entregarlos, cuando le sea requerido. Si los objetos requeridos no son entregados se dispone su secuestro.
