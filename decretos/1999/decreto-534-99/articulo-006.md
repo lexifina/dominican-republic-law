@@ -1,0 +1,2 @@
+Articulo 6.- Cualquier firma precalificada que haya presentado una propuesta econhmica y que no hubiera resultado adjudicataria, podra impugnar la resolucihn de adjudicacihn, de acuerdo a las normas aplicables y conforme procedimiento establecido en 10s Terminos de Referencia elaborados para la fase de licitacihn.
+PARRAFO.. Toda impugnacihn presentada debera estar acompaiiada de una garantia cuya modalidad, procedimiento y monto sera establecido en 10s Terminos de Referencia.
