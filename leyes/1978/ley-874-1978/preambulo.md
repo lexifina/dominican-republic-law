@@ -1,0 +1,11 @@
+Ley No. 874, que crea el Estatuto y Escalafón del Docente
+
+EL CONGRESO NACIONAL
+En Nombre de la República
+
+HA DADO LA SIGUIENTE LEY:
+NUM. 874
+CAPITULO I
+
+DEL ESTATUTO DEL DOCENTE Y SU CAMPO
+DE APLICACION
