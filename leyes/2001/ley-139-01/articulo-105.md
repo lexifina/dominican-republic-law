@@ -1,0 +1,1 @@
+Art. 105.- Se otorga un plazo de tres (3) meses a las instituciones que integran el Consejo Nacional de Educación Superior, Ciencia y Tecnología (CONESCT) para designar sus representantes ante ese organismo.
