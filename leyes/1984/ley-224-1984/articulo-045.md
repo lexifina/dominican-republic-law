@@ -1,0 +1,1 @@
+Articulo 45.- La infraccion por parte de 10s reclusos de cualquiera de 10s preceptos de la presente ley y de 10s reglamentos que para su conveniente ejecucibn se dictaren, constituiri falta disciplinaria y seri sancionada con las medidas que se establecen m i s adelante.
