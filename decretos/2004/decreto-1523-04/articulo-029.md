@@ -1,0 +1,4 @@
+ARTICULO 29.- El Secretario de Estado de Finanzas podra autorizar a las Instituciones Descentralizadas o Autonomas no Financieras a contraer deudas con el Banco de Reservas y el resto del sistema financier0 de la Republica Dominicana en 10s terminos del articulo 26, solamente en aquellos casos en 10s que se verifiquen 10s siguientes requisitos:
+1 El prestamo que se autoriza este destinado a financiar un gasto que cuente con balance de apropiacion disponible en su presupuesto.
+2 El financiamiento que se autoriza se cancele dentro del ejercicio presupuestario vigente, a cuyo efecto la Institucion solicitante debera presentar a la Secretaria de Estado de Finanzas un flujo de caja en donde se contemple el pago de 10s servicios de la deuda.
+3 Las condiciones financieras del prestamo Sean compatibles con las condiciones financieras a las que accede el Gobierno Central.
