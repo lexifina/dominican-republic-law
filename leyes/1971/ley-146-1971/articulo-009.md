@@ -1,0 +1,1 @@
+Art. 9.- Las concesiones mineras no podrán otorgarse a gobiernos extranjeros ni directamente ni por intermedio de personas físicas o jurídicas. En casos debidamente justificados y previa aprobación del Congreso Nacional, el Poder Ejecutivo podrá celebrar acuerdos especiales con empresas mineras extranjeras parcial o totalmente estatales.

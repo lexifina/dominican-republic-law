@@ -1,0 +1,1 @@
+Art. 105.- Se consideran contratos entre particulares relativos a la minería las transferencias de préstamos, hipotecas, prendas, constitución y disolución de sociedades, promesas de traspaso y otros que tengan por objeto directo la adquisición, comercio o disfrute de las concesiones de exploración, de explotación y de plantas de beneficio, o derechos inherentes a ellas.
