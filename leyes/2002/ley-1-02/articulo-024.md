@@ -1,0 +1,1 @@
+ARTICULO 24.- En materia de aplicación de medidas de salvaguarda, la Comisión entenderá por “daño grave” un menoscabo general significativo de la situación de una rama de producción nacional. Asimismo, por “amenaza de daño grave” entenderá la clara inminencia de un daño grave basada en hechos y no simplemente en alegaciones , conjeturas o posibilidades remotas.
