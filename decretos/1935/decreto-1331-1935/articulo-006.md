@@ -1,0 +1,1 @@
+Art. 6.- La Secretaría de Estado de Comercio e Industria dictará las instrucciones que fueren necesarias para prescribir a los interesados la manera técnica como deberá hacerse y comprobarse la fermentación del tabaco destinado a la exportación.
