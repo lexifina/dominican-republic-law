@@ -1,0 +1,1 @@
+ARTICULO 37.- El CODOPESCA podra coordinar trabajos de investigacihn con otras instituciones del gobierno u otras entidades de la sociedad civil nacionales o internacionales, que hayan demostrado capacidad en la investigacihn en esta area.
