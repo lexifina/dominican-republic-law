@@ -1,0 +1,1 @@
+Articulo 26.- LA PAZ.- Todos 10s y las jovenes dominicanos/as tienen derecho a vivir en un ambiente de paz, seguridad y respeto que permita su desarrollo. El Estado Dominicano dispondra de 10s recursos y medios necesarios que permitan el ejercicio de este derecho.

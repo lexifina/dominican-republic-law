@@ -1,0 +1,1 @@
+Articulo 25.- EMPLE0.- Todos 10s y las jovenes dominicanos/as tienen derecho a incorporarse en las distintas actividades y ramas productivas, asi como tener acceso a empleos justos y estables que permitan su sustento y desarrollo, para lo cual el Estado velara, a fin de que no Sean objeto de ninguna discrirninacion, por su condicion de jovenes.

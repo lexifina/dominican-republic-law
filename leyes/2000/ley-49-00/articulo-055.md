@@ -1,0 +1,1 @@
+Articulo 55.- A 10s 60 dias, luego de promulgada la presente ley, se presentara a1 Poder Ejecutivo el reglamento de cobertura, composicihn y funcionamiento de la Secretaria y tambien el del Organo Asesor Nacional de la Juventud.

@@ -1,0 +1,1 @@
+Articulo 20.- EDUCACI0N.- Todos 10s y las jovenes dominicanos/as tienen derecho a la educacion formal regulada por el Estado, por lo que es responsabilidad del Estado Dominicano disponer de 10s recursos que fueren necesarios a 10s fines de garantizar este derecho.

@@ -1,0 +1,1 @@
+Articulo 7.- SITUACION ESPECIAL.- A 10s fines de la presente ley, es aquella condicion o estado biologico, psicologico, social, economico o legal que impide o limita la participacion y/o articulacion de 10s y las jovenes en forma individual o colectiva a 10s procesos relativos a1 desarrollo integral y a1 goce de 10s derechos civiles o politicos que les corresponden.
