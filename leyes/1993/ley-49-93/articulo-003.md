@@ -1,0 +1,1 @@
+Art. 3.- El Paraje La Altagracia queda elevado a la categoria de Seccion y sus Parajes seran 10s siguientes: Suriel, El Cafe, Haiti, El Paragua, La Escuchadera, La Canelilla, Cruz de Cuaba, Montellano y Josofa.
