@@ -1,0 +1,1 @@
+Art. 15.- Al iniciar la ordena, deberán separarse los tres primeros chorros de leche en cada cuarto, a fin de desechar la leche que presente caracteres anormales. Esta deberá ser recolectada en recipientes especiales.
