@@ -1,0 +1,2 @@
+Artículo 16.- Para obtener su reacreditación, el veterinario no tendrá necesariamente que participar en las sesiones de CapacitaciónEvaluación, siempre y cuando dicha solicitud se corresponda con el Módulo de Actividad y Sub-Dirección Regional Pecuaria para la cual estaba acreditado, y sea efectuada dentro del período de un año posterior a la fecha de vencimiento de la acreditación o reacreditación anterior y la Dirección General de Ganadería no establezca lo contrario.
+CAPITULO IV DEL PROCESO DE CAPACITACION-EVALUACION
