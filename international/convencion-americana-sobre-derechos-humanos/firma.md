@@ -1,0 +1,1 @@
+EN FE DE LO CUAL, los Plenipotenciarios infrascritos, cuyos plenos poderes fueron hallados de buena y debida forma, firman esta Convención, que se llamará "PACTO DE SAN JOSE DE COSTA RICA", en la ciudad de San José, Costa Rica, el veintidós de noviembre de mil novecientos sesenta y nueve.
