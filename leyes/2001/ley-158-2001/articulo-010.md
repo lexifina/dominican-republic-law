@@ -1,0 +1,1 @@
+ARTICULO 10.- Los expedientes sometidos a1 conocimiento del Consejo de Fomento Turistico deberan ser aprobados o rechazados, con motivaciones razonables, en un periodo que no excedera, en total, 10s sesenta (60) dias.
