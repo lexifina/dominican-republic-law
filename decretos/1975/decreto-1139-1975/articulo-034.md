@@ -1,0 +1,1 @@
+Art. 34.- La leche recibida y aceptada en las condiciones anteriores, deberá ser pasteurizada inmediatamente o a lo sumo dentro de las 6 horas siguientes a su recepción, siempre que ella mantenga es estanques cerrados y refrigerados a una temperatura no superior a 5° C.
