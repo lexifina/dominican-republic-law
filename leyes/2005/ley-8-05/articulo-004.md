@@ -1,0 +1,1 @@
+ARTICULO 4.- Administración de la jurisdicción. Para el manejo integral de la Jurisdicción Inmobiliaria los servicios comunes y administrativos serán prestados por la administración general cuyo titular será designado por la Suprema Corte de Justicia.
