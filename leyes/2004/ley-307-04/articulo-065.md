@@ -1,0 +1,2 @@
+ARTICULO 65.- En las aguas de 10s lagos, lagunas, estanques y presas, queda prohibida la utilizacion de redes de enmalle cuya malla sea menor de 10 cm. o cuya longitud sea mayor de 75 m.
+PARRAFO.. La aplicacion de cualquier medida, en cuanto a artes y medios de pesca, debera coordinarse con la Direccion Nacional de Parques, cuando 10s cuerpos de aguas internas se encuentren dentro de las areas naturales protegidas.

@@ -1,0 +1,1 @@
+ARTICULO 36.- Los programas de investigacihn y de capacitacihn que se implementan en el CODOPESCA deberan estar dirigidos a garantizar la produccihn sostenible, tanto de 10s sistemas de aguas dulces como marino costero.
