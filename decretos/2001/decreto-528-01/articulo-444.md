@@ -1,0 +1,1 @@
+Artículo 444.- La sección de amasijo tendrá una altura mínima de 3.5 metros. Las bateas, bancos y demás útiles que se emplean en la elaboración de pan deben ser lisos y sin grietas, y se mantendrán en constante y perfecto aseo.

@@ -1,0 +1,1 @@
+Artículo 102.- "Mantecado" es el helado preparado con leche entera pasteurizada, leche entera en polvo, huevos y vainilla. La cantidad de grasa de leche no será inferior a sesenta gramos por litro de helado, y deberá contener por lo menos 0.1 % (un décimo por ciento) del colesterol. En su elaboración no se permitirá la adición de colorante.

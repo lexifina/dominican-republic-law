@@ -1,0 +1,2 @@
+Artículo 62.- Las bebidas analcohólicas preparadas a base de azúcares, esencias naturales, ácidos orgánicos y colorantes autorizados, se denominarán "Artificiales". Si la bebida artificial imita una natural, el nombre de ésta irá a continuación de la palabra Imitación", con los mismos caracteres, dimensiones, realce y coloración del nombre de a bebida.
+Ejemplo: "Bebida de Imitación basada en esencia de frutas, azúcar, colorantes autorizados y anhídrido carbónico".

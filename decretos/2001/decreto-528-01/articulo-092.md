@@ -1,0 +1,1 @@
+Artículo 92.- Los aguardientes, según su origen, tendrán denominaciones propias, y deberán corresponder a las especificaciones que en cada caso determinará la Secretaría de Estado de Salud Pública y Asistencia Social (SESPAS).
