@@ -1,0 +1,1 @@
+ARTICULO 4.- El paraje Cerro de Navas, de la seccihn El Higo, municipio de Luperhn, se eleva a la categoria de seccihn y pasara a formar parte del distrito municipal de Belloso, municipio de Villa Isabela, y estara integrada por 10s siguientes parajes: Los Conucos, Cerro de Navas y La Vereda.

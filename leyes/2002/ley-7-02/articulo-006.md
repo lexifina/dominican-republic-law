@@ -1,0 +1,1 @@
+ARTICULO 6.- El distrito municipal de Estero Hondo, municipio de Villa Isabela, limita a1 Norte, con el Ocean0 Atlantico; a1 Oeste, con el limite provincial de Montecristi y Caiiada de El Papayo; a1 Sur, con la Cordillera Septentrional y el limite provincial de Montecristi; a1 Este, con el Rio Los Pilones, hasta el cementerio de la seccihn la Jaiba, del municipio Villa Isabela.
