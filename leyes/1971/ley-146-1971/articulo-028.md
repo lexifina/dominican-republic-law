@@ -1,0 +1,1 @@
+Art. 28.- Es de interés primordial del Estado la exploración del territorio nacional, con el fin de descubrir yacimientos de substancias minerales para su ulterior explotación y aprovechamiento económico.

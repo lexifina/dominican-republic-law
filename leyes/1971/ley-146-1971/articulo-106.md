@@ -1,0 +1,1 @@
+Art. 106.- Los contratos que tengan validez ante terceros deberán estar inscritos en el Registro Público de derechos Mineros, Esta inscripción deberá ser hecha asimismo, en el Certificado de Titulo correspondiente cuando se trate de terrenos registrados conforme a la Ley de Registro de Tierras.
