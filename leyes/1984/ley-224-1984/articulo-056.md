@@ -1,0 +1,1 @@
+Articulo 56.- El trabajo penitenciario estari encaminado fundamentalmente a la rehabilitacion del rccluso y en su planificacion y administracibn se considerari dicha circunstancia y no el beneficia pecuniario del Estado.

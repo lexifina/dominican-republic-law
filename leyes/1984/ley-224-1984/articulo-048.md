@@ -1,0 +1,1 @@
+Articulo 48.- Las medidas disciplinarias se aplicarin despuks de una investigacion sumaria de 10s hechos, efectuada por el director del establecimiento o por quien lo represente. En todo cas0 deberi oirse a1 recluso.

@@ -1,0 +1,1 @@
+Articulo 35.- Los reclusos podrin recibir, con la frecuencia que determinen 10s reglamentos, visitas de sus parientes, abogados, curadores, amigos de buena reputacibn, o de personas representantes de organismos o instituciones oficiales o privadas que se interesen por su proteccibn y rehabilitacibn.
