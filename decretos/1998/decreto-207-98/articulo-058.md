@@ -1,0 +1,1 @@
+Artículo 58.- Cuando la causa de la oposición fuere la afectación de una prioridad. el oponente deberá presentar adjunto a su recurso una copia de la denuncia o de la solicitud que la origina, con la fe de su registro y el plano de ubicación correspondiente.
