@@ -1,0 +1,1 @@
+Art. 134.- En coordinación con las instituciones correspondientes, creadas al efecto por las leyes y demás disposiciones legales, la SESPAS ejercerá la reglamentación y el control bioético y sanitario de la disposición de tejidos, órganos y cadáveres de seres humanos.
