@@ -1,0 +1,2 @@
+Articulo 1.- La Seccion El Cachon, del municipio de Barahona, queda elevada a la categoria de Distrito Municipal. En lo adelante se denominara Distrito Municipal El Cachon, y tendra 10s limites siguientes:
+Norte: Distrito Municipal de Fundacion, Seccion Pescaderia y el Rio Yaque del Sur. Sur: Seccion La Guizara y paraje Palo Bonito. Este: Municipio de Barahona y el lugar Cruce de Cabral. Oeste: Municipio de Cabral y la Seccion La Peiiuela.
