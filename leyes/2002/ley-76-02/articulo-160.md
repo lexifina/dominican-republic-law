@@ -1,0 +1,1 @@
+ARTICULO 160.- Extradición. La extradición se rige por la Constitución, las normas de los tratados, convenios y acuerdos internacionales adoptados por los poderes públicos y su ley especial en aquello que no se oponga a este código.
