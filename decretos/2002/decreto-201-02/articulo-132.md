@@ -1,0 +1,1 @@
+Artículo132.- Pueden ser objeto de depósito los valores inscritos en el Registro, los que emita o garantice el Gobierno, el Banco Central de la República Dominicana, los que emitan los bancos y entidades financieras y los que autorice la Superintendencia mediante disposiciones de carácter general.
