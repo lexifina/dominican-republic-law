@@ -1,0 +1,1 @@
+Articulo 4.- Las normas de la presente ley y 10s reglamentos correspondientes se aplicaran a 10s reclusos sin que pueda hacerse discriminaciones o estableterse diferencias de tratamiento fundadas en prejuicios de raza, color, religion, nacionalidad, clase social y opinion politica del interno.
