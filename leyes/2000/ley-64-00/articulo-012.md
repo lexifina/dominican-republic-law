@@ -1,0 +1,1 @@
+Artículo 12.- La formulación de las políticas sobre los recursos naturales y el medio ambiente tendrá en cuenta el resultado del proceso de investigación científica. No obstante, las autoridades ambientales y los particulares darán aplicación al principio de precaución.

@@ -1,0 +1,1 @@
+Artículo 194.- Se transfieren a la Secretaría de Estado de Medio Ambiente y Recursos Naturales las atribuciones conferidas a la Secretaría de Estado de Agricultura por la Ley de Pesca No.5914, del 22 de mayo de 1962.
