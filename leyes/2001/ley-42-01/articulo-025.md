@@ -1,0 +1,1 @@
+Art. 25.- La SESPAS, como entidad rectora del Sistema Nacional de Salud, utilizará los convenios de gestión para asignar y reasignar recursos a expresiones desconcentradas de su gestión, así como a entidades descentralizadas de la administración del Estado.

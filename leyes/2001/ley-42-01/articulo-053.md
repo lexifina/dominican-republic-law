@@ -1,0 +1,4 @@
+Art. 53.- Los establecimientos industriales de trabajo que no cumplan con los reglamentos o que constituyan peligro, incomodidad o insalubridad para la vecindad, serán clausurados por la autoridad de salud o la autoridad ambiental, en el caso de que el peligro se derive del incumplimiento de normas o disposiciones ambientales. Sus propietarios o administradores quedan obligados a cumplir las órdenes o instrucciones que la autoridad competente les dé para eliminar o mitigar la insalubridad o riesgo que produzcan a causa de su operación. Dichos establecimientos industriales deberán suspender sus operaciones hasta que se hayan cumplido los requisitos reglamentarios exigidos por estas instituciones.
+Párrafo.- La SESPAS, en coordinación con la Secretaría de Estado de Medio Ambiente y demás instituciones competentes, elaborará la reglamentación aplicable.
+SECCIÓN VII
+DE LA URBANIZACIÓN Y CONSTRUCCIÓN DE EDIFICIOS

@@ -1,0 +1,1 @@
+Art. 7.- El Sistema Nacional de Salud de la República Dominicana tiene por objeto promover, proteger, mejorar y restaurar la salud de las personas y comunidades; prevenir las enfermedades y eliminar inequidades en la situación de salud y accesibilidad de los servicios, garantizando los principios fundamentales consagrados en esta ley.
