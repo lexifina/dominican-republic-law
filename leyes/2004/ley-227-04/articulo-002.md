@@ -1,0 +1,1 @@
+ARTICULO 2.- La Seccihn La Siembra, del Municipio de Padre Las Casas, Provincia de Azua, queda elevada a Distrito Municipal, con el nombre de Distrito Municipal La Siembra; su cabecera sera el pueblo La Siembra.
