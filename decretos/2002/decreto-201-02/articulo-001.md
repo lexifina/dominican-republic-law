@@ -1,0 +1,1 @@
+Artículo 1.- Las disposiciones contenidas en el presente Reglamento requerirán del mismo nivel de cumplimiento que la Ley de Mercado de Valores (en lo adelante la Ley), por parte de la Superintendencia de Valores (en lo adelante la Superintendencia) y los entes participantes en el mercado de valores.
