@@ -1,0 +1,2 @@
+Artículo 1.- Se prohíbe a toda persona física o moral tirar desperdicios sólidos y de cualesquiera naturaleza en calles, aceras, contenes, parques, carreteras, caminos, balnearios, mares, ríos, cañadas, arroyos y canales de riego, playas, plazas y otros sitios de esparcimiento y demás lugares públicos.
+PARRAFO.- Se prohíbe tirar basuras en las cañadas excepto en aquellas que los ayuntamientos determinen y acondicionen para tales fines.
