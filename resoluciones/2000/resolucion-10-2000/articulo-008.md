@@ -1,0 +1,6 @@
+Artículo 8.- La Sub-Dirección Regional Pecuaria, una vez recibida la solicitud de Acreditación, tramitará toda la documentación en la forma siguiente:
+a) Original, 1ra., 2da., y 3ra. copia a la División de Acreditación del Departamento de Sanidad Animal de la Dirección General de Ganadería. La 4ta. copia quedará en la Sub-Dirección Regional Pecuaria para control y seguimiento. La quinta copia será suministrada al solicitante, debidamente firmada y fechada, para que sirva como constancia de depósito.
+
+
+b) La División de Acreditación del Departamento de Sanidad Animal de la Dirección General de Ganadería, una vez recibido el expediente procederá a realizar las investigaciones de lugar y a organizar, coordinar y desarrollar las Sesiones de Capacitación-Evaluación correspondientes.
+c) Una vez completado y aprobado por el solicitante su programa de capacitación-evaluación, se procederá a la firma conjunta de un Convenio de Cooperación Técnica entre el solicitante y la SEA, procediendo luego la División de Acreditación a realizar las gestiones para confeccionar su Carnet de Identificación y Registro como Veterinario Acreditado a los Servicios Veterinarios Oficiales de la SEA, completándose el expediente y remitiéndose copias del mismo a la SubDirección Regional Pecuaria correspondiente, a la ADMV y al veterinario acreditado.
