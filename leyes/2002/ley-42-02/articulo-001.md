@@ -1,0 +1,1 @@
+ARTICULO 1.- La jurisdiccion de Cabarete, comprendida dentro del municipio de Sosua, provincia Puerto Plata, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal de Cabarete.
