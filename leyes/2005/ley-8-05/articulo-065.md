@@ -1,0 +1,1 @@
+ARTICULO 65.- Prueba pericial. En caso de que se ordene un peritaje dentro de un proceso judicial ante esta jurisdicción, el juez designará un perito oficial y las partes podrán nombrar, a su costo, los peritos que estimen convenientes, los cuales deben ser juramentados por el tribunal.
