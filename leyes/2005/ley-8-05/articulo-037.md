@@ -1,0 +1,1 @@
+ARTICULO 37.- Efectos del desistimiento. Cuando el desistimiento es aceptado, implica de pleno derecho el consentimiento de que las cosas sean repuestas, de una y otra parte, en el mismo estado en que se encontraban antes de la acción.
