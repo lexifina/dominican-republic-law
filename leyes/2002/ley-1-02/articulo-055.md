@@ -1,0 +1,4 @@
+ARTICULO 55.- La Comisión procederá a autorizar un reembolso a los exportadores sometidos al derecho “antidumping”, cuando pueda comprobarse que el margen de “dumping” en las importaciones realizadas después del cierre del procedimiento,
+
+es inferior al margen de “dumping” en las importaciones que fueron objeto de investigación efectuadas durante el año anterior al procedimiento de lugar.
+PARRAFO.- La devolución del derecho pagado en exceso del margen real de “dumping” se efectuará normalmente en un plazo de 12 meses, y en ningún caso de más de 18 meses, a contar de la fecha en que el importador del producto sometido al derecho “antidumping” haya presentado una petición de devolución debidamente apoyada por pruebas. Normalmente la devolución autorizada se hará en un plazo de 90 días, contados a partir de la decisión a que se hace referencia anteriormente.
