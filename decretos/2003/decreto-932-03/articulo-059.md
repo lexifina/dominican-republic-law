@@ -1,0 +1,1 @@
+ARTICULO 59.- Los bienes de cualquier naturaleza donados por países y organismos internacionales, instituciones públicas y privadas o personas físicas o jurídicas para atender situación de desastre declarada se destinarán, en cuanto sea posible, conforme a la ejecución del plan de acción específico a atender situaciones y requerimientos previamente señalados por la CNE.

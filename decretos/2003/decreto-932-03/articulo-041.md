@@ -1,0 +1,3 @@
+ARTÍCULO 41.- Cuando en razón de que una propiedad constituya un peligro para la población, cuando su ocupación no hubiese sido autorizada por su propietario, poseedor o tenedor y cuando la misma sean necesarias como servidumbres para brindar auxilio a personas afectadas o para dar derecho de vía o paso, la CNE solicitará al Señor Presidente de la República declarar de utilidad pública dicha propiedad.
+
+PÁRRAFO: Las propiedades afectadas por órdenes de ocupación o expropiación solo podrán ser usadas en el auxilio de los damnificados por la situación de desastre de que se trate. Bajo ninguna circunstancia podrá ser donada, transferida de cualquier otra forma utilizada o usufructuada por otra persona o en otra actividad que no sea la de servicio público.
