@@ -1,0 +1,2 @@
+ARTICULO 35.- El Departamento de Credit0 Publico de la Secretaria de Estado de Finanzas, informara mensualmente y con la debida antelacion a la Tesoreria Nacional, acerca de 10s requerimientos de divisas para el pago del servicio de la Deuda Publica del mes siguiente, a 10s efectos de que la Tesoreria Nacional proceda a programar 10s pagos y de ser necesario instrumentar gradualmente la compra de divisas.
+CAPITULO VI1 Disposiciones Generales
