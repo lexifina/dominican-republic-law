@@ -1,0 +1,3 @@
+Artículo 169.- Sin perjuicio de las sanciones que señale la ley, todo el que cause daño al medio ambiente o a los recursos naturales, tendrá responsabilidad objetiva por los daños que pueda ocasionar, de conformidad con la presente ley y las disposiciones legales complementarias. Asimismo estará obligado a repararlo materialmente, a su costo, si ello fuere posible, e indemnizarlo conforme a la ley.
+
+Párrafo.- La reparación del daño consiste en el restablecimiento de la situación anterior al hecho, en los casos que sea posible, en la compensación económica del daño y los perjuicios ocasionados al medio ambiente o a los recursos naturales, a las comunidades o a los particulares.
