@@ -1,0 +1,1 @@
+Artículo 31.- Para el pago de regalía de exportación o impuesto mínimo previsto en el Artículo 119 de la Ley, se considerará sustancia mineral en estado natural aquella que no ha sufrido transformación en su forma o en su sustancia.

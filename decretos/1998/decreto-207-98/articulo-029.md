@@ -1,0 +1,1 @@
+Artículo 29.- La transferencia causada por la muerte del concesionario debe ser notificada a la Dirección General de Minería por el o los sucesores, aportando la documentación que acredite su calidad. Si el titular de la concesión es una persona física, a los sucesores les será aplicada la disposición del Artículo 1 12 de la Ley.
