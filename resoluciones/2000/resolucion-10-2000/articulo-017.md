@@ -1,0 +1,1 @@
+Artículo 17.- El veterinario solicitante al SNA recibirá formación específica en el Módulo de Actividad para la cual solicita acreditación, debiendo aprobar las evaluaciones elaboradas para cada Módulo.
