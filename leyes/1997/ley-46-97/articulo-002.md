@@ -1,0 +1,3 @@
+Artículo 2.- Si, por cualquier razón, no se produjese dicha entrega, el Administrador General del Banco de Reservas, transferirá de la Cuenta República Dominicana las partidas correspondientes que figuren apropiadas en el Presupuesto de Ingresos y Ley de Gastos Públicos, a la cuenta del Senado, de la Cámara de Diputados y de
+
+la Suprema Corte de Justicia, a requerimiento escrito del Presidente del Senado y del Secretario, o del Presidente de la Cámara de Diputados y del Secretario, o del Presidente de la Suprema Corte de Justicia y del Secretario de la Suprema Corte de Justicia, según sea el caso.
