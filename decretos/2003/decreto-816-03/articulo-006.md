@@ -1,0 +1,1 @@
+Artículo 6.- Independientemente de las sanciones que hubiere lugar, la percepción de precios superiores a los aprobados producirá, en todo caso, la obligación inmediata de restituir lo indebidamente percibido.
