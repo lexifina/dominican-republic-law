@@ -1,0 +1,1 @@
+ARTICULO 8.- Si la victima o persona objeto del trifko ilicito de migrantes o trata de personas, colabora o proporciona la identidad de manera cierta de 10s organizadores de dicha actividad o aporta datos para su captura, podra, por orden motivada del ministerio publico, ser excluido de la persecucion de la accion penal. DE LA ASISTENCIA Y PROTECCION A LAS VICTIMAS
