@@ -1,0 +1,1 @@
+Articulo 29.- DEBERES.- Es deber de todos 10s y las jovenes dominicanos/as, respetar y cumplir la Constitucion de la Republica, asi como acatar las leyes nacionales, respetar 10s derechos de 10s demis segmentos poblaciones en el marco de la convivencia pacifica, tolerante y solidaria que permita el desarrollo de la Nacion. TITULO QUINT0 DEL SISTEMA NACIONAL DE JUVENTUD
