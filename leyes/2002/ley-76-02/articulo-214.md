@@ -1,0 +1,3 @@
+ARTICULO 214.- Auxilio Judicial. El juez o el ministerio público, según la naturaleza del acto, puede ordenar la presentación o el secuestro de cosas y documentos, así como la comparecencia de personas, si es necesario para llevar a cabo las operaciones de peritaje. También puede requerir al imputado y a otras personas que confeccionen el cuerpo de escritura, graben su voz o lleven a cabo operaciones semejantes.
+
+Cuando la operación sólo pueda ser ejecutada voluntariamente por la persona requerida y ella rehúse colaborar, se deja constancia de su negativa y se dispone lo necesario para suplir esa falta de colaboración.

@@ -1,0 +1,1 @@
+ARTICULO 403.- Prohibición. Los jueces que pronunciaron o concurrieron a dictar la decisión recurrida no pueden conocer del recurso, salvo el caso de la oposición, ni intervenir en el conocimiento del nuevo juicio, cuando éste procede.

@@ -1,0 +1,1 @@
+ARTICULO 350.- Desarrollo del Debate. El debate sobre la pena se realiza conforme a las reglas del juicio. El presidente concede la palabra a las partes para que aleguen sobre la pena aplicable. El imputado puede presentar pruebas de circunstancias atenuantes, aunque no estén previstas en la ley.
