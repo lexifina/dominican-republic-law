@@ -1,0 +1,2 @@
+Art. 140.- Todas las solicitudes serán inscritas en la Dirección General de Minería en el acto mismo de su presentación y en presencia del interesado, sin perjuicio de que no surta efecto si no llenan los requisitos prescritos en esta ley.
+La inscripción se hará en un libro especial aparte de los del registro Público de Derechos Mineros, indicando la fecha y hora exacta de su presentación y se le devolverá al interesado una copia de la solicitud firmada por el funcionario actuante y el Director o Subdirector de Minería.

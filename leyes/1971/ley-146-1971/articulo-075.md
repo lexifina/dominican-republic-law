@@ -1,0 +1,1 @@
+Art. 75.- Es obligación de todo concesionario el pago de las patentes anuales, regalías e impuestos sobre la renta que corresponda, bajo sanción de caducidad. El concesionario debe entregar a la Dirección General de Minería una constancia de dichos pagos.
