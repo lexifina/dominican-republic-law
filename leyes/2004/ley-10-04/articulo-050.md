@@ -1,0 +1,1 @@
+Articulo 50.- Responsabilidad directa. Los servidores de las entidades y organismos del sector publico que administren recursos financieros o tengan a su cargo el us0 o custodia de recursos materiales, seran responsables hasta por culpa leve de su perdida y menoscabo.
