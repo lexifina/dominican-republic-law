@@ -1,0 +1,1 @@
+Artículo 51.- Sin perjuicio de los derechos de propiedad intelectual, todo aquel que realice una investigación o trabajo sobre el medio ambiente y los recursos naturales, entregará un ejemplar de la investigación o estudio a la Secretaría de Estado de Medio Ambiente y Recursos Naturales.
