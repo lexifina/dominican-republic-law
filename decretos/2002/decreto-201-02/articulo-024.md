@@ -1,0 +1,1 @@
+Artículo 24.- Los auditores externos inscritos en el Registro que auditen los estados financieros de los sujetos que tengan acceso a información privilegiada, deberán pronunciarse acerca de los mecanismos de control interno que éstos impongan con el fin de velar por esta disposición.
