@@ -1,0 +1,1 @@
+Art. 3.- El derecho de explorar, explotar o beneficiar las substancias minerales se adquiere originalmente del Estado, mediante concesiones o contratos otorgados conforme a las prescripciones de esta ley.

@@ -1,0 +1,1 @@
+Art. 4.- El petróleo y demás hidrocarburos y las aguas minero-medicinales y las gravas y arenas que constituyen materiales de construcción quedan exceptuados de las disposiciones de esta ley, los cuales se rigen por leyes especiales.

@@ -1,0 +1,1 @@
+Art. 46.- Cuando entre dos o más concesiones mineras vecinas quede un espacio libre que no permita completar una hectárea minera, ese espacio formará una demasía, la cual podrá ser otorgada por la Secretaría de Industria y Comercio al primero de los concesionarios colindantes que la solicite a la Dirección General de Minería.

@@ -1,0 +1,1 @@
+Art. 62.- Ninguna autoridad podrá ordenar la suspensión de trabajos mineros dentro del área de una concesión, bajo sanción de pago de daños y perjuicios ocasionados al concesionario, salvo casos de invasión de área superficial o subterránea, o cuando así lo exija el orden público, y la salud y vida de los trabajadores.

@@ -1,0 +1,1 @@
+Art. 10.- La concesión minera se reputa un inmueble, incluyendo los bienes destinados a sus operaciones como las instalaciones, maquinarias, aparatos, instrumentos, vehículos, animales y cuantas cosas se utilicen para el fin económico de la concesión. aunque se hallen fuera de su perímetro.

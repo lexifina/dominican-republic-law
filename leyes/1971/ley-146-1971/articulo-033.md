@@ -1,0 +1,1 @@
+Art. 33.- La hectárea minera, que es la unidad de medida de las concesiones de exploración, constituye un sólido de profundidad indefinida limitado en el terreno por los cuatro planos verticales correspondientes a un cuadrado horizontal de cien (100) metros por lado.

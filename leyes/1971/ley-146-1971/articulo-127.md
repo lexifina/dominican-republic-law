@@ -1,0 +1,1 @@
+Art. 127.- La exención de impuesto sobre la renta sobre los ingresos que perciban entidades extranjeras por concepto de intereses ganados en operaciones de créditos minerometalúrgicos, solo será otorgada por el Poder Ejecutivo.
