@@ -1,0 +1,1 @@
+Articulo 8.- Queda suprimido el Consejo Tecnico y Administrativo para la proteccion Costero Marina, creado mediante el Decreto No. 112-95, del 12 de mayo de 1995, y sus atribuciones pasaran a ser desarrolladas por el Instituto NacionaI de Proteccion Ambiental.
