@@ -1,0 +1,1 @@
+Articulo 3.- J0VENES.- Para 10s fines de la presente ley se consideran como jovenes las personas con edades comprendidas entre 10s 15 y 35 aiios. Esta clasificacion no sustituye ni contraviene definiciones adoptadas en otros textos juridicos en vigencia.
