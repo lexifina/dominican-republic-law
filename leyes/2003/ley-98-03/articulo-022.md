@@ -1,0 +1,1 @@
+ARTICULO 22.- El Consejo podra sesionar de manera ordinaria en pleno, y de manera extraordinaria, por sectores de inversion y/o exportacihn para tratar temas pertinentes a las distintas areas de exportacihn e inversion que maneja el Centro. Las decisiones que se tomen en las reuniones sectoriales deberan ser sometidas a la aprobacihn del Consejo Directivo.
