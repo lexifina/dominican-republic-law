@@ -1,0 +1,2 @@
+Art. 75.- La mantequillas serán elaboradas en plantas destinadas exclusivamente para este objeto y cumplirán con todas las disposiciones que para locales de alimentos de establecen en el presente reglamento.
+La plantas se elaboración de panificar y envasado de mantequilla deberán contar con una cámara de refrigeración con capacidad adecuada y que mantenga en su interior una temperatura no superior a 0° C.
