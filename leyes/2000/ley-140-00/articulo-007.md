@@ -1,0 +1,1 @@
+ARTICULO SEPTIMO.. El Poder Ejecutivo, la Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia y la Junta Central Electoral adoptaran todas las medidas de caracter administrativo, necesarias para la ejecucion de la presente ley.
