@@ -1,0 +1,2 @@
+ARTICULO 34.- El organismo requerido solo podrá negarse a brindar la información objeto de la solicitud, en forma escrita y con razones fundadas, si se verifica que esta información es inexistente, o que esta incluida dentro de alguna de las excepciones previstas en la Ley General de Libre Acceso a la Información Pública. Esta denegatoria deberá ser comunicada al solicitante en el plazo de cinco (5) días laborables, contados a partir del día de la recepción de la solicitud.
+10
