@@ -1,0 +1,1 @@
+Artículo 355.- Los alimentos se despacharán en lo posible utilizando material desechable; en caso contrario, deberá ser de material inalterable y lavado con agua potable circulante y jabón después de cada utilización.

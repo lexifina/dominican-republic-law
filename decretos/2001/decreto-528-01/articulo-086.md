@@ -1,0 +1,1 @@
+Artículo 86.- Denomínase "vino", igualmente, al producto resultante de la fermentación alcohólica del mosto de otras frutas, seguido la de la declaración expresa de su naturaleza: vino de naranja, vino de cajuil y otros.
