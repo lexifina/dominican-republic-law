@@ -1,0 +1,1 @@
+Artículo 69.- La Superintendencia podrá suspender el registro de un valor, cuando hubiere alguna causa que implique grave riesgo para la seguridad del mercado, su transparencia o la adecuada protección de los inversionistas. Esta suspensión se hará por el término que fuere necesario y hasta que desaparezcan las causas que hayan motivado la suspensión.
