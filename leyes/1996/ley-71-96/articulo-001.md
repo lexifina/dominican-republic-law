@@ -1,0 +1,1 @@
+Articulo 1.- La jurisdiccion donde se encuentra instalado el Distrito Municipal de Consuelo y su territorio aledaiio, del municipio y provincia de San Pedro de Macoris, queda erigido en la categoria politica de municipio, con el nombre de Municipio de Consuelo.
