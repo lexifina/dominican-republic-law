@@ -1,0 +1,1 @@
+ARTICULO 159.- Investigaciones Conjuntas. El ministerio público puede coordinar la investigación con las autoridades encargadas del Estado interesado, pudiendo formarse a tales efectos equipos de investigación, dirigidos por el ministerio público y sometidos al control de los jueces.
