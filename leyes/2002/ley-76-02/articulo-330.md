@@ -1,0 +1,1 @@
+ARTICULO 330.- Nuevas Pruebas. El tribunal puede ordenar, excepcionalmente y a petición de parte, la recepción de cualquier prueba, si en el curso de la audiencia surgen circunstancias nuevas que requieren esclarecimiento.
