@@ -1,0 +1,14 @@
+Ley No 1084 para el régimen de las Comandancias de Puerto.— G. O. N*
+6387, del 26 de Enero de 1946.
+
+EL CONGRESO NACIONAL
+En Nombre de la pene
+HA DADO LA SIGUIE LEY:
+PARA EL REGIMEN DE LAS COMANDANCIAS
+D
+
+E PUERTO.
+NUMERO 1084.
+1 CAPITULO 1
+
+| COMANDANTES DE PUERTO Y SUS ATRIBUCIONES
