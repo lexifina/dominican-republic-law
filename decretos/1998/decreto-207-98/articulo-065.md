@@ -1,0 +1,3 @@
+Artículo 65.- La Dirección General de Minería es la autoridad operativo de la minería. En el marco de sus atribuciones los siguientes términos utilizados en el Artículo 194 de la Ley significan:
+a) Funciones de carácter técnico-científico: Conjunto de actividades a realizar con fines científicos exclusivamente, propias de o relacionadas con la geología básica o con el adiestramiento del personal para mejorar la capacidad de profesionales en el campo en las investigaciones geológicas y mineras.
+b) Funciones administrativas-legales: Conjunto de actividades a realizar para hacer efectivas la vigilancia y fiscalización de la minería.
