@@ -1,0 +1,1 @@
+Articulo 10.- EI Instituto Nacional de Protecci6n Ambiental establecera la coordinaci6n necesaria con la Marina de Guerra Dominicana para las funciones de control y vigilancia dellitoral costero marino.
