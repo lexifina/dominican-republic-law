@@ -1,0 +1,1 @@
+ARTICULO 31.- Se autoriza a la Oficina Nacional de Presupuesto a transferir en favor del CEI-RD 10s montos completos de las partidas del presupuesto ordinario de la Republica consignadas a favor de la OPI-RD y el CEDOPEX por la ley General de Presupuesto y Gastos Publicos, correspondiente a1 ejercicio economico del aiio 2003 y en lo sucesivo.
