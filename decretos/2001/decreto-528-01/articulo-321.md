@@ -1,0 +1,1 @@
+Artículo 321.- Los puestos que expendan alimentos que por su naturaleza sean considerados de riesgo epidemiológico deben contar con un sistema apropiado de conservación: en caliente mayor de 60 grados centígrados, y en frío menor de 5o grados centígrados.
