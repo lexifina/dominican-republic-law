@@ -1,0 +1,5 @@
+ARTICULO 13.- Para fines del cálculo del valor normal, la Comisión podrá no tomar en cuenta aquellas ventas en el mercado interno o de exportación a un tercer país cuyos precios sean inferiores a los costos de producción plenamente imputados, más un suplemento por concepto de gastos administrativos y de venta. Tal exclusión podrá efectuarse sólo:
+a) Si dichas ventas se han realizado durante un período prolongado, normalmente un año;
+b) Si el precio de venta medio en el mercado interno es inferior a la media ponderada del costo unitario en el período dado, o el volumen de las ventas efectuadas a precios inferiores a los costos unitarios es superior al veinte por ciento (20%) del total; y
+c) Los costos no se han recuperado dentro de un plazo razonable.
+PARRAFO.- Si los precios inferiores a los costos en el momento de la venta son superiores a los costos medios ponderados correspondientes al período de investigación, se considerará que estos precios permiten recuperar los costos dentro de un plazo razonable.
