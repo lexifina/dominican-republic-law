@@ -1,0 +1,1 @@
+Artículo 315.- Los puestos de venta de alimentos se ubicarán en lugares donde no ocasionen interferencia al tráfico vehicular y/o dificulten el tránsito peatonal, y serán áreas establecidas previamente por la Administración Municipal.

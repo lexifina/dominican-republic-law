@@ -1,0 +1,1 @@
+Artículo 461.- Los fabricantes o distribuidores de alimentos están obligados a proporcionar sin costo alguno el número de muestras necesarias para sus análisis para fines de control, las cuales pueden ser tomadas en puertos, aeropuertos, fábricas y establecimientos distribuidores.
