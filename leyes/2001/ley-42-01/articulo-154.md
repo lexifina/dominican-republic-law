@@ -1,0 +1,15 @@
+Art. 154.- Se considerarán delitos y serán castigados con penas de quince (15) días a un (1) año de prisión correccional, o multas que oscilarán entre diez y quince veces el salario mínimo nacional establecido por la autoridad legalmente competente para ello, o por la ley, o ambas penas a la vez, los siguientes hechos:
+1.- Operar las instituciones del sistema de salud y los establecimientos de salud, sistemas de eliminación de desechos de residuos médicos y sustancias tóxicas o radioactivas, contaminantes u otras sustancias que puedan difundir elementos patógenos sin cumplir con las reglamentaciones o medidas técnicas dispuestas por la SESPAS;
+2.- Violar las normas sanitarias elaboradas por la SESPAS para la colección, eliminación, descarga, tratamiento y destino final de aguas negras, aguas servidas, aguas residuales, así como las normas
+
+
+sanitarias para la construcción, reparación o modificación de los sistemas de eliminación o disposición de excretas o aguas servidas;
+3.- Acumular desechos sólidos de cualquier naturaleza, o lanzarlos y depositarlos en lugares no destinados a ese fin, y en violación a las normas sanitarias elaboradas por la SESPAS para evitar daños a la salud de la población;
+4.- Eliminación de gases, vapores, humo, polvo o cualquier contaminante producido por actividades industriales agrícolas o mineras, sin cumplir con las reglamentaciones o medidas técnicas dispuestas por la SESPAS;
+5.- Violar las disposiciones establecidas en el reglamento de control de ruidos, dispuestas por la SESPAS;
+6.- Introducir en el país animales que no cumplan con las reglamentaciones pertinentes, en especial las que se refieren a las certificaciones que las autoridades exijan;
+7.- El no colocar en los envases de cervezas, bebidas alcohólicas o de productos del tabaco las leyendas previstas en la presente ley. En este caso, las multas se impondrán en función de las unidades de estos productos que carezcan de la leyenda;
+8.- Negativa de los encargados de establecimientos o empresas destinados a la fabricación, distribución, comercio o cualquier otra operación relativa a alimentos y bebidas, medicamentos, cosméticos, productos de higiene personal y del hogar, tabaco, plaguicidas y sustancias tóxicas, a permitir el libre acceso de funcionarios y empleados de la SESPAS, debidamente autorizados, a los locales de trabajo, con los fines de realizar inspecciones o tomar muestras de los productos;
+9.- Realizar cualquier operación de comercio de alimentos o bebidas empacados o envasados, cuya inscripción no haya sido registrada ante la SESPAS;
+10.- Importar, comercializar o suministrar, inclusive a título de donación de una entidad o institución extranjera, los productos señalados en el artículo 132 de esta ley; cuando estén en mal estado de conservación, tengan defectos de funcionamiento y carezcan de rotulación adecuada que indique su naturaleza o características;
+11.- Disponer de cadáveres no reclamados o de órganos de los mismos para fines docentes o de investigación, sin la debida autorización de la SESPAS.
