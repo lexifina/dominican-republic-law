@@ -1,0 +1,1 @@
+ARTICULO 29.- Las autoridades, funcionarios y empleados de la Corporacihn estaran sometidos, desde el punto de vista disciplinario, a las disposiciones del Chdigo de Etica del Servidor Publico. DISPOSICIONES TRANSITORIAS Y DEROGATORIAS
