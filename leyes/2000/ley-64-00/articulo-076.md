@@ -1,0 +1,1 @@
+Artículo 76.- Las consecuencias de los desastres ambientales originados por negligencia serán responsabilidad exclusiva de las personas o entidades causantes de los mismos, las cuales deberán reponer o restaurar las áreas o recursos destruidos o afectados, si ello fuese posible, y responder penal y civilmente por los daños causados.
