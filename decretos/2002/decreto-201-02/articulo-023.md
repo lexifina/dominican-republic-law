@@ -1,0 +1,1 @@
+Artículo 23.- Los miembros del Consejo de Administración o de Directores de los emisores, que contribuyan con su voto a la adopción del acuerdo que califique como reservada una información bajo supuestos falsos, responderán solidariamente entre sí y con la sociedad, por los perjuicios que puedan ocasionar a terceros.
