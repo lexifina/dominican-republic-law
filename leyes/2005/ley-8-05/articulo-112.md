@@ -1,0 +1,1 @@
+ARTICULO 112.- Contrato de mensura catastral. Los conflictos derivados del contrato de mensura son de la competencia de los tribunales de la Jurisdicción Inmobiliaria. ________________________________________________________________________ TÍTULO VII INFRACCIONES EN LA JURISDICCIÓN INMOBILIARIA CAPÍTULO I INFRACCIONES

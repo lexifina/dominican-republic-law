@@ -1,0 +1,1 @@
+ARTICULO 36.- Desistimiento. Es el abandono o renuncia voluntaria del solicitante, ante el juez apoderado del caso, de la acción solicitada al tribunal. Cualquiera de las partes en un proceso puede desistir de sus demandas o pretensiones. El procedimiento para estos fines es el que establece el Código de Procedimiento Civil.

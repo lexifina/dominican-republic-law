@@ -1,0 +1,1 @@
+ARTICULO 44.- Tribunal competente. Toda acción intentada en los tribunales de la Jurisdicción Inmobiliaria para enmendar el perjuicio que le haya sido causado por la aplicación de la presente ley, debe ser ordenado su resarcimiento por la misma sentencia que haya declarado la existencia del daño. El juez fijará el monto a resarcir.

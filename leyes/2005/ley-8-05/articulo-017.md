@@ -1,0 +1,1 @@
+ARTICULO 17.- Competencia territorial. La Suprema Corte de Justicia tiene la facultad de crear las Direcciones Regionales de Mensuras y Catastro que considere necesarias y de asignar la demarcación territorial de las mismas. CAPÍTULO VII LA SECRETARÍA DE LOS DESPACHOS JUDICIALES
