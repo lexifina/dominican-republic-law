@@ -1,0 +1,1 @@
+ARTICULO 60.- La administración de los bienes financieros donados sin importar su origen corresponderá al Fondo Nacional de PMR, para lo cual contará con la colaboración y ayuda de las demás entidades incluidas en este reglamento. Se excluyen las donaciones cuya finalidad sea establecida por el donante.
