@@ -1,0 +1,1 @@
+ARTICULO 67.- Al culminar la investigación, la Comisión publicará un informe en el que se enuncien las comprobaciones y las conclusiones fundamentadas a que haya llegado sobre todas las cuestiones de hecho y derecho.
