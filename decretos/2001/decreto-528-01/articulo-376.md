@@ -1,0 +1,1 @@
+Artículo 376.- Se da por entendido que la enumeración de productos señalados mas arriba, no es limitativa, y por tanto el requisito del análisis podrá exigirse para otros alimentos, conforme al juicio de la SESPAS.
