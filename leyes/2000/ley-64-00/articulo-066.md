@@ -1,0 +1,1 @@
+Artículo 66.- Se establece el Premio Nacional Ambiental, que será otorgado periódicamente por el Poder Ejecutivo, como reconocimiento a las personas naturales o jurídicas y a instituciones que se hayan destacado en la protección del medio ambiente y manejo sostenible de los recursos naturales, o en la ejecución de procesos ambientalmente sanos en el país.

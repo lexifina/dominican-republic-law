@@ -1,0 +1,1 @@
+Artículo 191.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales coordinará con la Secretaría de Estado de las Fuerzas Armadas, con la Policía Nacional y con los ayuntamientos, la aplicación de la política sobre medio ambiente y recursos naturales del Estado.

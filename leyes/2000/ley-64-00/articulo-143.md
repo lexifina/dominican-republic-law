@@ -1,0 +1,1 @@
+Artículo 143.- La captura o caza de ejemplares de la fauna silvestre con fines económicos, deportivos o de cualquier otro tipo, sólo puede realizarse bajo el estricto cumplimiento de las disposiciones establecidas en las leyes vigentes.

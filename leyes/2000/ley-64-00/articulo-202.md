@@ -1,0 +1,1 @@
+Artículo 202.- Todas las normas de calidad, órdenes, reglas, permisos, contratos, licencias y autorizaciones que se hubieren expedido, efectuado, concedido o adoptado por organismos gubernamentales, quedan en vigor siempre que no contradigan la letra y el espíritu de la presente ley, en cuyo caso serán modificadas de acuerdo con lo dispuesto por ella.
