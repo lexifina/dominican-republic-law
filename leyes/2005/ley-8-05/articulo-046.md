@@ -1,0 +1,1 @@
+ARTICULO 46.- Plazo y desembolso. Una vez notificada la sentencia que intervenga con autoridad de la cosa juzgada que ordene la indemnización, la entidad administradora debe efectuar el pago correspondiente, en un plazo no mayor de sesenta (60) días. CAPÍTULO VII DESALOJO DE INMUEBLES REGISTRADOS
