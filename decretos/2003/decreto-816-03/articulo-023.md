@@ -1,0 +1,1 @@
+Artículo 23.- En cada restaurante existirá un libro de actas de inspección, según modelo oficial, que será provisto por la Secretaría de Estado de Turismo, a fin de que se consignen en él la fecha, motivo y resultado de cuantas visitas realicen los inspectores de turismo a dicho establecimiento.
