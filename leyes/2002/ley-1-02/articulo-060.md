@@ -1,0 +1,1 @@
+ARTICULO 60.- La Comisión podrá iniciar de oficio una investigación, debiendo comprobarse en estos casos que la rama de producción nacional tiene imposibilidad material para presentar la solicitud correspondiente.
