@@ -1,0 +1,1 @@
+Artículo 90.- Los estatutos y los reglamentos internos de las bolsas, así como sus modificaciones, deben ser previamente aprobados por la Superintendencia, pudiendo la misma sugerir cambios, ampliaciones o supresiones.
