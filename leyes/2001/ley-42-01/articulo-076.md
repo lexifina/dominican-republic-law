@@ -1,0 +1,1 @@
+Art. 76.- En las zonas urbanas y suburbanas sólo se permitirá la tenencia de animales domésticos cuando el local o lugar donde se mantengan reúna todas las condiciones de saneamiento ambiental necesarias, y cuando los mismos no constituyan peligro para la salud e integridad de las personas.
