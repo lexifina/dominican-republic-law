@@ -1,0 +1,1 @@
+Articulo 8.- A partir de la firma del contrato de arrendamiento con la firma adjudicataria, la explotacihn de 10s recursos mineros objeto del contrato de arrendamiento sera responsabilidad del inversionista que resulte ganador de la licitacihn publica intemacional que sea efectuada.
