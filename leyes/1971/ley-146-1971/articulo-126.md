@@ -1,0 +1,1 @@
+Art. 126.- La depreciación acelerada para inversiones destinada a promover el desarrollo minero-metalúrgico sólo podrá ser concedida por el Poder Ejecutivo. Este privilegio estará específicamente descrito en el titulo de la concesión de explotación o contrato.

@@ -1,0 +1,1 @@
+Art. 79.- Los caminos construidos para el servicio de la industria minera son de uso público. En aquellos casos en que dos o más concesionarios se beneficien con los mismos, se repartirán a prorrata los gastos de su conservación.
