@@ -1,0 +1,1 @@
+Articulo 30.- EL SISTEMA NACIONAL DE JUVENTUD.- Es el conjunto de instituciones, organizaciones, entidades gubernamentales, privadas y/o de la sociedad civil que trabajan con y a favor de 10s y las jovenes.
