@@ -1,0 +1,2 @@
+ARTICULO 20.- En el caso de que la expedición de algún documento informativo generara algún costo que no deba ser gratuito por mandato de alguna ley específica, así como el pago de algún derecho establecido por la ley tributaria, estos costos deberán cubrirse por el solicitante. En este supuesto, el plazo para la entrega de la información correrá a partir de la fecha del pago correspondiente.
+CAPITULO IV SERVICIO DE INFORMACION PUBLICA
