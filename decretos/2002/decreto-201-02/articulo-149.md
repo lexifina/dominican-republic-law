@@ -1,0 +1,1 @@
+Artículo 149.- La persona que aparezca con derecho inscrito en los asientos del registro contable de la entidad encargada del registro contable, se reputa titular legítimo y, en consecuencia, puede exigir al emisor que realice en su favor las prestaciones a que dé derecho el valor representado por medio de anotaciones en cuenta.
