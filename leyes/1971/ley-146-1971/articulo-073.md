@@ -1,0 +1,1 @@
+Art. 73.- Los concesionarios están obligados a tener un domicilio legal y un administrador o representante autorizado que se considerará siempre con todas las facultades necesarias para recibir y ejecutar las determinaciones que la autoridad competente, de acuerdo a lo establecido en esta ley adopte respecto a sus concesiones.
