@@ -1,0 +1,1 @@
+ARTICULO 385.- Desacato. Si el funcionario a quien se le dirige un mandamiento de habeas corpus no presenta a la persona en cuyo favor se expide, sin alegar una causa de fuerza mayor, es conducido en virtud de una orden general de captura expedida por el juez o tribunal.
