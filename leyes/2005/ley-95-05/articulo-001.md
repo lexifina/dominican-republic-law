@@ -1,0 +1,2 @@
+ARTICULO 1.- La Seccion de Capotillo, del municipio de Loma de Cabrera, provincia Dajabon, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Nacional de Capotillo.
+PARRAFO.. Los limites del Distrito Municipal son 10s siguientes: a1 Norte, el rio Masacre; a1 Sur, la seccion de Mariano Cestero (Restauracion); a1 Este, el paraje Palo Colorado (Loma de Cabrera); a1 Oeste, la Republica de Haiti.
