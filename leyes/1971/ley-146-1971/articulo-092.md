@@ -1,0 +1,1 @@
+Art. 92.- Los derechos de concesiones de exploración se extinguen al cumplirse el periodo de tres años establecido en el Articulo 31 de esta ley, indefectiblemente, o al cumplir el periodo adicional de dos (2) años de prórroga debidamente autorizada, según lo prescribe el Artículo 41.

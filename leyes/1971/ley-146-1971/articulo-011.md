@@ -1,0 +1,2 @@
+Art. 11.- La concesión minera da derecho con carácter de exclusividad sobre todas las substancias que se encuentren dentro del perímetro de la misma, para explorarlas, explotarlas o beneficiarlas, de conformidad con las prescripciones de esta ley.
+Sin embargo, la extracción de oro de los ríos y aluviones que se lleve a cabo por métodos rudimentarios manuales, se podrá realizar libremente, siempre que no interfiera con las operaciones de concesiones mineras.
