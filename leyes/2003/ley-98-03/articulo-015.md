@@ -1,0 +1,2 @@
+ARTICULO 15.- El Banco Central de la Republica Dominicana y el Centro de Exportacion e Inversion de la Republica Dominicana, designaran dentro de 10s treinta (30) dias de entrada en vigor de la presente ley, una cornision encargada de organizar el traspaso a1 CEI-RD de todas las atribuciones relativas a1 registro de la inversion extranjera.
+DE LOS RECURSOS Y FUNCIONAMIENTO FINANCIER0 DEL CENTRO DE EXPORTACION E INVERSION DE LA REPUBLICA DOMINICANA (CEI-RD)
