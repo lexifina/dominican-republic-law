@@ -1,0 +1,1 @@
+ARTICULO 15.- La presente ley faculta al Director Ejecutivo, con el aval del Consejo Ejecutivo, para elaborar un manual de procedimientos administrativos y un reglamento con los terminos y obligaciones de los funcionarios del INTABACO que seran sometidos ala aprobaci6n del Consejo.
