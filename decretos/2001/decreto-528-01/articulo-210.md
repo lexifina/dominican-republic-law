@@ -1,0 +1,1 @@
+Artículo 210.- Son ALIMENTOS CONCENTRADOS aquellos que hayan sido sometidos a la deshidratación o evaporación, o a otros procedimientos calificados, en cada caso, por la SESPAS a través de su unidad técnica y que en las dosis diarias de consumo aporten, por lo menos, el 60% del requerimiento fisiológico diario.
