@@ -1,0 +1,5 @@
+ARTICULO 93.- Las sanciones aplicables en 10s casos de infracciones cometidas en aguas de la Republica Dominicana por embarcaciones extranjeras seran las que se establecen en esta ley o en 10s reglamentos dictados por el Poder Ejecutivo en aplicacion de la misma, con las salvedades siguientes:
+a) Las sanciones aplicables a 10s buques extranjeros podran incluir la incautacion de las capturas, asi como de las artes y medios de pesca, per0 las embarcaciones y sus tripulantes seran liberados con prontitud, previa constitucion de una fianza razonable u otra garantia, except0 10s capitanes de las embarcaciones, a 10s que se aplicaran las sanciones determinadas en esta ley, de acuerdo a la o las violaciones cometidas;
+b) En 10s casos de apresamiento o retencion de buques extranjeros, el Estado Dominican0 notificara con prontitud a1 Estado de pabellon, por 10s conductos apropiados, las medidas tomadas y cualesquiera sanciones impuestas subsiguientemente.
+CAPITULO XXV COMPETENCIA LEGISLATIVA Y REGLAMENTARIA
+ORGANIZACION ADMINISTRATIVA
