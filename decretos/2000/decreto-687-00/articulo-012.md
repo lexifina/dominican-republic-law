@@ -1,0 +1,2 @@
+ARTICULO 12.- El Gobierno Central, a traves de la Oficina Nacional de Presupuesto, hara las erogaciones mensuales para 10s gastos operativos, incluyendo salarios, del IDIA y del CONIAF, asi como de las partidas acordadas para conformar el FONIAF.
+DADO en la ciudad de Santo Domingo de Guzman, Distrito Nacional, Capital de la Republica Dominicana, a 10s dos (2) dias del mes de septiembre del aiio dos mil, aiio 157 de la Independencia y 138 de la Restauracion.
