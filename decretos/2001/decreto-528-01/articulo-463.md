@@ -1,0 +1,1 @@
+Artículo 463.- La responsabilidad de la calidad de los productos alimentarios corresponde a los fabricantes, importadores y distribuidores, verificada esta calidad por el Departamento de Control de Riesgos en Alimentos y Bebidas y por la DIGENOR.

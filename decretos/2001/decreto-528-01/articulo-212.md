@@ -1,0 +1,1 @@
+Artículo 212.- Los Alimentos de Uso Medico para Lactantes son aquellos destinados a la alimentación de niños hasta de tres años de edad y calificado como tales por la SESPAS, atendiendo a su formula constitutiva y al uso que de ellos hace la población.
