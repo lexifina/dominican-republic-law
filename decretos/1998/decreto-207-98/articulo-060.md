@@ -1,0 +1,1 @@
+Artículo 60.- Las renuncias y/o reducciones se presentarán ante el Registro Público de Derechos Mineros mediante documento suscrito por el concesionario o por un apoderado que acredite su mandato mediante acto legalizado por notario.
