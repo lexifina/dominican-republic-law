@@ -1,0 +1,7 @@
+ARTICULO 7.- Las instancias de direccihn y administracihn de CODOPESCA seran:
+a) El Consejo Directivo b) El Director Ejecutivo
+El Consejo Directivo sera la maxima autoridad y organism0 de direccihn, decision y fiscalizacihn del CODOPESCA, y estara compuesto por entidades publicas y privadas que inciden en el sector.
+El Director Ejecutivo designado por el Poder Ejecutivo sera el funcionario administrativo de mayor jerarquia dentro del CODOPESCA, quien como su representante legal tendra la responsabilidad del buen funcionamiento de la institucihn, del personal tecnico y administrativo bajo su direccihn. Asimismo, proteger 10s bienes muebles e inmuebles propiedad del CODOPESCA, y tendra la obligacihn de presentar informes perihdicos sobre sus ejecutorias a1 Consejo Directivo.
+PARRAFO I.- Es de la incumbencia del Director Ejecutivo la preseleccihn de 10s funcionarios y empleados del CODOPESCA para ser presentada a1 Consejo Directivo para su aprobacihn. Despues de aprobadas las designaciones, el Director Ejecutivo las podra suspender o sustituir temporalmente, hasta que la decision final sea adoptada por el Consejo Directivo en su proxima sesihn.
+PARRAFO 11.- Para la seleccihn del personal inicial del CODOPESCA, se tomara en cuenta de manera prioritaria a 10s empleados y tecnicos del Departamento de Pesca y Acuicultura de la Secretaria de Estado de Agricultura y de la Direccihn Nacional de Recursos Pesqueros de la Secretaria de Estado de Medio Ambiente y Recursos Naturales que califiquen para 10s cargos.
+DEL CONSEJO DE DIRECTORES DEL CODOPESCA
