@@ -1,0 +1,3 @@
+Art. 57.- El expendido y distribución a cualquier titulo de leche pasteurizada se llevara a efecto por medio de los vehículos que trata el articulo 55 de este reglamento; en puestos fijos, tales como camiones, reparticiones pertinentes a supermercados, pulperías y otros locales que cuenten con los requisitos señalados a continuación, además de cumplir con todas las disposiciones generales sobre locales de alimentos que se establecen en este reglamento.
+a) La leche, la mantequilla, la crema y los quesos deberán mantenerse a una temperatura no superior a 10° C., debiendo utilizarse cámaras de refrigeración adecuadas exclusivamente a este objeto;
+b) Los envases desocupados deberá mantenerse en un estante especial.
