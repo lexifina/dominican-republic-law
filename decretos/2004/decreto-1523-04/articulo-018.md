@@ -1,0 +1,5 @@
+ARTICULO 18.- Para el otorgamiento de avales, fianzas o garantias de cualquier naturaleza del Gobierno Central, incluyendo la suscripcion de cartas de credit0 por parte de las Instituciones del Sector Publico, y a efectos del cumplimiento del requisito de la autorizacion previa prevista en el Articulo primero, las entidades solicitantes deberan incluir en su presentacion, ademas de lo indicado en el Articulo sexto, la siguiente informacion:
+0 Importe y perfil de la deuda de la entidad y estado patrimonial a1 momento de la fecha de la solicitud.
+0 Estado de origen y aplicacion de fondos proyectado para el period0 de duracion del endeudamiento.
+0 Detalle de todas las cuentas bancarias de las que son titulares y la autorizacion para su debito en el cas0 de ejecucion del aval.
+0 Informe actualizado referido a1 estado de las operaciones avaladas por el Gobierno Central hasta la fecha de la formulacion del nuevo requerimiento, con indicacion de la moneda contractual; nombre del acreedor y de la institucion bancaria interviniente; importe del saldo pendiente de pago y todo otro antecedente que se estime conveniente.

@@ -1,0 +1,2 @@
+ARTICULO 30.- El Departamento de Credito Publico llevara 10s registros de las autorizaciones previas emitidas por la Secretaria de Estado de Finanzas y de 10s prestamos correspondientes, a cuyo efecto son de aplicacion 10s articulos pertinentes del CAPITULO I1 “Procedimiento para el registro de desembolsos y pagos por operaciones de Credito Publico interno y extern0 de la Nacion”.
+CAPITULO VI De las Operaciones de la Tesoreria Nacional

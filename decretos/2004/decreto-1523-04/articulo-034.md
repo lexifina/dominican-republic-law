@@ -1,0 +1,7 @@
+ARTICULO 34.- La Tesoreria Nacional para una eficiente adrninistracion de las disponibilidades en moneda extranjera y poder cumplir el pago del Servicio de la Deuda Publica y otras obligaciones en moneda extranjera en 10s terminos del Decreto No. 1093-04, procedera a:
+a. Realizar operaciones de compra y venta de divisas en el mercado privado. Para dicho efecto tomara como referencia el tip0 de cambio que publica diariamente el Banco Central de la Republica Dominicana. La Contraloria General de la Republica mensualmente efectuara una revision de las operaciones realizadas con esta modalidad, determinando principalmente que 10s tipos de cambio utilizados Sean 10s mis adecuados para 10s fines del Estado.
+b. Efectuar operaciones de compensacion entre cuentas bancarias y fondos con destino especifico en moneda nacional y extranjera. Para dicho efecto tomara como referencia el tip0 de cambio que
+
+
+-51
+publica diariamente el Banco Central de la Republica Dominicana. La operacion que realice la Tesoreria Nacional en cumplimiento del presente articulo no representa una salida de fondos de la Tesoreria Nacional y, por tanto, su instrurnentacion se realizara mediante transferencia bancaria. La Contraloria General de la Republica mensualmente efectuara una revision de las operaciones realizadas con esta modalidad determinando principalmente que 10s tipos de cambio utilizados Sean 10s mas adecuados para 10s fines del Estado.
