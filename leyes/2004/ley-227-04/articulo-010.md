@@ -1,0 +1,25 @@
+ARTICULO 10.- La presente ley entrara en vigor a partir de su prornulgacion.
+
+DADA en la Sala de Sesiones del Senado, Palacio del Congreso Nacional, en Santo Domingo de Guzman, Distrito Nacional, capital de la Republica Dorninicana, a 10s dieciseis (16) dias del mes de junio del aiio dos mil cuatro (2004); aiios 161 de la Independencia y 141 de la Restauracion.
+
+Sucre Ant. Muiioz Acosta Secretario
+
+Jesus Vasquez Martinez, Presidente
+Melania Salvador de Jimknez, Secretaria
+
+DADA en la Sala de Sesiones de la Camara de Diputados, Palacio del Congreso Nacional, en Santo Domingo de Guzmin, Distrito Nacional, capital de la Republica Dorninicana, a 10s veinticuatro (24) dias del mes de julio del aiio dos mil cuatro (2004); aiios 161 de la Independencia y 141 de la Restauracion.
+
+Alfredo Pacheco Osoria, Presidente
+
+Nemencia de la Cruz Abad, Secretaria
+
+Ilana Neumann Hernandez, Secretaria
+
+HIPOLITO MEJIA Presidente de la Republica Dorninicana
+
+En ejercicio de las atribuciones que me confiere el Articulo 55 de la Constitucion de la Republica.
+
+
+-66-
+PROMULGO la presente Ley y mando que sea publicada en la Gaceta Oficial, para su conocimiento y cumplimiento.
+DADA en Santo Domingo de Guzman, Distrito Nacional, Capital de la Republica Dominicana, a 10s nueve (9) dias del mes de agosto del aiio dos mil cuatro (2004), aiios 161 de la Independencia y 141 de la Restauracion.
