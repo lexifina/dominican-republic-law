@@ -1,0 +1,1 @@
+Artículo 201.- Se transfieren a la Secretaría de Estado de Medio Ambiente y Recursos Naturales las atribuciones conferidas en el Artículo 18 del Decreto No.1142, del 28 de abril de 1966, que aprueba el Reglamento Orgánico del Ministerio de Agricultura.

@@ -1,0 +1,1 @@
+Artículo 114.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales, en coordinación con los ayuntamientos municipales y la policía municipal, regulará la emisión de ruidos y sonidos molestos o dañinos al medio ambiente y la salud, en el aire y en las zonas residenciales de las áreas urbanas y rurales, asi como el uso fijo o ambulatorio de altoparlantes.
