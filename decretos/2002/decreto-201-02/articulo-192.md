@@ -1,0 +1,2 @@
+Artículo 192.- Conforme a las disposiciones del artículo 132 de la Ley, las emisiones de oferta pública realizadas antes del inicio de operaciones de la Superintendencia, no podrán ser renovadas o prorrogadas más allá de seis (6) meses, contados a partir de dicha fecha, debiendo registrar estas emisiones en el citado organismo.
+DADO en Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, a los diecinueve (19) días del mes de marzo del año dos mil dos (2002); años 159 de la Independencia y 139 de la Restauración.
