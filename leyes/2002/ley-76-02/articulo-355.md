@@ -1,0 +1,1 @@
+ARTICULO 355.- Citación a Juicio. Sin perjuicio de que las partes puedan comparecer voluntariamente, la víctima, el ministerio público o el funcionario competente deben citar al imputado con indicación del juez o tribunal, la fecha y la hora de la comparecencia.

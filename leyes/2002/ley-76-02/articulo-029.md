@@ -1,0 +1,1 @@
+ARTICULO 29.- Ejercicio de la Acción Penal. La acción penal es pública o privada. Cuando es pública su ejercicio corresponde al ministerio público, sin perjuicio de la participación que este código concede a la víctima. Cuando es privada, su ejercicio únicamente corresponde a la víctima.
