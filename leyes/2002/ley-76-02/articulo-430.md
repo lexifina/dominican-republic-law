@@ -1,0 +1,1 @@
+ARTICULO 430.- Presentación. El recurso de revisión se presenta por escrito motivado, con indicación de los textos legales aplicables. Junto con el escrito, el recurrente ofrece la prueba pertinente y, en lo posible, agrega la prueba documental o designa el lugar donde ésta puede ser requerida.
