@@ -1,0 +1,2 @@
+Art. 34.- Se creará un sistema de información general de salud automatizado, a través de la SESPAS, que garantizará el análisis, diseño e implementación de bases de datos distribuidos y descentralizados para la investigación y gestión del sector salud.
+Párrafo.- Se implementará un Sistema de Información Gerencial y Vigilancia Epidemiológica, que fundamente los procesos de toma de decisiones en todas las instituciones y los niveles de gestión.
