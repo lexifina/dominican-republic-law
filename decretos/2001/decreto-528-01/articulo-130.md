@@ -1,0 +1,6 @@
+Artículo 130.- "AZÚCAR" es la sacarosa natural obtenida por cristalización del jugo de diversas plantas, como la caña de azúcar (Sacharum Offrcinarurum L.) o la remolacha (Beta Bulgaria, V. Ripa). Debe ser soluble en agua, con la cual dará un soluto limpio. No debe contener dextrina, amilíceas ni otras sustancias extrañas. Las variedades de azúcar, que se señalan a continuación, deberán ceñirse a las siguientes disposiciones:
+a) AZÚCAR REFINADA es el azúcar que contiene por lo menos 99.5% de sacarosa y no mas 0.10% de sustancias insolubles en agua. Su contenido de cenizas no deberá ser superior al 0.2%. Estas mismas características deben tener los tipos denominados "azúcar granulada", "azúcar flor", "azúcar de pan".
+b) AZÚCAR PARDA o CREMA es la que contiene 97% de sacarosa, como mínimo, y no más de 0.2% de sustancias insolubles en agua. Su contenido de cenizas no deberá ser superior al 0.5%.
+c) AZÚCAR CAMDE es la sacarosa obtenida por la cristalización lenta de soluciones de azúcar a temperaturas que fluctúan entre 50 y 60° C. Debe cumplir los requisitos establecidos para azúcar refinada.
+
+d) AZÚCAR MOSCAVADA es la que contiene menos de 94% de sacarosa, cuya humedad no exceda del 2%, con residuo insoluble máximo de 0.5% y cenizas hasta un 4%.
