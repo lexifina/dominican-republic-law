@@ -1,0 +1,1 @@
+Artículo 202.- En los puertos y demás lugares de la costa en que se realicen labores de pesca, se permitirá el comercio ambulatorio de pescado y mariscos, siempre que su distribución y expendio al público esté autorizado por la SESPAS.

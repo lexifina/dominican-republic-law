@@ -1,0 +1,1 @@
+Artículo 30.- La soldadura de los envases, utensilios y piezas de artefactos utilizados en el envasado debe efectuarse, en caso de ser internas, con estaño que contenga máximo hasta 1% de plomo y un 0.01% de arsénico, a condición de que en ningún caso (imperfecciones de la operación) el material de soldadura pueda hallarse en contacto con los alimentos.

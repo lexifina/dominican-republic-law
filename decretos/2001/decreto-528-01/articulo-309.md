@@ -1,0 +1,1 @@
+Artículo 309.- Los envases y etiquetas de los colorantes y/o sus mezclas cumplirán en su rotulación con lo establecido en los artículos 24, 25 y 26 de este Reglamento, y, además, deberán declarar el o los nombres de los colorantes, de acuerdo a las denominaciones establecidas; se podrá también utilizar conjuntamente con el nombre de fantasía.

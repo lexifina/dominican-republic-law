@@ -1,0 +1,1 @@
+Artículo 97.- Los licores confeccionados con esencias y aromas artificiales y colorantes serán considerados artificiales y obedecerán a las demás exigencias previstas en este Reglamento para tales productos, no siendo permitidas las designaciones de "extra". "fino" u otros equivalentes en las rotulaciones que induzcan a falsas interpretaciones.
