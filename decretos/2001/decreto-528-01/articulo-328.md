@@ -1,0 +1,1 @@
+Artículo 328.- La Administración Municipal y la Autoridad de Salud correspondiente fijarán la tasa a pagarse por el permiso de venta, en base al tipo de producto a vender, el tipo de puesto, el espacio físico ocupado, el área asignada para la venta y el sector en el cual se desarrollará la actividad comercial.

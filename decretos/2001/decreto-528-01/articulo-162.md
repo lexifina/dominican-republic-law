@@ -1,0 +1,1 @@
+Artículo 162.- Es obligatoria la adición de almidón, como sustancia detectora, en una proporción, mínima de 0.1% (un décimo por ciento) y máxima de 0.3 % (tres decimos por ciento) con relación al peso del producto terminado.
