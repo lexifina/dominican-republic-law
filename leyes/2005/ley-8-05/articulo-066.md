@@ -1,0 +1,1 @@
+ARTICULO 66.- Costas. En todos los procesos judiciales conocidos por ante los tribunales de la Jurisdicción Inmobiliaria con excepción del saneamiento, se podrá condenar al pago de las costas a la parte que sucumba, el tribunal apoderado aprueba las mismas de acuerdo con la ley.
