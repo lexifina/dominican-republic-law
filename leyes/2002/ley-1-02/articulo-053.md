@@ -1,0 +1,1 @@
+ARTICULO 53.- La Comisión notificará la aplicación de medidas “antidumping” o compensatorias, provisionales o definitivas, al Comité correspondiente de la Organización Mundial del Comercio, de acuerdo con las disposiciones del Acuerdo sobre Aplicación del Artículo VI, y del Acuerdo sobre Subvenciones y Derechos Compensatorios.

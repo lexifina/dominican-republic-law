@@ -1,0 +1,1 @@
+ARTICULO 39.- Se les concederá a los exportadores o productores extranjeros un plazo de treinta (30) días, a partir de la publicación del aviso de inicio de investigación, como mínimo para que respondan al formulario de investigación y presenten sus pruebas y evidencias. Este plazo será prorrogado por treinta (30) días adicionales, a petición de parte.
