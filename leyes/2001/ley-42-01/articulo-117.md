@@ -1,0 +1,3 @@
+Art. 117.- Los productos farmacéuticos deben ser presentados, para su distribución, comercialización, suministro y uso, con los nombres genéricos que serán las denominaciones comunes internacionales de la Organización Mundial de la Salud, cuando existan. A ellas se añadirán los nombres comerciales.
+Párrafo I.- La SESPAS elaborará un listado oficial contentivo de los medicamentos y las condiciones en que pueden ser objeto de libre venta sin la necesidad de prescripción médica.
+Párrafo II.- Queda prohibida la importación, distribución y venta de productos indicados en este capítulo de procedencia extranjera, si no poseen certificados de venta libre en su país de origen.

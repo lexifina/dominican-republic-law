@@ -1,0 +1,1 @@
+Art. 161.- En caso de comprobar la comisión de una infracción, la autoridad sanitaria actuante remitirá el acta de la misma al representante del ministerio público, quien pondrá en movimiento la acción pública, citará a las partes involucradas y a las autoridades sanitarias.
