@@ -1,0 +1,2 @@
+ARTICULO 31.- Las actividades no pesqueras de las instituciones publicas (INDRHI, CDE y otras), que tienen a su cargo realizar labores de mantenimiento, reconstruccihn, aprovechamiento hidroelectrico, control de aprovechamiento de agua y otras, en las presas del pais, no se veran afectadas por el cumplimiento de esta ley.
+PARRAFO.. Las instituciones publicas indicadas en el articulo precedente y el CODOPESCA deberan coordinar sus actividades en 10s embalses de las presas, de manera que las mismas se realicen sin ninguna friccihn o interferencia.
