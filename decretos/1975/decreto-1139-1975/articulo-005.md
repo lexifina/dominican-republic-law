@@ -1,0 +1,1 @@
+Art. 5.- Los establos destinados a la producción de la leche para el consumo del público, ya sea en forma cruda o destinada a la industrialización, deberán cumplir para su instalación y funcionamiento con los requisitos que se establecen en el presente reglamento.
