@@ -1,0 +1,1 @@
+ARTICULO 3.- El Distrito Municipal Majagual quedara instituido con el nombre de Majagual, como poblacihn principal y tendra como secciones, Francisquito, La China y Los Mapolos, con sus respectivos parajes.
