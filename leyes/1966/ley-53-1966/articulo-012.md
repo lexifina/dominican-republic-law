@@ -1,0 +1,1 @@
+Art. 12.- Los infractores a la presente Ley serán sometidos inmediatamente al Tribunal Correccional por la Policía Nacional o por los Inspectores del Servicio Nacional de Salud y Previsión Social o por la autoridad municipal correspondiente.

@@ -1,0 +1,1 @@
+Art. 6.- Los que sean sorprendidos sacrificando animales para el consumo público en mataderos clandestinos, en violación a lo dispuesto en la presente Ley, serán castigados con las penas establecidas en el Art. 13 de esta Ley.

@@ -1,0 +1,1 @@
+Art.10.- Los Ministerios de Salud y Previsión Social, de Agricultura y los Ayuntamientos respectivos, de común acuerdo con las asociaciones de ganaderos, establecerán los lugares donde serán ubicados los mataderos de animales en las zonas rurales, a fin de que resulten funcionales a las zonas a las que de servir y se haga factible el cumplimiento de la presente Ley.

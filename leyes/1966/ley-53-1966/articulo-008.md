@@ -1,0 +1,1 @@
+Art.8.- La inspección de los animales destinados al sacrificio deberá ser hecha por un veterinario del Ministerio de Agricultura o del Ministerio de Salud y Previsión Social, o por un representante de este último Ministerio. En las zonas rurales donde no existen estos funcionarios las inspecciones serán realizadas por los Alcaldes Pedáneos.

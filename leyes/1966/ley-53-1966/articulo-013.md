@@ -1,0 +1,1 @@
+Art. 13.- Las violaciones a las disposiciones de la presente Ley serán sancionadas con presión correccional de seis (6) meses a dos (2) años o con multa de cincuenta a mil pesos (RD$50.00 a RD$1,000.00), o con ambas penas a la vez, así como con la confiscación de la carne.

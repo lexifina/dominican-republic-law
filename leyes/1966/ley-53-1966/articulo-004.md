@@ -1,0 +1,1 @@
+Art. 4.- La Dirección General de Control de Precios fijará los precios máximos para la venta de carnes a los consumidores, tomando en cuenta las diferentes clases, cortes y empaques de las carnes, y velará por el estrito cumplimiento de estas disposiciones.

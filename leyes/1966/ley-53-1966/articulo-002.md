@@ -1,0 +1,1 @@
+Art. 2.- En los municipios donde se instale algún matadero particular, el ayuntamiento podrá establecer arbitrarios, mediante Resoluciones aprobadas por el Comité Ejecutivo de la Liga Municipal Dominicana, a los productos obtenidos con la industrialización de la carne.
