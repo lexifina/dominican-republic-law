@@ -1,0 +1,1 @@
+Artículo 3.- Una vez colocada la basura en los recipientes y en los lugares donde debe ser recogida, se prohíbe desorganizarla, rebuscar en ella, virar los zafacones, romper los recipientes en donde hayan sido depositados.
