@@ -1,0 +1,1 @@
+ARTICULO 1.- El Distrito Municipal de Jaquimeyes del Municipio El Peiion, Provincia Barahona, queda elevado a la categoria de Municipio, con el nombre de Municipio Jaquimeyes; su cabecera sera el pueblo de Jaquimeyes.
