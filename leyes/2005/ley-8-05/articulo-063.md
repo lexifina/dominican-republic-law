@@ -1,0 +1,1 @@
+ARTICULO 63.- Exclusión de la fianza de solvencia judicial. Queda excluida de la Jurisdicción Inmobiliaria la fianza judicatum solvi contra el extranjero transeúnte que sea demandante principal o interviniente voluntario en un proceso.
