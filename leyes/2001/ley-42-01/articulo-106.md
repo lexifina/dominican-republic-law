@@ -1,0 +1,4 @@
+Art. 106.- Los laboratorios de salud serán dirigidos por un profesional en la materia debidamente acreditado en la disciplina correspondiente, quien será responsable de la buena marcha técnica del establecimiento, del cumplimiento de las normas de bioseguridad e idoneidad de las operaciones y de la veracidad, exactitud y calidad en los informes sobre los resultados de los análisis que emita.
+Párrafo.- El personal autorizado que trabaje en la práctica de análisis o pruebas especiales en laboratorios públicos, privados, civiles, militares y otros, deberá ajustar su trabajo a las normas técnicas que establezcan las Divisiones de Laboratorio y Banco de Sangre de la SESPAS. Dicho personal quedará sujeto al control técnico de calidad de sus análisis de las mencionadas divisiones.
+SECCIÓN IV
+DE LOS BANCOS DE SANGRE, SERVICIOS DE TRANSFUSIÓN SANGUÍNEA Y CONTROL DE LA SEROLOGÍA
