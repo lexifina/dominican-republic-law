@@ -1,0 +1,1 @@
+Artículo 190.- En virtud de lo establecido en el artículo 129 de la Ley, se otorga a las bolsas y a los intermediarios de valores existentes, un plazo de adicional de seis (6) meses a partir del inicio de las operaciones de la Superintendencia, para ajustar su funcionamiento, reglamentos y normas a las disposiciones de la Ley y el presente Reglamento.
