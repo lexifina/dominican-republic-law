@@ -1,0 +1,1 @@
+Art. 2.- Cualquier violación a las disposiciones contenidas en la presente ley, será sancionada con pena de uno a 6 meses de prisión correccional o con RD$500.00 (quinientos pesos oro) a RD$1,000.00 (mil pesos oro) de multa o con ambas penas a la vez.
