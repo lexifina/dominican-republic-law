@@ -1,0 +1,1 @@
+Articulo 16.- Responsabilidad. Los miembros de la Camara de Cuentas no seran responsables por las denuncias o acusaciones que, en el ejercicio regular de sus funciones, hagan ante las autoridades correspondientes.
