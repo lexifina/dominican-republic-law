@@ -1,0 +1,8 @@
+Ley No. 211-04 que eleva a la seccion Catalina, de municipio de Bani, provincia Peravia, a la categoria de Distrito Municipal.
+EL CONGRESO NACIONAL En Nombre de la Republica
+Ley No. 211-04
+CONSIDERANDO: Que la seccion Catalina, perteneciente a1 municipio de Bani, provincia Peravia, ha alcanzado un crecimiento significativo en todos 10s ordenes, tal se verifica en el ostensible crecimiento economico, social, cultural y poblacional, contando en la actualidad con mas de 7,000 habitantes, aproximadamente 1,400 viviendas, en un territorio que abarca cerca de 20 kilometros cuadrados.
+CONSIDERANDO: Que la seccion Catalina, posee una alta productividad agricola, privilegiada con las aguas del canal Marcos A. Cabral, cosechando productos tales como: caiia de azucar, platano, ajies, tomates, berenjenas, arroz, citricos y otros. Asimismo, la conjugacion de las condiciones economicas y sociales le ha permitido obtener 10s servicios publicos esenciales como: escuelas, clinica rural, acueducto, electricidad y otros, ademas, como comunidad solventa ligas deportivas, asociaciones, iglesias de diferentes credos, organizaciones populares, grupos deportivos que fomentan 10s distintos renglones y otros de mucha importancia.
+CONSIDERANDO: Que por el desarrollo alcanzado por la seccion Catalina, es plausible y legitim0 el derecho y deseo de sus habitantes, a1 aspirar a ser elevada a la categoria de Distrito Municipal, dentro de la division territorial de la provincia Peravia.
+VISTA la Ley No. 5220, del 21 de septiembre de 1959, sobre Division Territorial de la Republica Dominicana y sus modificaciones.
+HA DADO LA SIGUIENTE LEY:
