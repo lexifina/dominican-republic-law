@@ -1,0 +1,3 @@
+Artículo 40.- Las circulares, oficios y otros actos deberán estar fechados y numerados en orden cronológico y producirán efecto una vez hayan sido comunicados por escrito a la parte interesada, o publicados en un periódico de amplia circulación nacional o a través de cualquier otro medio de difusión pública.
+Párrafo: Las decisiones o instrucciones de la Superintendencia relacionadas con un valor o participante determinado, que por su naturaleza deban ser de ejecución inmediata, estarán sujetas únicamente al envío de la correspondiente notificación, contra acuse de recibo, debiendo estar contenida en el expediente correspondiente.
+II.4 DE LA ESTRUCTURA INTERNA
