@@ -1,0 +1,1 @@
+ARTICULO 33.- Las organizaciones que deseen convenir contratos en la modalidad de administracihn y manejo en fideicomiso, deberan cumplir con 10s requisitos establecidos por la ley para organizaciones sin fines de lucro.
