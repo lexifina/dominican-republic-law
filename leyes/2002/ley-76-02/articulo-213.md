@@ -1,0 +1,1 @@
+ARTICULO 213.- Nuevo Dictamen. Cuando el dictamen es dudoso, insuficiente o contradictorio, el juez, a solicitud de parte, o el ministerio público, según corresponda, puede ordenar su ampliación o la realización de un nuevo peritaje por los mismos peritos o por otros.
