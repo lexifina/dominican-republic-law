@@ -1,0 +1,1 @@
+Art. 68.- La autoevaluación debe permitir a las instituciones obtener información útil y confiable sobre sus aciertos y áreas a mejorar, en función de un proceso de toma de decisiones eficiente que contribuya al desarrollo institucional.

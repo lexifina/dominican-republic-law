@@ -1,0 +1,1 @@
+Art. 83.- Podrán ser objeto de acreditación todos los programas e instituciones del nivel superior que por voluntad propia se sometan al proceso de evaluación y cumplan con los requerimientos establecidos para estos fines. CAPÍTULO IX DEL SISTEMA NACIONAL DE INFORMACIÓN DE LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA
