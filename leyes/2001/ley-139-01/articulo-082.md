@@ -1,0 +1,1 @@
+Art. 82.- El Estado Dominicano es compromisario de la calidad de la educación superior y, en tal virtud, aportará recursos financieros para el funcionamiento de las instituciones de acreditación, sin afectar su autonomía.

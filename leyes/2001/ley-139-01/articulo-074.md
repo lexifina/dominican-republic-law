@@ -1,0 +1,1 @@
+Art. 74.- Cuando las deficiencias y faltas detectadas en las instituciones de educación superior sean graves o reincidentes, a la luz de la ética y de los criterios de evaluación, la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, recomendará las medidas correspondientes establecidas en el reglamento para tales fines.
