@@ -1,0 +1,1 @@
+Art. 158.- La reincidencia será sancionada con el doble de las penas impuestas, sin perjuicio de las disposiciones del Código Penal u otras leyes, o de aquellas medidas preventivas, de seguridad o de emergencia que son contempladas en la presente ley, ni de las indemnizaciones civiles que pudieren establecerse por los daños y perjuicios causados.
