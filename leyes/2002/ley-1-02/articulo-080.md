@@ -1,0 +1,1 @@
+ARTICULO 80.- No podrá aplicarse una medida de salvaguarda al mismo producto durante un período equivalente a la mitad de aquel durante el cual se aplicó la medida original. No obstante, el período mínimo de no aplicación será de dos (2) años.
