@@ -1,0 +1,3 @@
+ARTICULO 7.- Se modifica el párrafo I y se deroga el párrafo VI del Artículo 308, de la Ley No.11-92, del Código Tributario, para que diga de la siguiente manera:
+
+“Párrafo I.- Crédito permitido a la persona moral contra su impuesto sobre la renta: Si una persona moral retiene alguna cantidad en virtud de este artículo, dicha cantidad constituirá un crédito contra el impuesto establecido en el Artículo 267 sobre la renta de la persona moral que realiza la distribución, para el año fiscal en que tiene lugar la retención, siempre y cuando el valor distribuido haya pagado impuesto sobre la renta”.
