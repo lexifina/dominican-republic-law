@@ -1,0 +1,1 @@
+Artículo 419.- Se entiende por "EQUIPO" el conjunto de maquinarias, utensilios y vajillas que se emplean en la producción, fabricación, elaboración, envase, fraccionamiento, distribución y expendio de los alimentos.
