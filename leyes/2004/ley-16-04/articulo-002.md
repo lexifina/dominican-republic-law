@@ -1,0 +1,1 @@
+ARTICULO 2.- La Seccihn de Fondo Negro limita a1 norte con el municipio de Tamayo; a1 Sur con el Mar Caribe; a1 Este con el Distrito Municipal de Quita Coraza; y a1 Oeste el Municipio de Vicente Noble.
