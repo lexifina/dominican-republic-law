@@ -1,0 +1,1 @@
+Articulo 46.- Se crea la Secretaria de Estado de la Juventud, como instancia rectora, responsable de formular, coordinar y dar seguimiento a la politica del Estado Dominicano en materia de juventud, y velar por el cumplimiento de la presente ley.

@@ -1,0 +1,1 @@
+Articulo 5.- DESARROLLO INTEGRAL DE LOS Y LAS J0VENES.- A 10s fines de la presente ley, es entendido como el conjunto de dimensiones biologicas, psicologicas, sociales y espirituales que articuladas coherentemente garantizan y potencializan la participacihn de 10s y las jovenes como ciudadanos y ciudadanas en ejercicio pleno de sus derechos y deberes.
