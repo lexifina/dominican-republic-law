@@ -1,0 +1,1 @@
+Art. 44.- El concesionario de exploración, al solicitar la conversión de sus concesiones en una o más concesiones de explotación, podrá reducir el área explorada si así le conviene, pero en ningún caso podrán exceder las áreas seleccionadas para explotación en conjunto a más de veinte mil (20,000) hectáreas mineras, bajo pena de nulidad.

@@ -1,0 +1,2 @@
+Art. 43.- A una misma persona física o jurídica no podrá otorgársela en concesiones de explotación extensiones que sobrepasen las veinte mil (20,000) hectáreas mineras, comprendidas en una concesión o en concesiones separadas.
+Para los fines de este artículo, la Secretaria de Estado de Industria y Comercio podrá considerar como una misma persona jurídica a dos o más empresas de un mismo dueño o dueños.

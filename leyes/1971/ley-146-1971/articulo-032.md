@@ -1,0 +1,1 @@
+Art. 32.- A una misma persona física o jurídica no podrá otorgársela en concesiones de exploración extensiones que sobrepasen las treinta mil (30,000) hectáreas mineras comprendidas en una concesión o en concesiones separadas.
