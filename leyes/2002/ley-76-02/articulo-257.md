@@ -1,0 +1,1 @@
+ARTICULO 257.- Medidas de Coerción. También corresponde esta indemnización cuando se declare que el hecho no existe, no reviste carácter penal o no se compruebe la participación del imputado, y éste ha sufrido prisión preventiva o arresto domiciliario durante el proceso.
