@@ -1,0 +1,54 @@
+Artículo 8
+
+1.— Se constituirá un Comité para la Eliminación de la Discri-
+minación Racial (denominado en adelante el Comité) compues-
+to de dieciocho expertos de gran prestigio moral y reconocida
+imparcialidad, elegidos por los Estados partes entre sus nacionales,
+
+los cuales ejercerán sus funciones a título personal; en la cons-
+titución del Comité se tendrá en cuenta una distribución geo-
+gráfica equitativa y la representación de las diferentes formas de
+civilización, así como de los principales sistemas jurídicos.
+
+2.— Los miembros del Comité serán elegidos en votación se-
+creta de una lista de personas designadas por los Estados Partes.
+Cada uno de los Estados partes podrá designar una persona entre
+sus propios nacionales.
+
+3.— Laelección inicial se celebrará seis meses después de la fe-
+cha de entrada en vigor de la presente Convención. Al menos tres
+meses antes de la fecha de cada elección, el Secretario General
+de las Naciones UNidas dirigirá una carta a los Estados Partes
+invitándoles a que presenten sus candidaturas en un plazo de dos
+meses. El Secretario General preparará una lista por orden alfa-
+bético de todas las personas designadas de este modo, indicando
+
+Jos Estados partes que las han designado, y la comunicará a los
+Estados partes.
+
+4.— Los miembros del Comité serán elegidos en una reunión
+de los Estados partes que será convocada por el Secretario Gene-
+
+—54-
+
+ral y se celebrará en la Sede de las Naciones Unidas. En esta reu-
+nión, para la cual formarán quórum dos tercios de los Estados
+partes, se considerarán elegidos para el Comité los candidatos que
+obtengan el mayor número de votos y la mayoría absoluta de
+los votos de los representantes de los Estados partes presentes y
+votantes.
+
+5.— a) Los miembros del Comité serán elegidos por cuatro
+años. No obstante, el mandato de nueve de los miembros elegi-
+
+dos en la primera elección expirará al cabo de dos años; inmedia-
+tamente después de la primera elección el Presidente del Comité
+designará por sorteo los nombres de esos nueve miembros.
+
+b) Para cubrir las vacantes imprevistas, el Estado parte cuyo
+experto haya cesado en sus funciones como miembro del Comi-
+té, designará entre sus nacionales a otro experto, a reserva de la
+aprobación del Comité.
+
+6.— Los Estados partes sufragarán los gastos de los miembros
+del Comité mientras éstos desempeñen sus funciones.
