@@ -1,0 +1,1 @@
+Art. 68.- Los concesionarios y sus administradores, estarán obligados a cuidar que la vida y salud de los trabajadores no se pongan en peligro, ni se turbe la tranquilidad pública, ni se amenace la seguridad de las minas vecinas, o la firmeza de los terrenos y edificaciones de la superficie.

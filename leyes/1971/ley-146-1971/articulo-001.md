@@ -1,0 +1,1 @@
+Art. 1.- Las substancias minerales de toda naturaleza, que se encuentren en el suelo y el subsuelo del territorio nacional y en el suelo y subsuelo submarino del mar territorial, pertenecen al Estado.
