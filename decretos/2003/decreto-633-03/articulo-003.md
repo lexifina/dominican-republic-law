@@ -1,0 +1,1 @@
+ARTÍCULO 3.-  La Asamblea de Rectores y Directores de Instituciones de Educación Superior, Ciencia y Tecnología es un órgano que representa al liderazgo educativo nacional de este nivel y está destinado a promover el cambio y la innovación para adecuar los servicios de educación superior, ciencia y tecnología a las necesidades del país.
