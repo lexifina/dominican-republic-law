@@ -1,0 +1,2 @@
+ARTICULO 25.- Aquellas deudas administrativas que no cumplan con lo establecido en el presente decreto, no constituiran ningun tip0 de obligacion para el Gobierno Central, ni seran reconocidas por el mismo. Igualmente, no representaran n i n g h derecho adquirido por parte de terceros ajenos a1 Gobierno Central.
+CAPITULO V Procedimiento para la suscripcion de prkstamos con el Banco de Reservas y el resto el sistema financiero de la Republica Dominicana.
