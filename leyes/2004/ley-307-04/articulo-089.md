@@ -1,0 +1,1 @@
+ARTICULO 89.- En 10s casos de infracciones muy graves, asi como en 10s casos de reincidencia, el CODOPESCA rescindira la licencia de pesca, el permiso de embarcacion o la autorizacion de acuicultura utilizadas.
