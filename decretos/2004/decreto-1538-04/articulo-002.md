@@ -1,0 +1,1 @@
+ARTICULO 2.- Quedan derogados 10s Decretos Nos. 387-00, de fecha 11 de agosto del aiio 2000; 930-00, de fecha 6 de octubre del aiio 2000; 1059-00, de fecha 27 de octubre del aiio 2000; 1199-01, de fecha 17 de diciembre del aiio 2001; de fecha 15 de octubre del aiio 2002; y cualquier otro decreto, reglamento, o resolucion que fuere contrario a1 presente Decreto.
