@@ -1,0 +1,4 @@
+ARTICULO 31.- Al clasificar la información como reservada se podrá establecer una fecha o evento a partir de los cuales la información pasara a ser de acceso público. Esta fecha o evento no podrá exceder el límite de 5 años, siempre que no se disponga otro plazo en las leyes específicas de regulación en la materia.
+Si no se pudiera determinar una fecha o evento, la información pasara a ser de acceso público a los 5 años de la fecha del acto administrativo que la clasifico como reservada, siempre que no se disponga otro plazo en las leyes específicas de regulación en la materia.
+La información clasificada como reservada será accesible al público aun cuando no se hubiere cumplido el plazo fijado en este artículo y se mantuvieren las circunstancias que fundaron su clasificación, si concurriere un interés público superior que justificare su apertura al público.
+La información que ya ha sido abierta al acceso público no puede ser clasificada nuevamente como reservada.
