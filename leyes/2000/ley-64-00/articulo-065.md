@@ -1,0 +1,3 @@
+Artículo 65.- Las inversiones para proteger o mejorar el medio ambiente y hacer un uso sostenible de los recursos naturales, serán objeto de incentivos que consistirán en exoneración, parcial o total, de impuestos y tasas de importación, impuestos al valor agregado, y períodos más cortos de depreciación, de acuerdo con el reglamento.
+
+Párrafo.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales calificará y certificará las inversiones a que se refiere el presente artículo, según el reglamento correspondiente, elaborado por la Secretaría de Estado de Finanzas y aprobado por el Poder Ejecutivo.

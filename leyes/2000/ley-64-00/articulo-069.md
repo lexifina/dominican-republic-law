@@ -1,0 +1,1 @@
+Artículo 69.- El Estado fomentará las inversiones para el reciclaje de desechos domésticos y comerciales, para su industrialización y reutilización, acorde con los procedimientos técnicos y sanitarios que apruebe la Secretaría de Estado de Medio Ambiente y Recursos Naturales.
