@@ -1,0 +1,2 @@
+Articulo 3.- Las obligaciones derivadas de estos Bonos serin pagaderas en principal e intereses, en monedas de curso legal de la Repdblica Dominicana, en las oficinas principales o sucursales del Banco de Reservas de la Repdblica Dominicana, que queda designado Agente Fiscal del Estado Dominican0 para esta emisi6n.
+Pirraf0.- Anualmente se consignari en la Ley de Gastos Ptiblicos las apropiaciones necesarias para el pago del principal e intereses correspondientes a 10s sorteos estipulados en la presente ley.
