@@ -1,0 +1,1 @@
+Artículo 5.- PLAN DE MANEJO ORGANICO. En toda unidad productiva agropecuaria se deberá elaborar un plan de manejo orgánico, en el cual se tome en cuenta la conservación, el mejoramiento y el uso adecuado del suelo, el agua, la biodiversidad y el ambiente, así como las medidas adecuadas de mitigación ante fuentes potenciales de contaminación.
