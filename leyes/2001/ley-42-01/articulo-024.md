@@ -1,0 +1,1 @@
+Art. 24.- La contratación y los convenios de gestión en la provisión de servicios serán herramientas para poner en práctica los objetivos de la política sanitaria y mecanismos de coordinación que permitirán asignar recursos en base a resultados, separando los intereses de los proveedores de los usuarios.

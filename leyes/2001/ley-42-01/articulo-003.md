@@ -1,0 +1,2 @@
+Art. 3.- Todos los dominicanos y dominicanas y las y los ciudadanos extranjeros que tengan establecida su residencia en el territorio nacional, son titulares del derecho a la promoción de la salud, prevención de las enfermedades y a la protección, recuperación y rehabilitación de su salud, sin discriminación alguna.
+Párrafo.- Los extranjeros no residentes en la República Dominicana tendrán garantizado el derecho en la forma que las leyes, los convenios internacionales, acuerdos bilaterales y otras disposiciones legales lo establezcan.
