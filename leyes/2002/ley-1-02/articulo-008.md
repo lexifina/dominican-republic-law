@@ -1,0 +1,1 @@
+ARTICULO 8.- Se considera que una importación se efectúa a precio de “dumping” cuando el precio del producto importado es inferior al valor normal de un producto similar destinado al consumo en el país exportador o en el país de origen, según corresponda, bajo condiciones comerciales normales.
