@@ -1,0 +1,1 @@
+Articulo 90.7 Los reclusos encausados o sujetos a prisi6n preventiva gozan de una presunci6n de inocencia y deberin ser tratados en consecuencia. En cuanto lo permita el orden del establecimiento, 10s encausados podrin si lo desean, alimentarse por su propia cuenta, procurindose alimentos del exterior por conduct0 de la direccibn, de su familia o de sus amigos.

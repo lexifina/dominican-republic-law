@@ -1,0 +1,1 @@
+Articulo 60.- La Direccibn General de Prisiones con el informe del director del establecimiento respectivo fijari el monto de las remuneraciones en 10s talleres penitenciarios, las que en ningbn caso podrin ser superiores a las que se perciban por trabajos de i d h tica naturaleza en la vida libre, ni infcriores a un 50% de las m ismas.
