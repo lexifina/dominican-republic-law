@@ -1,0 +1,2 @@
+Art. 1.- Se agrega el siguiente párrafo al artículo 5 de la Ley No. 4532, del 31 de agosto de 1956, que regula la exploración, explotación y beneficio, por particulares, de los yacimientos de petróleo y sus derivados, los hidrocarburos y demás combustibles similares.
+“Párrafo.- Toda cesión, traspaso o gravamen debe ser notificada al Poder Ejecutivo, por la vía correspondiente, antes de ser formalizada”.
