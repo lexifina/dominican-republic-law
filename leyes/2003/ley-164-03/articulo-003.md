@@ -1,0 +1,1 @@
+ARTICULO TERCERO.. Se eleva a la categoria de Seccihn, el Paraje de Montellano, del Municipio de Salcedo, Provincia Salcedo, con el nombre de Seccihn Montellano, siendo esta la cabecera del Distrito Municipal de Jamao Afuera.
