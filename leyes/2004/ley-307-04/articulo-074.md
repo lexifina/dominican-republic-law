@@ -1,0 +1,1 @@
+ARTICULO 74.- El CODOPESCA tendra a su cargo la vigilancia, inspeccihn, y control de las actividades de pesca y de acuicultura, con el auxilio de las autoridades policiales, de la Marina de Guerra y de la Sociedad Civil.
