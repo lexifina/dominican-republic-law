@@ -1,0 +1,1 @@
+Articulo 5.- El Poder Ejecutivo, la Secretaria de Estado de Interior y Policia y la Procuraduria General de la Republica adoptaran las medidas de caracter administrativo necesarias para la ejecucion de la presente ley.
