@@ -1,0 +1,1 @@
+Artículo 20.- Cuando el emisor considere que la divulgación de un hecho de importancia podría perjudicarlo, solicitará a la Superintendencia no revelar el mismo, debiendo dicha entidad, luego de evaluar tal solicitud, proceder a calificarla como información reservada y hacerla pública tan pronto cese la causa de la reserva.
