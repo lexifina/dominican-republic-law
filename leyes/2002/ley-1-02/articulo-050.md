@@ -1,0 +1,2 @@
+ARTICULO 50.- Cuando la Comisión tome la decisión de no aplicar medidas definitivas, se procederá a la devolución de los montos que hubiesen sido avanzados como pago de medidas provisionales, o de ser el caso, las fianzas serán liberadas.
+PARRAFO.- En este caso, la parte interesada deberá iniciar una acción solicitando el reembolso de los montos pagados o el reconocimiento de dichos montos como un crédito para el pago de aranceles en el futuro, y de ser el caso, para liberar las garantías.
