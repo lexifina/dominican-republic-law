@@ -1,0 +1,3 @@
+ARTICULO 234.- Prisión Preventiva. Además de las circunstancias generales exigibles para la imposición de las medidas de coerción, la prisión preventiva sólo es aplicable cuando no pueda evitarse razonablemente la fuga del imputado mediante la imposición de una o varias de aquellas que resulten menos gravosas para su persona.
+
+No puede ordenarse la prisión preventiva de una persona mayor de setenta años, si se estima que, en caso de condena, no le es imponible una pena mayor a cinco años de privación de libertad. Tampoco procede ordenarla en perjuicio de mujeres embarazadas, de madres durante la lactancia o de personas afectadas por una enfermedad grave y terminal.

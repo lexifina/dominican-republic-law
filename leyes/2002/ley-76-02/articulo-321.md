@@ -1,0 +1,1 @@
+ARTICULO 321.- Variación de la Calificación. Si en el curso de la audiencia el tribunal observa la posibilidad de una nueva calificación jurídica del hecho objeto del juicio, que no ha sido considerada por ninguna de las partes, debe advertir al imputado para que se refiera sobre el particular y prepare su defensa.
