@@ -1,0 +1,1 @@
+ARTICULO 19.- Se establece un Consejo Directivo, el cual tendra las funciones de consulta, asesoria y apoyo a las actividades del Centro de Exportacion e Inversion de la Republica Dorninicana (CEI-RD), el cual se reunira con caracter obligatorio por lo menos cada dos (2) meses, o cuantas veces dicho Consejo lo crea necesario.
