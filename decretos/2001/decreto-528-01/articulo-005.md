@@ -1,0 +1,1 @@
+Artículo 5.- Todos los comestibles, bebidas y similares elaborados que se suministre] público en envases o paquetes cerrados, deberán ser registrados en la Secretaría de Estado de Salud Pública y Asistencia Social a fin de que se autorice su fabricación, almacenamiento, transporte, posesión, importación, elaboración, venta o suministro al público.
