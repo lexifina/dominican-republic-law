@@ -1,0 +1,6 @@
+ARTICULO 17.- Las empresas que se establezcan conforme a 10s incentivos y beneficios de la presente ley deberan garantizar la preservacihn de todos 10s recursos naturales y la debida proteccihn a1 medio ambiente, segun lo establecido en la Ley General sobre Medio Ambiente y Recursos Naturales, No. 64-00, del 18 de agosto del 2000, sus reglamentos, normas y leyes sectoriales.
+PARRAFO I.- La Secretaria de Estado de Medio Ambiente y Recursos Naturales, sera la responsable de garantizar que, durante la construccihn y operacihn de cualquier empresa establecida conforme a 10s beneficios de la presente ley, se respeten y preserven todos 10s recursos naturales en el entorno, y para ello debera exigir 10s debidos estudios de impacto ambiental, s e g h lo establecido en la Ley General de Medio Ambiente y Recursos Naturales, No. 64-00, del 18 de agosto del 2000, sus reglamentos, normas y leyes sectoriales.
+PARRAFO 11.- Mientras no cumpla con 10s requisitos establecidos en el pirrafo anterior, la empresa no podra recibir 10s incentivos establecidos en la presente ley, por lo que ningun incentivo podra ser otorgado si el inversionista no cuenta con la debida licencia ambiental otorgada por la Secretaria de Estado de Medio Ambiente y Recursos Naturales.
+
+
+-15-
