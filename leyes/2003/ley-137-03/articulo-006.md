@@ -1,0 +1,1 @@
+ARTICULO 6.- Los que participen como complices en la comision del crimen de trafico ilicito de migrantes y trata de personas serin objeto de igual pena a la que se les imponga a quienes resultaren autor o autores del hecho. DE LAS CIRCUNSTANCIAS AGRAVANTES
