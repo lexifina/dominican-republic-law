@@ -1,0 +1,1 @@
+Art. 18.- Las reservas fiscales para fines de catastro, tendrán una duración máxima de dos años a partir de la fecha del Decreto del Poder Ejecutivo. Transcurrido este término, la reserva quedará automáticamente suspendida sin necesidad de un nuevo Decreto para el efecto.

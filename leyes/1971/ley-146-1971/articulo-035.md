@@ -1,0 +1,1 @@
+Art. 35.- El concesionario de exploración tiene la opción exclusiva de obtener dentro del área en exploración, concesiones de explotación, las cuales pueden ser solicitadas en cualquier momento dentro del término de la exploración, sometiéndose a los requisitos establecidos en esta ley.

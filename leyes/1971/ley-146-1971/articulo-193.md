@@ -1,0 +1,1 @@
+Art. 193.- Con excepción de los juicios penales correccionales que serán de competencia de los Juzgados de Paz, los juicios que se susciten con motivo de la aplicación de esta ley, o sobre cualquiera de los derechos y obligaciones que él establece, son de la competencia de los Juzgados de Primera Instancia en sus atribuciones comerciales.
