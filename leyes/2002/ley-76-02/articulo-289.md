@@ -1,0 +1,1 @@
+ARTICULO 289.- Preservación de los Elementos de Prueba. El ministerio público debe asegurar los elementos de prueba esenciales sobre la infracción, aun cuando se haya dictado la suspensión condicional del procedimiento o se haya dispuesto el archivo en los supuestos previstos en los numerales 1, 2, 3 y 4 del Artículo 281.
