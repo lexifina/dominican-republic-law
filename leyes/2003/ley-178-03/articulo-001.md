@@ -1,0 +1,1 @@
+ARTICULO 1.- Se eleva la seccibn Las Gordas, del municipio de Nagua, provincia Maria Trinidad Shchez, a la categoria de Distrito Municipal, con el nombre de Distrito Municipal Las Gordas. Estara integrado por 10s siguientes parajes: La Lometa, Quebrada Amarilla, Tizbn y Guarapo.
