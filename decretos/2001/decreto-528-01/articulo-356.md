@@ -1,0 +1,1 @@
+Artículo 356.- Para el manejo de los alimentos se evitará el contacto directo con las manos, por lo que se utilizarán pinzas, guantes, fundas plásticas, paletas o los utensilios necesarios de acuerdo al caso.
