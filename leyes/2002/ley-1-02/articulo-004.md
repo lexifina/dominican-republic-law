@@ -1,0 +1,1 @@
+ARTICULO 4.- Conforme a lo previsto en la presente ley, se podrán establecer medidas de salvaguarda cuando las importaciones de un determinado producto se incrementen en tal cantidad y se realicen en condiciones tales que causen o amenacen causar daño grave a una de las ramas de producción nacional que produce bienes similares o directamente competidores.
