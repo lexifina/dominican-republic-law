@@ -1,0 +1,1 @@
+Artículo 28.- Los contratos entre particulares, tales como arrendamientos, préstamos, hipotecas, prendas, promesas de traspasos y otros que tengan por objeto la adquisición, comercio o disfrute de las concesiones, incluidos sus derechos conexos, se rigen por el derecho común, salvando las excepciones consagradas en la Ley.
