@@ -1,0 +1,1 @@
+Art. 107.- Las concesiones y derechos mineros pueden ser transferidos, bien sea por acto entre vivos o por causa de muerte. El adquiriente tiene la obligación de inscribir su derecho en el Registro Público de Derechos Mineros para hacerlos oponible a terceros.

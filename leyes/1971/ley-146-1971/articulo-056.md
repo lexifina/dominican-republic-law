@@ -1,0 +1,1 @@
+Art. 56.- En toda planta de beneficio se deberá evitar que las materias que se desprendan por las chimeneas causen perjuicio a terceros, para lo cual se procurará el aprovechamiento industrial de esa materia o se neutralizará el efecto nocivo de las mismas, a fin de evitar la contaminación del área.

@@ -1,0 +1,1 @@
+Art. 40.- Durante el período de exploración, bajo pena de caducidad, no podrán realizarse labores de explotación y solamente con autorización expresa y en las condiciones que determine la Dirección General de Minería, podrán disponerse de las substancias minerales que eventualmente se extraigan.

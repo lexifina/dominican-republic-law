@@ -1,0 +1,1 @@
+Art. 103.- El Estado también podrá contratar los servicios de entidades especializadas en exploración e investigaciones minero-metalúrgicas, mercadeo y otros aspectos de las actividades relacionadas con el aprovechamiento de las substancias minerales.
