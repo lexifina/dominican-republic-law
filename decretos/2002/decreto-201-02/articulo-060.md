@@ -1,0 +1,1 @@
+Artículo 60.- El registro de los valores objeto de oferta pública, así como de sus emisores respectivos, se realizará mediante la Resolución expedida por la Superintendencia para la autorización de oferta pública, y la documentación que al efecto se haya recibido.

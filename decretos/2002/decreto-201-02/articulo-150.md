@@ -1,0 +1,1 @@
+Artículo 150.- El emisor que realice la prestación en favor de quien figure con derecho en la entidad encargada del registro contable, queda liberado de su obligación, aún en el caso de que el receptor no sea el titular del valor.

@@ -1,0 +1,1 @@
+Artículo 68.- En caso de pérdida o de destrucción de un documento que obligatoriamente debe ser registrado, éste podrá suplirse con una certificación que será expedida por la Superintendencia, cuando previamente haya sido solicitada por el interesado, dando fe del texto que se conserve.

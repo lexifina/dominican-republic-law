@@ -1,0 +1,1 @@
+Artículo 83.- En el caso de emisores extranjeros, éstos deberán además remitir al Registro y divulgar en el mercado de valores dominicano, cualquier información que hagan pública en el mercado de valores del país de origen del valor y en el que se negocien los mismos, en la forma y oportunidad en que se divulguen en tales lugares.
