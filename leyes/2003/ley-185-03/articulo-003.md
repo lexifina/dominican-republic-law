@@ -1,0 +1,1 @@
+ARTICULO 3.- El Paraje Bonagua Arriba correspondiente a la jurisdiccihn territorial del Municipio de Moca, Provincia Espaillat, queda erigido en seccihn y estara integrada por 10s parajes: Bonagua, Bonagua Arriba, Los Quezada y Las Palmitas.
