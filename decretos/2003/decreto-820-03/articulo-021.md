@@ -1,0 +1,5 @@
+Artículo 21.- ETIQUETADO. En el etiquetado y la publicidad de los productos mencionados en el artículo 1 de este reglamento se indicará a los consumidores y a las consumidoras que el producto ha sido producido bajo el método de producción orgánico, cuando:
+a) Las indicaciones pongan de manifiesto que se trata de un método de producción orgánico, ecológico, biológico o biodinámico.
+b) El producto se haya obtenido con la aplicación de las normas de producción contenidas en este reglamento, o haya sido producido por un operador u operadora sujeto al sistema de control, o importado de otros países con normas equivalentes a las del presente reglamento.
+c) En la etiqueta deberá indicarse la agencia certificadora de la cual depende el productor o productora.
+d) Las etiquetas deberán incluir la lista de ingredientes del producto, según las normas nacionales de etiquetado de productos alimenticios del país, en orden decreciente según el porcentaje de contenido en el peso total del producto. Cada uno de los componentes de la lista tendrá el mismo color, dimensiones y caracteres, así como los aditivos y coadyuvantes que contiene.
