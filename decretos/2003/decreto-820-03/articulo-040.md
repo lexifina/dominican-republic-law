@@ -1,0 +1,2 @@
+Artículo 40.- REQUERIMIENTOS PARA LA ACREDITACION DE AGENCIAS CERTIFICADORAS. Para presentar su solicitud de acreditación, las agencias certificadoras deberán presentar su cumplimiento con la reglamentación nacional y las normas internacionales para entes de certificación. Las disposiciones referentes se definen según el Anexo VII de este reglamento.
+Párrafo.- Los requerimientos obligatorios mínimos de calificación para el personal de inspección y de certificación se determinarán en el mismo procedimiento de la Secretaría de Estado de Agricultura.
