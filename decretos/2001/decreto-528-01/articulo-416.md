@@ -1,0 +1,1 @@
+Artículo 416.- Las puertas y ventanas estarán dotadas de marcos con malla fina de alambre de 16 hiladas por pulgada cuadrada, como mínimo, para impedir la entrada de insectos. Las puertas deberán tener cierre automático.
