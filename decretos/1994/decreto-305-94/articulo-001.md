@@ -1,0 +1,1 @@
+Articulo 1.- Se crea una comision para que realice un estudio de la situacion reinante en las diferentes bandas de television VHF y UHF, y someta a1 Poder Ejecutivo 10s cambios que a su juicio Sean necesarios para su ordenamiento mis adecuado
