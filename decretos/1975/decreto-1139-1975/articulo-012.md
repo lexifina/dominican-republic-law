@@ -1,0 +1,1 @@
+Art. 12.- Las vacas con reacción positiva a la tuberculina deberán ser marcadas, igualmente las que sean positivas a la seroaglutinación Brucelia abortus, conforme a las instrucciones que para este efecto impartirá el Servicio Nacional de salud en coordinación con la dirección General de Ganadería.
