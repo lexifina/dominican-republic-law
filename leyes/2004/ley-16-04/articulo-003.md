@@ -1,0 +1,1 @@
+ARTICULO 3.- El Paraje de La Cu queda elevado a la categoria de seccihn y el poblado La Carretera queda elevado a paraje perteneciente a la seccihn La Cu. El Paraje de Arroyo Grande queda elevado a la categoria de seccihn.
