@@ -1,0 +1,1 @@
+Art. 12.- Los inspectores y veterinarios no podrán percibir, fuera de sus sueldos, honorarios o dadivas por los servicios que presten en ejercicio de sus funciones. La violación a esta disposición se castigará de acuerdo con el Código Penal.

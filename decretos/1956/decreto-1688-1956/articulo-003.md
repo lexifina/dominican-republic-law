@@ -1,0 +1,1 @@
+Art. 3.- Los animales que presenten síntomas de cualquier enfermedad, deberán ser separados de los demás y sacrificados aparte. Se tendrá especial cuidado en la inspección y examen de estos, los cuales se sacrificaran de acuerdo con las reglamentaciones que al efecto dicte el Secretario de Estado de Salud Pública.

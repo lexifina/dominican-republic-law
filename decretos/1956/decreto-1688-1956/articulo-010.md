@@ -1,0 +1,1 @@
+Art. 10.- No se expedirá el permiso de salida a ninguna embarcación que lleve a bordo carnes o sus derivados mientras el propietario o embarcador no hubiere obtenido un certificado de la Secretaria de Estado de Salud Pública en el cual conste que dichas carnes o productos fueron inspeccionados y aceptados para el consumo humano.

@@ -1,0 +1,2 @@
+Art. 15.- Queda derogado el reglamento no. 289 del 3 de octubre de 1942 y modificado en cuanto sea necesario, el apartado 6 del párrafo VII del artículo 2 del decreto del poder ejecutivo, no. 1489 del 11 de febrero de 1956 sobre las atribuciones a cargo de las Secretarias de Estado.
+Dado en Ciudad Trujillo, Distrito Nacional, Capital de la República Dominicana, a los veintiocho días del mes de abril de 1956, año del Benefactor de la Patria, 113° de la Independencia, 93° de la Restauración y 26° de la Era de Trujillo.

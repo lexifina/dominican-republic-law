@@ -1,0 +1,1 @@
+Art. 11.- Los certificados a que se refiere el artículo anterior serán preparados en cuadriplicado para ser distribuidos en la siguiente forma: el original para la Secretaria de Estado de Salud Pública, una copia para el propietario o embarcador y otra para el capitán de la nave donde se embarquen.

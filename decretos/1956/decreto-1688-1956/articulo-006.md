@@ -1,0 +1,1 @@
+Art. 6.- Las disposiciones contenidas en el artículo anterior, se aplicaran a los animales sacrificados o a las partes de los mismos, antes de que pasen a los departamentos destinados para la preparación de las carnes para el consumo humano.

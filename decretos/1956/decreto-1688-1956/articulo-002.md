@@ -1,0 +1,1 @@
+Art. 2.- El Secretario de Estado de Salud Pública, por medio de los veterinarios adscritos a ese departamento, ordenara el examen e inspección de las reses, los cerdos, los carneros, los chivos o de cualquier otro animal que deba ser sacrificado para el consumo o su industrialización, antes de que se les permita su entrada a los mataderos industriales.

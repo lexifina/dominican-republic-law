@@ -1,0 +1,1 @@
+Art. 5.- Las partes de los animales que hayan sido inspeccionadas y rechazadas, deberán ser inmediatamente destruidas en presencia de un veterinario o un inspector de la Secretaria de Estado de Salud Pública.
