@@ -1,0 +1,1 @@
+ARTICULO 51.- Competencia. El juez de Jurisdicción Inmobiliaria apoderado del caso puede también ordenar en referimiento, todas las medidas conservatorias que se impongan para prevenir un daño inminente o para hacer cesar una turbación manifiestamente ilícita o excesiva.

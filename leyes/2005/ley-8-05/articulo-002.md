@@ -1,0 +1,1 @@
+ARTICULO 2.- Composición de la jurisdicción. La Jurisdicción Inmobiliaria está compuesta por los siguientes órganos: a) Tribunales Superiores de Tierras y Tribunales de Jurisdicción Original; b) Dirección Nacional de Registro de Títulos; c) Dirección Nacional de Mensuras y Catastro; d) Comisión Inmobiliaria.

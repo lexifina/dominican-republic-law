@@ -1,0 +1,1 @@
+ARTICULO 32.- Medidas provisionales. Son aquellas de carácter provisorio ordenadas por el juez, a pedimento de parte o de oficio, que no prejuzgan el fondo y son recurribles conjuntamente con la sentencia definitiva por ante el Tribunal Superior de Tierras correspondiente.

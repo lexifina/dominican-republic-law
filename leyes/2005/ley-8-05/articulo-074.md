@@ -1,0 +1,1 @@
+ARTICULO 74.- Definición. Es la acción contra un acto administrativo, dictado por los órganos administrativos y técnicos de la Jurisdicción Inmobiliaria, así como de los que se ejerzan contra las resoluciones administrativas de los Tribunales de la Jurisdicción Inmobiliaria.

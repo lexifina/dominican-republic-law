@@ -1,0 +1,1 @@
+ARTICULO 64.- Excepción de incompetencia. Toda excepción de incompetencia debe indicar cuál es la jurisdicción competente. La decisión que dicte el Tribunal de la Jurisdicción Inmobiliaria apoderado se impone a las partes.
