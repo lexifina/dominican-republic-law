@@ -1,0 +1,4 @@
+Art. 8.- (Modiﬁcado por el artículo 14 de la Ley 98-03, del 18 de junio del 2003, que crea el Centro de Exportación e Inversión de la República Dominicana (CEI-RD) y deroga la Ley 137 del 21 de mayo de 1971, que crea el Centro Dominicano de Promoción de Exportaciones (CEDOPEX) y otras disposiciones)
+Dentro de los 60 días siguientes, el inversionista extranjero deberá comunicar al Centro de Exportación e Inversión de la República Dominicana (CEIRD), para que éste a su vez lo transmita al Banco Central de la República Dominicana, lo siguiente:
+a) Declaración de utilidades contenidas en el año ﬁscal debidamente certiﬁcada por contador público autorizado, especiﬁcando el porcentaje de dichas utilidades que fue objeto de remisión;
+b) Comprobación documental del saldo de los compromisos tributarios.”
