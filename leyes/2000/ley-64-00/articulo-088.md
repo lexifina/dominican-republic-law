@@ -1,0 +1,3 @@
+Artículo 88.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales, como autoridad competente determinará, en consulta con los sectores involucrados, el destino de las aguas residuales, las características de los cuerpos receptores y el tratamiento previo requerido, así como las cargas contaminantes permisibles.
+
+Párrafo.- Las empresas o instituciones que gestionen los servicios de manejo de aguas residuales en una localidad, serán las responsables por el cumplimiento de las normas y parámetros vigentes en lo que respecta a las descargas de aguas residuales domésticas, o de otros tipos descargados a través del alcantarillado municipal.
