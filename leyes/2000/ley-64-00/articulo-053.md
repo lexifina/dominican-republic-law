@@ -1,0 +1,5 @@
+Artículo 53.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales en coordinación con las autoridades competentes, realizará la vigilancia monitoreo e inspección que considere necesarias para el cumplimiento de la presente ley, las leyes sectoriales, sus reglamentos y otras disposiciones administrativas.
+
+Párrafo I.- Para dar cumplimiento al presente artículo, el personal autorizado tendrá acceso a los lugares o establecimientos objeto de dicha vigilancia monitoreo e inspección, debiendo los propietarios, administradores o responsables de los mismos, brindar las informaciones y facilidades necesarias para la realización de dichas tareas.
+
+Párrafo II.- La Secretaría de Estado de Medio Ambiente y Recursos Naturales podrá requerir de las personas naturales o jurídicas que entienda necesarias, toda información que conduzca a la verificación del cumplimiento de las normas prescritas por esta ley y sus reglamentos. A su vez, éstas estarán en la obligación de responder a los requerimientos.

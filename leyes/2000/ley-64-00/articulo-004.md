@@ -1,0 +1,1 @@
+Artículo 4.- Se declara de interés nacional la conservación, protección, restauración y uso sostenible de los recursos naturales, el medio ambiente y los bienes que conforman el patrimonio natural y cultural.
