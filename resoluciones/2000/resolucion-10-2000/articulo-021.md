@@ -1,0 +1,1 @@
+Artículo 21.- En caso de que durante el proceso de supervisión técnica el Veterinario Oficial determine la necesidad de que el Veterinario Acreditado reciba un nuevo Curso de Capacitación-Evaluación en el Módulo de Actividad que corresponda, se procederá a la suspensión temporal del Acreditado hasta que el mismo complete y apruebe tales requerimientos.
