@@ -1,0 +1,1 @@
+Articulo 3.- El Poder Ejecutivo, la Secretm’a de Estado de Interior y Policia y la Procuraduria General de la Repbblica, adoptarh las medidas de caricter administrativo necesarias para la ejecucih de la presente ley.
