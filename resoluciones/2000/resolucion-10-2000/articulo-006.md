@@ -1,0 +1,1 @@
+Artículo 6.- Los veterinarios interesados en formar parte del Servicio Nacional de Acreditación, deberán presentar una solicitud, en original y cinco copias y en formulario diseñado a tal efecto, ante la Sub-Dirección regional Pecuaria de la Secretaría de Estado de Agricultura, donde el solicitante ejercerá sus funciones como Veterinario Acreditado de la SEA.
