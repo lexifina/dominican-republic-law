@@ -1,0 +1,1 @@
+ARTICULO 95.- Discrepancia entre el Certificado de Título Original y el Duplicado. En caso de existir alguna discrepancia entre el Certificado de Título y el Duplicado, prevalece el Certificado de Título Original.
