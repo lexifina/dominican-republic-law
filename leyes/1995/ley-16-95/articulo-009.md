@@ -1,0 +1,3 @@
+Art. 9.- (Modiﬁcado por el artículo 14 de la Ley 98-03, del 18 de junio del 2003, que crea el Centro de Exportación e Inversión de la República Dominicana (CEI-RD) y deroga la Ley 137 del 21 de mayo de 1971, que crea el Centro Dominicano de Promoción de Exportaciones (CEDOPEX) y otras disposiciones)
+El incumplimiento de esta obligación conllevará las sanciones aplicables contenidas en la Ley Monetaria y Financiera, que establece la obligatoriedad de suministrar toda la información requerida al Banco Central de la República Dominicana.
+El Centro de Exportación e Inversión de la República Dominicana, CEI-RD, deberá informar anualmente al Congreso Nacional, todo lo relacionado a los ﬂujos de inversión extranjera en el país.
