@@ -1,0 +1,1 @@
+Art. 49.- El profesorado de las instituciones de educación superior debe estar constituido por personas debidamente calificadas para cumplir con las responsabilidades de su cargo, de acuerdo al nivel y especialidad en los que realizan sus actividades académicas. El CONES elaborará un reglamento que establezca las normas que rigen el ejercicio docente.
