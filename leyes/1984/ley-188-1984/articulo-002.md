@@ -1,0 +1,1 @@
+Articulo 2.- Los “.Bonos para la Capitalizaci6n del Consejo Estatal del Azdcar, Serie 1998”, serin emitidos a quince (15) aAos y vencerin en 1998. Dichos Bonos devengarin intereses a1 tip0 de 7.5 % anual, pagaderos semestralmente, hasta el momento de su redenci6n.
