@@ -1,0 +1,1 @@
+Artículo 38.- PROCEDIMIENTOS RELATIVOS AL CONSEJO NACIONAL DE AGRICULTURA ORGANICA. El Consejo Nacional de Agricultura Orgánica desarrollará sus funciones conforme a un reglamento interno que será adoptado por este organismo.
