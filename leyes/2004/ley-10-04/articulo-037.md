@@ -1,0 +1,1 @@
+Articulo 37.- Discrepancias. Las diferencias de opinion entre 10s auditores gubernamentales y 10s servidores de la entidad u organismo auditado seran resueltas, en lo posible, dentro del curso del examen. De subsistir, y si fueran de importancia, aparecerin en el informe, haciendose constar la opinion divergente de 10s servidores.
