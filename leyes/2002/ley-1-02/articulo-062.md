@@ -1,0 +1,1 @@
+ARTICULO 62.- Cuando se aleguen circunstancias críticas, es decir, cuando se defina una situación en la que cualquier demora implicaría un perjuicio difícilmente reparable, la solicitud deberá incorporar los fundamentos que permitan demostrar que el aumento de las importaciones es la causa del daño, o amenaza de daño, a la rama de producción nacional.

@@ -1,0 +1,1 @@
+ARTICULO 68.- La Comisión deberá concluir la investigación en un plazo de seis (6) meses y, en casos excepcionales en que se evidencie la debida justificación para ello, en un máximo de dieciocho (18) meses.
