@@ -1,0 +1,1 @@
+Art. 17.- La leche será recolectada en recipientes de material inoxidable, destinados exclusivamente para este objeto y que protejan el producto de la contaminación ambiente. Art. 18.- La leche inmediatamente después de su recolección, deberá ser filtrada mediante un sistema que asegura una correcta operación.

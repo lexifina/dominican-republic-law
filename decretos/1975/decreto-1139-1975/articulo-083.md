@@ -1,0 +1,1 @@
+Art. 83.- Se prohíbe la venta de quesos elaborados son leche que no cumpla con las disposiciones de este reglamento de quesos en estado de putrefacción, muy fermentados o invadidos por parásitos, agrietados interna o externamente; adicionados con colorantes no autorizados o con sustancias antisépticas.
