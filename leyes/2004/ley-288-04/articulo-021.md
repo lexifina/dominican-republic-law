@@ -1,0 +1,7 @@
+ARTICULO 21.- Se modifica el Artículo 9, de la Ley No.1041, del 21 de noviembre de 1935, de reformas al Código de Comercio, y disposiciones relativas a la formación de compañías por acciones, para que en lo adelante diga de la siguiente manera:
+
+“Art. 9.- La constitución de compañías en comandita por acciones, compañías por acciones, estará sujeta a un impuesto del 0.5% (la mitad del uno por ciento) del capital social autorizado de las mismas, el cual en ningún caso será inferior a un mil pesos (RD$1,000.00). Este impuesto aplicará igualmente a las sociedades de hecho y en participación, debiendo el mismo ser calculado sobre la base del capital acordado en el contrato o acuerdo que dá nacimiento a dicha sociedad. Los aumentos de capital pagarán el impuesto con esa misma tasa.
+
+Párrafo.- Este impuesto se pagará en la Dirección General de Impuestos Internos, y su recibo de pago deberá ser presentado al Director del Registro Mercantil, así como también por ante
+
+cualquier otra entidad pública o privada en la cual se requiera el registro de los documentos constitutivos de la compañía o la sociedad de hecho formada. Estos funcionarios no registrarán los indicados documentos hasta tanto se les presente el correspondiente recibo de pago, lo cual harán constar en los documentos que expidan a los interesados. El incumplimiento de esta formalidad estará sancionado de acuerdo al Código Tributario”.
