@@ -1,0 +1,3 @@
+Articulo 9.- Naturaleza. La Camara de Cuentas de la Republica Dominicana, en su calidad de organo instituido por la Constitucion con caracter principalmente tecnico, goza de autonomia administrativa, operativa y presupuestaria, y, en tal virtud tiene personalidad juridica instrumental, correspondiendole el examen de las cuentas generales y particulares de la Republica, mediante auditorias, estudios e investigaciones especiales para informar a quienes sea de rigor, conforme a las normas constitucionales y la presente ley.
+
+Parrafo.. La Camara de Cuentas tendra jurisdiccion nacional, su sede principal estara ubicada en Santo Domingo de Guzman, Distrito Nacional, y tendra oficinas o delegaciones en 10s lugares que considere adecuado.
