@@ -1,0 +1,1 @@
+ARTICULO 4.- El paraje Los Transformadores queda erigido en seccihn, con el nombre Seccihn Los Transformadores; su cabecera sera el pueblo de Los Transformadores, estara integrada por el Paraje La Bomba.
