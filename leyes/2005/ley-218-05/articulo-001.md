@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccihn Quita Sueiio del municipio de Cotui, provincia Sinchez Ramirez, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal Quita Sueiio, cuya cabecera sera el centro urban0 Quita Sueiio.
