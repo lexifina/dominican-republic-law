@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.. La seccion de El Rosario, del municipio de San Juan de la Maguana, provincia San Juan, queda elevada a Distrito Municipal, con el nombre de Distrito Municipal El Rosario; su cabecera sera el pueblo de El Rosario.
