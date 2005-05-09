@@ -1,0 +1,1 @@
+ARTICULO CUARTO.. El Poder Ejecutivo, la Suprema Corte de Justicia, la Secretaria de Interior y Policia, la Liga Municipal Dorninicana y la Junta Central Electoral, tomaran todas las medidas administrativas de lugar para la ejecucion de la presente ley.
