@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccihn de Las Galeras, perteneciente a la jurisdiccihn del municipio de Samana, provincia de Samana, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal de Las Galeras.
