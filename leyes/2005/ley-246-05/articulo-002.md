@@ -1,0 +1,1 @@
+ARTICULO 2.- Los limites del Distrito Municipal de Las Galeras son 10s siguientes: a1 Norte, Oceano Atlantico; a1 Sur, Bahia de Samana y Oceano Atlantico; a1 Oeste, municipio de Samank y a1 Este, el Oceano Atlantico.
