@@ -1,0 +1,1 @@
+ARTICULO 4.- Los limites del Distrito Municipal de Vengan a Ver son 10s siguientes: A1 Norte, el Lago Enriquillo; a1 Sur, la Sierra de Bahoruco; a1 Este, el municipio de Duverge; a1 Oeste, el Distrito Municipal de El Limon.
