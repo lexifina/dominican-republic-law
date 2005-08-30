@@ -1,0 +1,1 @@
+ARTICULO 4.- La Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia, la Liga Municipal Dominicana y la Junta Central Electoral, tomarin todas las medidas administrativas necesarias para la ejecucion de la presente ley.
