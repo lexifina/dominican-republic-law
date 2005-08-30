@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccihn Guanito, perteneciente a1 Municipio San Juan, Provincia del mismo nombre, queda elevada a la categoria de Distrito Municipal, con el nombre Distrito Municipal Guanito; tendra su cabecera en el pueblo Guanito.
