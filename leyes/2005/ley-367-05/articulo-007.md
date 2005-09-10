@@ -1,0 +1,1 @@
+ARTICULO 7.- La Suprema Corte de Justicia, la Secretaria de Estado de Interior y Policia, la Liga Municipal Dominicana y la sala Capitular del Ayuntamiento de Las Matas de Farfan, quedan encargadas de tomar las medidas que les corresponden para la puesta en funcionamiento de este Distrito Municipal.
