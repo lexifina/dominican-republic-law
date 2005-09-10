@@ -1,0 +1,1 @@
+ARTICULO 1.- Se eleva a la categoria de Distrito Municipal la seccihn de Carrera de Yeguas, del municipio de Las Matas de Farfan, provincia San Juan, cuya cabecera del Distrito es el paraje del mismo nombre.
