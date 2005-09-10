@@ -1,0 +1,13 @@
+Ley No. 359-05 que eleva la seccion Las Palomas, del municipio Licey a1 Medio, provincia Santiago, a la categoria de Distrito Municipal.
+EL CONGRESO NACIONAL En Nombre de la Republica
+Ley No. 359-05
+CONSIDERANDO: El crecimiento demografico y poblacional de la seccion de Las Palomas, luego de la construccion en su frontera con el municipio de Licey y del importante aeropuerto internacional que sirve a toda la region del Cibao.
+CONSIDERANDO: Que esta seccion ubicada a solo cinco minutos de la segunda ciudad mas importante del pais y que 10s habitantes de Las Palomas del municipio de Licey a1 Medio, provincia de Santiago de 10s Treinta Caballeros, constituyen un importe soporte sostenido en desarrollo economico, cultural, social, deportivo y tambien en su vocacion democratica, lo cual 10s hace merecedores de que su comunidad, demandante de servicios que le son inherentes dado su nivel de desarrollo sea elevada a Distrito Municipal.
+CONSIDERANDO: Que el censo poblacional recien realizado proyecta una densidad poblacional y un indice de crecimientos importante de esta seccion suburbana, que promete ademas ser una nueva entrada a Santiago, ya que es atravesada por la avenida Circunvalacion Norte (en construccihn) por la parte Suroeste de la misma.
+CONSIDERANDO: Que esta zona se caracteriza, ademas por una gran actividad comercial, contando con : supermercado, supercolmados, tiendas de variedades y fantasias, tiendas de electrodomesticos, tienda para la venta de telefonos celulares, agencia de comunicacion, fabrica de muebles, en hierro, ebanisterias, talleres de reparacion para vehiculos, fabrica de alimentos para animales, agroveterinarias, fabricas de cigarros, carnicerias, barberias, salones de bellezas, bancas de apuestas, fabrica de block, urbanizaciones privadas, proyectos habitacionales privados, proyectos avicolas y porcicolas en grandes proporciones, ferreterias, clinicas dentales, consultorio medico, cabaiias turisticas, centros de diversion, cuatro escuelas publicas, colegios privados, bomba de combustibles, cuatro templos religiosos, entre 10s cuales se encuentra a1 parroquia San Mateo, fabrica industrializada de dulces, farmacias, fabrica de persianas y ventanas, pasteurizadota de jugos Bon, Aeropuerto Internacional del Cibao, galleras, cooperativa de servicios multiples, clubes culturales y deportivos, pastorales juveniles, juntas de vecinos, asociaciones de madres de familias, asociacion de agricultores, complejo deportivo privado entre otros.
+CONSIDERANDO: Que en lo referente a 10s servicios publicos cuenta con electricidad, telefonos, agua, clinica rural (en construccion), y rutas de concho como son las PS, PA, OMSA, asi como tambien algunos centros de telecomunicacion.
+
+
+-10-
+
+HA DADO LA SIGUIENTE LEY:
