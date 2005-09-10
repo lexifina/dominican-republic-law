@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccihn de Las Palomas, del municipio de Liceo a1 Medio, provincia Santiago, queda elevada a la categoria de Distrito Municipal, la cual asumira el nombre de Distrito Municipal de Las Palomas.
