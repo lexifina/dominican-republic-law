@@ -1,0 +1,1 @@
+ARTICULO 1.- El paraje de Yasica Arriba, seccion de Yasica Abajo, del municipio de San Felipe de Puerto Plata, provincia de Puerto Plata, queda elevado a la categoria de Distrito Municipal, con el nombre de Distrito Municipal de Yasica Arriba.
