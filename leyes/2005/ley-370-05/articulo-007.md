@@ -1,0 +1,2 @@
+ARTICULO 7.- Se modifica el Artículo 67 de la Ley No.340-98, para que diga de la siguiente manera:
+“Artículo 67.- A los fines de dar cumplimiento a los objetivos que establece el Artículo 3 de la presente ley, cada socio del Instituto aportará al Fondo de Ahorros la suma equivalente al seis por ciento (6%) del sueldo mensual que devenga, o de la jubilación asignada, si así fuera el caso. Los nuevos socios del Instituto que entraren a partir el año 2006, aportarán el diez por ciento (10%) de sus sueldos”.
