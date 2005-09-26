@@ -1,0 +1,1 @@
+ARTICULO 9.- Financiamiento del Programa. Los gastos operativos y las transferencias a 10s beneficiarios del programa “SOLIDARIDAD’ se financiaran con 10s recursos de la Tesoreria Nacional (Fondo loo), donaciones y/o prestamos de organismos internacionales que le asigne la Ley de Gastos Publicos en cada ejercicio fiscal.
