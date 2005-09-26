@@ -1,0 +1,2 @@
+ARTICULO 14.- Para el estricto cumplimento de este decreto se informara a la Oficina Nacional de Presupuesto y a 10s organismos involucrados en el Programa de las disposiciones del mismo.
+DADO en la ciudad de Santo Domingo de Guzman, Distrito Nacional, Capital de la Republica Dorninicana, a 10s veintiseis (26) dias del mes de septiembre del aiio dos mil cinco (2005); aiios 162 de la Independencia y 143 de la Restauracion.
