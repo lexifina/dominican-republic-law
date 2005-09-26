@@ -1,0 +1,1 @@
+ARTICULO 1.- Objeto. Se crea el programa SOLIDARIDAD, dentro de la Red de Proteccihn Social, como medio de implementar la estrategia de salida de la pobreza, dando apoyo a1 mejoramiento del ingreso y a la inversion en capital humano de las familias en pobreza extrema, mediante el otorgamiento de transferencias condicionadas.
