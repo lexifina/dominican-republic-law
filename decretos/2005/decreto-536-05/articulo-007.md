@@ -1,0 +1,1 @@
+ARTICULO 7.- Criterios de Elegibilidad. Seran familias beneficiarias del Programa SOLIDARIDAD solo aquellas que hayan sido identificadas, censadas y clasificadas como familias beneficiarias por el Sistema Unico de Beneficiarios (SIUBEN), de acuerdo a su condicihn socio-econhmica.
