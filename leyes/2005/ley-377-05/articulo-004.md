@@ -1,0 +1,1 @@
+ARTICULO 4.- El Poder Ejecutivo, la Secretaria de Estado de Interior y Policia, la Procuraduria General de la Republica, la Liga Municipal Dorninicana y la Junta Central Electoral adoptaran todas las medidas de caracter administrativo para la ejecucihn de la presente ley.
