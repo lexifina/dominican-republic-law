@@ -1,0 +1,1 @@
+ARTICULO 1.- La seccihn de Cabeza Toro, queda erigida a la categoria de Distrito Municipal; esta a su vez pertenece a1 municipio Tamayo, provincia Bahoruco, cuya comun cabeza es Cabeza de Toro, el cual estara integrado por 10s parajes de El Granado, Guanarate, El Manguito y La Grana.
