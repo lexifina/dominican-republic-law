@@ -1,0 +1,6 @@
+Artículo 4: La Unidad de Negociaciones Comerciales Agrícolas, en todas sus disciplinas, tendrá las siguientes funciones:
+1. Ser responsable de las negociaciones comerciales agrícolas en los Acuerdos Multilaterales de la OMC; los Acuerdos Regionales como el Acuerdo de Libre Comercio de las Américas (ALCA); los Acuerdos Bilaterales, y los Acuerdos de la Asociación Económica (AAE) con la Unión Europea (UE).
+2. Establecer y mantener un sistema de información, y realizar estudios de impacto relacionados con las Negociaciones Comerciales Agrícolas.
+3. Dar seguimiento a los Obstáculos y Medidas que afectan el acceso de los productos agrícolas dominicanos a los mercados de nuestros principales socios comerciales.
+4. Negociar los Acuerdos sobre Medidas Sanitarias y Fitosanitarias (MSF), así como diseñar una guía metodológica que facilite la elaboración y seguimiento de las Notificación, Normas y Regulaciones en estos aspectos.
+5. Ser responsable de los Acuerdos sobre Normas de Origen, Propiedad Intelectual, Denominación de Origen, Ayuda Alimentaria, Prácticas Desleales de Comercio (antidumping, subsidios, etc.), Ayuda Interna, Subsidios a la Exportación, Competencia de las Exportaciones, Compras Gubernamentales, Inversiones y Servicios relacionados con el Comercio Agrícola.
