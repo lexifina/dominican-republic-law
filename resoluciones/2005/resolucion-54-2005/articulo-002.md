@@ -1,0 +1,1 @@
+Artículo 2: La Oficina de Tratados Comerciales Agrícolas, en lo adelante OTCA, será la instancia responsable de negociar, aplicar y administrar los compromisos derivados de los Acuerdos Comerciales en Materia Agropecuaria, tanto los vigentes como aquellos que puedan ser convenidos en el futuro.
