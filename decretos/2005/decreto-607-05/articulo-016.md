@@ -1,0 +1,6 @@
+ARTICULO 16.- Se prohíbe la crianza y producción de cerdos en los lugares siguientes:
+a) Vertederos de basura. b) Caminos y carreteras. c) En áreas de menos de 200 metros de proximidad a
+caminos, carreteras y ríos. d) Áreas no cercadas. e) Centros urbanos y suburbanos.
+PARRAFO 1.- La Secretaría de Estado de Agricultura, en coordinación con la Secretaría de Estado de Salud Pública y Asistencia Social y la Secretaría de Estado de Recursos Naturales y Medio Ambiente, recomendarán, cuando proceda, las medidas más adecuadas para minimizar el impacto de la contaminación en aquellas granjas ya establecidas y darán las recomendaciones de lugar para su eliminación gradual de los lugares no autorizados por las leyes y reglamentaciones oficiales vigentes en el país.
+PARRAFO 2.- La Secretaría de Estado de Agricultura podrá decomisar y sacrificar aquellos animales de la especie porcina ubicados en lugares no autorizados o en los cuales se haya prohibido su crianza o producción. El Comité Ejecutivo Nacional para el Control y Erradicación de la Peste Porcina Clásica está facultado para recomendar el destino de las carnes y subproductos de los animales sacrificados o incautados.
+PARRAFO 3.- El área dedicada a la crianza de cerdos debe ser exclusivamente para cerdos, por lo que en ella no podrá existir otro tipo de crianza.
