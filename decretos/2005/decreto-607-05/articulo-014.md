@@ -1,0 +1,1 @@
+ARTICULO 14.- Todo establecimiento que se dedique a la matanza o procesamiento de carnes o derivados del cerdo, deberá contar con la infraestructura y recursos que permitan el lavado y desinfección de las unidades de transporte utilizadas en el proceso de comercialización de animales y subproductos que salen o son despachadas desde dichos establecimientos.
