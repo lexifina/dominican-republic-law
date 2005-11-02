@@ -1,0 +1,1 @@
+ARTICULO 23.- El Comité Ejecutivo Nacional para el Control y Erradicación de la Peste Porcina Clásica, una vez declarado el inicio de la Etapa de Erradicación, solicitará al Poder Ejecutivo, con las justificaciones de lugar, el monto que se deberá destinar al proceso de compensación de los porcicultores afectados por las medidas contenidas en este Decreto.
