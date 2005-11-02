@@ -1,0 +1,1 @@
+ARTICULO 21.- No habrá lugar a compensación en aquellos casos en que el sacrificio de animales o destrucción de productos, subproductos, objetos y construcciones se haya hecho previa violación de las medidas contenidas en el presente Decreto por parte del o de los propietarios.
