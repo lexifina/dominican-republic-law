@@ -1,0 +1,1 @@
+ARTICULO 4.- Para los fines de Prevención, Control y Erradicación de PPC en el país, el Comité Ejecutivo Nacional queda investido con todas las facultades necesarias para el cumplimiento de sus funciones y objetivos, debiendo recibir la colaboración, tan amplia como sea demandada, de todas las dependencias del Gobierno Dominicano.
