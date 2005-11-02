@@ -1,0 +1,1 @@
+ARTICULO 5.- La Secretaría de Estado de las Fuerzas Armadas y la Secretaría de Estado de Interior y Policía, a solicitud de la Secretaría de Estado de Agricultura, brindarán toda la cooperación y recursos necesarios para lograr el control y erradicación de la Peste Porcina Clásica en el país.
