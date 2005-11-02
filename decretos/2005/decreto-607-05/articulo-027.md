@@ -1,0 +1,2 @@
+ARTICULO 27.- Los propietarios de cerdos y particulares que violen las disposiciones contenidas en el presente Decreto serán sancionados con base a las disposiciones contenidas en la legislación vigente del país.
+DADO en Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, a los dos (02) días del mes de noviembre del año dos mil cinco (2005); años 162 de la independencia y 142 años de la Restauración.
