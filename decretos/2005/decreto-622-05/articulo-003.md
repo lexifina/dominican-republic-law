@@ -1,0 +1,1 @@
+ARTICULO 3.- Se declara de urgencia que el Estado Dominicano entre en posesión del inmueble indicado, a fin de que se pueda dar apertura de inmediato al referido aeropuerto, luego de ser cumplidos los requisitos exigidos por el Artículo 13 de la Ley No. 344, del 29 de julio de 1943, modificada por la Ley No. 471, del 2 de noviembre de 1964 y demás disposiciones legales.
