@@ -1,0 +1,1 @@
+ARTICULO 5.- Los propietarios de terrenos edificados o no que deriven un beneficio especial de los indicados trabajos, estarán sujetos al pago de la contribución prevista en el Artículo 1ro. de la Ley No. 1849, de fecha 27 de noviembre de 1948, sobre contribución a las obras públicas que beneficien terrenos particulares, de acuerdo con las normas establecidas por dicha ley.
