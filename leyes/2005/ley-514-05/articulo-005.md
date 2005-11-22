@@ -1,0 +1,1 @@
+ARTICULO 5.- La Suprema Corte de Justicia, la Secretaria de Interior y Policia, la Procuraduria General de la Republica y la Liga Municipal Dominicana adoptaran 10s medios administrativos pertinentes para la ejecucihn de la presente ley.
