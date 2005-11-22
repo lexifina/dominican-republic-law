@@ -1,0 +1,1 @@
+ARTICULO 1.- Que la seccihn Monte Bonito, perteneciente a la jurisdiccihn territorial del municipio Padre las Casas, provincia Azua, queda elevada a la categoria de Distrito Municipal con el nombre de Monte Bonito.
