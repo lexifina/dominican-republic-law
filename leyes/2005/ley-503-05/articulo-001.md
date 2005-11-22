@@ -1,0 +1,1 @@
+ARTICULO 1.- La Seccion Guanito, perteneciente a1 municipio El Llano, provincia Elias Piiia, queda elevada a la categoria de Distrito Municipal, con el nombre Distrito Municipal Guanito; tendra su cabecera en el pueblo Guanito.
