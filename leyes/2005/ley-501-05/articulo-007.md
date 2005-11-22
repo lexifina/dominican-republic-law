@@ -1,0 +1,1 @@
+ARTICULO 7.- El Poder Ejecutivo, la Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia, la Procuraduria General de la Republica, la Junta Central Electoral, y el Ayuntamiento del municipio Azua, adoptaran todas las medidas necesarias para la ejecucihn de la presente ley.
