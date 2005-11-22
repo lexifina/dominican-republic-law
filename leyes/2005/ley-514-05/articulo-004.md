@@ -1,0 +1,1 @@
+ARTICULO 4.- Los limites territoriales del Distrito Municipal Monte Bonito son 10s siguientes: A1 Norte: Rio Las Cuevas, a1 Sur: Los Palmeritos, a1 Oeste: Padre las Casas y a1 Este: Peralta y San Jose de Ocoa.
