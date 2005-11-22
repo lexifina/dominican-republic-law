@@ -1,0 +1,1 @@
+ARTICULO 4.- La Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia, la Liga Municipal Dorninicana, la Junta Central Electoral y el Ayuntamiento del municipio El Llano, tomaran todas las medidas administrativas necesarias para la ejecucion de la presente ley.
