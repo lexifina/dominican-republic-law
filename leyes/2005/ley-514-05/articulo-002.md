@@ -1,0 +1,1 @@
+ARTICULO 2.- El paraje La Cabuya, perteneciente a la jurisdiccihn territorial del Distrito Municipal Monte Bonito, queda elevada a la categoria de seccihn y la misma sigue perteneciendo a esta nueva seccihn, 10s parajes; Los Gajos, Laguna Prieta, Los Pomo y Caiiada de Agua.
