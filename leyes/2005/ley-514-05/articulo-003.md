@@ -1,0 +1,1 @@
+ARTICULO 3.- El paraje El Chrbano, perteneciente a la jurisdiccihn territorial del Distrito Municipal Monte Bonito, queda elevada a la categoria de seccihn y la misma sigue perteneciendo a1 Distrito Municipal Monte Bonito, perteneciendo a esta nueva seccihn, 10s parajes: Los Higos, Los Patios y El Novillo.
