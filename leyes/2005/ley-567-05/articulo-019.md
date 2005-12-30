@@ -1,0 +1,1 @@
+ARTÍCULO 19.- La Tesorería Nacional podrá emitir Letras del Tesoro reembolsables durante el mismo ejercicio presupuestario. Dichas letras serán suscritas conjuntamente por el Tesorero Nacional y el Secretario de Finanzas previa autorización del Presidente de la República.
