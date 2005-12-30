@@ -1,0 +1,1 @@
+ARTICULO QUINTO: La seccion Clavellina perteneciente a1 municipio Azua, de la provincia Azua, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal Clavellina; tendra su cabecera en el pueblo Clavellina.
