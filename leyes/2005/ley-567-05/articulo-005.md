@@ -1,0 +1,1 @@
+ARTÍCULO 5.- El Tesorero Nacional tendrá la responsabilidad de dirigir la Tesorería Nacional, haciendo cumplir las funciones y ejerciendo las atribuciones que esta ley y sus reglamentos le asignen a la misma. La Tesorería Nacional, elaborará el reglamento de aplicación de esta ley.

@@ -1,0 +1,1 @@
+ARTÍCULO 14.- Las operaciones de debito o crédito que puedan afectar los balances del Sistema de Cuenta Unica del Tesoro, incluyendo cualquier tipo de cargos bancarios, sólo podrán ser autorizadas por el Tesorero Nacional.
