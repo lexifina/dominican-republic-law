@@ -1,0 +1,1 @@
+ARTICULO PRIMERO: La comunidad Doiia Emma Balaguer Vda. Vallejo, perteneciente a1 municipio Azua, de la provincia Azua, queda elevada a la categoria de Distrito Municipal, con el nombre de Distrito Municipal Doiia Emma Balaguer Vda. Vallejo; tendra su cabecera en el pueblo Doiia Emma Balaguer Vda. Vallej0.
