@@ -1,0 +1,1 @@
+ARTÍCULO 6.- El Subtesorero Nacional tendrá a su cargo las responsabilidades que le sean asignadas por el Reglamento Interno o por el Tesorero Nacional y, en caso de ausencia o por impedimento legal del Tesorero Nacional, ejercerá de pleno derecho las funciones y atribuciones del mismo.
