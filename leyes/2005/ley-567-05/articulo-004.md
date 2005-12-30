@@ -1,0 +1,1 @@
+ARTICULO 4.- El Órgano Rector del Sistema de Tesorería es la Tesorería Nacional, entidad que funcionará bajo la dependencia de la Secretaria de Estado de Finanzas y que estará a cargo de un Director Nacional denominado Tesorero Nacional y un Subdirector Nacional denominado Subtesorero Nacional, los cuales serán designados por el Presidente de la República.
