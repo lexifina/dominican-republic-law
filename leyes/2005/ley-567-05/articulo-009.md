@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Las tesorerías centrales o las unidades que cumplan dichas funciones en cada una de las instituciones del Gobierno Central, de las Instituciones Descentralizadas y Autónomas no Financieras y de las Empresas Públicas no Financieras, deberán cumplir con las normas y procedimientos que dicte el órgano rector del Sistema de Tesorería.
