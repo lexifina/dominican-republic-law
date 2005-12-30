@@ -1,0 +1,1 @@
+ARTÍCULO 23.- (Transitorio). El Poder Ejecutivo aprobará los reglamentos necesarios para la correcta aplicación de la presente ley, dentro de los ciento ochenta (180) días posteriores a su promulgación.
