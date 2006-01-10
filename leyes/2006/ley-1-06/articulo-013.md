@@ -1,0 +1,1 @@
+ARTICULO 13.- Serán de aplicación supletoria en los asuntos no previstos en la presente ley y sus normas complementarias, las disposiciones generales del Derecho Administrativo y en su defecto, las del Derecho Común.
