@@ -1,0 +1,1 @@
+ARTICULO 15.- El CNC estará exento de toda clase de impuestos, derechos, tasas o contribuciones, nacionales o municipales, y en general, de toda carga contributiva que incida sobre sus bienes y operaciones. Además dichos entes disfrutarán de franquicia postal y telegráfica.
