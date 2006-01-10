@@ -1,0 +1,1 @@
+ARTICULO 14.- El CNC estará sujeto a la fiscalización de sus propios órganos de control, al dictamen y certificación anual de una firma de auditoría externa independiente, de reconocido prestigio nacional e internacional y a la rendición anual de cuentas ante el Poder Ejecutivo. Elaborará sus Estados Financieros conforme a los estándares contables internacionales vigentes.
