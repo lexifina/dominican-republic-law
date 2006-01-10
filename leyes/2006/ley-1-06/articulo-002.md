@@ -1,0 +1,1 @@
+ARTICULO 2.- El CNC, así como sus respectivas dependencias se rigen por los principios de legalidad, jerarquía normativa, transparencia, publicidad, complementariedad, sostenibilidad ambiental y social, confidencialidad, asociatividad y políticas de mercado, conforme lo definan disposiciones reglamentarias.
