@@ -1,0 +1,1 @@
+ARTICULO 5.- El CNC, es una entidad de Derecho Público descentralizada, que cuenta con personalidad jurídica, autonomía funcional y organizativa necesaria para el cumplimiento de las funciones que le asigna esta ley y sus normas complementarias.
