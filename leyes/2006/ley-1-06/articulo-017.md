@@ -1,0 +1,1 @@
+ARTICULO 17.- El CNC someterá al Poder Ejecutivo su reglamento operativo, a más tardar en un plazo de sesenta (60) días, contados a partir de la promulgación de la presente ley. Este mismo plazo se aplicará para que el CNC aplique el reglamento y las normas complementarias.
