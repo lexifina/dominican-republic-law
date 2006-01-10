@@ -1,0 +1,1 @@
+ARTICULO 1.- La presente ley tiene por objeto establecer el Consejo Nacional de Competitividad (CNC), como ente jurídico-institucional encargado de poner en marcha un proceso participativo para la concertación de políticas y estrategias, que aumenten la competitividad y la ejecución de proyectos asociativos, que fomenten la competitividad empresarial de los sectores productivos.
