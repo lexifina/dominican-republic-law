@@ -1,0 +1,1 @@
+Art. 3.- Los limites territoriales del municipio de Villa Montellano estarin comprendidos: A1 Norte, hasta el Ocean0 Atlintico; a1 Sur, hasta las secciones de Yisica Abajo y El Cupey, del municipio de Puerto Plata; a1 Este, hasta las secciones de Sabaneta de Cangrejo y Madre Vieja, del municipio de Sosua, y a1 Oeste, hasta la seccihn de Muiioz, del municipio de Puerto Plata.
