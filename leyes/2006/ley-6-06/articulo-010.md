@@ -1,0 +1,1 @@
+Art. 10.- Se crea un Consejo de la Deuda Publica, que estara integrado por el Gobernador del Banco Central, el Secretario Tecnico de la Presidencia y el Secretario de Estado de Finanzas, quien lo presidirk o sus representantes.

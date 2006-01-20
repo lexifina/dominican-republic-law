@@ -1,0 +1,3 @@
+Art. 47.- Los funcionarios con capacidad para obligar a 10s organismos del sector publico no financier0 en razon de las funciones que ejerzan, que celebren o autoricen operaciones de credito publico, en contravencion a las disposiciones de la presente ley, seran sancionados, sin perjuicio de lo establecido en el Codigo Penal y las leyes de la materia, con la destitucion e inhabilitacion para el ejercicio de la funcion publica durante un period0 de uno (1) a diez (10) aiios, sin perjuicio de las responsabilidades de tip0 patrimonial o de otra naturaleza que correspondan.
+
+TITULO IV DISPOSICIONES TRANSITORIAS Y FINALES

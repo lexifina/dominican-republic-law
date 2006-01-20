@@ -1,0 +1,1 @@
+Art. 44.- Les esta prohibido a las dependencias del Gobierno Central y a 10s organismos del sector publico, cuyo objeto no sea la actividad financiera, otorgar garantia, fianzas o avales para respaldar obligaciones de terceros, Sean estos publicos o privados.
