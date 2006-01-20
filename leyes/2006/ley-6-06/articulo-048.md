@@ -1,0 +1,1 @@
+Art. 48.- La Direccion General de Credit0 Publico asistira a1 Secretario de Estado de Finanzas en todo lo relativo a1 refinanciamiento de la deuda publica interna del Gobierno Central, en el marco de la Ley No.104-99, del 9 de noviembre de 1999, y normas complementarias hasta su cumplimiento.
