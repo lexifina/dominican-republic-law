@@ -1,0 +1,1 @@
+Art. 29.- La Direccion General de Credito Publico participara en la negociacion de todas las operaciones de endeudamiento que realicen las instituciones comprendidas en el ambito de la ley. Esta competencia podra ser delegada por escrito en las instituciones receptoras del posible credito, previa fijacion de politicas y condiciones especificas para cada una de ellas.
