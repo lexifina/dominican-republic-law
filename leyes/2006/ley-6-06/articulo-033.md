@@ -1,0 +1,3 @@
+Art. 33.- Cuando se produzcan casos de transferencias de fondos ingresados por operaciones de credito publico, la Direccion General de Credito Publico establecera, si mantiene, cede, remite o capitaliza la acreencia, total o parcialmente, en 10s terminos y condiciones que la misma determine, para lo cual debe proponer a la Secretaria de Estado de Finanzas el o 10s correspondientes proyectos de convenio de financiamiento. Igualmente en 10s casos de atencion subrogada del servicio de la deuda publica, debe establecer las caracteristicas presupuestarias y contables de las respectivas operaciones.
+
+CAPITULO 111 DEL REGISTRO DE LAS OPERACIONES DE CREDIT0 PUBLICO
