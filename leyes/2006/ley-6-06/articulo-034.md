@@ -1,0 +1,1 @@
+Art. 34.- La Direccion General de Credito Publico registrara las operaciones de credito publico del Gobierno Central y generara 10s estados financieros analiticos segun lo que prescriba la Direccion General de Contabilidad Gubernamental.
