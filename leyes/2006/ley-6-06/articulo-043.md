@@ -1,0 +1,1 @@
+Art. 43.- No se podran realizar operaciones de credito publico para financiar gastos operativos o de funcionamiento, salvo cuando se trate de gastos de actividades comprendidas en convenios de prestamos recibidos de organismos multilaterales o bilaterales.
