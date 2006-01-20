@@ -1,0 +1,1 @@
+Art. 22.- En 10s casos que las operaciones de credito publico originen la constitucion de deuda publica externa, antes de formalizarse el acto respectivo y cualquiera que sea el organism0 del sector publico emisor o contratante, se debera determinar el impact0 de la operacion en la balanza de pagos.
