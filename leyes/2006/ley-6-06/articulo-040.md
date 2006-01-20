@@ -1,0 +1,1 @@
+Art. 40.- En 10s presupuestos del Gobierno Central, de las instituciones descentralizadas y authnomas no financieras, las instituciones de la seguridad social y las empresas publicas no financieras, deberan incluirse las partidas correspondientes a1 servicio de la deuda, sin perjuicio de que estas puedan centralizarse para su pago, en la Secretaria de Estado de Finanzas.
