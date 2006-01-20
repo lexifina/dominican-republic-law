@@ -1,0 +1,1 @@
+Art. 25.- La Secretaria de Estado de Finanzas no autorizara gestionar financiamientos cuyas obligaciones pudieran a su juicio, exceder la capacidad de pago de las instituciones descentralizadas o autonomas no financieras, las instituciones de seguridad social, las empresas publicas no financieras que las promueven y 10s ayuntamientos de 10s municipios y del Distrito Nacional.
