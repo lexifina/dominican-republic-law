@@ -1,0 +1,1 @@
+Art. 31.- Los titulos o bonos y las letras del tesoro que constituyan deuda publica, serin emitidos en todos 10s casos por la Direccion General de Credito Publico, de acuerdo con las condiciones financieras que se establezcan en las respectivas leyes que autoricen su emision y en la oportunidad que la Secretaria de Estado de Finanzas lo considere conveniente.
