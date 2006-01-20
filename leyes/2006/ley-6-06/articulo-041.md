@@ -1,0 +1,1 @@
+Art. 41.- El Secretario de Estado de Finanzas, previo informe a1 Consejo de la Deuda Publica, podra ordenar el debito de las cuentas bancarias de cualquiera de las instituciones comprendidas en 10s numerales 2, 3, 4 y 5 del Articulo 3 de esta ley, que no cumplan en termino el servicio de la deuda publica a cargo de estas y efectuado directamente.

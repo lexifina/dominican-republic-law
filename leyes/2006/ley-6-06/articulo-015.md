@@ -1,0 +1,1 @@
+Art. 15.- El Subdirector General de Credito Publico sera seleccionado mediante concurso publico y designado por el Poder Ejecutivo. Tendra a su cargo las tareas que le Sean asignadas por el reglamento interno y por el Director General de Credito Publico. En cas0 de ausencia o impediment0 legal del Director General, ejercera de pleno derecho las funciones y atribuciones del mismo.
