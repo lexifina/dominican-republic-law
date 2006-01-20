@@ -1,0 +1,1 @@
+Art. 37.- La Direccion General de Credito Publico producirk a traves del Sistema Integrado de Gestion Financiera, las estimaciones y proyecciones presupuestarias del servicio de la deuda publica y realizara el seguimiento y evaluacion de su ejecucion.
