@@ -1,0 +1,1 @@
+Art. 39.- El servicio de la deuda publica esta constituido por la amortizacihn del capital y el pago de intereses, comisiones y otros cargos que puedan haberse convenido en las operaciones de credito publico.
