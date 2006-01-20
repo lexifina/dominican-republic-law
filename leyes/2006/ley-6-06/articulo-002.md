@@ -1,0 +1,1 @@
+Art. 2.- El Sistema de Credito Publico se regira por las disposiciones de esta ley, sus reglamentos de aplicacion y por las leyes especiales, convenios, decretos y resoluciones relativos a cada operacion de credito.
