@@ -1,0 +1,1 @@
+Art. 24.- El Secretario de Estado de Finanzas, previa consulta a 10s demas miembros del Consejo de la Deuda Publica, fijara las caracteristicas y condiciones no previstas en esta ley para las operaciones de credito publico que realicen las empresas publicas no financieras y 10s ayuntamientos de 10s municipios y del Distrito Nacional.

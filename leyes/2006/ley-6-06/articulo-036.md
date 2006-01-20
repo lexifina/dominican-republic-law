@@ -1,0 +1,1 @@
+Art. 36.- La Direccion General de Credito Publico consolidara todas las operaciones y estados financieros de la deuda publica del sector publico no financier0 y las integrara a1 Sistema Integrado de Gestion Financiera.

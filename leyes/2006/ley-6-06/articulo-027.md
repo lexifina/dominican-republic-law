@@ -1,0 +1,1 @@
+Art. 27.- El Secretario de Estado de Finanzas presentara a1 Congreso de la Republica, dentro de 10s 30 dias siguientes a1 vencimiento de cada trimestre, un informe analitico sobre la situacion y movimientos de la deuda publica interna y externa del periodo. Dicho informe incluira un analisis de la incidencia de la deuda publica en 10s indicadores de la actividad econornica.
