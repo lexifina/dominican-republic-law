@@ -1,0 +1,1 @@
+ARTICULO 3.- Enviese a la Secretaria de Estado de Obras Publicas y Comunicaciones, a la Direccion General de Aeronautica Civil, a la Secretaria de Estado de las Fuerzas Armadas y a1 Departamento Aeroportuario, para su estricto cumplimiento y fines correspondientes.
