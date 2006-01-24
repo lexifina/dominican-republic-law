@@ -1,0 +1,1 @@
+ARTICULO 1.- A partir de esta fecha y hasta el 23 de febrero de 2006, fecha en que se iniciaran las operaciones del Aeropuerto Internacional Dr. Joaquin Balaguer, el Aeropuerto Internacional de Herrera unicamente funcionara como aeropuerto de operaciones de aviacihn nacional diurnas.
