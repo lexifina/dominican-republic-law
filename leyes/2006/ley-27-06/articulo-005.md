@@ -1,0 +1,1 @@
+Art. 5.- El paraje Rancho Arriba, se eleva a seccion y estara conformada por 10s siguientes parajes: 1) El Almacen; 2) Arroyo del Clavo; 3) Pies Jagua; 4) La Sabaneta; 5) El Guayabo; 6) Los Pomos; 7) La Vereda; 8) Los Lirios; 9) Guazaral; 10) Alto de Bohio; 11) Alto de la Jagua; 12)El Rio abajo.
