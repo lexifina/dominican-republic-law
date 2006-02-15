@@ -1,0 +1,1 @@
+Art. 6.- El paraje Pescado Bobo Arriba, se eleva a seccion y estara conformado por 10s siguientes parajes: 1) El Cruce; 2) Los Caraballos; 3) Los Millones; 4) Bajabonoquito; 5) El Rio Arriba; 6) El Manguito; 7) La Espensa.
