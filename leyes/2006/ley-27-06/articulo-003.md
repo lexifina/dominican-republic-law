@@ -1,0 +1,1 @@
+Art. 3.- El paraje Rio Grande a1 Medio, se eleva a seccion y estara conformada por 10s siguientes parajes: 1) La Solapa; 2) La Guama; 3) La Sabana; 4) El Ciruelo; 5) Los Picos Abajos; 6) Domingo Miguel.
