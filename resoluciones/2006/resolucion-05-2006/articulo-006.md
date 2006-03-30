@@ -1,0 +1,1 @@
+ARTÍCULO 6. – No se permitirá la cacería dentro de las áreas urbanas. Esta actividad sólo podrá realizarse en áreas rurales, a partir de un (1) kilómetro de distancia de la comunidad o poblado más cercano. Se prohíbe el uso para cacería de trampas, explosivos, envenenamientos, tarapetes y señuelos vivos.
