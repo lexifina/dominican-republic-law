@@ -1,0 +1,1 @@
+ARTÍCULO 4.– Se podrá realizar la captura de animales, con fines científicos, previo permiso de la Subsecretaría de Estado de Áreas Protegidas y Biodiversidad, de acuerdo a lo establecido en el Reglamento de Investigación en Areas Protegidas y Biodiversidad.
