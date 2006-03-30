@@ -1,0 +1,1 @@
+ARTICULO 10.- Todos los cazadores dueños de escopetas, rifles y/o demás armas permitidas deberán tener vigente su permiso de porte y tenencia de arma de fuego expedido por la Secretaría de Estado de Interior y Policía.
