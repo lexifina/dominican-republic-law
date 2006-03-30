@@ -1,0 +1,1 @@
+ARTICULO 11.- Todas las personas interesadas en realizar Cacería Deportiva y que no cuente con su licencia, tienen un plazo de sesenta (60) días, a partir de la publicación de la presente Resolución para dirigirse a la Dirección de Biodiversidad y Vida Silvestre de la Subsecretaría de Estado de Áreas Protegidas y Biodiversidad, y obtener su licencia.
