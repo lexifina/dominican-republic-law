@@ -1,0 +1,1 @@
+ARTÍCULO 12. - La Secretaría de Estado de Medio Ambiente y Recursos Naturales evaluará los efectos ocasionados por estas medidas a fin de hacer eficiente los controles de la cacería en todo el Territorio Nacional.
