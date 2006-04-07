@@ -1,0 +1,1 @@
+ARTICULO 2.- El paraje Loma de Babor (Babor Arriba) queda erigido en Seccihn, con el nombre Seccihn Loma de Babor; su cabecera sera el pueblo Loma de Babor; queda integrada por 10s parajes: El Vallecito, La Laguna de Sabana, La Sabanita Redonda, El Cafecito, Las Nueces, La Guardarraya, El Columpio, Agua de Rathn, y Pozo de Limon.
