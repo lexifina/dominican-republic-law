@@ -1,0 +1,1 @@
+ARTICULO PRIMERO: Las secciones Arroyo Tor0 y Masipedro, del municipio Monseiior Nouel, provincia Monseiior Nouel, quedan refundidas y elevadas a la categoria de Distrito Municipal, con el nombre de Distrito Municipal Arroyo ToroMasipedro.
