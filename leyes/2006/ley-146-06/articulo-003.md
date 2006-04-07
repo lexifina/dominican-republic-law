@@ -1,0 +1,1 @@
+ARTICULO 3.- El paraje Higuerito, perteneciente a1 Municipio San Juan, queda erigido en Seccihn y pasara a formar parte del Distrito Municipal Las MaguanasHato Nuevo; quedara integrado por 10s parajes: Pozo Prieto, Loma del Chivo y Los Cerros.
