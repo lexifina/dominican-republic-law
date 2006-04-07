@@ -1,0 +1,1 @@
+ARTICULO OCTAVO: La Secretaria de Estado de Interior y Policia, la Procuraduria General de la Republica, la Suprema Corte de Justicia, Liga Municipal Dorninicana y el Ayuntamiento del municipio Monseiior Nouel tomaran todas las medidas de caracter administrativo necesarias para la puesta en ejecucihn de la presente ley.
