@@ -1,0 +1,1 @@
+ARTICULO 6.- La Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia, la Liga Municipal Dorninicana y la Junta Central Electoral, tomarin todas las medidas administrativas necesarias para la ejecucihn de la presente ley
