@@ -1,0 +1,1 @@
+ARTICULO CUARTO: El paraje Los Bleos, queda elevado a la categoria de Seccihn, con el nombre Seccihn Los Bleos, con su cabecera en el poblado Los Bleos, estara conformada por 10s parajes: El Chorro, Higtierito, El Cruce de Caonabo, La Joya, Palma Clara, La Cabirma, La Sabana, Alto El Zamo, Arroyo Piyoyo y Masipedro.
