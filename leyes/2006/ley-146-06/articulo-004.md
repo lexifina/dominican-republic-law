@@ -1,0 +1,1 @@
+ARTICULO 4.- El Distrito Municipal Las Maguanas-Hato Nuevo, estara integrado por las secciones: Pasatiempo e Higtierito con sus respectivos parajes, Dormidero, con sus parajes: La Meseta y Corralito y Hato Nuevo, con sus parajes: Los Cerros de Hato Nuevo, Los Piiiones, La Cana de Hato Nuevo, La Piiia y Migaja.
