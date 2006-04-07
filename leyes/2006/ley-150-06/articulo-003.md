@@ -1,0 +1,1 @@
+ARTICULO 3.- El paraje La Charca Vieja queda erigido en Seccihn, con el nombre Seccihn La Charca Vieja; su cabecera sera el pueblo La Charca Vieja; queda integrada por 10s parajes: Pedro Martin, Tierrita Blanca, La Lomita, Km. 12 Sur, La Alcantarilla, La Verma, La Rigolita, El Guanal.
