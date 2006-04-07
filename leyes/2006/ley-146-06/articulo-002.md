@@ -1,0 +1,1 @@
+ARTICULO 2.- El paraje Pasatiempo, perteneciente a1 Municipio San Juan, queda erigido en Seccihn y pasara a formar parte del Distrito Municipal Las MaguanasHato Nuevo; quedara integrado por 10s parajes: Los Santiles, Matadero, Pasatiempo Arriba y Pasatiempo Abajo.
