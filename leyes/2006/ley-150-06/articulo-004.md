@@ -1,0 +1,1 @@
+ARTICULO 4.- El Distrito Municipal Las Charcas de Maria Nova queda integrado por las secciones Loma de Babor y La Charca Vieja con sus respectivos parajes, y por la seccihn Babor Abajo con sus parajes: Madregil, El Charco Bonito, Lo Votao, La Pascuaza, La Zona, Los Caimonices y el Arroyo Abajo.
