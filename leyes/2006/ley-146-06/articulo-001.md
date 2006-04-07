@@ -1,0 +1,1 @@
+ARTICULO 1.- La Seccihn Las Maguanas, perteneciente a1 municipio San Juan, provincia del mismo nombre, queda elevada a la categoria de Distrito Municipal, con el nombre Distrito Municipal Las Maguanas-Hato Nuevo; su cabecera sera el pueblo Maguana Abajo.
