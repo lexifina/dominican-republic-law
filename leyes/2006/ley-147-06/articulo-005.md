@@ -1,0 +1,1 @@
+ARTICULO QUINTO: El paraje El Coco, queda elevado a la categoria de Seccihn, con el nombre Seccihn El Coco, estara conformada por 10s parajes: Yaso Abajo, Yaso Arriba, Corbinato, El Frontino y Lengua Azul.
