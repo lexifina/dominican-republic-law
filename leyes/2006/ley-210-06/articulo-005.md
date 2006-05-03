@@ -1,0 +1,1 @@
+ARTICULO 5.- La Procuraduria General de la Republica, la Secretaria de Estado de Interior y Policia, la Liga Municipal Dorninicana, la Junta Central Electoral y la Suprema Corte de Justicia, adoptaran las medidas de caracter administrativo para la ejecucihn de esta ley, instalando en este distrito municipal las oficinas y/o representaciones necesarias.

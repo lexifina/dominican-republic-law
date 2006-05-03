@@ -1,0 +1,1 @@
+ARTICULO 1.- Las secciones de Rancho de la Guardia, La Fuente y Los Guineos, del Municipio de Hondo Valle, de la Provincia Elias Piiia, quedan elevadas a la categoria de distrito municipal, con el nombre de Distrito Municipal Rancho de la Guardia
