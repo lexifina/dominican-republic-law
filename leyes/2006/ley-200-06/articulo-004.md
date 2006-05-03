@@ -1,0 +1,1 @@
+ARTICULO 4.- La Seccihn Loma de Jaya, con sus parajes: La Colonia, Tres Pies y La Yaya, La Malenita, Firme de la Brisa, La Guamita, La Lomasa, La Malesa, Martel, El Pomito, Ganchos de Jaya, La Higuereta, Firme del Caimito.
