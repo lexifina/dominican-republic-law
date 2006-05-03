@@ -1,0 +1,3 @@
+ARTICULO 1.- La Seccihn de Jaya, del Municipio de San Francisco de Macoris, de la Provincia Duarte, queda elevada a la categoria de distrito municipal. Su sede sera El Hoyo de Jaya.
+PARRAFO I.- Los limites del Distrito Municipal de Jaya seran 10s siguientes: A1 Norte, seccihn El Guineal, de San Francisco de Macoris, y Rio Boba, de Maria Trinidad Sanchez; a1 Este, secciones El Cercado y La Bajada, de San Francisco de Macoris; a1 Sur, seccihn Los Arroyos, Cruce La Piiia y Las Guizumas, de San Francisco de Macoris; a1 Oeste, camino vecinal Los Arroyos, Loma El Mate-Los Bacilios.
+PARRAFO 11.- El Distrito Municipal de Jaya contara con las siguientes secciones: La Piiia, Loma de Jaya, Naranjo Dulce y Los Bacilios.
