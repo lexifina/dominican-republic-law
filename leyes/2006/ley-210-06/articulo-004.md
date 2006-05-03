@@ -1,0 +1,1 @@
+ARTICULO 4.- Los limites del Distrito Municipal Rancho de la Guardia seran: A1 Norte, la Seccihn de El Valle, del Municipio de El Llano; a1 Sur, la Sierra de Neyba, Provincia Bahoruco; a1 Este, la Seccihn La Fuente, del Municipio de Hondo Valle y a1 Oeste, el Distrito Municipal de Juan Santiago.
