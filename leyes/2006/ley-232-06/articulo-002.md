@@ -1,0 +1,1 @@
+ARTICULO 2.- Se erige en seccihn el paraje La Sabana de Caballero, y estara integrada por 10s parajes: La Sabana, Los Jaguales, La Bucara, El Samo, Las Tres Ceibas y Arroyo Laja, quedando como cabecera La Sabana, todos pertenecientes a la Provincia Sanchez Ramirez.
