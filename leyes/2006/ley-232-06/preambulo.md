@@ -1,0 +1,10 @@
+Ley No. 232-06 que eleva la Seccion de Caballero, del Municipio de Cotui, a la categoria de distrito municipal, y 10s parajes La Sabana de Caballero, Comedero Arriba y Los Palmaritos, a la categoria de seccion.
+EL CONGRESO NACIONAL En Nombre de la Republica
+Ley No. 232-06
+CONSIDERANDO: Que la Seccion Caballero, del Municipio Cotui, Provincia Sinchez Ramirez, ha experimentado un notable desarrollo en todos 10s ordenes, tanto en la poblacion, como en medios publicos y privados esenciales; posee mis de 12,512 habitantes, y 10s servicios de: agua potable, energia electrica, telefonos publicos y privados, asi como, el mejoramiento de estructuras fisicas municipales, tales como: destacamento de la Policia Nacional, policlinica, bibliotecas, cementerios, iglesias de diferentes credos, escuelas primarias y secundarias, entre otras;
+CONSIDERANDO: Que dado el sostenible crecimiento poblacional y economico que ha experimentado esta laboriosa comunidad, le permite contar en estos momentos con ciento veinte (120) pequeiios y medianos comercios, distribuidos entre: colmados, repuestos, tiendas, bancas, salones de belleza, cafeterias y almacenes; en el irea de recreacion, cuenta con campo de beisbol, canchas de baloncesto y voleibol, clubes deportivos, salon de billar y disco terrazas;
+CONSIDERANDO: Que en la indicada seccion se cultivan en la actualidad unas 75,000 tareas de cacao; 7,300 dedicadas a1 cultivo de cafe; 1,500 de minas de marmol de diferentes variedades en explotacion; 44,000 dedicadas a1 ganado vacuno y una gran produccion de frutos menores, como: aguacates, platanos, yuca, guineos, habichuelas y otros, contribuyendo a un aporte significativo para la economia de la zona y del pais;
+CONSIDERANDO: Que amparado en su alta produccion, es plausible la solicitud de sus moradores de que la Seccion Caballero sea elevada de categoria jurisdiccional, dentro de la division territorial del Municipio Cotui, Provincia Sinchez Ramirez.
+VISTA la Ley No.5220, del 21 de septiembre de 1959, sobre Division Territorial de la Republica Dominicana;
+VISTA la Constitucion de la Republica, del 25 de julio del 2002
+HA DADO LA SIGUIENTE LEY:
