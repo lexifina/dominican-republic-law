@@ -1,0 +1,1 @@
+ARTICULO 3.- Se erige en seccihn el paraje Comedero Arriba, y estara integrada por 10s parajes: Atalaya Abajo, Atalaya Arriba, El Ocho, Loma del Gallo, El Llano y Los Guzmin, quedando como cabecera Atalaya Abajo, todos pertenecientes a la Provincia Sanchez Ramirez.
