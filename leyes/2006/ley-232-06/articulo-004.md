@@ -1,0 +1,1 @@
+ARTICULO 4.- Se erige en seccihn el paraje Los Palmaritos, y estara integrada por 10s parajes: Pie de Loma, Loma Arriba, Los Leones, Palmarito Arriba, El Diviso, El Rinchn y Los Palmaritos, quedando este ultimo como cabecera de la seccihn, todos pertenecientes a la Provincia Sanchez Ramirez.
