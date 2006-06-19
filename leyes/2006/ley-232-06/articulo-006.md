@@ -1,0 +1,1 @@
+ARTICULO 6.- El Distrito Municipal Caballero tendra 10s limites siguientes: a1 Norte, Seccihn Barranquito; a1 Sur, Municipio Monseiior Nouel; a1 Este, Seccihn Hatillo, y a1 Oeste, Seccihn Sierra Prieta.
