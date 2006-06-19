@@ -1,0 +1,1 @@
+ARTICULO 7.- La Secretaria de Estado de Interior y Policia, la Liga Municipal Dorninicana, la Suprema Corte de Justicia, el Ayuntamiento del Municipio de Cotui y la Procuraduria General de la Republica, tomaran todas las medidas administrativas necesarias para la ejecucihn de la presente ley.
