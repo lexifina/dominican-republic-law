@@ -1,0 +1,2 @@
+ARTICULO 2.- Se fusionan las secciones de Mena Arriba y Mena Abajo, del Distrito Municipal de Uvilla, Municipio de Tamayo, Provincia Bahoruco, para formar una sola comunidad bajo el nombre de Mena, la cual se eleva a la categoria de distrito municipal, con el nombre de Distrito Municipal de Mena.
+PARRAFO.. El Distrito Municipal de Mena estara integrado por la Seccion de Los Blocks de Mena, con sus parajes: Villa Mella, La Guamita, La Seiba y Barrio Nuevo de Mena.
