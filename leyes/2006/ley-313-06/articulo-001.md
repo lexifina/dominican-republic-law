@@ -1,0 +1,1 @@
+ARTICULO 1.- El Paraje de Los Blocks de Mena, se eleva a la categoria de seccion, con el nombre de Los Blocks de Mena, del Distrito Municipal de Uvilla, Municipio de Tamayo, Provincia Bahoruco, la cual estara compuesta por 10s siguientes parajes: Villa Mella, La Guamita, La Seiba y Barrio Nuevo de Mena.
