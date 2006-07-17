@@ -1,0 +1,1 @@
+Art. 1.- La Seccihn de Comedero Arriba, perteneciente a1 Municipio de Cotui, Provincia Sanchez Ramirez, queda elevada a la categoria de distrito municipal, con el nombre de Distrito Municipal Comedero Arriba. Su cabecera sera La Sabana de Comedero.
