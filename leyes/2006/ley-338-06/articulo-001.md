@@ -1,0 +1,1 @@
+ARTICULO 1.- La Seccihn de El Salado, perteneciente a1 Municipio de Galvan, Provincia Bahoruco, queda elevada a la categoria de distrito municipal, con el nombre de Distrito Municipal El Salado, cuya cabecera sera el poblado El Salado.
