@@ -1,0 +1,1 @@
+Art. 3.- Los limites territoriales del Distrito Municipal de Santa Barbara El 6, son 10s siguientes: A1 Norte, Distrito Municipal Montserrat; a1 Sur, Municipio de Cristobal; a1 Este, Municipio El Peiion; y a1 Oeste, Distrito Municipal El Palmar.
