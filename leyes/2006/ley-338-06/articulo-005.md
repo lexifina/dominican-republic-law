@@ -1,0 +1,1 @@
+ARTICULO 5.- El Poder Ejecutivo, la Secretaria de Estado de Interior y Policia, la Procuraduria General de la Republica Dorninicana, la Liga Municipal Dorninicana y el Ayuntamiento del Municipio Galvan adoptarin todas las medidas de caracter administrativo para la ejecucihn de la presente ley.
