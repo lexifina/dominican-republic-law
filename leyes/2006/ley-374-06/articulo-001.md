@@ -1,0 +1,1 @@
+ARTICULO 1. Las secciones La Salvia y Blanco del Municipio Bonao, Provincia Monseiior Nouel, quedan refundidas y elevadas a la categoria de distrito municipal, con el nombre Distrito Municipal La Salvia-Los Quemados.
