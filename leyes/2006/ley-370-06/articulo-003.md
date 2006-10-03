@@ -1,0 +1,1 @@
+ARTICULO 3.La Secretaria de Estado de Interior y Policia, la Suprema Corte de Justicia, la Procuraduria General de la Republica y la Liga Municipal Dorninicana, adoptaran todas las medidas administrativas pertinentes para la ejecucion de la presente ley.
