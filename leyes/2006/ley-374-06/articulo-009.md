@@ -1,0 +1,1 @@
+ARTICULO 9. La Secretaria de Estado de Interior y Policia, la Procuraduria General de la Republica, la Suprema Corte de Justicia y la Liga Municipal Dorninicana, adoptaran todas las medidas de caracter administrativo necesarias para la puesta en ejecucion de la presente ley.
