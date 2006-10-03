@@ -1,0 +1,1 @@
+Art. 1. La Seccion de Hernando Alonzo, perteneciente a1 Municipio de Villa la Mata, de la Provincia Sanchez Ramirez, queda elevada a la categoria de distrito municipal, con el nombre de Distrito Municipal de Hernando Alonzo.
