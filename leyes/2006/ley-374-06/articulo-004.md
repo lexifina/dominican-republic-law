@@ -1,0 +1,1 @@
+ARTICULO 4. La Seccihn La Cueva con sus parajes: La Cueva, Los Pozos Blancos, Bejuco Aplastado y El Chorro, del Distrito Municipal Juma-Bejucal, queda integrada a1 Distrito Municipal La Salvia-Los Quemados.
