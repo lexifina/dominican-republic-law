@@ -1,0 +1,1 @@
+ARTICULO 6. El paraje Los Quemados, de la Seccihn La Salvia, queda elevado a la categoria de seccihn y estara integrado por 10s parajes: Los Pedregones, Pino del Yuna, Piedra de 10s Veganos, El Torito, El Novillo, El Capa. El Tanque, Joboban, Boca del Blanco, Arroyo Avispa, Loma del Medio, Jurungo, La Placeta de Yuna y Loma Monteada.
