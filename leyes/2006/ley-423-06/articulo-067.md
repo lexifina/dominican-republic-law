@@ -1,0 +1,1 @@
+Articulo 67. No se realizaran aportes o transferencias de recursos ni se tramitaran operaciones de credit0 publico a las empresas comprendidas en este Titulo, si las mismas no cuentan con su presupuesto anual y sus modificaciones aprobadas por el Presidente de la Republica.
