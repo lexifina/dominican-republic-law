@@ -1,0 +1,5 @@
+Articulo 49. La Direccion General de Presupuesto propondra a1 Secretario de Estado de Finanzas el regimen de modificaciones presupuestarias que regira durante el ejercicio presupuestario respectivo, el cual sera aprobado por el Poder Ejecutivo. Este regimen debe definirse de tal forma que tienda a incrementar la flexibilidad operativa de 10s organismos con el proposito de lograr una mayor eficacia y eficiencia en la adrninistracion de 10s recursos asignados.
+
+Parrafo I: El regimen de modificaciones presupuestarias previsto en este articulo establecera las facultades que para aprobar las mismas tendra la maxima autoridad de 10s organismos comprendidos en este Titulo, el Director General de Presupuesto, el Secretario de Estado de Finanzas y el Presidente de la Republica.
+
+Parrafo 11: En el regimen de modificaciones presupuestarias se estableceran las particularidades que podra tener el mismo en el cas0 de 10s organismos comprendidos en este Titulo que se incorporen a 10s contratos por resultados y desempeiio previstos en el Articulo 14 de la presente ley.
