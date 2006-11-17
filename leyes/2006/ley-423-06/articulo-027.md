@@ -1,0 +1,1 @@
+Articulo 27. Para la determinacion de 10s resultados economicos y financieros del Gobierno Central, las Instituciones Descentralizadas y Autonomas no Financieras e Instituciones Publicas de la Seguridad Social, se utilizara el momento de 10s ingresos percibidos y 10s gastos devengados, en todas las etapas del ciclo presupuestario.

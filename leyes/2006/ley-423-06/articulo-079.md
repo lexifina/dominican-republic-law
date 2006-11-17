@@ -1,0 +1,1 @@
+Articulo 79. Los empleados publicos y 10s funcionarios responsables de suministrar las informaciones que requiera la Direccion General de Presupuesto para el cumplimiento de sus funciones, que dilaten o no suministren las mismas, seran pasibles de sanciones graduales, que van desde la amonestacion, hasta la destitucion de su cargo.
