@@ -1,0 +1,3 @@
+Articulo 28. Los Presupuestos de Gastos de 10s organismos comprendidos en este Titulo se estructurarin en areas y categorias programaticas, indicando, en este ultimo caso, las unidades ejecutoras, las apropiaciones asignadas y 10s objetivos, metas y resultados previstos para cada una de ellas.
+
+Parrafo: Los presupuestos de las Instituciones Publicas de la Seguridad Social, ademas de sus gastos operativos, incluiran las apropiaciones necesarias para atender el aporte estatal a1 regimen subsidiado y a1 regimen contributivo subsidiado establecido en la Ley 87-01 que crea el Sistema Dominican0 de la Seguridad Social.

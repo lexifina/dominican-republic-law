@@ -1,0 +1,1 @@
+Articulo 6. El Director General tendra la responsabilidad de dirigir la Direccion General de Presupuesto, haciendo cumplir las funciones y ejerciendo las atribuciones que esta ley, su reglamento de aplicacion y las que le asigne el Secretario de Estado de Finanzas. Asimismo, debera elaborar el reglamento interno de dicha Direccion General.
