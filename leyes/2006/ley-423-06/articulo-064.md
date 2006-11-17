@@ -1,0 +1,1 @@
+Articulo 64. La Direccihn General de Presupuesto analizara 10s proyectos de presupuesto de las empresas regidas por este Titulo, a 10s fines de verificar si 10s mismos estan enmarcados dentro de lo dispuesto por la politica presupuestaria anual. Dicha Direccihn General recomendara 10s ajustes que considere pertinentes.
