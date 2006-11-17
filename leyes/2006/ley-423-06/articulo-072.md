@@ -1,0 +1,1 @@
+Articulo 72. Los Ayuntamientos de 10s Municipios y del Distrito Nacional aplicaran en la formulacion, ejecucion y cierre de las cuentas de su presupuesto las normas establecidas en 10s Articulos 22 y 26 de la presente ley.
