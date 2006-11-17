@@ -1,0 +1,1 @@
+Articulo 50. Toda ley que autorice gastos no previstos en el Presupuesto de Ingresos y Ley de Gastos Publicos debera especificar 10s ingresos o las fuentes que seran utilizadas para su financiamiento, no pudiendo afectarse 10s recursos ya existentes.
