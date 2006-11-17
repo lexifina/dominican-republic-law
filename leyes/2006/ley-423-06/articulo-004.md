@@ -1,0 +1,7 @@
+Articulo 4. Para 10s efectos de esta ley, se entendera por Gobierno Central, a la parte del Sector Publico que tiene por objeto la conduccion politico-administrativa, legislativa, judicial, electoral y fiscalizadora de la Republica, conformada por el Poder Ejecutivo, el Poder Legislativo, el Poder Judicial, la Junta Central Electoral y la Camara de Cuentas. Asimismo, se entendera por Sector Publico no financier0 a1 agregado que integran 10s niveles institucionales mencionados en 10s Incisos a, b, c, y d del articulo anterior. Con la misma finalidad, se entendera por Sector Publico a1 agregado que integran todos 10s niveles institucionales mencionados en el articulo anterior.
+
+Parrafo I: Para 10s fines de esta ley, se consideraran como Instituciones Descentralizadas y Autonomas no Financieras a 10s organismos que actuan bajo la autoridad del Poder Ejecutivo, tienen personeria juridica, patrimonio propio separado del Gobierno Central y responsabilidades delegadas para el cumplimiento de funciones gubernamentales especializadas y de regulacion.
+
+Parrafo 11: Para 10s fines de esta ley, se consideraran como Empresas Publicas no Financieras a las unidades economicas creadas con el objeto de producir bienes y servicios no financieros para el mercado, tienen personeria juridica y patrimonio propio. El Poder Ejecutivo determinara las instituciones publicas que seran clasificadas como Empresas Publicas no Financieras a las que se les aplicaran las disposiciones del Titulo IV de la presente ley.
+
+CAPITULO 11 DE LA ORGANIZACION DEL SISTEMA
