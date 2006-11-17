@@ -1,0 +1,1 @@
+Articulo 5. La Direccion General de Presupuesto es el organo rector del Sistema de Presupuesto y dependera de la Secretaria de Estado de Finanzas. Estara a cargo de un Director General, el que sera asistido por un Subdirector. Ambos funcionarios seran designados por el Poder Ejecutivo a sugerencia del Secretario de Estado de Finanzas.
