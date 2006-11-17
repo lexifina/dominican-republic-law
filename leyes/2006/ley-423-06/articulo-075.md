@@ -1,0 +1,1 @@
+Articulo 75. El Presupuesto Consolidado del Sector Publico sera elevado a1 Presidente de la Republica, quien lo presentara, a titulo informativo, a1 Congreso de la Republica antes del 27 de febrero de cada aiio.
