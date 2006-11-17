@@ -1,0 +1,3 @@
+Articulo 66. Las modificaciones que se estimen necesarias realizar a 10s presupuestos de las empresas publicas no financieras durante su ejecucihn y que impliquen la disminucihn de 10s resultados operativos y econhmicos previstos o el incremento del endeudamiento autorizado, deberin ser sometidas a la aprobacihn del Presidente de la Republica, previa opinion del Secretario de Estado de Finanzas.
+
+Parrafo: Las modificaciones a la composicihn del plan anual de inversiones de las empresas publicas no financieras deberan ser aprobadas por el Presidente de la Republica, previa opinion del Secretariado Tecnico de la Presidencia.
