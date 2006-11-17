@@ -1,0 +1,1 @@
+Articulo 16. El reglamento de la presente ley establecera 10s criterios para la elaboracion de 10s clasificadores de gastos e ingresos y las normas y metodologias bisicas que seran utilizadas por todos 10s organismos en las etapas del ciclo presupuestario.
