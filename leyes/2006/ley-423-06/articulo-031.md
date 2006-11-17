@@ -1,0 +1,5 @@
+Articulo 31. Los anteproyectos de presupuesto de 10s organismos comprendidos en el presente Titulo seran remitidos a la Direccion General de Presupuesto, en la fecha que esta establezca.
+
+Parrafo I: Los anteproyectos de presupuesto remitidos por 10s organismos antes seiialados deberan especificar el grado de cumplimiento de la politica presupuestaria, 10s programas y proyectos priorizados previamente por el Secretariado Tecnico de la Presidencia, la demanda o poblacion a ser atendida, 10s resultados y metas fisicas a alcanzarse durante el ejercicio presupuestario, 10s medios de verificacion de cada produccion y su relacion con 10s recursos previstos, asi como el organigrama y la estructura y cantidad de cargos.
+
+Parrafo 11: La falta de entrega de 10s anteproyectos de presupuesto en la fecha que se disponga, facultara automaticamente a la Direccion General de Presupuesto para elaborar el anteproyecto respectivo, respetando 10s topes de gastos institucionales establecidos por el Consejo Nacional de Desarrollo.
