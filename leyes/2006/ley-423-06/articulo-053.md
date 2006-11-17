@@ -1,0 +1,3 @@
+Articulo 53. Como excepcion a lo dispuesto en el Articulo 52, la Secretaria de Estado de Finanzas queda facultada para ordenar pagos con cargo a 10s presupuestos de 10s organismos del Gobierno Central con la finalidad de cancelar atrasos en el pago de prestacion de servicios publicos basicos correspondiente a1 ejercicio. La reglamentacion establecera 10s criterios y procedimientos para la aplicacion de este articulo.
+
+Parrafo: En el cas0 de instituciones que perciban transferencias del Gobierno Central se podra centralizar el pago de la prestacion de servicios publicos basicos en la Secretaria de Estado de Finanzas, previa deduccion de la apropiacion presupuestaria correspondiente.
