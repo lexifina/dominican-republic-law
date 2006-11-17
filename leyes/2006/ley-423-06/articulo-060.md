@@ -1,0 +1,1 @@
+Articulo 60. La inexistencia de registros de informacihn acerca de la ejecucihn fisica de 10s presupuestos, asi como el incumplimiento de la obligacihn de informar 10s resultados de dicha gestihn a la Direccihn General de Presupuesto, sera sancionada de acuerdo a lo previsto en el Titulo VI11 de la presente ley.
