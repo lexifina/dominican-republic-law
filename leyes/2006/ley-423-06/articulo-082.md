@@ -1,0 +1,1 @@
+Articulo 82. El Poder Ejecutivo aprobara el Reglamento de la presente ley, el cual sera sometido a su consideracihn por el Director General de Presupuesto en un plazo de ciento ochenta (180) dias a partir de la fecha de su promulgacihn.
