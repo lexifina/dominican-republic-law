@@ -1,0 +1,1 @@
+Art. 19.- Todo funcionario publico que se negare a la presentacion de informaciones, documentos o cualquier otro medio de prueba requerido por el juez, dicha accion sera considerada obstruccion de la justicia, posible del pago astreinte, sin perjuicio de lo que a1 efecto establece el derecho comun sobre la materia.
