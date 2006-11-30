@@ -1,0 +1,1 @@
+Art. 14.- En casos de extrema urgencia, el juez de amparo podra permitir a1 solicitante citar a1 alegado agraviante a comparecer a la audiencia a hora fija, aun 10s dias feriados o de descanso, sea en su propio domicilio con las puertas abiertas.
