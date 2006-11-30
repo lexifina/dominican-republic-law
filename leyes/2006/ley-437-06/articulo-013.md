@@ -1,0 +1,3 @@
+Art. 13.- Una vez recibida la solicitud de amparo, el juez apoderado dictara, en un plazo mayor de tres (3) dias, autorizando a1 solicitante a citar a1 presunto agraviante a comparecer a la audiencia que tendra lugar para conocer de 10s meritos de la reclamacihn.
+
+Parrafo.. La fecha de dicha audiencia debera seiialarse expresamente en el auto y tendra lugar dentro de 10s cinco (5) dias, de su emisihn, resultando indispensable que se comunique a la otra parte, copia de la demanda, y de 10s documentos que fueren depositados con ella, por lo menos con un (1) dia franc0 antes de la fecha en que se celebre la audiencia.
