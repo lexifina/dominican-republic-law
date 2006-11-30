@@ -1,0 +1,1 @@
+Art. 20.- El juez puede declarar terminada la discusion cuando se considere suficientemente edificado. Una vez finalicen 10s debates, el juez invitara a las partes a concluir a1 fondo y el asunto quedara en estado de fallo.
