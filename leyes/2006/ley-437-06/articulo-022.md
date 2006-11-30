@@ -1,0 +1,1 @@
+Art. 22.- Una vez el asunto quede en estado de fallo, el juez debera rendir su decision dentro de 10s cinco (5) dias que sigan a1 momento del cierre de 10s debates y la presentacion de conclusiones a1 fondo.
