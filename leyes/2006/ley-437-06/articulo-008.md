@@ -1,0 +1,1 @@
+Art. 8.- En cas0 de recusacihn declinatoria por sospecha legitima o seguridad publica o inhibicihn del juez apoderado, el presidente de la camara o presidente de la corte de apelacihn correspondiente, debera en un plazo no mayor de ocho (8) dias pronunciarse sobre el tribunal que habra de conocer la accihn de amparo.
