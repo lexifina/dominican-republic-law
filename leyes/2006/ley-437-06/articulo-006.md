@@ -1,0 +1,1 @@
+Art. 6.- Sera de la competencia del conocimiento de la accihn de amparo, el juez de primera instancia con jurisdiccihn en el lugar donde se haya manifestado el acto u omisihn rechazado mediante este mecanismo protectorio de 10s derechos individuales.
