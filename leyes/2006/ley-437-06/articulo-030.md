@@ -1,0 +1,1 @@
+Art. 30.- El procedimiento en materia de amparo es de caracter gratuito, por lo que se hara libre de costas, asi como de toda carga, impuestos, contribucion o tasa. No habra lugar a la prestacion de la fianza del extranjero transeunte.
