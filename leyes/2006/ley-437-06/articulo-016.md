@@ -1,0 +1,1 @@
+Art. 16.- Los actos u omisiones que constituyen una lesion, restriccihn o amenaza a un derecho individual constitucionalmente protegido, pueden ser acreditados por cualquier medio de prueba permitido en nuestra legislacihn nacional, siempre y cuando su admisihn no implique un atentado a1 derecho de defensa del alegado agraviante.
