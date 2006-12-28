@@ -1,0 +1,1 @@
+ARTICULO 30.- El Proceso de Inversion Publica, comprende la formulacion, priorizacion, seguimiento y evaluacion de 10s proyectos de inversion del sector publico. Tiene como finalidad incrementar la capacidad productiva instalada del pais en funcion de 10s objetivos y metas previstos en 10s planes, optimizando el us0 de 10s recursos asignados.
