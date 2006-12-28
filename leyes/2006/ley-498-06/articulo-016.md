@@ -1,0 +1,1 @@
+ARTICULO 16.- El Consejo de Gobierno podra establecer, a propuesta del Secretariado Tecnico de la Presidencia, mecanismos administrativos de coordinacion entre dos o mas Consejos Provinciales de Desarrollo para el tratamiento de programas y proyectos comunes a 10s mismos. CAPITULO IV: DEL SECRETARIO TECNICO DE LA PRESIDENCIA.
