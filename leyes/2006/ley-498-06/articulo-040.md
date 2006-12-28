@@ -1,0 +1,1 @@
+ARTICULO 40.- Los organismos e instituciones contempladas en esta ley no podrin incorporar en sus presupuestos ningh proyecto de inversion que no haya sido previamente recomendado como viable por el Secretariado Tecnico de la Presidencia y deberan contar con financiamiento asegurado para la ejecucion total del mismo.
