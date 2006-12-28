@@ -1,0 +1,1 @@
+ARTICULO 6.- El Sistema de Planificacion e Inversion Publica esta integrado por: a) Consejo de Gobierno. b) Comision Tecnica Delegada. c) d) Consejo de Desarrollo Regional. e) Consejo de Desarrollo Provincial. f) Consejo de Desarrollo Municipal. Secretaria de Estado de Planificacion y Desarrollo CAPITULO 11: DEL CONSEJO DE GOBIERNO
