@@ -1,0 +1,1 @@
+ARTICULO 39.- Para la autorizacion del inicio de operaciones de credit0 publico que tengan por objeto el financiamiento de proyectos de inversion, sera imprescindible que 10s mismos hayan cumplido con 10s requisitos de preinversion establecidos en esta ley y esten priorizados en el Plan Nacional Plurianual de Inversion Publica actualizado.
