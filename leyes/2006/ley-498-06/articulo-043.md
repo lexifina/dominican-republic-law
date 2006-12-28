@@ -1,0 +1,1 @@
+ARTICULO 43.- Toda rnodificacion de 10s proyectos de inversion incluidos en 10s presupuestos de 10s organismos comprendidos en el ambito de esta ley requerira la opinion favorable del Secretariado Tecnico de la Presidencia. PARRAFO: Quedan exceptuados de lo dispuesto en este articulo 10s Ayuntamientos de 10s Municipios y del Distrito Nacional.
