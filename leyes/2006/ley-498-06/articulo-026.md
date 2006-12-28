@@ -1,0 +1,1 @@
+ARTICULO 26.- Los lineamientos, normas e instructivos necesarios para la elaboracihn de 10s instrumentos de la planificacihn descritos en el articulo anterior, seran elaborados por el Secretariado Tecnico de la Presidencia.
