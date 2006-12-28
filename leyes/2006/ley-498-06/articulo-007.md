@@ -1,0 +1,1 @@
+ARTICULO 7.- El Consejo de Gobierno es el Organo Colegiado de Coordinacion de 10s asuntos generales de gobierno y tiene como finalidad racionalizar el despacho de 10s aspectos de la adrninistracion publica en beneficio de 10s intereses generales y el servicio de 10s ciudadanos.
