@@ -1,0 +1,1 @@
+ARTICULO 2.- El Sistema Nacional de Planificacion e Inversion Publica esta relacionado con 10s Sistemas de Presupuesto, Credit0 Publico, Tesoreria, Contabilidad Gubernamental, Compras y Contrataciones, Adrninistracion de Recursos Humanos, Adrninistracion de Bienes Nacionales y Control Interno.

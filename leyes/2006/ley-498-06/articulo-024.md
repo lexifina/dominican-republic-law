@@ -1,0 +1,1 @@
+ARTICULO 24.- La Planificacion comprende 10s procesos de formulacion, coordinacion, seguimiento y evaluacion de las politicas publicas, orientadas a la prornocion del desarrollo economico y social sostenible con equidad.
