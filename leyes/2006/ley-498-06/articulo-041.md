@@ -1,0 +1,1 @@
+ARTICULO 41.- El Secretariado Tecnico de la Presidencia comunicara a la Secretaria de Estado de Finanzas, antes del 15 de julio de cada aiio, las normas e instructivos para la inclusion de 10s proyectos de inversion en el Proyecto de Presupuesto de Ingresos y Ley de Gastos Publicos.
