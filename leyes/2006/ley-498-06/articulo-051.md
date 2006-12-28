@@ -1,0 +1,1 @@
+ARTICULO 51.- Los empleados publicos y 10s funcionarios responsables de suministrar las informaciones que requiera el Secretariado Tecnico de la Presidencia para el cumplimiento de sus funciones, que dilaten o no suministren las mismas, serin pasibles de sanciones graduales, que van desde la amonestacion, hasta la destitucion de su cargo.
