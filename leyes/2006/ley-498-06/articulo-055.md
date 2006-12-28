@@ -1,0 +1,1 @@
+ARTICULO 55.- El Poder Ejecutivo aprobara el reglamento de la presente ley, el que sera sometido a su consideracihn por el Secretario Tecnico de la Presidencia en un plazo de 180 dias a partir de la fecha de su promulgacihn.
