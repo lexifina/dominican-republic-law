@@ -1,0 +1,2 @@
+Artículo 28.- Apoyo Especializado. La Contraloría General de la República podrá contratar firmas privadas de auditoría o consultoría especializada mediante concurso público de credenciales que asegure la publicidad, competencia y transparencia, para apoyar evaluaciones especiales o auditorías internas.
+Párrafo: E l costo de la contratación y prestación de los servicios a que se refiere este artículo podrá ser asumido por el respectivo ente auditado, previo convenio con la Contraloría General de la República e inclusión en el presupuesto de dicho ente.
