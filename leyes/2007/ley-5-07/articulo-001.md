@@ -1,0 +1,1 @@
+Articulo 1.- El Sistema Integrado de Adrninistracion Financiera del Estado (SIAFE) comprende el conjunto de principios, normas, sistemas, organos y procesos que hacen posible la captacion de 10s recursos publicos y su aplicacion para el cumplimiento de 10s fines del Estado.
