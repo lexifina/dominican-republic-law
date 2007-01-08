@@ -1,0 +1,2 @@
+Artículo 32.- Sanciones a los Particulares. Las personas físicas y los representantes legales de las personas jurídicas de derecho privado o los terceros que de acuerdo al reglamento de responsabilidad respectivo, contravinieren sus obligaciones previstas en la presente ley de comparecer como testigos, exhibir documentos o registros, proporcionar confirmaciones escritas no obstante haber sido requeridos por escrito por la Contraloría General de la República, serán pasibles de la responsabilidad civil o penal a que hubiere lugar.
+CAPÍTULO II DISPOSICIONES TRANSITORIAS
