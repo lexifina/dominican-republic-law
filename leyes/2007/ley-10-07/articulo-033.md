@@ -1,0 +1,1 @@
+Artículo 33.- Plazo para Reglamento. Dentro de los ciento ochenta (180) días siguientes a la promulgación de la presente ley, el Contralor General de la República elaborará y propondrá al Poder Ejecutivo el reglamento de aplicación de la presente ley.
