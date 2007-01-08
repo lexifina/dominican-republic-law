@@ -1,0 +1,1 @@
+Artículo 20.- Salvaguarda. Ninguna persona física o jurídica podrá alegar agravios, ni interponer demandas civiles o penales contra el Contralor General de la República y el personal bajo su mando, como consecuencia de los informes emitidos en ejercicio de sus atribuciones y funciones. Los servidores de dicha Contraloría responderán por la calidad profesional de sus informes.
