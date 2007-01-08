@@ -1,0 +1,1 @@
+Articulo 10.- La Secretaria de Estado de Finanzas tendra la responsabilidad de administrar y dirigir el Sistema de Informacihn de la Gestihn Financiera, coordinando con 10s hrganos rectores que conforman el Sistema Integrado de Administracihn Financiera del Estado su funcionamiento, seguridad, mantenimiento y permanente actualizacihn funcional e informatica.
