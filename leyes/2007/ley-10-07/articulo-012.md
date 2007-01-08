@@ -1,0 +1,1 @@
+Artículo 12.- Sede. La sede principal de la Contraloría General de la República estará en la ciudad de Santo Domingo, Distrito Nacional, pudiendo establecer oficinas regionales, provinciales o municipales, cuando las necesidades del servicio así lo ameriten.
