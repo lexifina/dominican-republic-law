@@ -1,0 +1,1 @@
+Artículo 23.- Principios. El proceso de control interno establecido o que se establezca por cada entidad u organismos bajo el ámbito de la pr esente ley deberá satisfacer los principios de autorregulación, auto control, auto evaluación y evaluación independiente, los cuales serán desarrollados por la Contraloría General de la República.
