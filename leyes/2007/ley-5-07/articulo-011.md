@@ -1,0 +1,1 @@
+Articulo 11.- Los sistemas informaticos desarrollados como parte del Sistema de Informacihn de la Gestihn Financiera, contaran con 10s mecanismos de seguridad para proteger la informacihn e identificar a 10s responsables autorizados.
