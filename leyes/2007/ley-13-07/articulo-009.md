@@ -1,0 +1,1 @@
+Artículo 9.- Expedientes en curso. La Cámara de Cuentas remitirá en el más breve plazo y bajo inventario al Tribunal Contencioso Tributario y Administrativo, todos los expedientes que actualmente se encuentren en curso de instrucción o pendientes de fallo, a los fines de que continúen su curso por ante el Tribunal Contencioso Tributario y Administrativo.
