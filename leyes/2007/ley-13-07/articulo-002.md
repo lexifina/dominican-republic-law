@@ -1,0 +1,1 @@
+Artículo 2.- Creación de Salas. La Suprema Corte de Justicia, en atención al número de asuntos, podrá dividir el Tribunal Contencioso Tributario y Administrativo en Salas integradas por no menos de tres (3) magistrados, entre los cuales habrá un Presidente.
