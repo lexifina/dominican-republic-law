@@ -1,0 +1,1 @@
+Artículo 8.- Ausencia de efecto suspensivo. La demanda en suspensión interpuesta en ocasión de un Recurso de Casación por ante la Suprema Corte de Justicia contra las Sentencias que dicte el Tribunal Contencioso Tributario y Administrativo, o su Presidente o el de una de sus Salas, en materia de medidas cautelares, no tendrá efecto suspensivo.
