@@ -1,0 +1,1 @@
+Art. 1.- El distrito municipal de Sabana Iglesia, del municipio de Santiago de 10s Caballeros, provincia Santiago, queda elevado a la categoria de municipio, con el nombre de Municipio de Sabana Iglesia, cuya cabecera sera el centro o seccion de Sabana Iglesia, la cual se pondra en ejecucion a partir del 16 de mayo del 2010.
