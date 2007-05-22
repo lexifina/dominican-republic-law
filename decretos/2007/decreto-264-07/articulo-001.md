@@ -1,0 +1,1 @@
+ARTICULO 1. Se declara de interés nacional el uso de Gas Natural, por su interés social, económico y medio ambiental; debiendo el Estado, a través del Gobierno Nacional y los Gobiernos Municipales, promover su utilización masiva, incentivándolo como alternativa a los combustibles líquidos.
