@@ -1,0 +1,1 @@
+ARTICULO 2. Se encarga a la Secretaría de Estado de Industria y Comercio impulsar la masiva distribución de GN en estaciones vehiculares existentes, así como de promover el establecimiento de nuevas estaciones de carga de GNV y del programa de conversión de vehículos.
