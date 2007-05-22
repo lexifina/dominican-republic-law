@@ -1,0 +1,1 @@
+Artículo 19. Se establece el Mes del Mar, período comprendido entre el 13 de marzo y el 14 de abril de cada año, con la ﬁnalidad de promover la difusión del conocimiento relativo al mar y sus recursos.
