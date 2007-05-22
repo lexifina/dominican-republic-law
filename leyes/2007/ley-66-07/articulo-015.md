@@ -1,0 +1,1 @@
+Artículo 15. La República Dominicana ejerce jurisdicción sobre la Zona Económica Exclusiva tal y como está previsto por la Convención de las Naciones Unidas sobre el Derecho del Mar de 1982 (Bahía Montego).

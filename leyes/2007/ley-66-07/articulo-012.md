@@ -1,0 +1,1 @@
+Artículo 12. La República Dominicana no considera el paso inocente por sus aguas archipelágicas y territoriales, así como por el espacio aéreo suprayacente, de buques y aeronaves que contengan cargamentos de sustancias radiactivas o químicos de elevada toxicidad que puedan ser empleadas como instrumentos de destrucción masiva o causar daños graves a la salud humana y al ambiente.
