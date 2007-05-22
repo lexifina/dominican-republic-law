@@ -1,0 +1,1 @@
+ARTICULO 9. La Secretaría de Estado de Industria y Comercio establecerá los requisitos que deben cumplir las empresas distribuidoras y las estaciones de expendios, para el otorgamiento de concesiones y las licencias correspondientes.
