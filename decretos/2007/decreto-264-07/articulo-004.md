@@ -1,0 +1,2 @@
+ARTICULO 4. Para el desarrollo de las actividades a que se refiere el Artículo 3 de este Decreto, la Secretaría de Estado de Industria y Comercio podrá disponer del apoyo técnico, entre otros, de las siguientes entidades:
+a) Secretaría de Estado de Economía, Planificación y Desarrollo; b) Secretaría de Estado de Hacienda; c) Secretaría de Estado de Medio Ambiente y Recursos Naturales; d) Comisión Nacional de Energía; e) Instituto Nacional de Formación Técnico Profesional (INFOTEP); f) Instituciones financieras del Estado Dominicano;
