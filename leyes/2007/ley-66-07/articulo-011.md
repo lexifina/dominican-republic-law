@@ -1,0 +1,1 @@
+Artículo 11. La República Dominicana, en armonía con el Derecho Internacional, respeta el derecho de paso inocente por sus aguas territoriales y el espacio aéreo suprayacente sin menoscabo del derecho del Estado Dominicano de trazar rutas de paso.
