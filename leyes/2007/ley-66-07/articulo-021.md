@@ -1,0 +1,1 @@
+Artículo 21. El Estado Dominicano iniciará los procesos correspondientes a efectos de arribar armoniosa y favorablemente a las delimitaciones pendientes con los terceros Estados, de conformidad a los principios establecidos en la presente Ley.
