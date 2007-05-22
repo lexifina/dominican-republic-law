@@ -1,0 +1,6 @@
+Artículo 1. Se declara la República Dominicana como Estado Archipelágico. Artículo 2. El archipiélago de la República Dominicana está conformado en la parte occidental de la isla de Santo Domingo o La Hispaniola por un extenso conjunto de 150 islas menores nombradas y ubicadas en la presente ley, un elevado número de arrecifes y emersiones en bajamar, el Banco de Mon-
+2 Transmitida por nota verbal de fecha 23 de octubre de 2007, dirigida a las Naciones Unidas por la Misión Permanente de la República Dominicana. Original: español.
+19
+
+
+tecristi, con un centro en Lat. 19° 59.806’ N y Long. 71° 36.194 O’; el Banco del Pañuelo, con su centro ubicado en Lat. 20° 55’ N y Long. 70° 45’ 00” O; el Banco de la Plata, con su centro ubicado en Lat. 20° 32’ 30” N y Long. 69° 42’ 00” O; el Banco Innominado, con su centro ubicado en Lat. 20° 21.343’ N y Long. 69° 04.929’ O; el Banco de la Navidad, con su centro ubicado en Lat. 20° 01’ 00” N y Long. 68° 51’ 00” O; el Banco del Caballo, con su centro ubicado en Lat. 18° 06.082’ N y Long. 68° 44.246’ O; el Estrecho de la Plata, el Estrecho de la Navidad, el Estrecho de Beata, el Estrecho de Alto Velo, la Gran Cordillera Submarina de Beata contigua a la Península de Barahona, otros elementos naturales y las aguas que le conectan.
