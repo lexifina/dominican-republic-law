@@ -1,0 +1,2 @@
+ARTICULO 13. Envíese a la Secretaría de Estado de Economía, Planificación y Desarrollo, Secretaría de Estado de Hacienda, Secretaría de Estado de Medio Ambiente y Recursos Naturales, Instituto Nacional de Formación Técnico Profesional y a las Instituciones financieras del Estado Dominicano, para su conocimiento y cumplimiento.
+DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los veintidós (22) días del mes de mayo de dos mil siete (2007); años 164 de la Independencia y 144 de la Restauración.
