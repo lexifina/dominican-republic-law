@@ -1,0 +1,1 @@
+Artículo 13. La zona continua comprende el área marina que es contigua al mar territorial y posee una anchura de 24 millas náuticas medidas desde la línea de base archipelágica en dirección de la alta mar. Sobre ella la República Dominicana ejerce jurisdicción como está previsto en la Convención de las Naciones Unidas sobre el Derecho del Mar de 1982 (Bahía Montego).
