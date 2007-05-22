@@ -1,0 +1,1 @@
+ARTICULO 5. EI apoyo administrativo y los medios necesarios para el soporte del programa, serán suministrados por el Fondo 1974 de Energía Alternativa, Capitulo 212 SEIC, Programa 11 de Regulación y Fomento Industrial y Comercial, Actividad 04 sobre Fomento y Desarrollo de la Energía No Convencional.
