@@ -1,0 +1,1 @@
+Artículo 7. Constituyen bahías históricas las de Santo Domingo, espacio comprendido entre Cabo Palenque y Punta Caucedo, y la Escocesa, espacio comprendido entre Cabo Francés Viejo y Cabo Cabrón. Las aguas que encierran se consideran aguas interiores.
