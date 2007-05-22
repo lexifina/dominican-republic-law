@@ -1,0 +1,1 @@
+Artículo 20. Los puntos geodésicos establecidos en la presente ley corresponden a los espacios marítimos de la República Dominicana, las líneas de base archipelágicas y las que delimitan la Zona Económica Exclusiva, según consta en el mapa correspondiente anexo.*
