@@ -1,0 +1,1 @@
+Artículo 10. La soberanía de la República Dominicana se extiende sobre el mar territorial, sobre el suelo y el subsuelo del fondo del mar y de los recursos vivos y no vivos en el contenido, así como sobre el espacio aéreo suprayacente al mar territorial.
