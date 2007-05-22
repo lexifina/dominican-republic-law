@@ -1,0 +1,2 @@
+ARTICULO 6. EI Gobierno dará todas las facilidades a las instituciones públicas o privadas interesadas en el financiamiento, para la conversión y / o adquisición de equipos de uso de Gas Natural, incluyéndose dentro del precio final de dicho combustible el margen requerido para el repago de dicho financiamiento.
+PARRAFO UNICO. Se resguarda el uso de Gas Natural para las Zonas Francas, a fin de disminuir sus costos operativos y aumentar su competitividad.
