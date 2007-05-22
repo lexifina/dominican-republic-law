@@ -1,0 +1,1 @@
+Artículo 5. La República Dominicana, en armonía con el Derecho Internacional, respeta el derecho de paso inocente por sus aguas archipelágicas y el espacio aéreo suprayacente sin menoscabo del derecho del Estado Dominicano a trazar rutas de paso y líneas de cierre de aguas interiores.
