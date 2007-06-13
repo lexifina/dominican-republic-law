@@ -1,0 +1,1 @@
+Artículo 16. Toda la publicidad, estática o móvil, permanente o no, realizada en cualquier elemento técnico o soporte en los Paradores Turísticos, deberá encontrarse expresamente autorizada por el PATRONATO.
