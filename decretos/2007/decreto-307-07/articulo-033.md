@@ -1,0 +1,1 @@
+Artículo 33. Todos los pagos que se derivan de la aplicación de este Reglamento se realizarán en cheque certificado a nombre de CORPHOTELS, que se destinarán al mejoramiento y a la ampliación del programa de los Paradores Turísticos.
