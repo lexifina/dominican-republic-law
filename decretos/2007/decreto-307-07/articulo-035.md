@@ -1,0 +1,1 @@
+Artículo 35. El arrendatario velará por el mantenimiento y la conservación adecuada del conjunto de bienes de diferentes tipos que componen el Parador, de forma tal que pueda prestar servicios al público al que está destinado, de manera decorosa y eficiente, durante la vida útil del edificio o instalación.
