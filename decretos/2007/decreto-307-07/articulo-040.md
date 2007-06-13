@@ -1,0 +1,1 @@
+Artículo 40. El acceso a las instalaciones de los Paradores supone la aceptación de las normas contenidas en este Reglamento. Ante cualquier problema se deberá dirigir al personal de servicio en la instalación. Podrán solicitar su utilización clubes, agrupaciones, federaciones, asociaciones y cualquier tipo de entidad reconocida legalmente.
