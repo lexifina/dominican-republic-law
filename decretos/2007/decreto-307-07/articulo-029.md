@@ -1,0 +1,2 @@
+Artículo 29. La Dirección Ejecutiva de CORPHOTELS realizará inspecciones y auditarías periódicas en cumplimiento de lo estipulado en el contrato de administración /arrendamiento y en el presente Reglamento.
+Párrafo: Para la realización de estas inspecciones se podrá auxiliar de los inspectores de la Secretaría de Turismo, en los casos que considere convenientes, para lo cual bastará con solicitarlo, por carta, al Director de Empresas y Servicios, de esa Secretaría, vía el Secretario de Turismo, en cuyo caso, los informes de inspección se remitirán directamente a CORPHOTELS.
