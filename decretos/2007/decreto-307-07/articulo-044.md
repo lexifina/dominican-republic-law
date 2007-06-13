@@ -1,0 +1,2 @@
+Artículo 44. Los enunciados contenidos en el presente Reglamento prevalecerán sobre cualquier disposición, de igual o menor jerarquía, establecida por otros Reglamentos o medidas de carácter administrativas, dictadas previamente por el Poder Ejecutivo.
+DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana a los trece (13) días del mes de junio del año dos mil siete (2007), años 164 de la Independencia y 144 de la Restauración.
