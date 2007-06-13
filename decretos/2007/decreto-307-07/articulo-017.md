@@ -1,0 +1,1 @@
+Artículo 17. El incumplimiento de cualquiera de las condiciones bajo las que se otorga el contrato de administración o arrendamiento será causa suficiente para su cancelación, sin perjuicio de cualquier otra penalidad o sanción que dicho incumplimiento pudiese conllevar.

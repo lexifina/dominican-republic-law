@@ -1,0 +1,1 @@
+Artículo 15. El contrato de administración o arrendamiento de un Parador deberá contar con la firma notarizada del Gerente General y/o Ejecutivo de CORPHOTELS y del representante legal de la otra parte, luego de haber sido previamente aprobado por el Director o por el Patronato.
