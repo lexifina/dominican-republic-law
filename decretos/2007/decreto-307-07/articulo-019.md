@@ -1,0 +1,4 @@
+Artículo 19. En virtud de lo establecido por la Ley 542, Orgánica de CORPHOTELS, en el Acápite e), de su Artículo 15, se faculta a dicha corporación para alquilar, vender o ceder sus bienes muebles o inmuebles a personas o empresas de carácter privado.
+En consecuencia, el Gerente General y/o Director Ejecutivo de CORPHOTELS, previa autorización del Patronato, tiene potestad para otorgar o negar la concesión en administración o arrendamiento, en función de su criterio propio y de las consideraciones contenidas en el Informe Técnico de Revisión, tomando en cuenta las observaciones realizadas por las partes interesadas, y teniendo como criterios principales para esta decisión, más que el lucro para la institución, la solución de los problemas sociales, la adecuada prestación de servicio a los usuarios y la protección del entorno.
+TITULO V
+SOBRE EL MECANISMO PARA SOLICITAR EN ADMINISTRACIÓN UN PARADOR
