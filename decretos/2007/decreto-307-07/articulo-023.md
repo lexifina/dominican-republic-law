@@ -1,0 +1,7 @@
+Artículo 23. Si durante el proceso de revisión de la solicitud se comprueba que el promotor y/o el consultor a cargo del estudio han falseado u omitido deliberadamente información relevante, esto será base suficiente para negar lo solicitado, sin perjuicio de las sanciones y penalidades que estipula la ley.
+
+
+Párrafo I: Para la evaluación de los proyectos nuevos, se conformará un Equipo Técnico de Revisión, de carácter interdisciplinario. Este Equipo Técnico será permanente y estará integrado por representantes designados tanto por CORPHOTELS como por la Secretaría de Estado de Turismo. Las funciones del personal asignado en este equipo tendrán prioridad sobre cualquier otra función. El Equipo Técnico de Revisión será coordinado por la Dirección Ejecutiva de CORPHOTELS, quien dirigirá su procedimiento normativo.
+Párrafo II: Transitorio. Para las instalaciones existentes, la evaluación renovación o cancelación del contrato existente será hecha por la Dirección Ejecutiva de CORPHOTELS, quien podrá involucrar personal técnico de otras dependencias, según lo considere conveniente, y sus decisiones serán inapelables y de acción inmediata.
+Párrafo III: Transitorio: Se dispondrá de un plazo de un (1) año, contado a partir de la emisión de este Reglamento, para completar el proceso de obtención del nuevo contrato, al cabo del cual quedará rescindido de forma automática.
+Párrafo IV: El presente Reglamento será parte integral de cualquier contrato de administración o arrendamiento de los Paradores Turísticos, para que no se alegue ignorancia sobre el mismo.
