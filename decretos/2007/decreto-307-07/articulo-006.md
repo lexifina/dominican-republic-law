@@ -1,0 +1,1 @@
+Artículo 6. Se cuidará que, en todo momento, todas las dependencias, instalaciones, mobiliarios y enseres, se encuentren en las debidas condiciones de higiene, cumpliendo rigurosamente las normas vigentes de sanidad acordadas internacionalmente.
