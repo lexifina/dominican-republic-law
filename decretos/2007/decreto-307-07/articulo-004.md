@@ -1,0 +1,1 @@
+Artículo 4. Todos los Paradores, sin distinción del tipo o modalidad que ostenten, deberán contribuir, en todo lo que sea posible, con la preservación de los recursos naturales de la República Dominicana, sin perjuicio de lo estipulado en la legislación que regula la materia ni de las disposiciones dictadas por el organismo competente.
