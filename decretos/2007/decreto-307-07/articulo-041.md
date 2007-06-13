@@ -1,0 +1,1 @@
+Artículo 41. Los menores de 14 años deberán, para acceder a la instalación, ir acompañados de una persona mayor de edad que se responsabilice de ellos durante todo el tiempo que permanezcan en el interior del recinto. Los infantes solo podrán usar los espacios reservados especialmente para ellos y siempre que hagan pie y se encuentren vigilados por una persona mayor de edad.
