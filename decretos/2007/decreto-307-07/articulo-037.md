@@ -1,0 +1,1 @@
+Artículo 37. El arrendatario a través del personal bajo su servicio, en las instalaciones, tiene facultad para negar el acceso o expulsar a aquellas personas que incumplan, de forma reiterada, alguna de las normas contenidas en este Reglamento (o normativa legal aplicable) o cuyas acciones pongan en peligro la seguridad o tranquilidad de los demás usuarios.

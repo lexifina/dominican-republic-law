@@ -1,0 +1,1 @@
+Artículo 5. La recogida y almacenamiento de basura, para su posterior retirada por los servicios públicos, se realizará de forma que quede a salvo de la vista y exenta de olores. En ningún caso se podrá realizar la eliminación final de basuras haciendo vertidos al mar o a los ríos.
