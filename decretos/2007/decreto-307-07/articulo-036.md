@@ -1,0 +1,1 @@
+Artículo 36. El arrendatario garantizará la utilización de las instalaciones para las diferentes actividades que fueron creadas, siempre que se den las condiciones adecuadas para su correcto desarrollo.
