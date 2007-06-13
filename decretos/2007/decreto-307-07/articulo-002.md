@@ -1,0 +1,1 @@
+Artículo 2. Los Paradores son de acceso libre para los ciudadanos, sin ninguna otra limitación que el pago del precio correspondiente para el uso y disfrute de los bienes y servicios de la instalación.
