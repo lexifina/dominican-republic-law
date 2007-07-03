@@ -1,0 +1,1 @@
+ARTÍCULO 20. Serán sancionados con la eliminación del Registro aquéllos que utilicen nombres ficticios y traten de falsificar información, a fin de obtener el Registro previsto en el presente Reglamento.
