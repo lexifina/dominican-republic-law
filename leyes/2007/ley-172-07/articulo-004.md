@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se elimina el Literal d) y el Párrafo al Artículo 340 de la Ley 11-92, de fecha 16 de mayo de 1992.  (Código Tributario de la República Dominicana), modificado por la Ley No. 557-05, sobre Reforma Tributaria, de fecha 13 de diciembre del 2005 y por la Ley 495-06, de fecha 28 de diciembre del 2006.
