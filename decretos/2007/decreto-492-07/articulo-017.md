@@ -1,0 +1,4 @@
+ARTÍCULO 17: LA DEPRECIACIÓN DE ACTIVOS FIJOS
+Las transacciones por depreciación de activos fijos o intangibles así como su variación acumulada no serán consideradas como operaciones presupuestarias, excepto para las empresas públicas.
+Párrafo I: La información sobre la depreciación de activos fijos o intangibles de las Instituciones que conforman el Presupuesto de Ingresos y Ley de Gastos Públicos, a partir de los datos registrados en el Sistema de Contabilidad Gubernamental al cierre del ejercicio fiscal respectivo, se incorporará en los estados del Sistema de Estadísticas de las Finanzas Públicas y del Sistema de Cuentas Nacionales.
+Párrafo II: La información sobre la depreciación de activos fijos o intangibles así como su variación acumulada, en el caso de las Empresas Públicas, se incluirá en todas las fases del proceso presupuestario respectivo.
