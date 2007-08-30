@@ -1,0 +1,10 @@
+ARTÍCULO 22: EL PRESUPUESTO DE INGRESOS
+El Presupuesto de Ingresos del Gobierno Central, de las Instituciones Descentralizadas y Autónomas no Financieras y de las Instituciones Públicas de la Seguridad Social contendrá todos los ingresos corrientes y de capital que se prevé recaudar durante la gestión fiscal.
+Párrafo I: El Presupuesto de Ingresos del Gobierno Central se conformará por la agregación de los presupuestos de ingresos que recauden cada uno de los Capítulos que integran dicho agregado institucional
+Párrafo II: Los ingresos por recaudación tributaria del Gobierno Central se registrarán en el Presupuesto de Ingresos del Capítulo 0999 “Tesoro Nacional” desagregados por institución recaudadora, tales como, Dirección General de Impuestos Internos, Dirección General de Aduanas y la Tesorería Nacional.
+Párrafo III: Los ingresos no tributarios que recauden todos los Capítulos del Gobierno Central se identificarán y presentarán en los Presupuestos de Ingresos de cada uno ellos.
+Párrafo IV: El Presupuesto de Ingresos de cada una de las Instituciones Descentralizadas y Autónomas no Financieras y de las Instituciones Públicas de la Seguridad Social expondrá todos los ingresos no tributarios que recauden las mismas.
+
+
+Párrafo V: Los Presupuestos de Ingresos del Gobierno Central, de las Instituciones Descentralizadas y Autónomas no Financieras y de las Instituciones Públicas de la Seguridad Social utilizarán las siguientes clasificaciones: Clasificación de Ingresos por Cuenta, Clasificación Institucional, Clasificación Económica y la Clasificación por Tipo de Moneda.
+Párrafo VI: Los Presupuestos de Ingresos del Gobierno Central agregarán los ingresos según las fuentes que los originen, es decir, “Fuente General”, “Fuentes con Destino Específico” y “Fuente Donaciones”. Por su parte los Presupuestos de Ingresos de las Instituciones Descentralizadas y Autónomas no Financieras y de la Seguridad Social según las fuentes que los originen, es decir, “Fuentes Propias”, “Fuente Transferencias” y “Fuente Donaciones”.
