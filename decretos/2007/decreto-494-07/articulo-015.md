@@ -1,0 +1,2 @@
+ARTICULO 15.- La CNE estara regida por un Directorio y un Director Ejecutivo. El Director Ejecutivo sera su maxima autoridad ejecutiva y ostentara la representacion legal, judicial y extrajudicial de la misma. Los miembros del Directorio de la CNE cuya representacion este permitida por la ley, podran ser representados en el desempeho de sus funciones con derecho a voz y voto, segun se establece en el Articulo 21 del presente Reglamento.
+ARTicULO 4.- Se modifica el Articulo 16 del Reglamento, para que en 10 adelante sea leido de la manera siguiente:
