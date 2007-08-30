@@ -1,0 +1,2 @@
+ARTÍCULO 9: DETALLE DE INGRESOS Y GASTOS
+De acuerdo a lo establecido en el Artículo 15 de la Ley, las compensaciones de deudas con acreencias entre organismos del sector público, o las que se pacten entre los organismos públicos y los contribuyentes o suplidores de los mismos, no podrán figurar en el Presupuesto por los montos netos resultantes, sino que deberán aparecer los montos íntegros de cada acreencia y de cada deuda, con clara especificación de los conceptos que las originaron.
