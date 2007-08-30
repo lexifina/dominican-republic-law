@@ -1,0 +1,2 @@
+ARTICULO 18.- El quorum para sesionar en el Directorio de la CNE sera de cuatro (4) miembros titulares 0 por sus respectivos representantes, y los acuerdos se adoptaran por el voto de la mayoria de su matricula. En caso de empate, decidira el voto del Presidente del Directorio de la CNE, 0 de quien haga sus veces, de conformidad con 10 establecido en el Articulo 21 del presente Reglamento. El Director Ejecutivo 0 quien haga sus veces, solo tendra derecho a voz.
+ARTicULO 7.- Se modifica el Articulo 19 del Reglamento, para que en 10 adelante sea leido de la manera siguiente:
