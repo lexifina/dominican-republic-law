@@ -1,0 +1,3 @@
+ARTÍCULO 52: DE LA DIRECCIÓN TÉCNICA ADMINISTRATIVA
+Hasta tanto el Secretario de Estado de Hacienda resuelva la centralización de las funciones administrativas y financieras en la Subsecretaría Técnica Administrativa, operará en la Dirección General de Presupuesto una Dirección Técnica Administrativa, la que tendrá la responsabilidad de administrar los recursos humanos, materiales, financieros y tecnológicos de la misma.
+DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los treinta (30) días del mes de agosto de dos mil siete (2007); años 164 de la Independencia y 145 de la Restauración.
