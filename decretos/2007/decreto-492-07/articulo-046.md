@@ -1,0 +1,8 @@
+ARTÍCULO 46: MOMENTOS DE REGISTRO DEL INGRESO
+Adicionalmente a los términos establecidos por el Artículo 54, literal a) de la Ley, los ingresos se devengan cuando se establece un derecho de cobro a favor del Estado Nacional y, simultáneamente, una obligación de pago por parte de personas físicas o jurídicas, las cuales pueden ser de naturaleza pública o privada.
+Párrafo I: En el marco de lo dispuesto por el Artículo 54 de la Ley, y en los casos y con la forma y metodología que establezca la Dirección General de Contabilidad Gubernamental para el reconocimiento del devengado, la determinación de la materia imponible se dará por:
+a) Autoliquidación por parte del contribuyente.
+Se entiende por autoliquidación aquellos casos en los que el contribuyente elabora y presenta la declaración jurada en la fecha preestablecida. En este momento se genera un derecho a cobrar para el fisco por el monto de la declaración jurada del contribuyente, independientemente de que, en un momento posterior, se genere un reclamo administrativo.
+b) Determinación administrativa o facturación emitida por el fisco.
+Se entiende por determinación administrativa cuando el fisco establece el deudor cierto, el monto y la fecha de vencimiento de la obligación tributaria y, en consecuencia, se genera un derecho a cobrar.
+Párrafo II: Tanto los impuestos retenidos en la fuente como los anticipos que el contribuyente pague en el ejercicio fiscal deben ser registrados como ingresos en el ejercicio fiscal en que se los realiza, sin importar que, en un momento posterior, el contribuyente determine el monto final en su declaración jurada.
