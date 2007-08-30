@@ -1,0 +1,2 @@
+ARTICULO 49.- Al momenta de la promulgacion del presente Reglamento el porcentaje de las contribuciones legales previstas en el Literal b) del Articulo 21 y Literal d) del Articulo 37 de la Ley 125-01, modificada por la Ley 186-07, el porcentaje de la contribucion sera igual al uno por ciento (1%) de las transacciones en el MEM. Los sistemas aislados pagaran el uno por ciento (1%), de sus ventas totales a los usuarios finales.
+ARTicULO 13.- Se modifica el Articulo 50 del Reglamento, para que en 10 adelante sea leido de la manera siguiente:

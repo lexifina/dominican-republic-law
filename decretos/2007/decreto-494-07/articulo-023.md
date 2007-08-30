@@ -1,0 +1,2 @@
+ARTICULO 23.- La aprobacion 0 rechazo de cualquier asunto presentado a la consideracion del Directorio de la CNE sera objeto de una decision, debiendose levantar la correspondiente acta, la cual sera firmada por todos los miembros 0 sus respectivos representantes presentes, que esten de acuerdo y sera registrado en el libro especial de aetas.
+ARTicULO 11.- Se modifica el Articulo 26 del Reglamento, para que en 10 adelante sea leido de la manera siguiente:
