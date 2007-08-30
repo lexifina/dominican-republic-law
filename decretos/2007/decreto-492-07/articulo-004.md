@@ -1,0 +1,2 @@
+ARTÍCULO 4: ÓRGANO RECTOR
+La Dirección General de Presupuesto, dependiente de la Secretaría de Estado de Hacienda, es el Órgano Rector del Sistema de Presupuesto y es responsable de administrar el Sistema y de dictar las normas, instructivos técnicos y disposiciones adicionales necesarias para el logro de los objetivos del mismo. Para ello, deberá cumplir con las funciones y ejercer las atribuciones establecidas en la Ley y en este Reglamento.
