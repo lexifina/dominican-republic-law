@@ -1,0 +1,6 @@
+ARTÍCULO 49: INFORMACION DE LA EJECUCION FISICA DE LOS PRESUPUESTOS DE LOS CAPÍTULOS Y ORGANISMOS
+Las Unidades de Presupuesto de cada Capítulo o institución centralizarán la información sobre la ejecución física de sus respectivos presupuestos. Para ello deberán:
+Párrafo I: Proponer, en colaboración con las unidades responsables de la ejecución de cada una de las categorías programáticas, las unidades de medida para cuantificar la producción terminal e intermedia, respetando las normas técnicas que, al efecto, emita la Dirección General de Presupuesto. La determinación final de las unidades de medida a adoptar se llevará a cabo en conjunto con la mencionada Dirección General.
+Párrafo II: Definir las categorías programáticas que se juzguen relevantes y cuya producción sea de un volumen o especificidad que haga conveniente su medición.
+La máxima autoridad de cada una de las unidades seleccionadas será responsable por la eficiencia en el trabajo y por la confiabilidad en los datos que suministren.
+Párrafo III: Presentar trimestralmente a la Dirección General de Presupuesto, con las formas y en las fechas que ésta determine, los informes de la ejecución física y los de evaluación que la Ley exige sobre la ejecución de sus respectivos presupuestos.
