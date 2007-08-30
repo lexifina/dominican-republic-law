@@ -1,0 +1,2 @@
+ARTÍCULO 11: CLASIFICADORES PRESUPUESTARIOS
+Los clasificadores presupuestarios, a que se refiere el Artículo 16 de la Ley, presentarán las cuentas presupuestarias que corresponde utilizar en cada una de las clasificaciones presupuestarias debidamente catalogadas, tipificadas y codificadas. Los clasificadores presupuestarios se estructurarán conforme a las disposiciones que se establecen en los siguientes artículos.
