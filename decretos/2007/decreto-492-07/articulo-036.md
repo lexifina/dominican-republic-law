@@ -1,0 +1,3 @@
+ARTÍCULO 36: ORGANIGRAMA Y ESTRUCTURA DE CARGOS
+Tanto el Organigrama como la Estructura de Cargos, cuya presentación es exigida por el Párrafo II del Artículo 35 de la Ley, deberán contar con la aprobación de la Oficina Nacional de Administración y Personal. Para el caso de los organigramas, se utilizará el último que cuente con aprobación oficial para el funcionamiento de la Institución. Si no existiera una estructura de cargos aprobada, deberá presentarse la cantidad de cargos por grupos ocupacionales, de acuerdo con los formatos e instructivos que suministrarán la Oficina Nacional de Administración y Personal y la Dirección General de Presupuesto.
+CAPITULO IV Discusión y Aprobación
