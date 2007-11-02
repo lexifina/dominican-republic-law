@@ -1,0 +1,1 @@
+ARTICULO 5.- El domicilio social o principal establecimiento de la Empresa de Transmisión Eléctrica Dominicana (ETED), estará radicado en Santo Domingo de Guzmán, Distrito Nacional, Capital de la República Dominicana, pudiendo mantener y establecer oficinas y almacenes en cualquier lugar de la República Dominicana.
