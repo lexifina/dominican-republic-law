@@ -1,0 +1,1 @@
+ARTICULO 13.- La Empresa de Transmisión Eléctrica Dominicana (ETED), operará su servicio público de conducción de energía eléctrica, sujetándose a las regulaciones emanadas de las instituciones del subsector eléctrico, a las disposiciones legales que rigen la materia y a la normativa que al efecto dicte el Poder Ejecutivo.
