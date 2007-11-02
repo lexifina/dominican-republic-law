@@ -1,0 +1,1 @@
+ARTICULO 21.- El Poder Ejecutivo otorgará los poderes necesarios en favor de los funcionarios competentes, a los fines de que se produzcan las acciones que garanticen la completa ejecución del presente Decreto.
