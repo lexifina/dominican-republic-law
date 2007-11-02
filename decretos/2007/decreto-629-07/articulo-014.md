@@ -1,0 +1,1 @@
+ARTICULO 14.- La Empresa de Transmisión Eléctrica Dominicana (ETED), deberá rendir toda clase de servicios ordinarios de transmisión de corriente eléctrica, de manera adecuada y eficiente, con el propósito de cumplir con los fines de su creación.
