@@ -1,0 +1,1 @@
+ARTICULO 1.- Se concede el beneficio del indulto por el tiempo de la pena pendiente de cumplir, con efectividad el 23 de diciembre del año 2007, a la señora Mirían Margarita Brito Martínez, recluída en el Centro Correccional y de Rehabilitación Najayo Mujeres, San Cristóbal.
