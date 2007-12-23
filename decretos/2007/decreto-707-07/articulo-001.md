@@ -1,0 +1,1 @@
+ARTICULO 1.- Se aprueba y se dispone la incorporación con carácter de Beneficiarios Temporales al Programa Solidaridad de todos los jefes o jefas de hogares que viven en las zonas afectadas por las inundaciones y no sean beneficiarios de ningún programa social.
