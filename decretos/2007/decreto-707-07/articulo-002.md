@@ -1,0 +1,1 @@
+ARTICULO 2.- Se considera hogar elegible, para ser considerado beneficiario temporal y por excepción, el solo hecho de haber sido afectada su vivienda por los fenómenos climatológicos Noel y Olga o producto de los desbordes de ríos y arroyos.

@@ -1,0 +1,1 @@
+ARTICULO 7.- Comuníquese a aquellas entidades y organismos adscritos al Gabinete de Coordinación de Políticas Sociales, de acuerdo a lo previsto en el Articulo 4° del Decreto 1082-04, la presente medida.

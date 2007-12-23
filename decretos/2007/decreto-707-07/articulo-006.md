@@ -1,0 +1,1 @@
+ARTICULO 6.- El Coordinador del Gabinete de Política Social será responsable que el presente decreto sea instrumentado en un plazo no mayor de 30 días, por las instituciones que conforman el sistema de transferencias condicionadas.
