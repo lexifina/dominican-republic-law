@@ -1,0 +1,1 @@
+ARTICULO 4.- Aquellos hogares que producto del empadronamiento transitorio, cumplimenten la ficha de inclusión del SIUBEN y su caracterización económica los clasifiquen en extrema pobreza, podrán ser incorporados como beneficiarios permanentes.
