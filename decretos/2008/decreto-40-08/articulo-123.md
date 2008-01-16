@@ -1,0 +1,3 @@
+Artículo 123.- Duración.
+
+CAPITULO VI. LA CALIFICACION
