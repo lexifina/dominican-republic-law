@@ -1,0 +1,1 @@
+Artículo 10.- Cláusula General. Se considera desleal, ilícito y prohibido, todo acto o comportamiento realizado en el ámbito comercial o empresarial que resulte contrario a la buena fe y ética comercial que tengan por objeto un desvío ilegítimo de la demanda de los consumidores.

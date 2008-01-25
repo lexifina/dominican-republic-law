@@ -1,0 +1,5 @@
+Artículo 13.- De las facultades para promover la simplificación de trámites. Los entes reguladores de la administración pública central, autónoma y descentralizada, así como las autoridades municipales velarán para que en el cumplimiento de sus funciones no se establezcan trabas o interferencias indebidas a los particulares, que puedan obstaculizar su derecho a la libre empresa y competencia.
+Párrafo I.- Los trámites se sustentarán en la presunción de veracidad de la información y documentación entregada por los ciudadanos, salvo disposición legal en contrario.
+Párrafo II.- Los trámites administrativos deberán estar acompañados de un idóneo mecanismo de control posterior, así como de sanciones aplicadas con rigor a quienes violen la confianza dispensada por la administración pública.
+Párrafo III.- La Comisión Nacional de Defensa de la Competencia podrá recomendar iniciativas para promover la simplificación de trámites administrativos.
+Párrafo IV.- Por reglamento se establecerán los derechos de los administrados y la simplificación y racionalización de los trámites para evitar que estos se conviertan en barreras de acceso al mercado.
