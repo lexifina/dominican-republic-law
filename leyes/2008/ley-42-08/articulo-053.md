@@ -1,0 +1,1 @@
+Artículo 53.- Del Procurador General Administrativo. El interés público estará representado ante el Tribunal Superior Administrativo por el Procurador General Administrativo, quien tendrá las facultades conferidas por la ley que instituye la Jurisdicción Contencioso Administrativa.
