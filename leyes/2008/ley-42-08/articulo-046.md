@@ -1,0 +1,1 @@
+Artículo 46.- Admisión a trámite del expediente. El Consejo Directivo, recibido el expediente, deberá resolver sobre su admisión o inadmisión, mediante resolución motivada, en un plazo máximo de treinta (30) días hábiles, teniendo en cuenta si se han aportado al mismo los antecedentes necesarios.
