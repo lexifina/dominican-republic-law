@@ -1,0 +1,7 @@
+Artículo 26.- Integración y Designación. El Consejo Directivo de la Comisión Nacional de Defensa de la Competencia, estará integrado por cinco (5) miembros nombrados por el Congreso Nacional de una propuesta de diez (10) candidatos presentada por el Poder Ejecutivo de la manera siguiente:
+a) Cinco (5) candidatos serán presentados al Senado de la República para una elección de tres (3) miembros que, en el primer período de funcionamiento de la Comisión, durarán en sus funciones dos (2) años; y,
+
+
+b) Cinco (5) candidatos serán presentados a la Cámara de Diputados de la República Dominicana, para una elección de dos (2) miembros que durarán en sus funciones, desde el mismo primer período de funcionamiento de la Comisión, cinco (5) años.
+Párrafo I.- La renovación de los Directores de la Comisión se hará parcialmente cada tres (3) años para un período de cinco (5) años en funciones. Es decir, se nombrarán a tres (3) y a dos (2) directores sucesivamente, en la misma forma establecida en este artículo de la ley, a más tardar un mes después de haberse vencido la fecha de los respectivos nombramientos.
+Párrafo II.- Los miembros del Consejo Directivo durante el período para el cual fueren designados tendrán el carácter de inamovibles, con la salvedad de lo previsto en el Artículo 28 de esta ley. El Presidente del Consejo será escogido de entre sus miembros mediante votación efectuada por los mismos directores, según procedimiento que se establezca en el reglamento de esta ley y los estatutos de la Comisión.
