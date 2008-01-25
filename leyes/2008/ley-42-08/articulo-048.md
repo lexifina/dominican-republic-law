@@ -1,0 +1,2 @@
+Artículo 48.- Audiencias para conclusiones. El Consejo Directivo acordará la celebración de audiencias para formular conclusiones.
+La celebración de la audiencia será pública, y en ella intervendrán las partes en procesos, los terceros intervinientes con interés legítimo, sus representantes y la Dirección Ejecutiva. El Consejo Directivo podrá también requerir la presencia en la audiencia de aquellas personas que considere necesarias.

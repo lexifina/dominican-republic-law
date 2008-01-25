@@ -1,0 +1,1 @@
+Artículo 56.- Prescripción. Las acciones administrativas y judiciales establecidas en la presente ley por violación a sus disposiciones, prescriben en el término de un año contado a partir de la cesación de la conducta anticompetitiva de que se trate.
