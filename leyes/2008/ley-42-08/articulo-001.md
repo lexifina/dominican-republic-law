@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto, con carácter de orden público, promover y defender la competencia efectiva para incrementar la eficiencia económica en los mercados de bienes y servicios, a fin de generar beneficio y valor en favor de los consumidores y usuarios de estos bienes y servicios en el territorio nacional.

@@ -1,0 +1,1 @@
+Artículo 18.- Exención impositiva. La Comisión estará exenta del pago de todos los impuestos nacionales, municipales, gravámenes, tasas, arbitrios y contribuciones en general que pudieran recaer sobre los actos o negocios jurídicos que realice.
