@@ -1,0 +1,1 @@
+Artículo 68.- Reglamento de aplicación. Dentro del plazo de sesenta (60) días después de ser nombrados el Consejo Directivo y el Director Ejecutivo de la Comisión Nacional de Defensa de la Competencia, ésta deberá presentar al Poder Ejecutivo, el Reglamento de Aplicación de la ley, para su aprobación.
