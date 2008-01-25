@@ -1,0 +1,1 @@
+Artículo 30.- Quórum. El Consejo Directivo de la Comisión Nacional de Defensa de la Competencia sesionará válidamente con la totalidad de sus miembros y las decisiones se tomarán por mayoría simple. En caso de no existir consenso, el director con voto disidente deberá dejar fundamentada su decisión.
