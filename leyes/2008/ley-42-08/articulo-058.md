@@ -1,0 +1,1 @@
+Artículo 58.- Actos de desobediencia. La desobediencia a los requerimientos del Consejo Directivo de la Comisión Nacional de Defensa de la Competencia será castigada conforme a lo establecido en el Código Penal de la República Dominicana.
