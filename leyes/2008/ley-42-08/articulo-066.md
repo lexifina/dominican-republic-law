@@ -1,0 +1,1 @@
+Artículo 66.- Instalación de la Comisión. Para la instalación de la Comisión Nacional de Defensa de la Competencia y el nombramiento de los miembros del Consejo Directivo y del Director Ejecutivo, el Presidente de la República y el Congreso contarán con un plazo máximo de noventa (90) días a partir de la publicación de esta ley.
