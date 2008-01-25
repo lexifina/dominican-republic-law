@@ -1,0 +1,2 @@
+Artículo 45.- Información de actuaciones al Consejo Directivo. La Dirección Ejecutiva dará cuenta, en un plazo de tres (3) días hábiles, al Consejo Directivo de las denuncias recibidas, del archivo de las actuaciones, y de las resoluciones que decida sobre la incoación de expedientes, hayan sido iniciadas de oficio o a instancia de parte interesada.
+SECCIÓN III DEL PROCEDIMIENTO DECISORIO ANTE EL CONSEJO DIRECTIVO DE LA COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
