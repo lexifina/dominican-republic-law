@@ -1,0 +1,9 @@
+Artículo 8.- Mercado relevante. Para determinar el mercado relevante, deberán ser considerados los siguientes elementos:
+a) Identificación del producto o servicio cuyo mercado relevante se va a determinar;
+b) Identificación del área geográfica correspondiente;
+c) La probabilidad efectiva de sustituir el bien o servicio de que se trate por otro suficientemente similar en cuanto a función, precio y atributos, de origen nacional o extranjero, para ser contemplados por los consumidores como sustitutos razonables, en el tiempo y costo requerido para efectuar la sustitución, por considerarlos con el suficiente grado de intercambiabilidad;
+
+
+d) El costo de distribución del bien o servicio, sus insumos más importantes, sus complementos y sustitutos, desde otros lugares del territorio nacional y del extranjero, teniendo en cuenta los fletes, seguros, aranceles y cualquier otra medida que afecte su comercio, así como las limitaciones impuestas por otros agentes económicos y el tiempo requerido para abastecer el mercado desde otros lugares;
+e) La sustitución de la demanda, en particular, el costo y la probabilidad de que suplidores de otros productos o servicios que no son sustituibles, en principio, desde el punto de vista de la demanda, pues no son similares a la oferta del bien a sustituir, puedan fácilmente pasar a producir y ofrecer productos o servicios que por igual satisfagan la demanda de los consumidores; es decir, que los consumidores puedan acudir a otros mercados alternos de productos y servicios, que produzcan resultados suficientes para satisfacer su demanda de bien o servicio; y,
+f) Las restricciones normativas nacionales o internacionales que limiten el acceso de los consumidores a fuentes alternativas de abastecimiento o el de los proveedores a clientes alternativos.
