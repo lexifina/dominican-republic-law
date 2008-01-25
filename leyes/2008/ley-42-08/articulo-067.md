@@ -1,0 +1,1 @@
+Artículo 67.- Entrada en vigor de la Ley. La presente ley, entrará en vigor inmediatamente sean nombrados el Consejo Directivo y el Director Ejecutivo de la Comisión Nacional de Defensa de la Competencia.
