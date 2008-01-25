@@ -1,0 +1,2 @@
+Artículo 54.- Del Recurso de Casación. Las sentencias del Tribunal Superior Administrativo se considerarán dictadas en última instancia y serán susceptibles del recurso de casación conforme las disposiciones establecidas para la materia civil y comercial por la Ley de Procedimiento de Casación, No.3726, del 29 de diciembre de 1953, y sus modificaciones, o por la que la sustituya.
+CAPÍTULO III DE LAS ACCIONES JUDICIALES DERIVADAS DE LOS ACTOS DE COMPETENCIA DESLEAL
