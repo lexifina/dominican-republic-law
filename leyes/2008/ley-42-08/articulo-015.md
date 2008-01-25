@@ -1,0 +1,4 @@
+Artículo 15.- Tratamiento de las ayudas estatales. El Estado no adoptará ni mantendrá, respecto de las empresas públicas ni de aquellas a las que otorgare delegaciones por cualquier forma contractual, ninguna medida que pudiere crear injustificadamente barreras al mercado o que genere la posibilidad de competir deslealmente en el mercado.
+Párrafo.- La Comisión Nacional de Defensa de la Competencia examinará los efectos sobre las condiciones de competencia de los subsidios, ayudas estatales o incentivos otorgados a empresas públicas o privadas, con cargo a los recursos públicos y procederá, si fuere el caso, a solicitar a los poderes públicos, mediante un informe de recomendación motivado, la supresión o modificación de tales subsidios, así como la adopción de las demás medidas conducentes al restablecimiento de la competencia.
+TÍTULO II DE LAS AUTORIDADES NACIONALES DE DEFENSA DE LA COMPETENCIA
+CAPÍTULO I DE LA COMISIÓN NACIONAL DE DEFENSA DE LA COMPETENCIA
