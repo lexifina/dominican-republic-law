@@ -1,0 +1,1 @@
+Art. 60. En todas las operaciones entre proveedores y consumidores y usuarios, los proveedores entregarán facturas, de conformidad con las normas dictadas por las autoridades de la Dirección General de Impuestos Internos.
