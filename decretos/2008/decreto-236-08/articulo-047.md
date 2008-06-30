@@ -1,0 +1,1 @@
+Art. 47. Todos los proveedores de productos y servicios están obligados a informar y a orientar a los consumidores y usuarios, en forma clara, sencilla y precisa sobre el producto o servicio que ofertan.

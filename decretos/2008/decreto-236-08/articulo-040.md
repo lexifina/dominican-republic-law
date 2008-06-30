@@ -1,0 +1,1 @@
+Art. 40. En el ámbito de sus atribuciones legales, Pro-Consumidor promoverá que los entes reguladores sectoriales armonicen los procedimientos, mediante los cuales se dirimen las controversias con los consumidores y usuarios.
