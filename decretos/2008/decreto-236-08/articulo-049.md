@@ -1,0 +1,1 @@
+Art. 49. Los proveedores de productos o servicios, cuyos precios se encuentren regulados por las autoridades estatales, deberán presentar en sus establecimientos, en un lugar visible, las disposiciones oficiales o facilitar a los consumidores y usuarios copias de tales documentos.

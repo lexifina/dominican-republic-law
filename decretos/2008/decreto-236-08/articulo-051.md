@@ -1,0 +1,1 @@
+Art. 51. Con respecto a las disposiciones del Literal d) del Artículo 88, de la Ley No. 358-05, se tendrá en cuenta las disposiciones de los Artículos 21, 26, 408, 410 y 411 de la Ley No. 136-03, del 7 de agosto de 2003, del Código del Menor.
