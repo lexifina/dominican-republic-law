@@ -1,0 +1,1 @@
+Art. 9. Elección Representante Secretaría de Estado de Medio Ambiente y Recursos Naturales. Un (1) mes antes del vencimiento del período para el cual fueron elegidos los miembros del Consejo, el Director Ejecutivo solicitará formalmente al Secretario de Estado de Medio Ambiente y Recursos Naturales que designe el representante de esa Secretaría.
