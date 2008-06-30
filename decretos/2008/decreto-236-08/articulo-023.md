@@ -1,0 +1,1 @@
+Art. 23. Legalidad de la Comercialización. La comercialización o suministro de productos en todo el territorio nacional se realizará en estricto cumplimiento de las leyes, los reglamentos y las disposiciones administrativas correspondientes.
