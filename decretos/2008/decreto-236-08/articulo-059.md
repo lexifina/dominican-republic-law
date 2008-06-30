@@ -1,0 +1,2 @@
+Art. 59. Los servicios de seguridad o vigilancia que mantengan los establecimientos comerciales estarán orientados a respetar la dignidad y los derechos de las personas.
+Párrafo. En los casos en que se sorprenda a un consumidor en la comisión flagrante de un delito, los encargados o empleados se limitarán a poner al imputado a disposición de las autoridades del Ministerio Público o a los agentes de la Policía Nacional.
