@@ -1,0 +1,2 @@
+Art. 21. Ausencia del Titular. En ausencia temporal del Director Ejecutivo, éste designará el Subdirector que interinamente asumirá la dirección del Instituto, para lo cual deberá comunicar la situación al Consejo Directivo.
+Párrafo I. Cuando la falta del Director Ejecutivo fuere definitiva, el Consejo Directivo solicitará al Poder Ejecutivo la designación de otro, por el tiempo que faltare, hasta completar el período de dos (2) años de que trata el Párrafo I, del Artículo 30, de la Ley No. 358-05.

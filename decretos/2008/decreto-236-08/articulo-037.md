@@ -1,0 +1,1 @@
+Art. 37. Información acerca de Precios e Impuestos. Los prestadores o proveedores de servicios tendrán la obligación de informar, en cada factura, el precio total, con indicación separada de la partida del impuesto que corresponda pagar al consumidor y al usuario.
