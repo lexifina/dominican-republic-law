@@ -1,0 +1,4 @@
+Art. 8. Todos los candidatos que integren las ternas que serán presentadas al Poder Ejecutivo, deberán poseer amplios conocimientos en las aéreas del sector que representan, y estarán vinculados al ámbito de acción de Pro-Consumidor.
+Párrafo I. Todas las ternas consensuadas serán enviadas al Secretario de Estado de Industria y Comercio, a través de la Dirección Ejecutiva.
+Párrafo II. Una vez se hayan conformado las ternas y la lista de integrantes del Consejo, el Secretario de Estado de Industria y Comercio las remitirá al Poder Ejecutivo para la designación de los miembros del Consejo.
+Cuando fuere de lugar, el Secretario de Estado de Industria y Comercio informará al Poder Ejecutivo los candidatos que posean una de las condiciones establecidas en el Artículo 16, de la Ley No. 358-05, específicamente en lo relativo a la incompatibilidad y causas de inhibición y recusación de los miembros del Consejo.
