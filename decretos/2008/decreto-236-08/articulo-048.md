@@ -1,0 +1,1 @@
+Art. 48. Las informaciones de todos los productos o servicios ofrecidos en el país serán presentadas en español, en letras legibles, que permitan ser asimiladas fácilmente por los consumidores y usuarios, y de conformidad con la Ley General de Salud, No. 42-01, del 8 de marzo de 2001.
