@@ -1,0 +1,1 @@
+Art. 52. La Dirección Ejecutiva de Pro-Consumidor verificará periódicamente el cumplimiento por parte de los concesionarios del espectro radioeléctrico, con relación a las disposiciones contenidas en el párrafo del Artículo 92, de la Ley No. 358-05.
