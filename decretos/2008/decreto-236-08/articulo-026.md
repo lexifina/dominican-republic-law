@@ -1,0 +1,3 @@
+Art. 26. Presentación de la Información Nutritiva. Las informaciones relativas a las propiedades nutritivas que aparezcan en las etiquetas de los productos alimenticios deberán observar las disposiciones legales y administrativas de las autoridades competentes.
+Párrafo I. Entre las disposiciones administrativas se observará de manera especial la NORDOM 53, dictada por la Dirección General de Normas y Sistemas de Calidad (DIGENOR).
+Párrafo II. Pro-Consumidor actuará de común acuerdo con DIGENOR, en el control de los productos pre-empacados, para exigir el cumplimiento de los requisitos de etiquetado, normalización de tamaños, control metrológico y prevención de empaques engañosos.
