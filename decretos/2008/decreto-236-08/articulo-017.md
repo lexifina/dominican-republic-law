@@ -1,0 +1,2 @@
+Art. 17. Votación. Las decisiones del Consejo serán válidas con la aprobación de cuatro (4) de sus miembros, y cuando el Consejo lo disponga, serán dictadas en forma de resolución, en base a la composición mínima que establece el Artículo 14, de la Ley No. 358-05.
+Párrafo. Cuando la sesión del Consejo se realice en base a la composición mínima y el tema de agenda que se vaya a tratar amerite para su aprobación la presencia obligatoria de alguno de los miembros, la resolución adoptada tendrá que ser aprobada a unanimidad por los presentes.
