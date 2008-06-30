@@ -1,0 +1,1 @@
+Art. 30. Lista de Sustancias o Ingredientes. La lista de sustancias estará constituida por la enumeración de todos los ingredientes del producto alimenticio, en orden decreciente, de peso, en el momento de su preparación, y estará precedida de una mención apropiada que incluya la palabra "ingredientes".
