@@ -1,0 +1,1 @@
+Art. 39. Las reclamaciones originadas de actividades reguladas por entidades sectoriales serán dirigidas a la autoridad sectorial competente. Sin embargo, cuando las inobservancias a los derechos de los consumidores y usuarios no hayan sido satisfactoriamente resueltas, Pro-Consumidor podrá intervenir y dispondrá las medidas que correspondan.
