@@ -1,0 +1,1 @@
+ARTICULO 6.- La Consultoria Juridica del Poder Ejecutivo ostentara la calidad de miembro activo de la Comision Nacional de Negociaciones Comerciales (CNNC), adquiriendo automaticamente membresia en 10s distintos foros de negociacion, acuerdos bilaterales y regionales suscritos por la Republica Dominicana.
