@@ -1,0 +1,1 @@
+ARTICULO 3.- Para asistir a1 Consultor Juridico, son designados dos Subconsultores Juridicos, mediante Decreto emitido por el Presidente de la Republica, 10s cuales estin investidos con rango de Subsecretarios de Estado.
