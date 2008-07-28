@@ -1,0 +1,1 @@
+ARTICULO 30.- La Consultoria Juridica del Poder Ejecutivo establecera anualmente el precio a1 que serin vendidos, a traves de la Direccion General de Impuestos Internos, la Coleccion de Leyes, Resoluciones, Decretos y Reglamentos; la Gaceta Oficial, el Indice Anual de la Legislacion Dominicana; asi como el Indice General de la Legislacion Dominicana.
