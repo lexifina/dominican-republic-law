@@ -1,0 +1,1 @@
+ARTICULO 5.- El patrimonio de la Consultoria Juridica del Poder Ejecutivo esta constituido por: a) 10s bienes y 10s medios economicos que se les asignen en las partidas presupuestarias del Presupuesto Nacional y Ley de Gastos Publicos; b) 10s aportes por parte de organismos internacionales u otros gobiernos, para proyectos especificos relacionados con la legislacion nacional.
