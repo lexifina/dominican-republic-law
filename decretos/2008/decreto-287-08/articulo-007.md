@@ -1,0 +1,1 @@
+ARTICULO 7.- La Consultoria Juridica dispondra de un Manual de Procedimientos y Funciones, aprobado por el Consultor Juridico, para la tramitacion de la docurnentacion y 10s procedimientos propios de la competencia de la Consultoria Juridica, distinguiendose 10s requisitos generales y 10s requisitos particulares.
