@@ -1,0 +1,2 @@
+ARTICULO 34.- Quedan derogados el Decreto No.1-98, del 2 de enero del 1998, el Decreto No. 514-00, del 21 de agosto de 2000, y cualquier otra disposicion que sea contraria a1 presente Reglamento.
+DADO en Santo Domingo de Guzman, Distrito Nacional, capital de la Republica Dominicana, a 10s veintiocho (28) dias del mes de julio de dos mil ocho (2008); aiios 165 de la Independencia y 145 de la Restauracion.
