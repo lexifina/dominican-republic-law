@@ -1,0 +1,2 @@
+ARTICULO 31.- Una vez deducido el numero de ejemplares de la Gaceta Oficial necesarios para la propia Consultoria Juridica y para el envio a las demas dependencias de la adrninistracion publica y otros suscriptores, 10s ejemplares sobrantes seran remitidos a1 Director General de Impuestos Internos para ser vendidos a1 precio fijado cada aiio. Queda autorizada la Consultoria Juridica a fijar otros precios, s e g h el volumen y la importancia de las ediciones.
+DE LOS INDICES DE LA LEGISLACION DOMINICANA
