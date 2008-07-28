@@ -1,0 +1,2 @@
+ARTICULO 18.- La base de datos de documentos de la Consultoria Juridica esta bajo la responsabilidad del Departamento de Tecnologias de la Informacihn y Comunicacihn, el cual asegurara el mantenimiento, actualizacihn, integridad, seguridad y buen funcionamiento de la misma. En dicha base de datos se asentaran 10s registros de la legislacihn dominicana en formato digital, 10s cuales seran puestos a disposicihn del publico en la web, una vez hayan cumplido con 10s requisitos de forma para su publicacihn.
+DE LAS FUNCIONES DEL DEPARTAMENTO DE CORRESPONDENCIA Y ARCHIVO
