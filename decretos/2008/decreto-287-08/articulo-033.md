@@ -1,0 +1,1 @@
+ARTICULO 33.- La Consultoria Juridica del Poder Ejecutivo distribuira 10s Indices de la Legislacion Dominicana en la misma forma que la coleccion de leyes, resoluciones, decretos y reglamentos; asi como la Gaceta Oficial.
