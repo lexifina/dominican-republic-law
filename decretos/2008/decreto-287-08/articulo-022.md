@@ -1,0 +1,1 @@
+ARTICULO 22.- La edicion oficial de las leyes y las resoluciones del Congreso Nacional y de 10s decretos y 10s reglamentos del Poder Ejecutivo, en volumenes anuales, esta bajo la responsabilidad de la Consultoria Juridica del Poder Ejecutivo.
