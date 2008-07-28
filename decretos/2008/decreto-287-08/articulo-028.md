@@ -1,0 +1,1 @@
+ARTICULO 28.- La Gaceta Oficial puede tambien ser enviada gratuitamente a aquellas personas, sociedades, oficinas o corporaciones, tanto nacionales como extranjeras, a quienes el Presidente de la Republica autorice su envio.
