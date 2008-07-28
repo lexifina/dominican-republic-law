@@ -1,0 +1,1 @@
+ARTICULO 24.- Cada ley, resolucihn, decreto o reglamento debera estar en estricta conformidad con el texto, previamente publicado en la Gaceta Oficial correspondiente, y cuyo numero y fecha se mencionaran en el encabezamiento.
