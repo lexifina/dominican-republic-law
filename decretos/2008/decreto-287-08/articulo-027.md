@@ -1,0 +1,1 @@
+ARTICULO 27.- Es obligatorio conservar y coleccionar cuidadosamente la Gaceta Oficial en todas las oficinas y 10s establecimientos publicos a 10s cuales se envie, considerandose como propiedad no gastable, para 10s fines de contabilidad.
