@@ -1,0 +1,1 @@
+ARTÍCULO 77.- Modificaciones. La presente ley modifica el Artículo 6 de la Ley No. 41-00, de fecha 28 de junio del dos mil (2000), que crea la Secretaría de Estado de Cultura, a los fines de excluir el AGN, como institución administrativa, técnica y presupuestariamente subordinada a dicha Secretaría de Estado.
