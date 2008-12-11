@@ -1,0 +1,1 @@
+ARTÍCULO 75.- Transitorio. El Poder Ejecutivo realizará los traslados y apropiaciones de las partidas asignadas al AGN y todas las que se requieran para el funcionamiento del SNA hasta que se apruebe el Presupuesto de Ingresos y Ley de Gastos Públicos del año siguiente a la entrada en vigencia de la presente ley.
