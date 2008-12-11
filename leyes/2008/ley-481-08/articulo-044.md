@@ -1,0 +1,1 @@
+ARTÍCULO 44.- Expropiación de Archivos Privados de Carácter Histórico-Cnltural. Los archivos privados de carácter histórico-cultural que se encuentren en peligro de destrucción, desaparición, deterioro o pérdida, pueden ser declarados de interés público y social, por lo que se procede a su expropiación por vía administrativa.
