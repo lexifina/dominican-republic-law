@@ -1,0 +1,1 @@
+ARTÍCULO 76.- Reglamento de Aplicación. Dentro del plazo de un (1) año contado a partir de la promulgación de la presente ley, el Poder Ejecutivo, tomando en consideración la propuesta presentada por el Director del AGN, dictará el respectivo reglamento de aplicación.
