@@ -1,0 +1,1 @@
+ARTÍCULO 32.- Conservación de Documentos. Los archivos institucionales del sector público deben implementar un sistema integrado de conservación en cada una de las fases del ciclo vital de los documentos, el cual debe ser diseñado con la asesoría y el concurso del AGN.

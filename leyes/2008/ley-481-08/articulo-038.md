@@ -1,0 +1,1 @@
+ARTÍCULO 38.- División Regional. Con la finalidad de garantizar el orden y la conservación de los fondos documentales en las dependencias de los organismos del sector público en las provincias y municipios, mediante reglamento se determinarán los archivos regionales a establecerse, de conformidad con los criterios geográficos que se establezcan al efecto.
