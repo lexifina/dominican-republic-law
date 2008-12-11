@@ -1,0 +1,1 @@
+ARTÍCULO 64.- Sanciones por Violaciones al Procedimiento. Toda violación de la presente leyes sancionada conforme a las disposiciones de este capítulo, a las dispuestas por la Ley de Carrera Administrativa y a las establecidas para el incumplimiento de funciones públicas en el Derecho Común.
