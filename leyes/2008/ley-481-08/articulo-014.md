@@ -1,0 +1,1 @@
+ARTÍCULO 14.- Sede Principal del AGN. La sede principal queda fijada en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, pudiendo establecerse a nivel nacional las dependencias que resulten necesarias para el buen desarrollo y funcionamiento del servicio, de acuerdo a la disponibilidad presupuestaria.
