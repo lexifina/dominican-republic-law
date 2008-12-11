@@ -1,0 +1,1 @@
+ARTÍCULO 47.- Junta de Coordinación Técnica. Dentro del Archivo General de la Nación se crea la Junta de Coordinación Técnica, la cual tiene facultad de formular informes y propuestas sobre aspectos técnicos aplicables a todo el Sistema Nacional de Archivos.
