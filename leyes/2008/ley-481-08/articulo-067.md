@@ -1,0 +1,1 @@
+ARTÍCULO 67.- Denegación de Acceso. La tardanza intencional o negativa de facilitar el acceso a los fondos documentales del SNA, será sancionada con una amonestación grave. Tres amonestaciones darán lugar a la expulsión de la persona responsable. La sanción no limita el ejercicio de toda acción prescrita por el Derecho Común a favor del ciudadano lesionado.
