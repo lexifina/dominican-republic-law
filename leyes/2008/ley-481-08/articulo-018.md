@@ -1,0 +1,1 @@
+ARTÍCULO 18.- Organización y Dirección del AGN. El Archivo General de la Nación consta de dos instancias directivas: el Consejo Directivo, que formula lineamientos generales y el Director General, que tiene plenas potestades en la aplicación de la gestión.
