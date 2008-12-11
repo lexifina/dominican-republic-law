@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Objeto de la Ley. La presente ley crea el Sistema Nacional de Archivos (SNA), establece los principios y las normas que rigen la actividad archivística nacional y define las funciones y atribuciones de los organismos que la integran.
