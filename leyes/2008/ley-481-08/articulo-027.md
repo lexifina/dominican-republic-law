@@ -1,0 +1,1 @@
+ARTÍCULO 27.- Creación de Archivos Históricos Públicos. En los casos en que las instituciones del Estado lo juzguen conveniente y factible, podrán crear su propio archivo histórico, notificando al AGN su formación, debiendo ajustarse su funcionamiento a las normativas del SNA.
