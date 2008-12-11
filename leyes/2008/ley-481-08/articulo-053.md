@@ -1,0 +1,1 @@
+ARTÍCULO 53.- Programas de Gestión Documental. Las instituciones públicas deben aplicar las normativas y los programas acerca de la gestión de documentos, pudiendo contemplar el uso de nuevas tecnologías y soportes, en cuya aplicación deben observarse los principios y procesos archivísticos establecidos por el AGN.
