@@ -1,0 +1,1 @@
+ARTÍCULO 62.- Patrimonio. El patrimonio del Archivo General de la Nación está conformado por los bienes muebles e inmuebles y activos intangibles de su propiedad y los asignados por el Estado para su funcionamiento. Este patrimonio es inembargable.

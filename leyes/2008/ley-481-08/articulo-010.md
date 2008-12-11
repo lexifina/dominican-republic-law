@@ -1,0 +1,3 @@
+ARTÍCULO 10.- Criterios para el Funcionamiento del Sistema. El SNA funciona bajo los criterios de centralización normativa y descentralización operativa, administrativa y de gestión. La centralización normativa estará a cargo del AGN, órgano rector del Sistema, y la descentralización operativa, administrativa y de gestión, a cargo de los archivos y las demás instituciones que lo conforman.
+
+Párrafo. Las instituciones comprendidas en el Artículo 2 de la presente ley, atendiendo a sus funciones y bajo la coordinación del AGN en su calidad de órgano rector, deben ejecutar los procesos de planeación y programación establecidos por el SNA.
