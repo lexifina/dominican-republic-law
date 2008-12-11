@@ -1,0 +1,1 @@
+ARTÍCULO 45.- Prohibición de Traslado al Exterior. Todo fondo que haya sido declarado patrimonio documental o cultural queda integrado a la normativa del SNA, por lo que se prohíbe a las personas naturales o jurídicas propietarias trasladarlos total o parcialmente fuera del territorio nacional sin la aprobación del AGN.
