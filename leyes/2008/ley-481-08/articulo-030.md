@@ -1,0 +1,1 @@
+ARTÍCULO 30.- Transferencia de Fondos Documentales. Los archivos institucionales tienen la obligación de transferir al AGN o a los archivos regionales correspondientes, según el procedimiento establecido en el Reglamento de Aplicación, toda la documentación archivada luego de transcurridos diez (10) años de haber sido producida.
