@@ -1,0 +1,1 @@
+ARTÍCULO 28.- Responsabilidad sobre los Archivos Públicos. Los titulares de las instituciones públicas son los responsables por las condiciones de conservación y organización en que se encuentran sus respectivos archivos, así como de ejecutar las reglas establecidas por el SNA para el desarrollo de los archivos de gestión y del archivo central.

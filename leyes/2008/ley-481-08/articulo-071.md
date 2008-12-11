@@ -1,0 +1,1 @@
+ARTÍCULO 71. Penas para el Autor de la Sustracción. El autor de la sustracción, deterioro o destrucción de un documento perteneciente al SNA, es castigado con reclusión de dos (2) a cinco (5) años y multa de dos (2) a veinte (20) salarios mínimos.
