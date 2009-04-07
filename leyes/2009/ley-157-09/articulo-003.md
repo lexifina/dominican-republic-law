@@ -1,0 +1,5 @@
+ARTÍCULO 3.- El seguro agropecuario se establece bajo el principio de la universalización, por lo que tiene como ámbito de aplicación todo el territorio nacional.
+Párrafo I.- El seguro agropecuario establecido por la presente ley abarca diversos rubros correspondientes a las producciones agrícolas, pecuarias y forestales presentes en el país.
+Párrafo II.- La incorporación al seguro de las diferentes zonas productoras y los rubros correspondientes, se aplicará de forma progresiva, en la medida en que se dispongan de los estudios técnicos y actuariales precisos que definan las condiciones para la cobertura de los riesgos, se delimiten las zonas marginales para el desarrollo de los cultivos y se habiliten los presupuestos públicos necesarios para facilitar su aplicación.
+Párrafo III. El Poder Ejecutivo, a través de la Secretaría de Estado de Agricultura tiene la responsabilidad de establecer anualmente las zonas de producción y los rubros que podrán acogerse a lo previsto en la presente ley.
+CAPÍTULO III De los Riesgos Asegurables
