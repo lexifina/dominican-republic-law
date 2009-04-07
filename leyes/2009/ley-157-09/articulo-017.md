@@ -1,0 +1,1 @@
+ARTÍCULO 17.- Las pólizas de seguro agropecuario pueden formalizarse por los productores de manera individual o colectiva. En los seguros colectivos pueden actuar como contratante las organizaciones de productores agropecuarios, los gremios profesionales vinculados al sector, las cooperativas y cualquier otra forma de agrupación de los productores legalmente reconocida.
