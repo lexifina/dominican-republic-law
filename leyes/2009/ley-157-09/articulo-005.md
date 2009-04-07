@@ -1,0 +1,3 @@
+ARTÍCULO 5.- El desarrollo de las previsiones contenidas en la presente ley y su aplicación, en cada ejercicio económico, se llevará a cabo a través de los Planes Anuales de Seguros Agropecuarios.
+Párrafo.- A estos efectos, el Poder Ejecutivo, a propuesta de la Secretaría de Estado de Agricultura, aprobará el Plan de Seguros Agropecuarios de carácter anual, concretándose en el mismo la aplicación progresiva de la ley en cuanto a producciones, riesgos y zonas asegurables, en la medida en que los estudios técnicos hayan demostrado las posibilidades de aseguramiento.
+Se indicará la aportación destinada por el Estado al pago de las primas, de acuerdo con las disponibilidades presupuestarias.
