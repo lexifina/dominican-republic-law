@@ -1,0 +1,2 @@
+ARTÍCULO 20.- Pueden actuar como aseguradores en esta modalidad de seguro aquellas compañías aseguradoras que cuenten con la correspondiente autorización de la Superintendencia de Seguros para operar en el ramo “agrícola y pecuario”, incluido en el apartado de seguros generales, previsto en el Capítulo II de la Ley No. 146-02 sobre Seguros y Fianzas.
+Párrafo.- Las compañías aseguradoras que participen en esta modalidad de aseguramiento pueden hacerlo aisladamente o a través de sistemas de coaseguro para la distribución del riesgo.
