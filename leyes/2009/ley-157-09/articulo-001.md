@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se establece el Seguro Agropecuario en la forma y de acuerdo con lo previsto en las disposiciones de la presente ley y de la Ley No.146-02, sobre Seguros y Fianzas de la República Dominicana.
