@@ -1,0 +1,2 @@
+ARTÍCULO 11.- En el acuerdo de seguros, condiciones generales y exclusiones, que forman parte de la póliza de seguros, se definen las características que deben presentar los riesgos garantizados y los daños registrados sobre la producción, a efectos de su cobertura por el seguro agropecuario.
+Párrafo.- En la póliza de seguro se establecerán todas las características que definan con precisión el bien asegurado, las condiciones de cobertura adaptadas a las peculiaridades de las producciones agropecuarias y los procedimientos a utilizar para la valoración de los daños.
