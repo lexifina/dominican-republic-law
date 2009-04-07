@@ -1,0 +1,1 @@
+ARTÍCULO 18.- El productor agropecuario que se acoja a esta modalidad de seguro está obligado a incluir en la póliza todas las parcelas de cultivo o animales correspondientes al rubro a asegurar de que disponga en el territorio nacional.
