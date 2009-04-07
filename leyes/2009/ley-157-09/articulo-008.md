@@ -1,0 +1,2 @@
+ARTÍCULO 8.- Los contratos de seguro agropecuario pueden ser suscritos por todo aquel que tenga interés legítimo en la obtención o conservación de la producción agropecuaria.
+Párrafo.- Los contratos pueden formalizarse de manera individual o colectiva, pudiendo realizarse esta última a través de las organizaciones de productores agropecuarios, de los gremios profesionales vinculados al sector, de las cooperativas y de cualquier otra forma de agrupación de los productores legalmente reconocida.
