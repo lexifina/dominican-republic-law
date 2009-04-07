@@ -1,0 +1,1 @@
+ARTÍCULO 28.- El Poder Ejecutivo, a propuesta de la Dirección General de Riesgos Agropecuarios (DIGERA), debe dictar los reglamentos de aplicación de la presente ley, en un plazo de sesenta (60) días, a partir de la fecha de promulgación.
