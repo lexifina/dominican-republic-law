@@ -1,0 +1,4 @@
+ARTÍCULO 7.- En la elaboración del Plan Anual participarán la Dirección General de Riesgos Agropecuarios, (DIGERA), las organizaciones de productores representativas del sector, las compañías aseguradoras que operen en este ramo, los reaseguradores, la Superintendencia de Seguros, y la Secretaría de Estado de Hacienda.
+Párrafo.-La elaboración de los Planes Anuales se fundamentará en los objetivos y directrices establecidos por el Estado en materia de política agropecuaria nacional. Para el logro de una mayor eficacia en el desarrollo de la política de seguros agropecuarios, se establecerán, conforme al procedimiento establecido, los programas o planes plurianuales de actuación, para la definición de líneas directrices y objetivos a mediano y largo plazo.
+CAPÍTULO V
+De las Características del Seguro Agropecuario
