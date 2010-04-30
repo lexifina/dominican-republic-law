@@ -1,0 +1,1 @@
+Artículo 5.- Comunidades locales. La diversidad de prácticas culturales tradicionales compatibles con las exigencias de conservación y uso sostenible y el conocimiento asociado a los elementos de la biodiversidad, debe ser respetada y fomentada conforme al marco jurídico nacional e internacional, de manera particular en el caso de las comunidades locales.
