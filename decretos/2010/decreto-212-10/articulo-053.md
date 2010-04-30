@@ -1,0 +1,3 @@
+Artículo 53.- Políticas de acceso a los recursos genéticos y distribución de beneficios. Corresponde al Ministerio de Medio Ambiente y Recursos Naturales proponer las políticas de acceso sobre los recursos genéticos y sus derivados, participación justa y equitativa de los beneficios que se deriven de su utilización de la biodiversidad, actuar como órgano de consulta obligatoria en los procedimientos de solicitud de protección de los derechos intelectuales sobre la biodiversidad, y los conocimientos tradicionales asociados a los recursos genéticos.
+
+Párrafo.- El Ministerio de Medio Ambiente y Recursos Naturales mantendrá un registro actualizado de los usos que se hayan autorizado de los recursos genéticos y sus derivados.
