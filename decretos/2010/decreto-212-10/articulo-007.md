@@ -1,0 +1,1 @@
+Artículo 7.- Uso equitativo. El Estado dominicano asegurará la participación de las comunidades en la conservación y utilización sostenible de los elementos de la biodiversidad, asegurando la distribución justa y equitativa de los beneficios derivados de dicha utilización.
