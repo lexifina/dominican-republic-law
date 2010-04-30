@@ -1,0 +1,1 @@
+Artículo 75.- Sanción por incumplimiento de las vedas. Se impondrán multas desde un mínimo de diez (10) salarios mínimos oficiales del sector público a un máximo de diez mil (10,000) salarios mínimos oficiales del sector público y prisión de un (1) año a cinco (5) años, a quienes incumplan los períodos de veda establecidos, conforme a lo indicado en esta ley.
