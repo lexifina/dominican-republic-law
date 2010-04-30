@@ -1,0 +1,1 @@
+Artículo 35.- Priorización en especies amenazadas. El uso de los recursos naturales de un espacio o territorio determinado considerará, de manera prioritaria, la protección de especies declaradas como amenazadas, especialmente las que estén en peligro de extinción.
