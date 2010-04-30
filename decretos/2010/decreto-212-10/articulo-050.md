@@ -1,0 +1,3 @@
+Artículo 50.- Contrato de acceso a los recursos genéticos y distribución de beneficios. El acceso a los recursos genéticos y sus derivados para investigaciones o fines científicos, técnicos y/o comercial se realiza sólo por medio de un contrato establecido entre el Ministerio de Medio Ambiente y Recursos Naturales y el interesado, de acuerdo con las previsiones de esta ley y demás disposiciones legales aplicables.
+
+Párrafo.- En el contrato se establecen las condiciones pertinentes, así como los términos en que se distribuyen los beneficios y los derechos intelectuales que pudieran ser generados de la posterior aplicación, explotación y/o utilización de esos recursos genéticos.
