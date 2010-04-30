@@ -1,0 +1,1 @@
+Artículo 8.- Investigación científica. El Estado dominicano promoverá la investigación científica de los elementos de la biodiversidad y tomará en cuenta sus resultados para la formulación de las estrategias y políticas nacionales, regionales y municipales.
