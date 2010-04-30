@@ -1,0 +1,1 @@
+Artículo 59.- Análisis de riesgos. Para la introducción de especies exóticas potencialmente invasoras, el Estado requerirá de análisis de riesgo para determinar los posibles impactos negativos a la biodiversidad, la salud humana y a la economía.
