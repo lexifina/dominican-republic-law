@@ -1,0 +1,1 @@
+Artículo 4.- Importancia estratégica. Los elementos que componen la biodiversidad tienen importancia estratégica para el país y son indispensables para el desarrollo económico, social, cultural y de la seguridad alimentaria y el mejoramiento de la calidad de vida de sus habitantes.
