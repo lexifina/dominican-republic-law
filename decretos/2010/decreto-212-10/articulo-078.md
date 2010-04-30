@@ -1,0 +1,1 @@
+Artículo 78.- Ingreso de las multas. Las multas que se impongan en la aplicación de la presente ley ingresarán al Fondo Nacional para el Medio Ambiente y los Recursos Naturales, tal y como se establece en la Ley General de Medio Ambiente y Recursos Naturales.
