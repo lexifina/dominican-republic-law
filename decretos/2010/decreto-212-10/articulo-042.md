@@ -1,0 +1,1 @@
+Artículo 42.- Comercio de productos. El comercio de productos derivados de aplicaciones biotecnológicas producto de la biodiversidad está sujeto a las disposiciones establecidas en los reglamentos de esta ley.
