@@ -1,0 +1,1 @@
+Artículo 3.- Formulación de políticas. El Estado dominicano es soberano en la formulación y ejecución de las políticas sobre la biodiversidad presente en el territorio nacional. No existen derechos adquiridos sobre la vida silvestre, la cual es parte del patrimonio natural de la Nación.
