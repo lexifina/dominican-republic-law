@@ -1,0 +1,1 @@
+Artículo 56.- Medidas de bioseguridad. Se aplica el principio de precaución y el procedimiento de acuerdo fundamentado previo como mecanismos obligatorios a las actividades de manipulación, utilización, liberación, transferencia y comercialización de organismos vivos modificados.
