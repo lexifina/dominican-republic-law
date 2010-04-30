@@ -1,0 +1,1 @@
+Artículo 45.- Determinación de especies y épocas. Sólo se permite la cacería sobre las especies establecidas para ello por el Ministerio de Medio Ambiente y Recursos Naturales, así como en los lugares y las épocas.
