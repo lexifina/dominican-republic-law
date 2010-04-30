@@ -1,0 +1,1 @@
+Artículo 12.- Autoridad competente. El Ministerio de Medio Ambiente y Recursos Naturales es el responsable de velar por el cumplimiento y la aplicación de la presente ley, conforme las funciones y atribuciones asignadas en su Ley Orgánica.
