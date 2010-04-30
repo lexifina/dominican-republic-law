@@ -1,0 +1,1 @@
+Artículo 52.- Duración de los contratos de acceso a los recursos genéticos y distribución de beneficios: Todos los contratos otorgados de acuerdo con el Artículo 50 son documentos con duración limitada de tiempo, correspondiendo al Ministerio de Medio Ambiente y Recursos Naturales, para cada caso, el tiempo de duración, lo cual quedará reflejado en el Reglamento de esta ley.
