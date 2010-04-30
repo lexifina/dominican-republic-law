@@ -1,0 +1,1 @@
+Artículo 34.- Caracterización de los ecosistemas. El Ministerio de Medio Ambiente y Recursos Naturales elaborará y publicará, en un plazo de cuatro (4) años, a partir de la promulgación y publicación de esta ley, la caracterización de los ecosistemas nacionales. La misma se debe actualizar cada diez (10) años.
