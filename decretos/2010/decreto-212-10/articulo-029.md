@@ -1,0 +1,1 @@
+Artículo 29.- Protección de especies. Se declara de alto interés nacional la protección de las poblaciones de las especies de flora y fauna endémica, nativa y migratoria, presentes en la República Dominicana.
