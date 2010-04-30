@@ -1,0 +1,1 @@
+Artículo 6.- Principio precautorio. La ausencia de certeza científica absoluta no se puede utilizar como razón para no adoptar medidas preventivas eficaces de protección, cuando exista peligro o amenaza de daños graves o inminentes a los elementos de la biodiversidad y vida silvestre.
