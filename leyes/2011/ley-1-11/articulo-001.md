@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se designa con el nombre de Mayobanex Vargas y Vargas, la vía del tramo comprendido entre la intersección de las calles Eugenio María de Hostos y Argentina, hasta la división política territorial del Distrito Municipal La Salvia-Los Quemados y el municipio de Bonao, provincia Monseñor Nouel.
