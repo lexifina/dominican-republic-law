@@ -1,0 +1,1 @@
+Artículo 33.- Ámbito. La Dirección General de Administración y Carrera Judicial es el órgano de apoyo operativo del Consejo del Poder Judicial encargado de la gestión y ejecución de las políticas y medidas presupuestarias, financieras, administrativas, del Sistema de Carrera Judicial, del Sistema de Carrera Judicial Administrativa y de los recursos humanos en sentido general.
