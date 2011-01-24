@@ -1,0 +1,1 @@
+Artículo 21.- Centros regionales de votación. El Comité Electoral podrá establecer centros regionales de votación con el objetivo de facilitar el sufragio de la mayor cantidad de jueces del Poder Judicial.

@@ -1,0 +1,1 @@
+Artículo 11.- Prohibiciones. Los miembros del Consejo del Poder Judicial no podrán disponer ascensos y aumentos de jerarquía en provecho propio, ni alterar su propio posicionamiento en el Escalafón del Poder Judicial.
