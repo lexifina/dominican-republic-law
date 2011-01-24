@@ -1,0 +1,1 @@
+ARTICULO 1.- Se declara de seguridad y emergencia nacional las compras y contrataciones de bienes y servicios, por parte de la institución que se indica en el Artículo 2, del presente decreto, para ser suplidos a las provincias de Santiago, Valverde, San Juan de la Maguana, Elías Piña y Azua.
