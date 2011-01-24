@@ -1,0 +1,1 @@
+Artículo 34.- Designación del Director. La Dirección General de Administración y Carrera Judicial estará a cargo de un Director designado por el Consejo del Poder Judicial, previo concurso público de expedientes.
