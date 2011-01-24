@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se le confiere al Ministro de Trabajo la facultad para el manejo y disposición de los fondos generados con las ventas de los Formularios Laborales contemplados en el Código de Trabajo y su Reglamento de aplicación, para desarrollar acciones sistemáticas y operativas para la mejora de los Registros Administrativos de las empresas y empleadores.
