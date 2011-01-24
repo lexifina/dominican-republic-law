@@ -1,0 +1,1 @@
+Artículo 23.- Convocatoria del Consejo. El Consejo del Poder Judicial se reunirá de forma ordinaria con la periodicidad determinada en su reglamento a convocatoria de su Presidente y de manera extraordinaria previa convocatoria de éste o tres de sus miembros.
