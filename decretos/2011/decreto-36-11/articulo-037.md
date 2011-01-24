@@ -1,0 +1,1 @@
+ARTÍCULO 37. Infracciones y sanciones. Las infracciones aduaneras, en materia de valoración aduanera y las sanciones aplicables por su comisión, se tipifican y se aplican de conformidad con lo dispuesto en la Ley No. 3489 y sus modificaciones.
