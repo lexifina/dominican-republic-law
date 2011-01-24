@@ -1,0 +1,3 @@
+Artículo 1. Se autoriza el uso de parte de los sesenta (60) metros de la franja marina, paralela al malecón de Barahona, en el tramo comprendido entre las calle Luis E. Del Monte y la avenida Batey Central, correspondiente a la Etapa 1 del Proyecto de Rehabilitación del frente marítimo de Barahona.
+
+Párrafo: Dicha franja marina medida desde la línea de pleamar ocupa un área total de 47,288 metros cuadrados, de los cuales serán utilizados 3,731 metros cuadrados, equivalentes a 7.8% del total del área de la franja, en el que se incluyen 275 metros cuadrados de alquiler de bicicletas y reubicación de la pescadería existente. Los 3,456 metros cuadrados restantes serán destinados a pasarelas pavimentadas para el uso peatonal de muy bajo impacto y sin techo.
