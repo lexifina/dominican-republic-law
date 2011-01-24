@@ -1,0 +1,1 @@
+Artículo 18.- Convocatoria de las asambleas. El Comité Electoral emitirá una Convocatoria a Asambleas, que será publicada en un periódico de circulación nacional y en el portal de Internet del Poder Judicial, en la cual fijará la fecha de la asamblea y el plazo para la inscripción de candidaturas, que no será nunca mayor de veinte días.
