@@ -1,0 +1,3 @@
+Artículo 4.- Se modifica el Párrafo 1 del Artículo 86 del Decreto No.670-10, del 27 de noviembre de 2010, que aprueba el Reglamento para la Supervisión e Inspección General de Obras, para que se lea de la manera siguiente:
+
+“PÁRRAFO 1: En caso de que se compruebe que la obra ha sido iniciada con anterioridad a la inspección indicada en el Artículo 86, la Oficina de Tramitación de Planos notificará al propietario que se deberá ajustar a los requerimientos establecidos en los Artículos 2.1.4 y 2.1.5, del Reglamento R-021, “Requerimientos de Aplicación del Reglamento General de Edificaciones y Tramitación de Planos” (Decreto 576-06)”.
