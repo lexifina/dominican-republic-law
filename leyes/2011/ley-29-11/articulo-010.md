@@ -1,0 +1,3 @@
+Artículo 10.- Máxima instancia. La máxima instancia del Tribunal Superior Electoral lo constituye su Pleno, integrado por su Presidente y la totalidad de los jueces titulares. El Pleno del Tribunal Superior Electoral no podrá constituirse en sesión ni deliberar válidamente sin que se encuentren presentes por lo menos tres (3) de sus miembros titulares o suplentes.
+
+Párrafo.- Corresponde al Pleno del Tribunal Superior Electoral la resolución de la acción de queja, para el juzgamiento y sanción de las infracciones electorales, así como para resolver los temas internos de las organizaciones políticas sometidos a su competencia.
