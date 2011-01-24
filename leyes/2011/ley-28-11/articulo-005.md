@@ -1,0 +1,1 @@
+Artículo 5.- Permanencia en funciones. Los integrantes de este Consejo, con excepción del Presidente de la Suprema Corte de Justicia, permanecerán en estas funciones por cinco años, cesarán en el ejercicio de sus funciones jurisdiccionales mientras sean miembros de dicho Consejo y no podrán optar por un nuevo período en el Consejo.
