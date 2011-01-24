@@ -1,0 +1,1 @@
+Artículo 24.- Conocimiento y fallo. La Junta Electoral apoderada conocerá de la acción dentro de los dos días de haberse introducido y fallará dentro de las veinticuatro horas de haber conocido de ella. El fallo será publicado y notificado a las partes interesadas conforme lo disponga el Reglamento de Procedimientos Contenciosos Electorales.
