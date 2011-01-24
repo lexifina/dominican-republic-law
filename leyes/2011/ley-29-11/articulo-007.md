@@ -1,0 +1,1 @@
+Artículo 7.- Elección de la Presidenta o Presidente. La Presidenta o Presidente será elegido por el Consejo Nacional de la Magistratura al mismo momento de conformar el Tribunal y ejercerá la función por todo el período por el cual fue elegido.
