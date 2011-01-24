@@ -1,0 +1,1 @@
+Artículo 9.- Principios. El Sistema de Provisión de Cargos Judiciales, el Sistema de Escalafón Judicial y el Sistema de Carrera Administrativa Judicial tendrán como fundamento los principios de objetividad, igualdad, mérito, capacidad, eficiencia, responsabilidad, profesionalidad, constante capacitación, inamovilidad, permanencia, especialización, transparencia y publicidad.
