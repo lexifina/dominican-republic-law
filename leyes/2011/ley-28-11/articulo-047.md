@@ -1,0 +1,1 @@
+Artículo 47.- Transferencia de funciones. Se transfieren al Consejo del Poder Judicial las funciones conferidas por la Ley de Carrera Judicial a la Suprema Corte de Justicia respecto de la Escuela Nacional de la Judicatura.
