@@ -1,0 +1,1 @@
+ARTÍCULO 8. Precio pagado o por pagar. Comprende todos los pagos realmente efectuados o por efectuarse, como condición de la venta de las mercancías importadas, por el comprador al vendedor, pago directo, o por el comprador a un tercero para satisfacer una obligación del vendedor o pago indirecto.
