@@ -1,0 +1,1 @@
+Artículo 14.- Faltas. Se consideran faltas todas las conductas que contravengan el comportamiento ético, la probidad y el correcto desempeño de los miembros del Ministerio Público o que afecten la buena imagen de la institución.
