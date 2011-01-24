@@ -1,0 +1,1 @@
+Artículo 16.- Funciones. El Comité Electoral dirige, organiza y fiscaliza el proceso eleccionario en el cual de manera simultánea, cada categoría de la judicatura, en asamblea de pares, elegirá a los postulantes de su categoría, en votación personal y secreta.
