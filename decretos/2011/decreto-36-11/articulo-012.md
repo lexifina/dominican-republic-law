@@ -1,0 +1,3 @@
+ARTÍCULO 12. Deberán formar parte del Valor en Aduanas, todos los elementos a que se refiere el Párrafo 1 del Artículo 8 del Acuerdo del Valor del GATT del 1994. También integrarán el valor en aduana la totalidad de los elementos enumerados en el Artículo 8.2, del Acuerdo.
+
+PÁRRAFO: Cuando alguno de dichos elementos fuere suministrado gratuitamente o se efectuare por medios o servicios propios del importador, la Aduana calculará el valor de estos elementos conforme a las tarifas regularmente aplicables para estos servicios. Cuando no exista información acerca de esas tarifas, se descartará el valor de transacción y se valorará por los métodos subsiguientes, establecidos por el Acuerdo del Valor del GATT de 1994.
