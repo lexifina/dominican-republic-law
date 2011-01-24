@@ -1,0 +1,1 @@
+Artículo 22.- Notificación de la impugnación. El Presidente de la Junta Electoral o la agrupación o partido que intente la acción, o quien haga sus veces, deberá notificarla, con copias de los documentos en que la apoya, a los presidentes de los organismos correspondientes de los otros partidos y agrupaciones que hubieren sustentado candidaturas.
