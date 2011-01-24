@@ -1,0 +1,1 @@
+Artículo 42.- Designación del inspector general. La Inspectoría General del Consejo del Poder Judicial estará a cargo de un inspector general designado por el Consejo del Poder Judicial, previo concurso público de expedientes.
