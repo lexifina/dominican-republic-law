@@ -1,0 +1,3 @@
+Artículo 30.- Escuela Nacional del Ministerio Público. La Escuela Nacional del Ministerio Público es el órgano responsable de la capacitación de los miembros del Ministerio Público, los aspirantes a fiscalizador y su personal técnico y administrativo. Tiene la categoría de Instituto de Educación Superior y, en consecuencia, una vez obtenida la acreditación oficial correspondiente, estará autorizada a expedir títulos y certificados con el mismo alcance, fuerza y validez que tienen los expedidos por las instituciones de
+
+educación superior. Podrá formular recomendaciones sobre los planes de estudio de las carreras de Derecho y otras relacionadas con su ejercicio a través del Ministerio de Educación Superior, Ciencia y Tecnología.
