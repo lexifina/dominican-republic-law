@@ -1,0 +1,3 @@
+Artículo 5.- Se modifica el Artículo 117 del Decreto No.670-10, del 27 de noviembre de 2010, que aprueba el Reglamento para la Supervisión e Inspección General de Obras, para que se lea de la manera siguiente:
+
+“ARTÍCULO 117. CERTIFICADO DE ACEPTACIÓN PROVISIONAL. El Director de Obra informará al Supervisor, después que se realicen las correcciones indicadas en la lista indicada en la letra b) del Artículo 115, para que se coordine otra inspección. Cuando todos los detalles hayan sido corregidos a entera satisfacción del Director de Supervisión y la comisión formada para tal fin, se emitirá su correspondiente certificado de aprobación provisional”.
