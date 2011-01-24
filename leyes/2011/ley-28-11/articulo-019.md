@@ -1,0 +1,1 @@
+Artículo 19.- Presentación de propuestas. La propuesta de candidatura incluirá el nombre del candidato, la posición que ocupa, su código y un documento de no más de tres páginas en el que el candidato señale sus propuestas institucionales.
