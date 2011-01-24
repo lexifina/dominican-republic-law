@@ -1,0 +1,1 @@
+Artículo 8.- Régimen Disciplinario. El control disciplinario del Ministerio Público corresponde al Consejo Superior del Ministerio Público. En consecuencia, se traspasan las funciones de esta naturaleza que la Ley 78-03 atribuye al Consejo Superior Disciplinario, pasarán a ser ejercidas por el Consejo Superior.
