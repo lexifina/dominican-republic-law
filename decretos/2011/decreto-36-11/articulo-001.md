@@ -1,0 +1,1 @@
+ARTÍCULO 1. El objeto del presente Reglamento es desarrollar las disposiciones del Acuerdo relativo a la aplicación del Artículo VII del Acuerdo General sobre Aranceles Aduaneros y Comercio del 1994, así como las disposiciones procedentes del ordenamiento jurídico nacional.
