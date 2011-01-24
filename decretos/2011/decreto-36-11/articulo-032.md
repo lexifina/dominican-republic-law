@@ -1,0 +1,1 @@
+ARTÍCULO 32. La disposición del Artículo 4, del Acuerdo del Valor del GATT del 1994, sólo será aplicable cuando la Dirección General de Aduanas acepte la solicitud de invertir el orden de aplicación de los Artículos 5 y 6 del Acuerdo del Valor del GATT del 1994.
