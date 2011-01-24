@@ -1,0 +1,1 @@
+Artículo 3.- Máxima autoridad. El Tribunal Superior Electoral es la máxima autoridad en materia contenciosa electoral y sus decisiones no son objeto de recurso alguno, y pueden sólo ser revisadas por el Tribunal Constitucional cuando la misma sea manifiestamente contraria a la Constitución.
