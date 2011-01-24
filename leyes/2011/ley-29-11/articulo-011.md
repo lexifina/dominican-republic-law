@@ -1,0 +1,1 @@
+Artículo 11.- Votaciones. Las resoluciones y los acuerdos del Pleno del Tribunal Superior Electoral serán adoptados por el voto favorable de la mayoría de los jueces presentes, los cuales sólo podrán votar a favor o en contra del caso conocido quedando imposibilitados de abstenerse en la votación.
