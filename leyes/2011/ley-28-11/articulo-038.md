@@ -1,0 +1,1 @@
+Articulo 38.- Designación del Contralor o Contralora General. La Contraloría General del Consejo del Poder Judicial estará a cargo de un Contralor o Contralora General designada por el Consejo del Poder Judicial, previo concurso público de expedientes.
