@@ -1,0 +1,3 @@
+Artículo 4.- Representación. Salvo el Procurador General de la República que lo integrará de pleno derecho permanentemente mientras dure su mandato, los restantes miembros del Consejo Superior del Ministerio Público durarán tres años improrrogables en sus funciones y no podrán ser reelectos para el período subsiguiente.
+
+En caso de ausencia definitiva o incapacidad de un miembro del Consejo Superior del Ministerio Público que le impida participar en tres o más sesiones consecutivas, el Procurador General de la República deberá conformar el Comité Electoral para elegir su reemplazo por el período que falte.
