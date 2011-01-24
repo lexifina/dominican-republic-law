@@ -1,0 +1,1 @@
+ARTÍCULO 28. Conversión Monetaria. Con respecto a lo establecido en el Artículo 9 del Acuerdo del Valor del GATT del 1994, el tipo de cambio será el vigente a la fecha de la aceptación de la declaración de despacho a consumo.
