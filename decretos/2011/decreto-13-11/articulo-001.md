@@ -1,0 +1,1 @@
+Artículo 1. Se concede, por el término de dos (2) años, franquicia postal al Centro Nacional de Investigaciones en Salud Materno Infantil, para el trámite exclusivo de las correspondencias concernientes a las actividades que desarrolla.
