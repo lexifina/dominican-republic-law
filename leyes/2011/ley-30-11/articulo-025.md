@@ -1,0 +1,1 @@
+Artículo 25.- Director General de Persecución. La Dirección General de Persecución del Ministerio Público estará a cargo de un Director General que será seleccionado por el Procurador General de la República entre sus Procuradores Generales Adjuntos que provengan de la Carrera. Su mandato durará cuatro años y podrá serle renovado por un segundo y único período consecutivo.
