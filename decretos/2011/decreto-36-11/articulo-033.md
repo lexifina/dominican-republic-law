@@ -1,0 +1,1 @@
+ARTÍCULO 33. El Párrafo 2 del Artículo 5 del Acuerdo del Valor del GATT del 1994, será aplicable de conformidad con las disposiciones de la nota interpretativa correspondiente a dicho párrafo, lo solicite o no el importador.
