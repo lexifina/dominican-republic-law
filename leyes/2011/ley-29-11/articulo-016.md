@@ -1,0 +1,1 @@
+Artículo 16.- Decisiones. Cuando las Juntas Electorales de cada municipio y el Distrito Nacional se apoderen de oficio de cualquier asunto, estarán obligadas a notificar a las partes que pudieren ser afectadas con sus decisiones, a fin de que las partes puedan hacer los reparos de lugar.
