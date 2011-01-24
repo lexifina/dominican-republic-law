@@ -1,0 +1,1 @@
+Artículo 11.- Recusación. Los integrantes de un Consejo Disciplinario podrán ser recusados en base a las mismas causas previstas para los asuntos penales. Sus decisiones sólo podrán ser recurridas por ante el Consejo Superior del Ministerio Público en un plazo no mayor de diez días contados a partir de su notificación.
