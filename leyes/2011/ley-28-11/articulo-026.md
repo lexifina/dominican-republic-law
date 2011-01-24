@@ -1,0 +1,1 @@
+Artículo 26.- Plazo para la distribución de la agenda. La agenda y los documentos que la acompañen deberán ser distribuidos entre los miembros del Consejo, con suficiente antelación para su adecuada edificación de conformidad con lo dispuesto mediante reglamento.
