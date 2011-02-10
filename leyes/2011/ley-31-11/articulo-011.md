@@ -1,0 +1,1 @@
+Artículo 11.- Se elimina el enunciado en la estructura que dice: “Sub Sección II Constitución por Suscripción Pública”, de la Sección VI Capítulo II Título I de la Ley General de las Sociedades Comerciales y Empresas Individuales de Responsabilidad Limitada, y sus modificaciones, No.479-08, del 11 de diciembre de 2008.
