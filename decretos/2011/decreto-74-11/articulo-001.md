@@ -1,0 +1,1 @@
+ARTÍCULO PRIMERO. Se deroga el Decreto número 181-98 de fecha cinco (5) de mayo del año mil novecientos noventa y ocho (1998), específicamente al numeral 2, que crea al Parque de Zona Franca Industrial de Los Mina.
