@@ -1,0 +1,1 @@
+Artículo 1. El pago de las pensiones especiales otorgadas por el Poder Ejecutivo, que no hayan sido disfrutadas a la fecha del presente Decreto, tendrá efectividad a partir de la fecha en que el beneficiario de éstas formalice su solicitud de inclusión en la nómina de pensionados civiles del Estado ante la Dirección General de Jubilaciones y Pensiones a Cargo del Estado.
