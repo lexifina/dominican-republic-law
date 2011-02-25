@@ -1,0 +1,3 @@
+Artículo 1.- Queda agregado al Artículo 2 del Decreto No.156-07, de fecha 22 de marzo de 2007, un párrafo para que se lea de la siguiente manera:
+
+“PARRAFO: Se traspasa una porción de terreno de 18, 574.44 metros cuadrados, a beneficio del Ayuntamiento del Municipio Santo Domingo Este, (ASDE), que serán disminuidos de los 29,006.00mts2, ubicados en la parcela No.88-C-2-Refundida, del Distrito Catastral No.16, del Distrito Nacional, para la construcción del Palacio Municipal del mismo, quedando a favor de la Corporación de Fomento Industrial (CFI), hoy Proindustria, la parte restante dentro de dicha parcela”.
