@@ -1,0 +1,1 @@
+Artículo 5.- Se declara de urgencia que el Ayuntamiento del Municipio Santo Domingo Este, (ASDE), entre en posesión inmediata de los inmuebles antes citados, a fin de poder construir las instalaciones del Palacio Municipal y el nuevo mercado de Los Mina.
