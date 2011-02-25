@@ -1,0 +1,1 @@
+Artículo 2.- Quedan modificados los Artículos 3 y 4, del decreto precitado, para incorporar al Ayuntamiento del Municipio Santo Domingo Este en los beneficios y responsabilidades establecidos en los mismos.
