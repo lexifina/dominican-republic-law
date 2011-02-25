@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Artículo 8 del Decreto 20-11, del 15 de enero de 2011, para que en lo adelante disponga como sigue:
+
+“Artículo 8. Las pensiones otorgadas mediante el presente decreto serán pagadas con cargo al Fondo de Pensiones y Jubilaciones de la Ley de Presupuesto General del Estado, y las mismas serán ejecutadas por la Dirección General de Jubilaciones y Pensiones, del Ministerio de Hacienda, dentro de un plazo de tres (3) meses, contados a partir de la fecha de expedición del presente decreto, sin perjuicio de las responsabilidades asignadas a las instituciones públicas en la Ley No.41-08, sobre Función Pública, en los casos que aplique”.
