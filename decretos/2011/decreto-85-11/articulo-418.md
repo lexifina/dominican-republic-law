@@ -1,0 +1,1 @@
+ARTÍCULO 418.- UBICACIÓN DE EXTINTORES CLASE D. Los extintores Clase D se deberán colocar en aquellas áreas de trabajo donde se genera polvo, limaduras, láminas o formas similares metálicas. Se deberán colocar a una distancia igual o menor a 25.00 metros del lugar del riesgo.
