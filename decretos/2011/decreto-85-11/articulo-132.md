@@ -1,0 +1,1 @@
+ARTÍCULO 132.- MANGUERAS. Si el área total de construcción de cualquier edificación del Grupo G excede los 1,000 m², o tiene más de 3 niveles, se deberá instalar un sistema de mangueras que cumpla con las especificaciones del Capítulo V, del Título VI, de este Reglamento.

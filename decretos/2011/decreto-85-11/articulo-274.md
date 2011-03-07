@@ -1,0 +1,1 @@
+ARTÍCULO 274.- Cualquier iluminación requerida deberá estar dispuesta de tal forma que la falla de una sola unidad de iluminación no resulte en un nivel menor de 2 lux, en las áreas mencionadas anteriormente.

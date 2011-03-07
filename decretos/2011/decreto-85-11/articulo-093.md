@@ -1,0 +1,1 @@
+ARTÍCULO 93.- BOMBAS CONTRA INCENDIO. En cualquier edificación donde se requieran mangueras, columnas verticales o rociadores automáticos, se deberá instalar una bomba contra incendio que cumpla con todas las disposiciones del Capítulo IV, del Título VI, de este Reglamento.
