@@ -1,0 +1,1 @@
+ARTÍCULO 333.- FUENTE O SUMINISTRO DE AGUA. La fuente de agua deberá ser adecuada para los propósitos de este Reglamento. Su confiabilidad y capacidad deberán estar determinadas de acuerdo al Capítulo II, de este Título VI.
