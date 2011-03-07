@@ -1,0 +1,1 @@
+ARTÍCULO 83.- Cuando el edificio esté protegido por un sistema de rociadores automáticos aprobado, se permitirá la reducción de 1 hora en la clasificación de resistencia al fuego; pero en ningún caso esta resistencia al fuego podrá ser menor de 1 (una) hora, excepto en los casos establecidos en la norma NFPA.

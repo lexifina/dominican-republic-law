@@ -1,0 +1,1 @@
+ARTÍCULO 42.- Durante el proceso constructivo, el director de la obra deberá realizar las pruebas correspondientes para garantizar que todas las partes del sistema contra incendio funcionen, según lo indican las especificaciones de cada equipo y de acuerdo a los niveles establecidos en las especificaciones de instalación, antes de cubrir cualquier parte de ella.

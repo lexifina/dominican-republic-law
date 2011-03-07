@@ -1,0 +1,1 @@
+ARTÍCULO 90.- SEÑALIZACIÓN DE LAS SALIDAS. Se deberán instalar señales que indiquen las salidas o los caminos de recorrido a las mismas. Esta señalización deberá cumplir con lo estipulado en el Capítulo VI, del Título IV, de este Reglamento.

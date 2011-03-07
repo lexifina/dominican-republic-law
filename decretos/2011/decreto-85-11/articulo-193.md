@@ -1,0 +1,1 @@
+ARTÍCULO 193.- Todos los medios de egreso de los edificios del Grupo P deberán cumplir con las disposiciones del Título IV, de este Reglamento, al igual que las establecidas en esta Sección 1 (Artículos 194 al 196).

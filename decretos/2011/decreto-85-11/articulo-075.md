@@ -1,0 +1,1 @@
+ARTÍCULO 75.- SEÑALIZACIÓN INFORMATIVA DEL EDIFICIO. En todas las edificaciones de gran altura, excepto las residenciales, se deberá colocar en un lugar visible y en cada piso, un esquema informativo en cada entrada, donde se muestre la identificación del lugar y la ubicación y recorrido hacia las salidas del medio de egreso o de emergencia.

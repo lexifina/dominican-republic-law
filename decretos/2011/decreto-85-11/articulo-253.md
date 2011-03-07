@@ -1,0 +1,1 @@
+ARTÍCULO 253.- ESCALONES Y DESCANSOS. La superficie de los escalones y descansos de las escaleras deberán ser sólidos, sin perforaciones, uniformemente resistentes al deslizamiento, y libres de proyecciones o bordes que puedan hacer tropezar a los usuarios.
