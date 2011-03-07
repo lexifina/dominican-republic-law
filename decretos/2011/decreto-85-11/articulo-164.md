@@ -1,0 +1,1 @@
+ARTÍCULO 164.- Las edificaciones del Grupo I, de riesgo alto, deberán estar protegidas en su totalidad con un sistema de rociadores automáticos. Estas instalaciones deberán cumplir con el Capítulo VII, del Título VI, de este Reglamento.

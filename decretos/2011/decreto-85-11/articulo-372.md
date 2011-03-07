@@ -1,0 +1,1 @@
+ARTÍCULO 372.- Las conexiones para el cuerpo de bomberos deberán estar listadas para una presión de trabajo igual o mayor que la presión demandada por el sistema y deberán ser compatibles con las empleadas por el cuerpo de bomberos de la localidad donde se esté instalando el sistema.

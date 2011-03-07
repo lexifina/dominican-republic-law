@@ -1,0 +1,1 @@
+ARTÍCULO 194.- DISTANCIA DE RECORRIDO HASTA LAS SALIDAS. En edificios de Grupo P, la distancia de recorrido desde cualquier punto hasta la salida más próxima, que cumpla con los criterios de un medio de egreso, de acuerdo a lo establecido en el Título IV, no deberá superar los 65 metros.
