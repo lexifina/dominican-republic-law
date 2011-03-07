@@ -1,0 +1,1 @@
+ARTÍCULO 23.- LISTADO Y ROTULADO. Todos los dispositivos utilizados para la instalación de los sistemas contra incendios deberán estar listados, certificados y rotulados por laboratorios reconocidos internacionalmente o aprobados por el Ministerio de Industria y Comercio. El MOPC podrá requerir pruebas adicionales para verificar la calidad de los mismos, previo a su instalación.

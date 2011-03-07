@@ -1,0 +1,1 @@
+ARTÍCULO 341.- EQUIPO INSTALADO FUERA DEL EDIFICIO. Cuando el cuarto o casa de bombas quede localizado fuera del edificio a proteger y su estructura no tenga capacidad para resistir 2 horas de fuego, se deberá ubicar a una distancia de por lo menos 15 m. del extremo más próximo del edificio.

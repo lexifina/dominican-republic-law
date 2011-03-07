@@ -1,0 +1,1 @@
+ARTÍCULO 395.- Todas las tuberías y accesorios del sistema de rociadores deberán instalarse de manera que el sistema se pueda drenar. Las conexiones para el drenaje del sistema de rociadores deberán tener el tamaño indicado en NFPA 13 u otra norma internacional aprobada.
