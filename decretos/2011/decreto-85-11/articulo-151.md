@@ -1,0 +1,1 @@
+ARTÍCULO 151.- ENVASES DE GLP. No se permitirá la instalación de envases de gas licuado de petróleo en marquesinas, estacionamientos u otras localidades donde estén propensos a ser impactados por un vehículo de motor, ni en el interior de cualquier residencia.

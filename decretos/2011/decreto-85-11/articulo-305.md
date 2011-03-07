@@ -1,0 +1,1 @@
+ARTÍCULO 305.- SEÑALES DE FALLA Y DE SUPERVISIÓN. El panel de control central de incendio también podrá dar avisos, tanto audibles como visibles, al personal responsable sobre situaciones de falla en los dispositivos de iniciación como de supervisión de válvulas y otros accesorios de los sistemas de extinción de incendios.

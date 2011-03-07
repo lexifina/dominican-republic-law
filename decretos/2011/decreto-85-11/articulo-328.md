@@ -1,0 +1,1 @@
+ARTÍCULO 328.- FUNCIONAMIENTO. Las instalaciones que cuenten con bombas contra incendios deberán cumplir con las siguientes disposiciones, aplicables al sistema completo, con todos sus componentes auxiliares:
