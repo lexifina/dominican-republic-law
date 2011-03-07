@@ -1,0 +1,1 @@
+ARTÍCULO 323.- TANQUE ELEVADO. Se permitirán los tanques elevados como fuente de suministro de agua, los cuales deberán ser instalados conforme a la norma NFPA 22 u otra norma internacionalmente aprobada para la Instalación de Tanques de Agua para Protección de Incendios.

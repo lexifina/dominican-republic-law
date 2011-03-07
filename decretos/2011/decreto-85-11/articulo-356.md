@@ -1,0 +1,1 @@
+ARTÍCULO 356.- REQUERIMIENTOS. Las tuberías utilizadas en sistemas de conexión de mangueras, requeridas por este Reglamento, deberán ser listadas y cumplir con los requerimientos de la norma NFPA 14, para estaciones de mangueras y columnas verticales (standpipes) y con las normas NFPA 13, para los sistemas de rociadores automáticos.
