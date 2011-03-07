@@ -1,0 +1,5 @@
+ARTÍCULO 17. SEÑALIZACIÓN. En los edificios de uso público mayores de dos (2) niveles de piso o aquellos de menor nivel, cuyo diseño no permita visualmente un desplazamiento de fácil movilidad, se deberá proveer señalización visible, contigua a los medios de circulación vertical, indicando el nivel en que se encuentre el usuario, así como otras informaciones pertinentes, adicionalmente a la señalización correspondiente a los medios de egreso o emergencia. PÁRRAFO. Los lugares con accesibilidad para las personas con discapacidad deberán estar debidamente señalizados con el siguiente símbolo gráfico, principalmente los baños, rampas, áreas de resguardo para discapacitados físico-motores, en caso de emergencia, entre otros.
+
+FIGURA 6 SÍMBOLO DE ACCESO A DISCAPACITADOS
+
+TITULO II ESCALERAS CAPÍTULO I ASPECTOS GENERALES ARTÍCULO 18. Toda edificación que tenga una diferencia de nivel entre sus áreas, debe tener los escalones o escaleras necesarias para suplir el acceso adecuado, según el uso para la cual sea diseñada, atendiendo a los requerimientos que correspondan.
