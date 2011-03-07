@@ -1,0 +1,1 @@
+ARTÍCULO 15.- El mantenimiento de estos sistemas será responsabilidad de los propietarios, quienes tendrán a disposición una copia de los planos aprobados del sistema contra incendios, para fines de la inspección.

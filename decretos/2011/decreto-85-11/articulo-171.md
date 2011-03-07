@@ -1,0 +1,1 @@
+ARTÍCULO 171.- DISPOSICIONES ADICIONALES DE SEÑALIZACIÓN. En las plazas comerciales se deberá colocar en un lugar visible y en cada piso, un esquema informativo en cada entrada, donde se muestre la identificación del lugar y la ubicación y recorrido hacia las salidas.

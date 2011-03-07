@@ -1,0 +1,1 @@
+ARTÍCULO 425.- SANCIONES. El no cumplimiento a las disposiciones establecidas en este Reglamento constituye una violación a la ley y sus reglamentos, por lo que conllevará a la aplicación de las sanciones instituidas en los Capítulos V, y VI de la Ley No. 687.
