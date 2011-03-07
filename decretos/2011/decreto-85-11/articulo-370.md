@@ -1,0 +1,1 @@
+ARTÍCULO 370.- GABINETES MIXTOS. Cuando se provea un gabinete de manguera que incluya el almacenamiento de un extintor portátil, el gabinete deberá tener un tamaño suficiente de modo que no interfiera con la extracción del extintor y éste no interfiera con la manipulación de la manguera. Deberá contener, además, las instrucciones de uso de ambos.
