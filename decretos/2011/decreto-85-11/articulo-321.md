@@ -1,0 +1,1 @@
+ARTÍCULO 321.- Todo sistema de extinción por agua, ya sea hidrantes, gabinetes de mangueras o rociadores automáticos deberán poseer, por lo menos, uno de los siguientes abastecimientos de agua, que cumpla con los requisitos del presente Título VI.

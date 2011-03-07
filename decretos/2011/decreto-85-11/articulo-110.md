@@ -1,0 +1,1 @@
+ARTÍCULO 110.- DISTANCIA DE RECORRIDO HASTA LAS SALIDAS. En edificios de Grupo E, la distancia de recorrido hasta la salida más próxima que cumpla con los criterios de un medio de egreso, de acuerdo a lo establecido en el Título IV, no deberá superar los 50.00 metros.
