@@ -1,0 +1,1 @@
+ARTÍCULO 213.- ESCENARIOS Y PLATAFORMAS. Los edificios del Grupo R, que contengan escenarios y/o plataformas con construcción en madera mayor de 100 m², estarán provistos de ventiladores de emergencia, para eliminar los gases de combustión directamente hacia el exterior, en caso de incendio.

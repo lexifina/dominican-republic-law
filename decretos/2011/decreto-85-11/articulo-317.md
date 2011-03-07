@@ -1,0 +1,1 @@
+ARTÍCULO 317.- Cuando la tubería perfora la pared de una fundación, por debajo de la rasante o está colocada bajo la pared de una fundación, se deberá proveer un espacio libre para evitar la fractura de la tubería por el asentamiento del edificio.

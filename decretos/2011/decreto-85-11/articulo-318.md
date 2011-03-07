@@ -1,0 +1,1 @@
+ARTÍCULO 318.- INSPECCIÓN Y PRUEBA. Todo sistema de supresión de incendio deberá ser inspeccionado y sometido a prueba por El MOPC, antes de cubrir cualquier parte de éste, como parte del proceso del control de inspección general, requerido mediante la Ley No. 687 y sus reglamentos, para verificar que operará de forma eficiente y no presente fugas.
