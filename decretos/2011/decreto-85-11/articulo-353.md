@@ -1,0 +1,1 @@
+ARTÍCULO 353.- SISTEMA CLASE 2. Las conexiones de mangueras para este sistema se deberán ubicar de manera que todas las porciones de cada piso del edificio estén a una distancia no mayor de 30 metros de la conexión de manguera Clase 2. Las distancias se deberán medir a lo largo de la trayectoria originada en la conexión de la manguera.
