@@ -1,0 +1,1 @@
+ARTÍCULO 342.- ILUMINACIÓN EN EL CUARTO O CASA DE BOMBAS. Se deberá proveer de luz artificial en el cuarto o casa de bombas. Además, el cuarto o casa de bombas deberá tener luces de emergencia con lámparas fijas o portátiles, operadas por baterías, incluyendo luces centelleantes.
