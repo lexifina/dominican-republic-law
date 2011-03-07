@@ -1,0 +1,1 @@
+ARTÍCULO 231.- Cuando los medios de egreso de una planta superior y una planta inferior convergen en una planta intermedia, la capacidad de los medios de egreso desde el punto de convergencia deberá ser por lo menos la suma de la capacidad de los dos medios de egreso.

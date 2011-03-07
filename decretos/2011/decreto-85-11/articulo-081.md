@@ -1,0 +1,1 @@
+ARTÍCULO 81.- En este tipo de edificios, las instalaciones de los medios de egreso, el tipo de construcción, la protección, y otros mecanismos de seguridad en el edificio, deberán cumplir con la ocupación más restrictiva y con los requisitos de seguridad humana de las ocupaciones involucradas, de acuerdo a lo establecido en este Reglamento y en la Norma NFPA 101.
