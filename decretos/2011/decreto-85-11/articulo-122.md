@@ -1,0 +1,1 @@
+ARTÍCULO 122.- Las ocupaciones cuya finalidad sea fundamentalmente educativa, aun cuando los niños que sean atendidos sean de edad preescolar, deberán cumplir con las disposiciones del Capítulo III del Título II de este Reglamento.

@@ -1,0 +1,1 @@
+ARTÍCULO 26.- INSTALACIÓN EN EL EXTERIOR. Los equipos y dispositivos que se instalaran en el exterior deberán estar diseñados para uso externo, listarse y rotularse como aptos para su instalación en el exterior.

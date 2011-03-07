@@ -1,0 +1,1 @@
+ARTÍCULO 136.- Todos los medios de egreso de las edificaciones del Grupo H deberán cumplir con todas las disposiciones del Título IV de este Reglamento, al igual que las estipuladas en los Artículos 137 al 141.

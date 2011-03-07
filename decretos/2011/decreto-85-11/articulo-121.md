@@ -1,0 +1,1 @@
+ARTÍCULO 121.- Las ocupaciones para guarderías deberán estar separadas de otras ocupaciones mediante barreras con clasificación de resistencia al fuego no inferior a una hora. No se permitirá que las ocupaciones del Grupo G estén ubicadas en áreas por debajo del primer nivel.
