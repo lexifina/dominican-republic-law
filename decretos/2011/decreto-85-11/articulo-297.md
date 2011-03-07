@@ -1,0 +1,1 @@
+ARTÍCULO 297.- NOTIFICADORES VISUALES. Los aparatos de notificación visible deben estar ubicados de manera que el efecto del funcionamiento de ellos pueda ser visto por los ocupantes de la edificación; y su tipo, tamaño, intensidad y número deben permitirles al observador discernir si han sido iluminados, independientemente de la orientación del observador.
