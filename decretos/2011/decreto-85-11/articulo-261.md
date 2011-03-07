@@ -1,0 +1,1 @@
+ARTÍCULO 261.- INSPECCIÓN. Se deberá efectuar una inspección y una prueba para confirmar que el sistema de presurización de escaleras funciona correctamente, antes de que la edificación sea ocupada totalmente.

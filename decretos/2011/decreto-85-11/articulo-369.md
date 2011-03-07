@@ -1,0 +1,1 @@
+ARTÍCULO 369.- GABINETES CON CUBIERTA DE VIDRIO ROMPIBLE. Cuando se provea un gabinete con cubierta de vidrio rompible, el dispositivo para romper el vidrio deberá permanecer unido de manera apropiada y segura junto al gabinete, tomando en cuenta que este dispositivo no pueda ser utilizado para romper otro vidrio cercano a la puerta del gabinete.
