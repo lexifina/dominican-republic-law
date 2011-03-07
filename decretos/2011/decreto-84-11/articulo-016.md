@@ -1,0 +1,3 @@
+ARTÍCULO 16. En edificaciones con áreas situadas por debajo de la rasante (soterradas), los medios de circulación vertical (rampas, escaleras y ascensores) que conecten desde áreas soterradas al nivel de piso que da acceso a la vía pública, deben estar compartimentados, construidos con materiales resistentes al fuego por lo menos dos horas, y sus puertas con una resistencia al fuego por lo menos de una hora. Además deberán disponer de un espacio o área mínima de acceso entre el área de sótano y el acceso al medio de circulación vertical, construido con materiales resistentes al fuego por lo menos de dos horas, cumpliendo con las demás condiciones de este Reglamento que les sean aplicables.
+
+FIGURA 5 ÁREA DE ACCESO PROTEGIDA EN CIRCULACIÓN VERTICAL
