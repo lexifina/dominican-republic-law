@@ -1,0 +1,1 @@
+ARTÍCULO 269.- ALTURA MÍNIMA DE PASO. En los casos de salientes del cielo raso (losa o plafond) se deberá mantener como mínimo una altura libre de paso 2.20 m., principalmente bajo las vigas, incluyendo rampas de escaleras, pasillos o cualquier tipo de hueco para tales fines, excepto en puertas que se permitirá una altura de 2.10 m.

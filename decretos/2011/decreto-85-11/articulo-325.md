@@ -1,0 +1,1 @@
+ARTÍCULO 325.- El uso de cisterna requiere de una bomba, la cual deberá tener una succión positiva, o sea, la succión se deberá colocar de manera que se pueda crear una columna de agua que ejerza una presión positiva en la entrada a la bomba. En caso de presión negativa, la bomba deberá ser del tipo turbina vertical, colocada en la parte superior de la cisterna.
