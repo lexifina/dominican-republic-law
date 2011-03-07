@@ -1,0 +1,1 @@
+ARTÍCULO 77.- DE APLICACIÓN GENERAL. Todo edificio o estructura con ocupación múltiple deberá cumplir con los requisitos establecidos en los Artículos 78 y 79, y los demás concernientes a su tipo (mixto o separado), según lo establecido en los Artículos 80 y 81 para las mixtas, y del 82 al 84 para las separadas.

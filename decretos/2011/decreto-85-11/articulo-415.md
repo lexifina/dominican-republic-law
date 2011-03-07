@@ -1,0 +1,1 @@
+ARTÍCULO 415.- CLASE C. Para la protección de materiales clase C se deberá escoger extintores específicamente listados para este tipo de riesgo, con agentes de extinción como el bióxido de carbono y los químicos secos.

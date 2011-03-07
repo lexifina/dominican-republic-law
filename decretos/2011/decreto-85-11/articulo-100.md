@@ -1,0 +1,1 @@
+ARTÍCULO 100.- SISTEMAS DE DETECCIÓN Y ALARMA. Las edificaciones del Grupo A, de riesgo alto, deberán poseer un sistema de alarma de incendios, así como las de riesgo bajo u ordinario, que excedan de 100.00 m2, de acuerdo a lo establecido en el Título V, de este Reglamento.
