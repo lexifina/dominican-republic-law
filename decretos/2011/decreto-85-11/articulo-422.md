@@ -1,0 +1,1 @@
+ARTÍCULO 422.- INSPECCIÓN Y PRUEBAS. Los extintores se deberán inspeccionar al momento de su instalación y posteriormente a intervalos de 30 días; cuando las circunstancias lo requieran, las inspecciones deben ser más frecuentes. Se deberá llevar un registro escrito de las inspecciones realizadas a cada extintor.
