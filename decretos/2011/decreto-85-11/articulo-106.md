@@ -1,0 +1,1 @@
+ARTÍCULO 106.- USO DISTINTO DE EDIFICACIONES PARA ALMACENAMIENTO. Los edificios para almacenamiento que son usados para embalar, rotular, clasificar, manipular de manera especial o efectuar otras operaciones que no se correspondan con la normalmente contemplada para almacenamiento, deberán ser clasificados como Grupo I.

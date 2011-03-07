@@ -1,0 +1,1 @@
+ARTÍCULO 156.- DISPOSICIONES ESPECIALES SOBRE NÚMERO DE SALIDAS. Se permite que las edificaciones Grupo I de riesgo bajo u ordinario tengan una sola salida, siempre que todos los ocupantes la puedan alcanzar con un recorrido igual o menor a 15 metros.
