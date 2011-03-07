@@ -1,0 +1,1 @@
+ARTÍCULO 38. HUELLAS Y CONTRAHUELLAS. Las huellas y contrahuellas de las escaleras deberán tener dimensiones uniformes, tanto en un mismo tramo como en todos los tramos que conforman la escalera en general, las cuales no deben presentar diferencias mayores al 5% de las dimensiones de diseño.

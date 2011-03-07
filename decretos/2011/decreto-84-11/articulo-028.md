@@ -1,0 +1,1 @@
+ARTÍCULO 28. ESCALERAS TIPO HELICOIDAL. Se podrán diseñar escaleras principales curvas tipo helicoidal en edificios de uso público, siempre que cuenten con una escalera recta secundaria. El radio mínimo del ojo en escaleras principales tipo helicoidal será de 1.00 m.
