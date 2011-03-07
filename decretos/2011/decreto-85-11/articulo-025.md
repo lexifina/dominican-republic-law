@@ -1,0 +1,1 @@
+ARTÍCULO 25.- PROTECCIÓN. Los equipos y dispositivos no se podrán instalar en lugares donde puedan sufrir daños, ya sean físicos, eléctricos o mecánicos, a menos que éstos estén protegidos por barreras aprobadas.

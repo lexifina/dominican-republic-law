@@ -1,0 +1,1 @@
+ARTÍCULO 362.- VÁLVULAS. Las conexiones a cada suministro de agua deberán tener una válvula indicadora y una válvula de retención. Dichas válvulas se deberán localizar lo más cerca posible de la fuente de suministro.
