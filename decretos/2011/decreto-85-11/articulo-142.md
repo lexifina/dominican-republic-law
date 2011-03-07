@@ -1,0 +1,1 @@
+ARTÍCULO 142.- Los hoteles, asilos y centros de acogida deberán estar equipados con un sistema de alarma de incendios que cumplirá con lo establecido en el Título V, de este Reglamento, de acuerdo con las disposiciones de los Artículos 143 al 146.

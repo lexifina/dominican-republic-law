@@ -1,0 +1,1 @@
+ARTÍCULO 346.- INSPECCIÓN, PRUEBAS Y MANTENIMIENTO. Todas las bombas contra incendio deben cumplir con los parámetros de inspección y las pruebas de aceptación, de acuerdo a la norma NFPA 20 o a normas internacionales aprobadas para la Instalación de Bombas Estacionarias Contra Incendios.

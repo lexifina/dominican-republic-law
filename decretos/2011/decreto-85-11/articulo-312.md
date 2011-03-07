@@ -1,0 +1,1 @@
+ARTÍCULO 312.- Para asegurar la integridad operacional, el sistema de alarma contra incendios deberá tener un programa aprobado de mantenimiento y ensayos, que cumpla con los requisitos aplicables de la norma NFPA 72 – Código Nacional de Alarmas de Incendio.
