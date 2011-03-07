@@ -1,0 +1,1 @@
+ARTÍCULO 114.- Toda edificación clasificada como Grupo E deberá estar equipada con un sistema de alarma de incendios en áreas de laboratorios y bibliotecas, de más de 75.00 m2, de acuerdo con lo establecido en el Título V de este Reglamento.
