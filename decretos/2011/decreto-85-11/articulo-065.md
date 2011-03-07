@@ -1,0 +1,1 @@
+ARTÍCULO 65.- RIESGO LIGERO O BAJO. Contenidos que tienen tan baja combustibilidad que dentro de ellos no puede ocurrir una auto propagación del fuego, tales como: apartamentos, iglesias, clubes, viviendas, dormitorios de los hoteles, oficinas, centros educativos, hospitales, centros penitenciarios, asilos.

@@ -1,0 +1,1 @@
+ARTÍCULO 154.- Todos los medios de egreso de los edificios Grupo I deberán cumplir con las disposiciones del Título IV, de este Reglamento y las establecidas de esta sección 1(Artículos desde el 155 al 158).
