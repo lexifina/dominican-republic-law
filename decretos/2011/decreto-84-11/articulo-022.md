@@ -1,0 +1,1 @@
+ARTÍCULO 22. Todas las escaleras para uso público, incluyendo sus plataformas y descansos, deberán soportar una carga viva de 500 kg/m2, y para uso en viviendas de 400 kg/m2, salvo disposición contraria en los reglamentos pertinentes de análisis de estructuras.
