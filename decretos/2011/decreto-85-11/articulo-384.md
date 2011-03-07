@@ -1,0 +1,1 @@
+ARTÍCULO 384.- MATERIALES Y DISPOSITIVOS LISTADOS. Todos los materiales y los dispositivos esenciales para que el sistema opere con éxito deberán estar listados y aprobados para su uso, en sistemas de protección de incendios. No se permitirá el uso de otros componentes no listados.

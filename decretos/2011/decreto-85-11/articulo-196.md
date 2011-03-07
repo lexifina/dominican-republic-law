@@ -1,0 +1,1 @@
+ARTÍCULO 196.- Toda edificación clasificada como Grupo P, deberá estar equipada con un sistema de alarma de incendios, que cumpla con el Título V, de este Reglamento, cuando el área de construcción es igual o mayor a 2,000 m².
