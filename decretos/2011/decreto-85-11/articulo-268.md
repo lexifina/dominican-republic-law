@@ -1,0 +1,1 @@
+ARTÍCULO 268.- ALTURA LIBRE DE RECORRIDO. Los medios de egreso deberán tener una altura libre equivalente a la del edificio en cuestión, la cual nunca será menor de 2.40 m. por encima del piso terminado. Esta altura se deberá mantener siempre libre de obstáculos en todo el recorrido.
