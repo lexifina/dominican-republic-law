@@ -1,0 +1,1 @@
+ARTÍCULO 62.- Deberá ser clasificado el nivel de riesgo de los contenidos de los edificios o estructuras, de acuerdo con las disposiciones establecidas en este Reglamento según la siguiente clasificación, la cual determina el nivel de peligro, en cuanto a su contenido y a los procesos que se realizan en el edificio o estructura.
