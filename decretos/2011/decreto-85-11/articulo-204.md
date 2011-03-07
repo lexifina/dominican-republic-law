@@ -1,0 +1,1 @@
+ARTÍCULO 204.- Todos los medios de egreso de los edificios Grupo R deberán cumplir con todas las disposiciones del Título IV, de este Reglamento, al igual que las establecidas en la presente Sección 1. (Artículos 205 y 206).

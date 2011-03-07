@@ -1,0 +1,1 @@
+ARTÍCULO 91.- ABASTECIMIENTO DE AGUA. Cuando se requiera un sistema de supresión de incendio en las edificaciones, el sistema de abastecimiento de agua deberá cumplir con la capacidad, tipo de conexión y los demás requisitos establecidos en el Capítulo I, del Título VI, de este Reglamento.
