@@ -1,0 +1,3 @@
+ARTÍCULO 257.- ÁREA DE REFUGIO PARA PERSONAS CON DISCAPACIDAD. Para los casos de emergencia, deberá existir dentro de las edificaciones de gran altura un área exclusiva como refugio para personas discapacitadas, separadas del resto de la estructura con una resistencia mínima al fuego de 2 horas. El área deberá ser señalizada de forma clara y visible, y ubicada de tal forma que sea inmediatamente aparente para el personal de rescate que debe evacuar a esas personas. Dicha área de refugio deberá poder contener a un mínimo de dos personas con discapacidad. Se permite que dichas áreas de refugio se ubiquen dentro de las escaleras de emergencia, tal y como se muestra en la figura 7.
+
+FIGURA 7 ÁREA DE REFUGIO DENTRO DE LA ESCALERA DE EMERGENCIA
