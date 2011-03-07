@@ -1,0 +1,1 @@
+ARTÍCULO 340.- EQUIPO INSTALADO DENTRO DEL EDIFICIO. El sistema de bomba contra incendios y sus equipos auxiliares conexos, que se encuentren dentro del edificio protegido contra incendios, deberán quedar separados del resto de las otras áreas del edificio, por medio de una construcción con capacidad de resistir 2 (dos) horas de fuego.
