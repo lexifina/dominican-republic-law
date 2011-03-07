@@ -1,0 +1,1 @@
+ARTÍCULO 118.- SISTEMA DE ROCIADORES AUTOMÁTICOS. No se requiere obligatoriamente un sistema de rociadores automáticos en edificaciones del Grupo E, excepto si la edificación cuenta con áreas mayores de 100.00 m², que estén por debajo del primer nivel, las cuales deberán disponer de este sistema, así como de la cantidad de salidas mínimas requeridas por este Reglamento.

@@ -1,0 +1,1 @@
+ARTÍCULO 11.- SISTEMAS NO CUBIERTOS POR ESTE REGLAMENTO. En caso de que se utilicen otros sistemas no cubiertos en este Reglamento, se deberá presentar la normativa de apoyo de dichos sistemas para su aprobación por el MOPC.
