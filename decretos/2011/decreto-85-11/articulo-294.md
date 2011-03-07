@@ -1,0 +1,1 @@
+ARTÍCULO 294.- NOTIFICADORES AUDIBLES. Los dispositivos audibles de notificación de alarma deberán tener ciertas características y estar distribuidos de manera tal que sean escuchados por encima del nivel de ruido ambiental promedio, en condiciones normales de ocupación.

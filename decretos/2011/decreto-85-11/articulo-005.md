@@ -1,0 +1,5 @@
+ARTÍCULO 5.- EDIFICIOS EXISTENTES. En caso de los edificios existentes, se dará un plazo máximo de tres (3) años a partir de la entrada en vigencia del presente Reglamento, mediante notificación a través de los medios de comunicación, para que los mismos sean provistos de las instalaciones correspondientes. Los planos y cálculos del diseño del Sistema Contra Incendios serán sometidos a la Dirección General de Edificaciones, en lo adelante DGE, para su aprobación.
+
+PÁRRAFO. Cuando alguna parte del sistema exigido no sea factible o posible de suplir o de instalar, el proyectista deberá presentar, junto con los planos, una justificación técnica que indique las razones que impiden su aplicación y presentar una posible solución o
+
+alternativa que reduzca el riesgo de incendios para fines de revisión y aprobación, en caso de que proceda, previa consulta solicitada por escrito a la DGE, quien podrá hacer los cambios que considere pertinentes, garantizando una respuesta efectiva del sistema a instalar.
