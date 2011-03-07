@@ -1,0 +1,3 @@
+ARTÍCULO 41. Las escaleras rectas tendrán una huella mínima de 0.27 m. y nunca deberá ser mayor de 0.31 m., medida desde el inicio de la contrahuella hasta el borde del escalón en toda su longitud. La contrahuella podrá variar entre 0.16 y 0.18 m. máximo, exceptuando aquellos casos en que se disponga de otro modo en reglamentos para edificaciones de un uso específico. En escalinatas, las contrahuellas deberán estar comprendidas entre 0.10 y 0.16 m. con un espacio mínimo de 1.00 m. entre escalones. ARTÍCULO 42. En caso de que se contemple un reborde o proyección por fuera del plano vertical o contrahuella, dicho reborde no excederá de 3 cm. (véase figura 14).
+
+FIGURA 14 LARGO DE LA PROYECCIÓN DEL ESCALÓN
