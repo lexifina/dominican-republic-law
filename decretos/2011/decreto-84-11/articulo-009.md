@@ -1,0 +1,1 @@
+ARTÍCULO 9. Será obligatorio suplir como mínimo de una rampa a todo edificio que tenga alguna diferencia de nivel con respecto a su acceso desde el exterior al interior, que permita a las personas con discapacidad física la accesibilidad a todas las áreas de uso público.
