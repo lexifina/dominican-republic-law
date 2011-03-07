@@ -1,0 +1,1 @@
+ARTÍCULO 109.- Además de las disposiciones establecidas en el Título IV de este Reglamento, todos los medios de egreso de los edificios del Grupo E deberán cumplir con las disposiciones establecidas en los Artículos 110 al 113.

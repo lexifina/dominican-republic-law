@@ -1,0 +1,1 @@
+ARTÍCULO 197.- INICIACIÓN. La iniciación será por medios manuales. Las cajas de alarma manual de incendios deberán estar ubicadas en los puestos del personal, siempre que el mismo esté atendido permanentemente cuando el edificio está ocupado, y que ese personal supervise directamente el área de dormitorios.
