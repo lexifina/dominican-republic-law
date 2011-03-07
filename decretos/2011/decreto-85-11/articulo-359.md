@@ -1,0 +1,1 @@
+ARTÍCULO 359.- ACOPLES Y UNIONES. No se deberá utilizar uniones roscadas, en tuberías mayores de 2 pulgadas (51 mm) de diámetro nominal. Los acoples y uniones diferentes a los roscados deberán ser de tipos específicamente listados para su uso en sistemas de tuberías para protección contra incendios.
