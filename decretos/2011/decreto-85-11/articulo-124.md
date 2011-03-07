@@ -1,0 +1,1 @@
+ARTÍCULO 124.- Además de las disposiciones establecidas en el Título IV de este Reglamento, todos los medios de egreso de los edificios del Grupo G deberán cumplir con las disposiciones establecidas en los Artículos 125 al 128.
