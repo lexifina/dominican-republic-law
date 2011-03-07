@@ -1,0 +1,3 @@
+ARTÍCULO 63. Toda edificación de uso público y las áreas de acceso común en edificaciones residenciales, que en su interior presente una diferencia de nivel de piso entre sus áreas adyacentes e intercomunicadas entre sí, deberá contar con una rampa para permitir el acceso a las personas con discapacidad, las cuales cumplirán con las especificaciones estipuladas en este Reglamento.
+
+CAPÍTULO II REQUISITOS GENERALES ARTÍCULO 64. ANCHO LIBRE EN RAMPAS DE ACCESO. El ancho libre mínimo de las rampas en edificios de uso público será de 1.30 m. en todo su desarrollo, incluyendo las que presentan cambio de dirección. Cuando se contemple el paso de dos sillas de ruedas simultáneamente, el ancho mínimo será de 1.80 m.
