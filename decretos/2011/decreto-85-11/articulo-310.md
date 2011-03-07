@@ -1,0 +1,1 @@
+ARTÍCULO 310.- Se deberá solicitar a El MOPC las inspecciones de la instalación de este sistema, el cual deberá ser probado según lo establecido en la norma NFPA 72 – Código Nacional de Alarmas de Incendio o cualquier otra norma internacionalmente aprobada.

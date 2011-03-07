@@ -1,0 +1,1 @@
+ARTÍCULO 276.- USO DE BATERÍAS. No se podrán emplear luces eléctricas activadas por baterías y otros tipos de lámparas o linternas portátiles como iluminación principal de los medios de egreso. Las luces eléctricas activadas por baterías se permitirán solamente como fuente alterna para usarse en caso de emergencia por la falta de la fuente principal.

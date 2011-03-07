@@ -1,0 +1,1 @@
+ARTÍCULO 265.- Todas las salidas deberán terminar directamente en una vía pública o en la desembocadura exterior de un edificio. Los jardines, patios, espacios abiertos u otras porciones de la descarga de la salida deberán ser del ancho y del tamaño requeridos, para proporcionar a todos los ocupantes un acceso seguro a una vía pública.
