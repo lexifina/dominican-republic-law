@@ -1,0 +1,1 @@
+ARTÍCULO 22.- ASPECTOS GENERALES. Los equipos y dispositivos se deberán localizar e instalar conforme a los términos de su aprobación, las condiciones de su listado, las instrucciones del fabricante y este Reglamento. Las instrucciones de instalación del fabricante deberán estar disponibles en el sitio de trabajo para cuando se realice la inspección.

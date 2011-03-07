@@ -1,0 +1,1 @@
+ARTÍCULO 16.- SISTEMA DE MEDIDAS. El sistema de medidas que se aplicará en el presente Reglamento será el del Sistema Internacional (SI). En algunos casos, se utilizará el sistema norteamericano (United States Customary System (USCS)), el cual se mostrará entre paréntesis y en letras itálicas.

@@ -1,0 +1,1 @@
+ARTÍCULO 361.- MANÓMETRO. Se deberá instalar un manómetro con un dial no menor de 3½ pulgadas (90 mm) de diámetro, en la estación hidráulicamente más lejana para comprobar la presión del sistema. El manómetro deberá estar controlado por una válvula no menor de ¼ de pulgada (6.5 mm) de diámetro, para fines de drenaje.
