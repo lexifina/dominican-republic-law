@@ -1,0 +1,1 @@
+ARTÍCULO 49.- En caso de estructuras especiales y de ocupación múltiple, ya sean mixtas o separadas, serán aplicados, además, los requisitos indicados en los Capítulos V y VI, de este Título II, respectivamente.

@@ -1,0 +1,1 @@
+ARTÍCULO 281.- ILUMINACIÓN DE LAS SEÑALES. Cada señal colocada como parte de la vía de egreso deberá estar iluminada por energía confiable, de manera continua, ya sea interna o externamente, según lo requerido en las disposiciones del Capítulo V, del Título IV.
