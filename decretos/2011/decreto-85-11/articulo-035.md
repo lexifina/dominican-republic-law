@@ -1,0 +1,1 @@
+ARTÍCULO 35.- PLANOS EN OCUPACIÓN CON EXTINTORES PORTÁTILES. Para edificios con extintores portátiles, se deberá incluir la localización de cada extintor con su capacidad y tipo en cada piso del edificio.

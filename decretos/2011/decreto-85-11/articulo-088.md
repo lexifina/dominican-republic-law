@@ -1,0 +1,1 @@
+ARTÍCULO 88.- Las siguientes disposiciones serán aplicadas a todas las edificaciones reguladas en este Reglamento, a menos que sea dispuesto de otra manera, en los Capítulos II al XI, de este Título III.
