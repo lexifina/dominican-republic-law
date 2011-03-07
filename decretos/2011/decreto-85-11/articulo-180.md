@@ -1,0 +1,1 @@
+ARTÍCULO 180.- Además de las disposiciones establecidas en el Título IV, de este Reglamento, todos los medios de egreso de los edificios del Grupo O deberán cumplir con las disposiciones de esta Sección 1. (Artículos 181 al 185).

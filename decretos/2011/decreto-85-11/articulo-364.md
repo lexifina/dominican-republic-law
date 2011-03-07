@@ -1,0 +1,1 @@
+ARTÍCULO 364.- VÁLVULAS EN LÍNEAS RAMALES. Se deberán instalar válvulas aisladoras en cada línea ramal que alimentan estaciones de mangueras y columnas verticales, sin interrumpir el suministro de agua al resto de los ramales.

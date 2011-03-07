@@ -1,0 +1,1 @@
+ARTÍCULO 149.- SISTEMA DE ROCIADORES AUTOMÁTICOS. Se deberá proporcionar un sistema de rociadores automáticos en hoteles y apartahoteles del Grupo H, que cumplan con el Capítulo VII, del Título VI, de este Reglamento, cuando el área de construcción por piso supere los 3,000 m².
