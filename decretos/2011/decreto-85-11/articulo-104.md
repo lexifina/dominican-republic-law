@@ -1,0 +1,1 @@
+ARTÍCULO 104.- SISTEMA DE ROCIADORES AUTOMÁTICOS. Se deberá proporcionar un sistema de rociadores automáticos en toda el área de una edificación del Grupo A cuando sea de riesgo alto, y en caso de almacenes de riesgo ordinario donde el área por piso de la construcción exceda de 1,000 m², que cumplan con lo establecido en el Capítulo VII, del Título VI, de este Reglamento.

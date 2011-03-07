@@ -1,0 +1,1 @@
+ARTÍCULO 27.- CONFLICTOS. Cuando ocurrieren conflictos entre este Reglamento y las condiciones del listado o las instrucciones de instalación del fabricante, las disposiciones más restrictivas deberán ser las aplicadas.
