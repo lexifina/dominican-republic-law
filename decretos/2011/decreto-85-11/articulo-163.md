@@ -1,0 +1,1 @@
+ARTÍCULO 163.- SISTEMA DE ROCIADORES AUTOMÁTICOS. En edificaciones del Grupo I, de riesgo ordinario, se instalará un sistema de rociadores automáticos cuando el área de construcción total supere los 1,500 m².

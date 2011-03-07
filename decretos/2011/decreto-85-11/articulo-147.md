@@ -1,0 +1,1 @@
+ARTÍCULO 147.- Los requisitos mínimos de supresión de incendios establecidos en la presente sección 3, serán aplicados para las edificaciones del Grupo H. Si los edificios son de una altura igual o superior a 23.00 m, los criterios a utilizar son de los edificios de gran altura.

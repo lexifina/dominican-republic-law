@@ -1,0 +1,1 @@
+ARTÍCULO 379.- HIDRANTES EXTERIORES A LA EDIFICACIÓN. Los hidrantes en el exterior de la propiedad deberán tener la aprobación de la autoridad de agua potable y alcantarillado, que controla el suministro de agua en la comunidad donde se instale. Los requerimientos de los hidrantes exteriores que tengan esta característica deberán cumplir con los requerimientos de dicha autoridad.
