@@ -1,0 +1,1 @@
+ARTÍCULO 386.- ROCIADORES MONTANTES Y PENDIENTES CONVENCIONALES. Los rociadores del tipo montante y pendiente convencionales se podrán usar en todas las clasificaciones de riesgos por ocupaciones y edificios regulados por este Reglamento. Los rociadores montantes se deberán instalar ubicando los brazos del armazón paralelos al ramal.
