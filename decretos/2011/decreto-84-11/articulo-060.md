@@ -1,0 +1,3 @@
+ARTÍCULO 60. Todos los edificios de uso público con diferencia de nivel entre la acera y el piso de acceso deberán contar con al menos una rampa peatonal que permita acceder al interior de los mismos a las personas con discapacidad. En caso de que este acceso no pueda ser ubicado en la fachada principal, se deberá disponer una señal informativa indicando su localización.
+
+PÁRRAFO. Para los fines del presente Reglamento, se considerará como una superficie plana a todo recorrido cuya diferencia de nivel no exceda de una pendiente menor o igual al 2%, en cuyo caso esta diferencia de nivel se integrará al desarrollo de la superficie de manera paulatina, por lo que no se aplicarán las reglamentaciones para rampas.
