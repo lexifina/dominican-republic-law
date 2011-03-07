@@ -1,0 +1,1 @@
+ARTÍCULO 61. RAMPAS EN ACERAS. En todos los cruces peatonales e isletas donde exista un desnivel entre la vía de circulación y la calzada se deberá disponer de rampas con un ancho libre mínimo de 1.30 m. y una pendiente máxima del 8 %. La transición entre el inicio de la rampa y la vía pública deberá ser continua y sin obstrucción.
