@@ -1,0 +1,1 @@
+ARTÍCULO 117.- MANGUERAS. Si el área de construcción de cualquier edificación del Grupo E excede los 4,000 m² de construcción se deberá instalar un sistema de mangueras, que cumpla con las especificaciones establecidas en el Capítulo V del Título VI de este Reglamento.

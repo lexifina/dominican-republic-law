@@ -1,0 +1,1 @@
+ARTÍCULO 377.- Cada columna vertical (standpipe) deberá tener medios para ser drenada. Se deberá colocar una válvula de drenaje y una tubería para esos fines en el punto más bajo de la columna vertical, aguas abajo de la válvula aisladora. El agua se deberá descargar al sistema de drenaje del edificio, conforme al Reglamento de Instalaciones Sanitarias.

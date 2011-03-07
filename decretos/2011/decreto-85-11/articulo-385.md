@@ -1,0 +1,1 @@
+ARTÍCULO 385.- PRESIÓN DE TRABAJO. Los componentes de los sistemas deberán tener una presión de trabajo máxima nominal no menor de 175 psi (1.21 Kpa) y no deberán exceder la presión de trabajo para la cual están listados los componentes.
