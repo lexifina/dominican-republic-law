@@ -1,0 +1,1 @@
+ARTÍCULO 129.- Las edificaciones del Grupo G, diferentes a las ocupaciones que funcionen en un salón único, deberán estar equipadas con un sistema de alarma de incendios, que cumplirá con lo establecido en el Título V de este Reglamento.

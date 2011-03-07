@@ -1,0 +1,1 @@
+ARTÍCULO 322.- CONEXIÓN AL ACUEDUCTO DE LA CIUDAD. Se considerará la conexión al acueducto municipal como una fuente de suministro de agua, siempre que ésta sea confiable en disponibilidad, cantidad y presión.
