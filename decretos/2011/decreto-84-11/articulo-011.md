@@ -1,0 +1,1 @@
+ARTÍCULO 11. ACCESO AL MEDIO DE CIRCULACIÓN VERTICAL (AMC). La distancia mínima de acceso más próxima hacia el medio de circulación vertical dependerá de la cantidad de personas que se muevan por ella. En todo caso, esta distancia no será menor de 2.00 m. en los edificios de uso público y de 1.50 en edificios residenciales de viviendas.
