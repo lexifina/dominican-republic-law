@@ -1,0 +1,1 @@
+ARTÍCULO 296.- Cuando otros artículos de este Reglamento requieran notificación por medio de instrucciones verbales, dichas instrucciones podrán estar grabadas en el panel central de incendio o ser originales, desde el mismo panel, por un sistema configurado de acuerdo a NFPA 72 – Código Nacional de Alarmas de Incendio.
