@@ -1,0 +1,1 @@
+ARTÍCULO 27. Los descansos de las escaleras rectas principales para el acceso a cualquier edificación no deberán ser fraccionados con escalones intermedios, rectos o radiales; por tanto, no se permitirá la compensación en estas escaleras.

@@ -1,0 +1,3 @@
+ARTÍCULO 56. La iluminación artificial de las escaleras deberá ser continua, con un nivel mínimo de 200 lux, medidos desde el suelo. En todos los edificios de uso público, así como en los edificios residenciales mayores de cuatro (4) pisos. Además de esta iluminación artificial, será requerido otro sistema de iluminación alterna (de emergencia), según lo estipulado en el Artículo 57.
+
+PÁRRAFO. Los escalones de los pasillos de circulación y de acceso a las filas de asientos en sitios de reunión, tales como cines, auditorios cerrados, teatros u otros similares deberán tener alumbrado artificial mínimo de dos (2) lux.
