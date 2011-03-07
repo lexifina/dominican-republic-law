@@ -1,0 +1,1 @@
+ARTÍCULO 311.- MONITOREO E INTEGRIDAD DEL SISTEMA. La instalación del sistema de alarma contra incendios deberá ser monitoreada para determinar su integridad y garantizar que funcione, de acuerdo a los parámetros para los cuales fue diseñado.

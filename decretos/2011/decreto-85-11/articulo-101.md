@@ -1,0 +1,1 @@
+ARTÍCULO 101.- INICIACIÓN. El sistema de alarma de incendio requerido se deberá iniciar mediante medios manuales. En caso de complementar el sistema de iniciación a través de medios automáticos, su instalación deberá cumplir con las directrices del Capítulo I, Título V, de este Reglamento.

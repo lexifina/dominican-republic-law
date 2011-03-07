@@ -1,0 +1,1 @@
+ARTÍCULO 28.- ÁREA SERVIDA. Los equipos y los dispositivos que sirven en áreas diferentes al lugar del edificio donde están instalados, se deberán rotular permanentemente de una manera apropiada para que se identifiquen las áreas que este equipo o dispositivo sirve.
