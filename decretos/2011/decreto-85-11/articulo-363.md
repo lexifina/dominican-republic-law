@@ -1,0 +1,1 @@
+ARTÍCULO 363.- VÁLVULAS AISLADORAS. Las válvulas deberán permitir el aislamiento de cada columna vertical y estación de mangueras, sin interrumpir el suministro al resto de las columnas verticales del sistema.
