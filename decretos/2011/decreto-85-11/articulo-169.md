@@ -1,0 +1,1 @@
+ARTÍCULO 169.- Todos los medios de egreso de los edificios del Grupo M deberán cumplir con todas las disposiciones del Título IV, de este Reglamento, al igual que las establecidas en esta Sección 1 (Artículos 170 al 172).

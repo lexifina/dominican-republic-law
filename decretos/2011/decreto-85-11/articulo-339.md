@@ -1,0 +1,1 @@
+ARTÍCULO 339.- La bomba contra incendios, el motor y el controlador se deberán proteger contra una posible interrupción del servicio, por causa de daño ocasionado por explosión, fuego, inundación, terremoto, roedores, insectos, tormentas de viento, vandalismo y otras condiciones adversas y deberán cumplir con las disposiciones de esta sección.
