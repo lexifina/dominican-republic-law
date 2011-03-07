@@ -1,0 +1,1 @@
+ARTÍCULO 232.- No se permitirá que las puertas que dan acceso a las salidas del medio de egreso tengan ningún dispositivo de cierre que impida la salida libre hacia el exterior o lugar seguro del edificio.

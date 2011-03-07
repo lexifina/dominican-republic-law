@@ -1,0 +1,3 @@
+ARTÍCULO 258.- PRESURIZACIÓN DE ESCALERAS. En edificaciones de gran altura, las escaleras utilizadas como salida o como componente de una vía de egreso serán presurizadas mediante un sistema de ingeniería aprobado, con una diferencia mínima de
+
+presión de diseño no menor de 1.3 mm (0.05 pulg.) de columna de agua (12.5 N/m2) para edificios con un sistema de rociadores automáticos para edificios mayores de 35 pisos; o de 2.5 mm (0.10 pulg.) de columna de agua (25 N/m2) en edificios que no tienen rociadores. Este sistema deberá ser capaz de mantener esas diferencias de presión bajo condiciones probables del efecto chimenea o viento.

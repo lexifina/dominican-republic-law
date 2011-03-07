@@ -1,0 +1,1 @@
+ARTÍCULO 307.- Los sistemas de alarma de incendio deberán contar con, por lo menos, dos fuentes de suministro, independientes y confiables: una primaria y una secundaria (de reserva), cada una de las cuales deberá poseer la capacidad adecuada para la aplicación.

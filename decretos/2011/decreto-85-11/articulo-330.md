@@ -1,0 +1,1 @@
+ARTÍCULO 330.- La unidad completa deberá ser probada en sitio, en cuanto a su funcionamiento, de acuerdo con las disposiciones de la norma NFPA 25 – Inspección, Comprobación y Mantenimiento de Sistemas Hidráulicos de Protección contra Incendio.

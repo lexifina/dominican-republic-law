@@ -1,0 +1,1 @@
+ARTÍCULO 214.- ENTRENAMIENTO. En los edificios del Grupo R, se requerirá al final de la obra, la entrega de un plan de acción para casos de emergencias, como parte de la documentación de la obra ejecutada.
