@@ -1,0 +1,1 @@
+ARTÍCULO 38.- HOJAS DE DETALLE. Se presentarán planos de detalles de las diferentes instalaciones que integran el sistema de supresión de incendios, de acuerdo con las indicaciones de los Artículos 39 y 40.
