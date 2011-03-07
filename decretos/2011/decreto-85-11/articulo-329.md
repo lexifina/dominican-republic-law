@@ -1,0 +1,1 @@
+ARTÍCULO 329.- El sistema, que incluye la bomba y sus auxiliares, el motor impulsor y un controlador, deberá ser seleccionado por el diseñador e instalado según las instrucciones del fabricante, y de acuerdo a la norma NFPA 20 u otra norma internacionalmente aprobada para estas bombas.
