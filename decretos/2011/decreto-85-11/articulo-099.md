@@ -1,0 +1,1 @@
+ARTÍCULO 99.- ILUMINACIÓN DE EMERGENCIA. Los caminos de recorrido y las salidas deberán tener un sistema de iluminación de emergencia, siempre y cuando no exista iluminación natural en la edificación o ésta se encuentre opacada en horas de la noche. Esta iluminación deberá cumplir con lo dispuesto en el Capítulo V, del Título IV, de este Reglamento.

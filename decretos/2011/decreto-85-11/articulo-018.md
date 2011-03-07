@@ -1,0 +1,1 @@
+ARTÍCULO 18.- COMENTARIOS. Los artículos que contengan el símbolo (►) previo al número, tienen informaciones y/o un comentario aclaratorio fuera de este Reglamento, el cual es precedido por la letra C, y numerado en concordancia con el artículo a que se refiere.
