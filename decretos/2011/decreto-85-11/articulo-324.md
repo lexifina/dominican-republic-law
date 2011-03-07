@@ -1,0 +1,1 @@
+ARTÍCULO 324.- CISTERNA. El uso de cisterna es aceptable como fuente de suministro de agua contra incendios, siempre y cuando su capacidad cumpla con los requerimientos del Capítulo III, de este Título VI.
