@@ -1,0 +1,1 @@
+ARTÍCULO 59. Toda edificación que tenga una diferencia de nivel de piso entre sus áreas, además de los escalones y escaleras requeridos en el Artículo 18, deberá tener las rampas necesarias para permitir el acceso de las personas con discapacidad.
