@@ -1,0 +1,3 @@
+ARTÍCULO 7. Todo proyecto de edificación con más de un nivel de piso, sometido para su aprobación y emisión de la licencia de construcción, deberá ser provisto de los medios de circulación vertical pertinentes que permitan comunicar los diferentes niveles de piso, de acuerdo con las disposiciones establecidas en el presente Reglamento, así como cualquier otro reglamento vigente que le sea aplicable.
+
+PÁRRAFO. Los planos de los proyectos de edificaciones deberán contener los detalles constructivos de todos los elementos que componen los medios de circulación vertical, tanto en planta como en secciones, que muestren claramente las pendientes, dimensiones y cualquier otra información importante para la correcta interpretación de dichos medios.
