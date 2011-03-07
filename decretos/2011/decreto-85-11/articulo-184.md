@@ -1,0 +1,1 @@
+ARTÍCULO 184.- CAPACIDADES. Las salidas de la planta baja deberán ser suficientes para la carga de ocupantes de la planta baja, más la capacidad requerida para las escaleras que descarguen a través de la planta baja.

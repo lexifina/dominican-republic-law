@@ -1,0 +1,1 @@
+ARTÍCULO 280.- TEXTO DE LA SEÑALIZACIÓN. Las señalizaciones requeridas deberán tener la palabra SALIDA, en idioma español, con tipografía de letras claramente legibles. Se permite, además, la colocación de este texto en varios idiomas, en áreas turísticas o donde exista posibilidad de ocupación de personas extranjeras.
