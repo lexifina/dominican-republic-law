@@ -1,0 +1,1 @@
+ARTÍCULO 44.- El inspector verificará que la instalación cumple con los planos y las especificaciones del proyecto y funciona de acuerdo a los lineamientos establecidos en este Reglamento y en el formulario de inspección correspondiente.

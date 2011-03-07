@@ -1,0 +1,1 @@
+ARTÍCULO 279.- SEÑALIZACIÓN DE LA DIRECCIÓN DEL RECORRIDO. En cada ubicación donde la dirección del recorrido para alcanzar la salida más cercana no sea evidente, se deberá colocar en la señal un indicador que muestre la dirección del recorrido.

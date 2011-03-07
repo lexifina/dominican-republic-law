@@ -1,0 +1,1 @@
+ARTÍCULO 86.- Los requisitos establecidos para estructuras especiales, según lo indicado en el Artículo 85, serán aplicados a las ocupaciones reguladas en el Título III, de este Reglamento, que formen parte o se encuentren dentro de una estructura especial.
