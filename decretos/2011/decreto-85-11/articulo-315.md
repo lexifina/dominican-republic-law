@@ -1,0 +1,1 @@
+ARTÍCULO 315.- Los requisitos de este Título VI serán aplicables a los grupos de ocupación definidos en el Título 2, de este Reglamento, para la instalación de los sistemas de supresión de incendios en edificios, mediante el uso de agua o sustancias químicas, como medios de extinción.

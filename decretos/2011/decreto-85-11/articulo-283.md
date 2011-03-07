@@ -1,0 +1,1 @@
+ARTÍCULO 283.- SEÑALIZACIÓN DE LAS SALIDAS. Las salidas diferentes a las salidas exteriores principales, las cuales son claramente identificadas como tales, deberán estar marcadas mediante una señal fácilmente visible, desde cualquier dirección del acceso a la salida.

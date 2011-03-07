@@ -1,0 +1,1 @@
+ARTÍCULO 390.- TUBERÍAS. Las tuberías utilizadas en sistemas de rociadores automáticos, así como, su soporte (horizontal y vertical), previsiones antisísmicas, uniones y terminaciones, deberán cumplir con NFPA 13, Norma para la Instalación de Rociadores Automáticos, u otra norma internacional aprobada por esta MOPC.

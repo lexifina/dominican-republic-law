@@ -1,0 +1,1 @@
+ARTÍCULO 407.- SOPORTE DEL EXTINTOR. Los extintores manuales portátiles (excluyendo a los montados en rueda), se deberán instalar sobre un colgador o angular, anclado apropiadamente a la estructura del edificio, conforme a las instrucciones del fabricante.
