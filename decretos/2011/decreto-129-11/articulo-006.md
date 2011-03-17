@@ -1,0 +1,1 @@
+ARTICULO 6- El Patronato tendrá bajo su cargo la administración, cuidado y conservación del Estadio Quisqueya, incluyendo los parqueos de estacionamientos de vehículos y sus entornos, mediante la adopción y ejecución de un adecuado programa de uso y mantenimiento.
