@@ -1,0 +1,1 @@
+ARTICULO 5- El Patronato, previa consulta y aprobación del Ministerio de Administración Pública, emitirá su reglamento orgánico, mediante el cual creará los órganos de apoyo operativo que considere necesario para su correcto funcionamiento y para el cumplimiento de las obligaciones puestas a su cargo.
