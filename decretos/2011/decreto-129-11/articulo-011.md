@@ -1,0 +1,1 @@
+ARTICULO 11- Envíese al Ministerio de Deportes y Recreación, al Ministerio de Obras Públicas y Comunicaciones y a la Liga de Béisbol Profesional de la República Dominicana, para los fines correspondientes.
