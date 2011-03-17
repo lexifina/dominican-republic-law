@@ -1,0 +1,1 @@
+ARTÍCULO 5.- Se faculta al Ministerio de Economía, Planificación y Desarrollo a establecer, en coordinación con el Ministerio de Administración Pública, la relación de puestos correspondientes, tal como lo establecen los Artículos 27, 28 y 29 de la Ley 41-08, de Función Pública, en un plazo de sesenta días.
