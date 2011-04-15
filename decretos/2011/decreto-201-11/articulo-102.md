@@ -1,0 +1,1 @@
+Artículo 102. FUNDACIONES CON PLATEA. En caso de que por las condiciones de las cargas y la capacidad del suelo se requiera el uso de este tipo de fundaciones, su diseño se hará de acuerdo al “Reglamento para los estudios Geotécnicos en Edificaciones R-024”.
