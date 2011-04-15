@@ -1,0 +1,1 @@
+Artículo 96. Las fuerzas sísmicas que actúan sobre las fundaciones y el suelo que las sustenta, deberán cumplir el Título 1-A: Cargas y Combinaciones de Cargas (Unidad 5) y el Reglamento de Estudios Geotécnicos (Unidad 4), del Reglamento General de Edificaciones.
