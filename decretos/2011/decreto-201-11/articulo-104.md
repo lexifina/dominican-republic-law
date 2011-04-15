@@ -1,0 +1,1 @@
+Artículo 104. Cuando en un mismo edificio se utilice más de un sistema de fundaciones, será obligatorio el uso de vigas riostras que las unan en su parte superior, en ambas direcciones ortogonales o aproximadamente ortogonales, excepto para suelos tipo A y tipo B.

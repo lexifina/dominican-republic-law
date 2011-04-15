@@ -1,0 +1,1 @@
+Artículo 101. Las vigas riostras se deberán diseñar para el asentamiento diferencial indicado en el estudio geotécnico o, en su defecto, se deberá considerar un asentamiento mínimo de 2.5 cm y una fuerza de tracción – compresión de 0.10P, donde P es la carga axial máxima de la columna exterior.
