@@ -1,0 +1,1 @@
+Artículo 85. Las piscinas, estanques de agua y equipos mecánicos serán ubicados preferiblemente a nivel de terreno. Cuando su ubicación sea prevista en los pisos superiores, se deberá tomar en cuenta, en el análisis, la influencia de la masa de éstos en el piso considerado.
