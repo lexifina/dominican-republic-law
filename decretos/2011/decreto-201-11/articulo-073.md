@@ -1,0 +1,1 @@
+Artículo 73. El desplazamiento relativo entre dos puntos, situados en una misma vertical separados por una distancia “h”, y calculado según el Artículo 71, no será mayor que 0.005 h para los edificios cuyos sistemas estructurales se correspondan con los descritos en el Artículo 23 (D).
