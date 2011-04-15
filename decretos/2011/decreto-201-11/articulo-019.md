@@ -1,0 +1,1 @@
+Artículo 19. Si la velocidad promedio de la onda de corte (Vs), el número de golpes ( N ) y/o la resistencia última promedio al corte del suelo no drenado (Su) resultaran en valores tales que exista discrepancia en la clasificación del sitio, el sitio será clasificado de tal forma que corresponda al suelo que resulte en una mayor demanda sísmica.
