@@ -1,0 +1,5 @@
+Artículo 54. En los edificios cuyos techos y pisos estén formados por elementos prefabricados (hormigón armado, pretensado, postensado, entre otros) o de viguetas de acero con losa de hormigón, estos elementos podrán ser considerados como transmisores de la fuerza lateral, siempre que la conexión a los apoyos sea capaz de transmitir estas solicitaciones. Artículo 55. En las estructuras cuyos pisos y techos estén formados por elementos sin rigidez horizontal (diafragmas flexibles), la fuerza por piso deberá ser distribuida entre los elementos verticales, en proporción a la carga vertical que soporten. Además, se deberá garantizar la transmisión de estas fuerzas horizontales a los elementos sismo-resistentes, mediante elementos colectores. Artículo 56. El momento torsor en el piso “i” se calculará por medio de la expresión siguiente:
+
+Mti = Vi * ein Artículo 57. La excentricidad reglamentaria “ein” se calculará de acuerdo con la expresión siguiente (Véase Fig.5):
+
+ein = 1.5 ei ± ea Artículo 58. La excentricidad accidental “ea” será igual al 5% de la máxima dimensión en planta del piso considerado, en la dirección normal a la fuerza cortante “Vi”.
