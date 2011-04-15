@@ -1,0 +1,13 @@
+Artículo 22. Para los fines del presente Reglamento, las edificaciones serán clasificadas atendiendo a su función o su uso, de acuerdo a lo siguiente:
+
+a) GRUPO I. EDIFICACIONES E INSTALACIONES ESENCIALES. Construcciones cuyas funciones sean esenciales para la sociedad y que, por lo tanto, no deban sufrir daños estructurales o de otro tipo que las hagan inoperables, con la ocurrencia de un sismo extremo. Entre ellas se cuentan: los hospitales con cirugías y atención de emergencias; edificaciones y equipos de estaciones telefónicas, de comunicaciones, bomberos, y otras instalaciones necesarias para responder a una emergencia. Además, las edificaciones que sirvan para preservar el orden público y la seguridad nacional, como son: Fuerzas Armadas, Policía Nacional y Oficinas Gubernamentales con el asiento del Presidente, Gobernadores, Síndicos y Cámaras Legislativas, así como también tanques de almacenamiento de agua y edificaciones que almacenen productos esenciales.
+
+b) GRUPO II. EDIFICACIONES E INSTALACIONES RIESGOSAS. Construcciones o Instalaciones riesgosas, como son las que producen, almacenan o manipulan sustancias y materiales químicos, gases tóxicos y explosivos, cuya falla pueda poner en peligro otras edificaciones. Estas edificaciones no deben sufrir daños en elementos estructurales y no estructurales, durante la ocurrencia de un sismo extremo; de manera que se garantice la integridad de la instalación o edificación, y la protección de la población y el medio ambiente.
+
+c) GRUPO III. EDIFICACIONES DE OCUPACIÓN ESPECIAL. Construcciones que se deben mantener en operación inmediatamente después de la ocurrencia de un sismo severo, como los son: hospitales con 50 ó más camas; edificaciones públicas no incluidas en el Grupo I: escuelas, colegios o centros educativos; edificaciones y equipos en instalaciones de generación de energía y cualquier otra edificación que albergue más de 3,000 personas al mismo tiempo: estadios deportivos, centros de convención, entre otras.
+
+d) GRUPO IV. EDIFICACIONES DE OCUPACION NORMAL. Construcciones de ocupación normal que puedan tolerar daños estructurales que las hagan inoperables como consecuencia de un sismo severo, sin llegar al colapso parcial o desplome, tales como son: bancos, hoteles, edificios de oficinas, apartamentos familiares, edificios públicos y restaurantes, no incluidas en los Grupos I, II y III.
+
+e) GRUPO V. EDIFICACIONES NO INCLUIDAS EN LOS GRUPOS ANTERIORES. Construcciones cuyo colapso no induce daños a otras estructuras ni produce pérdidas de vidas humanas, como son: almacenes de productos no tóxicos, edificaciones provisionales para la construcción, entre otras.
+
+CAPÍTULO II CLASIFICACIÓN DE EDIFICACIONES SEGÚN SISTEMA ESTRUCTURAL
