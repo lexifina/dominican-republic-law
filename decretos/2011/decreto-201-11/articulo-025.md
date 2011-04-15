@@ -1,0 +1,1 @@
+Artículo 25. Las estructuras serán analizadas separadamente para dos direcciones ortogonales, con el 100% de las fuerzas sísmicas en una dirección y el 30% en la dirección perpendicular, de manera simultánea, para que produzcan los efectos más desfavorables en los elementos estructurales.
