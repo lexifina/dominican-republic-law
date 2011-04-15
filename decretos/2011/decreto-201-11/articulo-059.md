@@ -1,0 +1,1 @@
+Artículo 59. La fuerza cortante en un elemento “j” del piso “i” considerado, será igual a la suma de la fuerza cortante directa y la fuerza cortante producida por el momento torsor. No deberán ser utilizados en el cálculo los cortantes debidos a la torsión que reduzcan el cortante directo.

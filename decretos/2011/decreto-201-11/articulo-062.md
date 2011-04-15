@@ -1,0 +1,1 @@
+Artículo 62. Los edificios serán diseñados para resistir los efectos producidos por los momentos de vuelco debidos a las fuerzas sísmicas. En cualquier piso “i”, el incremento del momento de vuelco deberá ser distribuido en los muros y pórticos, en la misma forma que la fuerza cortante.
