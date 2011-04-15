@@ -1,0 +1,1 @@
+Artículo 61. La distribución de las fuerzas laterales entre los elementos resistentes, cuando el diafragma es rígido, se hará considerando tres grados de libertad por piso (dos traslaciones perpendiculares entre si y una rotación).
