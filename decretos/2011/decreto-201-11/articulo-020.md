@@ -1,0 +1,1 @@
+Artículo 20. Se permitirá la realización de un análisis de respuesta específica de sitio para cualquier clasificación de sitio; pero el factor de amplificación de base a superficie (calculado en cada período dentro del rango de interés) en ningún caso será menor al especificado en las tablas 4 y 5.
