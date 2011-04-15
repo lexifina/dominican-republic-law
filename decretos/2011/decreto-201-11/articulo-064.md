@@ -1,0 +1,1 @@
+Artículo 64. Para obtener los desplazamientos totales horizontales inelásticos referidos en el Artículo 71, los desplazamientos elásticos causados por las fuerzas sísmicas reducidas serán amplificados por el factor “Cd”, cuyos valores aparecen en la Tabla 8,
