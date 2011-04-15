@@ -1,0 +1,1 @@
+Artículo 98. Para aquellas combinaciones de cargas, que incluyan las fuerzas sísmicas, la capacidad del suelo se podrá incrementar hasta en un 30 %, considerando el efecto de corta duración de la carga.
