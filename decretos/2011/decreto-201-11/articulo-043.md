@@ -1,0 +1,1 @@
+Artículo 43. En edificios cuyas plantas están formadas por paños de losas de diferentes dimensiones, el coeficiente de reducción “øri” se tomará, en cada piso, como el promedio de los “øri” o la unidad.
