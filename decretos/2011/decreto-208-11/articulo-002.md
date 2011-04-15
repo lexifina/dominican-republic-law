@@ -1,0 +1,5 @@
+Artículo 2 – Dicha comisión está integrada de la siguiente manera:
+
+1- El Lic. José Rafael Lantigua, Ministro de Cultura, quien la presidirá 2- El Presidente de la Academia Dominicana de la Historia. 3- El Presidente de la Comisión Permanente de Efemérides Patrias. 4- El Presidente de la Fundación 30 de Mayo. 5- El Presidente de la Fundación Hermanos de la Maza. 6- El Director del Museo Nacional de Historia. 7- El Director del Archivo General de la Nación. 8- Un representante del Ministerio de Educación. 9- Un representante del Ayuntamiento del Distrito Nacional. 10- El Lic. Bernardo Vega, historiador. 11- El Lic. Franklin J. Franco, historiador. 12- El Lic. Eduardo García Michel. 13- La Sra. Carmen Imbert Brugal. 14- La Sra. Lourdes Camilo de Cuello, Viceministra de Patrimonio Cultural.
+
+Artículo. 3 - La referida comisión se encargará de elaborar y desarrollar el programa conmemorativo de la efeméride señalada, tanto durante la semana que comprende el 30 de mayo de 2011, como durante todo el resto del año actual.
