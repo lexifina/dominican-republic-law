@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se autoriza al Capitán de Corbeta Neit Rafael González Tejeda, M. de G., para que pueda aceptar la Medalla Militar de la Escuela Superior de Guerra de la República de Colombia, que le ha sido conferida por el Comandante General de las Fuerzas Militares de dicho país, General Fredy Padilla De León.
