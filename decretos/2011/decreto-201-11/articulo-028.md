@@ -1,0 +1,1 @@
+Artículo 28. Para la determinación de los efectos críticos en la estructura, serán sumadas vectorialmente los efectos de las cargas gravitacionales (carga muerta y sobrecargas) y las fuerzas sísmicas, de acuerdo al Artículo 25, amplificadas por los coeficientes correspondientes, según el Apéndice C, las cuales no estarán en contradicción con el Reglamento de Cargas Mínimas.
