@@ -1,0 +1,1 @@
+Artículo 84. DISTRIBUCIÓN DE MASAS. Si la diferencia de masas en pisos adyacentes excede de un 20 %, se deberá realizar un análisis dinámico; no obstante, se deberá cumplir con el requerimiento del Artículo 67.
