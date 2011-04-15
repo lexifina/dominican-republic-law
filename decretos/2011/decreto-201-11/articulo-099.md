@@ -1,0 +1,1 @@
+Artículo 99. FUNDACIONES CON ZAPATAS AISLADAS. En caso de edificaciones de más de 4 pisos o 12 m de altura, cuyo sistema de fundaciones sea de zapatas aisladas, éstas deberán ser arriostradas en la parte superior, según dos direcciones perpendiculares o casi perpendiculares entre sí, excepto para el caso de suelos tipo A y B.
