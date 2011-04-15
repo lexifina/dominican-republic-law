@@ -1,0 +1,1 @@
+Artículo 67. Si la fuerza cortante basal obtenida utilizando un método dinámico de análisis resultase menor que el 65% del valor asociado al método cuasi-estático de análisis, todas las fuerzas serán amplificadas proporcionalmente, de manera que la fuerza cortante basal ajustada al 65 %.
