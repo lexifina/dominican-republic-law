@@ -1,0 +1,1 @@
+Artículo 86. PISOS SIN VIGAS. Para los fines de este Reglamento, las estructuras compuestas por losas planas o nervadas apoyadas solamente sobre columnas, no se considerarán aptas para resistir solicitaciones sísmicas. Dichas solicitaciones deberán ser soportadas mediante la introducción de núcleos, muros perimetrales u otros elementos sismo-resistentes.

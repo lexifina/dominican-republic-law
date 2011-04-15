@@ -1,0 +1,1 @@
+Artículo 1. OBJETIVO. El presente Reglamento establece los requerimientos mínimos que se deberán cumplir en el análisis y diseño sísmico de todas las estructuras que se erijan en el territorio nacional, para resistir los efectos de movimientos sísmicos, de tal forma que su estructura se mantenga estable, garantizando principalmente la seguridad humana.
