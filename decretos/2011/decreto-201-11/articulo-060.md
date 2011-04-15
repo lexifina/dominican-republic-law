@@ -1,0 +1,1 @@
+Artículo 60. Es obligatorio mantener los valores ein dentro de límites que impidan que el cortante producido por Mti en un elemento sea mayor y de signo opuesto al producido por la fuerza cortante directa. En caso contrario, la estructura deberá ser rediseñada.
