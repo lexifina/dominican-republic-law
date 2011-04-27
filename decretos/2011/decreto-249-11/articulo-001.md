@@ -1,0 +1,1 @@
+Artículo 1. Se modifica el Artículo 7, del Decreto No. 571-09, del 7 de agosto de 2009, para que en lo adelante el denominado Parque Nacional El Conde, pase a denominarse: ´´Parque Nacional Máximo Gómez´´.
