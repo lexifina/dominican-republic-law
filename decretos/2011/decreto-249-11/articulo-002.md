@@ -1,0 +1,1 @@
+Artículo 2. Se modifica el Artículo 12, del Decreto No. 571-09, del 7 de agosto de 2009, para que en lo adelante el denominado Parque Nacional Amina, pase a denominarse: ´´Parque Nacional Picky Lora´´.
