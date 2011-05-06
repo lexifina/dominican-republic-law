@@ -1,0 +1,1 @@
+ARTICULO 2.- El Ministerio de Hacienda notificará a las instituciones del gobierno central, las instituciones descentralizadas y autónomas no financieras y las instituciones publicas de la seguridad social, la factura y su respectivo comprobante de pago.
