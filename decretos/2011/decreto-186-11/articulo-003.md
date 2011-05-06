@@ -1,0 +1,1 @@
+ARTICULO 3.- El Ministerio de Hacienda deberá someter a la Presidencia de la República el Presupuesto General del Estado de la gestión 2011 con los ajustes dispuestos en las medidas de austeridad del gobierno y con los parámetros establecidos en el presente decreto.
