@@ -1,0 +1,1 @@
+ARTICULO 2. Para beneficiarse del monto de la compensación prevista en el Artículo 1 del presente decreto, los transportistas de carga y pasajeros deberán estar debidamente registrados en la Oficina Técnica de Transporte Terrestre (OTTT), la Autoridad Metropolitana de Transporte (AMET), el Ministerio de Turismo y el Ministerio de Obras Públicas y Comunicaciones.
