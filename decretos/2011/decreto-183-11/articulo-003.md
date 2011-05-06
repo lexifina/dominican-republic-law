@@ -1,0 +1,1 @@
+ARTICULO 3. El beneficio otorgado por el presente decreto no podrá ser traspasado por donación, venta o cualquier otra forma a terceras personas, de lo contrario serán pasibles de las sanciones previstas en la Ley 4027, sobre Exoneraciones de Impuestos, de fecha 12 de enero de 1955 y las previstas en las leyes tributarias y arancelarias.
