@@ -1,0 +1,1 @@
+Artículo 1.- Se designa con el nombre de Doctor Arévalo Cedeño Valdez, el edificio del Palacio de Justicia de Higüey, provincia La Altagracia, en reconocimiento a la trayectoria de este meritorio hombre de la judicatura dominicana.
