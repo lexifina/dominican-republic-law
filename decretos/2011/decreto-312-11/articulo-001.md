@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Queda constituida la Unidad Ejecutora del Proyecto de construcción de la sede definitiva de la Academia Dominicana de la Historia y la ampliación del parqueo ubicado entre las calles Padre Billini, Hostos y Arzobispo Meriño, de la Zona Colonial de la ciudad de Santo Domingo en el solar propiedad del Estado dominicano.
