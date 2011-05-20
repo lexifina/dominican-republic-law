@@ -1,0 +1,1 @@
+Artículo 27. TRANSPARENTACION DEL IMPUESTO. A los fines del Literal b) del Artículo 355 del Código, en todos los documentos que amparen las transferencias y servicios deberá figurar el ITBIS separado del precio, incluso en las transferencias al consumidor final.
