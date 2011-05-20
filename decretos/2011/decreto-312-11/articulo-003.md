@@ -1,0 +1,1 @@
+ARTÍCULO 3.- El Gobierno dominicano aportará y canalizará los fondos necesarios para la construcción de este proyecto en partidas regulares procedentes del presupuesto anual de la Presidencia de la República, y la Unidad Ejecutora manejará esos fondos a través de una cuenta especializada aperturada en el Banco de Reservas de la República Dominicana.
