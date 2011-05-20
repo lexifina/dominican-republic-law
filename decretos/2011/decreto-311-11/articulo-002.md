@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Esta comisión dirigirá y coordinará todas las actividades relacionadas con la conmemoración del 50 aniversario del tiranicidio, para lo cual creará su propia estructura de trabajo y dirección, haciendo las recomendaciones pertinentes al Poder Ejecutivo, quien dará todo el respaldo necesario para que los actos programados al efecto alcancen su mayor esplendor.
