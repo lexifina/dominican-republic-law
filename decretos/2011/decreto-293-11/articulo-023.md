@@ -1,0 +1,3 @@
+Artículo 23. ADMINISTRACION DEL IMPUESTO. Este impuesto será administrado por la Dirección General de Impuestos Internos; en consecuencia, todas las normas dictadas por ésta tendrán efecto para su aplicación y administración, aún en el ITBIS recaudado por la Dirección General de Aduanas.
+
+Párrafo: La Dirección General de Aduanas deberá indicar en los formularios de importación, la suma del valor aduanero y los impuestos de importación que sirven para determinar la base imponible. El formulario deberá contener además, la tasa, el impuesto determinado, nombre completo y firma del funcionario responsable.
