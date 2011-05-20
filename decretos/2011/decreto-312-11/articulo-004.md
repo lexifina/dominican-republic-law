@@ -1,0 +1,1 @@
+ARTÍCULO 4.- La Unidad Ejecutora rendirá periódicamente informes de progreso a la Presidencia de la República por la vía del Ministerio Administrativo de la Presidencia, copia de los cuales serán remitidos a la Contraloría General de la República para los fines corresponda.
