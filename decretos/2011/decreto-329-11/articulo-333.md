@@ -1,0 +1,1 @@
+Artículo 333.- Todos los ingredientes deben llegar en envases sellados desde su origen, perfectamente identificados, con la información de composición, lote, fecha de vencimiento, manejo recomendado, procedencia, condiciones de almacenamiento y dosis recomendada.

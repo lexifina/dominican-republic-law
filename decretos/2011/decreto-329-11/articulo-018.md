@@ -1,0 +1,1 @@
+Artículo 18.- Todos los caminos internos del establecimiento deben ser pavimentados o poseer una capa de rodamiento impermeable. Los espacios adyacentes deben impermeabilizarse o en su defecto revestirlos de grama.

@@ -1,0 +1,1 @@
+Artículo 340.- El proceso para masajear la carne para jamón y el curado de la misma debe realizarse bajo refrigeración para garantizar la calidad de los productos y reducir la posible contaminación bacteriana.
