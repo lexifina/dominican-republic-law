@@ -1,0 +1,1 @@
+Artículo 478.- Los bulbos o sondas indicadoras y registradoras de temperatura, temperatura/tiempo o sondas de control deberán ser insertadas directamente en el autoclave de tal manera que el vapor no los golpee directamente.

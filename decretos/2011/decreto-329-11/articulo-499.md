@@ -1,0 +1,1 @@
+Artículo 499.- Cuando el proceso es inferior que el programado o cuando uno de los factores críticos no cumple con los requerimientos especificados para dicho factor, se considera que existe desviación en el procesamiento. Cuando esto sucede, las desviaciones deben ser manejadas bajo un programa de control del establecimiento para tal fin.

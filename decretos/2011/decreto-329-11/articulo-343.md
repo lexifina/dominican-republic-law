@@ -1,0 +1,1 @@
+Artículo 343.- Cuando se masajee carne para la producción de jamones sin el agregado de féculas y proteínas se podrá trabajar a una temperatura máxima de hasta 80 C o 460 F, usando las féculas y proteínas deberá trabajarse a menos temperatura hasta 50 C o 410 F para evitar la formación de gas y mejorar las condiciones de rendimiento final de los jamones.
