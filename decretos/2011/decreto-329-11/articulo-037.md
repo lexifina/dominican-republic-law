@@ -1,0 +1,1 @@
+Artículo 37.- Las instalaciones eléctricas para luz y para los equipos estarán diseñadas con materiales aprobados y respetando las medidas de seguridad industrial correspondientes. Todos los equipos de trabajo, así como las máquinas y herramientas que sean accionadas eléctricamente, estarán polarizados a tierra.

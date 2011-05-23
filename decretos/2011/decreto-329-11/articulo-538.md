@@ -1,0 +1,1 @@
+Artículo 538.-La etiqueta mostrará una declaración de los ingredientes del producto si es fabricado de dos de ellos o más y tales ingredientes serán enumerados por sus nombres comunes o acostumbrados en el orden descendente de sus proporciones.

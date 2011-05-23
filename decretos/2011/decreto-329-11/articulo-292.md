@@ -1,0 +1,1 @@
+Artículo 292.- Si el Programa Nacional de Control de Patógenos requiere modificaciones antes del año estipulado para su revisión, el Departamento de Control de Riesgos en Alimentos y Bebidas en conjunto con el o los laboratorios autorizados podrán realizarlas, debiendo justificar y documentar los cambios requeridos.
