@@ -1,0 +1,1 @@
+Artículo 90.- Las cámaras frigoríficas deben estar permanentemente limpias, sin deterioros y ser desinfectadas con soluciones antisépticas o cualquier otro medio aprobado. La limpieza y desinfección se efectuará cada vez que lo determine el Servicio de Inspección y en el transcurso de cualquiera de estas operaciones, las cámaras deben estar vacías.

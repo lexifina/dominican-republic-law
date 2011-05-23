@@ -1,0 +1,1 @@
+Artículo 251.- El Servicio de Inspección dispondrá de inmediato de los animales caídos, determinando en cada caso si se requiere enviar muestras del sistema nervioso central, siguiendo lo relacionado a animales sospechosos de EEB a que se refiere este Reglamento.

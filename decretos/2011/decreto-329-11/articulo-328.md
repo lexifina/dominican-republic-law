@@ -1,0 +1,1 @@
+Artículo 328.- Cuando la carne usada como materia prima provenga de otro establecimiento autorizado o país, deberá acompañarse de la documentación oficial correspondiente que garantiza su origen. El área de recepción deberá ser adecuada para ese fin y garantizar la inocuidad del producto.
