@@ -1,0 +1,1 @@
+Artículo 352.- Existen varios sistemas de cocimiento de jamones permitiéndose los de cocimiento en tanques de agua hechos en acero inoxidable. Estos tanques deben tener tapas herméticas, contar con válvulas termorreguladoras o termostatos, válvulas solenoide de vapor, garantizando así el adecuado control de la temperatura para el cocimiento.

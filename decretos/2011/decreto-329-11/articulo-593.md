@@ -1,0 +1,1 @@
+Artículo 593.- El material de empaque debe ir acompañado al momento de entrar a un establecimiento autorizado por una garantía o declaración de seguridad del suplidor por escrito que corresponda a la fábrica o firma comercial que lo distribuye. La garantía estará limitada a cada embarque y para cada producto en particular.
