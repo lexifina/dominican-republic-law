@@ -1,0 +1,1 @@
+Artículo 472.- Equipo fijo. Para el llenado de recipientes flexibles y cuando se usan recipientes semirrígidos, el equipo fijo debe estar diseñado para asegurar que la parte más delgada del recipiente lleno no exceda lo especificado en el programa de proceso y que los recipientes no sean desplazados y trasladen o descansen uno sobre el otro durante el proceso térmico.

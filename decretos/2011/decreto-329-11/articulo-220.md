@@ -1,0 +1,1 @@
+Artículo 220.- Cuando se trate de faenamiento para determinadas colectividades religiosas reconocidas o constituidas de conformidad a la ley, se podrán utilizar los métodos rituales aceptados por el Servicio de Inspección para tales colectividades.

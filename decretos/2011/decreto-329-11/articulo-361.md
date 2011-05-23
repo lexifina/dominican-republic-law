@@ -1,0 +1,1 @@
+Artículo 361.- Se permite el uso de una bolsa o lamina de polietileno para el envasado al vacío. En caso que lo requiera, antes del procedimiento de envasado al vacío se puede autorizar lavar la superficie del jamón con solución de sal con acido ascórbico u otras sustancias como estabilizadores del color.
