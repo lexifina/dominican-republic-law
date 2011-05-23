@@ -1,0 +1,1 @@
+Artículo 206 .- Es obligatorio el uso de bota de hule u otro material impermeable autorizado por el Departamento de Control de Riesgos en Alimentos y Bebidas. Antes de comenzar las tareas de cada día las botas deben estar perfectamente limpias.
