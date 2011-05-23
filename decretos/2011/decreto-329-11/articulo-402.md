@@ -1,0 +1,1 @@
+Artículo 402.- Queda prohibido en los establecimientos la tenencia o uso de aserrín de madera salvo el destinado a ser quemado en los ahumaderos. Igualmente queda prohibido la tenencia o uso de cáscara de arroz o productos similares.

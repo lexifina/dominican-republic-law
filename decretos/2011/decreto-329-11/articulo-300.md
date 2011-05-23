@@ -1,0 +1,1 @@
+Artículo 300.- Para la reinspección de la carne deshuesada se designará un área dentro de la sala de deshuese con una mesa y el equipo necesario para la misma y estará cerca de un lavamanos y esterilizador para poder higienizar el equipo y el instrumental que se utilice.
