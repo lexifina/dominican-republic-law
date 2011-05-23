@@ -1,0 +1,1 @@
+Artículo 315.- Durante el transporte de la carne y productos cárnicos el interior de la caja del vehículo debe mantener una temperatura no superior a 10ºC o 500F y la temperatura de la carne refrigerada no debe superar los 7ºC. O 450F.

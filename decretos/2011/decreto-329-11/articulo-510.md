@@ -1,0 +1,1 @@
+Artículo 510.- El establecimiento designará personal calificado para observar diariamente los recipientes bajo incubación y el inspector será notificado cuando se observen recipientes anormales. Estos deben enfriarse para tomar la decisión final. Para cada prueba de incubación se deben mantener registros con copias y con los datos mínimos que puedan identificar el lote.

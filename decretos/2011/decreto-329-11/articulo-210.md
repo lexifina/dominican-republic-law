@@ -1,0 +1,1 @@
+Artículo 210.- El personal obrero de los establecimientos debe contar con vestidores y baños apropiados, los cuales estarán separados por sexos y construidos de acuerdo con las normas establecidas en el presente Reglamento.
