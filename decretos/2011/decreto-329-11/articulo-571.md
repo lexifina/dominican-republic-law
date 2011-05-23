@@ -1,0 +1,1 @@
+Artículo 571.- El Grupo 1 mostrado en el cuadro del artículo anterior comprende productos en pedazos separados que no excedan de 6 pulgadas de espesor o arreglados en estantes separados con capas que no excedan 6 pulgadas de profundidad, o almacenados en cajas que no excedan 6 pulgadas de profundidad o arreglados en bloques sólidamente congelados que no excedan 6 pulgadas.

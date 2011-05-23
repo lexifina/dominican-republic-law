@@ -1,0 +1,1 @@
+Artículo 309.- El personal asignado a las tareas de carga y descarga de los productos, y subproductos cárnicos, debe cumplir con los artículos sobre higiene general del personal descrito en este Reglamento.

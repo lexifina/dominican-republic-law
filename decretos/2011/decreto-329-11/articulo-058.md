@@ -1,0 +1,1 @@
+Artículo 58.- El Departamento de Control de Riesgos en Alimentos y Bebidas, exigirá la presentación de planos de obras sanitarias, con el fin de reconocer el recorrido de las cañerías y desagües en todas las áreas del establecimiento.

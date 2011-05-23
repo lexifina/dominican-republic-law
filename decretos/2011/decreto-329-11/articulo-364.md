@@ -1,0 +1,1 @@
+Artículo 364.- En los cuartos de maduración y secaderos de salami debe mantenerse el control de la temperatura, de la humedad y de la velocidad del aire como factores críticos para la maduración y secado de productos embutidos crudos.

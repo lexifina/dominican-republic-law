@@ -1,0 +1,1 @@
+Artículo 103.- Los envases destinados a productos comestibles no podrán depositarse a una altura no menor de quince (15) centímetros del suelo, en un área permanentemente limpia, libre de insectos y roedores. También queda prohibido depositar simultáneamente en un mismo ambiente productos comestibles y no comestibles.
