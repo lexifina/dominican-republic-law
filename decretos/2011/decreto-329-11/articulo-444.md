@@ -1,0 +1,1 @@
+Artículo 444.- Los embutidos cocidos son: Frankfurter, Frank, furter, hot dog (salchicha), weiner, vienna, bologna (mortadela), garlic bologna (mortadela con ajo), knockwurst y productos cocidos similares.

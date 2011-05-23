@@ -1,0 +1,1 @@
+Artículo 313.- No podrán transportarse simultáneamente carnes de distintas especies cuando alguna de ellas pueda transmitir olor a las restantes. Podrán transportarse juntos, productos terminados envasados y de igual temperatura de conservación.

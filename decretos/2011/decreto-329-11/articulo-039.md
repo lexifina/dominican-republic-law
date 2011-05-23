@@ -1,0 +1,1 @@
+Artículo 39.- Los equipos, utensilios e instalaciones accesorias utilizados para industrializar los alimentos, en particular aquellos que entren en contacto directo con los productos o sus materias primas, deben estar construidos con acero inoxidable u otro material resistente a la corrosión y de fácil limpieza.

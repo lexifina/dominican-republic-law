@@ -1,0 +1,1 @@
+Artículo 215.- Cuando el Inspector observe en algún momento que los animales están siendo tratados de forma inadecuada en contra de lo estipulado en este reglamento, deberá informar al encargado del establecimiento el incidente y asegurase que se tomen las medidas necesarias para evitar su recurrencia.

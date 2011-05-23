@@ -1,0 +1,1 @@
+Artículo 319.- Las características de construcción incluyendo la de las paredes, pisos, desagües, iluminación, ventilación, lavamanos, esterilizadores deben cumplir con lo ya estipulado en este Reglamento.
