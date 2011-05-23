@@ -1,0 +1,3 @@
+Artículo 479.- Debe existir un medio que prevenga que la mezcla aire/vapor forme bolsas de baja temperatura. La eficiencia del sistema de circulación debe ser documentada por datos de distribución de calor u otra documentación dada por la autoridad en proceso y los mismos se mantendrán en los archivo del establecimiento y estar disponibles al Servicio de Inspección para su revisión. El sistema de circulación debe tener un sistema de alarma que alerte al operador cuando no funcione, además, debe revisarse de manera que garantice su adecuado funcionamiento. Debido a la gran variedad de diseños, se debe pedir al fabricante referencias de los detalles de instalación, operación y control.
+
+CAPITULO IV COCINA ATMOSFÉRICA.

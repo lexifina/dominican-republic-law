@@ -1,0 +1,1 @@
+Artículo 102.- Los depósitos de aditivos deben estar instalados en un local independiente dentro del establecimiento. La sala de aditivos debe disponer de una estantería con cajones, o recipientes inoxidables y de fácil limpieza, para clasificación y depósito de los aditivos.
