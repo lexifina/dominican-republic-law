@@ -1,0 +1,1 @@
+Artículo 521.- Estofados de carne (Meat Stews). Guisos de carnes tales como "Estofado de res" deberán contener no menos del 25% de carne de la especie nombrada en el rótulo y computada sobre el peso de la carne fresca. Carne deshuesada separada mecánicamente puede ser usada si proviene de establecimientos autorizados.
