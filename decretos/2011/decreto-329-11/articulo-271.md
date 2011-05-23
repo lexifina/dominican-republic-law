@@ -1,0 +1,1 @@
+Artículo 271.- Cuando se presenten necrosis de las pezuñas en el ganado bovino sin complicaciones, se condenarán únicamente las partes afectadas. Pero si con la necrosis de las pezuñas se presenta septicemia o caquexia, la canal será decomisada y destinada al digestor.

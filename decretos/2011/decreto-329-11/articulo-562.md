@@ -1,0 +1,1 @@
+Artículo 562.- A todos los productos que contengan tejido muscular de cerdo se le debe realizar un tratamiento para la eliminación de la triquina a excepción de aquellos que sufren un proceso de cocimiento suficiente que asegure su destrucción, sea este realizado por el consumidor o en su elaboración.

@@ -1,0 +1,1 @@
+Artículo 295.- Los compuestos químicos a analizar en las carnes serán los: órganoclorinados, órgano-fosforados, antibióticos, sulfas, contaminantes químicos, antiparasitarios, anabólicos, piretroides y metales pesados, además se identificará el tejido de donde procederá la muestra.
