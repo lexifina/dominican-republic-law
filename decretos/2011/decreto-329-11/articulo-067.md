@@ -1,0 +1,1 @@
+Artículo 67.- Cuando se utilice agua no potable para los fines autorizados por este reglamento, los depósitos estarán netamente separados y los circuitos de distribución serán distintos y ejecutados en forma tal que ni aun accidentalmente pueda mezclarse con el agua potable.
