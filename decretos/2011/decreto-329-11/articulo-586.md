@@ -1,0 +1,1 @@
+Artículo 586.- Pizzas con carne o embutidos. Es un producto de carne sobre una base de pan, con salsa de tomate y queso. Deberá contener carne cocida preparada con no menos del 15% de carne cruda o el 12% del embutido cocido o 10% de embutido seco. Se permite el uso de carne deshuesada separada mecánicamente.

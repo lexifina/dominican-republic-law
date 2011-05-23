@@ -1,0 +1,1 @@
+Artículo 535.-Todos los productos serán etiquetados de una manera que describan precisamente su identidad y composición. El nombre del producto especificará la identidad del producto (por ejemplo, emulsificado, finamente picado, etc.), y el nombre de la especie. Si el producto está cocinado, así será etiquetado.

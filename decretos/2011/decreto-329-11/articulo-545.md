@@ -1,0 +1,1 @@
+Artículo 545.-El peso neto marcado en los recipientes de productos deberá ser el peso neto de los productos sin incluir los pesos de los materiales de embalajes mojados o secos y los materiales de envoltura.
