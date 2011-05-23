@@ -1,0 +1,1 @@
+Artículo 150.- El Plan de autocontrol HACCP, POES y BPM será firmado y fechado por la persona con toda la autoridad en el establecimiento o por un representante de alto nivel del mismo. Será firmado y fechado al inicio de su implementación, validaciones anuales y cuando se realice cualquier modificación.

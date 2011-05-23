@@ -1,0 +1,1 @@
+Artículo 362.- En las cámaras de enfriamiento los productos deben estar colgados holgadamente en carros transportadores o colocados en bandejas plásticas perforadas. Debiendo estos permanecer no menos de 12 horas en ellas.
