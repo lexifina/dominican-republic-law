@@ -1,0 +1,1 @@
+Artículo 151.- El Departamento de Control de Riesgos en Alimentos y Bebidas a través del Servicio de Inspección realizará revisiones y auditorias diarias del buen funcionamiento de los sistemas de autocontrol. Para estas revisiones el sistema contará con un manual de procedimientos aplicado para evaluar el Plan HACCP POES y BPM.

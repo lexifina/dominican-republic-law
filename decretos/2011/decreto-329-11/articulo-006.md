@@ -1,0 +1,1 @@
+Artículo 6.- Corresponde al Ministerio de Salud Pública y Asistencia Social, a través de la Dirección General de Salud Ambiental, emitir procedimientos y coordinar con la participación del sector privado y otras instituciones del sector público las acciones para el aseguramiento de la calidad e inocuidad de las carnes y productos cárnicos.

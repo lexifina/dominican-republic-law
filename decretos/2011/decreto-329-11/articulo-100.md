@@ -1,0 +1,1 @@
+Artículo 100.- En los depósitos de envases, los pisos, paredes y techos deben ser en su totalidad construidos de material impermeable. Las ventanas y cualquier otra abertura deben estar protegidas con telas metálicas de 1/ 16 de pulgada.

@@ -1,0 +1,1 @@
+Artículo 176.- Proporcionar locales adecuados a juicio del Servicio de Inspección, para la recepción y depósito de materias primas procedentes de otros establecimientos que deban ser reinspeccionadas.

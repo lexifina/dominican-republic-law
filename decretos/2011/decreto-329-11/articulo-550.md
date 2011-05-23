@@ -1,0 +1,1 @@
+Artículo 550.-Todo producto enlatado será clara y permanentemente marcado con un código u otro sistema definido. Este tendrá la información de la identidad del contenido y la fecha de enlatado. Los productos envasados en recipientes de vidrio, en los que no se requiere estén marcados con la fecha de envasado, si tal información aparece en el embalaje.
