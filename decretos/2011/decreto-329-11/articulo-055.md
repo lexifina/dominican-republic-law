@@ -1,0 +1,1 @@
+Artículo 55.- Si el establecimiento requiere modificar el uso de los colores establecidos en este Reglamento deberá solicitarlo por escrito al Encargado del Departamento de Control de Riesgos en Alimentos y Bebidas para su aprobación.

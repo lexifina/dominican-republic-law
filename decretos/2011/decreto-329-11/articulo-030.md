@@ -1,0 +1,1 @@
+Artículo 30.- En el encuentro de las paredes con los pisos, techos y paredes entre sí, el ángulo que forman estos será redondeado en forma cóncava para facilitar la limpieza, desinfección y evitar el depósito de suciedad.

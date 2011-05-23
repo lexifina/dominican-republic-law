@@ -1,0 +1,1 @@
+Artículo 600.- La entrada o admisión de productos y subproductos cárnicos al país será a través del Ministerio de Salud Pública y Asistencia Social y del Ministerio de Agricultura, quienes serán las autoridades responsables de establecer los procedimientos correspondientes y para lo cual cada uno de ellos tiene sus atribuciones respectivas.

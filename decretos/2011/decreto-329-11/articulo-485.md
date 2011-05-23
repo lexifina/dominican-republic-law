@@ -1,0 +1,1 @@
+Artículo 485.- El agua de enfriamiento de las latas que se han reciclado o rehusado deben manejarse en sistemas que para eso fueron diseñados, operados y mantenidos, de tal manera que no haya crecimiento de microorganismos, materias orgánicas ni otras materias.
