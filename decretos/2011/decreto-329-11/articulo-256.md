@@ -1,0 +1,1 @@
+Artículo 256.- Todo animal considerado por el Servicio de Inspección como sospechoso será marcado con una chapa en la oreja, emblema o marca visible para su identificación en los corrales o si a éste se le ha permitido ingresar a la sala de sacrificio al final del día.

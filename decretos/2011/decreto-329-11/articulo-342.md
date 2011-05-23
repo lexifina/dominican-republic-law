@@ -1,0 +1,1 @@
+Artículo 342.- Cuando se usen equipos para masajear (de los denominados tumblers) debe tenerse especial cuidado en la higiene de la maquina y que la temperatura de la carne en el proceso sea lo suficientemente baja para evitar la contaminación no sobrepasando los 500 F o 100 C.

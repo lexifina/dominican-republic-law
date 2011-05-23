@@ -1,0 +1,1 @@
+Artículo 525.- Frijoles con frankfurters en salsa, repollo agrio (sauerkraut) con wieners y jugo y productos similares. Estos deberán contener no menos del 20% de frankfurters o wieners computado sobre el peso del embutido ahumado y cocido antes de juntarlos con los frijoles o el repollo agrio (sauerkraut).

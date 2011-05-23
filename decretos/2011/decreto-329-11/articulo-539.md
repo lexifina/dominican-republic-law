@@ -1,0 +1,1 @@
+Artículo 539.-Todos los ingredientes de uso no restringidos, que se encuentren presentes en los productos en cantidades individuales de 2% o menos por peso, pueden ser enumerados en la declaración de ingredientes en orden descendente de predominancia.
