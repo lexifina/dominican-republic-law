@@ -1,0 +1,1 @@
+Artículo 576.-Los equipos para medir la temperatura de las cámaras de refrigeración usadas en el tratamiento para la destrucción de la triquina deben ser exactos y estarán colocados en un nivel más alto al que éstos estén almacenados y alejados de los serpentines o del equipo de refrigeración.

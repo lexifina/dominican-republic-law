@@ -1,0 +1,1 @@
+Artículo 450.- Los embutidos cocidos no deberán estar rotulados con términos como "todo de carne" o "todo de (especies)" o de otra forma para indicar que no contienen ingredientes cárnicos o que están preparados con carne solamente.
