@@ -1,0 +1,1 @@
+Artículo 149.- Toda la documentación debe estar disponible, en el establecimiento, para ser verificada por el Servicio de Inspección o las autoridades del Departamento de Control de Riesgos en Alimentos y Bebidas que lo soliciten, y deben de resguardarse por lo menos dos (2) años estando todos éstos documentos debidamente firmados y fechados.

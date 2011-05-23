@@ -1,0 +1,1 @@
+Artículo 304.- Todos los procedimientos, formularios, clasificaciones y la evaluación de criterios para la determinación de los resultados, se describirán en un manual de procedimiento donde se le detalle claramente al inspector como realizar la reinspección.

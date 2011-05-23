@@ -1,0 +1,1 @@
+Artículo 64.- Cada seis (6) meses como mínimo, el establecimiento debe realizar un análisis químico y cada treinta (30) días un bacteriológico que permita apreciar al Departamento de Control de Riesgos en Alimentos y Bebidas, las características del agua en uso respecto a su potabilidad.
