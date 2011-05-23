@@ -1,0 +1,1 @@
+Artículo 426.- Cuando en el jamón de lomo de cerdo no se utilizan los nitritos o nitratos o ambos, la aplicación de sal deberá ser en cantidad suficiente para asegurar que el producto terminado tenga una salmuera con una concentración no menor del 10% o una actividad de agua de no más del 0.92.
