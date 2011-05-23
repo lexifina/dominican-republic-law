@@ -1,0 +1,1 @@
+Artículo 395.- El Departamento de Control de Riesgos en Alimentos y Bebidas podrá autorizar la inclusión de la clasificación de otros productos que no se aparten íntegramente de las exigencias establecidas en este Titulo. A tales efectos debe presentarse una monografía con la descripción del producto, su forma de elaboración y componentes utilizados.

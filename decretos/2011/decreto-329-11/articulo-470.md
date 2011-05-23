@@ -1,0 +1,1 @@
+Artículo 470.- Distribución de calor. Los datos sobre la distribución de calor o cualquier otra documentación del fabricante del equipo o de la autoridad en proceso que demuestren la uniformidad de la distribución del calor dentro del autoclave deberán ser mantenidos en el establecimiento en archivo y estar disponibles al Servicio de Inspección para su revisión.

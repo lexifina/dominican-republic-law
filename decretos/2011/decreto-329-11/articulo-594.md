@@ -1,0 +1,1 @@
+Artículo 594.- La certificación o garantía de los materiales de empaque que se reciban en un establecimiento autorizado debe contener la información requerida por la autoridad competente para su uso en alimentos.

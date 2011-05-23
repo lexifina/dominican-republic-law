@@ -1,0 +1,1 @@
+Artículo 325.- Los techos de las áreas de cocción deben estar construidos a mayor altura que los de las demás áreas y debe existir un sistema eficiente para eliminar los vapores, humo y el aire caliente que se produce allí.
