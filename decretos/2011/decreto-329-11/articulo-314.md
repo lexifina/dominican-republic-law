@@ -1,0 +1,1 @@
+Artículo 314.- Los vehículos o contenedores que llegan a puertos, aeropuertos o pasos fronterizos con productos y subproductos cárnicos deberán estar acompañados con la documentación sanitaria oficial y requerirán la inspección del Ministerio de Salud Pública y Asistencia Social destacada en los mismos, la cual deberá ser notificada con una anticipación mínima de 24 horas.

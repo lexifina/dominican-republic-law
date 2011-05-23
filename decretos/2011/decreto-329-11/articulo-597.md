@@ -1,0 +1,1 @@
+Artículo 597.- Si el establecimiento utiliza materiales de empaque sin la garantía del suplidor o sin la información necesaria para su uso, el Servicio de Inspección podrá retener o rechazar el lote de material de empaque que corresponda o el producto en el que fue envasado el mismo, pues pude representar un peligro para la salud del consumidor.
