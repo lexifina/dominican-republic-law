@@ -1,0 +1,1 @@
+Artículo 488.- Las fajas transportadoras de latas deben ser de material no poroso y construido de tal manera que no retarden, golpeen o dañen las latas. Minimizar las abrasiones especialmente en el área de sellado. Las latas no deben permanecer estacionadas en la faja transportadora.

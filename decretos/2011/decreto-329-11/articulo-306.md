@@ -1,0 +1,1 @@
+Artículo 306.- En relación a los medios de transporte de carnes y subproductos destinados al consumo humano, el establecimiento solo permitirá el ingreso de estos vehículos si los mismos cuentan con la autorización del Ministerio de Salud Pública y Asistencia Social que los habilita para esa actividad.
