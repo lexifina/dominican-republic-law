@@ -1,0 +1,1 @@
+Artículo 245.- Los animales que presenten síntomas de enfermedades infecto-contagiosas, enfermedades exóticas o de importancia sanitaria y económica para el país deben ser sacrificados y enviados al digestor o incinerador.
