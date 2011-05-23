@@ -1,0 +1,1 @@
+Artículo 454.- La carne para almuerzo (luncheon meat). Es un producto curado, cocido, hecho de carne picada y se puede usar carne deshuesada separada mecánicamente. Para facilitar el picado o la mezcla se permite agregar agua o hielo en una cantidad que no exceda del 3% del total de los ingredientes.
