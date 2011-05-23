@@ -1,0 +1,1 @@
+Artículo 310.- Los utensilios y otros instrumentos utilizados en los medios de transporte, responderán a las exigencias mencionadas en el presente reglamento. Los elementos auxiliares para el mantenimiento mecánico y de limpieza del vehículo, no podrán depositarse en la caja de carga.

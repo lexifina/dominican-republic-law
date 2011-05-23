@@ -1,0 +1,1 @@
+Artículo 572.-El Grupo 2 mostrado en el cuadro del Artículo 570 comprende los productos en piezas, capas o en recipientes en los cuales el espesor excede de las 6 pulgadas pero no de 27 pulgadas, así mismo los productos en recipientes incluidos barriles, toneles, cubetas y cajas que tengan un espesor que no exceda las 27 pulgadas.

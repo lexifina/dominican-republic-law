@@ -1,0 +1,1 @@
+Artículo 609.- Las violaciones a los preceptos de este reglamento y demás disposiciones que emanen del mismo, serán sancionadas por el Ministerio de Salud Pública y Asistencia Social a través de la Dirección General de Salud Ambiental, sin perjuicio de lo que corresponde a los tribunales de justicia, cuando sean constitutivos de delito.

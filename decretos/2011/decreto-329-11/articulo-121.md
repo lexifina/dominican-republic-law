@@ -1,0 +1,1 @@
+Artículo 121.- Los animales deberán permanecer en estos corrales por un tiempo razonable antes del faenamiento, para permitir la inspección ante-mortem, si el ganado permanece por alguna circunstancia por un lapso superior a 24 horas, se le deberá proveer de alimentos. En ningún caso los animales podrán permanecer sin ser faenados por un tiempo superior a 48 horas.
