@@ -1,0 +1,1 @@
+Artículo 606.- Cuando un país cambie su estatus sanitario o se produzca alguna modificación de sus sistemas que afecten la equivalencia, las autoridades competentes estarán facultadas a suspender en cualquier momento las importaciones de los productos de ese país hasta que se demuestre que no existe ningún riesgo sanitario y que las nuevas medidas siguen siendo equivalentes.

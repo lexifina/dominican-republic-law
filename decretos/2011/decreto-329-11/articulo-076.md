@@ -1,0 +1,1 @@
+Artículo 76.- Los establecimientos contarán con un local independiente, o un sistema adecuado, para almacenar los desechos. Su diseño evitará la emanación de olores, salida de líquidos y el acceso de insectos, roedores y animales domésticos.

@@ -1,0 +1,1 @@
+Artículo 598.- El establecimiento debe asegurase de que el material de empaque usado para los productos llegue libre de polvo, humedad y es indispensable que lleguen en su empaque original y libre de roturas.
