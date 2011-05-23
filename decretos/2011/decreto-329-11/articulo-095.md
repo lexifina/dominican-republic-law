@@ -1,0 +1,1 @@
+Artículo 95.- Todo establecimiento que reciba del exterior suministro energético, debe tener su propio generador de electricidad; el generador debe estar localizado lejos de las dependencias donde se manipulen productos comestibles.

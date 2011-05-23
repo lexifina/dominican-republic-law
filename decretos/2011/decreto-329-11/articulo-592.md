@@ -1,0 +1,1 @@
+Artículo 592.- El material de empaque usado para los productos comestibles no debe contener en su composición ninguna sustancia venenosa o cualquier otra sustancia que se desprenda y cause una alteración del producto o un problema a la salud del consumidor.

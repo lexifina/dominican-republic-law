@@ -1,0 +1,1 @@
+Artículo 105.- El Departamento de Control de Riesgos en Alimentos y Bebidas podrá aprobar los establecimientos con Servicio de Inspección, cuando lo considere conveniente, un laboratorio calificado para efectuar los exámenes microbiológicos que se juzguen necesarios para garantizar la inocuidad de los productos.

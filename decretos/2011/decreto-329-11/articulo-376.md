@@ -1,0 +1,1 @@
+Artículo 376.- Las especias que ingresan al cuarto de molienda vienen del almacén general de ingredientes secos y aditivos del establecimiento del cual sus condiciones ya fueron descritas en el Título V del presente reglamento. No se permite el ingreso directo de las especias desde el exterior a este cuarto sin previamente haber sido depositadas en el almacén general.

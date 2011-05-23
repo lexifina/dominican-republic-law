@@ -1,0 +1,1 @@
+Artículo 299.- La reinspección de la carne ya deshuesada es un procedimiento obligatorio que debe realizar el Servicio de Inspección. La carnes será muestreada en forma aleatoria para garantizar la calidad y sanidad de los productos que se obtienen en la sala de deshuese y elaboración de carne. No aplicará a cortes grandes.
