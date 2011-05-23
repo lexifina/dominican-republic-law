@@ -1,0 +1,1 @@
+Artículo 42.- Los equipos que entran en contacto directo con la carne deben contar con un dispositivo especial, ya sea manual o mecánico, para que previo a un nuevo uso, sean perfectamente higienizados (limpieza y desinfección).

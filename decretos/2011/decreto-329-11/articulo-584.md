@@ -1,0 +1,1 @@
+Artículo 584.-El Servicio de Inspección podrá aprobar o rechazar el equipo que el establecimiento este utilizando para las mediciones de temperatura, concentración de sal, tiempo u otros en cualquiera de los métodos que se utilicen y podrá solicitar su reemplazo, con la consecuencia de suspender o rechazar el tratamiento que se esté realizando de acuerdo al tratamiento permitido.
