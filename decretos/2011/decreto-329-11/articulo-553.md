@@ -1,0 +1,3 @@
+Artículo 553.-Cuando un establecimiento tiene la necesidad de reetiquetar algún producto, debido a que las etiquetas se han mutilado o dañado, o que por cualquier otra razón necesiten ser reetiquetados, deberá realizar una solicitud por escrito al Departamento de Control de Riesgos en Alimentos y Bebidas, con las razones de su pedido y la cantidad de etiquetas requeridas. Las etiquetas para dichos productos no podrán sacarse del establecimiento autorizado hasta que no haya recibido el permiso del Departamento. El reetiquetado se hará bajo la supervisión de un Inspector Oficial.
+
+TITULO XXXV INFORMACION NUTRICIONAL

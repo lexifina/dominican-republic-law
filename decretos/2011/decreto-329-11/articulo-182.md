@@ -1,0 +1,1 @@
+Artículo 182.- Estos sellos podrán contener abreviaturas para la identificación, siendo éstas previamente aprobadas por el Ministerio de Salud Pública y Asistencia Social, y tendrán la misma vigencia y vigor que el sello de inspección aprobado.
