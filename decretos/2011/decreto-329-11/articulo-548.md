@@ -1,0 +1,1 @@
+Artículo 548.-El establecimiento debe realizar pruebas de confiabilidad de su sistema de pesaje en forma periódica y podrá contar con una certificación de una firma comercial autorizada o reconocida para ello.
