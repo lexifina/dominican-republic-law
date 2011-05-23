@@ -1,0 +1,1 @@
+Artículo 152.- La Dirección General de Salud Ambiental a través del Departamento de Control de Riesgos en Alimentos y Bebidas es el encargado de aprobar y validar anualmente los Planes de autocontrol HACCP, POES y BPM de los establecimientos aprobados y de aquellos que requieren su aprobación.

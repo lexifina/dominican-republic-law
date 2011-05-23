@@ -1,0 +1,1 @@
+Artículo 528.- Pastel de carne (Meat pie) .Deberá contener carne de la especie especificada en el rótulo en una cantidad no menor del 25% de todos los ingredientes, incluyendo la masa del pastel y deberá estar computada sobre la base de la carne fresca no cocida.

@@ -1,0 +1,1 @@
+Artículo 192.- Las marcas y rótulos que se utilicen en los envases inmediatos o en los embalajes y los sellos de las canales o partes de estas podrán cambiarse de acuerdo a los requerimientos de un país donde se desee exportar el producto y deberán ser aprobadas antes de su uso por el Departamento de Control de Riesgos en Alimentos y Bebidas.

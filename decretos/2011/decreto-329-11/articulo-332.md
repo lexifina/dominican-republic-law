@@ -1,0 +1,1 @@
+Artículo 332.- La materia prima seca deberá llegar libre de polvo, humedad y con la documentación correspondiente que garantice su origen, como es: la ficha técnica, certificados de análisis fisicoquímicos y microbiológicos y la requerida por la autoridad competente de acuerdo al producto.
