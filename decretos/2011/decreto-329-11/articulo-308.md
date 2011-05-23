@@ -1,0 +1,1 @@
+Artículo 308.- Todo vehículo que concurra a un establecimiento autorizado por el Ministerio de Salud Pública y Asistencia Social para la carga o descarga de productos y subproductos cárnicos, debe encontrarse en buenas condiciones de higiene, desinfección y de mantenimiento.

@@ -1,0 +1,1 @@
+Artículo 345.- La zona de cocción debe estar separada de otras áreas y los productos terminados no pueden ingresar nuevamente a las áreas de producción donde se encuentran materias primas crudas o en proceso. Estos productos terminados deben dirigirse a la zona de envasado.

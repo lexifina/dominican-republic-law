@@ -1,0 +1,1 @@
+Artículo 554.-Todos los productos procesados deberán contar en su etiqueta con la información nutricional, a excepción de aquellos que solo contengan como ingrediente únicamente carne, los cuales podrán colocarla de forma voluntaria.

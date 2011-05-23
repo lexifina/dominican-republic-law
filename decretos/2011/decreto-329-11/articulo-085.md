@@ -1,0 +1,1 @@
+Artículo 85.- Queda permitido cualquier sistema de refrigeración o congelación, sea rápido o lento, seco o húmedo, siempre que su aplicación no altere las características organolépticas de los productos a enfriar.
