@@ -1,0 +1,1 @@
+Artículo 40.- El diseño e instalación de las maquinas y equipos facilitará la limpieza y desinfección de todas sus partes y de las zonas circundantes donde se encuentren instaladas y evitará la contaminación de los productos alimenticios o sus materias primas.

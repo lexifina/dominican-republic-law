@@ -1,0 +1,1 @@
+Artículo 356.- El enfriamiento de los jamones debe ser lo más rápido posible después de la cocción pudiéndose permitir desde duchas, enfriamiento por inmersión en agua o conducirlos en jaulas de acero inoxidable a través de un riel y llevarlos a un sistema de enfriamiento por agua circulante.

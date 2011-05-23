@@ -1,0 +1,1 @@
+Artículo 412.- Carne deshuesada separada mecánicamente. Es el producto final (picado), resultante del proceso de remoción casi total de los huesos del músculo esquelético en forma mecánica. Por lo menos el 89% de las partículas de huesos presentes no deben exceder los 0.5 mm en tamaño y no más de 0.85 en longitud.
