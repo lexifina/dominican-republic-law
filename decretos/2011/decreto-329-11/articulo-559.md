@@ -1,0 +1,1 @@
+Artículo 559.-La información nutricional declarada estará basada en análisis de los productos en laboratorios reconocidos nacionales o internacionalmente y previamente aprobados por el Ministerio de Salud Pública y Asistencia Social. Estos estarán a la disposición del Servicio de Inspección por lo menos por dos años o hasta que el producto tenga una nueva formulación.

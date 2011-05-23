@@ -1,0 +1,1 @@
+Artículo 367.- El lavado de los salami permite eliminar los hongos no deseables (verdes, negros y amarillos), primero se cepillan en seco de forma individual cada salami, luego se humedecen en un chorro de agua y se refriega la superficie con un cepillo o esponja áspera. A continuación se llevan los salamis de nuevo al secadero para la eliminación de la humedad superficial.

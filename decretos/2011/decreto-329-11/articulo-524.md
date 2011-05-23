@@ -1,0 +1,1 @@
+Artículo 524.- Fideos en salsa con carne: Los fideos en salsa con carne deberán contener no menos de 6% de carne computada sobre el peso de la carne fresca no cocida. Carne deshuesada separada mecánicamente se puede usar si proviene de establecimientos autorizados.
