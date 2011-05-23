@@ -1,0 +1,1 @@
+Artículo 127.- Matadero Clase “2” debe contar, como mínimo con dos (2) cámaras frigoríficas, una de ellas para reses y la otra para menudencias. La primera tendrá una capacidad mínima como para permitir el depósito de las reses faenadas durante una jornada de trabajo y la segunda, para admitir las menudencias procedentes de las mismas.

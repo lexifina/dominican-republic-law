@@ -1,0 +1,1 @@
+Artículo 181.- Corresponde al Ministerio de Salud Pública y Asistencia Social, a través de la Dirección General de Salud Ambiental, asegurarse que todos los sellos y marcas emitidos sean usados únicamente en los establecimientos y sus productos autorizados por esta institución.

@@ -1,0 +1,1 @@
+Artículo 233.- El tiempo de reposo en los animales estará a opción de la empresa. Los animales que permanezcan más de 24 horas en los corrales deben proveérsele alimentos. El Servicio de Inspección también puede prolongar o acortar el tiempo de reposo, cuando las condiciones del ganado lo requieran.

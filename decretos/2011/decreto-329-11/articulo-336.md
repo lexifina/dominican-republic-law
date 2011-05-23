@@ -1,0 +1,1 @@
+Artículo 336.- El almacenaje se hará en un área específica para ello, la cual será cerrada, seca y de fácil limpieza, los envases deberán permanecer cerrados, libres de polvo y humedad, bien identificados y almacenados por compatibilidad.

@@ -1,0 +1,1 @@
+Artículo 432.- Para facilitar el picado o la mezcla o para disolver los ingredientes, agua o hielo pueden ser usados en la preparación de salchichas no cocinadas. La cantidad no puede exceder de 3% del total de ingredientes en la formulación.

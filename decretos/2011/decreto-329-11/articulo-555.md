@@ -1,0 +1,1 @@
+Artículo 555.-La información nutricional estará colocada en la etiqueta en un cuadro exclusivo para ello y que se encuentre visible y legible. Se podrá permitir en etiquetas pequeñas colocar una especial para esta información en el envase del producto.
