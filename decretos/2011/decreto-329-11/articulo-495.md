@@ -1,0 +1,1 @@
+Artículo 495.- Para la revisión de lo programado se puede autorizar un sistema automático ya sea individualmente o en combinación con la forma manual de monitoreo y registro previa solicitud al Departamento de Control de Riesgos en Alimentos y Bebidas.
