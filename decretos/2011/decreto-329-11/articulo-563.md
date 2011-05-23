@@ -1,0 +1,3 @@
+Artículo 563.-Todos los productos que contengan tejido muscular de cerdo deben pasar por un proceso efectivo de calentamiento, refrigeración o curado para la destrucción de cualquier posible triquina viva como es el caso de: salchichas secas o ahumadas, mezclas de carne molida de cerdo sazonadas, mortadela, chorizos curados, rollo de carne cocida, jamones asados, horneados, cocidos, puntas de lomo ahumados curados o sin hueso, copa, capacollo y cortes similares con carne de cerdo en tripas naturales o sintéticas, empanizados, tocino, mezclas conteniendo carne de cerdo. El Ministerio de Salud Pública y Asistencia Social aprobará todo método de proceso que asegure la destrucción de la Triquina.
+
+CAPITULO I CALENTAMIENTO

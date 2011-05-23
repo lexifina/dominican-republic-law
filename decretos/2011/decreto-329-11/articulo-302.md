@@ -1,0 +1,1 @@
+Artículo 302.- La forma de selección de las muestras se realizará de la manera que se considere apropiada, pudiendo ser aleatoria entre los envases de los lotes que se estén procesando. Se deberá tomar no menos de 12 libras por muestra por lote o 30 libras 4 veces por día de trabajo.

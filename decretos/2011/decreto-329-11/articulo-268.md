@@ -1,0 +1,1 @@
+Artículo 268.- Cuando se verifique la presencia de dístomas en el hígado de las reses, este será condenado. Si se presenta en la forma ictérica o caquéctica, la canal se condenará y se destinará al digestor.

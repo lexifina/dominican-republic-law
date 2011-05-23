@@ -1,0 +1,1 @@
+Artículo 163.- La adecuación de los establecimientos ya aprobados a las disposiciones de este reglamento, se llevará a término dentro de los plazos que acuerde para cada caso en particular la Dirección General de Salud Ambiental, debiéndose presentar la documentación que la misma exige.
