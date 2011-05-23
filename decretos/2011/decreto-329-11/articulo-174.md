@@ -1,0 +1,1 @@
+Artículo 174.- Proveer de material apropiado, tales como utensilios para la recepción, conservación y envío de muestras que deben ser remitidas para su análisis y estudio a los Laboratorios Oficiales cuando la autoridad competente lo determine.

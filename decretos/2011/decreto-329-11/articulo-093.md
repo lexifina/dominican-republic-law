@@ -1,0 +1,1 @@
+Artículo 93.- Los establecimientos contarán con dependencias auxiliares que sin estar afectando en forma directa a la elaboración o conservación de materia prima, son necesarias para completar la actividad específica del mismo.

@@ -1,0 +1,1 @@
+Artículo 196.- Los productos primarios que no hayan sido sometidos a transformación alguna, o que solo hayan experimentado los efectos de procesos tales como deshuese, eviscerado, conservación por el frío y que no sean adicionados de sustancia alguna, solo requerirán la aprobación de su uso, envases y leyendas.

@@ -1,0 +1,3 @@
+Artículo 453.- Los Braunschweiger y embutidos de hígado o liverwurst. Es un embutido cocido, hecho con carne de cerdo/res y/o ternera fresca curada y/o congelada y por lo menos 30% de hígado de cerdo, res y/o ternera, computados sobre el peso de los hígados frescos, también puede contener grasa de cerdo y/o res, carne deshuesada separada mecánicamente, aglutinantes y extendedores permitidos en este reglamento. El producto puede tener características de ahumado, proveniente de carnes ahumadas, o del ahumado del producto. Si el producto es preparado con ingredientes de una sola especie se debe decir en el rótulo, ej.: braunschweiger de res o de hígado de cerdo.
+
+CAPITULO VI CARNE PARA ALMUERZO, BOLLOS DE CARNE Y JALEAS
