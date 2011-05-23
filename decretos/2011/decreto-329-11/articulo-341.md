@@ -1,0 +1,1 @@
+Artículo 341.- A las procesadoras de productos se les requiere tener separadas las áreas dedicadas a masajear, inyectar, depositar tanques de salmuera y de ablandamiento. Se podrá permitir áreas comunes en establecimientos pequeños o medianos previa autorización del Departamento de Control de Riesgos en Alimentos y Bebidas.

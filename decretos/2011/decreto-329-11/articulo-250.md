@@ -1,0 +1,1 @@
+Artículo 250.- El establecimiento debe poner inmediatamente en conocimiento del Servicio de Inspección, la existencia de todo animal muerto o caído en los medios de transporte o en los corrales del establecimiento.

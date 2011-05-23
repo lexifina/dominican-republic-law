@@ -1,0 +1,1 @@
+Artículo 477.- Entrada de agua fría. En autoclaves que procesan productos empacados en recipientes de vidrio, la entrada de agua fría no debe golpear directamente el envase de manera que minimice la quiebra de éste por choque térmico.

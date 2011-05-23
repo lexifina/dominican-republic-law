@@ -1,0 +1,1 @@
+Artículo 195.- Todos los productos, subproductos y derivados de origen animal que se elaboren o se utilicen en los establecimientos autorizados deberán de contar con el Registro Sanitario correspondiente del Ministerio de Salud Pública y Asistencia Social.

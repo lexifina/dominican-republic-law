@@ -1,0 +1,1 @@
+Artículo 347.- Frente a las puertas de los hornos de cocimiento se permitirá la instalación de un sistema de ductos los cuales deben ser accionados de forma mecánica para la extracción del vapor y del humo que salen al abrir las puertas.
