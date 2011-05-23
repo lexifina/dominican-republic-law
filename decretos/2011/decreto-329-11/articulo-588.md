@@ -1,0 +1,1 @@
+Artículo 588.- Manteca mixta. Es la mezcla de grasa de cerdo y aceites vegetales. Dependiendo de la predominancia de la grasa y los aceites utilizados el producto puede ser rotulado “Manteca de” y podrá contener otros ingredientes que estarán enumerados en el orden descendiente a su predominancia.

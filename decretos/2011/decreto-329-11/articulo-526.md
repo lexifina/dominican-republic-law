@@ -1,0 +1,1 @@
+Artículo 526.- Frijoles lima con jamón en salsa, frijoles con jamón en salsa, frijoles con tocineta en salsa y productos similares. Estos deberán contener no menos de 12% de jamón o tocineta computado sobre el peso del jamón o la tocineta ahumados antes de juntarlos con los frijoles y la salsa.

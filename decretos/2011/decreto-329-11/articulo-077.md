@@ -1,0 +1,1 @@
+Artículo 77.- La evacuación de los desechos sólidos, semisólidos o líquidos de los lugares donde se depositan o almacenan debe ser un proceso continuo, y se limpiarán empleando agua clorada y los utensilios necesarios para que estos se mantengan limpios y se reduzca el peligro de contaminación.

@@ -1,0 +1,1 @@
+Artículo 222.- Concluido el desangrado se procederá al descornado, al corte de la parte distal de las extremidades anteriores, al desollado y corte de la cabeza, y enseguida se procederá al amarre del esófago, estas operaciones se realizaran en la zona sucia.

@@ -1,0 +1,1 @@
+Artículo 81.-La capacidad de las cámaras frigoríficas en cuanto a volumen se refiere, será aprobada por el Departamento de Control de Riesgos en Alimentos y Bebidas, según el producto a almacenar, enfriar o congelar y de acuerdo a las condiciones de temperatura que se deba obtener para cada producto.

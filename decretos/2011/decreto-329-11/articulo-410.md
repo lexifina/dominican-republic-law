@@ -1,0 +1,1 @@
+Artículo 410.- Todos los estándares de identidad y composición de los productos procesados que no se encuentren descritos bajo las normas de DIGENOR ni en el presente reglamento, deben ser basados en los establecidos en el Codex Alimentarius.
