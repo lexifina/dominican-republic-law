@@ -1,0 +1,5 @@
+Artículo 589.- Manteca de cerdo, manteca de cerdo en rama. Es la extraída por fusión de los tejidos comestibles, sanos y limpios del cerdo; estos pueden estar frescos, congelados, cocidos o preparados por otros procesos aprobados en casos específicos pero que no resulten en la adulteración de la manteca. Los tejidos estarán razonablemente libres de sangre y no deberán incluir estómagos, hígado, bazo, riñones, cerebro, ni residuos, ni sedimentos. La manteca en rama es la preparada con grasa abdominal fresca. La manteca puede ser endurecida utilizando estearina de manteca o mantecas hidrogenadas o ambas y puede contener manteca refinada o desodorizada. Las características del producto pueden ser:
+
+1. Color blanco cuando sea sólida. 2. Libre de olores y sabores extraños. 3. Humedad 0.2% máximo. 4. 0.05% máximo de impurezas insolubles.
+
+El proceso de obtención de la manteca será por clarificación a través de la cocción con un equipo aprobado pero asegurando que alcance una temperatura de 76.70 C ó 1700 F durante un periodo no menor de 30 minutos.
