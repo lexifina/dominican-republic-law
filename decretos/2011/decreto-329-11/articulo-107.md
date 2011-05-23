@@ -1,0 +1,7 @@
+Artículo 107.- Los establecimientos donde se realicen operaciones de industrialización de animales de abasto, deben cumplir las normas de construcción e ingeniería sanitaria mencionada en el Titulo IV de este Reglamento y las condiciones especiales de construcción que a continuación se detallan, sin perjuicio de otras disposiciones contempladas en el presente reglamento:
+
+1. El cerco perimetral del área encerrará todas las dependencias del establecimiento, incluido los corrales y lugares utilizados para descarga, manejo y alojamiento de los animales destinados a la faena, las instalaciones destinadas al procesamiento de subproductos no aptos para el consumo humano y las obras para el control de aguas negras.
+
+2. Todas las instalaciones destinadas al alojamiento de los animales previo a su faena deben poseer iluminación natural o artificial en una intensidad mínima de entre cien (100) (9 unidades lux bujía pie) y ciento cincuenta (150) unidades lux (14 bujía pie). En las instalaciones de inspección la intensidad será de quinientos cincuenta (550) unidades lux (51 bujía pie).
+
+3. Fuera del cerco perimetral del área y a una distancia de separación mínima de cincuenta (50) metros, debe existir otro cerco perimetral de alambre, u otro material aprobado que encierre el área total destinada al establecimiento. Entre los dos cercos perimetrales estará prohibida cualquier tipo de construcción.

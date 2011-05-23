@@ -1,0 +1,1 @@
+Artículo 409.- El presente reglamento consigna los estándares de identidad o composición de los productos procesados que requieren de una composición reconocida internacionalmente o la necesaria para su exportación.
