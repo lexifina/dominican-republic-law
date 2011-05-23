@@ -1,0 +1,1 @@
+Artículo 270.- Los animales afectados de Leptospirosis aguda, serán condenados y destinados al digestor. Cuando se encuentren lesiones localizadas en un órgano como riñón, hígado y otros y no existan otras alteraciones patológicas, solamente será decomisado el órgano afectado.

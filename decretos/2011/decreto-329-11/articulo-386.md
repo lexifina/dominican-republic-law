@@ -1,0 +1,1 @@
+Artículo 386.- La maquinaria que se debe utilizar para la elaboración de los embutidos, será toda aquella aprobada para ese fin por el Departamento de Control de Riesgos en Alimentos y Bebidas y que sus fabricantes certifiquen el uso de la misma para establecimientos procesadores de alimentos.

@@ -1,0 +1,1 @@
+Artículo 311.- Todo vehículo que transporte productos cárnicos y que haya sido cargado en un establecimiento autorizado por el Ministerio de Salud Pública y Asistencia Social, debe salir del lugar con un sello de metal o cualquier otro material (precintado) y con la correspondiente documentación sanitaria.

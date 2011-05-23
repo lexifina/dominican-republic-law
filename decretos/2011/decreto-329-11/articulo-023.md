@@ -1,0 +1,1 @@
+Artículo 23.- El lugar de recepción de materias primas estará separado de la sala de elaboración de la circulación del personal, materiales y equipos, de tal forma que se evite la contaminación cruzada.
