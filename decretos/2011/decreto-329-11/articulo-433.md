@@ -1,0 +1,1 @@
+Artículo 433.- Embutido cocido, (ej. salchicha polaca), cotto salami, braunschweiger, embutido de hígado y similares, no deben tener más de 10% de agua agregada en el producto terminado. Se puede utilizar carne deshuesada separada mecánicamente.

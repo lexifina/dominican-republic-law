@@ -1,0 +1,1 @@
+Artículo 46.- Los materiales y la construcción de los carros para productos ó subproductos condenados serán similares a los de uso general debiéndose contar, además, con tapa, candado, bisagra y una identificación especial bien visible con la palabra “CONDENADO S.P.”, pintada en color rojo de de un tamaño al menos de 5 centímetros. (2 pulgadas).

@@ -1,0 +1,1 @@
+Artículo 575.-Mientras dura el período de tratamiento para la destrucción de la triquina, el producto se mantendrá como retenido por el Servicio de Inspección y estará separado de otros productos de forma segura con sellos, marcas o cerradura para el cumplimiento de la temperatura y tiempo requerido.
