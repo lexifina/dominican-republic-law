@@ -1,0 +1,1 @@
+Artículo 161.- El establecimiento solo podrá operar después de la inspección y aprobación para el funcionamiento y cuando reciba el número que lo acredite como establecimiento autorizado. No se asignará más de un número a cada establecimiento.
