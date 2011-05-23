@@ -1,0 +1,1 @@
+Artículo 184.- Todos los sellos, precintados o marchamos oficiales que se usen en el sacrificio y proceso de carne estarán bajo la supervisión y uso exclusivo del Servicio de Inspección, deberán estar debidamente inventariados y con una bitácora de su uso y se mantendrán bajo llave en todo momento mientras no se encuentren en uso.

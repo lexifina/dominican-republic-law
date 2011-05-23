@@ -1,0 +1,1 @@
+Artículo 373.- Cuando se trate de tripas naturales estas deberán provenir de establecimientos autorizados y bajo inspección oficial del Ministerio de Salud Pública y Asistencia Social, garantizando su condición higiénico-sanitaria.

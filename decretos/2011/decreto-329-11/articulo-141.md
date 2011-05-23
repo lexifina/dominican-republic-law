@@ -1,0 +1,1 @@
+Artículo 141.- Los equipos y utensilios, tales como ganchos, cuchillos, afiladores, etc., que entren en contacto con las reses, deben cumplir con las condiciones requeridas en el presente reglamento y deben lavarse prolijamente antes de ser usados nuevamente.

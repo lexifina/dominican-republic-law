@@ -1,0 +1,1 @@
+Artículo 173.- Los establecimientos cubrirán los gastos que impliquen que el personal del Servicio de Inspección tenga que laborar en horas extras, días no laborables o festivos o si se requieren visitas fuera de sus horas oficiales de trabajo. Debiendo el establecimiento firmar un convenio con el Ministerio de Salud Pública y Asistencia Social.

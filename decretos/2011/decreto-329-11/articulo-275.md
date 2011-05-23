@@ -1,0 +1,1 @@
+Artículo 275.- Los animales en que se compruebe desnutrición, por haber sido afectados de sarna o cuyas carnes presenten características inflamatorias o edematosas, serán condenados y destinados al digestor. Si la sarna es benigna, el animal será admitido para el consumo humano.

@@ -1,0 +1,1 @@
+Artículo 244.- Los animales que presenten síntomas evidentes de cualquier enfermedad no contagiosa en la inspección ante-mortem se llevarán al corral de animales sospechosos y serán sacrificados de último e identificándolos como tales o permitir su salida del establecimiento para su tratamiento respectivo.

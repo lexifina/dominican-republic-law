@@ -1,0 +1,1 @@
+Artículo 425.- Cuando en el jamón de lomo de cerdo se aplican los nitritos o nitratos o una combinación de estos, la sal debe estar en tal cantidad que asegure que el producto final tenga un contenido de sal de por lo menos un 4%.
