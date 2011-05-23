@@ -1,0 +1,1 @@
+Artículo 178.- Mantener al día la documentación de recepción de animales o materias primas especificando su procedencia, calidad, así como la de los productos elaborados, salida y destino de los mismos.

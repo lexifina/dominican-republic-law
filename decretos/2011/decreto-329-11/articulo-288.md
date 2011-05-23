@@ -1,0 +1,1 @@
+Artículo 288.- El área destinada al lavado de utensilios y otros elementos usados en el procesamiento de productos debe contar con una pileta acorde con las necesidades para las que se le destine y con abundante provisión de agua.

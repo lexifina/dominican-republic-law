@@ -1,0 +1,1 @@
+Artículo 126.- Matadero Clase “1” debe contar, como mínimo con tres (3) cámaras frigoríficas, dos de ellas para las canales de las reses y la otra para menudencias. Las dos de canales tendrán una capacidad mínima como para permitir el depósito de las reses faenadas durante una jornada de trabajo y la segunda, para admitir las menudencias procedentes de las mismas.

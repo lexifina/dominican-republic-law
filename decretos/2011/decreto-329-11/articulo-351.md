@@ -1,0 +1,1 @@
+Artículo 351.- El área de cocimiento de jamones debe contar con un sistema eficiente de eliminación del agua utilizada para cocerlos y la cañería por donde esta se elimina debe estar conectada al drenaje de aguas servidas evitando su derrame en los pisos.

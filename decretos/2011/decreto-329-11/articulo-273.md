@@ -1,0 +1,1 @@
+Artículo 273.- Cuando la canal de los animales se contamine accidentalmente con contenido gastrointestinal, será limpiada por incisión, lavada con agua potable clorinada en una proporción de 3 partes por millón de cloro residual activo.
