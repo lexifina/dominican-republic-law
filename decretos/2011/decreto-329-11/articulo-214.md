@@ -1,0 +1,1 @@
+Artículo 214.- Los métodos aprobados por el Departamento de Control de Riesgos en Alimentos y Bebidas para insensibilizar los animales deberán ser efectivos de tal forma que se evite el sufrimiento del animal posterior a este proceso.

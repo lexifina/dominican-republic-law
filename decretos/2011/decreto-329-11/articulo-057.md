@@ -1,0 +1,1 @@
+Artículo 57.- El Departamento de Control de Riesgos en Alimentos y Bebidas determinará los plazos dentro de los cuales deben cumplirse las exigencias de esta reglamentación, en los establecimientos ya autorizados.

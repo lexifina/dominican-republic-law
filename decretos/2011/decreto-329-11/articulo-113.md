@@ -1,0 +1,1 @@
+Artículo 113.- Cada corral dispondrá de bebederos propios que serán alimentados por cañerías construidas especialmente con ese propósito, el agua no podrá derramarse sobre el piso de los corrales, debiendo contar con un sistema de llenado y de desborde por tubería con descarga directa al sistema de desagüe.
