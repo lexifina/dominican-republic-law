@@ -1,0 +1,1 @@
+Artículo 480.- Cada equipo de éstos (por ej.: baños maría), deben estar equipados por lo menos con un registrador temperatura/tiempo de acuerdo con los requerimientos básicos descritos en este Reglamento.

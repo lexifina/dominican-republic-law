@@ -1,0 +1,1 @@
+Artículo 75.- Los raticidas, insecticidas, desinfectantes y demás sustancias potencialmente tóxicas deben almacenarse en habitaciones o armarios cerrados con llave; se utilizarán de forma que no exista riesgo de contaminación de los productos.

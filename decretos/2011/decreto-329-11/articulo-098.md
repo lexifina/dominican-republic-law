@@ -1,0 +1,1 @@
+Artículo 98.- La sala de calderas, debe proveer de agua caliente y vapor a todas las dependencias. Además debe contar con un sistema alterno que garantice las necesidades básicas de consumo del establecimiento.

@@ -1,0 +1,1 @@
+Artículo 382.- Las especias molidas y los aditivos ya pesados y premezclados se envasarán en bolsas de polietileno nuevas en las cuales se identificará visiblemente su uso o destino y la fecha de elaboración.

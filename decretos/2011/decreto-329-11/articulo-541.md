@@ -1,0 +1,7 @@
+Artículo 541.-Los términos especias, sabor natural, saborizante natural, sabor o saborizante, pueden ser usados de la siguiente manera:
+
+1. El término “especia” significa cualquier sustancia vegetal aromática en forma entera, partida o molida, con las excepciones de las cebollas, ajos y apio, cuya función primaria en los alimentos es condimentar más bien que nutricional y de la cual ninguna porción de cualquier aceite volátil u otro principio saborizante ha sido removido.
+
+2. El término “sabor natural”, “saborizante natural”, “sabor” o “saborizante” significa el aceite esencial, oleorresina, esencia o extracto, destilado o cualquier producto que contengan los constituyentes saborizantes derivados de una especia, fruta o jugo de fruta, vegetal o jugo de vegetal, levadura comestible, hierba, corteza, yema, raíz, hoja o cualquier porción comestible de una planta, carne, marisco, ave de corral, huevos, productos lácteos, o productos fermentadores cuya función primaria en los alimentos es como saborizante más bien que nutricional. Los sabores naturales incluyen la esencia natural o extractos obtenidos de plantas. El término sabor natural, saborizante natural, sabor o saborizante puede también ser usado para designar especias, polvo de cebolla, polvo de ajo y polvo de apio.
+
+3. Cualquier ingrediente no señalado en los numerales (1) y (2) de este artículo y cuya función es dar sabor, por completo o en parte, debe ser señalado en la etiqueta por su nombre común o acostumbrado.

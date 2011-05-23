@@ -1,0 +1,1 @@
+Artículo 346.- Los hornos de cocimiento deben estar ubicados en línea para facilitar el flujo de los productos. En la parte posterior de los hornos, se recomienda dejar un espacio de por lo menos 1.50 metros para facilitar las operaciones de alimentación de ahumadores y de mantenimiento.

@@ -1,0 +1,1 @@
+Artículo 370.- En las cámaras de productos terminados empacados debe mantenerse un control estricto de los mismos con identificación clara de su fecha de producción y almacenados (estandarizados) en cajas, cartones y bandejas plásticas fáciles de manejar y contabilizar, así como implementar la metodología de primero que entra primero que sale (PEPS).

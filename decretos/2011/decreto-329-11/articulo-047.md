@@ -1,0 +1,1 @@
+Artículo 47.- Cuando los equipos o maquinarias efectúen un tratamiento térmico por medio de frío o calor sobre el alimento, deben contar con las instalaciones o dispositivos que permitan la vigilancia de las condiciones del tratamiento, la temperatura y el tiempo, ubicados en lugares accesibles y visibles.

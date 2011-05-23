@@ -1,0 +1,1 @@
+Artículo 604.- No se permitirá el ingreso al país de ningún producto o subproducto cárnico sin la aprobación de su país de origen y si los establecimientos no han sido inspeccionados según lo dispuesto en este Título.
