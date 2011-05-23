@@ -1,0 +1,1 @@
+Artículo 547.-Todos los equipos usados en los establecimientos para pesar ingredientes y productos a ser vendidos o de otra forma distribuidos en el comercio, serán instalados, mantenidos y operados para asegurar pesadas precisas.

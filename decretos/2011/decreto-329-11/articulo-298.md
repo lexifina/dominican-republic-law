@@ -1,0 +1,1 @@
+Artículo 298.-El puesto de reinspección de canales deberá contar con tarima, lavamanos, esterilizador, iluminación y un recipiente para productos no comestibles, para cumplir con la verificación de los cuartos anteriores y posteriores en sus partes externas e internas.

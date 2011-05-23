@@ -1,0 +1,1 @@
+Artículo 189.- Los establecimientos deberán colocar en todos los empaques y fundas el sello de Aprobado e Inspeccionado por el Ministerio de Salud Pública y Asistencia Social, que contiene el número que le fue asignado.
