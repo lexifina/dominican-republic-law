@@ -1,0 +1,1 @@
+Artículo 262.- Los órganos, parte de órganos o sus secreciones que sean utilizados por la industria farmacéutica, podrán retirarse del establecimiento por empresas habilitadas por la Autoridad Competente. Su retiro se hará por la persona debidamente autorizada en recipientes precintados, acompañados por la documentación sanitaria expedida.

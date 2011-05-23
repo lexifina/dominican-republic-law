@@ -1,0 +1,1 @@
+Artículo 249.- Cuando se presenten animales con síntomas de Paresia Puerperal, Fiebre de Transporte o de cualquier otra enfermedad susceptible de tratamiento terapéutico con posibilidades de éxito, el establecimiento podrá optar por su sacrificio inmediato y destinarlos a subproductos no comestibles, o su tratamiento hasta curación fuera del establecimiento.
