@@ -1,0 +1,1 @@
+Artículo 185.- Los establecimientos deberán proveer al Servicio de Inspección todos los elementos y materiales necesarios para marcar los productos inspeccionados tales como: los sellos, precintados o marchamos sean estos manuales, mecánicos o eléctricos.

@@ -1,0 +1,1 @@
+Artículo 255.- Todo animal que esté afectado por epitelioma de los ojos, actinomicosis o actinobacilosis o lesiones en ciertas partes del cuerpo que sean benignas, deberán ser marcadas como sospechosas para su sacrificio aunque las lesiones sean visibles.
