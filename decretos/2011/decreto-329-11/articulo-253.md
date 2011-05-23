@@ -1,0 +1,1 @@
+Artículo 253.- En el caso de que se encuentren animales vivos o muertos en los corrales que se sospeche de una enfermedad de notificación obligatoria deberá informarse inmediatamente al Departamento de Sanidad Animal de la Dirección General de Ganadería.

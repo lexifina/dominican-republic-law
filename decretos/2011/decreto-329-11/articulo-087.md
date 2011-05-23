@@ -1,0 +1,1 @@
+Artículo 87.- Cuando el sistema de enfriamiento o congelación sea a base de circulación de líquidos y sus dispositivos se encuentren ubicados en la parte superior de las paredes, próximos al techo, deben estar protegidos por medios que impidan el goteo del agua de condensación hacia el suelo o sobre los productos almacenados.

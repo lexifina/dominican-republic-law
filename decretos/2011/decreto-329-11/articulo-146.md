@@ -1,0 +1,1 @@
+Artículo 146.- La empresa deberá reevaluar el funcionamiento de su Plan de autocontrol HACCP, POES y BPM anualmente, realizando los cambios pertinentes o necesarios para demostrar que el proceso se encuentra bajo control y que se han realizado cambios en aquellas desviaciones recurrentes.
