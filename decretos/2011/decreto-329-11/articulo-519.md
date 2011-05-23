@@ -1,0 +1,1 @@
+Artículo 519.- Picadillo (Hash). Deberá contener no menos de 35% de carne computada sobre el peso de la carne cocida y limpia. El peso de la carne cocida utilizada en este cálculo no deberá exceder del 70% del peso de la carne fresca no cocida. Se puede utilizar carne deshuesada separada mecánicamente.

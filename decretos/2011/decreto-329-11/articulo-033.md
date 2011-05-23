@@ -1,0 +1,1 @@
+Artículo 33.- Las superficies, incluidas las mesas y equipos, que estén en contacto con los alimentos deben estar construidas con materiales impermeables, lavables, no absorbentes, no tóxicos, deben ser lisas o continuas sin hendiduras en sus uniones para facilitar su limpieza, desinfección y mantenerse en buen estado de conservación.
