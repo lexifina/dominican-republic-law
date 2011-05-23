@@ -1,0 +1,1 @@
+Artículo 232.- La inspección ante-mortem debe realizarse en los corrales del establecimiento o en los pasillos de acceso, con luz natural o en su defecto con una fuente lumínica de no menos de trescientas (300) unidades lux (28 bujía pie).

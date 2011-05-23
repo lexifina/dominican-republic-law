@@ -1,0 +1,1 @@
+Artículo 482.- Cualquier otro sistema utilizado en los procesos térmicos o enlatados, deberá someterse a la DIGESA para ser evaluado sobre la base de caso por caso por el Director. Pasar a glosario de siglas DIGESA.

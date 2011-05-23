@@ -1,0 +1,1 @@
+Artículo 239.- Cuando se detecten en la inspección ante-mortem animales que padezcan enfermedades por cuya causa deben ser condenados y destinados al digestor, no podrán ser faenados en el área de sacrificio.
