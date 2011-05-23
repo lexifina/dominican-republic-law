@@ -1,0 +1,1 @@
+Artículo 277.- Todos los animales cuyo consumo puede causar toxi-infecciones alimentarias en la especie humana, serán condenados y destinados al digestor. El Médico Veterinario Oficial para juzgar estos animales tendrá en cuenta los procesos inflamatorios, su concomitancia con enfermedades infecciosas y en caso necesario el resultado del análisis bacteriológico.

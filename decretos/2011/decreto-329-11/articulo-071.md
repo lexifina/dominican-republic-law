@@ -1,0 +1,1 @@
+Artículo 71.- El hielo utilizado en contacto directo con los productos alimenticios, no debe contener ninguna sustancia que represente peligro para la salud o pueda contaminar el producto. En todos los casos será producido a partir de agua potable y si el establecimiento compra el hielo, deberá tener una certificación de potabilidad del mismo.

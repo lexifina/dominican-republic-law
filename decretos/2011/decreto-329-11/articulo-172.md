@@ -1,0 +1,1 @@
+Artículo 172.- Cuando el establecimiento cuente con inspección permanente y esté alejado del perímetro urbano o ubicado en lugares aislados o donde no hubiese medios regulares de comunicación será por cuenta de la empresa proporcionar adecuado traslado y alimentación al personal del Servicio de Inspección.
