@@ -1,0 +1,1 @@
+Artículo 303.- El inspector examinará minuciosamente el producto, clasificará sus defectos y determinará la aceptación o rechazo de los lotes. Los defectos podrán ser clasificados en, menor, mayor y crítico. La presencia de materia fecal o ingesta deberá ser considerada siempre como defecto crítico.

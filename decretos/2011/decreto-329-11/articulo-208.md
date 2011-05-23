@@ -1,0 +1,1 @@
+Artículo 208.- Antes de comenzar las tareas de cada día o de cada turno los obreros obligatoriamente deben lavarse las manos, brazos y antebrazos con agua caliente y jabón y lo mismo debe hacerse cada vez que por exigencias fisiológicas concurran a las dependencias sanitarias.
