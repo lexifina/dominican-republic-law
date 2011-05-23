@@ -1,0 +1,1 @@
+Artículo 157.- Todo establecimiento donde se faenen y procesen animales, o elaboren productos, subproductos o derivados de origen animal no podrán funcionar sin la aprobación oficial del Ministerio de Salud Pública y Asistencia Social a través de la Dirección General de Salud Ambiental.

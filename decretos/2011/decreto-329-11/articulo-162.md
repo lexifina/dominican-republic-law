@@ -1,0 +1,1 @@
+Artículo 162.- El número asignado al establecimiento deberá ser utilizado para identificar todos los productos inspeccionados y aprobados del mismo, y no podrá ser prestado, traspasado u otorgado a ningún otro.

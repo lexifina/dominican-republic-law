@@ -1,0 +1,1 @@
+Artículo 144.- Para determinar el punto crítico de control para la seguridad de los alimentos, contemplado en el apartado anterior, se tendrán en cuenta la naturaleza del producto, la forma en que es manipulado, envasado y cualquier otra operación a la que fuera sometido antes de ser entregado al consumidor, así como también los posibles usos a que fuera sometido por los mismos.

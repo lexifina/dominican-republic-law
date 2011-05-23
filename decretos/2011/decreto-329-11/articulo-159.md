@@ -1,0 +1,1 @@
+Artículo 159.- Toda la documentación mencionada, debe contar con la firma del solicitante o de su representante legal y la de los profesionales colegiados encargados de la proyección y cálculos, debiendo el representante legal ser acreditado para tal fin.

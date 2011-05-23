@@ -1,0 +1,1 @@
+Artículo 62.- El agua a utilizar en los establecimientos debe ser potable, libre de organismos microbianos o elementos químicos que puedan producir en los productos alimenticios contaminaciones o alteraciones de cualquier naturaleza, que afecten su condición de alimento para consumo humano sin ninguna restricción.
