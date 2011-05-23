@@ -1,0 +1,1 @@
+Artículo 505.- Si la temperatura cae por debajo de 32o C ó 90o F o excede los 38o C ó 100o F pero no pasa de 39.50 C ó 1030 F, la incubadora será ajustada a la temperatura requerida y el producto será mantenido en incubación por el tiempo que estuvo fuera del rango establecido.

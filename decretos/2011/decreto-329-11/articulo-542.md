@@ -1,0 +1,1 @@
+Artículo 542.-Cuando se agreguen saborizantes y colorantes artificiales, habrá de aparecer en la etiqueta, en letras prominentes y contiguas al nombre del producto, una declaración tal como por ejemplo “Sabor ahumado artificial agregado” o “Sabor ahumado agregado”, según se aplique y la declaración de ingredientes habrá de identificar cualquier sabor o color artificial.

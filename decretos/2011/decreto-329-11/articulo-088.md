@@ -1,0 +1,1 @@
+Artículo 88.- La capacidad de trabajo de las cámaras frigoríficas para los procesos de enfriamiento, congelación y depósito, debe ser evaluada por el Departamento de Control de Riesgos en Alimentos y Bebidas, atendiendo a las especificaciones señaladas en los apartados anteriores y considerando además la potencia de generación electromotriz del establecimiento.

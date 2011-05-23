@@ -1,0 +1,1 @@
+Artículo 424.- En el jamón de lomo de cerdo la sal adicionada o la sal mezclada con otros ingredientes permitidos se debe aplicar cuantas veces sea necesaria para asegurar la penetración total en el producto.
