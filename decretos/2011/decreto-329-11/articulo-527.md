@@ -1,0 +1,1 @@
+Artículo 527.- Chow-mein con vegetales y carne y Chop suey con vegetales y carne. Estos deberán contener no menos de 12% de carne computada sobre el peso de la carne fresca no cocida antes de juntarla con los demás ingredientes. Se puede usar carne deshuesada separada mecánicamente si proviene de establecimientos autorizados.

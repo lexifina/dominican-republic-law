@@ -1,0 +1,1 @@
+Artículo 201.- Por requerimiento de la Dirección General de Salud Ambiental los obreros y empleados deben proveerse del Carnet de Salud donde conste que no padecen enfermedades infecto-contagiosas y parasitarias, el que debe ser extendido por la autoridad oficial y tendrá una validez máxima de seis (6) meses.

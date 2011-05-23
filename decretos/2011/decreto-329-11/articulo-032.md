@@ -1,0 +1,1 @@
+Artículo 32.- Los techos, cielos rasos y demás instalaciones suspendidas deben estar diseñados, construidos y acabados de forma que impidan el ingreso y acumulación de suciedad, reduzcan o impidan la condensación y la formación de mohos indeseables y el desprendimiento de partículas.

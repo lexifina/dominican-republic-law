@@ -1,0 +1,1 @@
+Artículo 135.- Si las bandejas, ganchos y demás equipos de utensilios utilizados por el Servicio de Inspección, u otros operarios, fueran contaminados con material infeccioso deben lavarse con agua y jabón o un detergente aprobado, completándose la higienización con la aplicación de un antiséptico aprobado o con agua caliente a no menos de 82ºC o 180ºF.

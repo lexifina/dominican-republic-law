@@ -1,0 +1,1 @@
+Artículo 9.- Los establecimientos autorizados y aprobados para la exportación deben realizar cambios en el proceso de Inspección Sanitaria de acuerdo a las innovaciones o solicitudes de los países importadores de productos cárnicos bajo la supervisión y aprobación del Encargado del Departamento de Control de Riesgos en Alimentos y Bebidas.

@@ -1,0 +1,1 @@
+Artículo 408.- Todos los estándares de identidad y composición de los productos procesados contenidos en este reglamento se han hecho sin menoscabo de lo descrito en las Normas Técnicas Dominicanas (NORDOM), criterio que prevalecerá sobre este reglamento.
