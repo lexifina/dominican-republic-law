@@ -1,0 +1,1 @@
+Artículo 307.- Los medios de transporte tendrán un documento oficial otorgado por el Ministerio de Salud Pública y Asistencia Social, el cual acreditará su autorización y debe ser presentado por el transportista cada vez que le sea requerido por la autoridad competente.
