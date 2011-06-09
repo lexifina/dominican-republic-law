@@ -1,0 +1,1 @@
+Artículo 3.- Aprobación Congresional. Se autoriza al Ministerio de Hacienda, a través de la Dirección General de Crédito Público, a la emisión de Títulos Valores Internos de Deuda Pública por un monto de veinticinco mil doscientos millones de pesos con 00/100 (RD$25,200,000,000.00), para ser colocados en los mercados internos con las condiciones más favorables para el país.
