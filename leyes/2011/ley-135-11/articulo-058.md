@@ -1,0 +1,1 @@
+Artículo 58.- Provisión de servicios de salud. Toda persona que vive con el VIH o con SIDA, debe recibir, sin discriminación alguna, los servicios de atención integral en los centros de salud de la República Dominicana.
