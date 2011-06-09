@@ -1,0 +1,3 @@
+Artículo 80.- Negligencia de los establecimientos de salud. Los bancos de productos humanos, los laboratorios, los establecimientos de salud y demás centros que manejen productos biológicos que, por negligencia, descuido, error o inobservancia, le transmitan el VIH a una persona, serán sancionados con la clausura por un período no menor de seis (6) meses o definitiva a juicio de la autoridad competente según el caso, como pena complementaria.
+
+Párrafo.- El personal que resulte individualmente responsable de lo prescrito en el presente artículo, será castigado con prisión de seis (6) meses a dos (2) años.
