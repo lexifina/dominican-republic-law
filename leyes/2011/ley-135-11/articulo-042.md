@@ -1,0 +1,3 @@
+Artículo 42.- Promoción de las normas de prevención. La prevención del VIH/SIDA debe ser promovida de manera sistemática, por todas las instituciones públicas, las asociaciones sin fines de lucro, de la sociedad civil y empresarial, con un enfoque adecuado de equidad de género y de respeto a la diversidad sexual dentro del marco de los Derechos Humanos, según la naturaleza de cada institución.
+
+Párrafo.- El CONAVIHSIDA debe coordinar acciones con los Ministerios y las instituciones centralizadas y descentralizadas del Estado a fin de que éstas incluyan en sus presupuestos anuales, programas de prevención relacionados con el VIH/SIDA, acordes con su misión institucional y la designación del personal responsable de la coordinación de estas acciones para su sostenibilidad.
