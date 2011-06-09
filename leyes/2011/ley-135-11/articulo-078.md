@@ -1,0 +1,1 @@
+Artículo 78.- Obligación de informar a la pareja sexual. Toda persona que, conociendo su seropositividad al VIH, no comunique su condición serológica a la persona con la que vaya a sostener relaciones sexuales, será castigada con la pena de reclusión de dos (2) a cinco (5) años.
