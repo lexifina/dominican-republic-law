@@ -1,0 +1,1 @@
+Artículo 36.- Confirmación de los jueces. El Consejo Nacional de la Magistratura podrá confirmar en sus cargos o no a los miembros de la Suprema Corte de Justicia luego de su debida evaluación de desempeño de conformidad con la Constitución de la República, la presente ley y su reglamento de aplicación.
