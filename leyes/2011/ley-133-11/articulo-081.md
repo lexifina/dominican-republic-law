@@ -1,0 +1,1 @@
+Artículo 81.- Incompatibilidades e incapacidades. Los miembros del Ministerio Público estarán afectados de las mismas incompatibilidades e incapacidades que inhabilitan a los jueces para desempeñarse como tales. Además, sus actuaciones estarán regidas por las previsiones del Código de Ética del Ministerio Público que deberá aprobar el Consejo Superior del Ministerio Público.
