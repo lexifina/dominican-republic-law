@@ -1,0 +1,3 @@
+Artículo 17.- Facultad. El Ministerio de Hacienda, en caso de circunstancias extraordinarias generadas en la economía por factores externos o internos, está facultado para destinar recursos generados por la colocación de Títulos Valores previstos en esta ley para apoyo presupuestario.
+
+Párrafo: El uso de los recursos provenientes de la colocación de estos bonos se regirá por la Ley de Presupuesto General del Estado. En adición, la Contraloría General de la República deberá velar que el destino de dichos recursos se realice acorde con lo estipulado en la Ley 6-06 sobre Crédito Público y, en el caso de los gastos en inversiones, que las mismas hayan cumplido con la Ley 340-06 y su enmienda, Ley 449-06 sobre Compras y Contrataciones.
