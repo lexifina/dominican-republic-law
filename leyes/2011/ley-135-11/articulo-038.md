@@ -1,0 +1,5 @@
+Artículo 38.- Educación en los lugares de trabajo. El Ministerio de Administración Pública y el Ministerio de Trabajo, en coordinación con los organismos representativos de trabajadores y empleadores, deben fomentar en todas las empresas públicas y privadas del país, la divulgación de información, educación, y comunicación debida, respecto a los modos de transmisión, prevención, medidas de bioseguridad, acceso a los servicios de salud, estigma, discriminación y los derechos de las personas con el VIH o con SIDA consagrados en la Constitución de la República, en los tratados internacionales, en la presente ley, entre otros.
+
+Párrafo I.- Dentro de las campañas de información, el Ministerio de la Administración Pública y el Ministerio de Trabajo, conjuntamente con el CONAVIHSIDA, deben garantizar la promoción de las disposiciones establecidas en la presente ley.
+
+Párrafo II.- El Ministerio de Salud Pública y Asistencia Social, en coordinación con el CONAVIHSIDA, debe prestar la asistencia técnica en cuanto al contenido de la información, que al respecto promuevan el Ministerio de la Administración Pública y el Ministerio de Trabajo.
