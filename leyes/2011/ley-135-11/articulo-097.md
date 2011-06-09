@@ -1,0 +1,1 @@
+Artículo 97.- Extranjeros. Los extranjeros tendrán garantizados sus derechos, en la forma en que las leyes, los convenios internacionales, los acuerdos bilaterales y otras disposiciones legales así lo establezcan.
