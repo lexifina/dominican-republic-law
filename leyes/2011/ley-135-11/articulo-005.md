@@ -1,0 +1,1 @@
+Artículo 5.- Derecho a la información sobre su estado de salud. Toda persona con el VIH o con SIDA tiene derecho a contar con información exacta, clara, veraz y científica acerca de su estado de salud, por parte del personal profesional y técnico calificado.
