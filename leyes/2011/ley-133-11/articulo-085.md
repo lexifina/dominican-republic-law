@@ -1,0 +1,1 @@
+Artículo 85.- Faltas. Se consideran faltas todas las conductas que contravenga el comportamiento ético, la probidad y el correcto desempeño de los miembros del Ministerio Público o que afectan la buena imagen de la institución.
