@@ -1,0 +1,1 @@
+Artículo 110.- Derechos adquiridos. En la implementación de la presente ley se asegurarán los derechos adquiridos de los funcionarios del Ministerio Público que fueron incorporados como miembros de Carrera al amparo de la Ley No.78-03 y la reglamentación respectiva.
