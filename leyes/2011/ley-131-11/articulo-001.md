@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la Ley. La presente ley tiene por objeto otorgar la aprobación congresional al Ministerio de Hacienda, a través de la Dirección General de Crédito Público, para la emisión de Títulos Valores Internos de Deuda Pública.
