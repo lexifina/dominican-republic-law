@@ -1,0 +1,1 @@
+Artículo 25.- Convocatoria. El CONAVIHSIDA debe ser convocado, por escrito, por su presidente, debiendo sesionar, de forma ordinaria, la primera semana de cada trimestre y, extraordinariamente, todas las veces que el caso lo requiera.
