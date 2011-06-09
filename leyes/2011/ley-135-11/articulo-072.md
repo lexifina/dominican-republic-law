@@ -1,0 +1,3 @@
+Artículo 72.- Notificación obligatoria. El personal médico, responsable de laboratorios de instituciones públicas o privadas, tiene la obligación sanitaria de notificar al Ministerio de Salud Pública y Asistencia Social, todo caso referido a pruebas para la detección del VIH o de sus anticuerpos, diagnóstico y ocurrencia de muerte asociada con el SIDA, conforme lo dispuesto por la normativa nacional establecida por el Ministerio de Salud Pública y Asistencia Social y por los acuerdos internacionales adoptados al efecto por la República Dominicana.
+
+Párrafo.- Para proteger la identidad de las personas con el VIH o con SIDA, la información relativa a la vigilancia epidemiológica del VIH/SIDA debe ser codificada y confidencial.
