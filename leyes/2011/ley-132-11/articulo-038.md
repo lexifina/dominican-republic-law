@@ -1,0 +1,1 @@
+Artículo 38.- Juramento. El Consejo Nacional de la Magistratura convocará inmediatamente, por vía de la Secretaría, a las y los jueces elegidos del Tribunal Constitucional, de la Suprema Corte de Justicia o del Tribunal Superior Electoral, a fin de que presten el juramento de ley ante dicho Consejo.
