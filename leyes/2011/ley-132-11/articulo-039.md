@@ -1,0 +1,1 @@
+Artículo 39.- Sustitución de jueces. En todos los casos en que por muerte, inhabilitación, renuncia o haber alcanzado la edad de retiro, uno o más jueces, el Consejo Nacional de la Magistratura deberá reunirse siguiendo el mismo procedimiento señalado en la presente ley para elegir a las o los sustitutos.
