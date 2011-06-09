@@ -1,0 +1,1 @@
+Artículo 65.- Seguimiento a las embarazadas. Las mujeres con el VIH o con SIDA que durante el embarazo o el parto, recibieron tratamiento preventivo para la transmisión materno infantil del VIH, deben recibir el seguimiento y la atención integral adecuada de por vida.
