@@ -1,0 +1,1 @@
+Artículo 58.- Director General Administrativo. La Dirección General Administrativa del Ministerio Público estará a cargo de un Director General que será designado por el Procurador General de la República y ratificado por el Consejo Superior del Ministerio Público.
