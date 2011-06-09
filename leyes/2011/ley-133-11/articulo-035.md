@@ -1,0 +1,1 @@
+Artículo 35.- Procuradurías regionales. El Consejo Superior del Ministerio Público distribuirá en el territorio nacional procuradurías regionales, a cargo de un Procurador General de Corte de Apelación, atendiendo especialmente a criterios de extensión territorial, carga de trabajo, facilidad de comunicaciones y eficiencia en el uso de los recursos.
