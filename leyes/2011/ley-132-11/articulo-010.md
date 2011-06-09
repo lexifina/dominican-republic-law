@@ -1,0 +1,1 @@
+Artículo 10.- Término de las convocatorias. El Presidente de la República o quien lo sustituya en la Presidencia del Consejo Nacional de la Magistratura, siempre que surja la necesidad de hacer una segunda convocatoria, hará la misma dentro de un término que no excederá de cinco días, a partir de la fecha de reunión de la primera convocatoria.
