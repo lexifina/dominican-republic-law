@@ -1,0 +1,1 @@
+Artículo 5.- Negociables. Los Títulos Valores serán libremente negociables en el mercado secundario, bursátil y extrabursátil contemplado en la Ley de Valores de la República Dominicana y en el mercado de negociación de Títulos Valores de Deuda Pública del Ministerio de Hacienda administrada por la Dirección de General de Crédito Público, al cual hace referencia esta ley.
