@@ -1,0 +1,1 @@
+Artículo 81.- Inobservancia de la consejería previa y posterior a la realización de la prueba. La violación de las disposiciones establecidas en el Párrafo II, del Artículo 49 de la presente ley, será sancionada con el pago de una multa de veinte (20) a treinta (30) salarios mínimos.

@@ -1,0 +1,3 @@
+Artículo 43.- Capacitación del personal del sector salud. El CONAVIHSIDA, vía el Ministerio de Salud Pública y Asistencia Social, debe coordinar con el Consejo Nacional de la Seguridad Social (CNSS), las Administradoras de Riesgos de Salud (ARS), las Fuerzas Armadas (FFAA), la Policía Nacional (PN), y las demás instituciones públicas, asociaciones sin fines de lucro y de la sociedad civil que brinden servicios de salud y
+
+educación; programas para todo el personal que laboran en estas instituciones, con el propósito de capacitarlos y actualizarlos en los aspectos de promoción de la salud, prevención del VIH y el SIDA, medidas universales de bioseguridad y atención integral de las personas con el VIH/SIDA.
