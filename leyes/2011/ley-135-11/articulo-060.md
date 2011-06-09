@@ -1,0 +1,1 @@
+Artículo 60.- Establecimientos y servicios de salud. Los establecimientos y servicios de salud que, por su naturaleza, así lo requieran, deben contar con personal entrenado, calificado, certificado y/o especializado en la prevención, control y atención del VIH/SIDA.
