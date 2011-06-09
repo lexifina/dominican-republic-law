@@ -1,0 +1,1 @@
+Artículo 7.- Inscripción. Los Títulos Valores emitidos por el Ministerio de Hacienda serán inscritos en el Registro del Mercado de Valores que el Ministerio de Hacienda designe y aplique de acuerdo a la legislación donde se suscriba la emisión.
