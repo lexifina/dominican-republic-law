@@ -1,0 +1,1 @@
+Artículo 45.- Consejo Superior. El órgano de gobierno interno del Ministerio Público es el Consejo Superior del Ministerio Público. Sus integrantes no ostentarán, por esa sola condición, ninguna superioridad jerárquica sobre las actuaciones que realicen los miembros del Ministerio Público en ejercicio de sus funciones.
