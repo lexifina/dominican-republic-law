@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la Ley. Se autoriza al Ministerio de Hacienda, a la emisión de Títulos Valores Externos de Deuda Pública por un monto máximo de QUINIENTOS MILLONES de dólares estadounidenses (US$500,000,000.00) para ser colocados en los mercados externos con las condiciones más favorables para el país.
