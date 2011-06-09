@@ -1,0 +1,3 @@
+Artículo 34.- Recursos financieros. Los recursos financieros para el funcionamiento del CONAVIHSIDA para el desarrollo de las acciones incluidas en la Respuesta Nacional al VIH/SIDA y para la implementación de la presente ley, deben ser incluidos dentro de la Ley de Presupuesto General del Estado.
+
+Párrafo.- Todas las entidades públicas, en coordinación con el CONAVIHSIDA, deben contemplar en su presupuesto institucional, para ser incluidas dentro de la Ley de Presupuesto General del Estado, las partidas presupuestarias correspondientes para el desarrollo de acciones tendentes a contribuir, en el ámbito de su competencia, con la Respuesta Nacional al VIH/SIDA.
