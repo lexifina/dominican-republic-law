@@ -1,0 +1,1 @@
+Artículo 18.- Derecho a la libre asociación y participación. Las personas con el VIH o con SIDA tienen derecho a organizarse, a ser consultadas y a participar activamente en la definición y diseño de políticas, programas y proyectos relacionados con el VIH/SIDA.
