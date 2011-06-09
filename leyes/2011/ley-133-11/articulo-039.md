@@ -1,0 +1,1 @@
+Artículo 39.- Fiscalías. Las fiscalías son los órganos operativos comunes de las procuradurías regionales y especializadas. Serán creadas por el Consejo Superior del Ministerio Público, atendiendo especialmente a criterios de extensión territorial, carga de trabajo, complejidad o especialidad de los casos, facilidad de comunicaciones y eficiencia en el uso de los recursos.
