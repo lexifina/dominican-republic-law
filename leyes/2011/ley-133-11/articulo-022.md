@@ -1,0 +1,1 @@
+Artículo 22.- Principio de indivisibilidad. El Ministerio Público es único e indivisible. Sus miembros actúan como un solo cuerpo y adoptan sus decisiones en nombre y representación del Ministerio Público.
