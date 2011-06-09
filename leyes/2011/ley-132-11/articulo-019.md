@@ -1,0 +1,1 @@
+Artículo 19.- Vistas públicas. El Consejo Nacional de la Magistratura someterá a vistas públicas las candidaturas y tendrá la facultad de indagar todas las circunstancias que considere oportunas para recabar la opinión de instituciones, organizaciones cívicas y de ciudadanos.
