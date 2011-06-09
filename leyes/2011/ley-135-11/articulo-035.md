@@ -1,0 +1,1 @@
+Artículo 35.- Autogestión de recursos. El CONAVIHSIDA puede gestionar los recursos que entienda necesarios, a través de organismos nacionales e internacionales, para el cumplimiento de las funciones establecidas en la presente ley.
