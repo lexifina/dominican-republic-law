@@ -1,0 +1,1 @@
+Artículo 22.- Presidencia. Una vez elegidos todos los jueces del Tribunal Constitucional, el Consejo Nacional de la Magistratura determinará cuál de ellos deberá ocupar la presidencia y designará un primer y segundo sustitutos para reemplazar al Presidente, en caso de falta o impedimento.
