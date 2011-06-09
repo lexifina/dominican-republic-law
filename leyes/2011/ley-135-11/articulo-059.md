@@ -1,0 +1,1 @@
+Artículo 59.- Profilaxis posterior a la exposición. Todo centro de salud está en la obligación de proporcionar profilaxis posterior a la exposición a toda persona expuesta a una posible transmisión del VIH, por causas accidentales o por una violación sexual, dentro de las cuarenta y ocho (48) horas de haber ocurrido el hecho.
