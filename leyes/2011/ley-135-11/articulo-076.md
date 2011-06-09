@@ -1,0 +1,1 @@
+Artículo 76.- Pruebas para la detección del VIH o de sus anticuerpos sin consentimiento. Toda persona moral que incumpla las disposiciones establecidas en el Artículo 48 de la presente ley, será sancionada con una multa no menor de ochenta (80) salarios mínimos, mientras que las personas físicas serán sancionadas con una multa no menor de quince (15) salarios mínimos.

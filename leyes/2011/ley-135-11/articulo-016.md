@@ -1,0 +1,1 @@
+Artículo 16.- Derecho a una sexualidad plena. Toda persona que vive con el VIH o con SIDA tiene el derecho a una sexualidad plena, debiendo ejercerla de manera responsable para consigo misma y los demás.

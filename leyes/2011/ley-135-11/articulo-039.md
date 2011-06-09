@@ -1,0 +1,3 @@
+Artículo 39.- Campañas educativas. El Ministerio de la Mujer, el Ministerio de la Juventud, el Consejo Nacional para la Niñez y la Adolescencia (CONANI) y las demás entidades públicas, en coordinación con el Ministerio de Salud Pública y Asistencia Social y con el CONAVIHSIDA, deben impulsar campañas de educación permanentes, que promuevan prácticas sexuales responsables, enfatizando en los diferentes grados de vulnerabilidad de transmisión del VIH y la importancia de la activa participación masculina en dicha prevención.
+
+Párrafo.- Las asociaciones sin fines de lucro, las organizaciones de la sociedad civil y las entidades del sector empresarial, podrán impulsar campañas de educación sobre el VIH/SIDA.
