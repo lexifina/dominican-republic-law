@@ -1,0 +1,1 @@
+Artículo 27.- Procurador General de la República. El Procurador General de la República es el máximo representante del Ministerio Publicó y tiene a su cargo la dirección de la institución de conformidad con la presente ley.
