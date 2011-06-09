@@ -1,0 +1,1 @@
+Artículo 89.- Desahucio de un trabajador con el VIH o con SIDA. Todo desahucio ejercido contra un trabajador por su condición de vivir con el VIH o con SIDA será sancionado con multa de cincuenta (50) a setenta (70) salarios mínimos, así como la indemnización por daños y perjuicios a que hubiere lugar.
