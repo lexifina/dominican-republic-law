@@ -1,0 +1,1 @@
+Artículo 77.- Violación al derecho de confidencialidad. Toda persona que deliberadamente violare el derecho a la confidencialidad, establecido en el Artículo 13 de la presente ley, será sancionada con multa no menor de diez (10) salarios mínimos, sin perjuicio de las reclamaciones en daños y perjuicios correspondientes, cuando fuere de lugar.

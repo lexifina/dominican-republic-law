@@ -1,0 +1,1 @@
+Artículo 79.- Transmisión del VIH de manera intencional. Toda persona que, por cualquier medio, transmita el VIH de manera intencional a otra, será castigada con pena de reclusión de veinte (20) años.
