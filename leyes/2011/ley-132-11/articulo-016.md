@@ -1,0 +1,1 @@
+Artículo 16.- Propuesta de los miembros del Consejo. Cualquiera de los miembros del Consejo Nacional de la Magistratura puede ser propuesto como magistrado del Tribunal Constitucional, juez del Tribunal Superior Electoral o juez de la Suprema Corte de Justicia, si reúne las condiciones exigidas por la Constitución de la República.
