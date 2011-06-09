@@ -1,0 +1,1 @@
+Artículo 84.- Poder disciplinario. El poder disciplinario consiste en el control sobre los miembros del Ministerio Público, dirigido a asegurar el respeto de los principios que rigen sus actuaciones y la correspondiente aplicación de sanciones.
