@@ -1,0 +1,1 @@
+Artículo 94.- Sanciones administrativas. Las sanciones administrativas dictadas por el Ministerio de Salud Pública y Asistencia Social son independientes de las responsabilidades civiles o penales que pudieran derivarse de las violaciones a la presente ley.

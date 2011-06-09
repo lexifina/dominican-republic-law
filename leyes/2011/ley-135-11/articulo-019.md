@@ -1,0 +1,1 @@
+Artículo 19.- Derecho a emprender acciones de carácter legal. Toda persona con el VIH o con SIDA tiene derecho a demandar en justicia la violación de cualquiera de sus derechos o garantías y reclamar la responsabilidad penal, civil, laboral y/o administrativa, por los medios establecidos al efecto.
