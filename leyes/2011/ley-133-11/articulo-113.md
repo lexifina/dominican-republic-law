@@ -1,0 +1,1 @@
+Artículo 113.- Cuerpo Técnico de Investigación. El proceso de puesta en marcha del Cuerpo Técnico de Investigación de la Policía Nacional deberá ser completado dentro de los doce meses subsiguientes a la entrada en vigencia de la presente ley.
