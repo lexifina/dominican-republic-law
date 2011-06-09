@@ -1,0 +1,3 @@
+Artículo 17.- Derechos reproductivos. Toda persona con el VIH o con SIDA tiene derecho a decidir sobre el método más adecuado de anticoncepción, previa la asesoría profesional correspondiente.
+
+Párrafo.- Si su decisión es procrear, recibirá la información adecuada y el tratamiento preciso por parte del proveedor de servicios de salud, conforme los procedimientos establecidos en el Programa Nacional para la Reducción de la Transmisión Vertical (PNRTV), con un enfoque de género, para disminuir los riesgos de salud tanto de la madre como de la criatura, de acuerdo a lo contemplado en el reglamento interno.

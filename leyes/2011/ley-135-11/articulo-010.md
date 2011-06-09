@@ -1,0 +1,1 @@
+Artículo 10.- Derecho a la no-discriminación y al trato digno. Las personas con VIH o con SIDA tienen derecho a no ser discriminadas y a recibir un trato digno; en consecuencia, se prohíbe cualquier acto discriminatorio, estigmatizante o segregador en perjuicio de las personas con el VIH o con SIDA, sus familiares y personas allegadas.
