@@ -1,0 +1,3 @@
+Artículo 15.- Derecho al no aislamiento. Las personas con el VIH o con SIDA tienen derecho al no aislamiento; en consecuencia, se prohíbe toda acción tendente a aislar a las personas con el VIH o con SIDA en cualquiera de los espacios donde las mismas desarrollen sus actividades de la vida cotidiana o se encuentren internas en establecimientos de salud física, mental, o de reclusión o tutelar.
+
+Párrafo.- Se exceptúa de lo establecido en el presente artículo, a aquellas personas con el VIH o con SIDA que, por efecto de condiciones clínicas o psiquiátricas, ameriten su separación del entorno y de las demás personas.
