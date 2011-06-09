@@ -1,0 +1,1 @@
+Artículo 24.- Prohibición de reelección. Los jueces del Tribunal Constitucional no podrán ser reelegidos, salvo los que en calidad de reemplazantes hayan ocupado el cargo por un período menor de cinco años.
