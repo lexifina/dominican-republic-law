@@ -1,0 +1,1 @@
+Artículo 102.- Director General. El Cuerpo Técnico de Investigación de la Policía Nacional estará a cargo de un Director General designado por el Presidente de la República a propuesta del Consejo Superior del Ministerio Público. Su mandato será de dos años pudiendo ser ratificado para otro período.
