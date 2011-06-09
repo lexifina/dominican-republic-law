@@ -1,0 +1,1 @@
+Artículo 8.- Registro. Los Títulos Valores serán registrados electrónicamente en un Sistema de Registro Electrónico de Valores que el Ministerio de Hacienda designe y aplique de acuerdo a la legislación donde se suscriba la emisión.
