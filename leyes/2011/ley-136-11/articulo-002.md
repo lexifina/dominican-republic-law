@@ -1,0 +1,1 @@
+Artículo 2.- Derecho a sufragar. Todo dominicano residente en el extranjero tiene el derecho a ejercer el sufragio, en los casos permitidos por la Constitución, y siempre que cumpla con los requisitos establecidos en las normativas que regulen la materia.
