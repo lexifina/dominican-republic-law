@@ -1,0 +1,1 @@
+Artículo 31.- Designación jueces Tribunal Superior Electoral. El Consejo Nacional de la Magistratura designará los jueces del Tribunal Superior Electoral y sus suplentes, por un período de cuatro años.
