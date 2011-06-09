@@ -1,0 +1,1 @@
+Artículo 87.- Solicitud de realización de pruebas en el ámbito laboral privado. La solicitud de realización de pruebas para la detección del VIH o de sus anticuerpos por parte de cualquier empleador privado, será sancionada con una multa de veinticinco (25) a cincuenta (50) salarios mínimos y la indemnización de un año de salario mínimo a favor del trabajador.
