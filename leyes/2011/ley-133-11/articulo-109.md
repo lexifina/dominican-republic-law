@@ -1,0 +1,1 @@
+Artículo 109.- Reglamentación. Mientras no se emitan los reglamentos a los que hace referencia esta ley, el Ministerio Público deberá regirse por el marco normativo vigente, en la medida en que resulte compatible con esta ley.
