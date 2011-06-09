@@ -1,0 +1,1 @@
+Artículo 48.- Prohibición de realización de pruebas. Queda prohibida la realización de pruebas para la detección del VIH o de sus anticuerpos, sin el conocimiento y consentimiento expreso de la persona que será sometida a la prueba y sin que ésta haya recibido la consejería previa y posterior a la realización de la prueba, como en lo adelante lo establece la presente ley.
