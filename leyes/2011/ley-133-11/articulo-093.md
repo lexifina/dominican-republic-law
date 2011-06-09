@@ -1,0 +1,1 @@
+Artículo 93.- Legalidad. Sólo puede ser considerada como falta disciplinaria una acción u omisión expresamente descrita en la presente ley o en el Reglamento Disciplinario adoptado por el Consejo Superior del Ministerio Público.
