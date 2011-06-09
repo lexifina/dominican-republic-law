@@ -1,0 +1,1 @@
+Artículo 54.- Confidencialidad de los resultados de la prueba. El resultado de la prueba para la detección del VIH o de sus anticuerpos es confidencial y debe ser entregado a la persona que se realizó la prueba, sólo por el personal capacitado para tales fines.
