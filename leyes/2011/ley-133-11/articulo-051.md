@@ -1,0 +1,1 @@
+Artículo 51.- Director General de Persecución. La Dirección General de Persecución del Ministerio Público estará a cargo de un Director General que será seleccionado por el Procurador General de la República entre los procuradores generales adjuntos. Su mandato durará cuatro años y podrá serle renovado por un segundo y único período consecutivo.
