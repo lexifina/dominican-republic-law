@@ -1,0 +1,11 @@
+Artículo 111.- Ajuste de cargos. A partir de la entrada en vigencia de la presente ley se ajustarán los cargos de los miembros del Ministerio Público al diseño constitucional, del siguiente modo:
+
+1) Todo Procurador Adjunto del Procurador General de la República que sea miembro de la Carrera del Ministerio Público se entenderá que su cargo es el de Procurador General de Corte de Apelación en el nivel superior del correspondiente escalafón y que su actual función es provisional conforme las previsiones de la presente ley. Sus nuevas funciones serán asignadas por el Consejo Superior del Ministerio Público a propuesta del Procurador General de la República. Aquellos procuradores adjuntos que no formen parte de la Carrera permanecerán en sus funciones hasta que el Presidente de la República proceda a la designación de su reemplazo.
+
+2) Todo Procurador General de Corte de Apelación que tenga a su cargo la dirección de una Procuraduría General de Corte de Apelación o equivalente, se considerará que está en el nivel superior del escalafón correspondiente a los procuradores generales de Corte de Apelación y se mantendrán en sus actuales funciones hasta tanto el Consejo Superior del Ministerio Público lo ratifique o reasigne conforme la presente ley.
+
+3) Todo Procurador General Adjunto de Corte de Apelación que sea miembro de la Carrera del Ministerio Público pasará a ocupar el cargo del Procurador General de Corte de Apelación en el nivel inferior del escalafón y se mantendrá bajo la supervisión de su actual superior jerárquico hasta que el Consejo Superior del Ministerio Público autorice la distribución de tareas que corresponda.
+
+4) Todo Procurador Fiscal que tenga a su cargo la dirección de una Procuraduría Fiscal o equivalente se considerará que está en el nivel superior del escalafón correspondiente a los procuradores fiscales y se mantendrá en sus actuales funciones hasta tanto el Consejo Superior del Ministerio Público lo ratifique, reasigne o ascienda conforme la presente la ley.
+
+5) Todo Fiscal Adjunto pasará a ocupar el cargo de Procurador Fiscal en el nivel del escalafón que determinen las correspondientes evaluaciones en atención los méritos, evaluación de desempeño, capacitación y tiempo en el servicio. Las evaluaciones serán coordinadas por la Dirección General de Carrera y la Escuela Nacional del Ministerio Público.
