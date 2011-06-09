@@ -1,0 +1,1 @@
+Artículo 20.- Investigación de candidaturas. El Consejo Nacional de la Magistratura podrá designar a uno o varios de sus miembros para realizar investigaciones en torno a una o varias candidaturas, las cuales serán respaldadas por un informe que deberá ser rendido en la sesión siguiente.
