@@ -1,0 +1,1 @@
+Artículo 88.- Negativa a la solicitud de cambios del entorno de trabajo. La negativa ante la solicitud de cambios del entorno de trabajo del trabajador, según lo establecido en el Artículo 7 de la presente ley, será sancionada con multa de veinte (20) a cuarenta (40) salarios mínimos.
