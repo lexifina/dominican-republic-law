@@ -1,0 +1,1 @@
+Artículo 28.- Período de ejercicio. El Presidente y sus sustitutos ejercen esas funciones por un período de siete años, al término del cual y previa evaluación de su desempeño, podrán ser elegidos para un nuevo período.
