@@ -1,0 +1,1 @@
+Artículo 60.- Presentación. El conflicto será planteado por el titular de cualquiera de los poderes del Estado, órganos o entidades en conflicto, quien enviará a la Secretaría del Tribunal Constitucional un memorial con una exposición precisa de todas las razones jurídicas en que se fundamente el hecho en cuestión.
