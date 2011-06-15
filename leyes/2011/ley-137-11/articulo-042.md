@@ -1,0 +1,1 @@
+Artículo 42.- Solicitud de Informes. El Tribunal Constitucional podrá requerir de instituciones públicas o privadas informes técnicos para una mejor sustanciación de la acción de inconstitucionalidad.
