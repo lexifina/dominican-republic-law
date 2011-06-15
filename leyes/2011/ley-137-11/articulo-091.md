@@ -1,0 +1,1 @@
+Artículo 91.- Restauración del Derecho Conculcado. La sentencia que concede el amparo se limitará a prescribir las medidas necesarias para la pronta y completa restauración del derecho fundamental conculcado al reclamante o para hacer cesar la amenaza a su pleno goce y ejercicio.
