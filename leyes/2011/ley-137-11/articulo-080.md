@@ -1,0 +1,1 @@
+Artículo 80.- Libertad de Prueba. Los actos u omisiones que constituyen una lesión, restricción o amenaza a un derecho fundamental, pueden ser acreditados por cualquier medio de prueba permitido en la legislación nacional, siempre y cuando su admisión no implique un atentado al derecho de defensa del presunto agraviante.
