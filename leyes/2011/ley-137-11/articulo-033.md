@@ -1,0 +1,1 @@
+Artículo 33.- Reglamento de Organización y Funciones. Las atribuciones, organización y funcionamiento de la Secretarla y demás órganos administrativos que sean creados serán determinadas por reglamento del Tribunal Constitucional.
