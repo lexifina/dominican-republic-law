@@ -1,0 +1,1 @@
+Artículo 85.- Facultades del Juez. El juez suplirá de oficio cualquier medio de derecho y podrá decidir en una sola sentencia sobre el fondo y sobre los incidentes, si los ha habido, excepto en lo relativo a las excepciones de incompetencia.

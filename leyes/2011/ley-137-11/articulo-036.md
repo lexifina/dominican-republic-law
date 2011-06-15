@@ -1,0 +1,1 @@
+Artículo 36.- Objeto del Control Concentrado. La acción directa de inconstitucionalidad se interpone ante el Tribunal Constitucional contra las leyes, decretos, reglamentos, resoluciones y ordenanzas, que infrinjan por acción u omisión, alguna norma sustantiva.
