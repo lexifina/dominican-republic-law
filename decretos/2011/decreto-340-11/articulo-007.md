@@ -1,0 +1,5 @@
+ARTÍCULO 7. PATROCONSA tendrá su domicilio en el municipio de Constanza, provincia La Vega, República Dominicana.
+
+CAPÍTULO TERCERO DEL GOBIERNO Y DIRECCIÓN DEL PATROCONSA
+
+SECCIÓN PRIMERA DE LOS ORGANOS DEL PATRONATO Y DE SU INTEGRACIÓN
