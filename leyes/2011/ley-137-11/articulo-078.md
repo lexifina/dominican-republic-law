@@ -1,0 +1,3 @@
+Artículo 78.- Contenido de la Autorización y de la Citación. La fecha de dicha audiencia deberá señalarse expresamente en el auto a ser dictado por el juez y deberá celebrarse en un plazo no mayor de cinco días, resultando indispensable que se comunique al presunto
+
+agraviante, copia íntegra de dicho auto, del escrito contentivo de la acción de amparo, de los documentos y piezas que fueron depositados junto al escrito, así como la indicación de las demás pruebas que pretenden hacerse valer, con mención de su finalidad probatoria, por lo menos con un día franco antes de la fecha en que se celebre la audiencia.
