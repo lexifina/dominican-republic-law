@@ -1,0 +1,1 @@
+Artículo 84.- Decisión. Una vez el asunto quede en estado de fallo, el juez deberá rendir su decisión el mismo día de la audiencia en dispositivo y dispone de un plazo de hasta cinco días para motivarla.
