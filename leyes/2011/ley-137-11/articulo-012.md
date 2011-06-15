@@ -1,0 +1,3 @@
+Artículo 12.- Presidencia. Sin perjuicio de lo que dispone la Decimonovena Disposición Transitoria de la Constitución, al momento de la designación de los jueces, el Consejo Nacional de la Magistratura dispondrá cuál de ellos ocupará la presidencia del Tribunal y elegirá un primer y segundo sustituto, en caso de cesación temporal de este último en el cargo.
+
+Párrafo.- El primer sustituto ejerce la función de Presidente en caso de ausencia temporal u otro impedimento de éste. El segundo sustituto ejerce la función de Presidente en ausencia temporal u otro impedimento del Presidente y del primer sustituto.
