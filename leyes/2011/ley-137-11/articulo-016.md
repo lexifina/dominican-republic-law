@@ -1,0 +1,1 @@
+Artículo 16.- Dedicación Exclusiva. La función de Juez del Tribunal Constitucional es de dedicación exclusiva. Le está prohibido desempeñar cualquier otro cargo público o privado y ejercer cualquier profesión u oficio.
