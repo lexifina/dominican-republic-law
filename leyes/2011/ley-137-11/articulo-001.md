@@ -1,0 +1,1 @@
+Artículo 1.- Naturaleza y Autonomía. El Tribunal Constitucional es el órgano supremo de interpretación y control de la constitucionalidad. Es autónomo de los poderes públicos y de los demás órganos del Estado.
