@@ -1,0 +1,1 @@
+Artículo 19.- Derechos, Deberes y Prerrogativas. Los jueces del Tribunal gozan de los mismos derechos, deberes y prerrogativas que los jueces de la Suprema Corte de Justicia en el ejercicio de sus funciones.
