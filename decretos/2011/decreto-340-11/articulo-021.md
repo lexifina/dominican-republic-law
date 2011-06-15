@@ -1,0 +1,5 @@
+ARTÍCULO 21. De acuerdo al contenido del Decreto No. 342-10, y a la misión de la creación del PATROCONSA, todas las dependencias y las entidades de la administración pública, municipal, provincial, regional y nacional que ejecuten acciones relacionadas y
+
+vinculadas con el objeto del presente Reglamento, deberán prestar su colaboración y apoyo al Patronato. Igualmente, deberán realizar sus acciones en el municipio de Constanza y en las obras puestas a su cargo, en coordinación con el Patronato. También deberán contribuir presupuestariamente con el mantenimiento y la protección de las obras que por disposición general entran dentro de su dominio, en razón de que el objetivo y el fin de este Patronato es facilitarles sus funciones, hacer más efectivas, duraderas y útiles las obras cuya administración, mantenimiento y preservación deben supervisar y vigilar.
+
+Para facilitar y eficientizar estas colaboraciones y esfuerzos, el Patronato podrá firmar acuerdos con instituciones públicas, organismos nacionales e internaciones, organizaciones privadas y personas físicas.
