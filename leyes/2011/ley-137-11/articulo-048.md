@@ -1,0 +1,1 @@
+Artículo 48.- Efectos de las Decisiones en el Tiempo. La sentencia que declara la inconstitucionalidad de una norma produce efectos inmediatos y para el porvenir. Sin embargo, el Tribunal Constitucional podrá reconocer y graduar excepcionalmente, de modo retroactivo, los efectos de sus decisiones de acuerdo a las exigencias del caso.
