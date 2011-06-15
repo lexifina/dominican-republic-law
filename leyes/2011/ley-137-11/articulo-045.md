@@ -1,0 +1,1 @@
+Artículo 45.- Acogimiento de la Acción. Las sentencias que declaren la inconstitucionalidad y pronuncien la anulación consecuente de la norma o los actos impugnados, producirán cosa juzgada y eliminarán la norma o acto del ordenamiento. Esa eliminación regirá a partir de la publicación de la sentencia.

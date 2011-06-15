@@ -1,0 +1,1 @@
+Artículo 20.- Atribuciones del Presidente. Corresponde al Presidente del Tribunal Constitucional, presidir las sesiones y audiencias del Tribunal y representarlo en todos sus actos públicos. Sus funciones específicas serán establecidas en el Reglamento Orgánico del Tribunal Constitucional.
