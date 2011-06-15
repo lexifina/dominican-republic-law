@@ -1,0 +1,1 @@
+Artículo 29.- Obligación de Asistencia. Los jueces deben asistir a las convocatorias del Pleno. Las ausencias reiteradas a las sesiones del Tribunal, se considera falta grave en el ejercicio de sus funciones.
