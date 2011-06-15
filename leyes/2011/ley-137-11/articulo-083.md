@@ -1,0 +1,1 @@
+Artículo 83.- Conclusión de la Audiencia. El juez puede declarar terminada la discusión cuando se considere suficientemente edificado. Una vez finalicen los debates, el juez invitará a las partes a concluir al fondo.
