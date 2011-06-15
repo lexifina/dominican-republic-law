@@ -1,0 +1,1 @@
+ARTÍCULO 13. Por acuerdo y aprobación del Consejo podrán asistir a las sesiones, como invitados permanentes, temporales u ocasionales, servidores públicos, trabajadores comunitarios, comunicadores sociales u otras personas que no formen parte del Consejo, y cuya participación resulte conveniente por las funciones que realicen o por los conocimientos que posean.
