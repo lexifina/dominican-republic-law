@@ -1,0 +1,1 @@
+Artículo 28.- Irrecusabilidad. Los jueces del Tribunal son irrecusables, pero deben inhibirse voluntariamente de conocer algún asunto, cuando sobre ellos concurra cualquiera de las causas de recusación previstas en el derecho común. El Pleno, por mayoría de votos puede rechazar la inhibición.
