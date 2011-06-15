@@ -1,0 +1,1 @@
+Artículo 38.- Acto Introductivo. El escrito en que se interponga la acción será presentado ante la Secretaría del Tribunal Constitucional y debe exponer sus fundamentos en forma clara y precisa, con cita concreta de las disposiciones constitucionales que se consideren vulneradas.
