@@ -1,0 +1,1 @@
+Artículo 98.- Escrito de Defensa. En el plazo de cinco días contados a partir de la notificación del recurso, las demás partes en el proceso depositarán en la secretaría del juez o tribunal que rindió la sentencia, su escrito de defensa, junto con las pruebas que lo avalan.
