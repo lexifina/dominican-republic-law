@@ -1,0 +1,3 @@
+ARTÍCULO 1.- Se autoriza a la Corporación de Fomento de la Industria Hotelera y Desarrollo del Turismo (CORPHOTEL), para que proceda a otorgar en arrendamiento, por el termino de veinte (20) años, ciento cincuenta (150) solares, dentro de la parcela No. 1, del Distrito Catastral No. 2, del municipio de San José de las Matas, provincia Santiago, (Proyecto Hotel y Cabañas La Mansión), para ser destinados a la construcción, por parte de los arrendatarios, de villas turísticas.
+
+PARRAFO: Vencido el tiempo por el cual fueron arrendados dichos solares, las villas construidas en los mismos pasarán a ser propiedad del Estado dominicano.
