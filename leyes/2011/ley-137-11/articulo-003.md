@@ -1,0 +1,1 @@
+Artículo 3.- Fundamento Normativo. En el cumplimiento de sus funciones como jurisdicción constitucional, el Tribunal Constitucional sólo se encuentra sometido a la Constitución, a las normas que integran el bloque de constitucionalidad, a esta Ley Orgánica y a sus reglamentos.
