@@ -1,0 +1,1 @@
+Artículo 96.- Forma. El recurso contendrá las menciones exigidas para la interposición de la acción de amparo, haciéndose constar además de forma clara y precisa los agravios causados por la decisión impugnada.

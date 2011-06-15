@@ -1,0 +1,1 @@
+Artículo 30.- Obligación de Votar. Los jueces no pueden dejar de votar, debiendo hacerlo a favor o en contra en cada oportunidad. Los fundamentos del voto y los votos salvados y disidentes se consignarán en la sentencia sobre el caso decidido.
