@@ -1,0 +1,3 @@
+Artículo 17.- Incompatibilidades. Los jueces de este Tribunal están impedidos de defender o asesorar pública o privadamente, salvo los casos excepcionales previstos en el Código de Procedimiento Civil. Sus integrantes no podrán optar por ningún cargo electivo público, ni participar en actividades político partidistas.
+
+Párrafo.- Cuando concurriera una causa de incompatibilidad en quien fuera designado como Juez del Tribunal, debe antes de tomar posesión, declinar al cargo o a la actividad incompatible. Si no lo hace en el plazo de treinta días siguientes a su designación, se entiende que no acepta el cargo de juez.

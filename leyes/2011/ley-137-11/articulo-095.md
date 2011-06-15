@@ -1,0 +1,1 @@
+Artículo 95.- Interposición. El recurso de revisión se interpondrá mediante escrito motivado a ser depositado en la secretaría del juez o tribunal que rindió la sentencia, en un plazo de cinco días contados a partir de la fecha de su notificación.
