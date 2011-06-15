@@ -1,0 +1,1 @@
+Artículo 46.- Anulación de Disposiciones Conexas. La sentencia que declare la inconstitucionalidad de una norma o disposición general, declarará también la de cualquier precepto de la misma o de cualquier otra norma o disposición cuya anulación resulte evidentemente necesaria por conexidad, así como la de los actos de aplicación cuestionados.

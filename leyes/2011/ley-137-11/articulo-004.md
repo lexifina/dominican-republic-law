@@ -1,0 +1,1 @@
+Artículo 4.- Potestad Reglamentaria. El Tribunal Constitucional dictará los reglamentos que fueren necesarios para su funcionamiento y organización administrativa. Una vez aprobados por el Pleno del Tribunal, los mismos se publicarán en el Boletín Constitucional, que es el órgano de publicación oficial de los actos del Tribunal Constitucional, así como en el portal institucional.
