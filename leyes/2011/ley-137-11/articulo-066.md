@@ -1,0 +1,1 @@
+Artículo 66.- Gratuidad de la Acción. El procedimiento en materia de amparo es de carácter gratuito, por lo que se hará libre de costas, así como de toda carga, impuestos, contribución o tasa. No habrá lugar a la prestación de la fianza del extranjero transeúnte.
