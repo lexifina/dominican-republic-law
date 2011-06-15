@@ -1,0 +1,1 @@
+Artículo 61.- Plazo de Alegatos. El Presidente del Tribunal le dará audiencia al titular del otro poder, órgano o entidad por un plazo improrrogable de treinta días, a partir de la recepción del memorial.

@@ -1,0 +1,1 @@
+Artículo 32.- Secretaría del Tribunal. El Tribunal Constitucional contará con una Secretaría que le asistirá en el despacho de los asuntos de su competencia y demás órganos administrativos que sean creados por el reglamento de organización y funcionamiento.
