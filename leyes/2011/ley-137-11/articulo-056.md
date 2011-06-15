@@ -1,0 +1,1 @@
+Artículo 56.- Plazo. El Tribunal Constitucional decidirá sobre la constitucionalidad o no de los tratados internacionales suscritos dentro de los treinta días siguientes a su recibo y al hacerlo, si considerare inconstitucional el Tratado de que se trate, indicará sobre cuáles aspectos recae la inconstitucionalidad y las razones en que fundamenta su decisión.
