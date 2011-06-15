@@ -1,0 +1,1 @@
+Artículo 44.- Denegación de la Acción. Las decisiones que denieguen la acción, deberán examinar todos los motivos de inconstitucionalidad que se hubieren alegado para fundamentarla. Únicamente surtirán efecto entre las partes en el caso concreto y no producirán cosa juzgada.
