@@ -1,0 +1,1 @@
+Artículo 40.- Publicación. Se dispondrá también que se publique un extracto de la acción que ha sido incoada en el portal institucional del Tribunal Constitucional y cualquier otro medio que se estime pertinente.
