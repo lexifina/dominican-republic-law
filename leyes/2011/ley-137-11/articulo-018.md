@@ -1,0 +1,1 @@
+Artículo 18.- Independencia. Los jueces de este Tribunal no están sujetos a mandato imperativo, ni reciben instrucciones de ninguna autoridad. No incurren en responsabilidad por los votos emitidos en el ejercicio de sus funciones.
