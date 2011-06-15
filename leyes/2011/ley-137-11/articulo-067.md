@@ -1,0 +1,1 @@
+Artículo 67.- Calidades para la Interposición del Recurso. Toda persona física o moral, sin distinción de ninguna especie, tiene derecho a reclamar la protección de sus derechos fundamentales mediante el ejercicio de la acción de amparo.
