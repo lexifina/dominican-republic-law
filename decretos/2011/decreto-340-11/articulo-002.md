@@ -1,0 +1,1 @@
+ARTÍCULO 2. Las disposiciones del presente Reglamento deben ser observadas por las dependencias y entidades públicas, tanto nacionales como municipales, debiendo siempre contribuir con la ejecución de los planes, proyectos y programas que apruebe el Patronato, el Consejo y cualquier otro órgano legal de esta entidad, en cumplimiento de sus atribuciones.
