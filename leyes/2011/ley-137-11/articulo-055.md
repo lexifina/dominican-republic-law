@@ -1,0 +1,1 @@
+Artículo 55.- Control Preventivo. Previo a su aprobación por el Congreso Nacional, el Presidente de la República someterá los tratados internacionales suscritos al Tribunal Constitucional, a fin de que éste ejerza sobre ellos el control previo de constitucionalidad.
