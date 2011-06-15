@@ -1,0 +1,1 @@
+Artículo 77.- Autorización de Citación. Una vez recibida la acción de amparo, el juez apoderado dictará auto en un plazo no mayor de tres días, autorizando al reclamante a citar al presunto agraviante a comparecer a la audiencia que tendrá lugar para conocer de los méritos de la reclamación.
