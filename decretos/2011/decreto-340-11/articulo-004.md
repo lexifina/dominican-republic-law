@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Patronato encargado de la supervisión, mantenimiento y reparación de las obras de infraestructuras construidas por el Gobierno dominicano en el municipio de Constanza, será un organismo estatal regional y desconcentrado de la administración pública, adscrito al Ministerio de la Presidencia.
