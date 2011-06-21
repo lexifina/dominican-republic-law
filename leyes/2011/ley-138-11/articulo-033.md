@@ -1,0 +1,3 @@
+Artículo 33.- Criterios para la evaluación de desempeño. Para evaluar el desempeño de los jueces de la Suprema Corte de Justicia, el Consejo Nacional de la Magistratura tomará en consideración lo siguiente: Su integridad, imagen pública, reputación intelectual, destrezas profesionales, capacidad de análisis, laboriosidad, competencias académicas, atención y eficiencia a casos asignados, y tendrá como base de sustentación los informes de desempeño que de conformidad con la Ley de Carrera Judicial son presentados por los presidentes de las salas sobre cada juez miembro; los del Presidente de la Suprema Corte de Justicia sobre los jueces presidentes de cada cámara y aquellos del Presidente de la Suprema Corte de Justicia elaborado por sus pares.
+
+-8-
