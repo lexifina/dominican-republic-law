@@ -1,0 +1,1 @@
+Artículo 95.- Plazo de Respuesta. DGCINE responderá a la solicitud de Permiso Único de Rodaje dentro de los diez (10) días del depósito efectivo de los documentos establecidos en el artículo anterior.
