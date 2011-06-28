@@ -1,0 +1,1 @@
+Artículo 48.- Aprobación ante la Dirección General de Impuestos Internos. Toda solicitud de inscripción en este registro será presentada ante DGCINE, la cual a su vez remitirá la información correspondiente a la Dirección General de Impuestos Internos (DGII) para fines de aprobación.

@@ -1,0 +1,1 @@
+Artículo 180.- Incompatibilidades. La prestación de servicios que no sean exclusivos para la producción cinematográfica, tales como servicios comunes aplicables a la producción de audiovisuales y a la producción televisiva, artística, publicitaria o de eventos, será incompatible con la calificación requerida para la aplicación de esta exención.
