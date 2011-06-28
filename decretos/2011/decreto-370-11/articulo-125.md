@@ -1,0 +1,1 @@
+Artículo 125.- Del Sello Nacional de Cinematografía. Toda obra que se acoja a los beneficios fiscales o de fomento establecidos en la Ley No. 108-10, deberá colocar el Sello Nacional de Cinematografía en sus obras, de conformidad a los parámetros establecidos en el presente Reglamento.
