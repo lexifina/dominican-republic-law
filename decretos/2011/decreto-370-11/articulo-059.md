@@ -1,0 +1,1 @@
+Artículo 59.- Destino de los Recursos de FONPROCINE. Los recursos del FONPROCINE destinados a las acciones establecidas en el Artículo 28 de la Ley No. 10810, deben ser asignados y aprobados anualmente por el CIPAC.
