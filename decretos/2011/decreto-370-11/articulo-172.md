@@ -1,0 +1,1 @@
+Artículo 172.- Notificación de la Resolución. La resolución que valide los gastos para la obtención de un crédito fiscal transferible, será notificada por la DGCINE al solicitante y a la DGII dentro de los tres (3) días desde el momento de su emisión.
