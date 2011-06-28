@@ -1,0 +1,1 @@
+Artículo 156.- Notificación de la Resolución de Calificación Provisional. La Resolución de Calificación Provisional del proyecto deberá ser notificada a los organismos ante los cuales se aplicará la exención, dentro de los quince (15) días de su fecha de emisión.
