@@ -1,0 +1,1 @@
+Artículo 56.- Formularios. La DGCINE pondrá a disposición de los exhibidores los formularios en los cuales deberán remitir la información a presentar. Una resolución del CIPAC establecerá los formatos, medios y fechas en que deberán ser remitidos.

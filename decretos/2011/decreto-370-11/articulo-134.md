@@ -1,0 +1,3 @@
+Artículo 134.- Otros Requisitos para el Estímulo a la Inversión. El estímulo a la inversión indicado en el Artículo 34 de la Ley No. 108-10, se admitirá para obras cinematográficas de largometrajes dominicanas, ya sean obras de ficción, documentales u obras de animación, cuando en adición a los requisitos del Artículo 7, numeral 16) de la Ley No. 108-10, se verifique que al menos el cincuenta por ciento (50%) del rodaje de la obra se realice en territorio dominicano o que el contenido y argumento central de la obra se encuentre principalmente vinculado al patrimonio cultural, histórico o territorial de la República Dominicana.
+
+Párrafo: Para fines de la estimación del rodaje realizado en territorio dominicano, sólo será tomada en cuenta la unidad principal de rodaje.
