@@ -1,0 +1,1 @@
+Artículo 185.- Vigencia de la Calificación. La vigencia de la calificación se extenderá desde el momento de la emisión de la resolución que la aprueba, hasta la conclusión del plazo de exención establecido en el Artículo 40 de la ley.

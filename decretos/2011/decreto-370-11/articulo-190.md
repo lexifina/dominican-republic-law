@@ -1,0 +1,1 @@
+Artículo 190.- Otros Bienes o Servicios Admitidos. Mediante resolución al efecto, el CIPAC podrá calificar nuevos bienes y servicios directamente relacionados con la preproducción, producción y postproducción de obras cinematográficas y audiovisuales.
