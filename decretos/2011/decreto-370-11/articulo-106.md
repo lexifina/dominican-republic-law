@@ -1,0 +1,1 @@
+Artículo 106.- Inversiones Admitidas. Para fines de aplicación del Artículo 34 de la Ley No. 108-10, sólo serán admitidas las inversiones realizadas y ejecutadas con posterioridad a la obtención del Certificado Provisional de Nacionalidad Dominicana.
