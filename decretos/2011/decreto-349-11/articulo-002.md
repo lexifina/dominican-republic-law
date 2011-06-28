@@ -1,0 +1,1 @@
+Artículo 2. La Autoridad Metropolitana de Transporte (AMET), además de las atribuciones contenidas en el decreto de su creación, tendrá a su cargo el control de las rutas de los vehículos de transporte público urbano en el Gran Santo Domingo, es decir, Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, provincia de Santo Domingo.
