@@ -1,0 +1,1 @@
+Artículo 160.- Exención del Impuesto sobre la Renta. La solicitud de exención del Impuesto sobre la Renta establecida en los artículos 37 y 41 de la Ley No. 108-10, sólo será admitida con posterioridad a la obtención y notificación de la Resolución de Calificación Definitiva del proyecto en cuestión.
