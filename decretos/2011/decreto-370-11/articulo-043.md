@@ -1,0 +1,1 @@
+Artículo 43.- Otras Regulaciones. Dentro de los tres (3) meses de la emisión del presente Reglamento, el CIPAC regulará mediante resolución, los criterios de clasificación de las salas cinematográficas según su capacidad, confortabilidad, precios, tipos de películas que exhiban y tipo de proyección, así como el procedimiento de inspección de salas de cine.
