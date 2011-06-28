@@ -1,0 +1,1 @@
+Artículo 112.- Tasas. El CIPAC fijará mediante Resolución las tasas correspondientes a las solicitudes de Certificados Provisionales y Definitivos de Nacionalidad Dominicana, así como a la emisión de originales adicionales de los mismos.
