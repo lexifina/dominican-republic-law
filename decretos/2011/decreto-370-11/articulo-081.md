@@ -1,0 +1,1 @@
+Artículo 81.- Efecto de las Incompatibilidades. La notificación o identificación de una de las incompatibilidades establecidas previamente, será resuelta mediante la inhibición del miembro de participar en el Comité de Selección, o mediante su sustitución, de conformidad con el criterio del CIPAC.

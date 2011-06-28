@@ -1,0 +1,1 @@
+Artículo 65.- Beneficiarios de FONPROCINE. Pueden ser beneficiarios del FONPROCINE las personas naturales y jurídicas dominicanas residentes en el país o las personas naturales extranjeras con residencia permanente en el país por más de cinco (5) años.

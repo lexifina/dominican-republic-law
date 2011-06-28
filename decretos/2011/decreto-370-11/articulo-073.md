@@ -1,0 +1,1 @@
+Artículo 73.- Financiamiento Previo. Todo proyecto postulante para las ayudas económicas del FONPROCINE, deberá probar al momento de su presentación, una disponibilidad de financiamiento de al menos un treinta por ciento (30%) del presupuesto total de la obra o el proyecto.

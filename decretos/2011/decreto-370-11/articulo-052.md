@@ -1,0 +1,1 @@
+Artículo 52.- Vigencia de la Inscripción. Las inscripciones en el presente Registro tendrán una vigencia de un (1) año, renovables por iguales períodos mediante solicitud de renovación de la inscripción. Para los fines de renovación, el solicitante deberá depositar la misma documentación indicada en el Artículo 49 del presente Reglamento.
