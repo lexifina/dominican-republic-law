@@ -1,0 +1,1 @@
+ARTICULO 9: La entrada en posesión por parte del Estado dominicano de los mencionados terrenos, será ejecutada por el Abogado del Estado, al tenor de lo dispuesto por la Ley No. 486 del 10 de noviembre de 1964, que agrega un párrafo al Artículo 13 de la Ley No. 344 del 29 de julio de 1943.
