@@ -1,0 +1,1 @@
+ARTICULO 7: En caso de no llegarse a un acuerdo amigable con los propietarios de los terrenos indicados para su compra por el Estado dominicano, la Administración General de Bienes Nacionales realizará todos los actos, procedimientos y recursos, tanto ordinarios como extraordinarios, de acuerdo con las leyes, para obtener la expropiación de los mismos.
