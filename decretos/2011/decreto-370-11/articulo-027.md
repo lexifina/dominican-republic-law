@@ -1,0 +1,1 @@
+Artículo 27.- Publicidad de los Registros. La DGCINE pondrá a disposición permanente del público la información actualizada de cada uno de los Registros Cinematográficos, con indicación del nombre de los inscritos y de sus códigos o números de registro.

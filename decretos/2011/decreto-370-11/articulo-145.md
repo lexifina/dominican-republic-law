@@ -1,0 +1,1 @@
+Artículo 145.- Definición de Sector Cinematográfico. Para fines de aplicación del Artículo 35 de la Ley No. 108-10, se entenderá como “inversión en el sector cinematográfico” a toda aquella inversión de renta reservada o capitalizada que se realice en uno de los agentes o sectores cinematográficos definidos en los términos del Artículo 7 numeral 2) de la ley.

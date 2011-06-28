@@ -1,0 +1,1 @@
+Artículo 151.- Calificación Provisional y Definitiva de Proyectos. Todo interesado en acogerse a los incentivos establecidos en los Artículos 37, 38 y 41 de la Ley No. 108-10, deberá obtener una calificación provisional y una calificación definitiva del proyecto a realizar.

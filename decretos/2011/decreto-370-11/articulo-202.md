@@ -1,0 +1,1 @@
+Artículo 202.- Formularios y Modelos. Los formularios de solicitud y modelos de presentación de información de los distintos trámites a realizar ante DGCINE y CIPAC, deberán ser puestos a disposición de los interesados dentro de los sesenta (60) días de la promulgación del presente Reglamento.
