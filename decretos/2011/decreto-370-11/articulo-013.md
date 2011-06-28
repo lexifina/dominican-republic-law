@@ -1,0 +1,1 @@
+Artículo 13.- Reuniones del CIPAC. El CIPAC se reunirá ordinariamente una vez al mes y extraordinariamente cuantas veces lo requiera el Ministro de Cultura, el Director de la DGCINE, o al menos dos miembros de dicho organismo, quienes podrán solicitar a la Secretaría General del CIPAC iniciar el procedimiento de convocatoria establecido en el artículo siguiente.
