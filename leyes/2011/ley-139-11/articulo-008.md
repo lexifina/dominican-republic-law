@@ -1,0 +1,1 @@
+Artículo 8.- El Estado dominicano durante un período de diez (10) años no autorizará la instalación de nuevas bancas de apuestas en deportes ni de loterías, a partir de la promulgación de la presente ley.
