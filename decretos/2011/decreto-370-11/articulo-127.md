@@ -1,0 +1,1 @@
+Artículo 127.- Colocación del Sello. El Sello Nacional de Cinematografía deberá ser colocado en los créditos finales de toda obra cinematográfica o audiovisual que se acoja a cualquiera de los incentivos fiscales y de fomento de la Ley No. 108-10. Dicha colocación debe realizarse mediante la reproducción fiel del diseño establecido por el CIPAC.

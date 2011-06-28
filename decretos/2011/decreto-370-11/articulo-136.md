@@ -1,0 +1,1 @@
+Artículo 136.- Inversiones Ejecutadas. Las inversiones realizadas en virtud del Artículo 34 de la Ley No. 108-10, serán admitidas sólo hasta el monto del presupuesto efectivamente ejecutado por el productor al momento del cierre del año fiscal.
