@@ -1,0 +1,1 @@
+Artículo 3. Los contratos de operación de rutas serán actualizados por la AMET para Santo Domingo de Guzmán, D.N. y la provincia de Santo Domingo y en el resto del país, por la OTTT, y tendrán una duración de un año, los cuales podrán ser renovados anualmente por los operadores.
