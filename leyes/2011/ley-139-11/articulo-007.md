@@ -1,0 +1,7 @@
+Artículo 7.- Impuesto a los juegos por internet. Se establece un impuesto de diez por ciento (10%) mensual sobre la base de las operaciones o ventas brutas provenientes de todos los juegos que se realicen por internet, el cual deberá ser pagado por el propietario del juego, tomando en consideración la dirección de internet (web site) autorizada por el Ministerio de Hacienda, sin tomar en consideración la localización en donde se desarrolle la actividad.
+
+Párrafo I.- Este impuesto se pagará dentro de los diez (10) días hábiles del mes siguiente al que se generó la obligación en la Dirección General de Impuestos Internos quedando los sujetos pasivos de esta obligación supeditados a lo dispuesto por el Código Tributario de la República Dominicana, así como al cumplimiento de los deberes formales en lo referente al pago del Impuesto sobre la Renta y los demás tributos.
+
+Párrafo II.- Este impuesto se aplicará sin perjuicio de las tasas administrativas que son percibidas en la actualidad por las diferentes instituciones en virtud de la concesión de licencias o permisos, y será percibido por la Dirección General de Impuestos Internos, que establecerá mediante normativa la aplicación para el cobro del impuesto.
+
+Párrafo III.- Toda persona interesada en organizar juegos por internet deberá someter su solicitud al Ministerio de Hacienda, de conformidad con el Numeral 29 del Artículo 3 de la Ley No. 494-06.
