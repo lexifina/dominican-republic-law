@@ -1,0 +1,1 @@
+ARTICULO 3: Este parque nacional tiene dos zonas núcleo contiguas al Parque Nacional Armando Bermúdez, cuya zona de amortiguamiento le sirve de vínculo o conectividad, justo al recorrer los sitios históricos de Las Manaclas y Diferencia, por donde Manolo y sus acompañantes establecieron su impronta liberadora.
