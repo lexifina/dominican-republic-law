@@ -1,0 +1,1 @@
+Artículo 1. La Oficina Técnica de Transporte Terrestre (OTTT), tendrá a su cargo, entre otras atribuciones, fijar las tarifas de los pasajes de los vehículos de transporte público (urbano e interurbano) en todo el territorio nacional.
