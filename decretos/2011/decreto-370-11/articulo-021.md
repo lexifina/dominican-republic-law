@@ -1,0 +1,1 @@
+Artículo 21.- Secretario. Anualmente, la CCCINE designará como Secretario a uno de los integrantes de la Comisión. El Secretario tendrá a su cargo la convocatoria y el levantamiento del acta correspondiente a cada sesión.
