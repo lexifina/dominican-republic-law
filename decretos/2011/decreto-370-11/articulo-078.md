@@ -1,0 +1,1 @@
+Artículo 78.- Limitaciones al Comité de Selección. Los miembros del Comité de Selección desempeñarán sus funciones de forma honorífica y estarán inhabilitados para presentar proyectos postulantes en el concurso en el cual participen en dicha calidad.
