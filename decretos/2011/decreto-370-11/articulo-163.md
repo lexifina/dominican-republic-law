@@ -1,0 +1,3 @@
+Artículo 163.- Gastos Calificados. Serán admitidos como gastos calificados para fines de obtención de un crédito fiscal transferible, aquellos en los que se incurra con posterioridad a la emisión del Permiso Único de Rodaje.
+
+Párrafo: Los gastos de desarrollo y preproducción realizados antes de la obtención del Permiso Único de Rodaje podrán ser admitidos, siempre y cuando reúnan los requisitos establecidos en la Ley No. 108-10 y el presente Reglamento, se encuentren debidamente documentados y se hayan incluido con sus montos exactos en el presupuesto sometido para la obtención del Permiso Único de Rodaje.
