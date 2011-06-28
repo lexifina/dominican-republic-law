@@ -1,0 +1,1 @@
+Artículo 55.- Información de Múltiples Salas o Complejos. Cuando un exhibidor opere varias salas de cine, ya sea de forma individual o como complejo, deberá remitir la información anterior desglosada por cada sala de proyección.

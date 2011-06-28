@@ -1,0 +1,1 @@
+Artículo 85.- Plazo de Selección. El Comité de Selección deberá evaluar y elegir los proyectos y postulaciones dentro de un plazo de treinta (30) días contados a partir de la recepción del listado de proyectos admitidos.
