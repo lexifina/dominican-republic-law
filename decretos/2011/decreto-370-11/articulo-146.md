@@ -1,0 +1,1 @@
+Artículo 146.- Efectividad de la Reinversión. Se entenderá efectuada la reinversión a la que se refiere el Artículo 35 de la Ley No. 108-10, cuando el proyecto en el cual se materialice la inversión se encuentre efectivamente ejecutado.
