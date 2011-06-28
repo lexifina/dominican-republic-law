@@ -1,0 +1,1 @@
+Artículo 124.- Resultados Operativos. La separación contable a la que se refieren los Artículos 122 y 123, deberá realizarse de forma tal que permita establecer los costos y resultados operativos de cada obra y cada complejo o sala de manera individual.
