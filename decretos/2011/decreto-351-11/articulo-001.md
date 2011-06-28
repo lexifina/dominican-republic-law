@@ -1,0 +1,1 @@
+Artículo 1: Se crea el Paisaje Protegido “Parque Ecológico Riberas del Jaya”, destinado a la conservación y el pleno aprovechamiento humano de sus atributos naturales, desplegando cuantas acciones sean necesarias y pertinentes para rescatar sus valores ecosistémicos alterados y su puesta en valor para el uso público.
