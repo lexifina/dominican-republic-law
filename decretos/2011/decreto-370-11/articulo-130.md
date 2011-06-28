@@ -1,0 +1,3 @@
+Artículo 130.- Concepto de Inversionista. A los fines de aplicar el incentivo establecido en el Artículo 34 de la Ley No. 108-10, se entenderá por “inversionista” a toda persona jurídica que coloque su capital con el objetivo de financiar total o parcialmente uno o varios proyectos de obras cinematográficas de largometraje dominicanas, a ser ejecutadas por entidades cuyo objeto exclusivo sea la producción de obras cinematográficas de largometraje dominicanas.
+
+Párrafo: No se considerarán inversionistas para fines de aplicación del Artículo 34 de la Ley No. 108-10, las personas jurídicas que realicen inversiones en acciones, cuotas o participaciones societarias de las entidades productoras.
