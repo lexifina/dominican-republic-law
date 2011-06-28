@@ -1,0 +1,1 @@
+Artículo 51.- Todo proveedor inscrito en dicho Registro podrá facturar sin ITBIS a todo productor cinematográfico igualmente inscrito, siempre y cuando la facturación se realice con Comprobantes de Regímenes Especiales e incluya exclusivamente los bienes y servicios para los cuales el proveedor haya sido aprobado expresamente por la DGII.

@@ -1,0 +1,3 @@
+Artículo 193.- Del Registro Fiscal de Agentes y Proveedores Cinematográficos. Todo proveedor de los bienes y servicios establecidos en el Artículo 189 del presente Reglamento que cuente con inscripción vigente en el Registro Fiscal de Agentes y Proveedores Cinematográficos del SIRECINE, podrá facturar sin ITBIS, utilizando Comprobantes para Regímenes Especiales, a todo agente cinematográfico que se encuentre inscrito en el mismo Registro.
+
+Párrafo I: En adición a la información requerida por las normativas tributarias vigentes, las facturas emitidas de conformidad con el presente artículo, incluirán de forma expresa la numeración del Permiso Único de Rodaje y el nombre de la obra cinematográfica o audiovisual para la cual se realiza la adquisición del bien o servicio.

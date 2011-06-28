@@ -1,0 +1,1 @@
+Artículo 99.- Nacionalidad Dominicana de Obras Cinematográficas. La nacionalidad dominicana de una obra cinematográfica o audiovisual que cumpla con los requisitos del Artículo 7 numerales 14, 15 y 17 de la Ley No. 108-10, será acreditada únicamente mediante la emisión de un Certificado de Nacionalidad Dominicana por parte de DGCINE.

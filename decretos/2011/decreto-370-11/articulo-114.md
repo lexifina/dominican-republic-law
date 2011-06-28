@@ -1,0 +1,1 @@
+Artículo 114.- Concepto de Coproducción. Se consideran como coproducción todas las obras cinematográficas que implican la participación de dos o más productores de dos o más países miembros de acuerdos bilaterales o multilaterales de coproducción cinematográfica.
