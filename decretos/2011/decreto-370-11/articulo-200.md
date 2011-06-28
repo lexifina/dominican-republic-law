@@ -1,0 +1,1 @@
+Artículo 200.- Fijación de Tasas. Dentro de los treinta (30) días de la emisión del presente Reglamento, el CIPAC deberá emitir una resolución que fije las tasas para los servicios a solicitar ante DGCINE.
