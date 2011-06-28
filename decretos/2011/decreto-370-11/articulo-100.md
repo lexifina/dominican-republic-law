@@ -1,0 +1,1 @@
+Artículo 100.- Capital Dominicano. El capital mínimo requerido en el Artículo 7, numerales 14, 15 y 17 de la Ley No. 108-10, deberá ser aportado por una o varias personas físicas o jurídicas de nacionalidad dominicana.

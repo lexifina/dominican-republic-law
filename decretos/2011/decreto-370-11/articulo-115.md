@@ -1,0 +1,1 @@
+Artículo 115.- Acuerdos de Coproducción. El Estado dominicano, a través de la DGCINE, promoverá la firma y ratificación de acuerdos bilaterales y multilaterales de coproducción, a los fines de estimular la realización de obras de coproducción con participación dominicana.
