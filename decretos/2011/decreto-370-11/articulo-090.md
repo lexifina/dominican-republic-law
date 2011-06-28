@@ -1,0 +1,1 @@
+Artículo 90.- Convenio de Asignación de Recursos. La asignación de recursos a los beneficiarios de los concursos, se perfeccionará a través de la celebración de un convenio entre la DGCINE y el titular del proyecto o postulación seleccionado.
