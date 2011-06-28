@@ -1,0 +1,1 @@
+Artículo 72.- Requisitos de Proyectos. Todo proyecto deberá ser presentado ante la DGCINE dentro del plazo establecido en la convocatoria. La presentación se realizará mediante el depósito de un expediente que incluya los formularios de aplicación, los documentos sobre el proyecto y su presupuesto, así como todos los requisitos fijados en las bases del concurso.

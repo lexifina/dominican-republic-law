@@ -1,0 +1,1 @@
+Artículo 17.- Mayoría Calificada. La aprobación del Plan Anual de Ejecución del FONPROCINE y del presupuesto de la DGCINE requiere de manera obligatoria el voto favorable de las dos terceras partes de los miembros presentes una vez constituido el quórum.

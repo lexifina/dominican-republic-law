@@ -1,0 +1,3 @@
+Artículo 123.- Sistema de Contabilidad de Exhibidores. Para fines de aplicación de los incentivos fiscales establecidos en los artículos 37 y 38 de la ley, las personas físicas o jurídicas que se dediquen a la administración y operación de dos o más complejos de salas de exhibición de manera simultánea, deberán llevar un sistema de contabilidad por cada uno de los complejos en operación.
+
+Párrafo: En los casos de personas físicas o jurídicas que administren u operen dos o más de salas de exhibición que no constituyan un complejo en los términos del Artículo 2, literal g) de este Reglamento, el sistema de contabilidad deberá llevarse por cada sala de forma individual.
