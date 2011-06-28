@@ -1,0 +1,1 @@
+ARTICULO 8: Se declara de urgencia que el Estado dominicano entre en posesión de los terrenos indicados, a fin de que se puedan iniciar de inmediato los trabajos necesarios de protección de los principales ríos antes citados, con ejecución inmediata por parte del Ministerio de Medio Ambiente y Recursos Naturales, en base a la Ley 64-00, que lo crea.
