@@ -1,0 +1,1 @@
+Artículo 196.- Convenios de Intercambio. La Cinemateca propondrá a la DGCINE, la celebración de convenios o acuerdos nacionales e internacionales para fomentar el intercambio de obras o documentos que formen parte de su acervo.
