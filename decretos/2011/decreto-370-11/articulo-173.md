@@ -1,0 +1,1 @@
+Artículo 173.- Emisión de los Certificados. Dentro de los quince (15) días de dicha notificación, el solicitante presentará a la DGII su solicitud respecto al número de certificados de crédito fiscal transferible a emitir y sus respectivos valores, tomando como referencia el monto definitivo admitido en la Resolución de Validación de Gastos emitida por el CIPAC.
