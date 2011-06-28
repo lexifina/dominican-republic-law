@@ -1,0 +1,13 @@
+ARTICULO 5: Los límites de la zona núcleo N° 2, son los que se describen a continuación:
+
+El punto de partida comienza próximo a la confluencia del arroyo Antonzape Bueno con el río Bao, coord. UTM 290917mE y 2123138mN, para seguir por el mencionado río coincidiendo con los límites del Parque Nacional Armando Bermúdez, cruzando posteriormente por la loma Antonzape, y manteniendo la coincidencia de los linderos del mencionado parque hasta la coord. UTM 285667mE y 2130223mN, próximo a la confluencia del arroyo Derrumbadero con arroyo El Dajao. A continuación se asciende a la curva 800 metros. Por ésta se continua paralelo al río Amina hasta próxima a Mata de Palma, coord. UTM 281779mE y 2133965mN, desde aquí se cruza perpendicular al río Amina para tomar la cota de los 700 metros, por donde se llega hasta el Arroyo Los Cabreritos. Desde aquí los límites siguen próximo al río Amina manteniendo los 30 metros hasta el arroyo Los Aguacates donde se retoma la curva 700 metros hasta la coord. UTM 282095mE y 2137309mN, de nuevo se asume la mencionada cota en la vertiente oeste del pico Del Rubio dando la vuelta hasta Cerro Redondo desde donde se desciende al río Amina en la coord. Utm. 284539mE y 2138382mN.
+
+A continuación los límites continúan por los parte agua de la cuenca Amina en dirección sur pasando por loma de La Higuera, Los Caimitos, Palos Blancos, hasta la curva 1000
+
+metros de la vertiente norte del pico de Higua, por esta cota se llega hasta el camino que viene desde El Limpio a Cerro Mentirosa, coord. Utm 289259mE y 2132028mN. Por el mencionado camino se pasa el firme y se desciende a la cota 1100 metros, por donde continúan los linderos pasando las vertientes noreste – sureste de loma Cerro Negro y del Alto del Dajao hasta el arroyo Guaita, donde se desciende a la cota 900, rodeando luego las lomas La Piedra y Cerro Francisco, hasta el límite de las microcuencas arroyo La Vieja y arroyo Prieto, coord. UTM 292918mE y 2129190mN. Desde aquí se sube a la cota 1100 que pasa por los arroyos Bajanillo, La Pita y Bartolo, posteriormente pasa próximo a arroyo Prieto y Los Junquitos hasta juntarse con el parte agua de la microcuenca del arroyo Antonsape Bueno, desde donde se desciende hasta el río Bao y desde aquí a la confluencia con Antonsape, donde se cierran los límites en la coordenada UTM 290917mE y 2123138mN que cierra el polígono.
+
+Párrafo I: El área aproximada de la zona núcleo 2, es de 61.29 km².
+
+Párrafo II: El área total del Parque Nacional Manolo Tavarez Justo, es de 351.87 km².
+
+Párrafo III: Todas las coordenadas están referidas al Datums NAD – 27.
