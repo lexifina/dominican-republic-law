@@ -1,0 +1,1 @@
+Artículo 37.- Vigencia de la Inscripción. La inscripción en el Registro de Obras Cinematográficas y Audiovisuales será realizada una única vez, sin que dicha inscripción resulte afectada por ningún tipo de vencimiento.
