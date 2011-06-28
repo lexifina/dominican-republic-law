@@ -1,0 +1,1 @@
+Artículo 195.- Creación del Centro de Documentación Cinematográfica. Se crea el Centro de Documentación Cinematográfica como un Departamento de la Cinemateca Dominicana, a los fines de constituir un acervo documental relacionado al arte cinematográfico, que ofrezca acceso a la documentación a los académicos, agentes cinematográficos y público en general.

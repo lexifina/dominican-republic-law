@@ -1,0 +1,1 @@
+Artículo 101.- Idioma de la Obra. Cuando el guión así lo requiera, las obras cinematográficas dominicanas podrán incluir múltiples idiomas. En todos los casos, el idioma dominante del conjunto de la obra debe ser el español.

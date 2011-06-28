@@ -1,0 +1,1 @@
+Artículo 117.- Coproducciones Dominicanas. Las coproducciones que puedan ser consideradas dominicanas en los términos del Artículo 7, numerales 14, 15 y 17 de la Ley No. 108-10, tendrán los mismos beneficios y estarán sujetas a las mismas condiciones y procedimientos que las obras cinematográficas dominicanas que no sean realizadas en coproducción.
