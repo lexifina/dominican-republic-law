@@ -1,0 +1,1 @@
+Artículo 82.- Sanción a Incompatibilidades no Notificadas. Cualquier situación de incompatibilidad no notificada que se identifique con posterioridad a un concurso del FONPROCINE, dará lugar a la anulación de cualquier asignación otorgada a proyectos en los cuales se identifique una vinculación incompatible con uno o varios de los miembros del Comité de Selección.

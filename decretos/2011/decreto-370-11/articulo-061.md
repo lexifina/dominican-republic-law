@@ -1,0 +1,1 @@
+Artículo 61.- Procedimiento de Aprobación. La propuesta del Plan Anual de Ejecución de FONPROCINE deberá ser sometida al CIPAC, previa aprobación por parte de la CCCINE. Tanto la CCCINE como el CIPAC podrán presentar sus observaciones y modificaciones. Para fines de la aprobación definitiva del Plan, se requerirá del voto favorable de la mitad más uno de los miembros del CIPAC.
