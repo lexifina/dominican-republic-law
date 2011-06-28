@@ -1,0 +1,1 @@
+Artículo 199.- Presentación de Candidatos a Representantes ante el CIPAC. Dentro de los quince (15) días, contados a partir de la fecha de emisión del presente Reglamento, la DGCINE dejará abierto un plazo para la presentación de los candidatos de representantes de agentes cinematográficos establecidos en los numerales 7, 8, 9 y 10 del Artículo 13 de la Ley No. 108-10.

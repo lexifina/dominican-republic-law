@@ -1,0 +1,1 @@
+Artículo 149.- Resolución Denegatoria. Si la resolución resultase denegatoria, el solicitante podrá requerir la reconsideración de dicha decisión, en los mismos términos establecidos en el Artículo 140 del presente Reglamento.

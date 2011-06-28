@@ -1,0 +1,1 @@
+Artículo 97.- Vigencia del Permiso Único de Rodaje. El Permiso Único de Rodaje se emitirá por el tiempo de realización de la obra en cuestión o por un plazo máximo de dos años, a solicitud del productor.
