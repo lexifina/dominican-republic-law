@@ -1,0 +1,1 @@
+Artículo 67.- Excepciones de los Beneficiarios. Están inhabilitados para ser beneficiarios de los recursos del FONPROCINE, los postulantes que mantengan pendiente de ejecución, proyectos financiados por el FONPROCINE a la fecha de apertura del concurso o aquellos que hayan incurrido en incumplimientos de acuerdos previos de asignación de fondos del FONPROCINE.
