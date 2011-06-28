@@ -1,0 +1,1 @@
+Artículo 75.- Listado de Postulantes Admitidos. DGCINE descalificará todo proyecto postulante que no satisfaga la evaluación anterior y procederá a elaborar el listado definitivo de postulantes admitidos para el concurso. El listado de postulantes admitidos será puesto a disposición de todo interesado.

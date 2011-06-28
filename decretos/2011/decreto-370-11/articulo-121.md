@@ -1,0 +1,1 @@
+Artículo 121.- Operaciones Separadas. Para fines de aplicar los incentivos fiscales establecidos en la Ley No. 108-10, los agentes cinematográficos beneficiarios deberán mantener registros fiscales separados por cada actividad del ámbito cinematográfico que ejerzan.

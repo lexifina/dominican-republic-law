@@ -1,0 +1,1 @@
+Artículo 66.- Inscripción en SIRECINE. Todo postulante en los concursos públicos de FONPROCINE deberá presentar la documentación que evidencie su inscripción en el Registro del SIRECINE que resulte pertinente para la categoría de apoyo en la cual participe.
