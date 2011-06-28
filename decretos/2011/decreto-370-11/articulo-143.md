@@ -1,0 +1,1 @@
+Artículo 143.- Resolución de Donación Cinematográfica. Las donaciones realizadas de conformidad al Párrafo II del Artículo 34 de la Ley No. 108-10, serán validadas mediante la emisión de una resolución del CIPAC, que admita el otorgamiento de un Certificado de Donación Cinematográfica.
