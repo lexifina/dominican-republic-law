@@ -1,0 +1,5 @@
+Artículo 2. Envíese a la Oficina Metropolitana de Servicios de Autobuses (OMSA), para los fines correspondientes.
+
+DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los siete (7) días del mes de junio de dos mil once (2011); años 168 de la Independencia y 148 de la Restauración.
+
+LEONEL FERNÁNDEZ
