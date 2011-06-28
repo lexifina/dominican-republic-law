@@ -1,0 +1,1 @@
+Artículo 34.- Obras Cinematográficas Sujetas a Registro. Toda obra cinematográfica o audiovisual producida o exhibida en República Dominicana, debe ser inscrita en el Registro de Obras Cinematográficas y Audiovisuales.
