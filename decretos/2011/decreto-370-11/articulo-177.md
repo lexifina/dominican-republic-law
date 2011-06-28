@@ -1,0 +1,1 @@
+Artículo 177.- De la Calificación de Proveedores de Servicios Técnicos Especializados. Todo interesado en acogerse a la exención de Impuesto sobre la Renta establecida en el Artículo 40 de la Ley No. 108-10, deberá obtener una calificación como proveedor de servicios técnicos exento ante el CIPAC.

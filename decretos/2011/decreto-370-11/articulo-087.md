@@ -1,0 +1,1 @@
+Artículo 87.- Categorías Desiertas. El Comité de Selección y el CIPAC podrán declarar desiertas las categorías de ayuda en las cuales los proyectos presentados no reúnan el nivel de cumplimiento requerido, de conformidad con los criterios establecidos.
