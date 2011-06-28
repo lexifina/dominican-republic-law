@@ -1,0 +1,1 @@
+Artículo 69.- Concurso Público Anual. Los fondos destinados a las categorías de apoyo establecidas en los artículos anteriores, se asignarán mediante un concurso público que anualmente convocará el CIPAC, a través de la DGCINE.
