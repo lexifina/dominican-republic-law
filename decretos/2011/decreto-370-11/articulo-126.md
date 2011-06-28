@@ -1,0 +1,1 @@
+Artículo 126.- Diseño del Sello. El CIPAC establecerá mediante resolución el diseño del Sello Nacional de Cinematografía, el cual será seleccionado de las propuestas presentadas en un concurso público convocado y realizado al efecto.
