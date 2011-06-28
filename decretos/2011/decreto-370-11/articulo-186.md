@@ -1,0 +1,1 @@
+Artículo 186.- Persecución y Reversión. La Dirección General de Impuestos Internos podrá establecer las medidas necesarias para garantizar al Estado la persecución y reversión efectiva en los casos de proveedores que contravengan los términos de la Ley No. 108-10, del presente Reglamento o de las resoluciones de calificación de lugar.
