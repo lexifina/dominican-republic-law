@@ -1,0 +1,3 @@
+Artículo 13 – Confidencialidad
+
+KFW mantendrá este Convenio de Préstamo y cualquier información confidencial en relación con el presente acuerdo, excepto cuando sea requerido por ley o reglamento aplicable HERMES o por el exportador o el Banco o cualquier cesionario. KFW tiene sin embargo el derecho de compartir información confidencial con el KFW y sus afiliados. La República Federal de Alemania, la Unión Europea o HERMES puede divulgar información relacionada con este Convenio de Préstamo a las organizaciones internacionales competentes. KFW reconoce que este contrato se hará público cuando se publique en la Gaceta Oficial.
