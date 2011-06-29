@@ -1,0 +1,5 @@
+Artículo 20 – Representante Judicial
+
+El Prestatario designa irrevocablemente al Consulado Dominicano en Berlin, Alemania con domicilio en, Dessauer Str. 28 / 29 10963, Berlín, como su representante para recibir y acusar recibo en su nombre de cualquier aviso hecho por el KFW (o KFW IPEX-Bank GmbH como representante del KFW) en relación con el Artículo 14, y de cualquier recurso, citación, orden, sentencia u otro aviso de un proceso legal en la República Federal de Alemania. Si por alguna razón, el agente designado por encima (o su sucesor) ya no sirve como agente del Prestatario para este fin, el Deudor deberá designar a un agente sucesor y notificar a su KFW. Hasta que el KFW reciba dicha notificación, tendrá derecho a tratar a los agentes citados en el encabezamiento (o su sucesor) como el agente del Prestatario a los efectos de esta disposición. El Prestatario conviene en que
+
+cualquier proceso legal será lo suficientemente servido en ella si se entrega al agente en su domicilio mientras esté en Alemania, bien que dicho agente dá aviso de ello o no al Prestatario.
