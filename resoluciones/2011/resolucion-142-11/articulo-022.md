@@ -1,0 +1,3 @@
+Artículo 22 - Entrada en vigor del Convenio de Préstamo
+
+Este Convenio de Préstamo entrará en vigor el día en que se publique la aprobación de este Convenio de Préstamo por el Congreso Nacional de la República Dominicana en la Gaceta Oficial, siempre que dicha aprobación se publique dentro de 180 días después de la firma de este Convenio de Préstamo por las partes (de ese lapso, el "Periodo de eficacia"). Para evitar cualquier duda, si dicha aprobación no se publica en la Gaceta Oficial en el período de vigencia, este Convenio de Préstamo no entrará en vigor. KFW tiene derecho, pero no está obligado a prorrogar el período de vigencia por hasta 180 días, mediante notificación escrita al Prestatario.
