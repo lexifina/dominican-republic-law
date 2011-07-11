@@ -1,0 +1,1 @@
+ARTÍCULO 4.- El Museo Memorial de la Resistencia Dominicana será administrado por el Consejo Directivo de la Federación de Fundaciones Patrióticas, Inc., el cual elaborará el estatuto orgánico y el reglamento interno del Museo y será el encargado de designar al Director General.
