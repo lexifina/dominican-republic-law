@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Las personas que integran el CODEPRES en representación de instituciones públicas o privadas, podrán ser sustituidas en caso de remoción de su cargo o por interés de la institución que representan, siempre que la sustitución sea debidamente comunicada al CODEPRES, por escrito, por la autoridad máxima de la institución representada.
