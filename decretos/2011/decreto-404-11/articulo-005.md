@@ -1,0 +1,1 @@
+ARTÍCULO 5.- La Federación de Fundaciones Patrióticas tendrá a su cargo la formación de un consejo de asesores del museo, así como de la Sociedad Amigos del Museo, en un plazo no mayor de noventa (90) días.
