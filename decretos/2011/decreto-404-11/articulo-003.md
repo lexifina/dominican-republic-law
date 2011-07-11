@@ -1,0 +1,1 @@
+ARTÍCULO 3.- El Museo Memorial de la Resistencia Dominicana tendrá como misión mostrar al público y a las generaciones futuras, todo el acervo correspondiente a ese período de nuestra historia contemporánea y a su vez servir de instrumento para su educación.
