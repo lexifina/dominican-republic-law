@@ -1,0 +1,1 @@
+ARTÍCULO 6. El Patronato de Administración y Cuidado del Palacio de los Deportes Virgilio Travieso Soto tendrá bajo su cargo la administración, cuidado y conservación del Palacio de los Deportes Virgilio Travieso Soto, incluyendo los parqueos de estacionamiento de vehículos y sus entornos, mediante la adopción y ejecución de un adecuado programa de uso y mantenimiento.
