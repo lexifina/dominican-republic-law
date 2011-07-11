@@ -1,0 +1,1 @@
+ARTÍCULO 7.- El Patronato del Museo Memorial de la Resistencia Dominicana tendrá entre sus atribuciones, la recomendación a la Federación de Fundaciones Patrióticas, Inc., de hacer actividades y eventos que sirvan para difundir el objeto y misión del museo.
