@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Los ministerios de las Fuerzas Armadas y de Interior y Policía incluirán en los programas de formación y entrenamiento de los miembros de las Fuerzas Armadas y la Policía Nacional, la visita al Museo Memorial de la Resistencia Dominicana.
