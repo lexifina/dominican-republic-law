@@ -1,0 +1,1 @@
+ARTÍCULO 10.- La visita al Museo Memorial de la Resistencia Dominicana deberá ser incluida oficialmente por el Ministerio de Educación dentro del programa educativo de los estudiantes de secundaria de historia dominicana.
