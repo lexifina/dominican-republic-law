@@ -1,0 +1,1 @@
+Artículo 4.- Se instruye al Banco Central de la República Dominicana para que en las nuevas ediciones del papel moneda, incluya la flor Rosa de Bayahíbe, Pereskia quisqueyana Alain, en sustitución de la flor de caoba, a partir del año 2014.
