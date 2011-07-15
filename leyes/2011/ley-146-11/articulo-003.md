@@ -1,0 +1,1 @@
+Artículo 3.- Se instruye al Ministerio de Medio Ambiente y Recursos Naturales, al Jardín Botánico Nacional “Dr. Rafael María Moscoso” y al Ministerio de Educación, a desplegar los esfuerzos necesarios para el cumplimiento y promoción de esta ley, así como emprender acciones encaminadas a reproducir y proteger estas importantes especies de la flora dominicana.
