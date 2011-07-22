@@ -1,0 +1,1 @@
+Artículo 8.- Membrecía en la Comisión Aeroportuaria. El Director General del CESAC es miembro de la Comisión Aeroportuaria, creada en virtud de la Ley No. 8 del 17 de noviembre de 1978, sobre la Comisión Aeroportuaria, con las mismas prerrogativas atribuidas a los demás miembros de dicha comisión.
