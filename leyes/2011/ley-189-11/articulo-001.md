@@ -1,0 +1,1 @@
+Artículo 1.- Ámbito de la ley. Mediante la presente ley, se crea un marco legal unificado para impulsar el desarrollo del mercado hipotecario y de valores de la República Dominicana; también se incorpora la figura del fideicomiso, en aras de complementar la legislación financiera dominicana.
