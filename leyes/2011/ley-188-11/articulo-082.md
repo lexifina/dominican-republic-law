@@ -1,0 +1,7 @@
+Artículo 82.- Penas por introducción de armas destructivas en aeronaves. Cualquier persona que con intención criminal introduzca en un aeropuerto o embarque dolosamente en una aeronave, municiones, explosivos, armas, gases tóxicos, sustancias inflamables o cualesquiera otras sustancias nocivas o peligrosas para las personas, el cargamento o la aeronave establecidas en convenios internacionales, leyes especiales y reglamentos establecidos a esos fines, es castigada con la pena de 3 a 20 años de reclusión mayor.
+
+Párrafo I.- Cualquier miembro de la tripulación de la aeronave, funcionario o empleado del aeropuerto o de la empresa que den servicio al mismo, empleado de líneas aéreas, personal privado de los servicios de seguridad u otra autoridad pública, civil o militar, que facilitara o cooperara en la realización de los hechos establecidos en este artículo, es castigada con la pena de 20 años de reclusión mayor.
+
+Párrafo II.- Si como consecuencia de dichas actuaciones falleciese o fuera lesionada gravemente una persona, la pena impuesta es de 30 años de reclusión mayor.
+
+Párrafo III.- La persona que introdujera en la aeronave municiones, explosivos, armas, gases tóxicos, sustancias inflamables o cualesquiera otras sustancias nocivas o peligrosas para las personas, con la intención de cometer otros delitos sancionados por la ley, es sancionado con la pena de 30 años de reclusión mayor.
