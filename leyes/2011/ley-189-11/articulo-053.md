@@ -1,0 +1,1 @@
+Artículo 53.- Publicidad de la extinción del fideicomiso. Para que la extinción del fideicomiso produzca efectos con respecto a los terceros, se cumplirán formalidades de publicidad similares a las exigidas para su constitución, de conformidad con lo establecido en la presente ley.
