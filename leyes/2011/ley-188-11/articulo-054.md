@@ -1,0 +1,1 @@
+Artículo 54.- Notificación de conocimiento de la infracción. Toda persona que labore en el CESAC, que tenga conocimiento de una o más infracciones de las que prevé la presente ley, debe notificarlo inmediatamente a las máximas autoridades del organismo mediante el mecanismo que internamente será establecido para ello por el CESAC.
