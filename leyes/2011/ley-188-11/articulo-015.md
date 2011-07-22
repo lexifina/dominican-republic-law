@@ -1,0 +1,1 @@
+Artículo 15.- Atribuciones del Director General del CESAC. El Director General del CESAC es responsable de ejercer las atribuciones que le confiere esta ley, cumplir todos los deberes y obligaciones del CESAC y tiene control sobre el personal y las actividades de la institución.
