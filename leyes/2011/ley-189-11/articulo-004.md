@@ -1,0 +1,1 @@
+Artículo 4.- Objeto del fideicomiso. El fideicomiso podrá constituirse para servir cualquier propósito o finalidad legal, incluyendo el impulso del desarrollo del mercado inmobiliario, siempre y que no sea contrario a la moral, el orden público y las buenas costumbres.

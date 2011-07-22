@@ -1,0 +1,1 @@
+Artículo 132.- Alcance del régimen de exenciones fiscales. El régimen de exención fiscal previsto en el artículo anterior aplicará únicamente para los proyectos de viviendas de bajo costo que sean desarrollados a través del fideicomiso para la construcción conforme lo establecido en la presente ley.
