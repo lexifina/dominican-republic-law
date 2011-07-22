@@ -1,0 +1,1 @@
+Artículo 31.- Utilización de las informaciones suministradas. Las informaciones suministradas a través del sistema no son utilizadas para fines ajenos a la seguridad y defensa del espacio aéreo nacional.
