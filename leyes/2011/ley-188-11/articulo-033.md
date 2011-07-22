@@ -1,0 +1,3 @@
+Artículo 33.- Supervisión y vigilancia de todas las pistas y aeródromos no controlados por el IDAC y el CESAC en todo el territorio nacional. Corresponde a la FAD, la supervisión y vigilancia de todas las pistas y aeródromos domésticos no controlados por el IDAC y el CESAC en todo el territorio nacional.
+
+Párrafo.- La FAD debe velar para que su uso esté acorde a la razón de su construcción, para impedir actividades ilícitas, pudiendo recomendar el cierre de aquella que represente un peligro a la seguridad nacional, a las operaciones de la aviación civil o que su construcción y uso no cuente con la autorización de los organismos correspondientes.
