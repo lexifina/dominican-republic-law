@@ -1,0 +1,1 @@
+Artículo 106.- Terminología aplicable. Cuando esta ley se refiere a los términos verificador, supervisor, inspector, auditor, gerente, director o cualquier otra denominación dentro del ambiente de la seguridad de la aviación civil, debe entenderse que se está refiriendo al personal masculino y femenino, indistintamente.
