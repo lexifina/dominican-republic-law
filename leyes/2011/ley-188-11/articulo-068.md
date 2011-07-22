@@ -1,0 +1,1 @@
+Artículo 68.- Acciones u omisiones dolosas o imprudentes. Las conductas previstas para la comisión de los crímenes y delitos previstos en la presente ley, pueden ser realizadas mediante acciones u omisiones dolosas o imprudentes por parte de sus autores o cómplices.
