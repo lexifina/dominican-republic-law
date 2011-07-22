@@ -1,0 +1,1 @@
+Artículo 22.- De la Capacidad. Para constituir un fideicomiso se requerirá capacidad legal para disponer de los bienes y derechos objeto del fideicomiso. Una persona podrá ser al mismo tiempo fideicomitente y fideicomisario o beneficiario, siempre que se estipule en el acto constitutivo.
