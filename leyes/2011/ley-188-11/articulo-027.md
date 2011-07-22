@@ -1,0 +1,1 @@
+Artículo 27.- Actos de interferencia ilícita de carácter nacional. El CONASAC, actuando en calidad de Centro Nacional de Coordinación y Control (CNCC), asume la responsabilidad de manejar los eventos que representen actos de interferencia ilícita que tengan carácter nacional.

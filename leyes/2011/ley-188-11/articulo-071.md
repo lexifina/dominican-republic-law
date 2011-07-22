@@ -1,0 +1,1 @@
+Artículo 71.- Uso de condición de empleado o funcionario público. Se impone la pena máxima aplicable del crimen o delito cometido, cuando el autor o cómplice se haya aprovechado de su condición de empleado o funcionario público o de su relación con los servicios ofrecidos en las terminales aeroportuarias para facilitarse la comisión del mismo.
