@@ -1,0 +1,1 @@
+Artículo 76.-Pena por provocación de caída, pérdida, incendio o aterrizaje de una aeronave. El que desde el aire, tierra o mar, y por cualquier medio, provoquen la caída, pérdida, incendio, aterrizaje de una aeronave, con el propósito de apoderarse de ella o de atentar contra las personas o cosas que se encuentren a bordo, es sancionado con la pena de 30 años de reclusión mayor.
