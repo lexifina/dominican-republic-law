@@ -1,0 +1,1 @@
+Artículo 32.- Instalaciones estratégicas para la Seguridad Nacional. Los aeropuertos y aeródromos son considerados como instalaciones estratégicas para la seguridad nacional, por lo tanto las acciones a ejecutar desde el “Sistema de Seguridad y Defensa del Espacio Aéreo” deben brindar especial atención a los mismos.
