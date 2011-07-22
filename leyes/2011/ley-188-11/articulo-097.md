@@ -1,0 +1,1 @@
+Artículo 97.- Competencia jurisdiccional. La JAC y la Jurisdicción Contenciosa Administrativa son competentes para conocer los recursos incoados contra las decisiones emanadas del CESAC en ejercicio de las atribuciones conferidas por la presente ley y sus reglamentos.
