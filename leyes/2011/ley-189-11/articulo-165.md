@@ -1,0 +1,1 @@
+Artículo 165.- Notificación al nuevo adquiriente del inmueble. Cuando el inmueble objeto del embargo haya sido transferido a un tercero luego de haberse concedido la garantía hipotecaria, el persiguiente deberá notificar el mandamiento de pago, en adición al deudor, al nuevo adquiriente. Asimismo, deberán ser notificados al nuevo adquiriente los demás actos del proceso.
