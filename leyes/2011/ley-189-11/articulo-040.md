@@ -1,0 +1,1 @@
+Artículo 40.- Concepto de fideicomisario o beneficiario. Se entenderá por fideicomisario o beneficiario, la persona física o jurídica a favor de quien el o los fiduciarios administran los bienes dados en fideicomiso.
