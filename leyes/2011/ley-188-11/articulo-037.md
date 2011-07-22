@@ -1,0 +1,1 @@
+Artículo 37.- Del Control del Tránsito Aéreo. El control del espacio aéreo y de la navegación aérea por el territorio nacional, corresponderá, de conformidad con sus respectivas leyes, al Ministerio de las Fuerzas Armadas y al Instituto Dominicano de Aviación Civil (IDAC).
