@@ -1,0 +1,1 @@
+Artículo 85.- Concepto de Seguro de Fomento de Hipotecas Aseguradas (FHA). Es la modalidad de seguro que ofrece cobertura de pérdidas en préstamos hipotecarios como resultado del incumplimiento de pago del deudor.
