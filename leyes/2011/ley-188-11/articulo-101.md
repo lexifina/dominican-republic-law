@@ -1,0 +1,1 @@
+Artículo 101.- Escuela de Seguridad de la Aviación Civil. Se crea la Escuela de Seguridad de la Aviación Civil (ESAC), “Mayor General Piloto Luís Damián Castro Cruz, FAD”, como órgano del CESAC, para la capacitación del personal AVSEC y de todas las entidades que participan o son responsables en la aplicación de los diversos aspectos del PNSAC, que lo requieran.
