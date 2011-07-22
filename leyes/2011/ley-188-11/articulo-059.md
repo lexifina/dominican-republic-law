@@ -1,0 +1,1 @@
+Artículo 59.- Arresto con orden judicial. Los funcionarios o miembros del CESAC deben proceder al arresto de una persona cuando una orden judicial así lo ordene, de conformidad a lo establecido en el Código Procesal Penal, y ésta se encontrare dentro del perímetro de un aeropuerto bajo el control del CESAC.
