@@ -1,0 +1,1 @@
+Artículo 86.- Contratación opcional del Seguro FHA. Las entidades de intermediación financiera podrán asegurar la totalidad o parte de sus préstamos hipotecarios a su discreción, con la cobertura del Seguro de Fomento de Hipotecas Aseguradas (FHA).
