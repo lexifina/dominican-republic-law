@@ -1,0 +1,1 @@
+Artículo 110.- Intransferibilidad de los activos del patrimonio separado al patrimonio común. En ningún caso las compañías titularizadoras podrán transferir a su patrimonio común bienes de los que integran los activos de los patrimonios separados que administren.
