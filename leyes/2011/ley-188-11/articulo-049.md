@@ -1,0 +1,1 @@
+Artículo 49.- Detención de miembros de tripulación de aeronaves. Ante la comisión de un acto de interferencia ilícita en el que sea necesaria la detención de los miembros de la tripulación de una aeronave, la autoridad que efectúe el procedimiento debe tomar de inmediato las medidas necesarias para determinar, a la brevedad posible, si procede o no la continuación del vuelo.
