@@ -1,0 +1,5 @@
+Artículo 58.- Fideicomiso de inversión inmobiliaria y de desarrollo inmobiliario. Los fideicomisos de inversión inmobiliaria son patrimonios independientes gestionados por una entidad administradora o fiduciaria, por cuenta y riesgo de los fideicomisarios, cuyo objetivo primordial es la inversión en proyectos inmobiliarios en distintas fases de diseño y construcción, para su conclusión y venta, o arrendamiento. Adicionalmente, pueden
+
+adquirir bienes raíces para la generación de plusvalías. Este tipo de fideicomiso podrá ser administrado por las personas jurídicas a las que se refiere el Artículo 25 de la presente ley, estará regulado y supervisado por las instancias establecidas para cada caso y le serán aplicables los Párrafos I y II del artículo que antecede.
+
+Párrafo.- Para fines de inscripciones o registro del acto constitutivo correspondiente por ante el Registro Civil, aplicarán las tasas previstas. Con posterioridad a dicho registro, una copia certificada de este acto deberá ser registrada en el Registro Mercantil, debiéndose notificar la referida inscripción a la Superintendencia de Valores.
