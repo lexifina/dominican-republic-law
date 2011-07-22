@@ -1,0 +1,3 @@
+Artículo 87.- Sanción por falta de cooperación.- Los miembros de la tripulación, empleados de los aeropuertos, funcionarios o agentes responsables o que formen parte de los procedimientos y medidas establecidas en los diferentes programas de seguridad de la aviación civil que intencionalmente y sin causa justificada no cooperaren para controlar el alzamiento, son condenados con pena de 2 a 5 años de reclusión menor.
+
+Párrafo.- En caso de que sea necesario, la autoridad puede solicitar la colaboración de los pasajeros, y si éstos se rehusaren a colaborar, no tienen ningún tipo de responsabilidad civil o penal.
