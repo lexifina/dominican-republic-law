@@ -1,0 +1,1 @@
+Artículo 21.- Concepto de fideicomitente. Se entenderá como fideicomitente, a la persona física o jurídica que transfiere derechos de propiedad u otros derechos reales o personales al o a los fiduciarios, para la constitución de uno o varios fideicomisos.
