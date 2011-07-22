@@ -1,0 +1,1 @@
+Artículo 90.- Penas por esconder o retener partes de aeronaves accidentadas. Toda persona que, intencionalmente y sin autorización, remueva, esconda o retenga cualquier parte de alguna aeronave accidentada o cualquier propiedad que haya estado a bordo de dicha aeronave al momento del accidente, es sancionado con la pena de 3 a 10 años de detención.
