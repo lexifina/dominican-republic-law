@@ -1,0 +1,1 @@
+Artículo 93.- Establecimiento de procedimiento en la ley. El procedimiento a seguir en la comprobación de los hechos, la aplicación de las sanciones, y el conocimiento de los recursos administrativos, son los establecidos en la presente ley y sus reglamentos de aplicación.
