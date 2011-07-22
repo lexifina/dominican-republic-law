@@ -1,0 +1,1 @@
+Artículo 95.- Sanción administrativa. El ejercicio de la facultad sancionadora administrativa es independiente de la eventual concurrencia de delitos o faltas de naturaleza penal; en tal sentido, la imposición de una sanción por falta administrativa no excluye la aplicación de una sanción penal.
