@@ -1,0 +1,1 @@
+Artículo 7.- Naturaleza del patrimonio fideicomitido. Los bienes y derechos que integran el fideicomiso constituyen un patrimonio autónomo e independiente, separado de los bienes personales del o de los fideicomitentes, del o de los fiduciarios y, del o de los fideicomisarios, así como de otros fideicomisos que mantenga el fiduciario.
