@@ -1,0 +1,1 @@
+Artículo 65.- Aplicación del Código Penal.- Las penas señaladas para los crímenes o delitos descritos en la presente ley, se imponen sin perjuicio de las que puedan ser aplicables por el Código Penal u otras leyes especiales para situaciones no contempladas en la misma.
