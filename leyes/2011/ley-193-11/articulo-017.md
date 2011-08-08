@@ -1,0 +1,1 @@
+Artículo 17.- Dichos Títulos Valores serán utilizados para la cancelación parcial del saldo pendiente de la Deuda Pública Administrativa contraída por el Gobierno Central de años anteriores a partir de la entrada en vigencia de la presente ley.
