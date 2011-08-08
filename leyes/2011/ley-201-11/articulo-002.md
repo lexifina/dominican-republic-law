@@ -1,0 +1,1 @@
+Artículo 2.- El Ministerio de Obras Públicas y Comunicaciones queda encargado de la colocación de una tarja biográfica del Poeta Pedro Mir en el puente indicado en el artículo precedente, y los letreros identificativos que señalen el nombre de la obra.
