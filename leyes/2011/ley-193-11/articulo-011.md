@@ -1,0 +1,1 @@
+Artículo 11.- El principal y los intereses de los Títulos Valores que se emitan por el Ministerio de Hacienda estarán exentos de toda retención impositiva o cualquier clase de impuestos, derechos, tasas, recargos, arbitrios, honorarios o contribución pública, gubernamental o municipal.
