@@ -1,0 +1,3 @@
+Artículo 1.- Objeto de la Ley. La presente ley tiene por objeto establecer las formalidades y criterios para la asignación y uso de las placas oficiales, diplomáticas, consulares y exoneradas para los vehículos de motor de uso oficial de los servidores públicos y entidades estatales, así como del cuerpo diplomático, cónsules y organismos internacionales que en virtud de acuerdos de reciprocidad, gocen de exenciones y/o exoneraciones para la expedición de placas de vehículos de motor o aquellas personas, entidades o instituciones que en virtud de acuerdos internacionales o de contratos suscritos con el Estado, aprobados por el Congreso Nacional, gocen de este beneficio o cuando una ley especial así lo disponga.
+
+SECCIÓN II DE LAS DEFINICIONES
