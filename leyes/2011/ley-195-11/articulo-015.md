@@ -1,0 +1,3 @@
+Artículo 15.- Expedición de Placas Exoneradas. A los vehículos propiedad del Estado dominicano se les suministrarán placas exentas de impuestos con la denominación de “EXONERADAS”, de acuerdo con las relaciones de vehículos de motor que envíen al Ministerio de Hacienda, a los titulares de los distintos departamentos de la Administración Pública y de las instituciones autónomas que serán verificadas por ese Ministerio con los inventarios correspondientes de la Administración General de Bienes Nacionales y previa identificación física del vehículo correspondiente, para ser remitida a la Dirección General de Impuestos Internos, para fines de expedición de las placas correspondientes.
+
+CAPÍTULO VII DE LAS REGULACIONES, FALTAS Y SANCIONES
