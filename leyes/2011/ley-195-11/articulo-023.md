@@ -1,0 +1,1 @@
+Artículo 23.- Descargo de vehículos con placas perdidas. Los vehículos a ser descargados con placas perdidas, deberán igualmente ser notificados ante la Dirección General de Impuestos Internos, cumpliendo las formalidades para notificación de pérdida señaladas en el Artículo 12 de la presente ley.
