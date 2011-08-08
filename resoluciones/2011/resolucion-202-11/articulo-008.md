@@ -1,0 +1,3 @@
+ARTÍCULO 8 - EVALUACION RETROSPECTIVA DEL PROYECTO
+
+El Gobierno de la República Francesa puede hacer, a sus costos, la evaluación retrospectiva, en el plan económico, financiero y contable del proyecto inscrito en el protocolo, a fin de determinar el impacto de éste en el desarrollo económico de la República Dominicana. El Gobierno de la República Dominicana está asociado, si lo desea, en la conducción de esta evaluación, según modalidades que quedan por definir, para beneficiarse directamente de los resultados del estudio. El Gobierno de la República Dominicana se compromete en acoger la misión de evaluación enviada por el Gobierno de la República Francesa y facilitar el acceso a las informaciones que se refieren al proyecto.
