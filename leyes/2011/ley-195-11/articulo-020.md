@@ -1,0 +1,1 @@
+Artículo 20.- Vigencia de las placas oficiales no rotuladas. Las placas exoneradas estatales sólo serán sustituidas por otras en atención a su deterioro material, por pérdidas o por cualquier otra razón atendible. Las placas oficiales militares y las placas oficiales policiales serán cambiadas cada cinco (5) años.
