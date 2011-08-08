@@ -1,0 +1,1 @@
+Artículo 3.- Se autoriza al Poder Ejecutivo a incrementar el Financiamiento del Acuerdo Petrocaribe por un monto de siete mil quinientos veinte y siete millones de pesos (RD$7,527,000,000), para cubrir compromisos asumidos en el año 2010, por la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE).
