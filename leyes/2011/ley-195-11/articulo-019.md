@@ -1,0 +1,1 @@
+Artículo 19.-Sustitución de placas. La Dirección General de Impuestos Internos (DGII) mediante Reglamento establecerá el procedimiento para la sustitución de las placas de vehículos de motor vigente para funcionarios públicos y entidades estatales y gubernamentales, así como a organismos internacionales, consulares y diplomáticos, que son alcanzados por la presente ley.
