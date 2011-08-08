@@ -1,0 +1,3 @@
+Artículo 4.- Se autoriza al Poder Ejecutivo a destinar el financiamiento dispuesto en el Artículo 3 de la presente ley, para cubrir transferencias corrientes adicionales a la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE), por un monto de siete mil quinientos veinte y siete millones de pesos (RD$7,527,000,000).
+
+Párrafo.- Las transferencias corrientes adicionales dispuestas en el presente artículo serán destinadas por la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE), a reducir su nivel de endeudamiento en el mismo monto. En consecuencia, el incremento en el financiamiento del Gobierno Central, por este concepto, se compensa con la reducción de los pasivos de dicha empresa.
