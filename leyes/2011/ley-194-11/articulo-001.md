@@ -1,0 +1,1 @@
+Artículo 1.- Se autoriza al Poder Ejecutivo a transferir a la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE) un monto adicional de trece mil doscientos veinte y un millones de pesos (RD$13,221,000,000) para cubrir gastos corrientes, producto del incremento en los precios de los combustibles en los mercados internacionales.
