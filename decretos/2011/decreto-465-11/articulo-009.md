@@ -1,0 +1,1 @@
+Artículo 9. Las instituciones del sector procederán, en coordinación con el Consejo Directivo para la Reforma y Modernización del Sector de Agua Potable y Saneamiento, a designar los grupos técnicos que tendrán a su cargo impulsar la reforma de las mismas.
