@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se crea la Comisión para la Ejecución del Proyecto de Implementación del Sistema de Tránsito Inteligente en la República Dominicana, que incluye la modernización, equipamiento y construcción del edificio de la Autoridad Metropolitana de Transporte (AMET), a realizarse con financiamiento aprobado por el gobierno de la República de Corea del Sur.
