@@ -1,0 +1,1 @@
+Artículo 5. Se crea el cargo de Secretario Ejecutivo del Consejo Directivo para la Reforma y Modernización del Sector del Agua Potable y Saneamiento, el cual será designado por dicho Consejo por mayoría simple, para dar cumplimiento a las funciones asignadas al mismo. El Secretario asistirá a las reuniones del Consejo con voz, pero sin voto.
