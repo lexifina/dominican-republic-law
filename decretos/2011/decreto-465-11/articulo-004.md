@@ -1,0 +1,1 @@
+Artículo 4. Durante todo el proceso de reforma, el Consejo Directivo para la Reforma y Modernización del Sector de Agua Potable y Saneamiento, actuará en coordinación con todas las instituciones públicas y privadas que tienen relación con el sector agua potable y saneamiento.
