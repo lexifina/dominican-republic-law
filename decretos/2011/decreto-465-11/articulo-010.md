@@ -1,0 +1,1 @@
+Artículo 10. El Consejo Directivo podrá recibir el apoyo de instituciones nacionales, organismos bilaterales y multilaterales en forma de asistencia técnica y financiera, con el objetivo de financiar la preparación de los documentos y cualquier otra tarea que sirvan de base a la reforma del sector.
