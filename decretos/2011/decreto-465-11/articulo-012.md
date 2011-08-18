@@ -1,0 +1,1 @@
+Artículo 12. El Consejo Directivo elaborará el proyecto de presupuesto anual requerido para sus operaciones y lo presentará al Poder Ejecutivo con fines de asegurar las asignaciones pertinentes, mediante el Presupuesto General de la República.
