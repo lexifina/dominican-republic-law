@@ -1,0 +1,1 @@
+Artículo 1. Se crea, con carácter transitorio, el Consejo Directivo para la Reforma y Modernización del Sector Agua Potable y Saneamiento, el cual será el organismo encargado de coordinar el proceso de reforma y modernización de dicho sector, hasta tanto se constituya la entidad reguladora que contemple el nuevo marco legal.
