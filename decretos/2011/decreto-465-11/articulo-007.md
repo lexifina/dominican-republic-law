@@ -1,0 +1,1 @@
+Artículo 7. La Mesa de Agua, sin renunciar a su rol actual, será el órgano consultivo del Consejo Directivo y formulará recomendaciones vinculantes sobre cualquier aspecto del proceso de reforma, buscando promoverlo e impulsarlo.
