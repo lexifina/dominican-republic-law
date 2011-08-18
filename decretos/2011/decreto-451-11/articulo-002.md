@@ -1,0 +1,1 @@
+ARTICULO 2.- Se instruye al Ministerio de Medio Ambiente y Recursos Naturales crear un Comité Nacional de Biodiversidad, como organismo multisectorial e interinstitucional para el impulso e implementación de la Estrategia Nacional de Biodiversidad y el Plan de Acción.
