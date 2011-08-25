@@ -1,0 +1,1 @@
+Artículo 1.- Se designa con el nombre de “Monseñor Juan Félix Pepén Solimán”, la calle Laguna Llana, que se encuentra en la parte frontal de la Basílica Menor Nuestra Señora de La Altagracia, en el municipio Higüey, provincia La Altagracia.
