@@ -1,0 +1,1 @@
+ARTICULO 4.- Las entidades del gobierno central, autónomas y descentralizadas que realicen contrataciones en el marco del presente decreto, deberán rendir un informe detallado por ante la Contraloría General de la República y la Cámara de Cuentas de la República Dominicana, a más tardar 15 días después de haber expirado la presente disposición.
