@@ -1,0 +1,5 @@
+ARTICULO 1. Se extiende, nueva vez, por un período de dos (2) meses adicionales, contados a partir del 1ro. de septiembre de 2011, el mecanismo de compensación creado por el Decreto 183-11 del 24 de marzo de 2011, agregando, igualmente, una cantidad de 150,000 galones de gasoil, como compensación, a la Oficina Metropolitana de Servicios de Autobuses (OMSA), de una suma equivalente a los impuestos al consumo de combustibles fósiles y derivados del petróleo establecidos en las leyes Nos. 112-00, del 29 de noviembre de 2000, 557-05, del 13 de diciembre del 2005 y 495-06, del 28 de diciembre del 2006, aplicados al gasoil regular pagados por los afiliados de los gremios de transporte urbano, interurbano y turístico de pasajeros y carga, que utilizan ese combustible.
+
+-47_________________________________________________________________________ DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los treintiún (31) días del mes de agosto de dos mil once (2011); años 168 de la Independencia y 149 de la Restauración.
+
+LEONEL FERNÁNDEZ
