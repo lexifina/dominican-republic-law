@@ -1,0 +1,1 @@
+Artículo 38. Manejo presupuestal. Dada la destinación especial e inmodificable de las donaciones, los recursos de donaciones a las que se refiere el artículo anterior, no integran unidad de caja con los demás recursos de los presupuestos del Estado. En todo caso, deberán registrarse en el presupuesto de la entidad destinataria de la donación, conforme a las normas presupuestales.
