@@ -1,0 +1,3 @@
+Artículo 39. Ingreso al FONDOLIBRO. Sin perjuicio de lo establecido en el Artículo 37 de este Reglamento, las donaciones a las que se refiere el Artículo 40 de la Ley 502-08, podrán realizarse a nombre de FONDOLIBRO, y siempre y cuando dichas donaciones sean realizadas para la Red de Bibliotecas Públicas y la Biblioteca Nacional, no estarán sujetas a tratamiento tributario de incentivo.
+
+Párrafo I. En este caso, los recursos de la donación ingresarán directamente a FONDOLIBRO y no necesitarán contabilización o apropiación en el Ministerio de Cultura. Tales recursos serán ejecutados por dicho Ministerio, con destino a proyectos de las bibliotecas públicas de la Red Nacional de Bibliotecas Públicas o de la Biblioteca Nacional.
