@@ -1,0 +1,1 @@
+Artículo 7. Gastos. El Ministerio de Cultura podrá sufragar los viáticos o los gastos de transporte, hospedaje y alimentación, que requiera la participación de los miembros del CONLIBRO, cuando requieran desplazarse entre ciudades para atender las reuniones del CONLIBRO.

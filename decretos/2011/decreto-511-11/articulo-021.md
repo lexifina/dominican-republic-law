@@ -1,0 +1,5 @@
+Artículo 21. Exención del Impuesto de Renta a Autores y Traductores. Quedan exentos del Impuesto Sobre la Renta los ingresos que por concepto de derecho de autor perciban los autores y los prestadores de servicios de traducción, cuando la obra o el servicio se trate de libros de carácter científico o cultural, editados e impresos en la República Dominicana, así como los ingresos que obtengan los autores dominicanos por libros del mismo carácter editados e impresos en el exterior.
+
+Párrafo I: A los fines de la Ley 502-08, se considerará autor la persona física que realice una obra o producción intelectual del dominio literario, susceptible de divulgarse, fijarse o reproducirse por cualquier medio, siempre que su carácter sea científico y cultural conforme al Artículo 2 de la Ley 502-08, para lo cual deberá presentarse para fines tributarios la certificación a la que se refiere el Artículo 12 de este Reglamento.
+
+Párrafo II: La Dirección General de Impuestos Internos podrá establecer los mecanismos pertinentes a los fines de aplicar dicha exención, acorde con el espíritu de la Ley 502-08.
