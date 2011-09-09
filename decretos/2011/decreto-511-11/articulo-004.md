@@ -1,0 +1,1 @@
+Artículo 4. Participación de los miembros del CONLIBRO. Los miembros del CONLIBRO deberán declarar los conflictos de intereses que en cualquier caso llegaren a presentarse entre sus funciones como miembros del CONLIBRO y sus expectativas o intereses particulares.
