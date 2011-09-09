@@ -1,0 +1,9 @@
+Artículo 24. Condiciones para importación de equipos e insumos. Es condición para amparar dichas importaciones en la exención de impuestos y gravámenes aduaneros consagrada en la norma mencionada, que al momento de la importación dichas personas jurídicas declaren bajo las implicaciones de una declaración jurada, que tienen dedicación exclusiva a actividades de impresión o edición de libros y productos editoriales afines de carácter científico y cultural y según formularios o formatos que establecerá la Dirección General de Aduanas. Del mismo modo, deberán declarar que la importación de tales elementos en ningún caso tiene finalidades de venta.
+
+Para la importación de maquinarias y equipos, éstos no podrán ser objeto de alquiler, venta u otro tipo de usufructo respecto de terceros dentro de un plazo de cinco (5) años desde el momento de la importación. En caso contrario, se presume que la importación ha tenido destinación diferente de los fines consagrados en la ley.
+
+La importación de maquinarias y equipos amparada por la exención de impuestos y gravámenes aduaneros en la forma y para los fines de la Ley No. 502-08, sólo podrá realizarse máximo una vez al año por cada persona jurídica y por cada tipo de equipamiento.
+
+La destinación de los elementos o bienes importados a fines diferentes de la impresión o edición de libros y productos editoriales afines de carácter científico y cultural, generará la pérdida de este beneficio y podrá ser sancionada, adicionalmente, en la forma que establecen las disposiciones aduaneras, en forma concurrente con la investigación y sanción penal que proceda por la inexactitud o falsedad en la declaración presentada por el respectivo importador.
+
+Párrafo. En todo caso, lo previsto en este artículo no afecta las exenciones que respecto de los elementos existieran con anterioridad a la Ley No. 502-08 o que se establecieran con posterioridad a ésta, con independencia del destino de dichos elementos.
