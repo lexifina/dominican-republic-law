@@ -1,0 +1,1 @@
+ARTÍCULO 1: Objeto. El presente Reglamento establece las normas y criterios básicos para la elaboración, negociación, aprobación, ejecución, seguimiento, evaluación y difusión de los Contratos por Resultados y Desempeño previstos en el Artículo 14 de la Ley Orgánica de Presupuesto del Sector Público No.423-06, del 17 de noviembre de 2006.
