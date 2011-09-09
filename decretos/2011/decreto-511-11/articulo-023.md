@@ -1,0 +1,3 @@
+Artículo 23. Importación de equipos e insumos. Las importaciones de papel, originales, fotografías, películas, grabados, cartones, planchas, tintas litográficas, materias primas e insumos, así como de maquinaria y equipo amparadas por la exención de impuestos y gravámenes aduaneros, a las que se refiere el Artículo 21 de la Ley No. 502-08, sólo podrán efectuarse por impresores o editores constituidos como personas jurídicas, o por sus representantes o intermediarios.
+
+Párrafo. En todo caso, lo previsto en este artículo no afecta las exenciones que respecto de los elementos existieran con anterioridad a la Ley No. 502-08, o que se establecieran con posterioridad a ésta, con independencia del destino de dichos elementos.
