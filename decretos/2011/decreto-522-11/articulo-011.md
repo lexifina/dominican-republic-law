@@ -1,0 +1,3 @@
+ARTÍCULO 11: Cobertura de los Contratos. Los Contratos podrán ser firmados para uno o varios programas de un organismo, para la totalidad de los programas del mismo, así como para instrumentar acciones de fortalecimiento institucional, en caso de que corresponda.
+
+PÁRRAFO: Los programas a seleccionarse para su inclusión en un Contrato por Resultados y Desempeño, deberán formar parte del Plan Nacional Plurianual del Sector Público, contar con indicadores plenamente cuantificables y verificables y ser considerados protegidos en el Presupuesto General del Estado o en el de una empresa pública no financiera, según corresponda.
