@@ -1,0 +1,3 @@
+Artículo 11. Aplicación inmediata. Las disposiciones del Capítulo IV, de la Ley No. 50208, son de aplicación inmediata. Los requisitos establecidos en la ley serán los que exigirán las autoridades para la concreción de los beneficios y tratamientos allí consagrados. Lo anterior sin perjuicio de lo que específicamente dispone este Reglamento.
+
+Párrafo I: La Dirección General de Impuestos Internos (DGII) podrá establecer mediante norma general, los mecanismos que fueren necesarios a los fines de la aplicación de las disposiciones de la ley y la verificación del cumplimiento efectivo del espíritu de la misma, para la implementación de los incentivos fiscales.
