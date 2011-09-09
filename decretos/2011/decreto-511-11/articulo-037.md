@@ -1,0 +1,9 @@
+Artículo 37. Incentivo tributario a donaciones. Las donaciones en dinero con destino a las bibliotecas de la Red Nacional de Bibliotecas Públicas, o de la Biblioteca Nacional Pedro Henríquez Ureña –BNPHU- que den derecho a la aplicación del incentivo tributario previsto en el Artículo 40 de la Ley 502-08, deberán ser previamente aprobadas por el Ministerio de Cultura.
+
+Párrafo I. Una vez cuente con la aprobación anterior, la donación deberá consolidarse mediante un acto de donación con el cumplimiento de las formalidades legales, en el cual participen la entidad responsable de la respectiva biblioteca destinataria de la donación, el Ministerio de Cultura y el donante. En caso de donaciones a la BNPHU, en el respectivo acto, participarán dicha biblioteca, el Ministerio de Cultura y el donante.
+
+Párrafo II. El destino de la donación que defina el donante, si se aprueba dicha donación y se celebra el correspondiente acto al que se refiere este artículo, es inmodificable por el destinatario de la donación y por ninguna instancia pública.
+
+Párrafo III. El Ministerio de Cultura podrá fijar requisitos para la aprobación de este tipo de donaciones, previamente a la celebración de los correspondientes actos o contratos de donación con los donantes.
+
+Párrafo IV. Para la aplicación del incentivo fiscal, las personas jurídicas podrán calcular en un 150% el valor real donado para realizar la deducción del Impuesto sobre la Renta, conforme lo establece el Literal i) del Artículo 287 del Código Tributario. El donante, a los fines de aplicar la deducción antes señalada, deberá conservar el acto o contrato de donación, el certificado de donación emitido por el Ministerio de Cultura, los comprobantes fiscales de los montos donados, en adición a cualquier otro documento que requiera la Dirección General de Impuestos Internos para admitir tal deducción.
