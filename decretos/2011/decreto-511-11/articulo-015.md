@@ -1,0 +1,3 @@
+Artículo 15: Acreditación de carácter científico y cultural de libros y productos editoriales afines. Sin perjuicio de las facultades de control de las autoridades, para todos los efectos legales, la copia del registro del ISBN o del ISSN con la manifestación de que trata el artículo anterior, constituye prueba del carácter científico o cultural del libro o producto editorial afín.
+
+Párrafo I: De manera consecuente, en casos de dudas de las autoridades aduaneras o tributarias para la aplicación de los beneficios de la Ley 502-08, se podrá expedir la certificación a la que se refiere el Artículo 12 de este Reglamento.
