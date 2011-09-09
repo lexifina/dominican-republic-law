@@ -1,0 +1,5 @@
+Artículo 33. Sistema de giro. De acuerdo con el Artículo 36 de la Ley No. 502-08, toda entidad estatal del orden o nivel nacional que celebre contratos de obra pública cuyo valor, incluidos impuestos, sea igual o superior a mil (1.000) salarios mínimos mensuales y hasta un valor máximo de la obra de cincuenta mil (50.000) salarios mínimos mensuales, debe girar al FONDOLIBRO un 0.5% del valor total de la obra.
+
+No obstante el rango de montos contractuales antes señalado que da lugar al pago de la contribución especial a la que se refiere este artículo, el giro por parte de la respectiva entidad estatal a FONDOLIBRO, se hará sobre el valor que corresponda una vez descontados los impuestos correspondientes. En este sentido, no se debe pagar la contribución especial, sobre los impuestos incluidos en el valor del respectivo contrato.
+
+Cada entidad estatal será responsable de prever dentro del valor de la obra pública, el monto que debe girarse al FONDOLIBRO. Los giros a FONDOLIBRO deben hacerse por la entidad estatal contratante, entre el día 1 y el último día del mes calendario siguiente a la fecha de perfeccionamiento del respectivo contrato.
