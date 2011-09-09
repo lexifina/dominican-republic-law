@@ -1,0 +1,1 @@
+ARTICULO 6: Producción Pública. Bienes y servicios que genera cada institución pública, que pueden satisfacer directamente necesidades para el logro de las políticas o de otras instituciones públicas (producto terminal), o servir de medio para el logro de una producción terminal.
