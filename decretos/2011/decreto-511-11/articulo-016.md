@@ -1,0 +1,3 @@
+Artículo 16. Exención de ITBIS a los libros y productos editoriales afines. Conforme a los artículos 17 y 22 de la Ley No. 502-08, que exceptúa de ITBIS y de todo impuesto y gravamen aduanero la importación de libros y productos editoriales afines de carácter científico y cultural, ninguna autoridad aduanera u otra exigirá el pago de dichos conceptos en los procesos de importación.
+
+Del mismo modo, acorde con el mencionado Artículo 17 de la Ley No. 502-08, está exenta de ITBIS la venta de libros y productos editoriales afines de carácter científico y cultural en el país. En ningún caso, los distribuidores, librerías, ni, en general, los comercializadores de este tipo de publicaciones, podrán cobrar el ITBIS al comprador.
