@@ -1,0 +1,1 @@
+ARTICULO 13: Contratos con el Órgano Rector. En el caso de que un Órgano Rector participe como organismo en un Contrato por Resultados y Desempeño, la verificación del cumplimiento de sus compromisos asumidos estará a cargo de los otros dos órganos rectores.
