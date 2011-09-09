@@ -1,0 +1,3 @@
+Artículo 46. Sanciones. Las autoridades competentes, de manera directa o a instancias de cualquier entidad pública o privada o persona natural, impondrán las sanciones de su competencia, tanto las derivadas del incumplimiento de las previsiones de la Ley No. 50208, como aquellas derivadas del régimen de Derecho de Autor, Depósito Legal o violaciones al régimen aduanero o tributario, entre otros.
+
+Ninguna autoridad competente para la imposición de sanciones, podrá sustraerse del cumplimiento de sus obligaciones legales, aduciendo falta de reglamentación o dificultades interpretativas de las leyes y normas vigentes.
