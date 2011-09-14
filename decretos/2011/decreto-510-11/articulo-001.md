@@ -1,0 +1,3 @@
+ARTÍCULO 1.- Se modifica el Artículo 11, del Decreto No.588-10, de fecha 16 de octubre de 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 11.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender a la señora María Mercedes Capellán Rodríguez, una porción de terreno que mide 71.03 metros cuadrados, ubicados dentro del solar municipal No.15, de la Manzana No.11, correspondiente a la Parcela Catastral No.129-L, del Distrito Catastral No.6, del municipio de Santiago, con los siguientes linderos: al Norte, solar municipal No.14; al Sur, solar municipal No.16; al Este, solar municipal No.1; y al Oeste, solar municipal No.35, por la suma de sesenta y siete mil cuatrocientos setenta y ocho pesos con 00/100 (RD$67, 478.50)”.
