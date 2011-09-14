@@ -1,0 +1,3 @@
+ARTÍCULO 5.- Se modifica el Artículo 10, del Decreto No.263-09, de fecha 27 de marzo de 2009, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 10.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender a la señora Ana María Rosario Rodríguez, un solar que mide 161.76 metros cuadrados, ubicado dentro del solar municipal No.67, de la Manzana Municipal No.42, correspondiente a la Parcela Catastral No.154-A, del Distrito Catastral No.6, del municipio de Santiago, provincia Santiago, con los siguientes linderos: al Norte, solar municipal No.66; al Sur, solar municipal No.68; al Este, terreno propio; y al Oeste, avenida Hatuey, por la suma de cincuenta y seis mil seiscientos dieciséis pesos con 00/100 (RD$56, 616.00)”.
