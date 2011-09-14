@@ -1,0 +1,1 @@
+ARTÍCULO 8. Órgano regulador de mercados. Cada concejo municipal de los municipios fronterizos donde se instalen mercados municipales, constituye el órgano regulador encargado de establecer las medidas tendentes a asegurar su buen funcionamiento.
