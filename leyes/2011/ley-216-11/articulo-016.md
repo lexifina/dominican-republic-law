@@ -1,0 +1,1 @@
+ARTÍCULO 16. Comerciante en puestos fijos. Los comerciantes en puestos fijos son aquellos autorizados a operar dentro de los mercados fronterizos, en puestos o lugares fijados previamente por el concejo municipal de los respectivos ayuntamientos.
