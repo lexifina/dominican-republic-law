@@ -1,0 +1,1 @@
+ARTÍCULO 43. Recursos y fondos para la implementación de la ley. Queda establecido que los ayuntamientos de los municipios fronterizos objeto de la presente ley consignarán y especializarán partidas presupuestarias anuales destinadas a la adquisición del área o predio próximo a la frontera y a la construcción de las instalaciones físicas donde operen los mercados fronterizos.
