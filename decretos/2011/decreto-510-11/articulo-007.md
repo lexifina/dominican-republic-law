@@ -1,0 +1,3 @@
+ARTÍCULO 7.- Se modifica el Artículo 15, del Decreto 588-10, de fecha 16 de octubre de 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 15.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor Francisco Rubén Sánchez, un solar que mide 127.71 metros cuadrados, ubicado dentro del solar municipal No.408, Manzana No.22, correspondiente al Solar Catastral No.179, porción A, del Distrito Catastral No.1, del municipio de Santiago, con los siguientes linderos: al Norte, solar No.407; al Sur, calle Del Monte y Tejada; al Este, solares Nos.405 y 406; y al Oeste, solares No.411 y 714-A, por la suma de cincuenta y un mil ochenta y cuatro pesos con 00/100 (RD$51,084.00)”.
