@@ -1,0 +1,1 @@
+Artículo 2.- Todos los actos administrativos que se hayan realizado conforme a dicho decreto, quedan bajo el control y decisión del Ministerio de Industria y Comercio, el cual depurará los mismos conforme a sus atribuciones y facultades legales en la materia.
