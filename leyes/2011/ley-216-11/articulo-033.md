@@ -1,0 +1,1 @@
+ARTÍCULO 33. Violación a los numerales 10, 12 y 14 del Artículo 31. Las personas físicas o jurídicas que violen las disposiciones establecidas en los numerales 10, 12 y 14 del Artículo 31 de esta ley, serán sancionadas con multa equivalente a dos (2) salarios mínimos del sector público.
