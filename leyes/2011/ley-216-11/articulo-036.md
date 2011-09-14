@@ -1,0 +1,1 @@
+ARTÍCULO 36. Violación a los numerales 1 y 2 del Artículo 31. Las personas físicas o jurídicas que violen las disposiciones establecidas en los numerales 1 y 2, del Artículo 31 de esta ley, serán sancionadas con multa equivalente a cinco (5) salarios mínimos del sector público.
