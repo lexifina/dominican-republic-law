@@ -1,0 +1,3 @@
+ARTÍCULO 2.- Se modifica el Artículo 32, del Decreto No.263-09, de fecha 27 de marzo de 2009, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 32.- Se autoriza al Ayuntamiento del Municipio de Higuey, a vender a los señores María De Las Mercedes Nuño Núñez y Juan Carlos Jerónimo Nuño Núñez, un solar que mide 138.53 metros cuadrados, ubicado dentro del solar municipal No.5, de la Manzana No.21, del Distrito Catastral No.1, del municipio de Higuey, provincia La Altagracia, con los siguientes linderos: al Norte, Angelina Rical Nuño; al Sur, Móntalo Valdez; al Este, calle Duvergé; y al Oeste, Tineo, por la suma de cincuenta y cinco mil ochocientos sesenta y siete pesos con 00/100 (RD$55, 867.00)”.
