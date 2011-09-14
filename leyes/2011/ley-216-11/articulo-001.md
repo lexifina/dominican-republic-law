@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. Esta ley tiene por objeto regular el sistema de mercados de bienes y servicios desarrollados en los municipios ubicados en la frontera de la República Dominicana con la República de Haití.
