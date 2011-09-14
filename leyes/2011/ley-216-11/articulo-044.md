@@ -1,0 +1,1 @@
+ARTÍCULO 44. Lugar de estacionamiento, carga y descarga. Los portadores de licencias autorizadas por los ayuntamientos efectuarán el estacionamiento de vehículos de transporte y los trabajos de carga y descarga e instalación de los puestos en los lugares y horarios establecidos o en aquellos que pudieran ser escogidos por la autoridad municipal.
