@@ -1,0 +1,3 @@
+ARTÍCULO 6.- Se modifica el Artículo 25, del Decreto No.159-10, de fecha 19 de marzo de 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 25.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor Sergio Madera, un solar que mide 272.34 metros cuadrados, ubicado dentro del solar municipal No.11, Manzana No.9-Sur, correspondiente a la Parcela Catastral No.793, del Distrito Catastral No.1, del municipio de Santiago, con siguientes linderos: al Norte, calle Proyecto; al Sur, Parcela No.7-C-8-E; al Este, calle; y al Oeste, solar No.7-C-8-D-6, por la suma de ciento cuarenta y tres mil ciento veintiséis pesos con 75/100 (RD$143,126.75)”.
