@@ -1,0 +1,5 @@
+Artículo 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano, Erasmo Ernesto Vásquez López, sobre el fundamento de que en el en el Acta de Acusación de Reemplazo No. SI 07 Cr. 92 (SHR), registrada el 29 de abril de 2008, en la Corte Distrital de los Estados Unidos para el Distrito Sur de Nueva York, se le acusa de los siguientes cargos: Cargos 1 y 2: Confabulación para poseer con la intención
+
+de distribuir y de distribución de 1 kilogramo y más de mezclas y sustancias conteniendo una cantidad detectable de heroína, en violación de las Secciones 812, 841 (a)(1), 841 (b)(1)(A), y 846, del Título 21, del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al señor Erasmo Ernesto Vásquez López, bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en el país, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de las infracciones por las cuales ha sido extraditado y deberá ser juzgado.
