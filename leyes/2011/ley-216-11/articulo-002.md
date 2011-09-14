@@ -1,0 +1,1 @@
+ARTÍCULO 2. Finalidad. Esta ley tiene por finalidad garantizar el buen funcionamiento de las actividades comerciales desarrolladas dentro de los mercados de los municipios fronterizos, asegurando un entorno de competitividad, eficiencia y libre mercado.
