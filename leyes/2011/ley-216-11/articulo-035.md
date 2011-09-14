@@ -1,0 +1,1 @@
+ARTÍCULO 35. Violación a los numerales 7 y 13 del Artículo 31. Las personas físicas o jurídicas que violen las disposiciones establecidas en los numerales 7 y 13 del Artículo 31 de esta ley, serán sancionadas con multa equivalente a cuatro (4) salarios mínimos del sector público.

@@ -1,0 +1,1 @@
+ARTÍCULO 40. Prohibición. Los ministerios de Agricultura, de Industria y Comercio, de Salud Pública y Asistencia Social y de Hacienda podrán en forma especial, prohibir mediante decisión motivada, la comercialización de bienes y servicios en el ámbito de los mercados fronterizos.
