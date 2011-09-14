@@ -1,0 +1,1 @@
+Artículo 1.- Se designa con el nombre Manuel de Jesús Perelló Báez, el tramo carretero comprendido desde el Distrito Municipal Paya, frente a la Isla, hasta el puentecito Altos de los Melones, calle Juan Alejandro Acosta, en la ciudad de Baní, provincia Peravia.
