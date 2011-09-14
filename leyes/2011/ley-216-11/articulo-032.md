@@ -1,0 +1,1 @@
+ARTÍCULO 32. Violación a los numerales 4, 5, 6, 8, 9 del Artículo 31. Las personas físicas o jurídicas que violen las disposiciones establecidas en los numerales 4, 5, 6, 8 y 9 del Artículo 31 de esta ley, serán sancionadas con multa equivalente a un (1) salario mínimo del sector público.

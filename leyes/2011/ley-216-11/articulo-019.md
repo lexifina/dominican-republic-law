@@ -1,0 +1,1 @@
+ARTÍCULO 19. Licencia de operación. Corresponde a los ayuntamientos de los municipios fronterizos donde se instalen los mercados, otorgar las licencias de operación a las personas físicas o jurídicas que para tales fines las soliciten.
