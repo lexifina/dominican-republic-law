@@ -1,0 +1,1 @@
+ARTÍCULO 34. Violación a los numerales 3 y 11 del Artículo 31. Las personas físicas o jurídicas que violen las disposiciones establecidas en los numerales 3 y 11 del Artículo 31 de esta ley, serán sancionadas con multa equivalente a tres (3) salarios mínimos del sector público.
