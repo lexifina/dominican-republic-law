@@ -1,0 +1,1 @@
+ARTÍCULO 25. Vigencia y renovación de la licencia. El periodo de vigencia y los requisitos para la renovación de la licencia de operación, se harán conforme a lo establecido en el Reglamento de Operatividad del Mercado Fronterizo.
