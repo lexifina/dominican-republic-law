@@ -1,0 +1,1 @@
+ARTÍCULO 38. Destino de las multas. El monto por concepto de multas liquidadas por las infracciones contempladas en esta ley, será utilizado para el desarrollo de actividades culturales, deportivas, educativas y la construcción de bibliotecas en los municipios fronterizos donde operen los mercados.
