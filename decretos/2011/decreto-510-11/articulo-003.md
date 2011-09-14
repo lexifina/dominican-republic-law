@@ -1,0 +1,3 @@
+ARTÍCULO 3.- Se modifica el Artículo 22, del Decreto No.621-07, de fecha 23 de octubre de 2007, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 22.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor Arismendy Pepín Ramírez, un solar que mide 169.02 metros cuadrados, ubicado dentro del solar municipal No.2221-C, de la Manzana Municipal No.162, correspondiente a la Manzana Catastral No.192, del Distrito Catastral No.192, del Distrito Catastral No.1, con los siguientes linderos: al Norte, Adela Viuda Núñez; al Sur, calle Independencia; al Este, solar municipal No.1936; y al Oeste, Adela Viuda Núñez, por la suma de treinta y dos mil setecientos cuarenta y cuatro pesos con 00/100 (RD$32,744.00)”.
