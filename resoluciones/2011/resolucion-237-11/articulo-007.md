@@ -1,0 +1,9 @@
+ARTICULO 7.- RETRASO EN LOS PAGOS E INTERESES.
+
+LAS PARTES acuerdan que en el caso de que los pagos establecidos en el Artículo 5 no se efectúen dentro del plazo establecido en este mismo artículo, EL CONTRATANTE estará obligado a pagar intereses correspondientes al tiempo que dure el retraso de pago a la tasa anual LIBOR a seis (6) meses, incrementada por un spread de tres punto setenta y cinco por ciento (3.75%) durante el período de retraso del pago.
+
+A los fines de aplicación del presente Artículo 7, se entiende por retraso de pago, el lapso de tiempo transcurrido entre la fecha de vencimiento del plazo de diez (10) días para el pago de las cubicaciones mensuales de obra, conforme la letra (b) del Artículo 5 y la fecha en que EL CONTRATISTA recibe el pago de que se trate de manera efectiva.
+
+Si EL CONTRATANTE se retrasare en el pago de los montos indicados en las cubicaciones mensuales por un lapso de tiempo que se exceda de sesenta (60) días, EL CONTRATISTA, en adición a la aplicación de intereses por retraso en los pagos, tendrá derecho a suspender parcialmente (esto es, disminución del ritmo de los trabajos conforme el Cronograma de Ejecución de Obra) o totalmente las Obras hasta que EL CONTRATANTE haya cesado en su incumplimiento de pago, a cuyos fines habrá de pagar la totalidad de los montos adeudados conforme las cubicaciones mensuales más los intereses devengados en ocasión al retraso aquí establecido, además de todos los costos en que se vea obligado a incurrir EL CONTRATISTA como consecuencia de esta suspensión.
+
+Si EL CONTRATANTE se retrasare en el pago de los montos indicados en las cubicaciones mensuales por un lapso de tiempo que se exceda de noventa (90) días, EL CONTRATISTA, en adición a la aplicación de intereses por retraso en los pagos y costos en que se vea obligado a incurrir por esta causa, tendrá derecho, a su única opción y de manera unilateral, terminar el Contrato, sin responsabilidad para EL CONTRATISTA.
