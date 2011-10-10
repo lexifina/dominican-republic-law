@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone el inicio de la implantación del Sistema de Cuenta Única del Tesoro, de acuerdo a lo establecido en los artículos 11 y 22, de la Ley No.567-05 y su Reglamento de Aplicación No. 44l -06.
