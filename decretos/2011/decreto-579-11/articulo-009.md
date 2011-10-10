@@ -1,0 +1,1 @@
+ARTÍCULO 9. Las instituciones participantes serán responsables del cumplimiento de los controles, previo a la ejecución de los pagos girados con cargo a los montos depositados en la Cuenta Única, de acuerdo con lo establecido en el Párrafo I, Artículo 12 del Reglamento de Aplicación de la Ley No. 567-05.
