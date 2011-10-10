@@ -1,0 +1,3 @@
+ARTÍCULO 2.- Se modifica el Artículo 57, del Decreto No.571-06, de fecha 12 de noviembre de 2006, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 57.- Se autoriza al Ayuntamiento del municipio de Santiago, a vender al señor Cirilo Matos, el Solar Municipal No.30 K, de la Manzana No.4, correspondiente a la Parcela Catastra No.6-B-26, del Distrito Catastral No.8, con un área corregida de 214.83 metros cuadrados, del municipio de Santiago, con los siguientes linderos: al Norte, Solar No.30-F; al Sur, Solar No.30-S; al Este, calle La Granja; y al Oeste, Solar No.30-G, por la suma de ochenta y cinco mil novecientos treinta y dos pesos con 00/100 (RD$85, 932.00)”.
