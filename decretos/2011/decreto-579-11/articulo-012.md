@@ -1,0 +1,1 @@
+ARTÍCULO 12. Para efectos de la programación financiera, corresponderá a la Tesorería Nacional establecer la metodología a considerar, la cual comunicará formalmente a las instituciones con la debida anticipación.
