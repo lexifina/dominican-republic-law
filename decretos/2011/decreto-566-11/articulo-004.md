@@ -1,0 +1,1 @@
+ARTÍCULO 4.- El Ministerio de la Presidencia queda encargado de coordinar y supervisar los trabajos de dicha comisión, asegurándose del cumplimiento de los lineamientos y el plazo establecido en el presente decreto.
