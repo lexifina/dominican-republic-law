@@ -1,0 +1,1 @@
+ARTÍCULO 15. Las instituciones dispondrán de una subcuenta en la Cuenta Única del Tesoro. Para el caso de las instituciones que perciban recursos en moneda extranjera, se le habilitará una subcuenta en dicha moneda.
