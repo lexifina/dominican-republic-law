@@ -1,0 +1,1 @@
+ARTÍCULO 11. La operatividad de la Cuenta Única del Tesoro se sustentará en la programación financiera que deberá realizar cada una de las instituciones y de la propia Tesorería Nacional, con la que se formulará la consolidación de la Programación Financiera del Tesoro.
