@@ -1,0 +1,3 @@
+ARTÍCULO 3.- Se modifica el Artículo 10, del Decreto No.90-04, de fecha 6 de febrero del año 2004, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 10.- Se autoriza al Ayuntamiento del municipio de Santiago, a vender al señor Rafael Oscar García, un solar municipal No.1, de la Manzana No.14, correspondiente a la Parcela Catastral No.129-A, del Distrito Catastral No.6, del Distrito Catastral No.1, con un área corregida de 83.18 metros cuadrados, con los siguientes linderos: al Norte, Solar Municipal No.1; al Sur, Solar Municipal No.52; al Este, Solar Municipal No.4; y al Oeste, Solar No. 17, por la suma de diez mil ochocientos trece pesos con 40/100 (RD$10, 813.40)”.
