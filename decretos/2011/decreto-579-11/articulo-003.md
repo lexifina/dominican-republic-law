@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Ministerio de Hacienda y la Tesorería Nacional serán los responsables de que el Sistema de Cuenta Única del Tesoro cubra todas las entidades alcanzadas por la Ley No. 567-05 y su Reglamento de Aplicación No. 441-06.
