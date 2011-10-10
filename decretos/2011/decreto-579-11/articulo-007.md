@@ -1,0 +1,3 @@
+ARTÍCULO 7. Para lograr el efectivo funcionamiento del Sistema de Cuenta Única del Tesoro, la Tesorería Nacional dispondrá el cierre gradual de todas las cuentas bancarias que operan las instituciones y sus saldos trasferidos a la Cuenta Única. Igualmente, estará facultada para ordenar transferencias de recursos desde cualquier cuenta de una institución del Gobierno Central hacia la Cuenta República Dominicana.
+
+PÁRRAFO: Sólo las instituciones que ejerzan la función de recaudación y/o captación de fondos, autorizadas debidamente, mantendrán habilitadas cuentas bancarias colectoras; el propietario de estas cuentas será el Tesoro Nacional.
