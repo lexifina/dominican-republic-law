@@ -1,0 +1,1 @@
+Artículo 2.- Se autoriza la importación de CFC, contenidos en Inhaladores de Dosis Medida (IDM), de acuerdo a lo que se establezca en el Protocolo de Montreal y la importación de Bromuro de Metilo para el uso exclusivo en la fumigación de embarque, pre-embarque y cuarentena de productos agrícolas y otros bienes de carácter perecedero.
