@@ -1,0 +1,1 @@
+Artículo 3.- Se prohíbe la importación de partes o equipos de refrigeración y de aire acondicionado (nuevos o usados) que utilicen cualquiera de las sustancias mencionadas en el Artículo Primero de este decreto.
