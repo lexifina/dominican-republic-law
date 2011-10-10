@@ -1,0 +1,3 @@
+ARTÍCULO 1.- Se modifica el Artículo 15, del Decreto No.588-10, de fecha 16 de octubre de 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 15.- Se autoriza al Ayuntamiento del municipio de Santiago, a vender al señor Rogelio Antonio Roque, una porción de terreno que mide 127.71 metros cuadrados, ubicados dentro del Solar Municipal No.408, de la Manzana No.22, correspondiente al Solar Catastral No.179, porción A, del Distrito Catastral No.1, del municipio de Santiago, con los siguientes linderos: al Norte, solar municipal No.107; al Sur, calle Del Monte y Tejada; al Este, solar No.405 y solar No.406; y al Oeste, solar No.411 y solar No.714-A, por la suma de cincuenta y un mil ochenta y cuatro pesos con 00/100 (RD$51, 084.00)”.
