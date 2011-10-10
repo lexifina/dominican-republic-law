@@ -1,0 +1,1 @@
+ARTICULO 1.- Se crea una Comisión Interinstitucional, conformada por el Ministerio de la Presidencia, que la coordinará; el Ministerio de Administración Pública; y el Consejo Nacional para la Reforma del Estado. Dicha comisión preparará una propuesta de macroestructura del Estado dominicano, con un plan de desarrollo a corto, mediano y largo plazo.
