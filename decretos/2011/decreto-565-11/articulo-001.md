@@ -1,0 +1,1 @@
+Artículo 1.- Se prohíbe el ingreso al país de las sustancias cloro-fluoro-carbonadas de los anexos: A (grupos I y II), Anexo B (grupo 1), y Anexo E (grupo I), establecidos por el Protocolo de Montreal y el Reglamento para la Reducción del Consumo de las Sustancias Agotadoras de la Capa de Ozono, establecidas en el listado del Artículo 5 del presente decreto.
