@@ -1,0 +1,1 @@
+ARTÍCULO 40: Presidencia de las Sesiones.- Al tenor de lo establecido en el Artículo 17 de la Ley General de Salud, la Presidencia del CNS corresponderá al Ministro de Salud Pública y Asistencia Social. En ausencia de éste, será ocupada por su suplente. En ausencia de ambos, la presidencia estará a cargo del miembro/a del CNS de mayor edad presente en la sesión.
