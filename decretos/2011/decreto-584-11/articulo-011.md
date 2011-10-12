@@ -1,0 +1,1 @@
+ARTÍCULO 11: Denominación. Los entes de desconcentración territorial que el Consejo Nacional de Salud decida constituir, se denominarán de acuerdo a su nivel de desconcentración y al ámbito de su localización geográfica y político-administrativa.
