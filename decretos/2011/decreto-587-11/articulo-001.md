@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea una Comisión Interinstitucional que estará encargada de estudiar la viabilidad y el impacto social y medioambiental del reasentamiento de los desalojados de la Parcela No.84, del D.C. No.6, de la provincia y municipio de Santiago, en la Parcela No.100, del D.C. No.4, Villa González, Santiago de los Caballeros.
