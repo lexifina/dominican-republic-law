@@ -1,0 +1,1 @@
+ARTÍCULO 26: Los miembros titulares y suplentes del Consejo Nacional de Salud ostentarán dicha representación, mientras estén activos en sus cargos al frente de la institución que representan como parte del Consejo Nacional de Salud.
