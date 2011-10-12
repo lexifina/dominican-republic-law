@@ -1,0 +1,1 @@
+ARTÍCULO 3: El Consejo Nacional de Salud es el máximo órgano de cogestión, concertación, asesoría y consulta del Sistema Nacional de Salud y tiene como principal objetivo apoyar y participar en su consolidación y proceso de reforma.
