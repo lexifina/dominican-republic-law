@@ -1,0 +1,1 @@
+ARTÍCULO 3. Esta Comisión Interinstitucional deberá rendir un informe al Presidente de la República, en el que consigne todas las gestiones realizadas, las informaciones obtenidas y las recomendaciones pertinentes al caso. Dicho informe será entregado dentro de un plazo de sesenta (60) días, contados a partir de la fecha del presente decreto.
