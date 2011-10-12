@@ -1,0 +1,3 @@
+ARTÍCULO 37: Las Comisiones del Consejo Nacional de Salud, a través del Secretariado Ejecutivo, podrán, previa aprobación del Pleno, solicitar la contratación y/o utilizar los servicios de instituciones especializadas en planeamiento y ejecución de planes de información y comunicación, incluyendo la administración de planes de medios y segmentación de audiencias para los mismos.
+
+PÁRRAFO: El Consejo Nacional de Salud, a través de sus comisiones, podrá contratar y/o utilizar los servicios de instituciones de educación superior o de formación y adiestramiento de recursos humanos, en sus distintas modalidades presenciales, semi-presenciales y a distancia, con la finalidad de desarrollar sus recursos humanos.
