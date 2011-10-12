@@ -1,0 +1,3 @@
+ARTÍCULO 32: El Consejo Nacional de Salud está facultado para nombrar comisiones, comités o grupos de trabajo, temporales o permanentes, los cuales podrán estar integrados por miembros titulares o suplentes, así como invitados/as del Consejo Nacional de Salud.
+
+PÁRRAFO: Las comisiones, comités, grupos de trabajo o las personas que fueren designadas en virtud de las disposiciones de este artículo, serán nombrados por resoluciones de acuerdo a las reglas generales y a los términos de referencias para asegurar una clara definición de sus roles, a fin de evitar duplicidad de funciones y para permitir la consecución de sus objetivos.
