@@ -1,0 +1,1 @@
+ARTÍCULO 12: Integración. La integración de los entes de desconcentración territorial del Consejo Nacional de Salud, se realizará en consonancia con la modalidad de integración de la membresía de su expresión nacional, de acuerdo al Artículo 17 de la Ley General de Salud.

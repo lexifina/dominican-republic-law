@@ -1,0 +1,1 @@
+ARTÍCULO 19: Grupos de Trabajo. Los entes territoriales desconcentrados del Consejo Nacional de Salud podrán organizar grupos de trabajo, de carácter temporal y objetivos precisos y explícitos, para adelantar iniciativas de apoyo a sus actividades.
