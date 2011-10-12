@@ -1,0 +1,1 @@
+ARTÍCULO 44: El Consejo Nacional de Salud deberá celebrar sus reuniones en su sede central en la ciudad de Santo Domingo o en sus entes desconcentrados o en cualquier lugar del país, siempre que esta decisión sea el resultado de una resolución del Consejo Nacional de Salud.
