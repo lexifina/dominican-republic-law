@@ -1,0 +1,1 @@
+ARTÍCULO 1: El presente Reglamento rige la naturaleza, finalidad, atribuciones y funcionamiento del Consejo Nacional de Salud, creado por la Ley General de Salud No. 4201, de fecha 8 de marzo del 2001, como órgano asesor, consultivo y de cogestión de la salud pública nacional.
