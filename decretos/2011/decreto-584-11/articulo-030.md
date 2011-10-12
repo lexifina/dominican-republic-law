@@ -1,0 +1,1 @@
+ARTÍCULO 30: Perfil de la/del Secretaria/o Ejecutiva/o. Ser profesional dominicana/o egresada/o de una universidad reconocida por el Ministerio de Educación Superior Ciencias y Tecnologías (MESCyT), en el área de la salud, ciencias jurídicas, económicas o sociales, preferiblemente con especialidad o maestría en gerencia de salud.
