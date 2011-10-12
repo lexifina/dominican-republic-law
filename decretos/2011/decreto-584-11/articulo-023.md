@@ -1,0 +1,1 @@
+ARTÍCULO 23: De los Miembros Suplentes.- Cada Miembro Titular del CNS tendrá un Suplente conforme lo establece el Artículo 17 de la Ley General de Salud, No. 42-01, quien tendrá derecho a asistir a todas las sesiones del CNS con derecho a voz pero no a voto, a menos que el titular esté ausente, en cuyo caso, el suplente asume todos los derechos del titular.
