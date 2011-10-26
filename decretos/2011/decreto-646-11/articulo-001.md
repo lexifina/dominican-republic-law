@@ -1,0 +1,1 @@
+ARTÍCULO 1: Queda derogado el Literal b), del Numeral 1, del Artículo 124, del Reglamento de Aplicación de la Ley No. 57-07, del 7 de mayo de 2007, sobre Incentivo al Desarrollo de Fuentes Renovables de Energía y de sus Regímenes Especiales, dictado mediante el Decreto No.202-08, del 30 de mayo de 2008.
