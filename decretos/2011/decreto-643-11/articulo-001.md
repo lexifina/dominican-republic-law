@@ -1,0 +1,1 @@
+ARTÍCULO 1: Se deroga el Decreto No.240-05, del 11 de abril de 2005, que dispuso el traspaso del Hotel El Naranjo, localizado en el municipio Higüey, provincia La Altagracia, al Instituto de Formación Turística del Caribe, con el propósito de establecer en el mismo una Escuela de Formación Turística y Hotelera.
