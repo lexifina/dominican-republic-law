@@ -1,0 +1,1 @@
+Artículo 29.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a colocar Títulos Valores, ya sea mediante subastas o por créditos con el sistema bancario doméstico, por un monto máximo de Diez y Ocho Mil Trescientos Sesenta y Dos Millones Novecientos Veinte y Seis Mil Seiscientos Siete Pesos (RD$18,362,926,607).
