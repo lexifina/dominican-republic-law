@@ -1,0 +1,7 @@
+Artículo 18.- El Ministerio de Hacienda remitirá al Congreso Nacional, a más tardar en el mes de enero de 2012, los Contratos por Resultados y Desempeño firmados entre los ministerios de Economía, Planificación y Desarrollo, de Hacienda y de Administración Pública con los ministerios de Educación y de Salud Pública y Asistencia Social, con el propósito de informar sobre la implementación del Artículo 14 de la Ley Orgánica de Presupuesto para el Sector Público No. 423-06, de fecha 17 de noviembre 2006.
+
+Párrafo I.- Los programas que integran los Contratos por Resultados y Desempeño suscritos con el Ministerio de Educación y con el Ministerio de Salud y Asistencia Social son: Proyectos Construcción de Aulas Nuevas, Programa de Profesionalización Docente, Programa de Alfabetización y el Programa Ampliado de Inmunización.
+
+Párrafo II.- Los ministerios de Educación y de Salud y Asistencia Social deberán alcanzar las metas relativas al fortalecimiento institucional y de desempeño de los programas contemplados en los respectivos Contratos por Resultados y Desempeño, procurando altos estándares de eficacia, eficiencia y calidad en la gestión de los recursos asignados.
+
+Párrafo III.- Los informes de seguimiento y evaluación previstos para los Contratos por Resultados y Desempeño serán remitidos al Congreso Nacional por el Ministerio de Economía, Planificación y Desarrollo, dentro de los 15 días siguientes a su envío a los/las integrantes del Consejo de Ministros y la Contraloría General de la República.
