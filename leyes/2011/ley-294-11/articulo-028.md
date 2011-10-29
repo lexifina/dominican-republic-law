@@ -1,0 +1,1 @@
+Artículo 28.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a colocar el remanente de los bonos de Deuda Administrativa aprobados mediante la Ley 193-11, por un monto de Cuatro Mil Millones de Pesos (RD$4,000,000,000).

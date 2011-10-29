@@ -1,0 +1,1 @@
+Artículo 26.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a utilizar como medio de financiamiento del ejercicio presupuestario 2012, el remanente de los bonos globales aprobados mediante la Ley 48-10, por un monto de Doscientos Cincuenta Millones de Dólares (US$250,000,000).
