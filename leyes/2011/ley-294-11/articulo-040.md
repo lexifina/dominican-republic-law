@@ -1,0 +1,1 @@
+Artículo 40.- El Poder Ejecutivo, a través del Ministerio de Hacienda, queda autorizado a subdividir el Poder Ejecutivo en Categorías y en Subcategorías, donde se considere necesario a los fines de una mejor administración, seguimiento y evaluación de la ejecución presupuestaria.
