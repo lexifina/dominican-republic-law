@@ -1,0 +1,1 @@
+Artículo 55.- El Poder Ejecutivo, a través del Ministerio de Hacienda, realizará las modificaciones presupuestarias de lugar, a los fines de apropiar los recursos correspondientes al Defensor del Pueblo, conforme a lo establecido en el Artículo 190 de la Constitución de la República.
