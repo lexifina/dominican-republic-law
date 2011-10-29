@@ -1,0 +1,1 @@
+Artículo 48.- Ningún organismo incluido en la presente ley podrá transferir apropiaciones presupuestarias de Gastos de Capital a Gastos Corrientes, con excepción de las incorporadas en virtud de lo dispuesto por los artículos 32 y 33 de la Ley Orgánica de Presupuesto, N° 423-06, de fecha 17 de noviembre de 2006.
