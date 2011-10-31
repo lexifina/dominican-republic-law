@@ -1,0 +1,3 @@
+Artículo 1.- Se excluye de los efectos de la utilidad pública e interés social, declarada mediante el Decreto No. 1707, Literal c), Numeral 1, del 3 de enero del 1984, una porción de terreno con una extensión superficial de 1,781.00 metros cuadrados (Mts2), dentro del ámbito de la Parcela No.1-F-C-A-2-I-3-Resto, del Distrito Catastral No.3, del Distrito Nacional, propiedad de la sociedad comercial Flor de Oro, S.A., amparado en el Certificado de Titulo No.64-5231.
+
+Párrafo.- Se autoriza al Registrador de Títulos del Distrito Nacional a liberar cualquier carga o gravamen que posea dicha porción de terrenos por efecto del indicado Decreto No.1707, del 3 de enero del 1984.
