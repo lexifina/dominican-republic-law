@@ -1,0 +1,1 @@
+Art. 154. Los planes de recursos humanos de las instituciones del Sector Finanzas serán presentados para fines de aprobación al Ministerio de Administración Pública, previa inclusión en el Presupuesto de Ingresos y Ley de Gastos Públicos.

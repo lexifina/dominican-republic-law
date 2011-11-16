@@ -1,0 +1,1 @@
+Art. 91. Los funcionarios responsables de las unidades organizacionales que componen las instituciones del Sector Finanzas, convertirán los planes estratégicos en planes operativos de sus unidades respectivas y los someterán a la aprobación del titular de la institución correspondiente, a más tardar dos meses antes de iniciar el período de evaluación del desempeño.

@@ -1,0 +1,1 @@
+Art. 43. Los ciudadanos o servidores públicos de carrera administrativa que hayan participado y superado la puntuación mínima establecida en las bases del concurso y que no fueron seleccionados para el cargo formarán el registro de elegibles, en orden descendente, de acuerdo a la calificación obtenida en el proceso.
