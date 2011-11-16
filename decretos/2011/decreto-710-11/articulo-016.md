@@ -1,0 +1,3 @@
+Art. 16. En atención a lo dispuesto en el Párrafo Único, del Artículo 20 de la Ley No. 4108, y para preservar las capacidades técnicas, los cargos de Subdirector General, Subadministrador o cualquier otro de categoría similar, pertenecientes a las instituciones del sector Finanzas, sujetas al presente Estatuto, son de la Carrera Administrativa Especial de Finanzas Públicas.
+
+Párrafo: Los cargos de Subdirector General, Subadministrador o cualquier otro de categoría similar, para ingresar a la Carrera Administrativa Especial de Finanzas Públicas, se deberán someter a los procedimientos establecidos en el presente Estatuto.
