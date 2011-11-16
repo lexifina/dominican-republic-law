@@ -1,0 +1,1 @@
+Art. 103. Si durante el período de evaluación un servidor público es objeto de asignaciones adicionales de responsabilidades, las mismas deberán ser reflejadas en su acuerdo de desempeño para que sean computadas al final del período de evaluación. El Ministerio de Administración Pública definirá el procedimiento a aplicar al respecto.

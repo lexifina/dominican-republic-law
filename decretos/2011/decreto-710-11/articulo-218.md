@@ -1,0 +1,1 @@
+Art. 218. Queda a cargo de los titulares de las instituciones del sector finanzas establecer jornadas especiales en aquellos casos de funcionarios o servidores públicos que, por la naturaleza y características de los cargos que desempeñan, tienen la responsabilidad de un rendimiento por resultado. En estos casos no se impone el cumplimiento de la jornada diaria de labores.

@@ -1,0 +1,1 @@
+Art. 254. Cuando la destitución del servidor de Carrera Especial se fundamente en el Artículo 48, de la Ley No.41-08, el titular de la oficina de recursos humanos deberá mantener informado al MAP, sobre los procesos de evaluación del desempeño y el programa de capacitación especial a que estuviere sometido dicho funcionario.
