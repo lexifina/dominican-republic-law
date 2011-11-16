@@ -1,0 +1,1 @@
+Art. 144. Los programas de capacitación y desarrollo serán ejecutados por el Instituto Nacional de Administración Pública – (INAP) y por el Centro de Capacitación en Política y Gestión Fiscal – (CAPGEFI), en coordinación con las oficinas de recursos humanos de las Instituciones del Sector Finanzas.

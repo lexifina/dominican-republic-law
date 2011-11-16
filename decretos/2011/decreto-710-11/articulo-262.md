@@ -1,0 +1,1 @@
+Art. 262. Los actuales servidores que ocupan cargos de la Carrera Administrativa Especial, sin ser acreedores del estatus de carrera, serán incorporados a la misma, a través de un proceso de evaluación interna que tome en cuenta el tiempo en servicio y la certificación de sus competencias.
