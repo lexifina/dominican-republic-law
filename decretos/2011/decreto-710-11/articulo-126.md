@@ -1,0 +1,1 @@
+Art. 126. Los servidores públicos que ocupan cargos de la Carrera Especial de Finanzas Públicas que cumplan los requisitos establecidos son elegibles a una promoción para optar por cargos de mayor responsabilidad dentro de su grupo ocupacional tanto dentro como fuera de la institución a la que pertenecen.

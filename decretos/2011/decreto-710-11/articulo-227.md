@@ -1,0 +1,1 @@
+Art. 227. Los servidores de la Carrera Administrativa Especial de Finanzas Públicas que, en un año calendario determinado no pudieren disfrutar de sus vacaciones por razones atendibles, podrán acumularlas y disfrutarlas en adición a las del año inmediatamente siguiente. Sólo serán acumulables las vacaciones de dos años consecutivos.
