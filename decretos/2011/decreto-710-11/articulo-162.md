@@ -1,0 +1,1 @@
+Art. 162. La creación, modificación y supresión de cargos se realizarán según la normativa establecida en los artículos Nos. 34 y 35, del Reglamento No. 527-09, y siguiendo el procedimiento definido en el instructivo correspondiente, aprobado por el MAP.
