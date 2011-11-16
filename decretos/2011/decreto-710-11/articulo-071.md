@@ -1,0 +1,1 @@
+Art. 71. La Oficina de Recursos Humanos de cada área funcional del Sector Finanzas, coordinará los procesos de evaluación del desempeño y promoción, con los responsables de las demás unidades organizacionales y les brindará apoyo en los procesos de programación, medición, seguimiento y retroinformación del desempeño de sus supervisados.
