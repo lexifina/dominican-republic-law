@@ -1,0 +1,1 @@
+Art. 176. Los incentivos de carácter financiero que se otorguen serán aplicados a partir del establecimiento de los planes estratégicos y los planes operativos, la evaluación de desempeño y las propuestas de mejoras e innovaciones de alto impacto organizacional.

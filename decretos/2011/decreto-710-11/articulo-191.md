@@ -1,0 +1,1 @@
+Art. 191. El funcionario o servidor público reclamante ante la Comisión de Personal podrá representarse por sí mismo o mediante un representante escogido por él o por la organización de empleados a la que pertenezca. Si opta por ser representado bastará con la asistencia de su representante a la reunión de la comisión.
