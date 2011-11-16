@@ -1,0 +1,3 @@
+Art. 90. Para la definición de sus planes estratégicos y los planes operativos que servirán de base para la programación del desempeño, las instituciones públicas y las unidades organizacionales que la integran, utilizarán la metodología de planificación definida por el Ministerio de Economía Planificación y Desarrollo.
+
+Párrafo: Las instituciones del Sector Finanzas y las unidades organizacionales que las integran definirán para cada objetivo contenido en el plan estratégico y en los planes operativos, los indicadores que les permitan evaluar y dar seguimiento al logro de las metas propuestas a corto, a mediano y a largo plazo.

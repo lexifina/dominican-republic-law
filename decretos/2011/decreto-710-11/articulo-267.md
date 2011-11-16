@@ -1,0 +1,1 @@
+Art. 267. En todo lo no previsto por el presente Estatuto, se aplicará, supletoriamente, la Ley de la Función Pública No. 41-08 y sus reglamentos complementarios Nos. 523-09, 524-09, 525-09, 527-09 y 528-09.

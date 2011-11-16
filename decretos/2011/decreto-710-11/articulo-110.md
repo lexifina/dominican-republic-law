@@ -1,0 +1,1 @@
+Art. 110. El proceso de retroinformación se llevará a cabo durante el mes de enero de cada año o el mes siguiente a la finalización del proceso de evaluación del desempeño, en aquellas instituciones donde el período de evaluación no corresponda a enero – diciembre.
