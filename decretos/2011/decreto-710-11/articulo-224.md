@@ -1,0 +1,1 @@
+Art. 224. Los titulares de las instituciones del sector finanzas, podrán establecer reconocimientos y premios para aquellos Servidores de la Carrera Especial, cuyas labores adicionales a la jornada diaria hayan sido determinantes en los resultados de la institución y la unidad de trabajo a la que pertenecen, de acuerdo con el plan estratégico y operativo.
