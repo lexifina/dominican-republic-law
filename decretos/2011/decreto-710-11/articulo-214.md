@@ -1,0 +1,1 @@
+Art. 214. La jornada semanal de trabajo no será inferior a treinta (30) horas, ni superior a cuarenta (40) horas semanales; cualquier modificación que demande una jornada superior deberá ser dispuesta por el titular del órgano e informada al Ministerio de Administración Pública, en atención a situaciones especiales e intereses de los órganos.
