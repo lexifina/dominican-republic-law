@@ -1,0 +1,1 @@
+Art. 237. Conforme lo establecido por el Artículo 56 de la Ley No. 41-08 y el Reglamento No. 523-09, los servidores de la Carera Administrativa Especial tienen derecho al disfrute de licencias y permisos.
