@@ -1,0 +1,1 @@
+Art. 179. Las partidas correspondientes al régimen de incentivos a aplicar en cada institución de la administración pública deben ser presentadas en el anteproyecto de presupuesto para asegurar su cumplimiento.

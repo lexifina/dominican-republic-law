@@ -1,0 +1,1 @@
+Art. 213. De conformidad con la Ley No. 41-08 y el Reglamento No. 523-09, es derecho de todo funcionario o servidor público recibir un tratamiento justo y sin discriminación en las relaciones interpersonales con compañeros de trabajo supervisores y subalternos derivadas de las relaciones de trabajo.
