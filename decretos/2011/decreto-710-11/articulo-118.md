@@ -1,0 +1,1 @@
+Art. 118. La evaluación del período probatorio se basará en los tres renglones que componen el sistema de evaluación del desempeño: Logro de Metas, Capacidad para Realizar el Trabajo y Cumplimiento del Régimen Ético y Disciplinario.
