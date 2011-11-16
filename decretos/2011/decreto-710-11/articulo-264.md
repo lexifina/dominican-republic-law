@@ -1,0 +1,1 @@
+Art. 264. Los funcionarios actualmente inscritos en la Carrera Administrativa General, que ocupen cargos de la Carrera Administrativa Especial de Finanzas Públicas, ingresarán a la misma cuando el MAP apruebe los cargos del escalafón de dicha carrera especial.
