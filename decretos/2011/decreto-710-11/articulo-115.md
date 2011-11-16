@@ -1,0 +1,3 @@
+Art. 115. Durante el período probatorio, las personas de nuevo ingreso a la Carrera Administrativa Especial, deberán completar un programa especial de inducción preparado por el supervisor inmediato y la oficina de recursos humanos de la institución, que incluirá los entrenamientos específicos que le permitan desempeñarse con éxito.
+
+Párrafo : El programa especial de inducción será preparado por el supervisor inmediato y la oficina de recursos humanos, sobre la base de las competencias requeridas en el perfil del cargo y los resultados de las evaluaciones realizadas en el concurso o el proceso de promoción, en coordinación con el CAPGEFI y en el INAP.
