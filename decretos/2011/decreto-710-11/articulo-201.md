@@ -1,0 +1,3 @@
+Art. 201. El titular del órgano que requiere de un funcionario público en comisión de servicio, de conformidad con el Artículo 50, de la Ley No. 41-08, deberá solicitarlo por escrito al titular del órgano al que pertenece dicho funcionario, estableciendo la justificación con un plazo no menor de sesenta (60) días.
+
+Párrafo: El titular del órgano al que pertenece el funcionario público de carrera dará respuesta por escrito en un plazo no mayor de quince (15) días hábiles, a partir del recibo de dicha solicitud de comisión de servicio, remitiendo copia de dichos documentos al Ministerio de Administración Pública.
