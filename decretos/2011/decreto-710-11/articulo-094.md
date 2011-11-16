@@ -1,0 +1,1 @@
+Art. 94. Los objetivos y las metas que componen el Plan Operativo de la Unidad Organizacional dentro de una institución pública, constituyen el Acuerdo de Desempeño del Funcionario responsable de dicha Unidad.
