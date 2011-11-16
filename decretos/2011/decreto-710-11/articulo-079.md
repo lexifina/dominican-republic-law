@@ -1,0 +1,1 @@
+Art. 79. Las metas que se establezcan en los acuerdos de desempeño individuales estarán vinculadas directamente a los resultados esperados por la unidad organizacional correspondiente. La medición de logro de metas vincula el desempeño individual del servidor público con el desempeño de la unidad organizacional.
