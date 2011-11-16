@@ -1,0 +1,1 @@
+Art. 185. La Dirección de Administración de Recursos Humanos del Ministerio de Hacienda será el enlace entre el MAP y las demás oficinas de recursos humanos del sector, con la responsabilidad de apoyar en la implementación y evaluación del Subsistema de Relaciones Laborales.

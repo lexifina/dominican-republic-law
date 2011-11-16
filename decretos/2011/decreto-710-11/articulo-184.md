@@ -1,0 +1,1 @@
+Art. 184. Le corresponde al Ministerio de Administración Pública implantar el Subsistema de Relaciones Laborales y evaluar sistemáticamente la aplicación de las disposiciones legales y administrativas que regulan las relaciones de trabajo en el sector público.

@@ -1,0 +1,1 @@
+Art. 157. Los cargos de cada una de las instituciones del Sector Finanzas serán clasificados según las disposiciones de este Capítulo y las directrices emanadas del Ministerio de Administración Pública.
