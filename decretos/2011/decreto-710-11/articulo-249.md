@@ -1,0 +1,1 @@
+Art. 249. Los acuerdos de conciliación en la comisión de personal se decidirán a unanimidad y serán de obligatorio cumplimiento por las partes. En caso de incumplimiento de lo pactado se podrá solicitar su ejecución forzosa a la Jurisdicción Contenciosa Administrativa, sin necesidad de agotar los recursos administrativos establecidos en los artículos 73 y 74, de la Ley No. 41-08.

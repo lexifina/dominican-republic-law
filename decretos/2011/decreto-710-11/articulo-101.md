@@ -1,0 +1,5 @@
+Art. 101. Los servidores de Carrera Especial, cuyo desempeño haya sido calificado “bajo el promedio” o “insatisfactorio”, serán incorporados a un programa especial que comprenda la evaluación del desempeño en un período de seis meses; un programa especial de capacitación y el seguimiento por parte del supervisor y la Oficina de Recursos Humanos.
+
+Párrafo I: El servidor de carrera sometido al programa especial definido precedentemente, que obtenga una calificación de “bajo del Promedio”, en la evaluación del desempeño, que se aplique al final del período de los seis (6) meses, será sometido a una prórroga de dicho programa, por un período similar. Si la evaluación del desempeño al final del período prorrogado no ha mejorado, será destituido del cargo.
+
+Párrafo II: El servidor de carrera sometido al programa especial, definido precedentemente, que obtenga una calificación de “Insatisfactorio”, en la evaluación del desempeño, que se aplique al final del período de los seis (6) meses, será destituido del cargo.

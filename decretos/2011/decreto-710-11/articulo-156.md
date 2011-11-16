@@ -1,0 +1,1 @@
+Art. 156. El diseño y la clasificación del cargo deben contener las atribuciones actividades, funciones, responsabilidades y obligaciones específicas a ser cumplidas por una persona en una jornada normal de trabajo orientadas a resultados y en base a competencias.

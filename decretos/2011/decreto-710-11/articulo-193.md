@@ -1,0 +1,1 @@
+Art. 193. Los acuerdos de conciliación de las comisiones de personal se decidirán por unanimidad y serán de obligatorio cumplimiento por las partes. Dichas decisiones son vinculantes, condicionan y obligan a la autoridad máxima del órgano, así como al servidor al cumplimiento de las mismas.
