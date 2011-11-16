@@ -1,0 +1,1 @@
+Art. 21. Los concursos externos son procesos dirigidos al mercado laboral para que participen los ciudadanos y las ciudadanas y los servidores públicos interesados en ingresar al Sistema de Carrera Administrativa Especial de Finanzas Públicas, que cumplan con los requisitos de los cargos y con las bases de los concursos.

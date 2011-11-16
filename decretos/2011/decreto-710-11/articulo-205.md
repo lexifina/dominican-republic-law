@@ -1,0 +1,1 @@
+Art. 205. En ningún caso procederá la degradación de un servidor de la Carrera Especial, independientemente de las causas o motivos argumentados por las autoridades de la institución del sector finanzas a que pertenezca.

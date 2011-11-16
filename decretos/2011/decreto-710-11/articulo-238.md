@@ -1,0 +1,1 @@
+Art. 238. Se entiende por licencia la autorización dada a un funcionario o servidor público por una autoridad competente, conforme con las disposiciones de la Ley No.41-08 y el Reglamento No. 523-09, dispensándole de asistir al trabajo durante un período especifico.

@@ -1,0 +1,1 @@
+Art. 229. Los empleados y funcionarios de la Carrera Administrativa Especial de Finanzas Públicas que hayan servido un mínimo de seis (6) meses, dentro del año calendario correspondiente, tendrán derecho a recibir el pago de sus vacaciones, en caso de ser desvinculados del servicio, en la proporción que les corresponda.

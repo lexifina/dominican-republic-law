@@ -1,0 +1,1 @@
+Art. 152. Los Planes de Recursos Humanos deberán contener los objetivos y las metas para cada ejercicio fiscal, en lo relativo a la estructura de puestos, creación, clasificación y reclasificación, supresión de cargos y remuneraciones.
