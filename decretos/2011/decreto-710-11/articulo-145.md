@@ -1,0 +1,1 @@
+Art. 145. Las instituciones del Sector Finanzas deberán cumplir cada año con los objetivos de capacitación y desarrollo de sus integrantes claramente establecidos en los planes operativos de sus respectivas unidades organizacionales.
