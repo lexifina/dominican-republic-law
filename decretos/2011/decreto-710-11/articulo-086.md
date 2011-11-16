@@ -1,0 +1,1 @@
+Art. 86. La programación del desempeño se realizará durante los meses de noviembre y diciembre de cada año o durante los dos últimos meses del período de evaluación en las instituciones públicas, cuyo período de evaluación sea diferente al de enero a diciembre.

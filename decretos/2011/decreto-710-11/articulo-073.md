@@ -1,0 +1,1 @@
+Art. 73. La Dirección de Administración de Recursos Humanos establecerá mecanismos para llevar el registro automatizado y dar seguimiento a los resultados de las evaluaciones de los servidores de acuerdo a las instrucciones establecidas en el Sistema de Administración de Servidores Públicos (SASP).
