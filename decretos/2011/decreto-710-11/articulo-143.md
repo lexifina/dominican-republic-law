@@ -1,0 +1,1 @@
+Art. 143. Los programas de capacitación y desarrollo constituyen uno de los componentes principales del proceso de profesionalización de la administración pública, por lo que deben estar integrados a los planes operativos de las unidades organizacionales y los acuerdos de desempeño de los servidores públicos.
