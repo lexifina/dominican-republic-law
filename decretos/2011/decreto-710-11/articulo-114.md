@@ -1,0 +1,1 @@
+Art. 114. Todo servidor público promovido o ascendido en la Carrera Especial de Finanzas Públicas y toda persona que ingrese a un cargo de dicha carrera especial, deberá superar un período probatorio cuya duración no será mayor de doce (12) meses.

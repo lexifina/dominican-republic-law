@@ -1,0 +1,1 @@
+Art. 52. La inducción tiene como objetivo principal brindar a los servidores públicos de nuevo ingreso una efectiva orientación general sobre las funciones que desempeñará, a los fines de la institución y del Estado. La orientación debe perseguir estimular a los empleados para que se puedan integrar sin obstáculos al equipo de trabajo de la institución.
