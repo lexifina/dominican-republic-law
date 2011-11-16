@@ -1,0 +1,1 @@
+Art. 83. La Evaluación del Cumplimiento del Régimen Ético y Disciplinario se hará utilizando el formulario definido para cada uno de los grupos ocupacionales, definidos en el Manual General de Cargos Públicos.
