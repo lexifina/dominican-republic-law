@@ -1,0 +1,1 @@
+Art. 177. Los incentivos de carácter no financieros tomarán en consideración los valores del servicio, la dedicación y la responsabilidad pública, entre otros factores, y serán determinados tanto por el órgano de recursos humanos como por el MAP en su calidad de órgano rector de los recursos humanos.
