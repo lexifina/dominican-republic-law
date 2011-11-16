@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para la contratación de las obras, bienes y servicios referidas en el Artículo 1 del presente decreto, se libera al Ministerio de Agricultura del procedimiento ordinario, establecido por la Ley No.340-06, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones y su modificación, contenida en la Ley No.449-06, y su Reglamento de Aplicación No.490-07.
