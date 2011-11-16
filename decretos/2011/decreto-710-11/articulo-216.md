@@ -1,0 +1,1 @@
+Art. 216. En las instituciones del sector finanzas, que por su naturaleza y características sea necesario establecer dos (2) o más jornadas diarias de trabajo, las mismas no serán inferiores a seis (6) horas por jornada y sus titulares deberán informarlo al Ministerio de Administración Pública.

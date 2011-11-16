@@ -1,0 +1,3 @@
+Art. 44. Los ciudadanos o servidores públicos de carrera incluidos en el registro de elegibles sustituirán de pleno derecho al titular del cargo designado en el puesto concursado, si por cualquier razón esta plaza queda vacante.
+
+Párrafo: En caso que él o los titulares designados en los cargos concursados no hubieren tomado posesión de los mismos dentro del plazo de (30) días contados a partir de la fecha de su designación o que la persona designada para llenar la vacante del cargo concursado no haya superado el período probatorio o se hubiere extinguido su relación de empleo por cualquier causa prevista en la Ley No. 41-08, se deberá designar el elegible que siga en el orden de puntuación resultante en el concurso de oposición correspondiente.

@@ -1,0 +1,1 @@
+Art. 75. El supervisor inmediato del servidor es responsable de programar el desempeño de sus colaboradores directos, mediante acuerdos de desempeño; medir el desempeño de sus supervisados y proporcionarles retroinformación, así como diseñar e implementar los planes de acción y de desarrollo individual derivados de las evaluaciones.
