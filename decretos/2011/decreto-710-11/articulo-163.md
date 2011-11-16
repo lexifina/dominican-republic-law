@@ -1,0 +1,1 @@
+Art. 163. La provisión de cargos requerirá que los puestos de trabajo se encuentren debidamente clasificados, presupuestados e incluidos en las relaciones de cada institución del Sector Finanzas, previa presentación y validación del Ministerio de Administración Pública, en calidad de Órgano Rector del Sistema de Recursos Humanos.

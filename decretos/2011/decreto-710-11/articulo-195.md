@@ -1,0 +1,1 @@
+Art. 195. Los funcionarios o servidores públicos de la Carrera Administrativa Especial de Finanzas Públicas, tienen los derechos generales, individuales y colectivos establecidos por la Ley No. 41-08, de Función Pública y el Reglamento No. 523-09.

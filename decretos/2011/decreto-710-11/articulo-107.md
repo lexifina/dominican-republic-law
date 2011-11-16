@@ -1,0 +1,1 @@
+Art. 107. Los resultados de la evaluación del desempeño serán discutidos con los servidores de Carrera, para que sirvan de mecanismo de mejora continua. Los responsables de las unidades organizacionales y los supervisores inmediatos de dichos servidores definirán los procedimientos para dar seguimiento y retroinformación constantes al desempeño de sus colaboradores.
