@@ -1,0 +1,1 @@
+Art. 70. Los procesos de evaluación del desempeño y promoción de los servidores de la Carrera Especial de Finanzas Públicas serán dirigidos y coordinados por las oficinas de recursos humanos, con la asistencia técnica de las Unidades Institucionales de Planificación y Desarrollo y del Ministerio de Administración Pública.

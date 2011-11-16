@@ -1,0 +1,1 @@
+Art. 147. Los programas de capacitación y desarrollo de los servidores de la Carrera Especial estarán en concordancia con las competencias que se definan en el plan estratégico de cada institución y las incluidas en los perfiles de los cargos.
