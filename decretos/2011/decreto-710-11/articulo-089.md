@@ -1,0 +1,1 @@
+Art. 89. En la definición del plan estratégico y los planes operativos, las instituciones del sector finanzas involucrarán a todos los funcionarios que las componen con calidad para la toma de decisiones, así como a la Unidad Institucional de Planificación y Desarrollo (UIPyD) y la Unidad Institucional de Calidad de la Gestión.

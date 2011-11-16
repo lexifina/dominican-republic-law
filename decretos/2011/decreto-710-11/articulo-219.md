@@ -1,0 +1,1 @@
+Art. 219. Los funcionarios de la Carrera Administrativa Especial de Finanzas Públicas deberán asistir a su trabajo todos los días laborales, de acuerdo con el horario oficial ordinario o conforme a otros horarios especiales, que no excedan de cuarenta (40) horas semanales y que se consideren convenientes por la naturaleza de los servicios de que se trate.

@@ -1,0 +1,1 @@
+Art. 92. Para cada período de evaluación de un año, el supervisor inmediato y el servidor público establecerán un acuerdo de desempeño para este último, en el cual se definirán los objetivos y las metas a alcanzar por el servidor público en dicho período.
