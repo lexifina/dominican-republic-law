@@ -1,0 +1,1 @@
+Art. 258. Incurre en abandono del cargo el servidor de Carrera, que ostentando tal calidad y estando en la obligación de asistir a su trabajo, deja de hacerlo durante tres (3) días laborables consecutivos o tres (3) días en un mismo mes, sin permiso de autoridad competente.

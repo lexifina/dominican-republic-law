@@ -1,0 +1,1 @@
+Art. 74. Corresponde a los encargados de las unidades organizativas que reportan a la máxima autoridad: programar el desempeño de los servidores que le reportan de manera directa, mediante acuerdos de desempeño; medir de forma continua el desempeño de sus supervisados; proporcionarles retroinformación e implementar planes de desarrollo individual.

@@ -1,0 +1,1 @@
+Art. 250. Las sentencias de la Jurisdicción Contenciosa Administrativa son susceptibles del Recurso de Casación, en virtud a lo establecido en la Ley No. 3726, del 29 de diciembre del 1953, sobre Procedimiento de Casación.
