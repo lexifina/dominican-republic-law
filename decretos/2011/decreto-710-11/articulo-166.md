@@ -1,0 +1,1 @@
+Art. 166.- Los principios generales del Sistema de Salarios e Incentivos de la Carrera Especial de Finanzas Públicas, serán los consignados en el Reglamento No.527-09, a saber: mérito, transparencia, legalidad, movilidad, capacitación y publicidad de la información.

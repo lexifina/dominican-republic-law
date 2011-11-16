@@ -1,0 +1,1 @@
+Art. 140. Cuando un servidor público participe en un concurso para optar por un ascenso dentro de la carrera y no supere las calificaciones mínimas requeridas, deberá esperar un período de un año para volver a optar por el mismo cargo. Sin embargo, podrá participar en concursos para otros cargos
