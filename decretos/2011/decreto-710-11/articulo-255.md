@@ -1,0 +1,1 @@
+Art. 255. El funcionario de Carrera Especial que haya sido asignado para realizar funciones en comisión de servicio, de conformidad con el Art. 50, de la Ley No. 41-08, cuando así lo considere, podrá optar por la renuncia al puesto de carrera del cual tiene la titularidad y someterse a concurso en el cargo al cual había sido comisionado.

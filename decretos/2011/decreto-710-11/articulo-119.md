@@ -1,0 +1,1 @@
+Art. 119. Para superar el período probatorio, las personas de nuevo ingreso a la administración pública y a los servidores públicos promovidos o ascendidos deberán alcanzar una calificación de promedio o superior a ésta en cada uno de los tres renglones de evaluación.

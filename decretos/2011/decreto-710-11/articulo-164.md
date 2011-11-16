@@ -1,0 +1,1 @@
+Art. 164. Cuando un servidor de la Carrera Especial sea asignado a realizar, en comisión de servicio, un proyecto o programa que se desarrolle en el país o en el extranjero, el mismo estará sujeto a las condiciones retributivas del programa o proyecto.
