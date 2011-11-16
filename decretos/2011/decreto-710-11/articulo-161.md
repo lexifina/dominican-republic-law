@@ -1,0 +1,1 @@
+Art. 161. Las denominaciones de clases de cargos de la Carrera Especial de Finanzas Públicas serán aprobadas por el Ministerio de Administración Pública y se publicarán en el Manual de Clases de Cargos. Igualmente se registrarán y publicarán sus modificaciones.
