@@ -1,0 +1,3 @@
+Art. 39. Las fases de selección establecidas por el Reglamento No. 224-09 de la Ley 4108, para identificar de manera objetiva los conocimientos y las competencias de los aspirantes a ocupar cargos de carrera administrativa y que aplican a la Carrera Administrativa Especial de Finanzas Públicas en los procesos de concursos, son las siguientes:
+
+1) Evaluación curricular y del historial laboral. 2) Aplicación de pruebas técnicas o de conocimientos. 3) Aplicación de cuestionarios de personalidad. 4) Aplicación de pruebas de ejecución de labores. 5) Presentación de proyectos de trabajo. 6) Entrevistas de selección. 7) Otros medios fehacientes de comprobación de méritos.
