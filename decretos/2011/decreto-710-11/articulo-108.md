@@ -1,0 +1,1 @@
+Art. 108. Los resultados finales de la evaluación del desempeño serán discutidos entre el supervisor inmediato del servidor público y el supervisor de segundo nivel y quienes harán las correcciones necesarias para reflejar resultados objetivos y ajustados a la realidad.

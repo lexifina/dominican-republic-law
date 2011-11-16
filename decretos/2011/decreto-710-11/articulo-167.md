@@ -1,0 +1,1 @@
+Art. 167. Las políticas de salarios e incentivos asumidas por el Poder Ejecutivo sobre la base de la Ley No. 41-08 y este Reglamento son de aplicación obligatoria a todos los servidores de la administración pública y, en consecuencia, para los de la Carrera Especial de Finanzas Públicas.
