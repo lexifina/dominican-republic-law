@@ -1,0 +1,1 @@
+Art. 228. Se prohíbe la renuncia al disfrute de las vacaciones con el propósito de que éstas sean compensadas con emolumentos especiales a favor del beneficiario, y ninguna autoridad podrá disponer su pago.
