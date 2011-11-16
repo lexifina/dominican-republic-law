@@ -1,0 +1,1 @@
+Art. 133. En un concurso interno se evaluarán los requerimientos de formación académica para cargo vacante; los conocimientos técnicos y competencias establecidas incluidos en el perfil del cargo vacante; los resultados de las dos últimas evaluaciones del desempeño del servidor público y la condición del servidor público con respecto al Régimen Ético y Disciplinario.

@@ -1,0 +1,1 @@
+Art. 27. Los plazos establecidos en las convocatorias se computan a partir del día siguiente a la publicación de la misma y finalizarán el último día señalado, en función de días laborables y no se toman en cuenta sábados ni domingos ni días feriados.
