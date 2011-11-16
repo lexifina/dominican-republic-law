@@ -1,0 +1,1 @@
+Art. 102. La evaluación de los servidores de la Carrera Administrativa Especial de Finanzas Públicas, que se encuentren en una comisión de servicio, será regida por las disposiciones contenidas en el Art. No. 36, del Reglamento No. 525-09.

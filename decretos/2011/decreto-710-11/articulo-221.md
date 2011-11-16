@@ -1,0 +1,1 @@
+Art. 221. Cuando el servicio lo requiera, por su naturaleza urgencia o algún motivo especial atendible, se podrá prolongar la jornada de trabajo más allá de la jornada legal establecida para las instituciones del sector finanzas, aun en días no laborables.

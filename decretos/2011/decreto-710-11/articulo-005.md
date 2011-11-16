@@ -1,0 +1,1 @@
+Art. 5. La Administración Financiera, cuenta con el Sistema Integrado de Administración Financiera del Estado (SIAFE), el cual comprende el conjunto de principios, normas, sistemas, órganos y procesos que hacen posible la captación de los recursos públicos y su aplicación para el cumplimiento de los fines del Estado.
