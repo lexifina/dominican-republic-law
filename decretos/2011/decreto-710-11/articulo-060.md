@@ -1,0 +1,1 @@
+Art. 60. La Ley No. 41-08, de Función Pública, del 16 de enero de 2008, el Reglamento No. 525-09 y el presente Estatuto establecen la metodología y los procedimientos que rigen la Evaluación del Desempeño y la Promoción de los Servidores de la Administración Pública, en el Sector Finanzas, con las excepciones que señala la citada ley.
