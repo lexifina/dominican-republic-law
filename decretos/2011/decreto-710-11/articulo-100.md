@@ -1,0 +1,1 @@
+Art. 100.- El alcance de los incentivos, bonos, reconocimientos y otras acciones serán definidos en función del desempeño alcanzado por el servidor (sobresaliente, sobre el promedio o en el promedio).

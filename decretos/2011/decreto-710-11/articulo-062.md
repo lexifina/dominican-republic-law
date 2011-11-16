@@ -1,0 +1,1 @@
+Art. 62. La metodología y los procedimientos de evaluación del desempeño, promoción y ascenso que establece el presente Estatuto son aplicables a los servidores públicos de la Carrera Administrativa Especial de Finanzas Públicas.

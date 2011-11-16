@@ -1,0 +1,1 @@
+Art. 19. Las vacantes que se produzcan en los cargos de la Carrera Administrativa Especial serán cubiertas, en primer lugar, mediante concursos internos para ascensos y en caso de declararse desiertos, se convocará a concursos externos.

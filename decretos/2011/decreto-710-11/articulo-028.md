@@ -1,0 +1,1 @@
+Art. 28. La convocatoria a los concursos internos abiertos y externos será publicada en un periódico de circulación nacional y en la página web del Ministerio de Hacienda y en la página web de la institución del sector donde exista la vacante, así como en cualquier otro medio disponible.
