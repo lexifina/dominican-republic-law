@@ -1,0 +1,1 @@
+Art. 192. La secretaría de la comisión de personal será desempeñada por un funcionario designado por el presidente de la misma, quien redactará el acta de las decisiones de la misma y expedirá constancia de tales decisiones, incluyendo las actas de no conciliación.
