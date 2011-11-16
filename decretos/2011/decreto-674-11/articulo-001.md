@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de emergencia los trabajos de desmonte y preparación de tierras, la instalación de red de riego y construcción de cercas para evitar los daños a los cultivos por el desborde del Lago Enriquillo, así como cualquier trabajo que sea necesario para la rehabilitación de los desalojados que ha causado el desborde del Lago.
