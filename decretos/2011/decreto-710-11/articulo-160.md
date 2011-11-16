@@ -1,0 +1,1 @@
+Art. 160. Las relaciones de puestos clasificados correspondientes a la Carrera Especial de Finanzas Públicas, serán elaboradas con el acompañamiento y las directrices del Ministerio de Administración Pública (MAP).

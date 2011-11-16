@@ -1,0 +1,1 @@
+Art. 113. El período de prueba se refiere al período durante el cual todo servidor promovido, ascendido o de nuevo ingreso a la institución, es sometido a un proceso de seguimiento y evaluación, para validar si tiene los conocimientos técnicos y las competencias para desempeñar con eficiencia las tareas y las responsabilidades del cargo.
