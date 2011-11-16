@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se agrega un párrafo al Artículo 59 del Reglamento No. 527-09, sobre Estructura Organizativa, Cargos y Política Salarial, el cual rezará de la siguiente manera:
+
+Párrafo: “El personal comprendido en los alcances del Inciso 1, del Artículo 20, de la Ley No. 41-08, podrá recibir un incentivo adicional por año, por la obtención de resultados extraordinarios y meritorios en la gestión de sus respectivas responsabilidades. Dicho incentivo deberá ser aprobado por el Presidente de la República, una vez acreditado los fundamentos que le dieren lugar y previo dictamen favorable del Ministerio de Administración Pública; este será otorgado al cierre del ejercicio presupuestario en curso, y no podrá exceder el monto del salario básico devengado por el funcionario”.
