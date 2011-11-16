@@ -1,0 +1,1 @@
+Art. 26. El propósito de las convocatorias a concurso es dar la oportunidad de que se conozcan los cargos vacantes a todos los ciudadanos que reúnan los requisitos para ocuparlos y para atraerlos a que participen en los concursos públicos.
