@@ -1,0 +1,1 @@
+Art. 231.- La programación anual de las vacaciones de los funcionarios o servidores de Carrera Especial, establecerá de acuerdo con las apropiaciones y previsiones presupuestarias, los montos para el pago de bono vacacional a los fines de que los mismos sean entregados a los funcionarios o servidores públicos conjuntamente con la notificación de vacaciones.
