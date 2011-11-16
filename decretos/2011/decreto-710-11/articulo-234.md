@@ -1,0 +1,1 @@
+Art. 234. Cuando el período de vacaciones del funcionario o servidor público sea mayor de veinte días, la programación de los mismos podrá ser fraccionada en dos fechas calendario, a los fines de su disfrute.
