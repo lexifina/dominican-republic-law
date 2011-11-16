@@ -1,0 +1,1 @@
+Art. 7. La Carrera Administrativa Especial de Finanzas Públicas es un sistema de gestión de personal diseñado a partir de la carrera administrativa general, que toma en cuenta las características del sector, a fin de garantizar la profesionalización, la estabilidad y el desarrollo de los mejores recursos humanos.

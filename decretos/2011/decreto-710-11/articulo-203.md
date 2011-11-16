@@ -1,0 +1,5 @@
+Art. 203. El servidor de Carrera Administrativa Especial, cuyo cargo haya sido suprimido por interés institucional y no exista puesto de trabajo vacante, ni califique para recibir pensión o jubilación, tendrá derecho a recibir la indemnización económica en la proporción que le corresponda, según lo establecido en el Artículo 64, de la Ley de Función Pública.
+
+Párrafo I: La supresión de cargos de carrera deberá contar con la aprobación del Ministerio de Administración Pública, en base a previos estudios técnicos de racionalización administrativa. El incumplimiento del procedimiento será causal de nulidad del acto administrativo que determine la supresión de dicho cargo de carrera.
+
+Párrafo II: A los efectos de establecer el pago de la indemnización económica, se computará a favor del beneficiario todo el tiempo de servicio que éste haya prestado, independientemente de que hubiere estado en condición de empleado nominal, de modo continuo o no en cualquier organismo del sector público, sea del nivel central como en instituciones descentralizadas y autónomas en regiones, provincias y municipios y cualquier otro órgano del Estado.

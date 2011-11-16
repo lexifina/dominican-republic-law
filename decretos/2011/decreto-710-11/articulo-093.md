@@ -1,0 +1,1 @@
+Art. 93. Las metas individuales incluidas en el acuerdo de desempeño de un servidor público estarán vinculadas de forma directa con los objetivos y las metas que componen el Plan Operativo de la Unidad Organizacional para la que trabaja.
