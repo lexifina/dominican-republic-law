@@ -1,0 +1,1 @@
+Art. 215. La jornada diaria de trabajo tendrá como mínimo seis (6) horas y máximo ocho (8) horas diarias dispuesta por los titulares de las instituciones del sector finanzas, quienes deberán informar de la misma al Ministerio de Administración Pública.

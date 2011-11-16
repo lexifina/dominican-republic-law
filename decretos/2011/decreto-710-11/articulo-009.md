@@ -1,0 +1,5 @@
+Art. 9. Las disposiciones del presente Estatuto rigen para los funcionarios y los empleados públicos que desempeñan cargos de la Carrera Administrativa Especial de Finanzas Públicas en las instituciones centralizadas y que integran el Sector Finanzas:
+
+ Ministerio de Hacienda.  Dirección General de Presupuesto.  Dirección General de Contabilidad Gubernamental.  Dirección General de Crédito Público.  Dirección General de Contrataciones Públicas.  Tesorería Nacional.  Dirección General de Política y Legislación Tributaria.  Dirección General de Jubilaciones y Pensiones.  Dirección General de Análisis y Política Fiscal.  Centro de Capacitación y Gestión Fiscal.  Lotería Nacional.  Dirección General de Bienes Nacionales.  Dirección General de Catastro Nacional.  Dirección General de Aduanas.  Dirección General de Impuestos Internos.
+
+Párrafo I: Se exceptúan de las disposiciones del presente Reglamento, las instituciones descentralizadas y autónomas del Sector Finanzas: Banco de Reservas de la República Dominicana, Superintendencia de Seguros, Caja de Ahorros para Obreros y Monte de Piedad.
