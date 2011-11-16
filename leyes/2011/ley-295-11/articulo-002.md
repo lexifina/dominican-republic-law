@@ -1,0 +1,1 @@
+Artículo 2.- El Ministerio de Salud Pública y Asistencia Social, el Ministerio de la Mujer y el Ministerio de la Juventud serán las instituciones oficiales encargadas de la campaña de difusión y divulgación de lo declarado en la presente ley.
