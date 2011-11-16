@@ -1,0 +1,1 @@
+Art. 148. Los servidores de la Carrera Especial que obtengan una calificación de Superior a Promedio y Sobresaliente serán incluidos en programas de desarrollo de habilidades de liderazgo, desarrollo de equipos e innovación, con la finalidad de impulsar por medio de ellos procesos de cambios institucionales en la administración pública.

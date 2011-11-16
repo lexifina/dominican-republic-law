@@ -1,0 +1,1 @@
+Art. 55. Quienes hayan participado y sean seleccionados en un concurso público, sea interno o externo, serán nombrados provisionalmente como funcionarios de la Carrera Administrativa Especial en período de prueba.
