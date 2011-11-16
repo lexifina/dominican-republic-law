@@ -1,0 +1,1 @@
+Art. 149. Los programas de capacitación y de desarrollo serán estándar para cada uno de los grupos ocupacionales y serán definidos por el Ministerio de Administración Pública y las instituciones del Sector Finanzas del MH, en coordinación con el Instituto Nacional de Administración Pública (INAP) y el Centro de Capacitación en Política y Gestión Fiscal (CAPGEFI).
