@@ -1,0 +1,1 @@
+Art. 56. Los titulares de las oficinas de recursos humanos de las instituciones del Sector Finanzas, luego de haber finalizado el proceso de selección de los candidatos a ocupar cargos de la carrera administrativa especial, solicitarán, en un plazo no mayor de cinco (5) días, el nombramiento provisional de los seleccionados al Ministerio de Administración Pública.
