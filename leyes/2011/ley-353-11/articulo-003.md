@@ -1,0 +1,5 @@
+Artículo 3.- Se adiciona el Artículo 19 a la Ley 193-11 en el cual ¨Se autoriza al Ministerio de Hacienda a colocar los Títulos Valores que se emitan en el marco de esta Ley, y sus modificaciones, durante los períodos fiscales 2011 y 2012.
+
+Párrafo 1: En el caso de que los títulos valores sean utilizados para el pago de deuda administrativa del Gobierno Central, las respectivas colocaciones se adicionarán como Fuente de Financiamiento del Gobierno Central en el Presupuesto General del Estado vigente al momento que las mismas se realicen, con cargo a la disminución de pasivos del Gobierno Central.
+
+Párrafo 2: En el caso de que los Títulos Valores sean utilizados para el pago de Deuda Administrativa de las entidades descentralizadas y autónomas, las colocaciones se adicionarán como Fuente de Financiamiento del Gobierno Central en el Presupuesto General del Estado vigente al momento que las mismas se realicen, con cargo a la disminución de pasivos de la institución descentralizada o autónoma no financiera beneficiaria, mediante la aplicación del procedimiento establecido en el Art. 33 de la Ley de Crédito Público
