@@ -1,0 +1,1 @@
+ARTÍCULO 3.- Ordenar a la Corporación del Acueducto y Alcantarillado de La Vega, CORAAVEGA, el pago de las cuotas del indicado financiamiento con su actual presupuesto aprobado para el presente año 2011 e incluir las restantes cuotas en los próximos presupuestos de dicha institución, correspondientes a los años venideros.
