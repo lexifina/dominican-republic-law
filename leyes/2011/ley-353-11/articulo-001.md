@@ -1,0 +1,1 @@
+Articulo 1.- Se modifica el Artículo 3 de la Ley 193-11 y se autoriza al Ministerio de Hacienda a ampliar la emisión de Títulos Valores Internos de Deuda Administrativa por un monto de cinco mil millones de pesos dominicanos con 00/100 (RD$5,000,000,000.00).
