@@ -1,0 +1,1 @@
+Artículo 2.- Se modifica el Artículo 17 de la Ley 193-11 para que los Títulos Valores, emitidos bajo la Ley 193-11 y la presente modificación, sean utilizados para el pago de la Deuda Administrativa contraída tanto por el Gobierno Central como por las instituciones descentralizadas y autónomas no financieras, incluyendo el Banco Agrícola de la República Dominicana.
