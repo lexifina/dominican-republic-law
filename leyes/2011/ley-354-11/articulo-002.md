@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Autorizar a la Corporación del Acueducto y Alcantarillado de La Vega, CORAAVEGA para que gestione y obtenga un financiamiento en el Banco de Reservas de la República Dominicana, por un monto de once millones de pesos (RD$11,000,000.00) a un plazo de quince años, para ser destinados a la adquisición del inmueble descrito en el artículo precedente.
