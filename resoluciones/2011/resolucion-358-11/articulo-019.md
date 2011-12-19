@@ -1,0 +1,3 @@
+Artículo 19. TESTIMONIO EN EL ESTADO REQUIRIENTE
+
+Cuando el Estado requiriente solicite la comparecencia de una persona en su territorio para prestar testimonio o rendir informe, el Estado requerido invitará al testigo o perito a comparecer en forma voluntaria ante la autoridad competente del Estado requiriente y sin utilizar medidas conminatorias o coercitivas. Si se considera necesario, la Autoridad Central del Estado requerido podrá registrar por escrito el consentimiento de la persona a comparecer en el Estado requiriente. La Autoridad Central del Estado requerido informará con prontitud a la Autoridad Central del Estado requiriente de dicha respuesta.
