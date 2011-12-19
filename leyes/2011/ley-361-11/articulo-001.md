@@ -1,0 +1,1 @@
+Artículo 1.- Aprobación congresional. Se autoriza al Ministerio de Hacienda, a colocar, a través de la Dirección General de Crédito Público, Títulos Valores de Deuda Pública Interna, por un monto de Dieciocho Mil Trescientos Sesenta y Tres Millones Trescientos Ochenta y Cinco Mil Novecientos Diecisiete Pesos con 00/100 (RD$18,363,385,917.00).
