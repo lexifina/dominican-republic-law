@@ -1,0 +1,1 @@
+Artículo 2. Los sellos postales referidos en el artículo precedente serán de forma rectangular, en hojas de cincuenta ejemplares, bajo el procedimiento Off Set, multicolor, excepto los souvenir y hojas.
