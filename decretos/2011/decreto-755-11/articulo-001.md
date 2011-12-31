@@ -1,0 +1,1 @@
+ARTÍCULO 1.-. Se autoriza al Mayor General Pedro Antonio Cáceres Chestaro, E.N., (DEM), Jefe de Estado Mayor del Ejército Nacional, para que pueda aceptar y usar la Medalla Orden de la Bandera Resplandeciente en el Grado de Gran Cordón, otorgada por el gobierno de la República de China, Taiwán.
