@@ -1,0 +1,1 @@
+Artículo 54. Plazo para reglamentos.- Se establece un plazo de 180 días, a partir de la promulgación de la presente ley, para que el Poder Ejecutivo dicte el Reglamento que instituye los procedimientos para la efectiva implementación de la Estrategia Nacional de Desarrollo 2030.
