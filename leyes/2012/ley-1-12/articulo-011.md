@@ -1,0 +1,1 @@
+Artículo 11. Derechos Humanos.- Todos los planes, programas, proyectos y políticas públicas deberán incorporar el enfoque de derechos humanos en sus respectivos ámbitos de actuación, a fin de identificar situaciones de vulneración de derechos, de discriminación o exclusión de grupos vulnerables de la población y adoptar acciones que contribuyan a la equidad y cohesión social.
