@@ -1,0 +1,1 @@
+Artículo 49. Ayuda Oficial.- La ayuda oficial al desarrollo que reciba la República Dominicana deberá estar orientada a apoyar la consecución de los Objetivos de la Estrategia Nacional de Desarrollo 2030, y armonizada entre los distintos cooperantes a fin de elevar su eficacia, eficiencia y transparencia.
