@@ -1,0 +1,1 @@
+Artículo 12. Enfoque de Género.- Todos los planes, programas, proyectos y políticas públicas deberán incorporar el enfoque de género en sus respectivos ámbitos de actuación, a fin de identificar situaciones de discriminación entre hombres y mujeres y adoptar acciones para garantizar la igualdad y la equidad de género.
