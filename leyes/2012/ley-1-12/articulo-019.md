@@ -1,0 +1,1 @@
+Artículo 19. Indicadores y Metas Sectoriales y Generales.- Los planes estratégicos institucionales, sectoriales y regionales, así como el Plan Nacional Plurianual del Sector Público, establecerán indicadores y metas intermedias, vinculadas a los indicadores y metas más generales, contenidos en la Estrategia Nacional de Desarrollo 2030.
