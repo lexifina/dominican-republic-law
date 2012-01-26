@@ -1,0 +1,1 @@
+Artículo 50. Remisión de Informe.- Conjuntamente con la remisión al Congreso Nacional del Proyecto de Presupuesto General del Estado, el Poder Ejecutivo remitirá un informe que sustente la vinculación entre dicho proyecto y los objetivos y metas de la Estrategia Nacional de Desarrollo 2030 y del Plan Nacional Plurianual del Sector Público.
