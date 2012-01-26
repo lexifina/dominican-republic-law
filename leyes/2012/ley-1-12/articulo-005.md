@@ -1,0 +1,5 @@
+Artículo 5. Visión.- Se aprueba como componente de la Estrategia Nacional de Desarrollo 2030, la siguiente Visión de la Nación de Largo Plazo, la cual se aspira alcanzar para el año 2030:
+
+“República Dominicana es un país próspero, donde las personas viven dignamente, apegadas a valores éticos y en el marco de una democracia participativa que garantiza el Estado social y democrático de derecho y promueve la equidad, la igualdad de oportunidades, la justicia social que gestiona y aprovecha sus recursos para desarrollarse de forma innovadora, sostenible y territorialmente equilibrada e integrada y se inserta competitivamente en la economía global”.
+
+Párrafo: Las políticas públicas dirigidas a la consecución de la Visión País de Largo Plazo fomentan y refuerzan los valores compartidos por la Nación dominicana que propician la convivencia pacífica, la cohesión social, el espíritu de superación personal y el desarrollo colectivo. Estos valores son honestidad, trabajo, respeto, educación, solidaridad, honradez, responsabilidad, justicia y buen gobierno.
