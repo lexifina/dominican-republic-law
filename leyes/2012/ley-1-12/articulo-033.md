@@ -1,0 +1,1 @@
+Artículo 33. Consejo Económico y Social.- El Consejo Económico y Social deberá convertirse en el espacio para la discusión y concreción de pactos entre las distintas fuerzas económicas y sociales que permitan la adopción de políticas que por su naturaleza requieren un compromiso de Estado y el concurso solidario de toda la Nación.
