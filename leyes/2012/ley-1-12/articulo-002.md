@@ -1,0 +1,3 @@
+Artículo 2. Ámbito de Aplicación.- La Estrategia Nacional de Desarrollo 2030 abarca el ejercicio por parte del sector público nacional y local de sus funciones de regulación, promoción y producción de bienes y servicios, así como la creación de las condiciones básicas que propicien la sinergia entre las acciones públicas y privadas para el logro de la Visión de la Nación de Largo Plazo y los Objetivos y Metas de dicha Estrategia.
+
+Párrafo: Las normas legales requeridas para la implementación de la Estrategia Nacional de Desarrollo 2030 deben ser consideradas con base a méritos propios y discusión abierta, en función de su consistencia y coherencia con la Visión de la Nación de Largo Plazo, los Objetivos y Líneas de Acción de la Estrategia.
