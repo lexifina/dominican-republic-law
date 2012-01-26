@@ -1,0 +1,7 @@
+Artículo 37. Sistema Nacional de Monitoreo y Evaluación.- Se crea el Sistema Nacional de Monitoreo y Evaluación, como parte integral del Sistema Nacional de Planificación e Inversión Pública, como medio para revisar de manera sistemática el cumplimiento de los objetivos y metas, la eficacia, eficiencia, calidad, impacto y sostenibilidad de las políticas, programas y proyectos en curso o planeados en los instrumentos del Sistema Nacional de Planificación e Inversión Pública, con la finalidad de fundamentar las decisiones sobre continuidad, ajuste, integración, expansión, reducción o suspensión parcial o definitiva.
+
+Párrafo I: El Ministerio de Economía, Planificación y Desarrollo, en su calidad de órgano rector del Sistema Nacional de Planificación e Inversión Pública, en coordinación con las instituciones públicas y la sociedad civil, diseñará las normas, procedimientos y metodologías que se utilizarán en el proceso de monitoreo y evaluación de los impactos de las políticas, programas y proyectos incorporados en los instrumentos de planificación.
+
+Párrafo II: Los sistemas de monitoreo y evaluación sectoriales, regionales e institucionales estarán integrados al Sistema Nacional de Monitoreo y Evaluación, conforme a las normas, procedimientos y metodologías emanadas del Ministerio de Economía, Planificación y Desarrollo.
+
+Capítulo II Monitoreo y Evaluación de la Estrategia Nacional de Desarrollo 2030
