@@ -1,0 +1,1 @@
+Articulo 53. Reglamentos. El proyecto de Reglamento será elaborado y sometido al Poder Ejecutivo por el Ministerio de Economía, Planificación y Desarrollo, previa consulta al Consejo de Ministros, a los Poderes Legislativo, Judicial y al Consejo Económico y Social.
