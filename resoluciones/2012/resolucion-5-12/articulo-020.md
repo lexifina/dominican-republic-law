@@ -1,0 +1,11 @@
+ARTICULO 20: SANIDAD Y MEDIO AMBIENTE
+
+20.1 LA ELABORACIÓN de la línea base, y posteriormente el Estudio de Impacto Ambiental y el Plan de Gestión Ambiental del PROYECTO, serán realizados por una empresa consultora contratada por EL INDRHI, registrada o comprometida formalmente a hacerlo de conformidad con los términos de referencia emitidos por el Ministerio de Medio Ambiente y Recursos Naturales, con el objetivo de elaborar los referidos estudios y plan para la obtención de los Permisos y/o Licencias Ambientales para EL PROYECTO, así
+
+como para atender a los requerimientos ambientales establecidos por las entidades financieras que participan del financiamiento del Proyecto. Dicha contratación se hará mediante un proceso de selección entre empresas consultoras que cumplan con los requisitos de las entidades internacionales que otorguen el financiamiento para EL PROYECTO. Los recursos requeridos para la contratación de dicho estudio, así como para la implementación del Plan de Gestión Ambiental y los permisos y/o licencias ambientales del PROYECTO serán con cargo a EL PROYECTO y obtenidos del financiamiento del PROYECTO.
+
+20.2 EL INDRHI será responsable por la obtención de todas las autorizaciones y permisos ambientales que correspondan en los términos de legislación aplicable.
+
+20.3 Cualquier incumplimiento por parte del CONTRATISTA de las disposiciones de la legislación y normativa en materia de salud y medio ambiente, o de sus ordenanzas y permisos y autorizaciones previamente conocidas y notificadas al CONTRATISTA, es de absoluta responsabilidad del CONTRATISTA. Si estos incumplimientos acarrearan multas y penalidades de cualquier tipo, las mismas no serán reconocidas con cargo al PROYECTO ni al CONTRATO.
+
+20.4 EL CONTRATISTA procederá de acuerdo y en cumplimiento con las disposiciones del Ministerio de Salud Pública y del Instituto Dominicano de Seguros Sociales (IDSS) y las leyes de protección de los recursos naturales y del medio ambiente vigentes, en particular, sobre los requerimientos contenidos en el Plan de Gestión Ambiental del Proyecto. Igualmente, EL CONTRATISTA velará y será responsable de que el Personal del CONTRATISTA no consuma, ni trabaje bajo los efectos de bebidas alcohólicas ni drogas en el Sitio de las Obras.
