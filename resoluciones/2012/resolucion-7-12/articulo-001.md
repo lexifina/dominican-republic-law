@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- El Instituto Latinoamericano de la Comunicación Educativa (ILCE) es un organismo internacional con autonomía de gestión, con personalidad o personería jurídica y patrimonio propio, al servicio de los países de América Latina y el Caribe en aquellos campos que le son propios a la institución.
