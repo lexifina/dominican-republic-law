@@ -1,0 +1,1 @@
+ARTÍCULO 5: Se instruye a la Comisión Multisectorial, iniciar en lo inmediato la elaboración del plan de trabajo para el inicio de las actividades para el diseño, planificación, coordinación, desarrollo y puesta en ejecución de las Políticas de la Estrategia Marca País de la República Dominicana.
