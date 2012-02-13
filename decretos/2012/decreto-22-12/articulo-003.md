@@ -1,0 +1,1 @@
+ARTÍCULO 3: Todos los trabajos de diseño, planificación, coordinación, desarrollo y puesta en ejecución de las Políticas de la Estrategia Marca País, deberán tener como objetivo la masificación y posicionamiento de la Marca País dentro y fuera de la Republica Dominicana.
