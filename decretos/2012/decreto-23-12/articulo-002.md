@@ -1,0 +1,1 @@
+Artículo 2: La ZONA FRANCA INDUSTRIAL SAG estará ubicada en el municipio y provincia de Santiago, República Dominicana, en una extensión territorial de ocho mil setecientos setenta y nueve punto veinte metros cuadrados (8,779.20 M2), dentro del ámbito de las parcelas números 2578-B, 2578-C-1, y 2580-B, del Distrito Catastral No.11, del municipio y provincia de Santiago.
