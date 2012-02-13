@@ -1,0 +1,1 @@
+Artículo 4. Las instituciones que forman parte de la Comisión Nacional Antirruido deberán designar por lo menos un (1) representante para que asista a las reuniones que celebre la Comisión y funja como enlace autorizado para las actividades que se realicen.
