@@ -1,0 +1,1 @@
+Artículo 1.- El presente decreto modifica el Decreto 509-10, de fecha treinta y uno (31) de agosto del año 2010, a los fines de incorporar al Ministerio de Economía, Planificación y Desarrollo (MEPyD), a la Comisión Nacional para la Ejecución de la Estrategia Centroamericana del Desarrollo Rural Territorial (ECADERT).
