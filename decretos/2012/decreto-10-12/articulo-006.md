@@ -1,0 +1,1 @@
+Artículo 6. La Comisión Nacional Antirruido elaborará un Plan Nacional de Reducción de Ruidos, con el objetivo de zonificar los ruidos a nivel nacional, definir el procedimiento orgánico y funcional que se utilizará y evaluar resultados.
