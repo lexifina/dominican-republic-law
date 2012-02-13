@@ -1,0 +1,1 @@
+ARTÍCULO 1.-. Se autoriza al Coronel Paracaidista Erquis Erasmo Silverio García, F.A.D. (DEM), para que pueda aceptar y usar la Medalla Al Merito II Clase, otorgada por la Conferencia de las Fuerzas Armadas Centroamericanas (CFAC).
