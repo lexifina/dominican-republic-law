@@ -1,0 +1,1 @@
+Artículo 9. Cada una de las instituciones que forman parte de la Comisión Nacional Antirruido aportará los recursos y/o la logística y el personal requeridos para la efectividad de las acciones que la misma emprenderá.
