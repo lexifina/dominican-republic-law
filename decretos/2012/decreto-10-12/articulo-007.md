@@ -1,0 +1,1 @@
+Artículo 7. En cada provincia del país habrá una Subcomisión o las Subcomisiones Antirruido que apliquen, según sea el caso, las cuales estarán conformadas por miembros representantes para esa localidad de la Comisión Nacional, creada mediante el presente Decreto y serán responsables de las operaciones de control antirruido en sus demarcaciones.
