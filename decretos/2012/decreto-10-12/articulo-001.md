@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Comisión Nacional Antirruido, con el propósito de trabajar y contribuir a la realización de las acciones necesarias para reducir los ruidos nocivos que se producen a nivel nacional.
