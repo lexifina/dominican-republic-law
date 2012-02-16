@@ -1,0 +1,1 @@
+Artículo 422. REQUISITOS DE RESISTENCIA. Cuando no se dispone de datos estadísticos de resultados de resistencia con los agregados y cementos que se van a utilizar, el hormigón se debe dosificar para obtener una resistencia promedio f’cr de 100 kg/cm² mayor que la resistencia nominal f’c requerida.

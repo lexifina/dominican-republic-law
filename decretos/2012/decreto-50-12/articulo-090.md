@@ -1,0 +1,1 @@
+Artículo 90. En Edificios de Pórticos se puede considerar que un grupo de elementos estructurales no son parte del sistema de resistencia sísmica, cuando su aporte a la rigidez horizontal total de la estructura en cualquier dirección es menos del 5%.

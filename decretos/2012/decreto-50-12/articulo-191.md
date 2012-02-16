@@ -1,0 +1,1 @@
+Artículo 191. CUANTÍA MÍNIMA. La cuantía del refuerzo principal referida al área bruta de la sección (ρt = Ast / bh) debe ser mayor o igual a la requerida por retracción y temperatura, según el Artículo 207.
