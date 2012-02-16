@@ -1,0 +1,1 @@
+Artículo 454. Si en una determinada obra, el volumen total de hormigón es tal que la frecuencia de los ensayos da lugar a menos de 5 ensayos de resistencia (10 cilindros) para una misma clase de hormigón, las muestras se deben tomar de por lo menos 5 mezclas seleccionadas al azar, o en cada mezcla si se usan menos de 5, para un mínimo de 10 cilindros.

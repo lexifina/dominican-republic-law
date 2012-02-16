@@ -1,0 +1,1 @@
+Artículo 212. El refuerzo principal se debe prolongar en la losa adyacente hasta el punto donde sea cero el momento negativo de empotramiento del vuelo, y no menos de una vez y media la longitud del vuelo.
