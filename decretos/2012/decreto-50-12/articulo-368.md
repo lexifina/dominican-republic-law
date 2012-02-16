@@ -1,0 +1,1 @@
+Artículo 368. La distribución de esfuerzos del suelo bajo zapatas combinadas y losas de fundación debe ser consistente con las propiedades del suelo y de la estructura, con los principios establecidos de la mecánica de suelos, y con los requisitos del Reglamento de Geotecnia.
