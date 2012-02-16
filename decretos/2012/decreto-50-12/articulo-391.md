@@ -1,0 +1,1 @@
+Artículo 391. Se debe evitar el empleo simultáneo de aceros con diferente límite elástico. No obstante, cuando no exista peligro de confusión, se podrán utilizar en un mismo elemento dos tipos diferentes de acero para las armaduras: uno para la armadura principal con barras ø3/4” (No. 6) y ø1” (No. 8) y otro para los estribos con barras ø3/8” (No. 3) y ø1/2” (No. 4).
