@@ -1,0 +1,1 @@
+Artículo 61. Para la realización del análisis, se deberá idealizar tanto la geometría de la estructura como las acciones y las condiciones de apoyo, mediante un modelo matemático que siempre deberá ser capaz de reproducir el comportamiento estructural dominante.

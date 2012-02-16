@@ -1,0 +1,1 @@
+Artículo 440. Las juntas de construcción en las losas se deben localizar en el tercio central de las luces de las losas, vigas o vigas principales, a menos que una viga intercepte una viga principal en su parte central, en cuyo caso las juntas en las vigas principales se deben desplazar una distancia igual al doble del ancho de la viga que la intercepte.

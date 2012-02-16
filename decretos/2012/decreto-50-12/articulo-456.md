@@ -1,0 +1,1 @@
+Artículo 456. ENSAYO DE MUESTRAS CURADAS EN EL LABORATORIO. Las muestras de hormigón para el ensayo de resistencia se deben tomar de conformidad con la norma ASTM C 172, “Práctica Estándar para el Muestreo de Hormigón Fresco” (Standard Practice for Sampling Freshly Mixed Concrete).

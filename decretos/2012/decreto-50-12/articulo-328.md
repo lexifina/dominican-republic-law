@@ -1,0 +1,1 @@
+Artículo 328. Las combinaciones de cargas de servicio para la verificación de los esfuerzos sobre el terreno se deben hacer usando los factores y combinaciones indicados en el Título III, Capítulo III.
