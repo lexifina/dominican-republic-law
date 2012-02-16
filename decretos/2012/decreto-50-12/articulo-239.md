@@ -1,0 +1,1 @@
+Artículo 239. LONGITUD NO ARRIOSTRADA DE ELEMENTOS A COMPRESIÓN. La longitud no arriostrada lu de un elemento a compresión se debe tomar como la distancia libre entre losas de entrepiso, vigas u otros elementos capaces de suministrar soporte lateral al elemento a compresión.

@@ -1,0 +1,3 @@
+Artículo 317. En los extremos superior e inferior (en las zapatas) del muro, el refuerzo vertical se debe anclar con ganchos estándares según lo indicado en el Artículo 33b). Artículo 318. Los solapes de las barras se deben hacer según lo indicado en el Título II, Capítulo II, Sección 2. Se permite empalmar el 100% de las barras verticales en cualquier sección, excepto en la unión del muro con los entrepisos.
+
+SECCIÓN 2 REFUERZO HORIZONTAL Artículo 319. CUANTÍA MÍNIMA. La cuantía de refuerzo horizontal ρh referida al área bruta de hormigón, no debe ser menor que 0.0025. Artículo 320. El espaciamiento máximo del refuerzo debe ser tres veces el espesor del muro, pero no más de 30 cm.

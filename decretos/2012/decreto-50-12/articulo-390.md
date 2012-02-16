@@ -1,0 +1,1 @@
+Artículo 390. Los estribos de columnas o estribos de las vigas se sujetarán a las barras principales mediante simple atado u otro procedimiento idóneo; está prohibida expresamente la fijación mediante puntos de soldadura una vez situada la armadura en los moldes o encofrados.

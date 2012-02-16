@@ -1,0 +1,1 @@
+Artículo 96. Cuando una viga o dintel se apoye en un muro que no esté en su plano, se debe disponer un dado de apoyo en el muro, de una longitud no menor de 60 cm, un ancho b igual al espesor del muro y una altura h igual a la altura de la viga.

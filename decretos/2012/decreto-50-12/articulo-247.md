@@ -1,0 +1,1 @@
+Artículo 247. En los edificios de pórticos, el sistema estructural se debe considerar como desplazable, a menos que se demuestre que el índice de estabilidad Q es menor de 0.05, según lo indicado en el Artículo 244 y Artículo 245.

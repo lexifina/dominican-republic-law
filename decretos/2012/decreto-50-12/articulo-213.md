@@ -1,0 +1,1 @@
+Artículo 213. En el borde libre en el extremo del vuelo, las armaduras deben terminar en ganchos de 180o, según lo indicado en el Artículo 32, “Dimensiones de los Ganchos Estándares”. Cuando el espesor de la losa no permite la colocación de los ganchos verticalmente, estos se pueden colocar inclinados.
