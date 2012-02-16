@@ -1,0 +1,1 @@
+Artículo 442. Las vigas, capiteles de columnas y cartelas se deben considerar como parte del sistema de losas y se deben vaciar monolíticamente con las mismas, a menos que en los planos se indique la forma de hacerlo adecuadamente. En ningún caso, se puede suspender el vaciado al nivel del refuerzo longitudinal.
