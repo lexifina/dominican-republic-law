@@ -1,0 +1,1 @@
+Artículo 183. No será necesario hacer ninguna corrección a los momentos de los vanos al variar los momentos sobre los apoyos, debido a que los momentos de los vanos se obtienen a partir del semi-empotramiento de los bordes continuos, según se establece en el Artículo 177.
