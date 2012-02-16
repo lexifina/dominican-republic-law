@@ -1,0 +1,3 @@
+Artículo 197. CAMELLAS. La mitad de las barras en cada dirección se deben camellar a una distancia de un quinto de la luz desde la cara del apoyo en los paños exteriores, y a un cuarto de la luz en paños interiores, de manera que en las esquinas se formen rectángulos con una parrilla en la cara superior con la mitad del refuerzo de cada dirección. Las barras camelladas se deben prolongar hasta un tercio de la luz de la losa adyacente (Véase Fig. 21).En las zonas sobre los apoyos, en un ancho de un cuarto de la luz a cada lado del apoyo, se dispondrá debajo de las barras camelladas en la cara superior un refuerzo paralelo al apoyo con una cuantía no menor que la cuantía del refuerzo de retracción y temperatura.
+
+FIGURA 21 PUNTOS DE DOBLEZ

@@ -1,0 +1,1 @@
+Artículo 288. A menos que se realice un análisis detallado, la longitud horizontal de muro que se considera efectiva para soportar una carga concentrada no debe exceder el ancho del área de apoyo más cuatro veces el espesor del muro. Si sobre el muro actúan varias cargas concentradas esta longitud no debe ser mayor que la distancia centro a centro entre las cargas.
