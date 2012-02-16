@@ -1,0 +1,1 @@
+Artículo 117. Cuando se coloquen dos o más camadas de barras, las barras superiores se deben colocar directamente encima de las inferiores, y la separación libre entre camadas no debe ser menor de 2.5 cm.
