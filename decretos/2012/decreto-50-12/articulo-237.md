@@ -1,0 +1,1 @@
+Artículo 237. En lugar del procedimiento establecido en el Artículo 236, el diseño de los elementos a compresión se puede basar en las fuerzas axiales y momentos provenientes de un análisis aproximado como el descrito en las secciones siguientes, donde también se definen algunos de los aspectos básicos que influyen en la evaluación de los efectos de la esbeltez.

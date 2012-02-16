@@ -1,0 +1,1 @@
+Artículo 329. El cálculo de los esfuerzos en el terreno para verificación de los esfuerzos admisibles, se debe hacer incluyendo las cargas debidas al peso propio de la fundación, el peso del material de relleno y cualquier otra carga viva o muerta que actúe sobre el área de la fundación.
