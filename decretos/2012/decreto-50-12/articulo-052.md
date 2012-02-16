@@ -1,0 +1,1 @@
+Artículo 52. Para el análisis de las vigas, columnas y zapatas se permite usar como carga muerta uniformemente distribuida sobre la losa, la que se obtiene al dividir el peso total de los muros que están sobre la losa entre el área total de la losa.
