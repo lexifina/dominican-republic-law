@@ -1,0 +1,1 @@
+Artículo 228. ELEMENTOS A COMPRESIÓN CONSTRUIDOS MONOLÍTICAMENTE CON UN MURO. Los límites exteriores de la sección transversal efectiva de un elemento a compresión, reforzado transversalmente con espirales o estribos, construido monolíticamente con un muro de hormigón, se deben tomar de 4.0 cm por fuera de la espiral o estribos.
