@@ -1,0 +1,1 @@
+Artículo 226. Cuando la columna está dentro de un muro estructural de bloques de hormigón de no menos de 15 cm de espesor, la columna podrá tener el mismo ancho del muro; pero en ningún caso podrá tener un área total menor de 400 cm².

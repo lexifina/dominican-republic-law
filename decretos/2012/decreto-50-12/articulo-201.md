@@ -1,0 +1,3 @@
+Artículo 201. UBICACIÓN. El refuerzo para momento negativo se debe colocar perpendicular a los apoyos. Se deberá colocar tan cerca de la cara superior de la losa como lo permita el recubrimiento mínimo (Artículo 39), En losas en dos direcciones, la armadura superior debe corresponder a la dirección donde se produzca el mayor momento negativo, lo cual es generalmente en la dirección corta. El refuerzo negativo se debe prolongar por lo menos hasta un tercio de la luz de cada losa adyacente a ambos lados del apoyo. Se permite
+
+usar las armaduras camelladas de los vanos adyacentes, tanto la principal como la de retracción y temperatura, como parte de la armadura para momento negativo sobre cualquier apoyo.

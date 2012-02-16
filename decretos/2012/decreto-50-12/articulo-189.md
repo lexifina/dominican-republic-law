@@ -1,0 +1,1 @@
+Artículo 189. CUANTÍA MÁXIMA. La cuantía de la armadura traccionada, ρ = As / (bd) debe cumplir con lo especificado en el Artículo 105, y no debe ser mayor que los valores de ρmax dados en la Tabla 6.
