@@ -1,0 +1,1 @@
+Artículo 383. Las superficies interiores de los encofrados y moldes aparecerán limpias en el momento del hormigonado, y presentarán las condiciones necesarias para garantizar la libre retracción del hormigón y evitar así la aparición de fisuras en las superficies de las piezas.
