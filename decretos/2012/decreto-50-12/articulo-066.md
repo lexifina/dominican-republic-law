@@ -1,0 +1,1 @@
+Artículo 66. Edificios de bloques. En edificios de bloques, para el cálculo de los momentos flexores y fuerzas cortantes se pueden despreciar los momentos de empotramiento de las vigas en los apoyos, considerando todos los apoyos como articulados.
