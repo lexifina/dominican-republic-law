@@ -1,0 +1,1 @@
+Artículo 282. Cuando la viga es más ancha que la columna, y parte del refuerzo de la viga no atraviesa el núcleo confinado, se deben disponer en la viga estribos verticales de confinamiento, según se indica en el Artículo 138, al Artículo 142.

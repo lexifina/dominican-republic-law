@@ -1,0 +1,1 @@
+Artículo 281. Cuando al nudo llegan vigas por sus cuatro caras verticales, que tengan un ancho al menos igual a 3/4 del ancho de la columna, en la porción del nudo que corresponda a la altura de la viga de menor peralte se puede colocar refuerzo transversal igual al menos a la mitad del requerido por el Artículo 276, pero sin que el espaciamiento sea mayor de 15 cm.

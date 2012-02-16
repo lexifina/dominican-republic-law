@@ -1,0 +1,1 @@
+Artículo 271. El refuerzo transversal en elementos sometidos a compresión debe cumplir los requisitos de los Artículo 272 al Artículo 277, y cuando se requiera por cortante debe cumplir además con los requisitos del Título VII, Capítulo IV.

@@ -1,0 +1,1 @@
+Artículo 332. Los cimientos se diseñarán de tal modo que cualquier asentamiento que se pueda producir sea lo más uniforme posible para la estructura, especialmente por lo que se refiere a las acciones horizontales.
