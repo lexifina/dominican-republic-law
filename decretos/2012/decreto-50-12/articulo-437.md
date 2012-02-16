@@ -1,0 +1,1 @@
+Artículo 437. El hormigonado de cada elemento se realizará de acuerdo con un plan previamente establecido, y deberá ser una operación continua hasta completar el elemento, o hasta llegar a las juntas de construcción previamente establecidas, según lo indicado en el Título X, Capítulo VI.

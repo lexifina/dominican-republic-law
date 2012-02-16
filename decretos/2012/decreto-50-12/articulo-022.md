@@ -1,0 +1,1 @@
+Artículo 22. Estas limitaciones podrán ser obviadas si los métodos de compactación y la manejabilidad son tales que el hormigón puede ser colocado sin que se produzcan cucarachas, vacíos o segregación en la mezcla.
