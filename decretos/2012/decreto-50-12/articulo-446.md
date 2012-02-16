@@ -1,0 +1,1 @@
+Artículo 446. Los conductos y tuberías, incluyendo sus acoples, que estén embebidos dentro de una columna, no pueden desplazar más del 4% del área de la sección transversal sobre la cual se haya calculado la resistencia, o de la que se requiera para protección contra el fuego.

@@ -1,0 +1,1 @@
+Artículo 224. DIMENSIONES MÍNIMAS DE LAS COLUMNAS EN EDIFICACIONES DE BLOQUES. Las columnas deben ser verticales y deben ser continuas hasta la fundación. La sección transversal puede ser rectangular o circular.

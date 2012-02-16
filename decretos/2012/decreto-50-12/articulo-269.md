@@ -1,0 +1,1 @@
+Artículo 269. Los momentos resistentes Mg (ØMn) de las vigas se deben calcular usando como armadura traccionada la armadura superior de la viga a un lado del nudo y la armadura inferior de la viga al otro lado del nudo, de manera que ambas vigas produzcan giros del mismo sentido a ambos lados del nudo.
