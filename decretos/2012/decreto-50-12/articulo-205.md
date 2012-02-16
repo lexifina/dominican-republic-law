@@ -1,0 +1,1 @@
+Artículo 205. UBICACIÓN. El refuerzo de retracción y temperatura se debe colocar perpendicular al refuerzo principal, encima del refuerzo principal positivo en los vanos y debajo del refuerzo principal negativo en los apoyos.

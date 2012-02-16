@@ -1,0 +1,1 @@
+Artículo 409. Como norma general, los empalmes de las distintas barras de una pieza, se distanciarán unos de otros, de tal modo que sus centros queden separados, en la dirección de las armaduras, una longitud igual o mayor a ld (Fig. 46).
