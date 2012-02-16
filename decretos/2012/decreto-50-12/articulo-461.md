@@ -1,0 +1,1 @@
+Artículo 461. Si no se cumple cualquiera de los requisitos del Artículo 460, se deben tomar de inmediato las medidas necesarias para aumentar el promedio de los resultados de los siguientes ensayos de resistencia.

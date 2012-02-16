@@ -1,0 +1,1 @@
+Artículo 396. Se prohíbe el empleo de madera; así como, el de cualquier material residual de construcción, aunque sea ladrillo u hormigón. En el caso de que puedan quedar vistos, se prohíbe asimismo el empleo de materiales metálicos.

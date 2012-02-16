@@ -1,0 +1,1 @@
+Artículo 393. Estos calzos o separadores deberán estar constituidos por materiales resistentes a la alcalinidad del hormigón, y no inducir corrosión de las armaduras. Deben ser al menos tan impermeables al agua como el hormigón, y ser resistentes a los ataques químicos a que éste se puede ver sometido.

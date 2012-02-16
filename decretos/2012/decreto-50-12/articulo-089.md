@@ -1,0 +1,1 @@
+Artículo 89. Los elementos del sistema de resistencia sísmica son elementos que deben ser diseñados de acuerdo con los requisitos propios de su material y función estructural, y para el grado de ductilidad requerido para tener una estructura con capacidad de disipación de energía (“Special Moment Frames”, según el ACI 318).

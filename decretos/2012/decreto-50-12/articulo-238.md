@@ -1,0 +1,1 @@
+Artículo 238. RADIO DE GIRO. El radio de giro r de los elementos de sección rectangular se puede tomar como 0.30h, donde h es la dimensión total de la sección en la dirección analizada. Para secciones circulares se puede tomar como 0.25d, donde d es el diámetro de la sección. Para otras secciones r se debe calcular para el área bruta de la sección de hormigón.

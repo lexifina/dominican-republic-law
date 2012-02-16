@@ -1,0 +1,1 @@
+Artículo 441. Las vigas o losas apoyadas en columnas o muros, no se deben hormigonar antes de que el hormigón de los elementos verticales de apoyo haya endurecido hasta el punto que haya dejado de ser plástico.

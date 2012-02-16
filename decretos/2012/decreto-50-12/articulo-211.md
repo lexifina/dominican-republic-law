@@ -1,0 +1,1 @@
+Artículo 211. El refuerzo principal no podrá ser menor que el requerido para resistir el momento Mu de empotramiento del vuelo, y se deberá colocar perpendicular a los apoyos, tan cerca de la cara superior de la losa como lo permita el recubrimiento mínimo (Artículo 39).

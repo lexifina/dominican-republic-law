@@ -1,0 +1,1 @@
+Artículo 287. Los muros de hormigón armado deben estar alineados verticalmente y deben ser continuos desde el techo hasta la fundación. Cuando se produzcan cambios en el espesor del muro, el centro de gravedad de la sección transversal del muro superior debe caer en el tercio central del espesor del muro inferior.

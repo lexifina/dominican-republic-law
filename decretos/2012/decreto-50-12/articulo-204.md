@@ -1,0 +1,1 @@
+Artículo 204. En losas macizas armadas en una dirección se debe colocar un refuerzo secundario para efectos de retracción de fraguado y cambios de temperatura, en la dirección perpendicular al refuerzo principal.

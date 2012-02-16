@@ -1,0 +1,1 @@
+Artículo 55. Las cargas vivas deberán ser colocadas en la estructura de manera que produzcan la condición más desfavorable. Si no se sabe de antemano cuál es esta posición, se deberán plantear todas las combinaciones posibles para obtener la más desfavorable.

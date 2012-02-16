@@ -1,0 +1,1 @@
+Artículo 404. En los grupos de barras, para determinar las magnitudes de los recubrimientos y las distancias libres a las armaduras vecinas, se considerará como diámetro de cada grupo el de la sección circular de área equivalente a la suma de las áreas de las barras que lo constituyan. Los recubrimientos y distancias libres se medirán a partir del contorno real del grupo.

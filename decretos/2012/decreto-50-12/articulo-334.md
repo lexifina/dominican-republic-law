@@ -1,0 +1,1 @@
+Artículo 334. El esfuerzo admisible del terreno qa se debe determinar aplicando los principios de la mecánica de suelos y de acuerdo con los requisitos del “Reglamento de Geotecnia”, de manera que no se sobrepase la capacidad de soporte del terreno de fundación, y los asentamientos totales y diferenciales esperados estén dentro de lo admisible.
