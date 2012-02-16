@@ -1,0 +1,1 @@
+Artículo 401. Cuando las barras se coloquen en capas horizontales separadas, las barras de cada capa se deberán situar verticalmente una sobre otra, de manera que el espacio entre las columnas de barras resultantes permita el paso de un vibrador interno.
