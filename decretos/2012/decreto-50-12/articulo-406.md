@@ -1,0 +1,1 @@
+Artículo 406. EMPALME DE LAS ARMADURAS. Los empalmes entre barras se deben diseñar de manera que la transmisión de fuerzas de una barra a la siguiente quede asegurada, sin que se produzcan descascaramientos o cualquier otro tipo de daño en el hormigón próximo a la zona de empalme, según lo especificado en el Título II, Capítulo II, Sección 2.

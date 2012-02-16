@@ -1,0 +1,1 @@
+Artículo 452. Un ensayo de resistencia debe ser el resultado del promedio de resistencia de 2 cilindros de 15 cm x 30 cm (6” x 12”) tomados de una misma mezcla y ensayados a los 28 días, según se especifica en el Artículo 456 a Artículo 459.

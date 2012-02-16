@@ -1,0 +1,1 @@
+Artículo 60. GENERAL. El análisis estructural estará basado en la determinación de los efectos originados por las acciones sobre la totalidad o parte de la estructura, lo cual permitirá efectuar comprobaciones en los Estados Límite Últimos y de Servicio.

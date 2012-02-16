@@ -1,0 +1,1 @@
+Artículo 176. CÁLCULO DE LOS MOMENTOS. El subíndice de los momentos se refiere a la dirección donde se producen los esfuerzos de flexión; o sea, que un momento según X requerirá armaduras en la dirección X.

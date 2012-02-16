@@ -1,0 +1,1 @@
+Artículo 161. METODOLOGÍAS GENERALES. Para efectos del análisis y diseño de sistemas de losas en una o dos direcciones, macizas o nervadas, se deben seguir los principios de análisis y diseño establecidos en el Título IV, “REQUISITOS GENERALES DE ANÁLISIS Y DISEÑO”.

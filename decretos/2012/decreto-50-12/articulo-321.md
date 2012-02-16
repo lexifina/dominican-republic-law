@@ -1,0 +1,1 @@
+Artículo 321. El refuerzo horizontal de los muros que tengan elementos de borde, se debe anclar dentro del núcleo confinado del elemento de borde, de tal manera que sea capaz de resistir el fy del refuerzo transversal. No debe haber solapes del refuerzo horizontal dentro de los elementos de borde.

@@ -1,0 +1,1 @@
+Artículo 279. Cuando el refuerzo longitudinal de la viga pasa a través del nudo, la dimensión de la columna, paralela al refuerzo longitudinal de la viga, no puede ser menor que 20db, calculado para la barra longitudinal de mayor diámetro de la viga.
