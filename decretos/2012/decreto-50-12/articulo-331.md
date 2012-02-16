@@ -1,0 +1,1 @@
+Artículo 331. Los esfuerzos en el terreno para el cálculo de las fuerzas interiores Mu y Vu para diseño, deben ser debidos a las cargas factorizadas, sin incluir ni el peso propio de la zapata ni las cargas que actúen directamente sobre ella, excepto cuando se presenta el caso indicado en el Artículo 342.
