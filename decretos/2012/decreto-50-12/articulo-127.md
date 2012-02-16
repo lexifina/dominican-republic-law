@@ -1,0 +1,1 @@
+Artículo 127. FUERZA CORTANTE DE DISEÑO. En edificios de bloques, y en elementos que no sean parte del sistema de resistencia sísmica, en edificios de pórticos, la fuerza cortante Vu que se debe usar para el diseño de las armaduras de corte no necesita ser mayor que la que se produce debido a las cargas verticales factorizadas a una distancia d, de la cara del apoyo.
