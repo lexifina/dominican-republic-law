@@ -1,0 +1,1 @@
+Artículo 389. Se autoriza el uso de la técnica de soldadura para la preparación de las armaduras, siempre que la operación se realice de acuerdo con los procedimientos establecidos en la norma “Código de Soldadura Estructural – Acero de Refuerzo” (Structural Welding Code – Reinforcing Steel) AWS D1.4-92, y se ejecute por soldadores debidamente cualificados.

@@ -1,0 +1,1 @@
+Artículo 135. El esfuerzo de fluencia de las barras corrugadas usadas como armaduras de corte no debe ser mayor de 4,200 kg/cm² (Grado 60). El esfuerzo de fluencia de mallas electrosoldadas de barras corrugadas no debe ser mayor de 5,500 kg/cm² (Grado 80).

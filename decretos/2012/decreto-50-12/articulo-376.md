@@ -1,0 +1,1 @@
+Artículo 376. Dimensiones Mínimas. Las dimensiones de las vigas de arrostramiento se deben establecer en función de las solicitaciones que las afecten, pero su dimensión menor debe ser mayor o igual a l/20, sin necesidad de exceder 50 cm.

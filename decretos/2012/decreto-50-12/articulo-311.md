@@ -1,0 +1,1 @@
+Artículo 311. El refuerzo vertical y horizontal debe consistir en una o dos camadas de barras corrugadas o malla electrosoldada, colocadas paralelas a las caras del muro, respetando los recubrimientos mínimos indicados en el Artículo 39.
