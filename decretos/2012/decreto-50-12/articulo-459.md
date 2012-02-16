@@ -1,0 +1,1 @@
+Artículo 459. Si no se transportan al laboratorio antes de las 48 horas, los cilindros pueden permanecer en la obra si se mantienen en condiciones de laboratorio; esto es, se deben desmoldar y sumergir en agua saturada con cal a una temperatura de 23°C 2°C hasta su transporte.
