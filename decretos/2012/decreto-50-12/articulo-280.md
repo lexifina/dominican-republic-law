@@ -1,0 +1,1 @@
+Artículo 280. REFUERZO TRANSVERSAL. Dentro del nudo se debe colocar refuerzo de confinamiento en una cantidad igual a la exigida por el Artículo 276, a menos que el nudo esté confinado por los elementos que le llegan, como se indica en el Artículo 281.
