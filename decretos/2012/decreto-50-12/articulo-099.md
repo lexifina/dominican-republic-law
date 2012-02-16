@@ -1,0 +1,1 @@
+Artículo 99. MOMENTOS DE DISEÑO. En el caso de elementos no vaciados monolíticamente con los apoyos, como el caso de vigas o losas sobre muros de bloques, se deben usar para el diseño del refuerzo negativo los momentos que se producen en el centro de los apoyos.
