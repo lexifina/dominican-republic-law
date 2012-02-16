@@ -1,0 +1,1 @@
+Artículo 367. El método de análisis de losas del TÍTULO 6, de este Reglamento, puede ser utilizado en el diseño de zapatas combinadas y plateas, si se cumplen las limitaciones indicadas en él, y teniendo presente que las cargas verticales sobre las losas van a actuar hacia arriba, por lo que la posición de las armaduras será invertida.

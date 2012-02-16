@@ -1,0 +1,1 @@
+Artículo 455. Cuando la cantidad total de una clase de hormigón sea menor de 10 m³, se pueden suprimir las pruebas de resistencia si, a juicio del Supervisor Técnico, existe suficiente evidencia de que la resistencia que se va a obtener es satisfactoria.
