@@ -1,0 +1,1 @@
+Artículo 258. Los momentos Mpr-g son los momentos máximos probables de rotura en los extremos de las vigas (valores absolutos), calculados con las ecuaciones (44) o (45), usando como armaduras traccionadas las armaduras existentes: inferiores para Mpr(+) y superiores para Mpr.

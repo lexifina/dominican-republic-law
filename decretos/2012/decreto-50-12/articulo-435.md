@@ -1,0 +1,1 @@
+Artículo 435. En el vertido y colocación del hormigón, incluso cuando estas operaciones se realicen de un modo continuo mediante conducciones apropiadas, se adoptarán las debidas precauciones para evitar la segregación de la mezcla.
