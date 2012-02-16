@@ -1,0 +1,1 @@
+Artículo 51. En edificios de pórticos, la carga muerta uniforme para el diseño de las losas no debe ser menor de 150 kg/m², si los muros divisorios colocados sobre las losas son de bloques de barro o de hormigón, ni de 100 kg/m², si son de otros materiales ligeros.
