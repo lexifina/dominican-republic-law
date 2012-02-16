@@ -1,0 +1,1 @@
+Artículo 366. Las zapatas que soportan más de una columna, pedestal o muro (zapatas combinadas o losas de fundación), se deben dimensionar para resistir las cargas factorizadas y las reacciones inducidas, de acuerdo con los requisitos de diseño apropiados establecidos en este Reglamento.

@@ -1,0 +1,1 @@
+Artículo 125. En vigas con una altura h > 40 cm, se deben colocar en ambos lados de las vigas barras longitudinales ø3/8” (No. 3), de manera que no queden más de 30 cm verticales sin una barra longitudinal.

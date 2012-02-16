@@ -1,0 +1,1 @@
+Artículo 425. En los casos en que se pueda justificar documentalmente que, con los materiales, dosificación y proceso de ejecución previstos, es posible conseguir un hormigón que posea las condiciones anteriormente mencionadas y, en particular, la resistencia exigida, se podrá prescindir de los citados ensayos previos.

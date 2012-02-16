@@ -1,0 +1,1 @@
+Artículo 458. Mientras permanecen en la obra, hasta un máximo de 48 horas y sin ser removidos de los moldes, los cilindros se deben proteger del sol, y mantener a una temperatura de entre 16 y 27 grados centígrados, en un ambiente húmedo para evitar pérdida de humedad.
