@@ -1,0 +1,1 @@
+Artículo 468. Los distintos elementos que constituyen los moldes y encofrados se retirarán sin producir sacudidas ni choques en la estructura, es recomendable, cuando los elementos sean de cierta importancia, el empleo de cuñas, cajas de arena, gatos u otros dispositivos análogos para lograr un descenso uniforme de los apoyos.
