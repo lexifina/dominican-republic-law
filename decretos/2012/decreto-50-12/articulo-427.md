@@ -1,0 +1,1 @@
+Artículo 427. La duración del mezclado debe ser la necesaria para conseguir una mezcla íntima y homogénea de los distintos componentes; la mezcladora se debe descargar completamente antes de volverla a usar.

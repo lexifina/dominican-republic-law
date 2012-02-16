@@ -1,0 +1,5 @@
+Artículo 215. En la cara inferior se deberá disponer una armadura en dirección perpendicular al apoyo no menor que el 50% del refuerzo principal de la cara superior, ni que la cuantía del refuerzo de retracción y temperatura, para prever los cambios de signo de los momentos durante la ocurrencia de sismos. Encima de esta armadura se dispondrá un refuerzo paralelo al borde libre del vuelo, con una cuantía no menor que la cuantía del refuerzo de retracción y temperatura.
+
+-71_________________________________________________________________________ Artículo 216. Cuando en una esquina convergen vuelos en las dos direcciones, se dispondrá el doble de la armadura requerida por el vuelo en franjas del ancho del vuelo sobre los apoyos, en cada dirección, según se ilustra en la Fig. 22. También se permite el empleo de otras disposiciones de las armaduras, siempre y cuando se provea el refuerzo necesario para resistir los momentos en todos los puntos y se cumpla lo especificado en el Artículo 218.
+
+FIGURA 22 ARMADURAS EN VUELOS

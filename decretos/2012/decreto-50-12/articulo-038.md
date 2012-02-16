@@ -1,0 +1,1 @@
+Artículo 38. Las barras del refuerzo deben tener los recubrimientos mínimos dados a continuación. Los recubrimientos deben ser medidos desde la cara más exterior de la armadura hasta la superficie del hormigón.

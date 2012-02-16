@@ -1,0 +1,1 @@
+Artículo 439. Las juntas de construcción se deben hacer y localizar de tal manera que no perjudiquen la resistencia de la estructura. Se deben tomar precauciones para lograr la transferencia de cortante y otras fuerzas a través de las juntas de construcción, por medio de llaves o rugosidades.
