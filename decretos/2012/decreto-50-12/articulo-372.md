@@ -1,0 +1,1 @@
+Artículo 372. CARGAS. Las solicitaciones, dimensiones y refuerzo de las vigas de arrostramiento dependen de su función principal, con previsiones para las otras funciones secundarias, si las hubiere. Se deben siempre respetar las recomendaciones del informe geotécnico.

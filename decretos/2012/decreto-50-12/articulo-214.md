@@ -1,0 +1,1 @@
+Artículo 214. En la cara superior de la losa, debajo de la armadura principal, se dispondrá un refuerzo paralelo al borde libre del vuelo, con una cuantía no menor que la cuantía del refuerzo de retracción y temperatura.

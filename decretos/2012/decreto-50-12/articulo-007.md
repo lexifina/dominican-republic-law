@@ -1,0 +1,1 @@
+Artículo 7. APLICACIÓN TRANSITORIA. El presente Reglamento se ajustará a los requisitos del Reglamento M-001, sobre Análisis Sísmico de Estructuras, vigente hasta tanto sea sustituido por el título 1 de la Unidad 5: Cargas Mínimas.

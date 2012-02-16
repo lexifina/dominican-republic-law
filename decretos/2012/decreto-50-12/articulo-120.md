@@ -1,0 +1,1 @@
+Artículo 120. En otros casos, se deberá calcular el número máximo de barras longitudinales en una camada, a partir del recubrimiento (Artículo 39), el diámetro del estribo, la separación libre mínima entre barras (Artículo 115) y el diámetro de las barras longitudinales.
