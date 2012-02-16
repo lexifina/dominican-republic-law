@@ -1,0 +1,1 @@
+Artículo 469. Las operaciones anteriores no se realizarán hasta que el hormigón haya alcanzado la resistencia necesaria para soportar, con suficiente seguridad y sin deformaciones excesivas, los esfuerzos a los que va a estar sometido durante y después del desencofrado, o desmolde.

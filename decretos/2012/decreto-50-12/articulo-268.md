@@ -1,0 +1,1 @@
+Artículo 268. La resistencia a la flexión de la columna se debe calcular para la fuerza axial Pu, consistente con la dirección de las fuerzas horizontales consideradas, que resulta en el menor valor de ØMn.
