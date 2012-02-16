@@ -1,0 +1,1 @@
+Artículo 265. El refuerzo longitudinal se debe colocar en la periferia de la sección de la columna, tan cerca de las caras exteriores como lo permitan el recubrimiento y las barras de refuerzo transversal.

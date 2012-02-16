@@ -1,0 +1,1 @@
+Artículo 338. CONDICIONES DE ESTABILIDAD. En los casos de carga que involucren solamente cargas permanentes (peso propio), la resultante de todas las cargas (sin factorizar) debe caer dentro del núcleo del área de la zapata; o sea, que toda el área de la zapata debe estar comprimida.
