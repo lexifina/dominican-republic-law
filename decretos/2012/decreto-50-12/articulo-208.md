@@ -1,0 +1,1 @@
+Artículo 208. EMPALMES. En el refuerzo de retracción y temperatura se permite hacer empalmes por solape en cualquier punto, siempre y cuando en cualquier sección no se tenga más del 50% de las barras con empalmes. Las longitudes de solape deben cumplir lo especificado en el Título II, Capítulo II, Sección 2 “Longitudes de Solape”.
