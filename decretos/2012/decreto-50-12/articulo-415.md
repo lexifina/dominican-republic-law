@@ -1,0 +1,1 @@
+Artículo 415. TOLERANCIAS EN LA COLOCACIÓN DEL REFUERZO. El acero de refuerzo se debe colocar y apoyar cuidadosamente, de acuerdo con las medidas indicadas en los planos y las tolerancias que se indican en la Tabla 9; además, se debe asegurar adecuadamente para evitar que se mueva al colocar o vibrar el hormigón.
