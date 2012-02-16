@@ -1,0 +1,1 @@
+Artículo 20. Se podrán usar agregados que no cumplan con las especificaciones anteriores, pero que hayan demostrado mediante su uso o ensayos especiales que producen hormigón con resistencia y durabilidad adecuadas.

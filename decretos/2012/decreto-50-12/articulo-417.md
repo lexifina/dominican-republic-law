@@ -1,0 +1,1 @@
+Artículo 417. Excepto que la tolerancia para la distancia libre al molde o encofrado del fondo debe ser –0.6 cm, y la tolerancia para recubrimiento no debe exceder de -1/3 del recubrimiento mínimo requerido en los planos y especificaciones.

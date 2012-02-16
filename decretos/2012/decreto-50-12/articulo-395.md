@@ -1,0 +1,1 @@
+Artículo 395. Cuando se utilicen separadores constituidos con material que no contenga cemento, aquellos deberán, para asegurar su buen enlace con el hormigón de la pieza, presentar orificios cuya sección total sea al menos equivalente al 25% de la superficie total del separador.

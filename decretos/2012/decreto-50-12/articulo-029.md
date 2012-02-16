@@ -1,0 +1,1 @@
+Artículo 29. REFUERZO LISO. El refuerzo liso sólo se permitirá en estribos o refuerzo en espiral de columnas zunchadas, y no podrá ser utilizado como refuerzo longitudinal a flexión, excepto cuando conforme mallas electrosoldadas, que deberá cumplir con los requisitos indicados en el Artículo 26.
