@@ -1,0 +1,1 @@
+Artículo 260. Los momentos Mpr-g y Mpr-c definidos en el Artículo 258 y Artículo 259, se deben calcular usando como esfuerzo de fluencia del acero fypr = 1.25fy y como factor de reducción de resistencia Ø = 1.00.

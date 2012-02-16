@@ -1,0 +1,1 @@
+Artículo 284. Se considera que una viga que llega a una cara de un nudo provee confinamiento cuando por lo menos 3/4 de la cara del nudo está cubierta por la viga que llega. Un nudo se considera confinado si a sus cuatro caras llegan vigas que cumplan el requisito anterior.
