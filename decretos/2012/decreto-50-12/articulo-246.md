@@ -1,0 +1,1 @@
+Artículo 246. En los edificios de bloques de hormigón que cumplen con los requisitos del “Reglamento para la Construcción y Diseño de Estructuras en Mampostería Estructural”, el sistema estructural se puede considerar como indesplazable.

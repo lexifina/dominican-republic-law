@@ -1,0 +1,1 @@
+Artículo 63. LUCES DE CÁLCULO. En el análisis de pórticos o en construcción continua, las luces de cálculo para el análisis se deben tomar como las distancias de centro a centro de los apoyos, a menos que se realice un análisis más detallado de las condiciones de apoyo.
