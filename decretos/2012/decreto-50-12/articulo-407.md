@@ -1,0 +1,1 @@
+Artículo 407. No se dispondrán más que aquellos empalmes indicados en los planos y los que autorice el Supervisor Técnico. Se procurará que los empalmes queden alejados de las zonas en las que la armadura trabaje a su máxima carga. En columnas, sólo se permite hacer empalmes en la mitad central de la longitud del elemento.
