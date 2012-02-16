@@ -1,0 +1,1 @@
+Artículo 241. ESBELTEZ MÁXIMA. No se permite el empleo de elementos a compresión que tengan una esbeltez, klu/r mayor que 100; a menos que se realice un análisis detallado de todas las fuerzas internas y momentos de la estructura, siguiendo los requisitos del Artículo 236.

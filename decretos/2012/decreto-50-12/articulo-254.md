@@ -1,0 +1,1 @@
+Artículo 254. Si se cumple lo indicado en el Artículo 253 y las dimensiones de todas las columnas son mayores que las mínimas establecidas en el Artículo 255, no es necesario hacer un análisis de los efectos del pandeo global en la estructura.
