@@ -1,0 +1,1 @@
+Artículo 381. Los encofrados y moldes serán lo suficientemente estancos para que, en función del modo de compactación previsto, se impidan pérdidas apreciables de lechada o mortero y se consigan superficies cerradas del hormigón.

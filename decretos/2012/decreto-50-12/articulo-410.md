@@ -1,0 +1,1 @@
+Artículo 410. EMPALMES POR SOLAPE. Este tipo de empalmes se realizará colocando las barras una al lado de otra, dejando una separación entre ellas de 4db como máximo. La longitud de solape ld será la indicada en el Título II, Capítulo II, Sección 2.

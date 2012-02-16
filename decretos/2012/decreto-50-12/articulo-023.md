@@ -1,0 +1,1 @@
+Artículo 23. AGUA. El agua utilizada en la mezcla del hormigón deberá estar limpia y libre de cantidades perjudiciales de cloruros, aceites, ácidos, álcalis, sales, materiales orgánicos u otras substancias que puedan ser dañinas para el hormigón o el refuerzo, o para el medio ambiente.
