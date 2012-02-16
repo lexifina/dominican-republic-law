@@ -1,0 +1,1 @@
+Artículo 400. DISTANCIAS ENTRE BARRAS DE ARMADURAS. La disposición de las armaduras pasivas debe ser tal que permita un correcto hormigonado de la pieza, de manera que todas las barras o grupos de barras queden perfectamente envueltos por el hormigón; tendrá en cuenta, en su caso, las limitaciones que pueda imponer el empleo de vibradores internos.
