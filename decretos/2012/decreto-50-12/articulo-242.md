@@ -1,0 +1,1 @@
+Artículo 242. COLUMNAS CON FLEXIÓN OBLICUA (BIAXIAL). En elementos a compresión sometidos a flexión alrededor de sus dos ejes principales, el momento alrededor de cada eje se debe amplificar separadamente de acuerdo con la longitud no arriostrada en el plano correspondiente a ese eje.
