@@ -1,0 +1,1 @@
+Artículo 444. No se pueden embeber conductos y tuberías de aluminio en el hormigón estructural, a menos que estén convenientemente revestidos o cubiertos, para prevenir la reacción aluminio-cemento o la acción electrolítica entre el aluminio y el acero.

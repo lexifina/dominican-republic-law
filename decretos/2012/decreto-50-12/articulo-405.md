@@ -1,0 +1,1 @@
+Artículo 405. ANCLAJE DE LAS ARMADURAS. Los anclajes extremos de las barras se deberán hacer por los procedimientos normalizados indicados en el Título II, Capítulo II, Sección 1, o por cualquier otro procedimiento mecánico, garantizado mediante ensayos, que sea capaz de asegurar la transmisión de esfuerzos al hormigón sin peligro para éste.

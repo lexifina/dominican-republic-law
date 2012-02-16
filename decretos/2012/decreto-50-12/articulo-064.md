@@ -1,0 +1,1 @@
+Artículo 64. La luz de cálculo de elementos no construidos monolíticamente con los apoyos se debe considerar como la luz libre más la altura del elemento; pero no mayor que la distancia entre los centros de los apoyos.

@@ -1,0 +1,1 @@
+Artículo 322. Los solapes de las barras se deben hacer según lo indicado en el Título II, Capítulo II, Sección 2. Se permite empalmar el 100% de las barras horizontales en cualquier sección, excepto en la intersección de dos muros.
