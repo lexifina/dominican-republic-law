@@ -1,0 +1,1 @@
+Artículo 250. En los elementos a compresión que formen parte de sistemas indesplazables, el coeficiente de pandeo, k, se debe tomar como la unidad, a menos que por medio de un análisis de acuerdo con el Artículo 236, se demuestre que es posible utilizar un valor menor.

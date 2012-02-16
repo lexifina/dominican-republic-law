@@ -1,0 +1,1 @@
+Artículo 124. En los extremos de todas las vigas, los refuerzos positivos y negativos se deben extender hasta la cara exterior del elemento tanto como lo permita el recubrimiento, y deben terminar en un gancho estándar de 90° o 180°, según lo indicado en el Artículo 32.
