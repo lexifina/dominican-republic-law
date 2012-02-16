@@ -1,0 +1,1 @@
+Artículo 263. DISEÑO DE LAS ARMADURAS. El diseño de las armaduras de corte se debe hacer según lo estipulado en el Artículo 131 al Artículo 137, usando Vu = Ve, tomando en cuenta lo indicado en el Artículo 261.

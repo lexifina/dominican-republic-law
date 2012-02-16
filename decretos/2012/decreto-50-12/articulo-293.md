@@ -1,0 +1,1 @@
+Artículo 293. A menos que se diseñen de acuerdo con la Título VIII, Capítulo IV, los muros sometidos a fuerzas axiales, flexión compuesta o flexión oblicua compuesta, se deben diseñar de acuerdo con las disposiciones para columnas y elementos a compresión dadas en los Capítulos III, IV, V, del Título IV, Capítulo II, del Título VII y Artículo 236.
