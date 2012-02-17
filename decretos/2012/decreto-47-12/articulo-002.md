@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Centro de Desarrollo y Competitividad Industrial (PROINDUSTRIA) deberá informar a la Dirección General de Jubilaciones y Pensiones a Cargo del Estado sobre el fallecimiento de un pensionado.
