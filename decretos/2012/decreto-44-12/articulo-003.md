@@ -1,0 +1,1 @@
+ARTICULO 3.- La Marina de Guerra, directamente o por intermedio de la empresa constructora de las instalaciones referidas en este decreto, queda facultada para gestionar por ante las autoridades públicas competentes los permisos y autorizaciones que fueren necesarios.
