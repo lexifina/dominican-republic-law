@@ -1,0 +1,1 @@
+Artículo 31. Designación de un nuevo Agente de Garantías. En caso de sustitución o renuncia del Agente de Garantías y, posterior designación de un nuevo Agente de Garantías, a fin de practicar las inscripciones o anotaciones de las garantías a nombre de este último, aplicarán las disposiciones contenidas en el Artículo 128 de la Ley No.189-11.
