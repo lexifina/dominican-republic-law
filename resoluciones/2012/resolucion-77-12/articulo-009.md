@@ -1,0 +1,1 @@
+Artículo Noveno: Intermón Oxfam cooperará con las autoridades competentes del país, para facilitar la administración adecuada de la justicia, velar por el cumplimiento de las ordenanzas de política y evitar que ocurran excesos en relación con los privilegios mencionados en este Acuerdo.
