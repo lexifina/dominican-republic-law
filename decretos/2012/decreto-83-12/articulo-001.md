@@ -1,0 +1,3 @@
+ARTÍCULO 1: Se autoriza al Ayuntamiento del Distrito Nacional a transferir a título de Dación en Pago al Banco de Reservas de la República Dominicana, el inmueble descrito a continuación:
+
+Una porción de terreno con una extensión superficial de nueve mil ochenta y cinco punto sesenta y cinco metros cuadrados (9,085.65 Mts.2), ubicada dentro de la Parcela No.60-A-9, del Distrito Catastral No.18, del municipio Santo Domingo Norte, provincia Santo Domingo, por un valor de setenta y ocho millones ciento ochenta y cinco mil seiscientos cincuenta y dos pesos dominicanos con 00/100 (RD$78,185,652.00). Este inmueble está amparado en la Matrícula No.0100136345, bajo la Designación Catastral No.400449598793.
