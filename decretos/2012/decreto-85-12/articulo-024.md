@@ -1,0 +1,1 @@
+Artículo 24. De la Adjudicación de un Bien. En el caso de adjudicación de un bien otorgado en garantía, los aspectos a ser considerados para fines de transferibilidad y registro de dicho inmueble, están contemplados en el Artículo 124 de la Ley No.189-11.
