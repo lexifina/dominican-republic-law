@@ -1,0 +1,3 @@
+Artículo 16. Segregación del Patrimonio de los Bienes cedidos en Garantía. Los derechos de garantías y los bienes que hayan sido cedidos en el Acto de Garantía o adjudicados a nombre del Agente de Garantías deberán estar segregados del patrimonio común del mismo y debidamente registrado como tal en la Dirección General de Impuestos Internos (DGII), conforme a las normas que ésta dicte al efecto.
+
+Párrafo: Dicho patrimonio independiente no estará al alcance de los acreedores del Agente de Garantías, por lo que no podrá ser objeto de gravámenes o embargos, no pudiendo el Agente de Garantías gravar, enajenar, ni prometer gravar o enajenar los derechos o bienes que componen dicho patrimonio sin el consentimiento de los acreedores mandantes.
