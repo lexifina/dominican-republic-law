@@ -1,0 +1,1 @@
+Artículo Octavo: El/La Representante de Intermón Oxfam para República Dominicana comunicará al Gobierno dominicano, los nombres de los funcionarios y las funcionarías y demás miembros del personal internacional que trabajarán en la República Dominicana a quienes correspondan los privilegios señalados en el presente Acuerdo.
