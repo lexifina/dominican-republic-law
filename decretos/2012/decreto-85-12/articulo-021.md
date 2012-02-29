@@ -1,0 +1,1 @@
+Artículo 21. Registro del Acto de Garantía. Los actos de garantía de créditos deberán ser registrados conforme lo previsto en la legislación dominicana. Cuando se trate de garantías hipotecarias deberán inscribirse en el Registro de Títulos y cuando se trate de garantías prendarias, en el Juzgado de Paz correspondiente al domicilio del deudor.
