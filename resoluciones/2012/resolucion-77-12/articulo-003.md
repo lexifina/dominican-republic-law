@@ -1,0 +1,1 @@
+Artículo Tercero: Queda establecido que la Oficina Nacional de Intermón Oxfam en la República Dominicana es una dependencia directa de Intermón Oxfam, con sede en España, y su organización, funcionamiento interno y control depende del organismo central cuya sede se encuentra en la ciudad de Barcelona, España, calle Roger de Lluria No. 15.
