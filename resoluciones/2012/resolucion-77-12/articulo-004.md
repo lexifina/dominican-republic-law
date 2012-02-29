@@ -1,0 +1,1 @@
+Artículo Cuarto: Intermón Oxfam gozará en el territorio nacional de la capacidad jurídica necesaria para el ejercicio de sus funciones, y en tal virtud tendrá capacidad legal para contratar, adquirir y enajenar bienes muebles e inmuebles y para actuar en justicia.
