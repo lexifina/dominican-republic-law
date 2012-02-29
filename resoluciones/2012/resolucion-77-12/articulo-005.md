@@ -1,0 +1,1 @@
+Artículo Quinto: El personal local y el personal internacional es reclutado con apego irrestricto a las leyes de República Dominicana, y siguiendo las normas y procedimientos de Intermón Oxfam. El/La Director/a de Intermón Oxfam en el país, es responsable directo/a ante el Gobierno dominicano.
