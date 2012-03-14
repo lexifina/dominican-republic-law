@@ -1,0 +1,3 @@
+Artículo 15. Fideicomiso de Planificación Sucesoral. Es aquel que se constituye con el objeto de que el fiduciario realice los actos de administración y disposición de bienes existentes o futuros, corporales o incorporales, así como la distribución de los beneficios derivados de los bienes fideicomitidos, tras el fallecimiento del fideicomitente, a fideicomisarios o beneficiarios.
+
+Párrafo: En virtud de lo establecido en los párrafos III y IV del Artículo 55 de la Ley No.189-11, los fideicomisos utilizados para fines de planificación sucesoral, no podrán en ningún momento afectar la reserva legal hereditaria establecida en los artículos 913 y siguientes del Código Civil de la República Dominicana.
