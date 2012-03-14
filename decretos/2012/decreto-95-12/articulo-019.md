@@ -1,0 +1,5 @@
+Artículo 19. Fideicomiso en Garantía. Es la modalidad de fideicomiso en el cual los bienes integrados en el patrimonio fideicomitido están destinados a asegurar el cumplimiento de determinadas obligaciones, concertadas o por concertarse, a cargo del fideicomitente o de un tercero designado por éste, tal y como lo señala el Artículo 61 de la Ley No.189-11. El fideicomisario o beneficiario, en su calidad de acreedor, podrá requerir al fiduciario, en caso de incumplimiento del fideicomitente, la ejecución o enajenación de acuerdo al procedimiento establecido en el acto constitutivo.
+
+Párrafo I: Para la constitución de un fideicomiso en garantía, no deberá coincidir en una misma persona la condición de fiduciario y fideicomisario o beneficiario, como lo estipula el Artículo 31 de la Ley No. 189-11, ni existir relación de dependencia o subordinación del fiduciario frente al fideicomisario o beneficiario.
+
+Párrafo II: El fideicomiso en garantía sólo disfrutará de los beneficios fiscales establecidos en el Artículo 61 la Ley No.189-11 para los fideicomisos de oferta pública.
