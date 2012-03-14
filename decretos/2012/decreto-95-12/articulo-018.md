@@ -1,0 +1,1 @@
+Articulo 18. Fideicomiso de Oferta Pública de Valores y Productos. Es la modalidad de fideicomiso estipulada en el Artículo 60 de la Ley No.189-11, constituido con el fin ulterior y exclusivo de respaldar emisiones de oferta pública de valores realizadas por el fiduciario, con cargo al patrimonio fideicomitido.
