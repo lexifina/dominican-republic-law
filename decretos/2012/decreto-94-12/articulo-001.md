@@ -1,0 +1,1 @@
+Artículo 1. Se deroga el Decreto número 271-97 del diez (10) de junio del año mil novecientos noventa y siete (1997), mediante el cual se creó el Parque de Zona Franca Industrial del municipio Bayaguana.
