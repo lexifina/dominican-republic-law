@@ -1,0 +1,5 @@
+Articulo 40. Renuncia Voluntaria o Judicial del Fiduciario. El fiduciario sólo podrá renunciar a su gestión voluntariamente por las causas estipuladas en el acto constitutivo, o por la vía judicial en caso de no existir acuerdo entre las partes, según lo dispuesto en el Artículo 37 de la Ley No.189-11 y las normas del derecho común.
+
+Párrafo I: Corresponderá al fideicomitente, o al fideicomisario o beneficiario, designar al fiduciario sustituto, en cumplimiento a los términos del acto constitutivo de fideicomiso. En defecto y de manera supletoria, el juzgado de primera instancia competente designará el sustituto del fiduciario, a solicitud del fideicomitente o del fideicomisario o beneficiario, o de sus respectivos representantes legales.
+
+Párrafo II: El renunciante deberá efectuar la entrega física de los bienes del patrimonio fideicomitido al fiduciario designado o a quien estipule el citado acto, previo inventario y rendición de cuentas, debiendo notificar dicha renuncia al organismo supervisor competente.

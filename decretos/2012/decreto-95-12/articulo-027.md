@@ -1,0 +1,5 @@
+Artículo 27. Registro Contable. Las entidades habilitadas para ofrecer servicios fiduciarios, una vez reciban de parte del fideicomitente los derechos de propiedad u otros derechos reales o personales, en ocasión de la constitución de un fideicomiso, procederán a registrar dichos bienes en cuentas contables y financieras separadas e independientes de las suyas, a los fines de constituir el o los patrimonio(s) autónomo(s) correspondientes, según lo establecido en la Ley No.189-11.
+
+Párrafo I: Las entidades de intermediación financiera deberán acogerse a lo establecido para tales fines, en el Manual de Contabilidad para Instituciones Financieras, aprobado por la Superintendencia de Bancos mediante la Resolución 13/94, de fecha 9 de diciembre de 1994 y sus modificaciones, para lo cual deberá dar apertura a las cuentas que sean necesarias a fin de facilitar el registro adecuado de dichas partidas.
+
+Párrafo II: Los bienes recibidos por las sociedades fiduciarias de objeto exclusivo regidas por la Ley No.189-11, se registrarán según lo determine la Dirección General de Impuestos Internos (DGII), mediante normas de carácter general.
