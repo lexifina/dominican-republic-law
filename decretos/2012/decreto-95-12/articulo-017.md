@@ -1,0 +1,3 @@
+Artículo 17. Fideicomiso de Inversión. Es aquel fideicomiso celebrado por un fiduciario con sus clientes, para beneficios de éstos o de terceros designados por ellos, en el cual se consagra como objeto principal la inversión o colocación de fondos o recursos en numerarios, de conformidad con lo estipulado en el acto constitutivo del fideicomiso, al amparo del Artículo 57 de la Ley No.189-11.
+
+Párrafo: Este tipo de fideicomiso sólo puede ser administrado por las administradoras de fondos de inversión y los intermediarios de valores facultados para la administración de carteras, en el marco de la Ley No.19-00, que regula el Mercado de Valores en la República Dominicana, su Reglamento y sus normas complementarias.
