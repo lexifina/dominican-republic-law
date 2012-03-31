@@ -1,0 +1,1 @@
+Artículo 8. Por solvencia financiera se entenderá que el solicitante pueda demostrar que su situación económica le ha permitido ejercer de manera adecuada en los tres (03) años de operación previos al sometimiento de la solicitud, cumpliendo con sus compromisos de pago, comprendidas las obligaciones tributarias.
