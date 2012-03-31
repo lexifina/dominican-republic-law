@@ -1,0 +1,7 @@
+Artículo 20. Serán responsables de la implementación, desarrollo y mantenimiento del Operador Económico Autorizado las autoridades que intervienen en la supervisión y control de las operaciones de comercio exterior, especialmente en lo relativo al proceso de desaduanización en zona primaria aduanera, que se indican a continuación: Dirección General de Aduanas, Ministerio de Agricultura, Ministerio de Salud Pública, Ministerio de Medioambiente y Recursos Naturales, Autoridad Portuaria Dominicana, Instituto Nacional
+
+de Aviación Civil (IDAC), Dirección Nacional de Control de Drogas, Dirección General de Ganadería, Cuerpo Especializado de Seguridad Portuaria, Cuerpo Especializado de Seguridad Aeroportuaria y de la Aviación Civil.
+
+Párrafo I. La participación de las demás instituciones con responsabilidad de supervisión de las actividades indicadas en el presente artículo, en los procesos de implementación, desarrollo y mantenimiento de la figura, como autoridades de control y facilitación, podrá ser requerida en función de la vinculación de sus competencias con la actividad del solicitante.
+
+Párrafo II. Al margen de las obligaciones establecidas en el presente decreto para las entidades consignadas en este artículo, así como de las que pudieren derivarse de su participación en los procesos indicados, las mismas, en calidad de Comité Interinstitucional, tendrán la responsabilidad de reunirse al menos dos (02) veces por año, para la evaluación del desarrollo del programa y definición de estrategias tendentes a la mejora continua del mismo.
