@@ -1,0 +1,1 @@
+Artículo 15. Las personas físicas o morales certificadas como Operador Económico Autorizado podrán beneficiarse de las simplificaciones en los trámites y facilitación en los controles en zona primaria aduanera, que han de ser establecidos por las autoridades reguladoras del comercio exterior, en función de las actividades del operador.
