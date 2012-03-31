@@ -1,0 +1,1 @@
+ARTICULO 2.- Se hace constar que estos 35 sueldos serán otorgados en tres (3) pagos, a razón de uno (1) por año, siendo otorgado el primero el 25 de abril del corriente año, y los dos restantes los días. 25 de abril del 2013 y 25 de abril de 2014.
