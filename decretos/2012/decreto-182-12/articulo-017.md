@@ -1,0 +1,1 @@
+ARTÍCULO 17. La solicitud de seguro agropecuario y forestal hecha a un asegurador, no compromete a éste ni a quien la presenta, hasta que el asegurador haya estudiado el riesgo ofrecido y dado su conformidad mediante la expedición de la póliza o cualquier otro medio de aceptación de la solicitud.
