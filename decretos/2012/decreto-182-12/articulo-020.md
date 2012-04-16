@@ -1,0 +1,1 @@
+ARTÍCULO 20. El seguro podrá ser suscrito de forma individual por todo interesado en conservar la producción agropecuaria. También podrá realizarse la suscripción colectiva por organizaciones de productores (asociaciones, cooperativas, etc.), con personería jurídica y calidad para contratar en su propio nombre y el de sus asociados, cuando éstos así lo decidan.
