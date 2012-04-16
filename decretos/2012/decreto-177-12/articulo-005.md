@@ -1,0 +1,3 @@
+ARTÍCULO 5.- Se modifica el Artículo 12, del Decreto No.588-10, de fecha 16 de octubre del año 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 12.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor Rafael García García, un solar que mide 128 metros cuadrados, ubicado dentro de la Parcela Catastral No.56, del Distrito Catastral No.8, del municipio de Santiago, con los siguientes linderos: al Norte, calle; al Sur, solar municipal No.5; al Este, calle; y al Oeste, solar municipal No.3, por la suma de Veintitrés Mil Ochocientos Ocho Pesos con 00/100 (RD$23, 808.00)”.
