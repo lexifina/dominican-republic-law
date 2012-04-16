@@ -1,0 +1,1 @@
+ARTÍCULO 16. El asegurador no podrá emitir el contrato de seguro agropecuario y forestal sin una solicitud escrita a través de la forma de solicitud usada por el asegurador, hecha por el interesado con capacidad legal para contratar o su representante con indicación de la suma a asegurar.
