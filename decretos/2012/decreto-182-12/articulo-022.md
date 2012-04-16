@@ -1,0 +1,1 @@
+ARTÍCULO 22. El asegurado pagará directamente a la compañía aseguradora la parte del valor de la prima que le corresponde, con sus impuestos y recargos. La proporción correspondiente al apoyo del Estado, con sus impuestos y recargos, será pagada a la compañía aseguradora vía la Dirección General de Presupuesto (DIGEPRES) y el Ministerio de Hacienda.
