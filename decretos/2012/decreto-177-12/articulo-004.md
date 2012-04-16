@@ -1,0 +1,3 @@
+ARTÍCULO 4.- Se modifica el Artículo 1, del Decreto No.303-05, de fecha 17 de mayo del año 2005, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 1.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor Ovidio Antonio Beato, un solar que mide 221.76 metros cuadrados, ubicado dentro del solar municipal No.22, de la manzana No.9-A, correspondiente a la Parcela Catastral No.6-B-26, del Distrito Catastral No.8, del municipio de Santiago, con los siguientes linderos: al Norte, solar municipal No.21; al Sur, solar municipal No.23; al Este, calle Aurora; y al Oeste, E. León Jiménez, por la suma de Cincuenta y Ocho Mil Veinticuatro Pesos con 20/100 (RD$58, 024.20)”.
