@@ -1,0 +1,1 @@
+ARTÍCULO 11. El contrato de seguro agropecuario está sujeto a las condiciones generales de validez exigidas por el Código Civil dominicano. Su perfeccionamiento requiere, además, que el beneficiario o asegurado tenga un interés asegurable y que el valor de la prima haya sido cubierto o pagado.
