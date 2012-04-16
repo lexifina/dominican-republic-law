@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se deroga el Decreto No. 81-12 del 29 de febrero del 2012, que excluyó de la declaratoria de utilidad pública dispuesta en virtud del Decreto No. 706-11 del 15 de noviembre del 2011, parte de las parcelas Nos. 1709 y 2268 del Distrito Catastral No. 7, ubicadas en la sección Las Pascualas, Arroyo Barril, del municipio de Santa Bárbara de Samaná.
