@@ -1,0 +1,3 @@
+ARTÍCULO 9.- Se modifica el Artículo 17, del Decreto No.66-02, de fecha 23 de enero del año 2002, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 17.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor Manuel Núñez Tavarez, un solar que mide 1,723.23 metros cuadrados, del Solar Municipal No.312-REF-7-A-2, Manzana No.5, correspondiente a la Parcela Catastral No.7C-8-1, del Distrito Catastral No.8, con los siguientes linderos: al Norte, avenida Mirador del Yaque; al Sur, Parcelas Nos.312-A-REF-7-A-1 y 312-REF-7-A; al Este, Parcela No.312-A-REF-7-B; y al Oeste, Parcelas Nos. 312-A-REF-7-C y 312-A-2-A-3, por la suma de doscientos cincuenta y ocho mil cuatrocientos ochenta y cuatro pesos con 50/100 (RD$258,484.50)”.
