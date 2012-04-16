@@ -1,0 +1,3 @@
+ARTÍCULO 6.- Se modifica el Artículo 29, del Decreto No.707-10, de fecha 15 de diciembre del año 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 29.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender a la señora Carmen Ramona Mejía, un solar que mide 251.70 metros cuadrados, Solar Municipal No.1429, de la Manzana No.98, correspondiente a una porción del Solar Catastral No.16, de la Manzana Catastral No.177, del Distrito Catastral No.1, con los siguientes linderos: al Norte, solares municipales Nos.1430 y 1431; al Sur, solar municipal No.1428; al Este, solares municipales Nos.1432 y 1447; y al Oeste, calle Talanquera, por la suma de Trescientos Setenta y Ocho Mil Ciento Ocho Pesos con 00/100 (RD$378, 108.00)”.
