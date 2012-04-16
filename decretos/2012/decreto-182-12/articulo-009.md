@@ -1,0 +1,1 @@
+ARTÍCULO 9. La superficie agropecuaria y forestal asegurada es la unidad de riesgo, sobre la cual el asegurado podrá ser propietario o tener un interés asegurable por su condición de arrendatario, aparcero u otra que justifique su interés.
