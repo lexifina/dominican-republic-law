@@ -1,0 +1,3 @@
+ARTÍCULO 13.- Se modifica el Artículo 14, del Decreto No.238-10, de fecha 22 de abril del año 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 14.- Se autoriza al Ayuntamiento de la provincia de Santiago de los Caballeros, a vender a la señora Marcela De Jesús Rodríguez Batista, un solar que mide 119.76 metros cuadrados, Solar Municipal No.312-A-8-1, Manzana No.5, correspondiente a la Parcela Catastral No.7-C-8-1, del Distrito Catastral No.8, con los siguientes linderos: al Norte, Parcela No.312-A-B-J; al Sur, Parcela No.312-A-8-H; al Este, paso peatonal; y al Oeste, Parcela No.312-A-REF-1, por la suma de ciento cuarenta y tres mil setecientos doce pesos con 00/100 (RD$143,712.00)”.
