@@ -1,0 +1,5 @@
+ARTÍCULO 18. El asegurador fija la prima, acepta el seguro y asume su responsabilidad tomando como referencia las declaraciones hechas por el asegurado o su representante en la solicitud o en cualquier otro documento. En consecuencia, el asegurado es responsable de no omitir información relativa a los riesgos y no podrá reclamar después del siniestro contra las enunciaciones de la póliza o fuera de ellas.
+
+ARÍCULO 19. Las declaraciones presentadas en la solicitud de seguro o en documentos para las negociaciones de contratación, hechas por el solicitante o en su nombre, no son garantías. La omisión u ocultamiento de hechos y las declaraciones incorrectas no impiden el ejercicio de los derechos de los beneficiarios con arreglo a la póliza, salvo que sean fraudulentas, substanciales o el asegurador no hubiera emitido la póliza en forma alguna o en la forma que lo hizo, de haber conocido los hechos verdaderos.
+
+PÁRRAFO ÚNICO. El asegurado deberá presentar declaración específica para cada cultivo al que solicite el seguro.
