@@ -1,0 +1,1 @@
+ARTÍCULO 7. El seguro agrícola ofrece protección al agricultor por sequía, inundación, exceso de lluvia, viento, granizo, ciclón y plagas y enfermedades desconocidas o cualesquiera otras causas acordadas entre las partes, es decir, el asegurado y la compañía aseguradora.
