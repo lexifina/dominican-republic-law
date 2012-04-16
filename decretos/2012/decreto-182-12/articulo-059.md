@@ -1,0 +1,1 @@
+ARTÍCULO 59. En el Plan Anual de Seguros Agropecuarios y Forestales se consignará la disponibilidad presupuestaria para el ejercicio de su vigencia y se especificará el aporte del Estado dominicano para el pago de la prima, sumas que serán solicitadas por el Ministerio de Agricultura, consignadas en la Ley de Presupuesto y entregadas vía el Ministerio de Hacienda.
