@@ -1,0 +1,3 @@
+ARTÍCULO 14.- Se modifica el Artículo 13, del Decreto No.263-09, de fecha 27 de marzo del año 2009, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 13.- Se autoriza al Ayuntamiento de la provincia de Santiago de los Caballeros, a vender a la señora Milagros Hiraldo García, un solar que mide 149.57 metros cuadrados, ubicado en el Solar Municipal No.P-132-J-4, dentro de la Parcela Catastral No.217-Q-2 (Parte), del Distrito Catastral No.6, con los siguientes linderos: al Norte, solar municipal No.132-J-5; al Sur, calle León Jiménez; al Este, solar No.132-J-3; y al Oeste, Solar No.132-J-5, por la suma de trescientos setenta y tres mil novecientos veinticinco pesos con 00/100 (RD$373,925.00)”.
