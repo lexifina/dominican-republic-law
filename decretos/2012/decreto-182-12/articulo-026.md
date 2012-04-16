@@ -1,0 +1,1 @@
+ARTÍCULO 26. El capital asegurado para las producciones pecuarias se fijará a partir del valor de cada ejemplar para los animales que presenten condiciones o valoración especial, y para los restantes se fijará globalmente para los animales de la misma especie y destino.
