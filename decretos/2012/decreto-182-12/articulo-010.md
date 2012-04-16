@@ -1,0 +1,1 @@
+ARTÍCULO 10. El contrato de seguro agropecuario, al igual que todo contrato de seguros en la República Dominicana, tiene las siguientes características particulares: bilateral, consensual, sinalagmático, aleatorio, oneroso, de buena fe, de cumplimiento sucesivo, de derecho estricto y principal.
