@@ -1,0 +1,3 @@
+ARTÍCULO 10.- Se modifica el Artículo 19, del Decreto No.159-10, de fecha 19 de marzo del año 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 19.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor José Enríquez Fernández, un solar que mide 525.30 metros cuadrados, ubicado dentro del Solar Municipal No.132-A-9, Manzana No.2, correspondiente a la Parcela Catastral No.217-LL, del Distrito Catastral No.6, con los siguientes linderos: al Norte, camino vecinal; al Sur, carretera de Tamboril; al Este, solares municipales Nos.132-A-10 y 132-A11; y al Oeste, solares municipales Nos.132-A-7 y 132-A-8, por la suma de trescientos quince mil ochocientos pesos con 00/100 (RD$315,800.00)”.
