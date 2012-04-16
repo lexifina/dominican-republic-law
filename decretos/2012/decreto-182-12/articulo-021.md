@@ -1,0 +1,1 @@
+ARTÍCULO 21. Las obligaciones fundamentales del asegurador son prestar el servicio de seguro en las condiciones y términos convenidos en el contrato y que se desprendan de la naturaleza de la actividad productiva de que se trate y pagar la indemnización.
