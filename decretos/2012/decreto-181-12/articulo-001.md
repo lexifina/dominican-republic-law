@@ -1,0 +1,1 @@
+ARTÍCULO 1.- La Dirección General de Pasaportes queda incorporada como miembro del Comité Nacional de Facilitación (CNF), constituido por el Artículo 265, de la Ley 49106, e integrado mediante el Decreto No. 746-08, del 13 de noviembre de 2008.
