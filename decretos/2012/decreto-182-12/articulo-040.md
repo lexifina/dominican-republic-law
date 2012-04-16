@@ -1,0 +1,1 @@
+ARTÍCULO 40. Si llega el momento fijado para la recolección y el asegurador no se presenta para hacer la tasación, el asegurado podrá efectuarla y se procederá de acuerdo a las normas que establezca la DIGERA.
