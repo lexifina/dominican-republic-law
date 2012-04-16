@@ -1,0 +1,3 @@
+ARTÍCULO 12.- Se modifica el Artículo 18, del Decreto No.200-11, de fecha 24 de marzo del año 2011, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 18.- Se autoriza al Ayuntamiento del Municipio de Bayaguana, provincia Monte Plata, a vender a la señora Francisca Eugenia Marrero Fernández, un solar que mide 212.61 metros cuadrados, Solar No.3, Manzana No.33, del Distrito Catastral No.1, con los siguientes linderos: al Norte, calle San Juan; al Sur, solar No.7; al Este, calle Proyecto N; y al Oeste, sucursal Lama, por la suma de cuarenta y tres mil trescientos ochenta pesos con 00/100 (RD$43,380.00)”.
