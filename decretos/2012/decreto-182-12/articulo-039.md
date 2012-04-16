@@ -1,0 +1,1 @@
+ARTÍCULO 39. Después de recibir la notificación del siniestro, el asegurador realizará la inspección inmediata de los daños, salvo el caso de los riesgos agrícolas en que si la naturaleza y desarrollo del cultivo lo requiere, podrá posponer valoración de los daños hasta el momento de la recolección que previamente se haya fijado con el asegurado.
