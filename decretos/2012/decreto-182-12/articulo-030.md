@@ -1,0 +1,1 @@
+ARTÍCULO 30. El asegurado se compromete a emplear las medidas de lucha preventiva y aplicar las técnicas de cultivo usuales en la zona y las recomendadas por el Ministerio de Agricultura, en cuyo caso deberán identificarse en la póliza.
