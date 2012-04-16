@@ -1,0 +1,1 @@
+ARTÍCULO 35. La DIGERA deberá producir un manual de procedimiento para evaluar daños por cada uno de los cultivos, producción animal (vacuno, avícola, huevos, pollos, porcino, caprino, equino y otros animales), así como otros renglones agropecuarios y forestales. Este instrumento de trabajo deberá producirse con el apoyo del personal técnico del Ministerio de Agricultura.
