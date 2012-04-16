@@ -1,0 +1,3 @@
+ARTÍCULO 15.- Se modifica el Artículo 4, del Decreto No.707-10, de fecha 15 de diciembre del año 2009, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 4.- Se autoriza al Ayuntamiento del municipio de Mao, de la provincia Valverde, a vender a la señora Deidamia Leonor Rodríguez, un solar que mide 260.15 metros cuadrados, solar que se encuentra dentro de la Manzana Catastral No.47, Manzana No.74, del Distrito Catastral No.1, con los siguientes linderos: al Norte, Drenaje Pluvial; al Sur, señores Noble Castellano y Ramón Peña; al Este, sucursal del señor Benigno Aracena; y al Oeste, calle Beller, por la suma de noventa y un mil cincuenta y dos pesos con 50/100 (RD$91,052.50)”.
