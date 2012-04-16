@@ -1,0 +1,1 @@
+ARTÍCULO 33. Las tarifas de primas serán objeto de revisión periódica a partir de las investigaciones y del análisis de los datos estadísticos de la DIGERA, en coordinación con el Ministerio de Agricultura.
