@@ -1,0 +1,1 @@
+ARTÍCULO 25. El capital asegurado para los cultivos agrícolas se determinará en función de la cosecha esperada, a partir de los rendimientos de cada cultivo, según las zonas identificadas por la Dirección de Riesgos Agropecuarios (DIGERA), del Ministerio de Agricultura.
