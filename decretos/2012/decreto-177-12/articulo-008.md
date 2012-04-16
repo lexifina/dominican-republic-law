@@ -1,0 +1,3 @@
+ARTÍCULO 8.- Se modifica el Artículo 3, del Decreto No.588-10, de fecha 16 de octubre del año 2010, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 3.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender al señor Nelson Domingo Torres Chávez, un solar que mide 216 metros cuadrados, del solar municipal No.1401, Manzana No.95, correspondiente al Solar Catastral No.3, Manzana Catastral No.158, del Distrito Catastral No.1, con los siguientes linderos: al Norte, Eladio Victoria; al Sur, terreno propio; al Este, solar municipal No.1402; y al Oeste, terreno propio, por la suma de cuatrocientos cincuenta mil Pesos con 00/100 (RD$450,000.00)”.
