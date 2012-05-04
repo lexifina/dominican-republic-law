@@ -1,0 +1,1 @@
+ARTÍCULO 5- Designación del Director Ejecutivo del Museo Nacional Postal y Filatélico. El Director (a) General del Instituto Postal Dominicano (INPOSDOM), someterá al Consejo Directivo del Museo una terna de candidatos para la designación del Director Ejecutivo del Museo Nacional Postal y Filatélico.
