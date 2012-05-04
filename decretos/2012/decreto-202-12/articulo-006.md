@@ -1,0 +1,1 @@
+ARTÍCULO 6- Reglamento. Se otorga un plazo de 90 días al Consejo Directivo del Museo Nacional Postal y Filatélico para la elaboración de los reglamentos del Museo Nacional Postal y Filatélico y de su Consejo Directivo.
