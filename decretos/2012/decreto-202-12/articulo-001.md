@@ -1,0 +1,1 @@
+ARTÍCULO 1- Creación. Se crea el Museo Nacional Postal y Filatélico, con su sede en el edificio del Instituto Postal Dominicano (INPOSDOM), ubicado en la calle Héroes de Luperón esq. calle Rafael Damirón, Centro de los Héroes de Constanza, Maimón y Estero Hondo, Santo Domingo, Distrito Nacional.
