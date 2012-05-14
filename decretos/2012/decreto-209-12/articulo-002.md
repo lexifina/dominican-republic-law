@@ -1,0 +1,1 @@
+ARTICULO 2.-. De igual manera deberán prestar su colaboración a la Junta Central Electoral los Administradores de las Empresas del Estado y los funcionarios ejecutivos de sus instituciones autónomas o semiautónomas y los ayuntamientos del país.
