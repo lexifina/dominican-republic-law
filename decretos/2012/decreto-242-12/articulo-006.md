@@ -1,0 +1,1 @@
+ARTICULO 6: Se otorga poder especial al Ministro de Industria y Comercio, para que en nombre y representación del Estado dominicano suscriba con la compañía STERIMAK, LTD., los contratos correspondientes que regulen las relaciones y manejo de esta zona franca de exportación.
