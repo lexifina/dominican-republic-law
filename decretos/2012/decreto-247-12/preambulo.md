@@ -1,0 +1,13 @@
+Dec. No. 247-12 que eleva el monto de pensiones asignadas por el Estado dominicano a varias personas. G. O. No. 10673 del 18 de mayo de 2012.
+
+NUMERO: 247-12
+
+LEONEL FERNANDEZ Presidente de la República Dominicana
+
+VISTO: El Artículo 57, de la Constitución de la República.
+
+VISTA: La Ley No.379, sobre Pensiones y Jubilaciones Civiles del Estado, del 11 de diciembre del 1981.
+
+En Ejercicio de las atribuciones que me confiere el Artículo 128 de la Constitución de la República, dicto el siguiente
+
+DECRETO
