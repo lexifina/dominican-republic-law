@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda modificado el Numeral 3, del Artículo 1, del Decreto No.493-11, del 19 de agosto de 2011, para que en lo adelante diga de la siguiente manera: "3- Señor Luis Sáez Ramos, archivista".
