@@ -1,0 +1,1 @@
+ARTÍCULO 5: Las empresas que se establezcan en el Parque de Zonas Francas "ZONA FRANCA BAHIA DE MAIMON", una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de los incentivos y exenciones contenidos en la Ley 8-90 y su Reglamento de Aplicación.
