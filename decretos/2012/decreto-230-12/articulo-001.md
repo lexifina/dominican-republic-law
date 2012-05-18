@@ -1,0 +1,3 @@
+ARTÍCULO 1.- Se declara de emergencia nacional las compras y contrataciones de bienes, obras y servicios por parte de las instituciones que se indican en el Artículo 2 del presente decreto, para ser utilizados en las labores de ayuda humanitaria, rescate, construcción y reconstrucción de los diversos daños ocasionados por los torrenciales aguaceros, por el
+
+paso de las diversas vaguadas y tormentas que han afectado diversas comunidades de las provincias San Cristóbal, San José de Ocoa, Azua, Barahona, Independencia, Monseñor Nouel, Espaillat, La Vega, Santiago, Puerto Plata, María Trinidad Sánchez, Sánchez Ramírez, Samaná, Duarte (Bajo Yuna), Valverde, Distrito Nacional, Santo Domingo, Monte Plata, San Pedro de Macorís, La Romana, Hato Mayor, El Seybo y La Altagracia.
