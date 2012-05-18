@@ -1,0 +1,5 @@
+ARTÍCULO 5.- Envíese el presente decreto a las instituciones mencionadas en el Artículo 2 del presente decreto, a la Dirección General de Contrataciones Públicas, a la Contraloría General de la República y a la Cámara de Cuentas de la República Dominicana.
+
+DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los doce (12) días del mes de mayo de dos mil doce (2012); años 169 de la Independencia y 149 de la Restauración.
+
+LEONEL FERNÁNDEZ
