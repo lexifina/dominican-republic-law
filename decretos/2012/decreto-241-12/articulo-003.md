@@ -1,0 +1,1 @@
+ARTÍCULO 3: La extensión territorial de la referida Zona Franca Industrial y de Servicios podrá ser extendida a solicitud de la operadora de dicho parque, previo cumplimiento de las disposiciones de la Ley 8-90, del 15 de enero del 1990, para estos fines.
