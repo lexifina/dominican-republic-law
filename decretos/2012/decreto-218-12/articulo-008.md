@@ -1,0 +1,1 @@
+ARTÍCULO 8.- En todos los casos, en que por decisión del gobierno dominicano se incremente el número de beneficiarios tarjetahabientes, en cualquiera de los lotes provinciales adjudicados, ampliará proporcionalmente el pago a la entidad financiera acorde a los precios resultantes según lo establecido en el contrato suscrito por las partes.
