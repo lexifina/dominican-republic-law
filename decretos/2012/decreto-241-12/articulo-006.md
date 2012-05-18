@@ -1,0 +1,1 @@
+ARTÍCULO 6: Se le otorga poder especial al Ministro de Industria y Comercio, para que, a nombre y en representación del Estado dominicano, suscriba con la compañía "D.R. CRUISE PORT, LTD.", los contratos correspondientes que regulen las relaciones y manejo de esta Zona Franca de Exportación.
