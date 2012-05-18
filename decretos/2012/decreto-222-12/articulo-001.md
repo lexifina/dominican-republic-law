@@ -1,0 +1,1 @@
+Artículo 1. Quedan excluidas de la declaratoria de utilidad pública dispuestas mediante el Decreto No.381-92, del 31 de diciembre del 1992, y del Decreto No. 183-93, del 24 de junio del 1993, las parcelas Nos: 178-B-2-C-2-A, 178-B-2-C-2-B, 178-B-2-C-3, y 178-B2-C-l, todas del Distrito Catastral No. 6 (Antiguo 30), del Distrito Nacional.
