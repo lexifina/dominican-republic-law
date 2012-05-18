@@ -1,0 +1,1 @@
+Artículo 1.- Se dispone la transferencia de los terrenos e instalaciones de la fortaleza de La Vega, a favor de la Universidad Autónoma de Santo Domingo, a los fines de que dichas instalaciones sean readecuadas para albergar el Centro Universitario Regional de La Vega (CURVE).
