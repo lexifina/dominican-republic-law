@@ -1,0 +1,1 @@
+Artículo 1. Se autoriza al Club Náutico Isabel de Torres, a utilizar parte de los sesenta (60) metros de la franja marina, dentro del Distrito Catastral No.12, Sección y Distrito Municipal de Maimón, lugar de Don Gregorio, provincia Puerto Plata.
