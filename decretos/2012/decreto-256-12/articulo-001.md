@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano José Antonio Contreras, por motivo de los cargos que se le imputan en el Acta de Acusación No.11 CR-110, del 19 de abril de 2011, ante el Tribunal de Distrito de los Estados Unidos para el Distrito de Columbia, los cuales son los siguientes:
+
+“(Cargo Uno): Asociación delictuosa para distribuir cinco kilogramos o más de cocaína a bordo de una aeronave matriculada en los Estados Unidos, y de distribuir cinco kilogramos, o más de cocaína sabiendo y pretendiendo que sería importada a los Estados Unidos, en violación de las Secciones 959, 960 y 963 del Título 21 del Código de los Estados Unidos y la Sección 2 del Título 18 del Código de los Estados Unidos.
+
+“(Cargo Dos): Posesión con el intento de distribuir cinco kilogramos o más de cocaína a bordo de una aeronave matriculada en los Estados Unidos, en violación de las Secciones 959 (b) y 960 del Título 21 del Código de los Estados Unidos y la Sección 2 del Título 18 del Código de los Estados Unidos”.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano José Antonio Contreras, bajo ninguna circunstancia, se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
