@@ -1,0 +1,1 @@
+ARTÍCULO 4.- Se dispone que el resto de los productos sean comprados de acuerdo a la necesidad del producto y la disponibilidad económica que tengan las entidades gubernamentales preindicadas en el Artículo 2 del presente decreto.
