@@ -1,0 +1,1 @@
+ARTÍCULO 3.- Se dispone la compra inmediata de 500,000 unidades de pollos a través de los Comedores Económicos del Estado a fin de que estos sean utilizados y distribuidos dentro de los programas sociales que dicha entidad ejecuta en todo el ámbito de la geografía nacional.
