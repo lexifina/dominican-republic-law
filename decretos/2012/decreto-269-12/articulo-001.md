@@ -1,0 +1,1 @@
+Artículo 1. Se concede, por el término de dos (2) años, franquicia postal, a la Fundación Padre Gregorio Mateu, Inc., para el trámite exclusivo de las correspondencias concernientes a las actividades que desarrolla.
