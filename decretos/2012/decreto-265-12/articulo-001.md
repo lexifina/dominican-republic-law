@@ -1,0 +1,3 @@
+ARTÍCULO 1.- Se establece un mecanismo de compensación, de una suma equivalente a los impuestos al consumo del gas natural, establecido en la Ley sobre Reforma Tributaria No.557-05, del 13 de diciembre de 2005, modificada por la Ley sobre Rectificación Tributaria No. 495-06, del 28 de diciembre de 2006, pagados por los sectores de actividad
+
+industrial, transporte de pasajeros y carga, y de generación eléctrica, que utilizan ese combustible. El monto de compensación dispuesto por el presente decreto se limitará a los impuestos correspondientes a un consumo mensual de Catorce Millones de Metros Cúbicos de Gas Natural (14,000,000 m3), durante un período de tres (3) meses.
