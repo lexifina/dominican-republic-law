@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Patronato de la Ciudad Agropecuaria del Nordeste dictará y aprobará un Reglamento para el manejo, cuidado y el buen uso de las propiedades y las facilidades de la Ciudad Agropecuaria del Nordeste. Dicho Reglamento deberá ser aprobado y puesto en ejecución a partir de los noventa (90) días de la firma del presente decreto.
