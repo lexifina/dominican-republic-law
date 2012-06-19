@@ -1,0 +1,1 @@
+ARTÍCULO 11: El Consejo Nacional de PROMIPYMES funcionará como un organismo con autonomía administrativa y financiera, adscrito al Ministerio de Industria y Comercio, el cual es el responsable de la administración, control y aplicación de la Ley y sus reglamentos en todo el territorio nacional.
