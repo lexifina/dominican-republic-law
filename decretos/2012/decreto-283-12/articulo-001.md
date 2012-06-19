@@ -1,0 +1,1 @@
+ARTICULO 1.- Se declara de seguridad nacional, la adquisición e instalación de equipos informáticos para el Centro de Mando y Control (C-4), del CESAC, y los Centros de Mando y Control (C-3), en cada aeropuerto, y se califica como "reservada" toda la información referente a la instalación y operación de los mismos.
