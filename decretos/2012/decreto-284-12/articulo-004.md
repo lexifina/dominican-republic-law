@@ -1,0 +1,1 @@
+ARTÍCULO 4: El Consejo Nacional de PROMIPYMES, es el órgano rector de las MIPYMES, responsable de administrar, controlar y aplicar la Ley 488-08, en todo el territorio nacional, así como las regulaciones de políticas públicas que le competen para el fortalecimiento de la competitividad de las MIPYIMES y el desarrollo sostenible y sustentable del sector.
