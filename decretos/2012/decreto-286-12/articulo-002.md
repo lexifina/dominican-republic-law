@@ -1,0 +1,1 @@
+ARTÍCULO 2. Serán funciones del Patronato de la Ciudad Agropecuaria del Nordeste, la dirección y la administración de la Ciudad Agropecuaria, la organización y celebración de exposiciones, ferias agropecuarias, eventos ecuestres, jornadas técnicas, rodeos y subastas agropecuarias, a nivel nacional, regional y local.
