@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para conmemorar tan importante efemérides nacional con el mayor esplendor posible, la Comisión Nacional para Conmemorar el Bicentenario del Natalicio de Juan Pablo Duarte preparará, organizará y coordinará los actos y festejos apropiados, así como las publicaciones sobre la vida y obra política del Fundador de la República.
