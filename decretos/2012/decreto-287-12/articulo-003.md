@@ -1,0 +1,1 @@
+ARTÍCULO 3. Los miembros del Patronato de Administración y Cuidado del Pabellón Deportivo Mario Ortega (El Águila) o sus representantes deberán estar en pleno ejercicio de los derechos civiles y políticos.
