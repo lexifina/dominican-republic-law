@@ -1,0 +1,1 @@
+ARTÍCULO 9. El Patronato de Administración y Cuidado del Pabellón Deportivo Mario Ortega (El Águila), tendrá también bajo su cargo la administración de los parqueos de estacionamiento de vehículos y sus entornos, mediante la adopción y la ejecución de un adecuado programa de uso y mantenimiento.
