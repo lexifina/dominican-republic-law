@@ -1,0 +1,1 @@
+ARTÍCULO 8. El Patronato, previa consulta y aprobación del Ministerio de Administración Pública (MAP), emitirá su Reglamento Orgánico, mediante el cual creará los órganos de apoyo operativo que considere necesarios para su correcto funcionamiento y para el cumplimiento de las obligaciones puestas a su cargo.
