@@ -1,0 +1,1 @@
+ARTÍCULO 1: Finalidad. El presente Reglamento tiene por finalidad crear un marco regulatorio y un organismo rector para promover el desarrollo social y económico nacional a través del fortalecimiento competitivo de las Micro, Pequeñas y Medianas Empresas (MIPYMES) del país.
