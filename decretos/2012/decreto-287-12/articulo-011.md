@@ -1,0 +1,1 @@
+ARTÍCULO 11. El Patronato establecerá y publicará las normas para la utilización del Pabellón Deportivo Mario Ortega (El Águila) y para su mantenimiento preventivo y correctivo, para la captación de recursos mediante la promoción de actividades deportivas, culturales, turísticas y recreativas.
