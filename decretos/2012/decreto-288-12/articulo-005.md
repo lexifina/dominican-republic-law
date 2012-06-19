@@ -1,0 +1,1 @@
+Artículo 5.- La violación de lo dispuesto por el presente decreto será sancionada de acuerdo con lo establecido en los artículos 167 y 168, de la Ley General sobre Medio Ambiente y Recursos Naturales No. 64-00, del 18 de agosto de 2000.
