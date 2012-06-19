@@ -1,0 +1,3 @@
+ARTÍCULO 15: La Ley No.488-08 establece la creación del Fondo para las Micro, Pequeña y Mediana Empresa (FOMIPYME) con el objetivo de promover el financiamiento a las MIPYMES, a través de la evaluación de los niveles potenciales de rentabilidad y viabilidad de los proyectos que vayan a emprender.
+
+PÁRRAFO ÚNICO: Los beneficios vigentes para las MIPYMES serán extensivos a las formas de asociaciones conformadas exclusivamente por ellas, tales como: confederaciones, federaciones, asociaciones, cooperativas y cualquier otra modalidad de asociación lícita creada para garantizar su crecimiento y desarrollo.
