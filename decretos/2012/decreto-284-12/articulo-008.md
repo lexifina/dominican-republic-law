@@ -1,0 +1,1 @@
+ARTÍCULO 8: De las Resoluciones del Consejo Nacional de PROMIPYMES. Las resoluciones emanadas válidamente del Consejo, surten efecto inmediato a partir de su publicación. Para las instituciones públicas vinculadas y/o referidas, las mismas surten efecto al momento de su adopción en la reunión del Consejo en que fueron aprobadas.
