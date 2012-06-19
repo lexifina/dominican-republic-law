@@ -1,0 +1,1 @@
+ARTÍCULO 12: Presupuesto. El Consejo Nacional PROMIPYMES se financiará con aportes del gobierno central consignados anualmente en el Presupuesto de Ingresos y Ley de Gastos Públicos de la Nación, donaciones y préstamos nacionales e internacionales y con los rendimientos de sus operaciones conforme son previstas por la Ley.
