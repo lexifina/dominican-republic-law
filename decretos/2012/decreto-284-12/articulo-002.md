@@ -1,0 +1,1 @@
+ARTÍCULO 2: Objetivo. El presente Reglamento tiene por objetivo establecer un marco regulatorio, dirigido al fortalecimiento de la competitividad de las Micro, Pequeñas y Medianas Empresas (MIPYMES) contribuyendo así al desarrollo sostenible social y económico del país, según lo establece el Artículo I de la Ley 488-08, del 19 de diciembre de 2008.
