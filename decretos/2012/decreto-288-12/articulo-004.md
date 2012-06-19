@@ -1,0 +1,1 @@
+Artículo 4.- Se encomienda al Ministerio de Medio Ambiente y Recursos Naturales, a implementar programas de educación ambiental, divulgación y concienciación para generar cambios de actitudes en la población, tendentes a propiciar la protección y la preservación de las tortugas marinas.
