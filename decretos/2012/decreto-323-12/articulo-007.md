@@ -1,0 +1,1 @@
+Artículo 7. Con el objeto de garantizar el desarrollo del sector marítimo, la ANAMAR podrá efectuar todos los actos que sean necesarios para la ejecución de sus objetivos dentro del marco de la ley y de su condición de Órgano de Derecho Público.
