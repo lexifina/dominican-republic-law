@@ -1,0 +1,1 @@
+Artículo 9. Sin perjuicio de las funciones que la Constitución y las leyes le confieren a la Contraloría General de la República y a la Cámara de Cuentas de la República Dominicana, la ANAMAR dispondrá de un sistema de auditoría interna.
