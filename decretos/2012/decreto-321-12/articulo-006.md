@@ -1,0 +1,1 @@
+Artículo 6. Lo enunciado en el Artículo 1 del presente decreto, en relación al reglamento administrativo, presupuesto de gastos, manual de operaciones y cualquier otro instrumento de carácter legal, deberá ser sometido al Poder Ejecutivo para fines de aprobación, dentro de un plazo de noventa (90) días, a partir de la fecha de emisión del este decreto.
