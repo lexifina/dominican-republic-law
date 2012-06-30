@@ -1,0 +1,1 @@
+Artículo 13. Los representantes de las instituciones indicadas en los literales b), c), d) y e) del Artículo 17 de la Ley 66-07, integrantes del Consejo Directivo de la ANAMAR, no recibirán salario ni gastos de representación por su asistencia a las reuniones del Consejo Directivo, pero podrán recibir dietas por dicho concepto.
