@@ -1,0 +1,1 @@
+Artículo 4. El Patronato, previa consulta y aprobación del Ministerio de Administración Pública, emitirá su Reglamento Orgánico, mediante el cual crearán los órganos de apoyo operativo que considere necesarios para su correcto funcionamiento para el cumplimiento de las obligaciones puestas a su cargo.
