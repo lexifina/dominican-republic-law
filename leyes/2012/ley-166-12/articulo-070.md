@@ -1,0 +1,3 @@
+Artículo 70.- Conformidad Internacional. La constitución y el funcionamiento de la Dirección de Metrología del INDOCAL estarán basados en los criterios y las normas técnicas internacionales definidas por los organismos de la metrología mundial: BIPM y OIML. El Gobierno dominicano garantizará la membresía permanente del INDOCAL en el
+
+BIPM y en la OIML, y velará porque la estructura y funcionamiento del INDOCAL homologuen los de las entidades internacionales de metrología de reputación técnica reconocida. En el contexto internacional, el INDOCAL será reconocido como el Instituto Nacional de Metrología (NMI) de la República Dominicana.

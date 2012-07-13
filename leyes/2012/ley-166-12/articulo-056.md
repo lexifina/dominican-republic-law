@@ -1,0 +1,5 @@
+Artículo 56.- Autoridad de Notificación en Materia de Obstáculos Técnicos al Comercio (OTC). El INDOCAL fungirá como Autoridad Nacional de Notificación (NNA) en materia de OTC y, en calidad de tal, es la única entidad oficial responsable de la puesta en ejecución de los procedimientos de notificación de los reglamentos técnicos a las oficinas competentes de la OMC. Las funciones del INDOCAL en su calidad de NNA en materia de OTC se realizarán en estrecha coordinación y colaboración con las autoridades gubernamentales competentes y por vía del Ministerio de Relaciones Exteriores de la República Dominicana.
+
+Párrafo I: El INDOCAL ejercerá en lo adelante la Presidencia del Comité Nacional para la aplicación del Acuerdo sobre Obstáculos Técnicos al Comercio (OTC), por lo que queda modificado en este aspecto el Decreto 633-06, que creó dicho Comité.
+
+Párrafo II: El Punto de Contacto (Enquiry Point) en materia de OTC es la Dirección de Comercio Exterior del Ministerio de Industria y Comercio (MIC).
