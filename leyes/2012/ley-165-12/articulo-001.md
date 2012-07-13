@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se designa con el nombre de MANUEL AURELIO TAVÁREZ JUSTO (MANOLO), la carretera Presidente Vincent, que une las ciudades de San Fernando de Montecristi y Dajabón, en honor al héroe nacional MANUEL AURELIO TAVÁREZ JUSTO.
