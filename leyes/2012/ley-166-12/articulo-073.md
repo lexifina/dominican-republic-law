@@ -1,0 +1,1 @@
+Artículo 73.- Misión del ODAC. La misión del ODAC será respaldar la competencia técnica y credibilidad de las entidades acreditadas, para garantizar la confianza en el SIDOCAL; además, asegurar que los servicios ofrecidos por los entes acreditados mantengan la calidad bajo la cual fue reconocida la competencia técnica, así como promover y estimular la cooperación entre ellos.
