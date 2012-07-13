@@ -1,0 +1,1 @@
+Artículo 60.- Competencias Metrológicas del INDOCAL. El INDOCAL es la entidad responsable de la metrología científica, industrial y química, y de las operaciones técnicas relacionadas con la verificación y certificación de los instrumentos y los equipos que se utilizan para pesar o medir en todo el territorio nacional (metrología legal o reglamentaria).
