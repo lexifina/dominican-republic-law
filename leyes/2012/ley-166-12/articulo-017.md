@@ -1,0 +1,1 @@
+Artículo 17.- Duración de los Cargos. Los miembros titulares permanecerán en calidad de tales mientras no hayan sido destituidos o sustituidos formalmente de sus funciones respectivas, o agotados los plazos para los cuales fueron designados.
