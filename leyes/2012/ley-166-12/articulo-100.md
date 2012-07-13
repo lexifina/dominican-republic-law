@@ -1,0 +1,1 @@
+Artículo 100.- Recurso de Reconsideración. El recurso de reconsideración deberá presentarse por escrito, debidamente motivado por ante la institución que corresponda, dentro de los diez (10) días hábiles subsiguientes a la comunicación de la decisión contra la cual se reclame.
