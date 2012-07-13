@@ -1,0 +1,1 @@
+Artículo 106.- Plazo para Resolver. El Consejo Directivo o su Comisión Técnica, según sea el caso, deberán dictar la resolución correspondiente al recurso de revisión jerárquica, dentro de los treinta (30) días hábiles siguientes a su recepción y deberá comunicarla a los interesados por los medios oficialmente en uso.
