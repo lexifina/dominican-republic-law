@@ -1,0 +1,5 @@
+Artículo 95.- Oficialización de los Procedimientos de Evaluación de la Conformidad. Los procedimientos de evaluación de la conformidad serán oficializados por la Comisión Técnica, a fin de asegurar su compatibilidad internacional y el cumplimiento de los compromisos internacionales del país.
+
+Párrafo I. La evaluación de la conformidad podrá realizarse por tipo, línea, lote o partida de productos, o por sistema, ya sea directamente en las instalaciones que correspondan o durante el desarrollo de las actividades, servicios o procesos de que se trate, debiendo la entidad que la realice auxiliarse de los servicios técnicos del INDOCAL en la materia que corresponda.
+
+Párrafo II. Los procedimientos de evaluación de la conformidad se regirán por los principios, normas técnicas, acuerdo o convenios de libre comercio y tendencias internacionales en la materia. Las autoridades del SIDOCAL estarán obligadas a lograr el mayor grado de equivalencia de tales procedimientos con los vigentes en los territorios de los socios comerciales del país.

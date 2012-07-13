@@ -1,0 +1,1 @@
+Artículo 97.- Recursos. En caso de que un usuario no se hallare satisfecho con una decisión emanada de cualquiera de las instituciones que componen al SIDOCAL, éste podrá recurrir dicha decisión mediante los plazos y condiciones que se establecen en la presente Ley.

@@ -1,0 +1,3 @@
+Artículo 77.- Comisión de Acreditación. La Comisión de Acreditación será la encargada de acreditar en las áreas de competencia del ODAC. Sus miembros serán seleccionados por la Dirección Ejecutiva y confirmados por la Comisión Técnica.
+
+Párrafo: Los miembros de la Comisión de Acreditación deberán pasar por un proceso de evaluación por parte de la Dirección Ejecutiva del ODAC, de acuerdo a su experiencia en materia de acreditación, formación profesional y conocimiento técnico acreditado. En todos los casos, los candidatos propuestos deberán conocer un período previo de formación en acreditación, actividad ésta que será organizada por el Director Ejecutivo.
