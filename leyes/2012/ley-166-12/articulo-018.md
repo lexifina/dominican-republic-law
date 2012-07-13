@@ -1,0 +1,1 @@
+Artículo 18.- Funciones Honoríficas de los Miembros del Consejo Directivo. Todos los miembros del Consejo Directivo serán considerados funcionarios honoríficos, lo cual significa que estarán exentos del cobro de salarios, cuotas o aportes, incentivos y gastos de representación vía presupuesto nacional.
