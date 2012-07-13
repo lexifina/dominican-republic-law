@@ -1,0 +1,3 @@
+Artículo 58.- Punto de Contacto y Autoridad de Notificación en Materia de Propiedad Intelectual. Como organismo gubernamental encargado de la aplicación de la Ley sobre
+
+Propiedad Industrial, la Oficina Nacional de la Propiedad Industrial (ONAPI) es la autoridad nacional de notificación y punto de contacto en esta materia. En tal virtud, está compelida a informar y responder los requerimientos internacionales sobre su ley, reglamentos y prácticas en materia de propiedad intelectual, así como cumplir con los compromisos del país relativos a los aspectos de los derechos de propiedad intelectual relacionados con el comercio (ADPIC).
