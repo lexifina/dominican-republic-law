@@ -1,0 +1,1 @@
+Artículo 57.- Punto de Contacto y Autoridad de Notificación en Materia de Medidas Sanitarias y Fitosanitarias (MSF). En lo que respecta al Acuerdo de la OMC sobre la Aplicación de MSF, corresponde al Ministerio de Agricultura ejercer las funciones de Enquiry Point y NNA, así como velar por el cumplimiento de los compromisos internacionales en materia de MSF.
