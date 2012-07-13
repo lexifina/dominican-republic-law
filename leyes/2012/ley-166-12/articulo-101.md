@@ -1,0 +1,1 @@
+Artículo 101.- Competencia en Materia de Recursos de Reconsideración. Las instituciones que componen el SIDOCAL decidirán sobre los recursos que sean sometidos por los usuarios u otros interesados, por inconformidad con la decisión que haya sido emanada por dicha institución.
