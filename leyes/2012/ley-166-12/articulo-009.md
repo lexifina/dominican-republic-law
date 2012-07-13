@@ -1,0 +1,1 @@
+Artículo 9.- SIDOCAL. El SIDOCAL es el conjunto de entidades especializadas responsables de gestionar, administrar y coordinar todos los procesos y los procedimientos asociados, directa o indirectamente, a la evaluación de la conformidad o a la demostración de que las normas se cumplan.
