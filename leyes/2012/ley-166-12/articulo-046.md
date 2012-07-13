@@ -1,0 +1,3 @@
+Artículo 46.- Desarrollo de la Competencia Técnica del INDOCAL como Organismo de Certificación. El INDOCAL desarrollará la competencia técnica como organismo de certificación mediante su acreditación por un organismo competente y reconocido en la materia. En este sentido, será un organismo de certificación para productos, servicios, sistemas, personas, procesos e instalaciones, cuando los mismos estén sujetos a reglamentos técnicos.
+
+Párrafo: Tanto en el ámbito voluntario como en el reglamentario, podrán actuar entidades de certificación privadas, siempre que estén debidamente reconocidas en sus competencias por un organismo de acreditación aprobado por las organizaciones internacionales correspondientes o debidamente autorizadas por el Consejo Directivo del CODOCA.
