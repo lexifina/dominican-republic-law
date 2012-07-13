@@ -1,0 +1,3 @@
+Artículo 49.- NORDOM. Las normas técnicas oficializadas por la Comisión Técnica se denominarán “Normas Dominicanas” (NORDOM). Las NORDOM constituyen la referencia básica para determinar la calidad de los productos y los servicios, y serán el punto de partida para la elaboración de los RT cuando, para el tema a ser reglamentado, ellas existan y estén vigentes. Las NORDOM podrán ser normas técnicas elaboradas, homologadas, adaptadas, adoptadas o armonizadas. En el caso de elaboración de nuevas normas, serán referentes obligatorios las normas internacionales, cuando ellas existan y estén vigentes.
+
+Párrafo: El campo de aplicación de una NORDOM puede ser nacional, regional, subregional o internacional.
