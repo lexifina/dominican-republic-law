@@ -1,0 +1,1 @@
+Artículo 113.- De las Violaciones Tipificadas como Infracciones. Cuando las violaciones mencionadas en el artículo precedente se encuentren tipificadas como infracciones en otras legislaciones especiales o sectoriales, le serán aplicables las sanciones previstas en dichas legislaciones, siguiendo el debido procedimiento administrativo.
