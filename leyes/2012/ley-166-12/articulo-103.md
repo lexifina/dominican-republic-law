@@ -1,0 +1,1 @@
+Artículo 103.- Plazo para Resolver. Dentro de los diez (10) hábiles días siguientes a la recepción del recurso de reconsideración, la institución competente apoderada de dicho recurso, dictará la resolución correspondiente y deberá comunicarla a los interesados por los medios oficialmente en uso.
