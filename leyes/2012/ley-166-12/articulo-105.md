@@ -1,0 +1,1 @@
+Artículo 105.- Requisitos del Recurso de Revisión Jerárquico. El recurso de revisión jerárquico deberá cumplir con los mismos requisitos que se requieren para interponer un recurso de reconsideración según lo establecido en la presente Ley.
