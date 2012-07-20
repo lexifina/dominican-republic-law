@@ -1,0 +1,1 @@
+Artículo 3.- Se aprueba el uso de los desembolsos adicionales recibidos bajo el Acuerdo de Petrocaribe, por Veinticuatro Mil Ciento Ochenta Millones de Pesos (RD$24,180,000,000.00), como apoyo presupuestario destinados a financiar gastos detallados en el Artículo 6 de la presente ley y sustituir fuentes financieras internas.
