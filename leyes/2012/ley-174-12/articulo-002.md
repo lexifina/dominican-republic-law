@@ -1,0 +1,1 @@
+Artículo 2.- Se autoriza el uso de los desembolsos de la Agencia Francesa de Desarrollo por Cinco Mil Ciento Cincuenta y Nueve Millones de Pesos (RD$5,159,000,000.00), como apoyo presupuestario destinados a financiar gastos detallados en el Artículo 6 de la presente ley.
