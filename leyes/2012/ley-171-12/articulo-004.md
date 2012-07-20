@@ -1,0 +1,1 @@
+Artículo 4.- La Dirección General de Aduanas (DGA) y la Dirección General de Impuestos Internos (DGII) tendrán a su cargo y bajo su responsabilidad velar por la viabilización de la aplicación efectiva de la presente ley.
