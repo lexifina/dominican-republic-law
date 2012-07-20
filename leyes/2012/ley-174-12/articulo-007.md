@@ -1,0 +1,5 @@
+Artículo 7.- Se autoriza al Poder Ejecutivo a incorporar al Presupuesto General del Estado de la gestión 2012, mediante modificaciones presupuestarias respectivas, los gastos que realicen las unidades ejecutoras de los proyectos de inversión con cargo a desembolsos de préstamos externos que hayan sido previamente aprobados por el Congreso Nacional. En ningún caso este monto debe exceder el 1% del Presupuesto General del Estado del 2012.
+
+Párrafo I: Las unidades ejecutoras de préstamos externos tramitarán, ante el Ministerio de Hacienda, las solicitudes de modificaciones presupuestarias para ser incorporadas en el Presupuesto General del Estado de la gestión 2012, previa aprobación de la Dirección General de Presupuesto, en coordinación con la Dirección General de Crédito Público.
+
+Párrafo II: Cuando la aplicación de los recursos sea inferior al monto del desembolso, el sobrante se registrará en la ejecución del presupuesto como “aumento de disponibilidades” y se podrá utilizar como fuente de financiamiento para gastos de las unidades ejecutoras de préstamos con financiamiento externo del siguiente ejercicio presupuestario.
