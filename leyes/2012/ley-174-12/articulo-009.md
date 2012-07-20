@@ -1,0 +1,1 @@
+Artículo 9. Se autoriza al Ministerio de Hacienda, a realizar los ajustes a los Presupuestos de las Instituciones Públicas Descentralizadas y Autónomas No Financieras y de las Instituciones Públicas de la Seguridad Social a los nuevos niveles de transferencias otorgadas por el Gobierno Central, de acuerdo con las disposiciones aprobadas en la presente ley.
