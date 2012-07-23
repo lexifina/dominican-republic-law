@@ -1,0 +1,3 @@
+ARTICULO 3
+
+No habrá restricciones en cuanto a la naturaleza o tipo de actividad que se pueda realizar, salvo las limitaciones constitucionales y legales contempladas en el ordenamiento jurídico del Estado receptor. Sin Embargo, se entenderá que para aquellas actividades o profesiones que se requieran calificaciones especiales, será necesario que el miembro de la familia dependiente cumpla con las normas que rigen el ejercicio de esas actividades y profesiones en el Estado receptor. Además, la autorización podrá ser denegada en aquellos casos en que, por razones de seguridad, puedan emplearse solamente nacionales del Estado receptor.
