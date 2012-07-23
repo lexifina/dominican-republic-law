@@ -1,0 +1,3 @@
+ARTICULO 1
+
+Los familiares dependientes de un funcionario diplomático, consular o del personal administrativo, y técnico de las Misiones Diplomáticas y Consulares de la República Dominicana en Panamá y de la República de Panamá en la República Dominicana, estarán autorizados para realizar las actividades remuneradas en el Estado receptor, sujetos a la legislación de trabajo del Estado receptor previa autorización correspondiente, conforme las disposiciones de este Acuerdo. Este beneficio se extenderá, igualmente, a los familiares dependientes de nacionales dominicanos o panameños con representación permanente ante Organizaciones Internacionales con sede en cualquiera de los dos países.
