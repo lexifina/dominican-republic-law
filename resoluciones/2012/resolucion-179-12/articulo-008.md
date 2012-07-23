@@ -1,0 +1,3 @@
+ARTICULO 8
+
+En caso de que los familiares dependientes, autorizados para trabajar o ejercer actividades remuneradas, gocen de inmunidad de jurisdicción penal de acuerdo a la Convención de Viena sobre Relaciones Diplomáticas o cualquier otro Acuerdo Internacional aplicable, el Estado acreditante retirará la inmunidad al miembro de la familia en cuestión, para permitir la aplicación de la jurisdicción penal del Estado receptor acerca de cualquier hecho que tenga relación con dicha actividad, salvo circunstancias especiales en las que el Estado acreditante estudiará toda petición escrita que presente el Estado receptor para el retiro de dicha inmunidad. La renuncia a la jurisdicción penal deberá ser siempre expresa.
