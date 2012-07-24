@@ -1,0 +1,1 @@
+ARTÍCULO 11. El pago del bono o subsidio directo se realizará a través de la Dirección General de Impuestos Internos (DGII), en un plazo de hasta veinte (20) días calendarios contados a partir de la fecha de la solicitud.
