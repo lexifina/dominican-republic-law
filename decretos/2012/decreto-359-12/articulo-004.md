@@ -1,0 +1,3 @@
+ARTÍCULO 4. El Ministerio de Obras Públicas y Comunicaciones, a través de la Ventanilla Única, recibirá del solicitante interesado en aprobar un proyecto de vivienda de bajo costo, los documentos requeridos por las diferentes instituciones en las cuales se requiera la aprobación de dicho proyecto, en un (1) original y cuantas copias sean necesarias, cada una en forma física (documentos escritos) y formato digital.
+
+PÁRRAFO I: A estos efectos, el Ministerio de Obras Públicas y Comunicaciones hará público en una resolución y/o formulario, el detalle de los requerimientos a cumplir por los solicitantes para depositar sus expedientes.
