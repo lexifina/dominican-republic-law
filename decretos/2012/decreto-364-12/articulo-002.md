@@ -1,0 +1,1 @@
+ARTÍCULO 2.- La Escuela Nacional de Gestión de Riesgos (ESNAGERI), tendrá su sede y asiento en la ciudad de Santo Domingo, D. N., Capital de la República, en el edificio de la Comisión Nacional de Emergencias y de la Defensa Civil.
