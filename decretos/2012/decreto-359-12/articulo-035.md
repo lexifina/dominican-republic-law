@@ -1,0 +1,1 @@
+ARTÍCULO 35. Las estructuras habitacionales de los edificios de apartamentos deberán ser calculadas cumpliendo con los requisitos de los reglamentos correspondientes del Ministerio de Obras Públicas y Comunicaciones (MOPC).
