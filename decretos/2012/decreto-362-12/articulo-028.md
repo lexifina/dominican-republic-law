@@ -1,0 +1,1 @@
+ARTÍCULO 28. Informes. Fiscalización. La UTAE deberá presentar informes mensuales económicos y de ejecución a la CRCC y mantendrá una estrecha colaboración y coordinación con el FPCC y la GPE, para todo lo relativo a los aspectos de su operación. Será fiscalizada por la CRCC en el cumplimiento de las obligaciones, así como en los objetivos del Plan Anual.
