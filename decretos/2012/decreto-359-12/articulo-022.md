@@ -1,0 +1,1 @@
+ARTÍCULO 22. Los beneficiarios del bono o compensación al que se refiere la Ley 18911, serán los adquirientes de las viviendas de bajo costo promovidas a través del fideicomiso de que se trate, de acuerdo a los requerimientos establecidos por la Ley 189-11 y sus reglamentos.
