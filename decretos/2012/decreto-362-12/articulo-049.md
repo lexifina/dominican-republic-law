@@ -1,0 +1,1 @@
+ARTÍCULO 49. De la determinación de objetivos. La CRCC será libre de elegir, en correlación con las funciones de sus miembros y estructuras operacionales, aquellos objetivos que incluirá dentro de su Plan Anual.
