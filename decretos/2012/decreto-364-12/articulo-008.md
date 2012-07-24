@@ -1,0 +1,1 @@
+ARTÍCULO 8: El Director Nacional y el Subdirector deberán ser dominicanos, poseer título universitario o su equivalente, contar con experiencia docente de por lo menos 7 años en la gestión de riesgos, comprobable mediante documento fehaciente.
