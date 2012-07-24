@@ -1,0 +1,1 @@
+ARTÍCULO 36. Cuando la unidad de vivienda de un edificio de apartamentos no contemple área de lavado, se dispondrá de un área de lavado común que incluya además, las instalaciones mínimas necesarias para lavadoras, en cuyo caso cada apartamento dispondrá de un vertedero.

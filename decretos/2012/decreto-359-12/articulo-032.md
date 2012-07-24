@@ -1,0 +1,1 @@
+ARTÍCULO 32. En el caso de edificios de apartamentos, la escalera principal deberá cumplir con lo establecido por las normativas existentes del Ministerio de Obras Públicas y Comunicaciones (MOPC), por lo que no se requerirá de una escalera de emergencia.
