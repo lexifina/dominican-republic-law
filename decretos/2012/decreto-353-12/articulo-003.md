@@ -1,0 +1,3 @@
+ARTÍCULO 3.- Se modifica el Artículo 29, del Decreto No.263-09, de fecha 27 de marzo del año 2009, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 29.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender a los señores Antonio Alessio Marino, Cristofaro D Asaro y Gianfranco Florín, un solar que mide 2, 089.25 metros cuadrados, Parcela Catastral No.216 (Parte), del Distrito Catastral No.9, del municipio de Santiago, con los siguientes linderos: al Norte, calle Principal; al Sur, solar municipal; al Este, solar municipal; y al Oeste, solar municipal, por la suma de setecientos treinta y un mil doscientos treinta y siete pesos con 00/100 (RD$731,237.00)”.
