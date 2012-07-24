@@ -1,0 +1,1 @@
+ARTÍCULO 9. Para tales fines, la Dirección General de Impuestos Internos (DGII) recibirá de la Ventanilla Única del Ministerio de Obras Públicas y Comunicaciones, la acreditación de los proyectos de viviendas de bajo costo realizados por el INVI.
