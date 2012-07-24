@@ -1,0 +1,5 @@
+ARTÍCULO 19. Quórum y votación calificada. Las sesiones de la CRCC, para su validez legal, deberán contar con la presencia de la totalidad de los miembros permanentes.
+
+PÁRRAFO I: Le corresponderá al Secretario Ejecutivo Permanente de la CRCC tomar acta y verificar que se ha satisfecho el quórum requerido para la sesión.
+
+PÁRRAFO II: Los acuerdos que se tomen en las sesiones, para su validez legal, deberán ser aprobados con el voto favorable de por lo menos las dos terceras (2/3) partes de sus miembros permanentes. Los acuerdos aprobados deberán ser plasmados en un acta, por el Secretario Ejecutivo Permanente, la cual será remitida a cada miembro de la CRCC, con por lo menos cuarenta y ocho (48) horas de antelación a la sesión ordinaria siguiente, junto con la convocatoria y la agenda. El Secretario Ejecutivo Permanente dará lectura al acta redactada, concerniente a la reunión anterior. Ésta deberá ser sometida a votación para su aprobación, lo cual quedará evidenciado con la firma de cada uno de los miembros de la CRCC, presentes en la sesión de referencia.
