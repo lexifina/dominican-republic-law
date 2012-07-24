@@ -1,0 +1,1 @@
+ARTÍCULO 15. Esta relación deberá ser presentada en la Ventanilla Única, como los requerimientos oficiales a los que deberán acogerse los solicitantes, y la misma deberá ser publicada además, en la Página WEB de cada una de estas instituciones, como parte de la política de promoción y transparencia de la Ventanilla Única.
