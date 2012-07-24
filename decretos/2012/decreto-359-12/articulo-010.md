@@ -1,0 +1,1 @@
+ARTÍCULO 10. La DGII recibirá a través de la sociedad fiduciaria constituida, en nombre del fideicomiso a la construcción conformado, la solicitud de la compensación del ITBIS de los proyectos calificados como “Viviendas de Bajo Costo” y en beneficio de quienes resultaren adquirientes de las viviendas.
