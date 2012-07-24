@@ -1,0 +1,1 @@
+ARTÍCULO 3.- La Escuela Nacional de Gestión de Riesgos (ESNAGERI) tendrá como objetivo principal capacitar al personal voluntario y técnico de la Defensa Civil, así como de las instituciones públicas y privadas del país.
