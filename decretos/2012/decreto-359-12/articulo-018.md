@@ -1,0 +1,1 @@
+ARTÍCULO 18. Toda entidad de inversión extranjera interesada en desarrollar proyectos de viviendas de bajo costo en la República Dominicana, deberá ajustarse a las disposiciones de la Ley 189-11 y a este Reglamento.
