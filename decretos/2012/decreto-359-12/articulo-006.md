@@ -1,0 +1,3 @@
+ARTÍCULO 6. El INVI realizará la acreditación de los proyectos de viviendas de bajo costo provenientes de la Ventanilla Única, como órgano competente según lo establecido en el presente Reglamento en base a la Ley 189-11, con fines de que los adquirientes de las viviendas que conforman los mismos puedan ser beneficiarios de los incentivos que ofrece la citada Ley No. 189-11.
+
+PÁRRAFO I: Para tales fines, el INVI, con base en este Reglamento y mediante sus procedimientos técnicos, evaluará los proyectos de viviendas de bajo costo, provenientes de la Ventanilla Única del Ministerio de Obras Públicas y Comunicaciones (MOPC).
