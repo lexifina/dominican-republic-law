@@ -1,0 +1,1 @@
+ARTÍCULO 18. Este sistema aplicará tanto en el ámbito urbano como rural (por etapas), debiendo contar con una red de oficinas satélites o módulos, ubicados en la común cabecera de cada provincia o donde resulte indispensable.

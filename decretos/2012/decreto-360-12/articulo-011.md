@@ -1,0 +1,1 @@
+ARTÍCULO 11. Se establece un plazo de treinta (30) días a partir de la autorización de la implementación de la Ventanilla Única, para que las instituciones estatales detalladas precedentemente, realicen las coordinaciones de lugar, a los fines de dar cumplimiento a las disposiciones establecidas.
