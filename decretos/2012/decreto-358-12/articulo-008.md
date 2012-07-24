@@ -1,0 +1,3 @@
+ARTÍCULO 8. Para fines de análisis del Observatorio de Seguridad Ciudadana, el Consejo de Seguridad Ciudadana podrá sesionar de forma ampliada, invitando a los directores o coordinadores de las entidades que hacen parte de la Unidad Técnica Operativa, y representantes de ministerios u organizaciones sociales o de Sociedad Civil, de acuerdo a la problemática que se discuta según los datos del Observatorio de Seguridad Ciudadana.
+
+PÁRRAFO I.- También podrán participar como invitados las universidades del país con sus escuelas de psicología, sociología, derecho, estadística, etc., cuando sea requerida su experiencia académica según la situación a analizar.
