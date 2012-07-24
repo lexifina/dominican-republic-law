@@ -1,0 +1,1 @@
+ARTÍCULO 34. Con la finalidad de lograr un mayor aprovechamiento del espacio para la reducción del costo final de las viviendas, los municipios podrán propiciar el aumento de las densidades habitacionales establecidas en las normativas existentes.
