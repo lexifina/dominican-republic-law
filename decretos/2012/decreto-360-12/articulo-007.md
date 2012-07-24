@@ -1,0 +1,1 @@
+ARTÍCULO 7. Para tales fines, la Ventanilla Única deberá unificar en una sola oficina o punto de contacto presencial y virtual, todos los requisitos, formularios, procesos, coordinaciones de pagos y trámites interinstitucionales necesarios, a los fines de dar respuesta a las solicitudes formuladas antes del plazo de noventa (90) días establecido en la Ley 189-11.
