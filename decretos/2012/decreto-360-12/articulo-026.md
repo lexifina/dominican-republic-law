@@ -1,0 +1,1 @@
+ARTÍCULO 26. En la Ventanilla Única se procederá en cumplimiento del Párrafo II del Artículo 59 de la Ley 189-11, para el Desarrollo de Mercado Hipotecario y el Fideicomiso en la República Dominicana.
