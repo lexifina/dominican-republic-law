@@ -1,0 +1,1 @@
+ARTÍCULO 12. En ese plazo, cada institución deberá nombrar un representante para que sea adscrito a la oficina de la Ventanilla Única ubicada en el Ministerio de Obras Públicas, el cual seguirá siendo empleado de la misma bajo las condiciones pautadas.
