@@ -1,0 +1,1 @@
+ARTÍCULO 14. DISPOSICIÓN TRANSITORIA. La Escuela Nacional de Gestión de Riesgos (ESNAGERI) asumirá, a partir de la emisión del presente Decreto, las funciones que actualmente desarrolla el Departamento de Capacitación y Formación de Gestión de Riesgos de la Defensa Civil.
