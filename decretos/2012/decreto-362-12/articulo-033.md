@@ -1,0 +1,3 @@
+ARTÍCULO 33. De la composición del Sistema Integrado de la Ventanilla Única. El Sistema Integrado de Ventanilla Única estará conformado por las siguientes entidades: el Ayuntamiento del Distrito Nacional (ADN), representado por la Dirección General de Planeamiento Urbano; el Ministerio de Cultura, representado por la Dirección Nacional de Patrimonio Monumental; el Ministerio de Obras Públicas y Comunicaciones, representado por la Dirección General de Edificaciones y otras instancias o instituciones, según lo requiera la naturaleza de las gestiones a desarrollar.
+
+PÁRRAFO: La Dirección o Gerencia de la UTAE coordinará y supervisará el buen funcionamiento de esta instancia.
