@@ -1,0 +1,1 @@
+ARTÍCULO 16. El régimen de exención fiscal previsto en el Artículo 131, de la Ley 18911, aplicará únicamente para los proyectos de viviendas de bajo costo que sean desarrollados a través del fideicomiso para la construcción de viviendas de bajo costo.

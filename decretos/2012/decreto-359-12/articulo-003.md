@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Ministerio de Obras Publicas y Comunicaciones es la institución encargada de facilitar, coordinar y acordar los requerimientos a cumplir por el solicitante para la tramitación de proyectos de construcción de viviendas de bajo costo, a través de la Ventanilla Única creada por el Artículo 59 de la Ley 189-11.
