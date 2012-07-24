@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se autoriza al Mayor General Gilberto S. Delgado Valdez, F.A.D., (DEM)., Jefe de Estado Mayor de la Fuerza Aérea Dominicana, para que pueda aceptar y usar “La Medalla al Mérito Confraternidad Aérea Interamericana en el Grado de Gran Cruz”, que le ha sido conferida por el Teniente General Andrés Deschamps, Comandante del Comando Aéreo de la Fuerza Aérea Canadiense.
