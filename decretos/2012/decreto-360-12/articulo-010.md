@@ -1,0 +1,1 @@
+ARTÍCULO 10. Por consiguiente, las instituciones previamente citadas deberán estar coordinadas de manera interinstitucional, a los fines de que la Ventanilla Única pueda estar en condiciones de ofrecer estos servicios de manera unificada.
