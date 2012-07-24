@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Observatorio de Seguridad Ciudadana de la República Dominicana estará conformado por dos comités de trabajo, uno de carácter operativo, conformado por una Unidad Técnica de las instituciones fuentes de datos, y otro de análisis de datos que en este caso corresponde al Consejo de Seguridad Ciudadana.

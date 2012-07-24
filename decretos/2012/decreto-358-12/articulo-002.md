@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Observatorio de Seguridad Ciudadana estará estructurado por un sistema de información, donde se registran, actualizan y difundan los datos remitidos por las distintas instituciones vinculadas al mantenimiento de la seguridad ciudadana y la prevención de la violencia en todas sus formas.
