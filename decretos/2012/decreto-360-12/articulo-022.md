@@ -1,0 +1,1 @@
+ARTÍCULO 22. El plazo para la emisión de la certificación de la Licencia de Construcción y la Acreditación de Proyecto de Vivienda de Bajo Costo, no podrá exceder los noventa (90) días contados a partir del depósito de la solicitud correspondiente (estando completa la documentación requerida), según lo establecido en el Párrafo IV del Artículo 59 de la Ley 189-11.
