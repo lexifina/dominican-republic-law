@@ -1,0 +1,3 @@
+ARTÍCULO 1.- Se modifica el Artículo 4, del Decreto No.530-10, de fecha 7 de septiembre del año 2010, para que se lea y rija de la manera siguiente:
+
+“ARTÍCULO 4.- Se autoriza al Ayuntamiento de Santiago de los Caballeros, a vender a la señora Elsa Azán Rodríguez, un solar que mide 76.15 metros cuadrados, Solar Municipal No.1219-B, Manzana No.80, correspondiente al Solar Catastral No.8 (parte), Manzana Catastral No.123, del Distrito Catastral No.1, Con los siguientes linderos: al Norte, solar municipal No.1220; al Sur, solar No.1219-A; al Este, solar municipal No.1225; y al Oeste, calle Ulises Espaillat, por la suma de ochenta y cuatro mil ciento cuarenta y cinco pesos con 00/100 (RD$84, 145.75).”
