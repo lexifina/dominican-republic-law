@@ -1,0 +1,1 @@
+ARTÍCULO 34. Implantación del Sistema Integrado de Ventanilla Única. A los fines de garantizar una eficiente implantación del Sistema Integrado de Ventanilla Única, la UTAE se compromete a capacitar a todos los técnicos y los empleados que trabajen en dicho Sistema.
