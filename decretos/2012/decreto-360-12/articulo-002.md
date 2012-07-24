@@ -1,0 +1,1 @@
+ARTÍCULO 2. La obtención de la “Licencia de Construcción” considera el otorgamiento de todos los permisos y autorizaciones de las instituciones involucradas, que trabajarán en coordinación con la Ventanilla Única que se indican en el Título II de este Reglamento.
