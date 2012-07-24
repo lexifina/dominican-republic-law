@@ -1,0 +1,1 @@
+ARTÍCULO 17. En su momento, el Ministerio de Obras Públicas y Comunicaciones (MOPC) creará en la oficina de la Ventanilla Única, con el apoyo de las instituciones estatales participantes, un “Sistema de Información General Computarizado”, el cual alimentará la red informática y de tramitación física que llevará el control de cada solicitud.
