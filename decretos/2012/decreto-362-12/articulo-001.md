@@ -1,0 +1,1 @@
+ARTÍCULO 1. Creación. La Comisión Rectora de la Ciudad Colonial de Santo Domingo (CRCC) fue creada e integrada por el Decreto No. 635-05, del 22 de noviembre de 2005, modificado por el Decreto No. 18-06, del 24 de enero de 2006.
