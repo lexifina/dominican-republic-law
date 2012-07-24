@@ -1,0 +1,1 @@
+ARTÍCULO 20. Las instituciones estatales citadas en el Título II de esta Resolución, conforme a sus funciones habituales, continuarán otorgando sus aprobaciones a las solicitudes que reciban vía la Ventanilla Única, bajo la coordinación del personal de dicha Ventanilla, a los fines de ofrecer un servicio más ágil y coordinado.
