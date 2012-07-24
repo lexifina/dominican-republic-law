@@ -1,0 +1,1 @@
+ARTÍCULO 27. A todos los proyectos de viviendas de bajo costo acreditados conforme a la Ley 189-11 y sus reglamentos, les serán aplicados los Arts. 103 y siguientes de la Ley General de Electricidad (Ley 125-01), sobre los aportes reembolsables. Esta compensación deberá ser realizada en un plazo no mayor a seis (6) meses a partir de la fecha de la recepción e interconexión.
