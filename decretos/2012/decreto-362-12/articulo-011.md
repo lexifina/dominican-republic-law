@@ -1,0 +1,1 @@
+ARTÍCULO 11: Incompatibilidades de los miembros de la CRCC. La concurrencia de cualquier clase de interés personal, familiar o profesional con un asunto debatido en las sesiones de la CRCC o durante la ejecución de aquellas funciones para las cuales goza de autonomía y no supervisión, obligará al miembro de la CRCC afectado a abstenerse de conocer e intervenir en el asunto.
