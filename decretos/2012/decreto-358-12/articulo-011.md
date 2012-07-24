@@ -1,0 +1,1 @@
+ARTÍCULO 11.- El Consejo de Seguridad Ciudadana, convocado por el Ministerio de Interior y Policía, se reunirá de manera trimestral para el análisis de la información aportada por el Observatorio de Seguridad Ciudadana.
