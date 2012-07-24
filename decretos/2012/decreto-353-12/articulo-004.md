@@ -1,0 +1,3 @@
+ARTÍCULO 4.- Se modifica el Artículo 3, del Decreto No.14-12, de fecha 18 de enero del año 2012, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 3.- Se autoriza al Ayuntamiento del Municipio de Santiago, a vender a la señora Altagracia Mármol Núñez de Diloné, una porción de terreno dentro de la Parcela Catastral No.47, del Distrito Catastral No.8, con designación municipal No.27, Manzana Ñ, con un área de 128.80 metros cuadrados, con los siguientes linderos: al Norte, solar municipal No.52; al Sur, calle No.5; al Este, paso peatonal; y al Oeste, solar municipal No.28, por la suma de ciento cincuenta y cuatro mil quinientos sesenta pesos con 00/100 (RD$154,560.00)”.
