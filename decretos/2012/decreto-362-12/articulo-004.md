@@ -1,0 +1,1 @@
+ARTÍCULO 4. Sede. El domicilio social de la CRCC se fija en el Palacio Consistorial, sito en la esquina de las calles Arzobispo Meriño y El Conde, en la Ciudad Colonial de Santo Domingo. Esta sede podrá ser modificada sólo por medio de una resolución aprobada por las dos terceras partes de los miembros de la CRCC.
