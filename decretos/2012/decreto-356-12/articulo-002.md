@@ -1,0 +1,1 @@
+Artículo 2. El CODOPESCA tendrá la responsabilidad orgánica de gestionar el ÁREA MARINA DE MANEJO DE HÁBITAT/ESPECIES y podrá establecer convenios de comanejo con las organizaciones de pescadores legítimas de la zona y una fundación sin fines de lucro, con la salvaguarda adecuada del Ministerio de Medio Ambiente y Recursos Naturales y de la Marina de Guerra.
