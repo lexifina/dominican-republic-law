@@ -1,0 +1,1 @@
+ARTÍCULO 40. De su adscripción al Ministerio de Cultura y dependencia de la CRCC. El FPCC, a pesar de su adscripción al Ministerio de Cultura, deberá presentar informes mensuales financieros y de ejecución a la Comisión Rectora y mantendrá una estrecha colaboración y coordinación con la UTAE y la GPE, para todo lo relativo a los aspectos de su operación.
