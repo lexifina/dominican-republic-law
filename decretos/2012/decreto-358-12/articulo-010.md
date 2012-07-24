@@ -1,0 +1,1 @@
+ARTÍCULO 10.- La información del Observatorio de Seguridad Ciudadana será recolectada, procesada y validada con carácter obligatorio y de forma permanente, procesando la información diariamente y emitiendo un boletín de datos con el análisis trimestral.
