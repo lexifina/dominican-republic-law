@@ -1,0 +1,1 @@
+ARTÍCULO 17. Toda empresa de promoción, construcción o desarrollo de proyectos de viviendas, interesada en desarrollar proyectos de viviendas de bajo costo, en base a las reglas establecidas en este Reglamento, procurará ser miembro de un gremio de la construcción de viviendas, debidamente incorporado.
