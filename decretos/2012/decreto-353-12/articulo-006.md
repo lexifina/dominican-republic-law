@@ -1,0 +1,3 @@
+ARTÍCULO 6.- Se modifica el Artículo 12, del Decreto No.200-11, de fecha 24 de marzo del año 2011, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 12.- Se autoriza al Ayuntamiento del Municipio de Monte Plata, a vender al señor Pedro José Pagan Mora, una porción de terreno que se encuentra dentro de la Parcela Catastral No.42, del Distrito Catastral No.64-B, con un área corregida de 248.54 tareas, ubicado en el paraje Cara Linda, con los siguientes linderos: al Norte, resto parcela No.52 y camino vecinal; al Sur, resto parcela No.42; al Este, resto Parcela No.42; y al Oeste, señor Jhonny Mora y camino vecinal, por la suma de Ciento Setenta y Tres Mil Novecientos Setenta y Ocho pesos con 00/100 (RD$173,978.00)”.
