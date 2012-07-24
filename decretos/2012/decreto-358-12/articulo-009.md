@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Las instituciones que conforman la Unidad Técnica Operativa del Observatorio de Seguridad Ciudadana tendrán la obligación de proveer la información necesaria para el análisis de información requerida.
