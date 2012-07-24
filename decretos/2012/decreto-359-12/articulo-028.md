@@ -1,0 +1,1 @@
+ARTÍCULO 28. A todos los proyectos de viviendas de bajo costo acreditados conforme a la Ley 189-11 y sus reglamentos, les será aplicada la Ley 57-07, del Fomento a Energía Renovable, compensando hasta el 75% de las inversiones realizadas en energía renovable en cualquier tipo de impuestos a ser pagados por el fideicomitente o por el o los beneficiarios del mismo.

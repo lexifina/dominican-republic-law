@@ -1,0 +1,1 @@
+ARTÍCULO 19. La acreditación de proyectos de viviendas de bajo costo, no exime a los proyectos de cumplir con las regulaciones y normativas establecidas por las otras instituciones sujetas al régimen hipotecario, reguladas por la referida Ley 189-11.

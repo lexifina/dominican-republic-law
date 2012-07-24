@@ -1,0 +1,3 @@
+ARTÍCULO 15. Los fideicomisos para la construcción de viviendas de bajo costo que sean constituidos con fines exclusivos de diseñar, desarrollar y construir proyectos de viviendas de esa naturaleza, deberán acogerse a los requerimientos establecidos en este Reglamento y en las demás normas complementarias, al amparo de la Ley 189-11, para ser acreditados como tales.
+
+PÁRRAFO I: Por consiguiente, es imprescindible que el objeto principal del fideicomiso a ser constituido sea de “construcción de viviendas de bajo costo”, pudiendo tener en la parte correspondiente a la fiducia, las opciones de ser de administración, de tesorería o de preventa, conforme lo establezcan las pautas del acto constitutivo requerido en el Reglamento de Fideicomiso vigente.
