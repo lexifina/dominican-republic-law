@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Observatorio de Seguridad Ciudadana de la República Dominicana, para recabar, consolidar, procesar y analizar la información delictual del país, con la finalidad de orientar y apoyar acciones y políticas de prevención, reducción y control de la criminalidad y la violencia.
