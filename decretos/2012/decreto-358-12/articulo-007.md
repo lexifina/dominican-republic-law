@@ -1,0 +1,1 @@
+ARTÍCULO 7. El Consejo de Seguridad Ciudadana será el responsable de analizar los resultados enviados por la Unidad Técnica Operativa para emitir las recomendaciones de prevención y control al Presidente de la República, para la adopción de políticas y acciones gubernamentales que incidan en la prevención y control de la criminalidad y la violencia.
