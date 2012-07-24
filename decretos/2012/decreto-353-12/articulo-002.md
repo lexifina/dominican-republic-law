@@ -1,0 +1,3 @@
+ARTÍCULO 2.- Se modifica el Artículo 21, del Decreto No.65-07, de fecha 26 de febrero del año 2007, para que se lea y rija de la manera siguiente:
+
+“ARTICULO 21.- Se autoriza al Ayuntamiento del Municipio de Puerto Plata, provincia Puerto Plata, a vender al señor Francisco Alberto Cáceres Abreu, un solar que mide 564.18 metros cuadrados, ubicado dentro de la Manzana Catastral No.214, del Distrito Catastral No.9, con designación municipal de solar No.174-2000, del municipio de Puerto Plata, con los siguientes linderos: al Norte, calle; al Sur, calle; al Este, calle principal; y al Oeste, propiedad de Rubén Estrella, por la suma de ciento setenta y seis mil trescientos seis pesos con 25/100 (RD$176,306.25)”.
