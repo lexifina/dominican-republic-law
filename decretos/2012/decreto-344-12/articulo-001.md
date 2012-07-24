@@ -1,0 +1,1 @@
+Artículo 1.- Se declara Patrimonio Monumental de la Nación la Catedral de la Epifanía, Iglesia Episcopal Dominicana de esta ciudad de Santo Domingo, Distrito Nacional, Capital de la República Dominicana.
