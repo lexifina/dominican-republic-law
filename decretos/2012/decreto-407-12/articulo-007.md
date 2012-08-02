@@ -1,0 +1,1 @@
+ARTÍCULO 7.- Régimen Fiscal: El principal y los intereses devengados estarán exentos de toda retención impositiva o cualquier clase de impuestos, derechos, tasas, recargos, arbitrios, honorarios o contribución pública, gubernamental o municipal. En adición, a vencimiento, el principal podrá utilizarse para el pago de las obligaciones impositivas en la República Dominicana.
