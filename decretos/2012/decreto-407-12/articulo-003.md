@@ -1,0 +1,1 @@
+ARTÍCULO 3.- Forma de Colocación de la Oferta Inicial: La forma de colocación de la Oferta Inicial, será la suscripción directa a favor de la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE).
