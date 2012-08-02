@@ -1,0 +1,9 @@
+ARTÍCULO 47. DE LAS COMISIONES TÉCNICAS ESPECIALES. Las comisiones técnicas especiales serán conformadas única y exclusivamente para tratar temas específicos que requieran de cierto experticio o que se salen del contexto para lo que fueron creadas las comisiones técnicas permanentes y se deberán ajustar a los lineamientos establecidos en el presente Reglamento.
+
+PÁRRAFO I: Las comisiones técnicas especiales serán conformadas por cinco miembros: un representante de cada uno de los sectores gobierno, empleador, laboral; y dos (2) representantes de cada uno de los demás sectores representados en el CNSS, atendiendo a la naturaleza del tema a tratar.
+
+PÁRRAFO II: Los representantes de los sectores deberán ser notificados por la Secretaría del CNSS, a más tardar dos (2) días después de celebrada la sesión que les delegue el tema a tratar, ya sea vía electrónica, fax o mensajería. Una vez se cuente con los nombres de los consejeros escogidos para la integración de las comisiones, la Secretaría del CNSS tendrá un plazo de tres (3) días para remitir a estos miembros toda la documentación y antecedentes del tema asignado a la comisión correspondiente.
+
+PÁRRAFO III: En caso de que los representantes de los distintos sectores que conforman el CNSS formen parte de las distintas comisiones especiales y finalicen sus períodos de funciones en el CNSS, el sector al que representan deberá designar, conforme establece el presente Reglamento su sustituto, el cual sólo una vez designado se podrá incorporar a sus funciones dentro de las comisiones que corresponda. De igual manera, informará al sector del miembro saliente, de todas comisiones en las cuales tenía representatividad, para que dicho sector tome las medidas de lugar.
+
+PÁRRAFO IV: En caso de que por cualquier circunstancia una representación dentro de una comisión deba ser sustituida, la misma deberá ser tramitada a través del sector al que representa, vía el Gerente General.
