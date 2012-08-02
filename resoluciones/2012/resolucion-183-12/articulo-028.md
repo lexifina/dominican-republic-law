@@ -1,0 +1,1 @@
+Artículo 28. Las dudas o controversias referentes a la interpretación o aplicación del presente Acuerdo, que no puedan ser dirimidas por entendimiento entre las partes, serán sometidas a arbitraje a solicitud de cualquiera de ellas, cuyo procedimiento será decidido de común acuerdo.
