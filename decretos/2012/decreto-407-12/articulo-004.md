@@ -1,0 +1,1 @@
+ARTÍCULO 4.- Tasa de Interés y Amortización: Los intereses serán pagaderos semestralmente, calculados sobre la base de UN (1) año de trescientos sesenta y cinco (365) días, y devengarán una tasa máxima de SIETE por ciento (7%) anual. La amortización se realizará al vencimiento estipulado en cada serie de los bonos.
