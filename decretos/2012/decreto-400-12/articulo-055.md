@@ -1,0 +1,3 @@
+ARTÍCULO 55. RÉGIMEN DISCIPLINARIO DE LAS COMISIONES TÉCNICAS DE TRABAJO. El CNSS velará por el adecuado funcionamiento de cada una de las comisiones técnicas y por el buen desempeño y comportamiento de cada uno de sus miembros previo informe del Presidente de la comisión técnica de que se trate, o de cualquiera de sus miembros, en caso de que las faltas les sean imputables al Presidente de dicha comisión, el CNSS podrá separar al consejero que incumpla sus funciones o que actúe en contra de la Ley y sus reglamentos.
+
+PÁRRAFO: Para las comisiones técnicas de trabajo se observarán las mismas reglas disciplinarias utilizadas para las sesiones del Consejo, establecidas en el presente Reglamento.
