@@ -1,0 +1,1 @@
+ARTÍCULO 9. Anotaciones en Cuenta.- Los Títulos serán registrados electrónicamente en un Sistema de Registro Electrónico de Valores autorizado como parte de las funciones de CEVALDOM (Depósito Centralizado de Valores).
