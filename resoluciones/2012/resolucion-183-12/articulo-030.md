@@ -1,0 +1,1 @@
+Artículo 30. Con el objeto de lograr una óptima comunicación para la realización de proyectos, programas y demás actividades de participación conjunta, las partes contratantes se comprometen a establecer un mecanismo de enlace entre el Gobierno y la Dirección Ejecutiva del Organismo.
