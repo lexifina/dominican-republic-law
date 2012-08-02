@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se autoriza al Ministerio de Hacienda, a través de la Dirección General de Crédito Público, a la colocación de Títulos Valores internos de Deuda Pública por un monto de quinientos millones de dólares estadounidenses (US$500,000,000.00), equivalentes a veinte mil ciento cincuenta millones de pesos dominicanos (RD$20,150,000,000.00).
