@@ -1,0 +1,1 @@
+Artículo 16 En ambos extremos del túnel (zona del túnel bajo losa), las excavaciones deberán ser emplazadas alejándose 8.00 m. como mínimo, de las paredes laterales. Nada podrá ser edificado sobre tales losas sin la aprobación del Ministerio de Obras Públicas y Comunicaciones.
