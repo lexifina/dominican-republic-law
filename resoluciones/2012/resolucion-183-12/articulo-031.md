@@ -1,0 +1,1 @@
+Artículo 31. El presente Acuerdo entrará en vigencia a partir de la fecha en que el Gobierno de la República Dominicana notifique al Organismo Internacional Regional de Sanidad Agropecuaria (OIRSA) el cumplimiento de los procedimientos legales internos para el efecto.
