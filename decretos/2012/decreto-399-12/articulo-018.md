@@ -1,0 +1,1 @@
+Artículo 18 SANCIONES. El no cumplimiento a las disposiciones establecidas en este Reglamento, conllevará a la aplicación de las sanciones instituidas en los capítulos V y VI de la Ley 687, de fecha 27 de julio del 1982, que crea un Sistema de Elaboración de Reglamentos Técnicos para Preparación y Ejecución relativos a la Ingeniería, la Arquitectura y Ramas Afines.
