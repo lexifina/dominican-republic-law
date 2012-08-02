@@ -1,0 +1,1 @@
+ARTÍCULO 54. ASISTENCIA A LAS COMISIONES TÉCNICAS DE TRABAJO DE MIEMBROS DEL CNSS QUE NO FORMEN PARTE DE ELLAS. Cualquier miembro del CNSS podrá asistir como invitado a las reuniones de cualquiera de las comisiones, cuando las circunstancias lo ameriten o por voluntad propia, previa solicitud, con voz y sin voto y sin devengar la dieta reglamentariamente establecida.
