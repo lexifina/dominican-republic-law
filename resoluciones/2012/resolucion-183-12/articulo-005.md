@@ -1,0 +1,1 @@
+Artículo 5. En el ejercicio de estos derechos, el Organismo prestará la debida atención a toda recomendación del Gobierno de la República Dominicana, siempre y cuando considere que la misma puede ser tomada en cuenta sin detrimento de sus intereses regionales.
