@@ -1,0 +1,1 @@
+ARTÍCULO 56. ASISTENCIA OBLIGATORIA A LAS REUNIONES DE LAS COMISIONES TÉCNICAS DE TRABAJO. Los miembros de las comisiones están obligados a asistir puntualmente a las reuniones, a la hora fijada, salvo excusa legítima.
