@@ -1,0 +1,1 @@
+Artículo 12 Para excavaciones en la zona de influencia del túnel deberán ser respetadas las restricciones presentadas en las secciones transversales indicadas como “Sección Típica” y “Sección en el Tramo Especial”, del Plano No.2.
