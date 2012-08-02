@@ -1,0 +1,1 @@
+Artículo 1. Se autoriza a utilizar parte de los sesenta (60) metros de la franja marina, dentro de la Parcela No.91-C-14, del Distrito Catastral No.11/4, del municipio de Higüey, provincia La Altagracia, para desarrollar el Proyecto Turístico Costa Atlántica Beach Aparments.
