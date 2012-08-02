@@ -1,0 +1,1 @@
+Artículo 7 La Oficina Central de Tramitación de Planos tendrá potestad de requerir estudios o cálculos específicos adicionales o comprobaciones, que complementen los criterios de revisión estructural y de geotecnia, para garantizar que el proyecto sometido a revisión no afecte al túnel, ni se ponga en riesgo el mismo.
