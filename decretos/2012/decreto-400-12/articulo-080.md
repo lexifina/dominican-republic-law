@@ -1,0 +1,1 @@
+ARTÍCULO 80. Para la aplicación de los beneficios contemplados en el presente Reglamento, se considerará, para los fines del cálculo, la antigüedad correspondiente a la fecha de ingreso del empleado a las entidades enunciadas en el Artículo 78.
