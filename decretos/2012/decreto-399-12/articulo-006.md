@@ -1,0 +1,1 @@
+Artículo 6 ESTUDIO DE DETECCIÓN DE POSIBLES CAVERNAS. Se deberán realizar los estudios geotécnicos correspondientes para detectar la existencia, ubicación y tamaño de posibles cavernas en el área del proyecto, en cuyo caso deberá ser incluida también la solución geotécnica a estos casos.
