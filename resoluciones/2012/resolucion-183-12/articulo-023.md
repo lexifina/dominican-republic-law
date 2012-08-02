@@ -1,0 +1,1 @@
+Artículo 23. La oficina cumplirá con las funciones específicas definidas por el presente Acuerdo Básico, y con aquellas encargadas por el Director Ejecutivo del Organismo, de conformidad con lo dispuesto por el Convenio y Reglamentos del Organismo.
