@@ -1,0 +1,11 @@
+ARTÍCULO 26. DESIGNACIÓN EXTRAORDINARIA DE LOS REPRESENTANTES DE LOS PROFESIONALES Y TÉCNICOS DE LA SALUD; DE LOS PROFESIONALES Y TÉCNICOS DE LAS DEMÁS DISCIPLINAS, DE LOS DISCAPACITADOS, INDIGENTES Y DESEMPLEADOS, DE LOS GREMIOS DE ENFERMERÍA Y DE LOS TRABAJADORES DE MICROEMPRESAS. Agotado el proceso de selección ordinario sin que las organizaciones y/o entidades que agrupan a los demás profesionales y técnicos de la salud, de los profesionales y técnicos, de las personas con discapacidad, indigentes y desempleados, de los gremios de enfermería y de los
+
+trabajadores de microempresas no logren presentar candidaturas que cuenten con el respaldo del cincuenta por ciento más uno de las organizaciones del sector correspondiente, se declarará abierto el proceso extraordinario de selección, el cual se realizará de acuerdo al siguiente procedimiento:
+
+a) Dentro de los cinco días de declarado abierto el proceso extraordinario de selección, la Secretaría del CNSS convocará formalmente a las organizaciones debidamente vinculadas a esa área a presentar candidatos a titulares y/o suplentes, ante el Consejo, en la fecha que se establezca para estos fines, la cual no podrá exceder el plazo de quince días calendarios después de recibida la declaratoria del proceso extraordinario de selección.
+
+b) La Secretaría del CNSS cerrará la recepción de candidaturas finalizados los quince días establecidos en el literal anterior y se realizará, en la fecha establecida, el procedimiento extraordinario de selección de los representantes de las organizaciones postulantes al azar, ante notario público, así como un representante de cada uno de los sectores gubernamental, empleador y laboral, en calidad de observadores.
+
+c) En caso de que todas las organizaciones acreditadas presenten antes, durante la celebración o antes de finalizar el acto público de selección al azar, una propuesta unificada, refrendada por las mismas ante un notario, se obviará el procedimiento de selección al azar.
+
+d) A los tres días siguientes de realizado el acto público de selección extraordinario de candidatos, la Secretaría del CNSS notificará formalmente a las organizaciones acreditadas los resultados del acto notarial debidamente legalizado.
