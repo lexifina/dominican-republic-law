@@ -1,0 +1,1 @@
+Artículo 8. El representante de la oficina del Organismo en el Estado, su cónyuge e hijos menores, gozarán de las inmunidades, privilegios y facilidades que el Gobierno concede a los representantes de organismos internacionales y sus familias, conforme a la Ley No. 97 y su Reglamento No. 2431, así como los previstos en el presente Acuerdo.
