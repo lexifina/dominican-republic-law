@@ -1,0 +1,3 @@
+ARTÍCULO 2. NATURALEZA DEL CNSS. El CNSS es una entidad estatal descentralizada, con autonomía funcional, administrativa y financiera, creada para los fines y las funciones citados en la Ley. Tendrá patrimonio propio y personalidad jurídica, con capacidad para adquirir derechos y contraer obligaciones.
+
+El CNSS será el órgano rector del SDSS, tal y como es definido en el Artículo 21 de la Ley. El SDSS no goza de personalidad jurídica ni es sujeto de derechos y obligaciones. Todo derecho, obligación o atribución que en la Ley o en sus normas complementarias es referido o atribuido al SDSS, se reputa hecho al CNSS.
