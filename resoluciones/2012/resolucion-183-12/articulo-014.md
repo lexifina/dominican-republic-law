@@ -1,0 +1,1 @@
+Artículo 14. El Gobierno reconoce el respectivo pasaporte que expide la autoridad competente de cada país miembro, como documento válido suficiente para los efectos de entrada y salida del país de los funcionarios del Organismo.
