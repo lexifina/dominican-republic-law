@@ -1,0 +1,1 @@
+ARTÍCULO 52. PROPUESTAS DE LAS COMISIONES TÉCNICAS DE TRABAJO. Las propuestas de las comisiones serán consensuadas por la mayoría de sus integrantes; en caso de empate, el Presidente de la Comisión definirá con el voto decisorio.
