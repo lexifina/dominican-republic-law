@@ -1,0 +1,1 @@
+Artículo 8 La Oficina Central de Tramitación de Planos revisará el proyecto y verificará si la ubicación del proyecto coincide con la zona de influencia del túnel, de acuerdo a las designaciones catastrales oficiales mostradas en la Tabla No.1 y en el Plano No.1, para fines del cumplimiento del presente Reglamento.
