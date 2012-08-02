@@ -1,0 +1,1 @@
+ARTÍCULO 84. RÉGIMEN DE SALIDA DE EMPLEADOS. Los desahucios o despidos de los empleados pertenecientes al régimen simplificado o que hayan ingresado a la carrera civil de las entidades del CNSS, se regirán por las disposiciones establecidas en la Ley No. 41-08, sobre Función Pública.
