@@ -1,0 +1,1 @@
+ARTÍCULO 19. DESIGNACIÓN DE LOS REPRESENTANTES DEL COLEGIO MÉDICO DOMINICANO. La designación de los representantes del Colegio Médico Dominicano se hará mediante comunicación enviada por el CMD, indicando el nombre de su representante titular y su suplente, ante el CNSS, la cual deberá ser remitida 15 días antes del vencimiento de cada período.
