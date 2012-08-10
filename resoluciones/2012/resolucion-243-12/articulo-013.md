@@ -1,0 +1,9 @@
+ARTÍCULO 13 - TERMINACIÓN Y SUSPENSIÓN DEL CONTRATO.
+
+El presente Contrato termina con la expedición del Certificado de Recepción Definitiva y el pago al CONTRATISTA de la totalidad de las obras ejecutadas o la resolución definitiva de cualquier eventual divergencia o conflicto entre las PARTES.
+
+13.1. En caso de que el Contrato fuera rescindido o terminado anticipadamente por el CONTRATANTE, éste pagará al CONTRATISTA, además de los costos en que se incurra por causa de la terminación, una compensación calculada sobre el monto del Contrato y una multa equivalente al diez por ciento (10%) del valor por ejecutar del Contrato, salvo cuando la terminación ocurra por causas imputables exclusivamente al CONTRATISTA.
+
+13.2. Cuando ocurrieren situaciones o eventos no provenientes de culpa del CONTRATISTA que impidan, suspendan o afecten temporalmente la ejecución de los trabajos, relativos entre otras causas, a fenómenos de la naturaleza, caso fortuito, Fuerza
+
+Mayor, conmoción interior, actos violentos o mal intencionados de terceros, huelgas, paros laborales, y otros eventos fuera del control del CONTRATISTA, sin que la presente enumeración sea limitativa y con plazo mayor que seis (6) meses en una única ocurrencia o en la suma de las ocurrencias, habrá lugar a la suspensión de los plazos de ejecución del Contrato y se procederá, en cuanto a reconocimiento de importe de gastos directos, indirectos y generales ocurridos en el periodo de la suspensión, además de una compensación calculada sobre el monto del Contrato. Si la suspensión ocurriere por causas imputables al CONTRATANTE o porque éste la ordenara y con plazo mayor que tres (3) meses en una única ocurrencia o en la suma de las ocurrencias, habrá lugar a la ampliación de los plazos de ejecución y al reconocimiento de importe de gastos directos, indirecto y generales ocurridos en el período de la suspensión.
