@@ -1,0 +1,1 @@
+Artículo 26.- Determinación de los ministerios y dependencias. La ley determinará el número de ministerios y viceministerios, observando el límite del Artículo 31, sus atribuciones respectivas y fijará los organismos adscritos a sus sectores respectivos, bajo estrictos criterios de homogeneidad y racionalidad de la actividad administrativa.

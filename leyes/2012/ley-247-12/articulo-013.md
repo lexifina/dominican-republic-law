@@ -1,0 +1,1 @@
+Artículo 13.- Administración Pública Central. La Administración Pública Central se conforma por un conjunto de órganos cuyas competencias se extienden en todo el territorio nacional, bajo la dirección del o la Presidente de la República, y cuyos actos se imputan al Estado como persona jurídica.
