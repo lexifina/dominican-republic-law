@@ -1,0 +1,1 @@
+Artículo 70.- Concepto de la desconcentración. La desconcentración constituye una técnica de distribución de competencias en el seno de una misma entidad jurídica y que tiene por propósito distribuir y especializar el ejercicio de las competencias o la prestación de servicios públicos acercando la Administración a los usuarios.
