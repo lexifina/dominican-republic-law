@@ -1,0 +1,3 @@
+Artículo 15.- Función de dirección estratégica de los órganos de gobierno del Estado. Los órganos de gobierno del Estado tendrán a su cargo la conducción estratégica del Estado y, en especial, el diseño, formulación, aprobación y evaluación de las políticas públicas, el seguimiento de su ejecución y la evaluación del desempeño institucional y de sus resultados. Asimismo, de conformidad a esta ley, ejercerán el control de la actividad y de las políticas desarrolladas por los órganos inferiores y los entes autónomos que le estén adscritos, a los cuales evaluarán en su funcionamiento, desempeño y resultados.
+
+CAPÍTULO II DE LA PRESIDENCIA DE LA REPÚBLICA
