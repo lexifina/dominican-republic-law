@@ -1,0 +1,1 @@
+Artículo 14.- Órganos de gobierno del Estado. Son órganos de gobierno del Estado y de máxima dirección de la Administración Pública, la Presidencia de la República, la Vicepresidencia de la República, el Consejo de Ministros y los ministerios que se crean por ley.
