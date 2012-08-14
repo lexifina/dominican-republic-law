@@ -1,0 +1,3 @@
+Artículo 45.- Indicadores de gestión. Los ministerios a cargo de la coordinación y planificación, fortalecimiento institucional, fiscalización y control determinarán los indicadores de gestión aplicables para la evaluación del desempeño institucional de los entes descentralizados funcionalmente de conformidad con el reglamento respectivo. Como instrumento del control de tutela administrativa sobre el desempeño institucional, se podrán suscribir compromisos de gestión de conformidad con la presente ley entre entes descentralizados y el respectivo ministerio sin que la flexibilidad y agilización de la tutela administrativa obstaculicen la eficiencia del control.
+
+CAPÍTULO VIII DE LA ADMINISTRACIÓN PÚBLICA LOCAL
