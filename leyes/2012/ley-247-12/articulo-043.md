@@ -1,0 +1,1 @@
+Artículo 43.- Control Financiero. Las entidades descentralizadas estarán sometidas al control, desde el punto de vista financiero, de la Contraloría General de la República y de la Cámara de Cuentas, en la forma establecida en la Constitución y en las leyes de la República.
