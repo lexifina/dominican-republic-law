@@ -1,0 +1,3 @@
+Artículo 77.- Alcances de la avocación. Cualquier superior jerárquico podrá, sin necesidad de norma habilitante previa, de oficio o a instancia de parte, avocar el conocimiento y decisión de un asunto concreto y determinado, incluso por razones de oportunidad, conveniencia o mérito, que ordinariamente o por delegación sea de competencia de cualquiera de sus inferiores.
+
+En los casos de la delegación no jerárquica e intersubjetiva y de subdelegación debidamente autorizada, únicamente podrá avocar, respectivamente, el órgano delegante y el delegante originario bajo los requisitos de forma y de fondo previstos en el acto de delegación y subdelegación que permitan cumplir con los principios establecidos en la ley.
