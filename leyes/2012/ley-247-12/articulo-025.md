@@ -1,0 +1,3 @@
+Artículo 25.- Suprema dirección de los ministerios. El ministro o ministra es la autoridad superior de la Administración Pública en un ámbito determinado del Estado y, en esta calidad, dispone de prerrogativas jerárquicas, de tutela administrativa y de supervisión necesarias para garantizar la adecuada organización y funcionamiento de su sector.
+
+Los órganos administrativos del Poder Ejecutivo se incorporarán a los ministerios y serán regidos por el principio jerárquico bajo la autoridad superior del ministro o ministra. Los entes descentralizados funcionalmente estarán adscritos al ministerio que les corresponda, según el mismo criterio, y sometidos a la tutela administrativa de éste.
