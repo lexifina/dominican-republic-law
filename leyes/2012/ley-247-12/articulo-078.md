@@ -1,0 +1,1 @@
+Artículo 78.- Forma y requisitos de la avocación. La avocación requiere de un acto administrativo expreso y motivado dictado por el avocante que deberá ser notificado a todos los interesados en el asunto. Contra ese acuerdo no procederá recurso administrativo alguno.
