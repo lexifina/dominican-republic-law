@@ -1,0 +1,1 @@
+Artículo 72.- Tipos de desconcentración. La desconcentración administrativa podrá ser funcional y territorial. El presupuesto de los órganos desconcentrados se incluirá en el presupuesto del órgano o ente del que forman parte.
