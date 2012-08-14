@@ -1,0 +1,1 @@
+Artículo 50.- Concepto. Los organismos autónomos y descentralizados son entes administrativos provistos de personalidad jurídica de derecho público o privado, distinta de la del Estado y dotados de patrimonio propio, autonomía administrativa, financiera y técnica, con las competencias o atribuciones especificas que determine la ley que los crea.
