@@ -1,0 +1,1 @@
+Artículo 61.- Subdelegación. En el acto de delegación, el delegante originario podrá autorizar expresa y motivadamente la subdelegación por razones de eficacia y eficiencias administrativas, respetando los requisitos de forma y de fondo de la delegación.
