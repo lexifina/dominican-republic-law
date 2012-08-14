@@ -1,0 +1,3 @@
+Artículo 82.- Fundamentos de los convenios de gestión. Los convenios de gestión servirán de fundamento para la evaluación del desempeño y la aplicación de un sistema de incentivos y sanciones de orden presupuestario en función del desempeño institucional. La evaluación del desempeño institucional atenderá a los indicadores de gestión que se establezcan previamente en los convenios de gestión. Los convenios de gestión y sus evaluaciones serán de conocimiento público y entrarán en vigencia a partir de su publicación en el medio de difusión oficial, a los fines de permitir el control social sobre la gestión pública.
+
+CAPÍTULO II DE LA COORDINACIÓN JURÍDICA
