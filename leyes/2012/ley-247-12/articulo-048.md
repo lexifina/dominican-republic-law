@@ -1,0 +1,1 @@
+Artículo 48.- Régimen Jurídico. El Distrito Nacional, los municipios y los distritos municipales se constituyen, organizan y funcionan de conformidad con la Constitución de la República, la Ley Orgánica de Administración Local y las disposiciones de esta ley que les resulten aplicables.
