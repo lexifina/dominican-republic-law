@@ -1,0 +1,1 @@
+Artículo 88.- Reestructuración del Gobierno. De conformidad con la Constitución de la República, la ley deberá adecuar a la presente Ley Orgánica las Secretarías de Estado, transformadas en ministerios por el Decreto No.56-2010 dentro de un plazo de doce (12) meses contados a partir de la entrada en vigor de la presente ley.
