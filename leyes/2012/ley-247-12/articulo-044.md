@@ -1,0 +1,1 @@
+Artículo 44.- Afectación de bienes. El Estado podrá asignar determinados bienes a un ente descentralizado, sin que éste adquiera la propiedad. En tales casos, el ente queda obligado a utilizarlos exclusivamente para los fines que determine el titular de la propiedad.

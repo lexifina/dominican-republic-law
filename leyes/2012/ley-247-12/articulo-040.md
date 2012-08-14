@@ -1,0 +1,1 @@
+Artículo 40.- Descentralización territorial. La descentralización territorial constituye un proceso de transferencia de la titularidad y ejercicio de atribuciones y competencias de la Administración Central a las divisiones político-administrativas del territorio, dedicadas a la atención de sus necesidades.
