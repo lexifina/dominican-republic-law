@@ -1,0 +1,1 @@
+Artículo 47.- Coordinación. El Distrito Nacional, los municipios y los distritos municipales gestionan los asuntos de su competencia bajo su propia responsabilidad, de forma cooperativa y coordinada con los órganos que conforman la Administración Pública Central y las entidades descentralizadas funcionalmente.
