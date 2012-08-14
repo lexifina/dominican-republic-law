@@ -1,0 +1,1 @@
+Artículo 66.- Delegación en caso de procedimiento en curso. Si durante la tramitación de un procedimiento administrativo se delega la competencia en otro órgano, se continuará substanciando ante el delegado.
