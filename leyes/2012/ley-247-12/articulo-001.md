@@ -1,0 +1,1 @@
+Articulo 1.- Objeto. Esta ley tiene por objeto concretizar los principios rectores y reglas básicas de la organización y funcionamiento de la Administración Pública, así como las normas relativas al ejercicio de la función administrativa por parte de los órganos y entes que conforman la Administración Pública del Estado.
