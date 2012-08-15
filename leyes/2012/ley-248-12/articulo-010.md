@@ -1,0 +1,1 @@
+Artículo 10.- Supervisión de animales en espectáculos. Es obligación del Estado supervisar las condiciones generales de los animales empleados en espectáculos públicos, establos, deportes y otros fijados en el reglamento de esta ley, velar por su óptimo cuidado y suspender los mismos en caso de maltrato o tratos crueles.
