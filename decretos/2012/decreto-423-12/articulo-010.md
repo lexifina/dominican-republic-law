@@ -1,0 +1,3 @@
+ARTÍCULO 10. Sobre la Periodicidad. La Evaluación del Desempeño Institucional Anual se realiza una vez al año, mientras que la Evaluación del Desempeño Institucional Especial se realizará en el tiempo y de conformidad a las disposiciones del Ministerio de Administración Pública, previamente acordadas con la institución de que se trate.
+
+PÁRRAFO ÚNICO. Las disposiciones establecidas en el presente artículo no constituyen obstáculos, para que las instituciones participantes desarrollen procesos de autoevaluación más frecuentes, con la finalidad de colectar y medir trimestral o semestralmente, informaciones que luego registrarán en los informes anuales.
