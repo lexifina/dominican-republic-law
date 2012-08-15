@@ -1,0 +1,1 @@
+Artículo 9.- Supervisión de vacunas. El Estado debe establecer planes de supervisión periódica de las vacunas y frecuencias de vacunas de animales domésticos, a los fines de evitar la propagación o brote de enfermedades contagiosas o mortales.
