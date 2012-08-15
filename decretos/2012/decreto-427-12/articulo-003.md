@@ -1,0 +1,1 @@
+Artículo 3. El INDRHI y el Consejo Nacional de Regantes integrarán una Comisión de Evaluación y Seguimiento, que apoyará el Consejo en la definición de estrategias, metas e indicadores de desarrollo y eficiencia en los servicios que prestan los CEGA-CABI y sus planes de trabajo.
