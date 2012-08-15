@@ -1,0 +1,1 @@
+Artículo 48.- Animales lesionados. Los propietarios, encargados, administradores o empleados de expendios de animales, deben sacrificar inmediatamente a los animales que por cualquier causa se hubieren lesionado.
