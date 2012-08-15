@@ -1,0 +1,1 @@
+Artículo 24.- Distribución de la carga. Las cargas de madera, sacos, cajas u otra clase de bultos, se deben distribuir de manera proporcional sobre el cuerpo del animal y al retirar cualquiera de ellas, las restantes tienen que ser redistribuidas en forma que el peso no sea mayor en un lado que otro, protegiendo siempre el lomo del animal.

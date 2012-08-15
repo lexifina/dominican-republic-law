@@ -1,0 +1,1 @@
+Artículo 81.- Presupuesto.- Cada año el Estado deberá asignar recursos económicos a las organizaciones de protección animal, en el capítulo correspondiente al Ministerio de Salud Pública y Asistencia Social, para optimizar e impulsar el desarrollo de sus fines y los objetivos del Estado.
