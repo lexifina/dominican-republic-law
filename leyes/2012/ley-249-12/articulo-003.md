@@ -1,0 +1,1 @@
+ARTÍCULO 3.- El Ayuntamiento Santo Domingo Este autoriza al Banco de Reservas de la República Dominicana, a que este último debite mensualmente de cualquiera de sus cuentas bancarias el monto de la cuota correspondiente a capital e intereses generados por el financiamiento autorizado en la presente ley.
