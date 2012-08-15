@@ -1,0 +1,1 @@
+Artículo 1. Se crea una comisión compuesta por un representante del Ayuntamiento del Distrito Nacional y un representante de la Dirección General de Pensiones y Jubilaciones del Ministerio de Hacienda, con la finalidad de recabar los documentos que sean necesarios para ejecutar el Decreto No.376-12, del 16 de julio de 2012.
