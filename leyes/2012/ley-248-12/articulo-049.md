@@ -1,0 +1,1 @@
+Artículo 49.- Lugares de sacrificio. Compete al Ayuntamiento del Distrito Nacional, los ayuntamientos de los municipios y las juntas de distritos municipales destinar los lugares de sacrificios de animales dentro del radio de su jurisdicción.
