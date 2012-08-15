@@ -1,0 +1,1 @@
+Artículo 22.- Prohibición de carga excesiva en vehículos. Los vehículos movidos por animales no pueden ser cargados con un peso excesivo o desproporcionado, teniendo en cuenta las condiciones de los animales.

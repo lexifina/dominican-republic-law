@@ -1,0 +1,1 @@
+Artículo 34.- Vagones de transporte. Para el traslado de los animales deben utilizarse remolques o vehículos con ventilación, pisos adecuados y con espacio para el descanso de los animales, y con protección que impida que les afecten el calor, frío, sol, lluvia o polvo.

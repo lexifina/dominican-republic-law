@@ -1,0 +1,1 @@
+Artículo 76.- Colaboración en campañas de vacunación. Las organizaciones privadas de protección animal, la Defensa Civil y otras asociaciones que así lo deseen, están en el deber de colaborar con el Ministerio de Salud Pública y Asistencia Social, en las jornadas periódicas de supervisión de vacunas o jornadas de vacunación que se ejecuten.
