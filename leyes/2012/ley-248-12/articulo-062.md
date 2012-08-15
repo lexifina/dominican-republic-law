@@ -1,0 +1,3 @@
+Artículo 62.- Sanción por ventas de animales en lugares no autorizados. El que expenda animales en sitios no autorizados o que siendo autorizado violente lo establecido en el Artículo 39 de esta ley, será pasible del cierre del lugar, multa de entre tres (3) y seis (6) salarios mínimos establecidos por la Tesorería de la Seguridad Social y entre uno (1) y tres (3) meses de servicios sociales en lugares destinados a la protección y cuidado de animales.
+
+Párrafo. Si la persona sancionada con las penas establecidas en este artículo se negare a cumplir los servicios sociales impuestos o se retirare del lugar antes de cumplir con la penalidad, se le aplicará una pena de prisión de entre uno (1) a tres (3) meses.

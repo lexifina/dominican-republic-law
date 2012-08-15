@@ -1,0 +1,1 @@
+Artículo 43.- Sacrificio de animales destinados al consumo. El sacrificio de los animales destinados al consumo se realizará observando lo establecido en esta ley y su reglamento y en los lugares destinados para ello.
