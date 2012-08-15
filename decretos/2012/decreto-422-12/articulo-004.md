@@ -1,0 +1,3 @@
+ARTÍCULO 4.- Se modifica el Artículo 34, del Decreto No.503-02, de fecha 2 de julio del año 2002, para que se lea y rija de la manera siguiente:
+
+“ARTÍCULO 34.- Se autoriza al Ayuntamiento de Santiago, a vender al señor José De La Cruz Rosario e Hilda Oscarina Curiel De Rosario, un solar que mide 486.60 metros cuadrados, ubicado dentro del solar municipal No.312-A-REF-3-A, manzana No.5, correspondiente a la parcela catastral No.7-C-8-1, del distrito catastral No.8, con los siguientes linderos: al Norte, avenida Mirador del Yaque; al Sur, solares Nos.312-A-REF-5 y 312-A-REF-6; al Este, solar No.312-A-REF-7-B; y al Oeste, solar No.312-A-REF-2-A-3A, por la suma de ciento cuarenta y cinco mil novecientos ochenta pesos con 00/100 (RD$145,980.00).”
