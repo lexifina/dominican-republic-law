@@ -1,0 +1,1 @@
+Artículo 75.- Demanda a autoridades. Todo ciudadano o grupo de ciudadanos tienen el derecho de demandar a las instituciones públicas a que se refiere esta ley, el cumplimiento de la misma, solicitar las informaciones pertinentes, la puesta en práctica de los mandatos legales y las casas albergues u otras medidas propias de la participación ciudadana y el control social.

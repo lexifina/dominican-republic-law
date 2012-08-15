@@ -1,0 +1,1 @@
+Artículo 23.- Peso límite de carga. Los animales de carga no pueden ser cargados en ningún caso con un peso superior a la tercera parte del suyo, ni agregar a éste el de una persona o un vehículo de arrastre.
