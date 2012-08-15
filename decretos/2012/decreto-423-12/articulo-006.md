@@ -1,0 +1,3 @@
+ARTÍCULO 6. Del Ministerio de Administración Pública. Con la finalidad de impulsar una cultura de transparencia y responsabilidad en la gestión pública, y de acuerdo a las disposiciones del Numeral 15 del Artículo 8 de la Ley No.41-08, sobre la Función Pública, el Ministerio de Administración Pública es el responsable, entre otros temas, de la realización de evaluaciones periódicas del desempeño institucional.
+
+PÁRRAFO ÚNICO: El Ministerio de Administración Pública llevará a cabo la Evaluación del Desempeño Institucional a través del Viceministerio de Evaluación del Desempeño Institucional, creado al efecto por la Ley No.41-08, de Función Pública.
