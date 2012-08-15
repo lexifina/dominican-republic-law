@@ -1,0 +1,1 @@
+Artículo 13.- Instalación de casas por instituciones protectoras. Las instituciones protectoras de animales podrán instalar casas albergues, recibiendo del Estado, los ayuntamientos y juntas de distritos municipales toda la ayuda económica y material posible para el ejercicio de sus fines.
