@@ -1,0 +1,1 @@
+Artículo 1. Se autoriza a utilizar parte de los sesenta (60) metros de la franja marina, dentro de la Parcela No.23-A-1-Ref., del Distrito Catastral No.10/2, del municipio de Higüey, provincia La Altagracia, donde se encuentra ubicado el Hotel Dominicus Beach (Viva Wyndham Resorts).
