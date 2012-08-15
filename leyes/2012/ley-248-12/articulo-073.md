@@ -1,0 +1,1 @@
+Artículo 73.- Deber de informar.- Es un deber de toda persona informar a las autoridades sobre la existencia en lugares públicos de animales realengos o enfermos o recogerlos y depositarlos en las casas albergues públicas o privadas.
