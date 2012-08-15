@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Las condiciones financieras de dicha facilidad serán similares a las otorgadas al gobierno central para igual plazo de repago, de conformidad con las condiciones del mercado, y se requerirá de la aprobación del Ministerio de Hacienda.
