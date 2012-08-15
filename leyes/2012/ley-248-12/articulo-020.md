@@ -1,0 +1,1 @@
+Artículo 20.- Derechos. Todo animal de carga y tiro, o empleado para cualquier otro tipo de trabajo, tiene derecho a una limitación en la intensidad y el tiempo de trabajo que procure el mantenimiento de su salud, a una alimentación que le permita recuperar las energías y al reposo en condiciones adecuadas.

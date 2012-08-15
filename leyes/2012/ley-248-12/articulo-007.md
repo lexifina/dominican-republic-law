@@ -1,0 +1,1 @@
+Artículo 7.- Obligaciones del Estado frente a instituciones. Es obligación del Estado prestar toda la ayuda y colaboración necesaria a las instituciones protectoras de animales reconocidas, a los fines de lograr la optimización y objetivos en el cumplimiento de sus fines y de esta ley.
