@@ -1,0 +1,1 @@
+ARTÍCULO 4. Proceso de Evaluación del Desempeño Institucional. La Evaluación del Desempeño Institucional es un proceso constante sustentado en instrumentos técnicos, válidos, confiables y efectivos, y abarca todos los aspectos que propendan a la mejora continua del desempeño de las instituciones.
