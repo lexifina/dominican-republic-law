@@ -1,0 +1,1 @@
+Artículo 77.- Destino de multas.- De los recursos provenientes de las multas impuestas por la violación a esta ley, debe ser destinado un veinte por ciento (20%) a las organizaciones de protección animal, repartidas de forma equitativa.
