@@ -1,0 +1,1 @@
+ARTÍCULO 2: El Patronato de la Plaza Artesanal Don Miguel Seijas Herrero tendrá bajo su responsabilidad la distribución, formalización de contratos y la creación de un reglamento para su funcionamiento.
