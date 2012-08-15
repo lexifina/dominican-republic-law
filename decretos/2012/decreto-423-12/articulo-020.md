@@ -1,0 +1,1 @@
+ARTÍCULO 20. Consecuencias del proceso. La Evaluación del Desempeño Institucional tiene como consecuencia la vinculación de sus resultados con el sistema de incentivos desarrollado en las instituciones participantes para fortalecer los compromisos individuales de mejora continua de la administración pública.
