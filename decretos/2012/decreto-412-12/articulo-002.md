@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Comisión creada para tales fines, preparará, organizará y coordinará los actos y festejos apropiados, así como las publicaciones que estime pertinentes para que en la conciencia colectiva de los dominicanos se valore en su justa dimensión los aportes que el gobierno del profesor Juan Bosch hizo a la democracia dominicana y latinoamericana.
