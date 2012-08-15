@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para conmemorar esa efeméride nacional con el mayor esplendor posible, la Comisión creada para tales fines preparará, organizará y coordinará los actos y festejos apropiados, así como las publicaciones que estime necesarias.
