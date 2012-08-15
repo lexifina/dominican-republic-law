@@ -1,0 +1,1 @@
+Artículo 70.- Obligación de recoger animales muertos. Es obligación del Ayuntamiento del Distrito Nacional, los ayuntamientos de los municipios y las juntas de distritos municipales, recoger a los animales muertos que se encuentren en las vías o lugares públicos, tratarlos con respeto y proceder a la exhumación de su cuerpo de forma adecuada.

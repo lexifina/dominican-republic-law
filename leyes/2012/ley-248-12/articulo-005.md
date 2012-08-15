@@ -1,0 +1,1 @@
+Artículo 5.- Obligaciones. El Estado, a través del Ministerio de Salud Pública y Asistencia Social, está en la obligación de crear y promover planes y programas educativos orientados a inculcar en los ciudadanos el respeto a la vida y los derechos de los animales.
