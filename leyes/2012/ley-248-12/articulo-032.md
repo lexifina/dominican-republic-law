@@ -1,0 +1,1 @@
+Artículo 32.- Prohibición de procedimientos de crueldad para el traslado. Para la movilización de animales no se deben emplear golpes, instrumentos punzo cortantes, elementos ardientes, fuego, agua hirviendo, ácidos u otros que causen daño al animal.
