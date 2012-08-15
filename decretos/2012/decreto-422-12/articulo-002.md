@@ -1,0 +1,3 @@
+ARTÍCULO 2.- Se modifica el Artículo 6, del Decreto No.30-03, de fecha 14 de enero del año 2003, para que se lea y rija de la manera siguiente:
+
+“ARTÍCULO 6.- Se autoriza al Ayuntamiento de Puerto Plata, a vender al señor Alejandro Álvarez, un solar que mide 261.56 metros cuadrados, ubicado dentro del ámbito de la Parcela No.3, del Distrito Catastral No.9, del municipio de Puerto Plata, con los siguientes linderos: al Norte, Antonio Álvarez; al Sur, solar municipal con 10.10 ML; al Este, su frente con 8.40 ML; y al Oeste, Club Acuático Gregorio Luperón, por la suma de veintidós mil doscientos treinta y dos pesos con 60/100 (RD$22, 232.60).”
