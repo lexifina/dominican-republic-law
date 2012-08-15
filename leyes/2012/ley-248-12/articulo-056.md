@@ -1,0 +1,1 @@
+Artículo 56.- Record de experimento. De cada experimento que se realice utilizando un animal, se debe llevar un récord que indique con precisión el procedimiento utilizado y el estado o condición del animal.
