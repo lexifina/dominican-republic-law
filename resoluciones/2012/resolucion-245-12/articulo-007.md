@@ -1,0 +1,7 @@
+Artículo 7 Reconocimiento de certificados
+
+1. Los certificados de aeronavegabilidad, los certificados de aptitud y las licencias expedidos o convalidados por cualquiera de las Partes y vigentes, serán reconocidos como válidos por las demás Partes para explotar los servicios convenidos, a condición de que los requisitos de acuerdo con los cuales se hayan expedido o convalidado dichos certificados y licencias, sean iguales o superiores a las normas mínimas establecidas en cumplimiento del Convenio.
+
+2. En caso de que los privilegios o las condiciones de las licencias y los certificados mencionados en el Párrafo 1 anterior, expedidos por las autoridades aeronáuticas de cualquiera de las Partes a una persona o a una línea aérea designada o respecto de una aeronave utilizada en la explotación de los servicios convenidos, permitan una diferencia respecto de las normas mínimas establecidas en virtud del Convenio y que dicha diferencia haya sido notificada a la Organización de Aviación Civil Internacional (OACI), las demás Partes pueden pedir que se celebren consultas entre las autoridades aeronáuticas con miras a aclarar la práctica de que se trata.
+
+3. No obstante, cada Parte se reserva el derecho de no reconocer, por lo que respecta a los vuelos sobre su propio territorio o el aterrizaje en el mismo, los certificados de aptitud y las licencias otorgadas a sus nacionales por las demás Partes.
