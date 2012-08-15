@@ -1,0 +1,1 @@
+Artículo 1.- Se crea el Comité Nacional de Biodiversidad, como organismo multisectorial e interinstitucional para el impulso e implementación de la Estrategia Nacional de Conservación y Uso Sostenible de la Biodiversidad y su Plan de Acción, así como asesorar en la toma de medidas y decisiones en relación a la conservación de la biodiversidad en la República Dominicana.
