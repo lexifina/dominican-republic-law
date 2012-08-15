@@ -1,0 +1,1 @@
+ARTÍCULO 1. Quedan derogados los literales b), c), d), e), f) y g), del Artículo 1, del Decreto No.268-11, del 25 de abril de 2011, y, por vía de consecuencia, quedan excluidas de la declaratoria de utilidad dispuesta en el referido decreto, las porciones de terrenos indicadas en los literales citados en el presente artículo.
