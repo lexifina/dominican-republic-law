@@ -1,0 +1,3 @@
+ARTÍCULO 1. Objeto. Este decreto instituye el Reglamento que crea y regula el Sistema de Evaluación de Desempeño Institucional, atendiendo a las disposiciones de la Ley No.4108, de Función Pública y muy especialmente, al Numeral 15, del Artículo 8, definido como el conjunto de prácticas, procesos e indicadores cuantitativos y cualitativos que permiten obtener información oportuna y confiable acerca de los resultados de la gestión administrativa de las instituciones públicas y de su capital institucional.
+
+PÁRRAFO ÚNICO: El presente Reglamento establece las normas básicas que regulan el Sistema de Evaluación del Desempeño Institucional, con estricto apego a las disposiciones y excepciones señaladas en la propia Ley No.41-08.
