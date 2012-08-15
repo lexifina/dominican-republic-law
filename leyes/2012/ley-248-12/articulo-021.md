@@ -1,0 +1,1 @@
+Artículo 21.- Protección del lomo. Todo animal empleado en cualquier tipo de trabajo de carga o tiro, se le debe atar y sujetar con el debido cuidado y proteger el lomo con los implementos adecuados que impidan que la carga, el arado o la carreta le haga más daño de lo debido, generen sufrimientos y provoquen heridas.
