@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para conmemorar tan trascendente efeméride nacional con el mayor esplendor posible, la Comisión creada para tales fines preparará, organizará y coordinará los actos y festejos apropiados, así como las publicaciones que estime pertinentes sobre la gesta restauradora y los héroes civiles y militares que hicieron posible la Restauración de la República Dominicana.
