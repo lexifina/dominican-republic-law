@@ -1,0 +1,1 @@
+ARTÍCULO 11. Responsabilidad de la Evaluación Anual y Especial. El proceso de Evaluación del Desempeño Institucional Anual y el Especial, es responsabilidad conjunta de la institución a evaluar y del Ministerio de Administración Pública, en calidad de órgano rector del mismo.
