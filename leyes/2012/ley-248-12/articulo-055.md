@@ -1,0 +1,1 @@
+Artículo 55.- Anestesia para el experimento. Antes de cualquier experimento, el animal debe estar anestesiado, de forma que no perciba dolor o sufrimiento, debiendo ser curado y alimentado de forma adecuada al terminar la operación.
