@@ -1,0 +1,3 @@
+ARTÍCULO 3.- Se modifica el Artículo 3, del Decreto No.503-02, de fecha 2 de julio del año 2002, para que se lea y rija de la manera siguiente:
+
+“ARTÍCULO 3.- Se autoriza al Ayuntamiento de Santiago, a vender al señor Luis Alfonso Reyes Jiménez, un solar que mide 764.00 metros cuadrados, ubicado dentro del solar municipal No.5-A, manzana No.5, antes 2, solar No.12, manzana No.876, del Distrito Catastral No.1, del municipio de Santiago, con los siguientes linderos: al Norte, Solar Municipal No.5-C; al Sur, solar municipal con 4; al Este, calle B; y al Oeste, solar municipal No.5-3, por la suma de doscientos veintisiete mil doscientos noventa pesos con 60/100 (RD$227, 290.00).”
