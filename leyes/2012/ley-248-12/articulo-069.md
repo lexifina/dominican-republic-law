@@ -1,0 +1,1 @@
+Artículo 69.- Policía animal. La Policía Nacional, el Ayuntamiento del Distrito Nacional, los ayuntamientos y las juntas de los distritos municipales podrán crear unidades de policía animal, que contribuyan y participen en el rescate y cuidado de animales.
