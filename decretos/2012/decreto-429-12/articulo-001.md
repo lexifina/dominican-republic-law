@@ -1,0 +1,1 @@
+ARTÍCULO 1.-. Se autoriza al Teniente Coronel Freddy R. Soto Thorman, E.N. (DEM), para que pueda aceptar y usar la Medalla al Mérito “Distintivo de la Conferencia de las Fuerzas Armadas Centroamericanas, en la sede de la (CFAC).
