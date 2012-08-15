@@ -1,0 +1,1 @@
+Artículo 78. Casas albergues conjuntas.- El Ayuntamiento del Distrito Nacional, los ayuntamientos de los municipios y las juntas de distritos municipales, podrán instalar casas albergues de animales de forma conjunta con organizaciones locales o nacionales de protección animal, destinando fondos para sus operaciones.
