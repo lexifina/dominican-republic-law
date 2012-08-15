@@ -1,0 +1,1 @@
+Artículo 8.- Obligación de vacunar animales. Es obligación del Estado, a través del Ministerio de Salud Pública y Asistencia Social, crear programas periódicos, según las normas nacionales e internacionales, de vacunación de animales domésticos o de trabajo, contra la rabia y otras enfermedades dañinas para los animales y el hombre.
