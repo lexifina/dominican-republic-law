@@ -1,0 +1,1 @@
+Artículo 14.- Atención en los albergues. Todos los animales llevados a una casa albergue deben recibir las atenciones que ameriten, que incluyen: cuidados veterinarios, higienización, alimentación, vacunación y una protección general que aporte al bienestar del animal.
