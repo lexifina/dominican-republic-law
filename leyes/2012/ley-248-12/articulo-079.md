@@ -1,0 +1,1 @@
+Artículo 79.- Mancomunidad de casas albergues. Los ayuntamientos de municipios cercanos y los distritos municipales pertenecientes a municipios, podrán crear casas albergues mancomunadas o comunes, que brinden atención a los animales de un territorio específico.

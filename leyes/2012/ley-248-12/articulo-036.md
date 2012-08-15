@@ -1,0 +1,1 @@
+Artículo 36.- Transporte de Aves o animales pequeños. El traslado de aves o cualquier otro animal pequeño debe hacerse en cajas, huacales o jaulas que tengan amplitud y ventilación, que no permitan que los animales se maltraten o se causen daños.

@@ -1,0 +1,1 @@
+Artículo 53.- Experimentación sin daños. Toda experimentación con animales vivos se realizará sin que el proceso no provoque sufrimiento físico, sicológico o que induzca a la lesión o muerte del animal.
