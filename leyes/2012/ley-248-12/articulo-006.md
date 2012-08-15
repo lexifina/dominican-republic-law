@@ -1,0 +1,1 @@
+Artículo 6.- Obligaciones de los ayuntamientos. El Ayuntamiento del Distrito Nacional, los ayuntamientos de los municipios y las juntas de distritos municipales, están en la obligación de apoyar los planes y programas estatales dirigidos a la protección de los animales y crear las bases para la instalación de centros de cuidado de animales en el ámbito de su territorio.

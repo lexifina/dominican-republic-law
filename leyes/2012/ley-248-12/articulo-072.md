@@ -1,0 +1,1 @@
+Artículo 72.- Captura de animales. El Ministerio de Salud Pública y Asistencia Social, el Ayuntamiento del Distrito Nacional, los ayuntamientos de los municipios y las juntas de distritos municipales deben capturar los animales realengos o enfermos de forma cotidiana y sistemática.

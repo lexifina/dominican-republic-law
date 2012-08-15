@@ -1,0 +1,1 @@
+Artículo 71.- Albergue de animales en centros privados. Las asociaciones protectoras de animales reconocidas, pueden habilitar casas albergues destinadas al cuidado de los animales, observando lo establecido en esta ley y su reglamento.

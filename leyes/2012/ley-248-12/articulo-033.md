@@ -1,0 +1,1 @@
+Artículo 33.- Carga y descarga de los animales. La carga y descarga de los animales debe realizarse con medidas que aseguren la salud del animal, empleando rampas, puentes fuertes y amplios con apoyos para ascenso o descenso.
