@@ -1,0 +1,1 @@
+Artículo 4.- Protección de derechos. Es obligación del Estado salvaguardar los derechos de los animales y su igualdad ante la vida y protegerlos contra el desprecio, el irrespeto, la desatención, el descuido, el abandono, el maltrato y la crueldad a que son sometidos, prohijando el cuidado de las especies y su hábitat.
