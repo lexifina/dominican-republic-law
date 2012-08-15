@@ -1,0 +1,1 @@
+Artículo 26.- Alimentación. Los animales empleados en carga o tiro tienen que ser alimentados de forma recurrente, sin que pase un espacio de tiempo superior a las cinco horas consecutivas sin alimentación y agua.
