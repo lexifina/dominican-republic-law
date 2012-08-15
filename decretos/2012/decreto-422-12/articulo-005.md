@@ -1,0 +1,3 @@
+ARTÍCULO 5.- Se modifica el Artículo 4, del Decreto No.1188-01, de fecha 14 de diciembre del año 2001, para que se lea y rija de la manera siguiente:
+
+“ARTÍCULO 4.- Se autoriza al Ayuntamiento de Bayaguana, provincia Monte Plata, a vender al señor Nelson William Mejía Marte, un solar que mide 7.71 tareas, manzana catastral No.2, del Distrito Catastral No.10, del municipio de Bayaguana, con los siguientes linderos: al Norte, señor Emilio Santana; al Sur, señor Julio de la Cruz; al Este, señor Julio de la Cruz; y al Oeste, señor Julio de la Cruz, por la suma de treinta y ocho mil trescientos cincuenta pesos con 00/100 (RD$38,350.00).”
