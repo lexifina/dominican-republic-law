@@ -1,0 +1,1 @@
+Artículo 65.- Sanción por maltratos. Toda persona que violente lo que establecen los artículos 25, 28, 55 y 60 será castigada con prisión de entre tres (3) a seis (6) meses y multa entre diez (10) a veinte (20) salarios mínimos establecidos por la Tesorería de la Seguridad Social.

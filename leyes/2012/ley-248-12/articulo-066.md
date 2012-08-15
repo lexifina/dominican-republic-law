@@ -1,0 +1,1 @@
+Artículo 66.- Sanción por crueldad. Toda persona que violente lo que establecen los artículos 30, 32, 46, 50, 53 y 61, será castigada con prisión de entre seis (6) meses a un (1) año y multa de veinte y cinco (25) a cincuenta (50) salarios mínimos establecidos por la Tesorería de la Seguridad Social.
