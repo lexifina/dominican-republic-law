@@ -1,0 +1,1 @@
+Artículo 38.- Exhibición y venta de animales. La exhibición y venta de los animales se realizarán en los locales y establecimientos autorizados para ello, que cuenten con todas las condiciones para su cuidado, alimentación, protección, higiene, sanidad y seguridad.
