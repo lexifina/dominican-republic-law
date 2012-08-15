@@ -1,0 +1,1 @@
+Artículo 64.- Sanción por negligencia. Toda persona que violente lo que establecen los artículos 17, 18, 19, 26, 31, 33, 34, 35, 36, 37, 40, 47 y 59 de esta ley, será castigada con prisión de uno (1) a tres (3) meses y una multa de cinco (5) a diez (10) salarios mínimos establecidos por la Tesorería de la Seguridad Social.
