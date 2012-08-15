@@ -1,0 +1,1 @@
+Artículo 82.- Obligaciones de entidades del Estado. El Estado, el Ayuntamiento del Distrito Nacional, los ayuntamientos de los municipios y las juntas de distritos municipales, están en la obligación de promover las disposiciones de esta ley y la eliminación del uso de animales en trabajos de acarreo de productos y bienes en los pueblos, ciudades y zonas urbanas.
