@@ -1,0 +1,1 @@
+Artículo 52.- Permisibilidad de experimentación. Se permite la experimentación con animales vivos, siempre que dicho proceso genere avances médicos, científicos y técnicos, necesarios para el control, prevención, diagnóstico o tratamiento de enfermedades que afecten al hombre o al animal.
