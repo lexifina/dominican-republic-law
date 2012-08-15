@@ -1,0 +1,5 @@
+Artículo 29 - Organizaciones Miembros de la FAO
+
+29.1. Cuando una Organización Miembro de la FAO deposite un instrumento de ratificación, aceptación, aprobación o adhesión del presente Tratado, la Organización Miembro, con arreglo a lo dispuesto en el Artículo 11.7 de la constitución de la FAO, notificará cualquier cambio en la distribución de competencias de su declaración de competencia presentada en virtud del Artículo 11.5 de la constitución de la FAO que sea necesario a la vista de su aceptación del presente Tratado. Cualquier Parte Contratante del presente Tratado podrá, en cualquier momento, solicitar de una Organización Miembro de la FAO que es Parte Contratante del Tratado que informe sobre quién, entre la Organización Miembro y sus Estados Miembros, es responsable de la aplicación de cualquier asunto concreto regulado por el presente Tratado. La Organización Miembro proporcionará esta información dentro de un tiempo razonable.
+
+29.2. Los instrumentos de ratificación, aceptación, aprobación, adhesión o denuncia que deposite una Organización Miembro de la FAO no se considerarán adicionales a los depositados por sus Estados Miembros.
