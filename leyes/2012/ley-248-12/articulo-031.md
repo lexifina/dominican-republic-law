@@ -1,0 +1,1 @@
+Artículo 31.- Traslado de los animales. El traslado de animales por acarreo o en cualquier tipo de vehículo, debe realizarse durante un tiempo prudente que no afecte la salud de los animales, aportando de forma periódica, la alimentación, agua y el descanso que necesiten.
