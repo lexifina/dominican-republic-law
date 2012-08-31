@@ -1,0 +1,1 @@
+Artículo 10.- Estructura, Procedimientos y otros Aspectos. Para la definición de la estructura, procedimientos, descripción y perfiles de puestos y demás procesos técnicos a implementar para su buen funcionamiento, la Dirección General de Ética e Integridad Gubernamental solicitará el apoyo del Ministerio de Administración Pública.
