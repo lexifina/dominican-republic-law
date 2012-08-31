@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Dependencia Jerárquica. La coordinación, administración y ejecución del Programa de los CTC, bajo la línea de trabajo de “PROGRESANDO CON SOLIDARIDAD”, estará a cargo de la Dirección General de “PROGRESANDO CON SOLIDARIDAD”.
