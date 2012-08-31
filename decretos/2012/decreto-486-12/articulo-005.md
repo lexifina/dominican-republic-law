@@ -1,0 +1,1 @@
+Artículo 5. Atribuciones de la Dirección General de Ética e Integridad Gubernamental. Será el órgano rector en los temas de ética e integridad de la Administración Pública, así como del Acceso a la Información Pública, con mandato expreso de asegurar la aplicación y el cumplimiento de la Ley No. 200-04, su reglamentación y las normativas vinculadas.
