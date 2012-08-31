@@ -1,0 +1,3 @@
+ARTICULO 3.- La Dirección General de Comunicación (DICOM) estará dirigida por un Director General de Comunicación, designado por Decreto del Poder Ejecutivo, quien tendrá la responsabilidad de coordinar las políticas de comunicación del gobierno y sus instituciones centralizadas y descentralizadas, de la gestión del Sistema de Comunicación Gubernamental (SICOM) y servir de portavoz del gobierno.
+
+PÁRRAFO: La Dirección General de Comunicación (DICOM), contará con un Subdirector General de Comunicación, nombrado por Decreto del Poder Ejecutivo, quien ejercerá las funciones que le asigne el Reglamento Operativo.
