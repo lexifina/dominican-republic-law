@@ -1,0 +1,1 @@
+ARTICULO 11.- Sede. El Programa “PROGRESANDO CON SOLIDARIDAD” tendrá su sede en el Distrito Nacional, pudiendo establecer representaciones en el resto de la geografía nacional, según las necesidades del Programa.
