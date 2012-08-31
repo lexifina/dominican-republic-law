@@ -1,0 +1,1 @@
+ARTÍCULO 14.- Los titulares de los órganos de la Administración Central y de los Organismos Autónomos y Descentralizados instituidos por leyes, adoptarán las medidas necesarias a fin de que el personal bajo su dependencia conozca el contenido y alcance de las prohibiciones y demás prescripciones contenidas en este Decreto.
