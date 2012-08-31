@@ -1,0 +1,1 @@
+ARTÍCULO 11.- Queda prohibida la asignación y el uso de tarjetas de crédito a los funcionarios de alto nivel establecidos en este Decreto, con excepción de los puestos correspondientes al Presidente y Vice-Presidente de la República, Ministros y Directores o Administradores Generales de los organismos autónomos y descentralizados instituidos por leyes.
