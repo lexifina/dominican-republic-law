@@ -1,0 +1,3 @@
+ARTICULO 1.- Objeto. Se transfiere el Programa “PROGRESANDO”, actualmente bajo la dirección y ejecución del Despacho de la Primera Dama, a la Red de Protección Social, como instrumento que articulará y coordinará sus acciones como parte de la estrategia de reducción de la pobreza y de estímulo al desarrollo humano.
+
+PARRAFO: El Programa “PROGRESANDO” operará y se articulará en coordinación con el Programa “SOLIDARIDAD”, focalizando su accionar en la creación de capital humano y capital social, como parte del reforzamiento de la estrategia de reducción de la pobreza y de generación de bienestar en las familias en situación de extrema pobreza.
