@@ -1,0 +1,3 @@
+ARTICULO 1.- Se crea la Dirección General de Comunicación (DICOM), de la Presidencia de la República, bajo la dependencia del Ministerio de la Presidencia, la cual tendrá a su cargo la coordinación de las políticas de comunicación y la función de portavoz del gobierno, así como la integración de los Gabinetes Sectoriales de Comunicación en una única estructura. La Dirección General de Comunicación es la entidad rectora del Sistema de Comunicación Gubernamental (SICOM).
+
+PARRAFO.- A partir de la publicación del presente decreto los recursos presupuestados, los bienes y estructura de la Dirección de Información, Publicidad y Prensa de la Presidencia y el Centro de Información Gubernamental, quedan traspasados a la Dirección General de Comunicación.
