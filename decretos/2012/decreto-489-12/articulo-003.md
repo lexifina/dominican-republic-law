@@ -1,0 +1,1 @@
+ARTICULO 3.- El Programa de los CTC, contará con una estructura orgánica funcional adecuada para el desarrollo de sus funciones, que se definirá en el Manual Operativo del Programa que será presentado por el Director General de “PROGRESANDO CON SOLIDARIDAD”, con la asistencia del Equipo Técnico del Gabinete de Política Social, al Coordinador del Gabinete, para su aprobación.
