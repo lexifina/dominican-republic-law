@@ -1,0 +1,3 @@
+ARTICULO 8.- Financiamiento del Programa. Los gastos operativos del Programa “PROGRESANDO CON SOLIDARIDAD” se financiarán con los recursos de la Tesorería Nacional, donaciones y/o préstamos de organismos internacionales que le asigne la Ley de Gastos Públicos en cada ejercicio fiscal.
+
+PARRAFO: A partir del presente decreto los fondos del presupuesto actual del Programa “PROGRESANDO”, en su nivel de ejecución actual a través del Despacho de la Primera Dama, serán transferidos y pasan bajo la responsabilidad de la Dirección de “PROGRESANDO CON SOLIDARIDAD”, instituida por el presente Decreto y que la incorpora a la Red de Protección Social.
