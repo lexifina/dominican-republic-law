@@ -1,0 +1,1 @@
+ARTÍCULO 15.- Se exhorta a los Poderes Legislativo y Judicial, a los órganos y entes constitucionales, así como a los entes de la Administración Local, a que adopten medidas de austeridad en sus respectivos ámbitos de competencia.
