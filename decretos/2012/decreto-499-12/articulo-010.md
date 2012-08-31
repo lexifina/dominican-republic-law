@@ -1,0 +1,1 @@
+ARTÍCULO 10.- Los cargos de altos nivel contemplados en la Ley de Función Pública, tendrán asignado un monto correspondiente al quince por ciento (15%) del salario o sueldo base, destinado para combustible. Esta limitación no aplica para los cargos de Presidente y Vicepresidente de la República.
