@@ -1,0 +1,3 @@
+ARTICULO 1.- Objeto. Se transfiere el Programa de “Centros Tecnológicos Comunitarios” (CTC), actualmente bajo la dirección y ejecución del Despacho de la Primera Dama, a la Red de Protección Social del Gabinete Social, como una herramienta que articulará y coordinará sus acciones como parte de la estrategia de reducción de la pobreza y de estímulo para la creación de capital humano y social.
+
+PARRAFO I: El Programa de los CTC, operará y articulará como parte de la línea de trabajo de “PROGRESANDO CON SOLIDARIDAD”, focalizando su accionar en la creación de habilidades y capacidades, relacionadas con las tecnologías de la información y comunicación (TIC).
