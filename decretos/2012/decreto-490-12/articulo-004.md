@@ -1,0 +1,1 @@
+ARTICULO 4.- La Dirección General de Comunicación dispondrá de un plazo de noventa (90) días, para someter un Reglamento Operativo al Presidente de la República, a través del Ministro de la Presidencia.
