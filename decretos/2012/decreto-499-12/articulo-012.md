@@ -1,0 +1,1 @@
+ARTÍCULO 12.- Los titulares de las instituciones serán responsables de vigilar el estricto cumplimiento de las disposiciones contenidas en este Decreto en relación a su Ministerio o entidad, a los órganos de su dependencia jerárquica, así como de los organismos autónomos que estén sometidos a su vigilancia.
