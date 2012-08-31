@@ -1,0 +1,1 @@
+ARTÍCULO 7.- En lo que resta del presente año, se prohíben las remodelaciones de despachos de funcionarios y la compra de mobiliario. Se exceptúan los casos de nuevas construcciones y las reparaciones menores.
