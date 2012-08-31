@@ -1,0 +1,3 @@
+ARTICULO 7.- Criterios de Elegibilidad. Serán familias beneficiarias del Programa “PROGRESANDO CON SOLIDARIDAD” sólo aquellas que hayan sido identificadas, censadas y clasificadas como familias beneficiarias por el Sistema Único de Beneficiarios (SIUBEN), de acuerdo a su condición socioeconómica.
+
+PARRAFO: Las familias incorporadas al Programa “PROGRESANDO” durante su ejecución a través del Despacho de la Primera Dama y que no hayan sido censadas por el Sistema Único de Beneficiarios (SIUBEN), serán incluidas en la base de datos del SIUBEN, tomando en cuenta todos los requerimientos para calificación de la condición socioeconómica de las familias.
