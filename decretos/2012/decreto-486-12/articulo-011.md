@@ -1,0 +1,1 @@
+Artículo 11.- Reglamento de Aplicación. Para regular sus operaciones, la Dirección General de Ética e Integridad Gubernamental deberá presentar a la consideración del Poder Ejecutivo, en un plazo de sesenta (60) días a partir de la promulgación del presente Decreto, el Reglamento Operativo que regulará su funcionamiento.
