@@ -1,0 +1,1 @@
+ARTÍCULO 2.- A los fines de mantener el nivel de gasto del gobierno ajustado a las apropiaciones presupuestarias institucionales, se prohíbe que las entidades públicas centralizadas y descentralizadas comprometan gastos sin contar con las correspondientes apropiaciones presupuestarias consignadas en las cuotas periódicas de compromisos aprobadas por el Ministerio de Hacienda.
