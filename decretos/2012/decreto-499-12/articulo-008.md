@@ -1,0 +1,1 @@
+ARTÍCULO 8.- Se ordena al Ministerio de Hacienda a levantar un inventario y establecer las políticas necesarias para la evaluación de la factibilidad de la venta de los vehículos de lujo y de alto consumo de propiedad estatal.
