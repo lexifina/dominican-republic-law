@@ -1,0 +1,3 @@
+ARTICULO 2.- El gobierno, en lo sucesivo, teniendo en cuenta la ampliación y finalidad de las estrategias de desarrollo y superación de pobreza e indigencia, ejecutadas por los programas “PROGRESANDO” y “SOLIDARIDAD”, los ha articulado desde el punto de vista administrativo, operativo y comunicacional, bajo la denominación de “PROGRESANDO CON SOLIDARIDAD”; como una manera de integrar la línea de trabajo de los programas “PROGRESANDO” y “SOLIDARIDAD”.
+
+PARRAFO: Como resultado de la integración y articulación de los programas “PROGRESANDO” y “SOLIDARIDAD”, a la Dirección General que dirigirá ambos programas, se le denominará: Dirección General del Programa “PROGRESANDO CON SOLIDARIDAD”.
