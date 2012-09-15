@@ -1,0 +1,1 @@
+ARTÍCULO 117.- Cuando la cotización se hiciere en moneda extranjera, el importe de la garantía se calculará sobre la base del tipo de cambio vendedor del BANCO CENTRAL DE LA REPÚBLICA DOMINICANA vigente al cierre del día anterior a la fecha de constitución de la garantía.
