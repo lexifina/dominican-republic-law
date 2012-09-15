@@ -1,0 +1,1 @@
+ARTÍCULO 9.- La señora Thelma María Eusebio, queda designada Directora General de la Unidad de Electrificación Rural y Suburbana (UERS), en adición a sus funciones de Miembro del Consejo de Administración de la misma.
