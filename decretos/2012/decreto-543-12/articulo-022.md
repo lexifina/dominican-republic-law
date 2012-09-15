@@ -1,0 +1,1 @@
+ARTÍCULO 22.- Las personas físicas o jurídicas extranjeras que resultaren adjudicatarias en un procedimiento de compra o contratación deberán solicitar su Registro de Proveedores del Estado en un plazo no mayor de 10 días hábiles a partir de la fecha de notificación de adjudicación. Pasado este plazo, quedarán excluidas del proceso sin más trámite.

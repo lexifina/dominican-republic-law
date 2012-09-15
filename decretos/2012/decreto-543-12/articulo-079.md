@@ -1,0 +1,1 @@
+ARTÍCULO 79.- No se realizará ninguna gestión, debate o intercambio de opiniones entre funcionarios de la jurisdicción o Entidad Contratante e interesados en participar en la contratación, fuera de los mecanismos expresamente previstos, a los que tendrán igual acceso todos los interesados. La violación a la prohibición establecida dará lugar a las sanciones que correspondan.
