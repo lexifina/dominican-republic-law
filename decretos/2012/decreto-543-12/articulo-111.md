@@ -1,0 +1,1 @@
+ARTÍCULO 111.- Garantías. Para garantizar el fiel cumplimiento de sus obligaciones los oferentes, adjudicatarios y contratistas deberán constituir garantías en las formas y por los montos establecidos en el presente Reglamento.

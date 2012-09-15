@@ -1,0 +1,1 @@
+ARTÍCULO 17.- La Dirección General de Contrataciones Públicas rechazará la inscripción de los solicitantes que al momento de solicitarla, se encuentren en alguna de las situaciones previstas en el Artículo No. 14, de la Ley de Compras y Contrataciones Públicas.
