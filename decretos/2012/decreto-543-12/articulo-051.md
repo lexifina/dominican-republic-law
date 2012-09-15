@@ -1,0 +1,1 @@
+ARTÍCULO 51.- La unidad responsable de la organización, conducción y ejecución del proceso de compras menores, es la Dirección Administrativa-Financiera o su equivalente, de la Entidad Contratante, previa autorización de la máxima autoridad ejecutiva.
