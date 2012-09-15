@@ -1,0 +1,1 @@
+ARTÍCULO 57.- Para los casos de contrataciones de bienes y servicios por montos inferiores al umbral mínimo establecido para las compras menores, se podrán realizar las mismas en forma directa sin más formalidad que la obtención de una cotización a través de cualquier medio, ya sea carta, correo electrónico, fax, etc.
