@@ -1,0 +1,1 @@
+ARTÍCULO 131.- La declaración de interés público de la iniciativa no generará obligaciones a cargo del Estado dominicano, el cual en ningún caso estará obligado a rembolsar gastos ni honorarios al autor del proyecto.
