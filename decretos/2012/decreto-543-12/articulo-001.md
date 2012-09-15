@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Las disposiciones del presente Reglamento tienen por objeto regular la aplicación de la Ley núm. 340-06, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones, del 18 de agosto de 2006, modificada por la Ley núm. 449-06, del 6 de diciembre de 2006.
