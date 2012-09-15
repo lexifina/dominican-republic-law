@@ -1,0 +1,1 @@
+ARTÍCULO 70.- Pliego de condiciones. La Entidad Contratante deberá usar los modelos estándar de Pliego de Condiciones emitidos por la Dirección General de Contrataciones Públicas, que es el Órgano Rector del Sistema.
