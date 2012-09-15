@@ -1,0 +1,1 @@
+ARTÍCULO 124.- Recepción y gerenciamiento de contrato. El encargado de almacén y suministro debe recibir los bienes de manera provisional, hasta tanto verifique que los mismos corresponden con las características técnicas de los bienes adjudicados.
