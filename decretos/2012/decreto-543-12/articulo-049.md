@@ -1,0 +1,1 @@
+ARTÍCULO 49.- De las compras menores. El objetivo del procedimiento de compras menores es realizar las compras y contrataciones de bienes y servicios bajo un procedimiento simplificado, que permita eficientizar las compras sin vulnerar los principios establecidos en la ley.
