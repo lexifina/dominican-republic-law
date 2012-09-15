@@ -1,0 +1,1 @@
+ARTÍCULO 58.- En el caso de las contrataciones de obras por montos inferiores al umbral mínimo establecido para la comparación de precios, deberá utilizarse el procedimiento por comparación de precios.
