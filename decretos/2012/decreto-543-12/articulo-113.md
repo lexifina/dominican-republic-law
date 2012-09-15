@@ -1,0 +1,1 @@
+ARTÍCULO 113.- Cuando se soliciten las citadas garantías el Pliego de Condiciones/Especificaciones Técnicas o Términos de Referencia deberán establecer el monto, plazo de vigencia y la moneda en que deberán constituirse las mismas.
