@@ -1,0 +1,1 @@
+ARTÍCULO 65.- La invitación a participar en un procedimiento por comparación de precios deberá efectuarse mediante una amplia convocatoria en el Portal Administrado por el Órgano Rector y en el portal institucional. El plazo de antelación entre el momento de efectuarse la invitación y la fecha fijada para la apertura no será inferior a cinco (5) días hábiles.
