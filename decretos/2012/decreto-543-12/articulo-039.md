@@ -1,0 +1,1 @@
+ARTÍCULO 39.- Las entidades contratantes que se encuentren dentro del ámbito de aplicación de la Ley de Compras y Contrataciones y del presente Reglamento, deberán sujetarse a las normas y procedimientos descritos en los manuales de procedimientos emitidos por el Órgano Rector para la realización de la licitación pública.
