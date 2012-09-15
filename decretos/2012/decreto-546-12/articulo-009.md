@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Se exhorta e invita a los organismos de cooperación internacional multilateral y bilateral, a brindar su apoyo al Plan Nacional de Alfabetización “Quisqueya Aprende Contigo”, y a coordinar sus aportes con el Ministerio de la Presidencia.
