@@ -1,0 +1,1 @@
+ARTÍCULO 8.- Quedan derogados los Decretos que designen al Presidente y a los Miembros del Consejo de Administración de la Empresa de Generación Hidroeléctrica Dominicana (EGEHID), que hayan sido dictados con anterioridad a esta disposición.
