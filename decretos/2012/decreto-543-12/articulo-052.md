@@ -1,0 +1,1 @@
+ARTÍCULO 52.- Las entidades contratantes sujetas a la Ley de Compras y Contrataciones y del presente Reglamento, deberán cumplir las normas y procedimientos descritos en los manuales de procedimientos emitidos por el Órgano para la realización de la compra menor.
