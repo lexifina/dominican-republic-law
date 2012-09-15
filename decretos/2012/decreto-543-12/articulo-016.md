@@ -1,0 +1,1 @@
+ARTÍCULO 16.- La Dirección General de Contrataciones Públicas verificará si la documentación aportada por el solicitante cumple con las exigencias requeridas. Si existe incumplimiento o defecto, concederá un plazo de 5 días hábiles para que lo subsane.
