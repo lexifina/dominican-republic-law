@@ -1,0 +1,1 @@
+ARTICULO 13.- El Plan Nacional de Alfabetización se llevará a cabo con un método principal, preferiblemente de comprobada efectividad a nivel nacional e internacional. Los contenidos técnicos pedagógicos de los materiales e insumos requeridos, serán debidamente adecuados a la realidad nacional y al marco legal vigente.
