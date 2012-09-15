@@ -1,0 +1,1 @@
+ARTÍCULO 56.- El Comité de Compras y Contrataciones, una vez concluido el período de puja, de ser el caso, adjudicará o declarará desierto el procedimiento, mediante resolución administrativa debidamente motivada.
