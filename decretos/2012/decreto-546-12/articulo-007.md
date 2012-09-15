@@ -1,0 +1,1 @@
+ARTÍCULO 7.- La Junta Nacional de la Alfabetización promoverá la más amplia participación de todos los sectores del Estado y de la Sociedad, en el Plan Nacional de Alfabetización “Quisqueya Aprende Contigo”, en el marco del Plan Nacional.
