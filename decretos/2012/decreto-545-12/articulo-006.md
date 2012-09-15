@@ -1,0 +1,1 @@
+ARTÍCULO 6.- Quedan derogados el Decreto núm. 27-01, del 8 de enero del 2001; el Decreto núm. 231-09, del 14 de marzo de 2009; el Decreto núm. 22-98, del 12 de enero de 1998; el Decreto núm. 420-02, del 6 de junio de 2002, y el Decreto núm. 1154-04, del 9 de septiembre del 2004.
