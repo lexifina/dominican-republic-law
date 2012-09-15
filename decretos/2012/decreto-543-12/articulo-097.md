@@ -1,0 +1,1 @@
+ARTÍCULO 97.- La Unidad Operativa de Compras y Contrataciones generará el reporte preliminar de lugares ocupados y el estudio de precios y lo remitirá a los peritos para la evaluación de ofertas económicas “Sobre B”.
