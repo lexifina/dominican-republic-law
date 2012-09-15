@@ -1,0 +1,1 @@
+Artículo 9. El Administrador del Patronato deberá someter el presupuesto anual del Patronato al Ministro de Deportes y Recreación para su aprobación, a los fines de ser incluido en la Ley de Gastos Públicos dentro de las partidas del Ministerio.
