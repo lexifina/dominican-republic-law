@@ -1,0 +1,1 @@
+ARTÍCULO 4.- Quedan transferidos al Ministerio de la Presidencia los bienes inmuebles, espacios físicos y activos que tengan en usufructo o uso el Consejo Nacional de Reforma del Estado (CONARE), el Comisionado de Apoyo a la Reforma y Modernización de la Justicia (CARMJ) y la Comisión Nacional de Ejecución de la Reforma Procesal Penal (CONAEJ).
