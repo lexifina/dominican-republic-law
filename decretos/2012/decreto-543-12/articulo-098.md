@@ -1,0 +1,1 @@
+ARTÍCULO 98.- Los peritos procederán a la evaluación de las ofertas económicas “Sobre B” conforme a los criterios de evaluación establecidos y prepararán el informe con la recomendación de adjudicación al Comité de Compras y Contrataciones para su aprobación. El mismo deberá contener todo lo justificativo de su actuación.
