@@ -1,0 +1,1 @@
+ARTÍCULO 87.- Evaluación de propuestas. El Comité de Compras y Contrataciones procederá a designar a los peritos responsables de evaluar las ofertas técnicas, mediante el mismo acto administrativo por el que se apruebe el procedimiento de selección y los Pliegos de Condiciones Específicas.
