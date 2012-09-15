@@ -1,0 +1,1 @@
+ARTÍCULO 1.- El presente Decreto establece el Reglamento que rige las pautas para mejorar los procedimientos generales a seguir en la asignación de los Contingentes Arancelarios de la Rectificación Técnica.
