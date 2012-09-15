@@ -1,0 +1,1 @@
+Artículo 4. El personal administrativo que necesite el Patronato para cumplir con sus funciones le será presentado al Ministerio de Deportes y Recreación, a los fines de que el mismo realice los nombramientos de lugar.
