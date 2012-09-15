@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Quedan derogados los Decretos que designen Presidentes y Miembros del Consejo de Administración de la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE), que hayan sido dictados con anterioridad a esta disposición.
