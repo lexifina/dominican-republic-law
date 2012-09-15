@@ -1,0 +1,1 @@
+ARTÍCULO 96.- De inmediato procederá a la apertura y lectura de las mismas de acuerdo a las condiciones fijadas, elaborará el acta notarial, incluyendo las observaciones realizadas durante el acto de apertura y lectura por parte de los oferentes, sus representantes legales o agentes autorizados, y en caso de conformidad, clausurará el acto.
