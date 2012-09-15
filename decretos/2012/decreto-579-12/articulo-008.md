@@ -1,0 +1,1 @@
+Artículo 8. Los fondos del Patronato serán los consignados en el presupuesto del Ministerio de Deportes y Recreación (MIDEREC), y los que se generen del aprovechamiento del estadio de béisbol en la realización de eventos.
