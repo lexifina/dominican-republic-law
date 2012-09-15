@@ -1,0 +1,5 @@
+ARTICULO 6.- Se constituye la Junta Nacional de la Alfabetización, conformada por:
+
+1. El Ministro de la Presidencia, quien la preside; 2. La Ministra de Educación; 3. La Ministra de Educación Superior, Ciencia y Tecnología; 4. La Ministra del Trabajo; 5. La Ministra de la Mujer; 6. El Ministro de la Juventud; 7. El Director General de Programas Especiales de la Presidencia; 8. La Directora General del Programa Progresando con Solidaridad; 9. El Director General del INFOTEP; 10. La Directora General de PROMIPYME 11. El Rector de la Universidad Autónoma de Santo Domingo; 12. El Presidente de la Asociación Dominicana de Profesores; 13. Los Presidentes de las Asociaciones de Rectores de Universidades (ADRU,
+
+ADOUE, ADUNO); 14. La Presidenta de EDUCA; 15. Un representante de la Conferencia Episcopal Dominicana; 16. Un representante de la Mesa de Dialogo de Iglesias Evangélicas; 17. Un representante de la Federación Dominicana de Municipios (FEDOMU) y; 18. Un representante de la Red Nacional de Alfabetización.
