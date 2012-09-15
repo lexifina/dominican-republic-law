@@ -1,0 +1,1 @@
+ARTÍCULO 46.- De la comparación de precios. Las entidades contratantes deberán invitar a todos los posibles oferentes inscritos en el Registro de Proveedores del Estado que puedan atender el requerimiento.
