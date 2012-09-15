@@ -1,0 +1,1 @@
+ARTÍCULO 10.- Quedan derogados los Decretos que designen al Presidente, al Director General y a los Miembros del Consejo de Administración de la Unidad de Electrificación Rural y Suburbana (UERS), que hayan sido dictados con anterioridad a esta disposición.
