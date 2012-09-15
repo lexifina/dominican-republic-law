@@ -1,0 +1,1 @@
+ARTICULO 14.- El Plan Nacional de Alfabetización podrá incluir la utilización de manera complementaria al método principal seleccionado, de otros métodos de alfabetización, siempre que sean debidamente registrados ante el Equipo Técnico, y que sus proponentes cumplan con los requerimientos técnicos, organizativos y operativos establecidos.
