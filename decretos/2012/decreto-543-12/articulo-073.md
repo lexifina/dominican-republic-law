@@ -1,0 +1,1 @@
+ARTÍCULO 73.- Los Pliegos de Condiciones Específicas podrán prever la posibilidad de presentar ofertas parciales por parte de las micros, pequeñas y medianas empresas (MIPYMES), conforme se establece en el párrafo del Artículo 5, del presente Reglamento.
