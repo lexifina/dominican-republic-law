@@ -1,0 +1,1 @@
+ARTÍCULO 15.- Todas las organizaciones e instituciones nacionales interesadas, y las personas que voluntariamente expresen su interés, podrán inscribirse ante el Equipo Técnico para conformar alianzas y participar activamente en el Plan Nacional de Alfabetización “Quisqueya Aprende Contigo”, siempre que cumplan con los lineamientos y requisitos definidos en dicho Plan Nacional.
