@@ -1,0 +1,1 @@
+ARTÍCULO 23.- Las personas físicas o jurídicas extranjeras que no cumplan con los requerimientos necesarios para obtener el Registro de Proveedores del Estado, serán retiradas del proceso, sin más trámite, sin perjuicio de las disposiciones establecidas en el Artículo 16 del presente Reglamento.

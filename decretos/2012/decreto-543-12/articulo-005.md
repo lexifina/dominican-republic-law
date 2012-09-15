@@ -1,0 +1,3 @@
+ARTÍCULO 5.- De las micros, pequeñas y medianas empresas. La Entidad Contratante al momento de hacer su formulación presupuestaria deberá reservar el 20% que otorga la Ley núm. 488-08, sobre el Desarrollo y Competitividad de las MIPYMES, en las partidas designadas para las compras y contrataciones de la institución, a fin de que los procedimientos de selección se destinen exclusivamente a las MIPYMES. Los procesos que se seleccionen para el efecto, serán aquellos en que se identifique la posibilidad de que los bienes y servicios puedan ser ofertados por MIPYMES.
+
+PARRAFO: Además de la reserva del 20%, se establece la posibilidad de presentar ofertas parciales en el 80% restante, para ampliar sus oportunidades de participación y competencia.

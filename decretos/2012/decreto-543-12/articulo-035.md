@@ -1,0 +1,1 @@
+ARTÍCULO 35.- El órgano responsable de la organización, conducción y ejecución del procedimiento de licitación pública nacional o internacional, es el Comité de Compras y Contrataciones de la Entidad Contratante.
