@@ -1,0 +1,1 @@
+ARTÍCULO 60.- De los actos administrativos. Además de las actuaciones que se detallan en la Ley de Compras y Contrataciones, las actividades contempladas en los manuales de procedimientos emitidos por la Dirección General de Contrataciones Públicas, realizadas por los funcionarios que éstos determinen, deberán formalizarse mediante un acto administrativo.
