@@ -1,0 +1,1 @@
+ARTÍCULO 101.- Adjudicación. Las entidades contratantes deberán publicar oportunamente en el Portal Administrado por el Órgano Rector y en el portal institucional, los resultados de sus procesos de compra o contratación. Asimismo, deberán publicar la resolución fundada que declare la declaración de desierto del procedimiento.
