@@ -1,0 +1,1 @@
+ARTÍCULO 14.- El Registro de Proveedores del Estado tendrá como objetivo principal administrar la base de datos de todas las personas físicas o jurídicas que estén interesadas en presentar ofertas de bienes, servicios y obras a las entidades contratantes bajo el ámbito de aplicación de la Ley de Compras y Contrataciones Públicas.
