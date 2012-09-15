@@ -1,0 +1,1 @@
+ARTÍCULO 55.- De la puja se dejará constancia en un informe de resultados, elaborado por el Comité de Compras y Contrataciones y que será publicado en el formato establecido para el efecto en el Portal Administrado por el Órgano Rector.
