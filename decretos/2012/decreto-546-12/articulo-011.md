@@ -1,0 +1,1 @@
+ARTÍCULO 11.- El Equipo Técnico promoverá la conformación de Juntas de Alfabetización a nivel provincial, municipal, distritos municipales y secciones, comunidades, empresas, y cualquier otro espacio territorial o institucional que se considere necesario.
