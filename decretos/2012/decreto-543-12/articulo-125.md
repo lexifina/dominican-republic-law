@@ -1,0 +1,1 @@
+ARTÍCULO 125.- Cuando se trate de obras o servicios el departamento técnico correspondiente debe verificar que las obras o servicios ejecutados cumplen con los requerimientos y plazos establecidos en el Pliego de Condiciones Específicas/Especificaciones Técnicas y/o Términos de Referencias.
