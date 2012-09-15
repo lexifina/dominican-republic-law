@@ -1,0 +1,1 @@
+ARTÍCULO 90.- Los peritos bajo consenso deben emitir su informe preliminar con todo lo justificativo de su actuación, luego de superado el período de subsanación de ofertas técnicas “Sobre A”, conforme lo establece el Cronograma de Actividades del Pliego de Condiciones Específicas y lo remite al Comité de Compras y Contrataciones a los fines de su revisión y aprobación.
