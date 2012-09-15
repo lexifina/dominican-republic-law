@@ -1,0 +1,1 @@
+ARTÍCULO 19.- Una vez incorporados al Registro, los interesados no estarán obligados a solicitar nuevamente su incorporación, sino que deberán mantener actualizados los documentos legales-administrativos al momento de la presentación de su oferta técnica.

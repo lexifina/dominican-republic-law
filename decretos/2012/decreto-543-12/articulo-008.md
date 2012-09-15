@@ -1,0 +1,1 @@
+ARTÍCULO 8.- Para entender cumplidos los porcentajes a que se refieren los artículos 25 y 26 de la Ley No. 488-08, se tomará en cuenta el valor de los procesos convocados como se dispone en el Artículo 7 del presente Reglamento.
