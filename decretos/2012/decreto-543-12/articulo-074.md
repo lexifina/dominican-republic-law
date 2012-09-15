@@ -1,0 +1,1 @@
+ARTÍCULO 74.- Al confeccionarse el Pliego de Condiciones Específicas, deberá distribuirse la cantidad total de cada producto en diferentes renglones, en los casos en que una misma convocatoria abarque un número importante de unidades, con el objeto de estimular la participación de las micros, pequeñas y medianas empresas.
