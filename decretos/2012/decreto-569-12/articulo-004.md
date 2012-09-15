@@ -1,0 +1,3 @@
+ARTÍCULO 4.- Se establece el Sistema de Licencias No Automáticas de Importación para la adjudicación de los contingentes de importación de los productos de la Rectificación Técnica, en el marco de lo estipulado en el Acuerdo sobre Procedimientos para el Trámite de Licencias de Importación del GATT ’94, asegurándose de que estas medidas no tengan efectos restrictivos en las importaciones sujetas a las mismas.
+
+PÁRRAFO: En el caso del maíz, comprendido en la partida arancelaria núm. 10.05, se establece el Sistema de Licencias Automáticas de Importación para la adjudicación del contingente, basado en el historial estadístico de importación registrado en la Dirección General de Aduanas y en la Oficina de Tratados Comerciales Agrícolas (OTCA), del Ministerio de Agricultura.
