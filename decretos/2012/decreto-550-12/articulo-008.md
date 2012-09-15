@@ -1,0 +1,1 @@
+ARTÍCULO 8.- Quedan derogados los Decretos que designen Presidentes y Miembros del Consejo de Administración de la Empresa Distribuidora de Electricidad del Norte (EDENORTE), que hayan sido dictados con anterioridad a esta disposición.
