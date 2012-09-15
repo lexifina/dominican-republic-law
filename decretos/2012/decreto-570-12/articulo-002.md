@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Se dispone que la Autoridad Portuaria Dominicana tenga a su cargo la administración, custodia y cuidado de las referidas áreas de terrenos, hasta tanto el Estado dominicano seleccione, previo cumplimiento de las disposiciones legales correspondientes, el operador del Área Internacional de Libre Comercio y de Servicios de Montecristi.
