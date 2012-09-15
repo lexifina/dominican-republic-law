@@ -1,0 +1,1 @@
+ARTÍCULO 11.- Acreditación condición de MIPYMES. Para recibir los beneficios derivados de su condición, las MIPYMES deberán presentar la certificación que otorga el Ministerio de Industria y Comercio, de que la misma satisface las condiciones y requisitos establecidos para ser consideradas MIPYMES.
