@@ -1,0 +1,1 @@
+ARTÍCULO 99.- El Comité de Compras y Contrataciones procederá a la verificación y validación del informe de recomendación de adjudicación, conocerá las incidencias y si procede, aprobará el mismo y emitirá el acta contentiva de la resolución de adjudicación.

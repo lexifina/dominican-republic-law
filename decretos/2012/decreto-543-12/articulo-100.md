@@ -1,0 +1,1 @@
+ARTÍCULO 100.- Cuando habiéndose realizado un procedimiento de selección, la menor oferta económica obtenida supere el máximo establecido por el umbral correspondiente para ese procedimiento, se podrá continuar con el proceso de selección y adjudicación siempre y cuando dicha variación no sea superior al diez por ciento (10%).
