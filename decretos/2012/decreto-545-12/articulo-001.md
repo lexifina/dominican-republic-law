@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se suprimen el Consejo Nacional de Reforma del Estado (CONARE), el Comisionado de Apoyo a la Reforma y Modernización del Estado (CARMJ) y la Comisión Nacional de Ejecución de la Reforma Procesal Penal (CONAEJ).
