@@ -1,0 +1,1 @@
+ARTICULO 12.- El Equipo Técnico procurará la cooperación y apoyo técnico de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO) para el Plan Nacional de Alfabetización, y realizará las acciones necesarias para favorecer la certificación internacionalmente la liberación del país del analfabetismo.
