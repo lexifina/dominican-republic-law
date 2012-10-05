@@ -1,0 +1,1 @@
+Artículo 52. El patrimonio adquirido por el Instituto Dominicano de Investigaciones Agropecuaria (IDIA), mediante la Ley 289-85, del 14 de agosto de 1985, queda transferido de manera definitiva al Instituto Dominicano de Investigaciones Agropecuarias y Forestales (IDIAF).
