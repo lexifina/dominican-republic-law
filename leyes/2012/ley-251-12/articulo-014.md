@@ -1,0 +1,1 @@
+Artículo 14.- Creación de la Dirección Ejecutiva. Se crea la Dirección Ejecutiva como la responsable directa del manejo administrativo y técnico del CONIAF y estará a cargo de un(a) Director(a) Ejecutivo(a).
