@@ -1,0 +1,1 @@
+Artículo 46.- Comité Consultivo. Cada centro de investigaciones del IDIAF tendrá un Comité Consultivo, con la finalidad de que las investigaciones que se realicen en su ámbito de acción estén basadas en las necesidades y prioridades de los usuarios de las tecnologías.
