@@ -1,0 +1,1 @@
+Artículo 16.- Designación. El(la) Director(a) Ejecutivo(a) será designado(a) por el presidente de la República para un período de cuatro años, acorde a lo establecido en el Artículo 10, numerales 1 y 2 de la presente ley.
