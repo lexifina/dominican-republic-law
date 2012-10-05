@@ -1,0 +1,1 @@
+Artículo 3.- Creación y naturaleza. Se crea el Sistema Nacional de Investigaciones Agropecuarias y Forestales (SINIAF), como un mecanismo que integra todas las instituciones y organizaciones públicas y privadas que realizan actividades de investigación o transferencia de tecnologías en el sector agropecuario y forestal.
