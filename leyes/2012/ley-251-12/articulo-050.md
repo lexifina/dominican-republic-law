@@ -1,0 +1,3 @@
+Artículo 50.- Vínculos de comunicación. El IDIAF debe establecer vínculos de comunicación permanente con los organismos públicos y privados, nacionales e internacionales, relacionados con la sanidad agropecuaria y la inocuidad agroalimentaria, a los fines de que las actividades de generación de tecnologías tomen en cuenta las prioridades relacionadas con estos temas.
+
+Párrafo.- El IDIAF establecerá vínculos de comunicación con las entidades integrantes del Sistema Dominicano de Calidad, con el objetivo de armonizar y oficializar acciones relacionadas con el diseño y aplicación de normas en las actividades de investigación agropecuaria, así como actividades de certificación y acreditación, de acuerdo con las leyes vigentes.
