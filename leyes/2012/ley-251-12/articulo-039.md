@@ -1,0 +1,1 @@
+Artículo 39.- Designación. El(la) Director( a) Ejecutivo(a) será designado(a) por el Presidente de la República para un período de cuatro (4) años, a partir de una terna presentada por la Junta Directiva acorde, al Artículo 33, numerales 1 y 2.
