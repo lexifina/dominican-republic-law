@@ -1,0 +1,3 @@
+Artículo 5.- Naturaleza. Se instituye El Consejo Nacional de Investigaciones Agropecuarias y Forestales (CONIAF), como una institución de derecho público descentralizada, con autonomía funcional, organizativa y presupuestaria, con personalidad jurídica y patrimonio propio, con todos los derechos y atributos que esta calidad confiere y con duración indefinida. Será el ente cohesionador y articulador, y de mayor jerarquía del Sistema Nacional de Investigaciones Agropecuarias y Forestales (SINIAF).
+
+Párrafo.- El CONIAF está adscrito al Ministerio de Agricultura, quien ejercerá sobre éste la potestad de tutela, a los fines de verificar que su funcionamiento se ajuste con las disposiciones legales establecidas.
