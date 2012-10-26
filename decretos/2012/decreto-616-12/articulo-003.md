@@ -1,0 +1,1 @@
+Artículo 3.- El Ministerio de la Presidencia queda encargado de la coordinación de las acciones a realizar en cumplimiento del presente decreto. Asimismo, la Contraloría General de la República queda encargada de la aplicación inmediata de tales acciones.
