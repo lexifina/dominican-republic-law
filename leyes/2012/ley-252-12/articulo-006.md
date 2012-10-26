@@ -1,0 +1,1 @@
+Artículo 6.- El Poder Ejecutivo, el Ministerio de Interior y Policía, la Suprema Corte de Justicia y la Procuraduría General de la República tomarán las medidas de carácter administrativo necesarias para la ejecución de la presente ley.
