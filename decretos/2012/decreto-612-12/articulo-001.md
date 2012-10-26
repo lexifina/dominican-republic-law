@@ -1,0 +1,1 @@
+ARTICULO 1. Se dispone que el Instituto Técnico Superior Comunitario (ITSC), creado según la Resolución No. 30-2012, del 7 de agosto de 2012, emitida por el Consejo Nacional de Educación Superior, Ciencia y Tecnología, de conformidad con la Ley No. 139-01, del 13 de agosto de 2001, sea un ente público adscrito al Ministerio de Educación Superior, Ciencia y Tecnología.
