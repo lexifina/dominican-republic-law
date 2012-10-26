@@ -1,0 +1,1 @@
+Artículo 16. El presente decreto deroga los Decretos Nos. 991-00, del 18 de octubre de 2000; 2265, del veintidós (22) de agosto de 1984, y 583-96, del 19 de noviembre de 1996, y toda otra disposición de igual o menor rango que le sea contraria.
