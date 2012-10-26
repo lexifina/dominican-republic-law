@@ -1,0 +1,1 @@
+Artículo 15. Las actividades administrativas y financieras de la Central de Apoyo Logístico PROMESE/CAL deberán ser fiscalizadas por la Contraloría General de la República, por lo menos cada seis meses.
