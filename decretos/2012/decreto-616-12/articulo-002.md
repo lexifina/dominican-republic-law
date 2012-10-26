@@ -1,0 +1,1 @@
+Artículo 2.- Las instituciones públicas podrán crear Fondos de Pensiones Complementarios, siempre y cuando los mismos se sustenten sobre la contribución definida realizada única y exclusivamente por los afiliados y fundamentados en la capitalización individual, que asegure su sostenibilidad financiera y el equilibrio económico.
