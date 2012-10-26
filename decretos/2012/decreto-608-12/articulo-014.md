@@ -1,0 +1,1 @@
+Artículo 14. De los subdirectores.- Los subdirectores deberán reunir los mismos requisitos previstos en el Artículo 13 del presente Decreto y no tener parentesco ni afinidad con el Director ni con ninguno de los miembros del Consejo Ejecutivo, hasta el cuarto grado.
