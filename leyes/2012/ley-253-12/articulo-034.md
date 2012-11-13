@@ -1,0 +1,1 @@
+ARTÍCULO 34. A partir de la promulgación de la presente ley, el crédito fiscal previsto en el Artículo 39 de la Ley No.108-10, para el Fomento de la Actividad Cinematográfica, de fecha 29 de julio de 2010 y sus modificaciones, deberá ser utilizado exclusivamente por el productor para cumplir sus obligaciones tributarias.
