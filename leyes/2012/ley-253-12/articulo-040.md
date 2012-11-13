@@ -1,0 +1,1 @@
+ARTÍCULO 40. Se extiende hasta el 31 de diciembre de 2013, el período de vigencia del Impuesto a los Activos Financieros Productivos Netos de las Instituciones clasificadas como Bancos múltiples, Asociaciones de Ahorros y préstamos, Bancos de Ahorros y créditos y Corporaciones de Crédito, previsto en Párrafo VII del Artículo 12 de la Ley No.139-11, de 24 de junio de 2011.
