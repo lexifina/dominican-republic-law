@@ -1,0 +1,1 @@
+ARTÍCULO 49. A partir de la entrada en vigor de la presente ley, toda mercancía incluida en el Artículo 4, “Categoría B, sobre Envíos de Bajo Valor, libres del pago de derechos e impuestos”, del Decreto No. 402-05, del 26 de julio de 2005, importada mediante Despacho Expreso de Envíos (Couriers), pagará los impuestos correspondientes.
