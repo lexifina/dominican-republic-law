@@ -1,0 +1,3 @@
+ARTÍCULO 39. Se modifica el Párrafo I del Artículo 3 de la Ley No.179-09, de 22 de junio de 2009, para que en lo adelante establezca lo siguiente:
+
+“Párrafo I. La deducción por gastos educativos procederá siempre que la prestación de servicio haya sido efectivamente facturada por la entidad educativa en comprobante fiscal válido para el crédito fiscal y hasta un máximo de diez por ciento (10%) del ingreso gravado. Sin perjuicio de lo establecido anteriormente, dicha deducción no podrá exceder el veinticinco por ciento (25%) del mínimo exento previsto en el Artículo 296 del Código Tributario de la República Dominicana”.
