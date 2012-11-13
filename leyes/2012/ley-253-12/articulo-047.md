@@ -1,0 +1,1 @@
+ARTÍCULO 47. Se establece un impuesto de doce mil pesos (RD$12,000.00) anual por concepto de operación a los establecimientos de venta al por menor de mercancías, incluyendo bares y restaurantes, que tengan un total de compras mensuales superior a cincuenta mil pesos (RD$50,000.00).
