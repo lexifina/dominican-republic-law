@@ -1,0 +1,1 @@
+ARTÍCULO 32. Se eliminan las exenciones de Impuesto sobre la Renta previstas en los artículos 10 y 23; se reduce a cuarenta (40%) el crédito previsto en el Artículo 12, de la Ley No.57-07, de Incentivo a las Energías Renovables y Regímenes Especiales, de fecha 7 de mayo de 2007.
