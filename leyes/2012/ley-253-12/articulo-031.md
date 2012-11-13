@@ -1,0 +1,3 @@
+ARTÍCULO 31. Se modifica el Párrafo III del Artículo 11 de la Ley No.139-11, de fecha 24 de junio de 2011, para que en lo adelante establezca lo siguiente:
+
+“Párrafo III. Las empresas de zonas francas cuando transfieran bienes o presten servicios a una persona física o jurídica en la República Dominicana estarán sometidas al pago de una tasa de tres punto cinco por ciento (3.5%) por concepto de Impuesto sobre la Renta sobre el valor de las ventas brutas realizadas en el mercado local, según establezca la normativa correspondiente, el cual será pagado en la Dirección General de Impuestos Internos (DGII) mediante los medios que disponga esta institución”.
