@@ -1,0 +1,1 @@
+ARTÍCULO 33. Se elimina el Párrafo IV del Artículo 4 de la Ley No.158-01, de fecha 9 de octubre de 2001 y sus modificaciones, sobre Fomento al Desarrollo Turístico para los polos de escaso desarrollo y nuevos polos en provincias y localidades de gran potencialidad.
