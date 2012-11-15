@@ -1,0 +1,1 @@
+Artículo 1.- El Reglamento Orgánico del Ministerio de Educación se define como el conjunto de disposiciones normativas en materia organizacional y de gestión, a fin de garantizar el buen funcionamiento del Sistema Educativo Dominicano.
