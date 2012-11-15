@@ -1,0 +1,1 @@
+Artículo 8.- La operación técnica de la Ventanilla Única de Inversión estará dirigida por el Director Ejecutivo del Centro de Exportación e Inversión de la República Dominicana (CEI-RD), quien funge como Secretario Ejecutivo de la Comisión Presidencial, y contará con un personal técnico y administrativo para su desenvolvimiento.
