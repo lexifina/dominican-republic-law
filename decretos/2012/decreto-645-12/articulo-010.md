@@ -1,0 +1,1 @@
+Artículo 10.- El Servicio Técnico Pedagógico es la instancia de coordinación de recursos, estrategias y actividades específicas, desplegadas por el Ministerio para la orientación y consecución de los objetivos del sistema educativo.
