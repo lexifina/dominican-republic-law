@@ -1,0 +1,1 @@
+Artículo 30.- El presente Reglamento deroga el Decreto No.396-00, del 11 de agosto de 2000, que estableció el Reglamento Orgánico de la Secretaría de Estado de Educación, y cualquier otra disposición legal de igual o menor jerarquía que lo contradiga.
