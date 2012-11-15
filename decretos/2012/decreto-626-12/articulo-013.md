@@ -1,0 +1,1 @@
+Artículo 13.- Se instruye a la OPTIC proceder a evaluar y especificar los requerimientos tecnológicos y operativos necesarios para implementar el sistema electrónico de la Ventanilla Única de Inversión en su fase virtual, así como a supervisar el proceso hasta su efectiva implementación.
