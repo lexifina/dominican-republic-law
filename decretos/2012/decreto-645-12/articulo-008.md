@@ -1,0 +1,1 @@
+Artículo 8.- La Oficina Nacional de Planificación y Desarrollo Educativo, conforme al Literal a) del Artículo 72 de la Ley General de Educación, tendrá a su cargo el conjunto de acciones del Ministerio de Educación tendentes a investigar, preparar, sustentar y proponer los planes de desarrollo destinados a garantizar una mejora continua del sistema educativo dominicano.
