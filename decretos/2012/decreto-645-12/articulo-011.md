@@ -1,0 +1,1 @@
+Artículo 11.- El Servicio Técnico Pedagógico estará bajo la responsabilidad del Viceministerio de Servicio Técnico Pedagógico, responsable de liderar la estructura académica del sistema educativo dominicano, en los aspectos vinculados con los procesos educativos en los centros gestionados por el Estado o por los particulares.
