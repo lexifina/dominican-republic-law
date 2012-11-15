@@ -1,0 +1,1 @@
+Artículo 21.- El Distrito Educativo es la instancia responsable del desempeño y la calidad de los centros educativos, públicos y privados, de todos los niveles, modalidades y subsistemas educativos bajo su jurisdicción.
