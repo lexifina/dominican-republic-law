@@ -1,0 +1,1 @@
+Artículo 15.- El Apoyo Administrativo constituye una instancia responsable de administrar los recursos económicos, financieros y materiales, y de la coordinación y prestación de los servicios de apoyo a las actividades del Ministerio.
