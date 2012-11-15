@@ -1,0 +1,1 @@
+Artículo 25.- Los centros educativos públicos contarán con una Junta de Centro, la cual funcionará como órgano desconcentrado de gestión, según lo que establecen los artículos 120 al 123, de la Ley General de Educación.
