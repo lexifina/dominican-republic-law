@@ -1,0 +1,1 @@
+Artículo 5.- La Comisión Permanente de Titulación de Terrenos del Estado tendrá un Director Ejecutivo, tres subdirectores regionales y el personal técnico de apoyo que fuere necesario para garantizar capacidad operativa suficiente y una adecuada ejecución de sus decisiones.
