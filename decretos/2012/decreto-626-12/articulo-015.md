@@ -1,0 +1,1 @@
+Artículo 15.- Se instruye a todos los ministerios, instituciones de la Administración Pública a colaborar con el Centro de Exportación e Inversión de la República Dominicana (CEIRD), facilitando y dando respuesta de manera diligente a todas las solicitudes que provengan de dicho centro, a fin de atraer nuevas inversiones y mantener las ya existentes en el territorio dominicano.
