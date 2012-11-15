@@ -1,0 +1,1 @@
+Artículo 6.- El Ministerio de Obras Públicas y Comunicaciones (MOPC) y la Oficina de Ingenieros Supervisores de Obras del Estado (OISOE), mantendrán relaciones de coordinación permanente con el Ministerio de Educación, a través de las instancias a las que compete la formulación de planes y la regulación de la ubicación y el diseño de edificaciones.
