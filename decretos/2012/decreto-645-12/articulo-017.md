@@ -1,0 +1,1 @@
+Artículo 17.- Los organismos desconcentrados son entidades técnico-administrativas responsables de la ejecución de funciones, servicios, programas y proyectos, con el fin de garantizar la democratización del sistema educativo, la participación, el consenso y la equidad en la prestación de los servicios.
