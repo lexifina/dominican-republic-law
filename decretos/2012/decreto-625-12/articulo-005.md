@@ -1,0 +1,1 @@
+Artículo 5.- En todo caso, y sin excepción, el Ministerio de Educación (MINERD), definirá y aprobará la ubicación, el tipo de diseño, las características y especificaciones de los edificios escolares a construir, reconstruir o rehabilitar.
