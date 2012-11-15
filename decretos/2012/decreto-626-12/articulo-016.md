@@ -1,0 +1,1 @@
+Artículo 16.- Se ordena a la Comisión Presidencial de Ventanilla Única de Inversión, a presentar un Reglamento de Operación en un período no mayor a noventa (90) días después de la fecha de emisión del presente Decreto.
