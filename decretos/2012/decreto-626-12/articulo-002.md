@@ -1,0 +1,5 @@
+Artículo 2.- Se crea la Ventanilla Única de Inversión de la República Dominicana, con la finalidad de agilizar y eficientizar los procesos de las inversiones nacionales y extranjeras, que quieran desarrollar operaciones en cualquiera de los sectores productivos de bienes y servicios de nuestro país, de acuerdo a lo estipulado en el Reglamento General de Aplicación que se cree para la misma.
+
+Párrafo I.- Los sectores de inversión que podrán ser canalizados a través de la Ventanilla Única de Inversión, en principio serán: agricultura, agroindustria, infraestructura, calzado, cine y audiovisuales, energía, industria, inmobiliaria, tecnología de la información, manufactura, minería, tecnología, telecomunicaciones, textil y turismo.
+
+Párrafo II.- Debido al interés e importancia del sector turismo en la economía nacional, se instruye al CEI-RD a iniciar la Ventanilla Única de Inversión con este sector, debiendo concluir con el proceso de implementación de los sectores indicados en un plazo no mayor de un (1) año. Concluida esta etapa de la implementación, deberá evaluarse los demás sectores de inversión que deban ser incorporados a fin de integrarlos paulatinamente.
