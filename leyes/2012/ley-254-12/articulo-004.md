@@ -1,0 +1,1 @@
+Artículo 4.- En un plazo de ciento ochenta días, a partir de la publicación de la presente ley, el Ministerio de Deportes y Recreación, colocará la tarjeta identificativa a que se refiere el Artículo 2 de esta ley.
