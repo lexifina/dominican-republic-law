@@ -1,0 +1,1 @@
+Artículo 1.- Se crea la Comisión Permanente de Titulación de Terrenos del Estado, cuyo propósito fundamental será la formulación, concertación, apoyo y promoción de políticas y estrategias tendentes a impulsar y materializar la solución definitiva del problema de la falta de titulación o registro actualizado en la propiedad inmobiliaria en la República Dominicana.
