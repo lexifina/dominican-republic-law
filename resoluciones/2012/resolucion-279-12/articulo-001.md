@@ -1,0 +1,3 @@
+Artículo 1
+
+A los efectos del presente Convenio, el término «agricultura» abarca las actividades agrícolas y forestales realizadas en explotaciones agrícolas, incluidas la producción agrícola, los trabajos forestales, la cría de animales y la cría de insectos, la transformación primaria de los productos agrícolas y animales por el encargado de la explotación o por cuenta del mismo, así como la utilización y el mantenimiento de maquinaria, equipo, herramientas e instalaciones agrícolas y cualquier proceso, almacenamiento, operación o transporte que se efectúe en una explotación agrícola, que estén relacionados directamente con la producción agrícola.
