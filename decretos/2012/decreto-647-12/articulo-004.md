@@ -1,0 +1,1 @@
+Artículo 4.- Quedan transferidos al Ministerio de la Presidencia los bienes inmuebles, espacios físicos y activos que tengan en usufructo o uso la Oficina de Consultoría de Cooperación, Educación, Ciencia y Tecnología, adscrita a la Presidencia de la República.
