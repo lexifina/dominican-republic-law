@@ -1,0 +1,1 @@
+Artículo 2.- El Ministerio de la Presidencia, en coordinación con el Ministerio de Administración Pública, procederá a la reubicación, si aplica, del personal que actualmente labora en la Oficina Presidencial de Iniciativas Democráticas, tomando en consideración sus perfiles y competencias, para lo cual dispondrán de un plazo no mayor de 60 días calendarios.
