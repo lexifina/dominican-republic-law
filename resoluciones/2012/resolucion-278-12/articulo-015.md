@@ -1,0 +1,3 @@
+Artículo 15
+
+Los Estados Partes que constituyan organizaciones de explotación en común del transporte aéreo u organismos internacionales de explotación que utilicen aeronaves que sean objeto de una matrícula común o internacional, designarán con respecto a cada aeronave, según las circunstancias del caso, el Estado de entre ellos que ejercerá la jurisdicción y tendrá las atribuciones del Estado de matrícula para los fines del presente Convenio y lo comunicará al Secretario General de la Organización de Aviación Civil Internacional, quien lo notificará a todos los Estados Partes en el presente Convenio.
