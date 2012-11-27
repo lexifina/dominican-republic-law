@@ -1,0 +1,1 @@
+Artículo 3.- Los planes y/o programas que se encuentren en ejecución en la Comisión Presidencial sobre los Objetivos del Milenio y Desarrollo Sostenible serán asumidos por el Ministerio de Economía, Planificación y Desarrollo.
