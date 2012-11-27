@@ -1,0 +1,3 @@
+Artículo 7
+
+Nada de lo dispuesto en el presente Convenio afectará a los derechos, obligaciones y responsabilidades de los Estados Partes previstos en el Tratado sobre la no Proliferación de las Armas Nucleares, hecho en Londres, Moscú y Washington el 1 de julio de 1968, la Convención sobre la Prohibición del Desarrollo, la Producción y el Almacenamiento de Armas Bacteriológicas (biológicas) y Toxínicas y sobre su Destrucción, hecho en Londres, Moscú y Washington el 10 de abril de 1972, o la Convención sobre la Prohibición del Desarrollo, la Producción, el Almacenamiento y el Empleo de Armas Químicas y sobre su Destrucción, hecho en París el 13 de enero de 1993.
