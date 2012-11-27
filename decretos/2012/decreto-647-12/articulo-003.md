@@ -1,0 +1,1 @@
+Artículo 3.- Los planes y/o programas que se encuentren en ejecución en la Oficina de Consultoría de Cooperación, Educación, Ciencia y Tecnología, adscrita a la Presidencia de la República, serán asumidos por el Ministerio de Educación Superior, Ciencia y Tecnología.
