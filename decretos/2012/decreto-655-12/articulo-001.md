@@ -1,0 +1,1 @@
+Artículo 1. El Ministerio de Turismo queda integrado como Miembro Permanente, AdHonorem de la Comisión Rectora de la Ciudad Colonial de Santo Domingo (CRCC), creada por el Decreto No.635-05, del 22 de noviembre de 2005, y el Reglamento No.36212, del 16 de julio de 2012.
