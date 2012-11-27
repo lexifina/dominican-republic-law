@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se califica como ´´reservada´´ toda información referente a la instalación y operación de los mismos, como lo señala la Ley No. 200-04, sobre Libre Acceso a la Información Pública, del 28 de julio de 2004, en su Artículo 17, inciso a.
