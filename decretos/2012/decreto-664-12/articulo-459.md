@@ -1,0 +1,1 @@
+Artículo 459.- Contenido del acto constitutivo del fideicomiso de oferta pública de valores. En adición a lo establecido en la Ley No. 189-11, la Superintendencia establecerá mediante norma de carácter general, el contenido mínimo del acto constitutivo del fideicomiso de oferta pública de valores.

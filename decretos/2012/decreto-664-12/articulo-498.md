@@ -1,0 +1,3 @@
+Artículo 498.- Actividades no autorizadas. Las compañías calificadoras, sus directores, gerentes, miembros del Comité y empleados, no podrán utilizar información a la que tengan acceso en razón de su actividad, para beneficio personal, de la propia calificadora o de terceros. Asimismo, les está prohibido divulgar cualquier información, a excepción de la calificación del valor.
+
+Párrafo. Las calificadoras de riesgos y su personal no deberán participar en ninguna negociación de valores o derivados de aquellas empresas que éstas califiquen, del grupo al que dicha empresa pertenezca, o que presente conflictos de interés con las actividades de las calificadoras o la sociedad calificada.
