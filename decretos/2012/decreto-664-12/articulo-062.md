@@ -1,0 +1,1 @@
+Artículo 62.- Aviso y convocatoria de la asamblea de obligacionistas. El aviso de convocatoria y las asambleas de obligacionistas serán realizadas de conformidad con lo establecido en la Ley de Sociedades.
