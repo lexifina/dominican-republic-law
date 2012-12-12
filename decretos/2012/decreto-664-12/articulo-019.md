@@ -1,0 +1,1 @@
+Artículo 19.- Exclusión voluntaria de valores del Registro. El emisor no podrá solicitar voluntariamente la exclusión de un valor del Registro ni de las bolsas de valores en las que se negocie, mientras tal valor se encuentre en circulación.
