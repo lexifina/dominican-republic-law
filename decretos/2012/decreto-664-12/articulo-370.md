@@ -1,0 +1,1 @@
+Artículo 370.- Autorización para apertura de cuentas bancarias para las transacciones por cuenta propia de la sociedad. El depósito centralizado de valores debe abrir cuentas bancarias en entidades de intermediación financiera del país y del exterior para manejar los recursos monetarios líquidos correspondientes a las actividades que realice.

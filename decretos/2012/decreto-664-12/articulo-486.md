@@ -1,0 +1,1 @@
+Artículo 486.- Masa de tenedores. Los tenedores de los de valores de fideicomiso y de los valores titularizados de una misma emisión estarán agrupados en pleno derecho, para la defensa de sus intereses comunes, en una masa con un representante designado en el contrato de programa de emisiones o por la asamblea de los tenedores.

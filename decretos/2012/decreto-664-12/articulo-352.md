@@ -1,0 +1,1 @@
+Artículo 352.- Cuenta para pagos. Para cada cuenta de depósito abierta en el depósito centralizado de valores podrán asignarse cuentas bancarias donde la entidad pueda abonar el efectivo depositado y demás pagos a efectuar por el emisor de los valores depositados.
