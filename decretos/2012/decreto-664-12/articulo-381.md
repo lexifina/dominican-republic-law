@@ -1,0 +1,1 @@
+Artículo 381.- Contrato de suscripción de cuotas. Las sociedades administradoras de fondos de inversión deberán someter a la Superintendencia la aprobación del modelo de contrato de suscripción de cuotas de fondos mutuos o abiertos, el cual contendrá los aspectos mínimos que establezca la Superintendencia mediante norma de carácter general.

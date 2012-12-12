@@ -1,0 +1,1 @@
+Artículo 450.- Valoración de los valores titularizados. La valoración de los valores titularizados se realizara de conformidad a la norma de carácter general que a tal efecto establezca la Superintendencia.
