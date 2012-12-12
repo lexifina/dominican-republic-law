@@ -1,0 +1,1 @@
+Artículo 65.- Elección del nuevo representante. La Asamblea general ordinaria que conozca de la remoción y revocación del cargo o de la aceptación de la renuncia, deberá elegir al representante de la masa de obligacionistas reemplazante, previo cumplimiento de las disposiciones establecidas en la Ley de Sociedades.

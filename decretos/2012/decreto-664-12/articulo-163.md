@@ -1,0 +1,1 @@
+Artículo 163.- Modalidad de negociación centralizada con la sociedad anónima como contraparte. La sociedad anónima siempre dará por sí misma la contrapartida en todos los contratos que se pacten en el mercado de futuros y opciones.

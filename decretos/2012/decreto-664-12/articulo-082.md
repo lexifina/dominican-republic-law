@@ -1,0 +1,9 @@
+Artículo 82.- Mercado primario de valores. Al tenor de las disposiciones de la Ley, se entenderá por mercado primario de valores, el sector del Mercado de Valores donde ocurre la suscripción de valores, donde el producto de la suscripción de valores es recibido directamente por los emisores, para el financiamiento de las actividades del emisor.
+
+Párrafo I. Los valores objeto de oferta pública de suscripción, autorizados por la Superintendencia, cuya suscripción haya tomado lugar en el mercado primario de valores dominicano, o aquellos que hayan sido reconocidos por la Superintendencia, tienen autorización para ser admitidos a negociación en el mercado secundario de valores de la República Dominicana, únicamente si cumplen con la condición de estar representados mediante anotaciones en cuenta.
+
+Párrafo II. Se exceptúan de las prescripciones contenidas en el Párrafo I de este artículo las emisiones de valores ya emitidos y colocados, a la fecha de entrada en vigencia de este Reglamento, de forma física, por el Banco Central de la República Dominicana o el Gobierno Central de la República Dominicana hasta la fecha de vencimiento de las mismas.
+
+Párrafo III. Los valores objeto de oferta pública emitidos de forma física podrán ser colocados en el mercado primario de valores, pero no podrán ser admitidos a negociación en el mercado secundario de valores, salvo que para cumplir con el requisito de representar los valores objeto de oferta pública mediante anotaciones en cuenta, estos sean depositados en un depósito centralizado de valores para ser sometidos a un proceso que transforme la
+
+representación física de los valores emitidos en asientos registrales inmateriales de naturaleza contable, sujeto a lo dispuesto en el Artículo 362 (llevanza contable de los valores admisibles en depósito) de este Reglamento.
