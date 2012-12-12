@@ -1,0 +1,5 @@
+Artículo 383.- Límites de participación en fondos mutuos. Las sociedades administradoras de fondos mutuos o abiertos, sus personas vinculadas, accionistas, ejecutivos y empleados, así como los conyugues y parientes hasta el segundo grado de consanguinidad o de afinidad de las personas señaladas no podrán poseer, individualmente o en conjunto ni directa ni indirectamente, más de un determinado porcentaje de las cuotas de cada uno de los fondos que administre, que será establecido por la norma de carácter general que a tal efecto establezca la Superintendencia. Este límite no regirá durante un
+
+determinado período de tiempo posterior a la fecha de autorización del fondo por parte de la Superintendencia en el Registro, el que será determinado mediante norma de carácter general aprobada por la Superintendencia.
+
+Párrafo. A partir de un determinado período de tiempo posterior a la autorización del fondo, ningún aportante podrá tener más diez por ciento (10%) del total de las cuotas del fondo. Dicho período de tiempo será establecido por norma de carácter general establecida por la Superintendencia.

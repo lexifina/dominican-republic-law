@@ -1,0 +1,3 @@
+Artículo 313.- Requerimientos para celebrar contratos de préstamos de margen. Para celebrar contratos de préstamos de margen para el financiamiento de portafolios de valores de objeto de oferta pública de clientes, los agentes de valores o puestos de bolsa deben tener el rango patrimonial e índice que establezca la Superintendencia mediante normas de carácter general. Los agentes de valores o puestos de bolsa deberán solicitar la autorización previa de la Superintendencia para realizar contratos de préstamos de margen, a cuyo efecto deberán elaborar un manual de producto, con las características descritas en el Artículo 6 (definiciones) del presente Reglamento y presentar otros los recaudos e información que se exijan normativamente.
+
+III.7 ASESORÍA DE INVERSIÓN
