@@ -1,0 +1,5 @@
+Artículo 494.- Metodología de calificación. Los valores representativos de deuda se calificarán tomando en consideración, como mínimo, la solvencia del emisor, la liquidez del valor en el mercado secundario, las características de los valores, el hecho de contar con garantía específica, la probabilidad de no pago del capital e intereses, las características del instrumento y la información disponible para la calificación, en base a las categorías reconocidas internacionalmente. En el informe de calificación de riesgo se deberán presentar los fundamentos que sustentan los criterios mínimos establecidos en este reglamento y en su metodología.
+
+Párrafo I. Las metodologías, por tipo de industria, tipo de negocio y tipo de instrumento, deberán estar depositadas en la Superintendencia.
+
+Párrafo II. La calificación de riesgo de aquellos instrumentos para los cuales se requiera, deberá tomar en consideración los requerimientos mínimos establecidos por la Superintendencia a través de norma de carácter general.
