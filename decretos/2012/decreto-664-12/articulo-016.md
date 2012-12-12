@@ -1,0 +1,1 @@
+Artículo 16.- Guarda y conservación de documentos. La Superintendencia establecerá los mecanismos que sean necesarios para la guarda y conservación de los documentos inscritos, pudiendo almacenarlos en medios electrónicos. Los originales de dichos documentos no podrán ser destruidos hasta tanto haya transcurrido el tiempo de acuerdo a la legislación vigente.

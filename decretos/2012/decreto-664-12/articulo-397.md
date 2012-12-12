@@ -1,0 +1,1 @@
+Artículo 397.- Inhabilidades. El administrador de fondos, el comité de inversiones, el ejecutivo de control interno y aquellas personas que participen en la gestión de la sociedad administradora de fondos de inversión, les son aplicables las inhabilidades establecidas en el Artículo 216 (inhabilidades) del presente Reglamento.
