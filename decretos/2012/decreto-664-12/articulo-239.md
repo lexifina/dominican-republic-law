@@ -1,0 +1,1 @@
+Artículo 239.- Prohibición de pactar operaciones de acciones fuera de la bolsa de valores. Queda prohibido a los puestos de bolsa pactar fuera del ámbito de la bolsa de valores, transacciones de compraventa que tengan por objeto acciones admitidas a negociación en bolsas de valores.

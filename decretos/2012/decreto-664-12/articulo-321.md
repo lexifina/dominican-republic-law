@@ -1,0 +1,9 @@
+Artículo 321.- Requerimientos para el desarrollo de actividades de administración de cartera. Para actuar como administradores de cartera por cuenta de terceros, los agentes de valores o puestos de bolsa deben tener el rango patrimonial e índice que establezca la Superintendencia mediante normas de carácter general.
+
+Párrafo I. Los agentes de valores o puestos de bolsa deberán solicitar la autorización previa de la Superintendencia para actividades de administración de cartera, a cuyo efecto deberán elaborar un manual de producto, con las características descritas en el Artículo 6 (definiciones) del presente Reglamento y presentar otros los recaudos e información que se exijan normativamente.
+
+Párrafo II. Adicionalmente, los agentes de valores o puestos de bolsa deberán evidenciar ante la Superintendencia que cuentan con un departamento dedicado a prestar dichos servicios, con suficiente capacidad operacional y técnica, en concordancia con el volumen de sus negocios y planes de operaciones en esta actividad. Asimismo, deberán contar con el personal capacitado para la prestación de los servicios que requiera la administración de la cartera, que deberá incluir al menos un corredor de valores y un asesor de inversión debidamente inscritos y registrados en el Registro. Los interesados deberán acompañar a la solicitud la metodología para la determinación del perfil de inversionista de cada cliente.
+
+Párrafo III. Los agentes de valores o puestos de bolsa que actúen como administradores de cartera no podrán delegar servicios de administración, asesoría o custodia en personas
+
+jurídicas que no estén autorizadas por la Superintendencia para actuar como administradores de cartera, aunque dichas personas sean empresas afiliadas o relacionadas con el agente de valores o puesto de bolsa.

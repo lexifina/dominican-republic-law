@@ -1,0 +1,1 @@
+Artículo 15.- Sistema de Registro. El Registro podrá ser llevado mediante cualquier procedimiento o sistema automatizado o técnico, siempre y cuando el que se adopte garantice plenamente la fidelidad, orden, integridad y conservación de lo registrado.
