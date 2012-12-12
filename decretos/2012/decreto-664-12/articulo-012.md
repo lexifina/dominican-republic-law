@@ -1,0 +1,1 @@
+Artículo 12.- Autorización de inscripción por el Consejo. La inscripción en el Registro de sociedades que deseen ofrecer los servicios de depósitos centralizados de valores, y de sociedades administradoras de fondos, se realizará una vez dictada la resolución de autorización expedida por el Consejo y con posterioridad al pago por concepto de inscripción en el Registro.
