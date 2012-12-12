@@ -1,0 +1,3 @@
+Artículo 27.- Hecho relevante. Sin perjuicio de otras obligaciones de información establecidas en el presente Reglamento, la inscripción de una oferta pública en el Registro obliga a su emisor a informar a la Superintendencia, a la bolsa en la que se negocie dicho valor y al público en general, todo hecho relevante sobre el emisor, las personas físicas y jurídicas vinculadas a él y sobre el valor inscrito en el Registro.
+
+Párrafo. Se entiende como hecho relevante todo hecho, situación o información sobre el emisor, las personas físicas o jurídicas vinculadas a él y sobre el valor, que pudiera influir en el precio de un valor o en la decisión de un inversionista sobre la suscripción o negociación de dicho valor.

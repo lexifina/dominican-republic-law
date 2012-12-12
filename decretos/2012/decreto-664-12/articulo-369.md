@@ -1,0 +1,1 @@
+Artículo 369.- Autorización para apertura de cuentas bancarias para la liquidación de transacciones. Queda facultado el depósito centralizado de valores para abrir cuentas bancarias en entidades de intermediación financiera del exterior para realizar las labores de liquidación y pago de transacciones y depósitos de valores y dinero efectivo.

@@ -1,0 +1,3 @@
+Artículo 51.- Derecho de los obligacionistas ante incumplimiento del emisor. El incumplimiento por el emisor de cualesquiera de las obligaciones establecidas en la Ley, el presente Reglamento, las normas de carácter general que establezca la Superintendencia y el contrato de programa de emisiones, dará derecho a cualquier tenedor del valor afectado a demandar el cobro de la deuda pendiente en su favor, salvo restricción decidida por la asamblea general de obligacionistas de otorgarle la facultad al representante de la masa para actuar en defensa de los intereses comunes de los obligacionistas.
+
+II. 2 REQUISITOS DE AUTORIZACION DE OFERTA PÚBLICA
