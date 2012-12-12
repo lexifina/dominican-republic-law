@@ -1,0 +1,1 @@
+Artículo 294.- Clasificación de los clientes. Los agentes de valores o puestos de bolsa clasificarán a sus clientes en profesionales y no profesionales. Tendrán la consideración de clientes profesionales aquéllos a quienes se presuma la experiencia, conocimientos y calificación necesarios para tomar sus propias decisiones de inversión y valorar correctamente sus riesgos.
