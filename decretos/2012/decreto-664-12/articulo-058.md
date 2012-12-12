@@ -1,0 +1,3 @@
+Artículo 58.- Representante de la masa de obligacionistas. Los portadores de una misma emisión de obligaciones deberá tener un representante de la masa de obligacionistas que podrán ser designados en el contrato de programa de emisiones de conformidad a lo establecido en la Ley de Sociedades. El emisor debe suscribir el contrato de programa de emisiones a que se refiere el literal d) del Artículo 52 (solicitud de autorización de oferta pública) del presente Reglamento, en el que conste la designación del representante de la masa de obligacionista y su aceptación.
+
+Párrafo. La función del representante de la masa de obligacionistas será remunerada con cargo exclusivo al emisor y deberá constar en el contrato de programa de emisiones.

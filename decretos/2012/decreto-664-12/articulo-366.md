@@ -1,0 +1,5 @@
+Artículo 366.- Instrumentación de la liquidación de contratos de préstamo de valores. El depósito centralizado de valores establecerá sistemas y procedimientos para instrumentar la gestión y administración de las transferencias de valores y de efectivo para el perfeccionamiento de contratos de préstamo de valores con garantía en dinero efectivo, a ser suscritos por los afiliados de los correspondientes mecanismos o bolsas de valores.
+
+Párrafo I. La Superintendencia deberá revisar y aprobar los sistemas y procedimientos para instrumentar la gestión y administración de contratos de préstamo de valores.
+
+Párrafo II. La sociedad que administre el mercado secundario extrabursátil de valores de deuda, la bolsa de valores y sus correspondientes afiliados, designarán cuentas de depósito en el depósito centralizado de valores y cuentas bancarias para instrumentar las transferencias de valores y de dinero efectivo para el perfeccionamiento de contratos de préstamo de valores con garantía en dinero efectivo.
