@@ -1,0 +1,1 @@
+Artículo 9.- Los bienes y derechos deberán ser declarados por su valor de adquisición o el valor que conste en libros, lo cuales podrán sustentarse por cualquier medio de prueba admitido en derecho. En caso de dinero en efectivo deberá hacerse constar en la declaración, prueba de la correspondiente transferencia o depósito en cualquier entidad.
