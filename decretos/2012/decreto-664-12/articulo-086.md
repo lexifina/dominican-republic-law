@@ -1,0 +1,5 @@
+Artículo 86.- Oferta pública de suscripción de valores de deuda emitidos por el Gobierno Central y por el Banco Central de la República Dominicana. La oferta pública de suscripción de valores de deuda emitidos por el Gobierno Central de la República Dominicana y por el Banco Central de la República Dominicana se rige, respectivamente
+
+por la Ley del Mercado de Valores, por leyes especiales y por la Ley Monetaria y Financiera, y no requiere de autorización previa de la Superintendencia. Sin embargo, se deberán presentar respecto de las antes mencionadas emisiones de valores de deuda objeto de oferta pública de suscripción, suficiente información sobre el emisor y los valores para fines de la inscripción de las emisiones en el Registro, de acuerdo a las normas de carácter general que establezca la Superintendencia.
+
+Párrafo. Esta disposición también aplica a los valores negociados en el país, emitidos por los gobiernos centrales y bancos centrales de Estados extranjeros y por organismos multilaterales de los cuales la República Dominicana sea miembro, de conformidad con las disposiciones la Ley.
