@@ -1,0 +1,3 @@
+Artículo 364.- Sistema de entrega libre de pago. El depósito centralizado de valores deberá establecer sistemas y procedimientos para instrumentar los procesos relativos a entrega libre de pago para la movilización de las cuentas de depósito de todos los depositantes de conformidad con lo establecido en el Artículo 353 (movilización irrestricta de cuentas de depósito) del presente Reglamento.
+
+Párrafo. La Superintendencia revisará y aprobará el sistema de entrega libre de pago y los contratos de depósito que la sociedad suscriba con sus depositantes, los cuales deben contemplar la movilización de las cuentas de depósito mediante entrega libre de pago.
