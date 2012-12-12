@@ -1,0 +1,1 @@
+Artículo 410.- Cuota. En adición a la definición establecida en el Artículo 6 (definiciones) del presente Reglamento, una cuota expresa los aportes de los aportantes al fondo de inversión y podrá estar representada mediante anotaciones en cuenta, para cualquier tipo de fondos, o mediante títulos físicos, exclusivamente para los fondos mutuos o abiertos.

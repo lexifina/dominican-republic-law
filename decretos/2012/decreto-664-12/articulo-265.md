@@ -1,0 +1,1 @@
+Artículo 265.- Naturaleza jurídica. La entidad que desee operar como agente de valores o puesto de bolsa se constituirá como sociedades anónimas, de conformidad con lo dispuesto por la Ley de Sociedades.

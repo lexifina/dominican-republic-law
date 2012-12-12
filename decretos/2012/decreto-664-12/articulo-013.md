@@ -1,0 +1,1 @@
+Artículo 13.- Derechos de inscripción. La Superintendencia cobrará derechos de inscripción en el Registro a los participantes del mercado y a los emisores por cada oferta pública de valores aprobada. Estos derechos serán establecidos por la Superintendencia mediante normas de carácter general y serán pagados luego de emitida la resolución de autorización.
