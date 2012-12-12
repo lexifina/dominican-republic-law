@@ -1,0 +1,1 @@
+Artículo 442.- Inhabilidades. El administrador del patrimonio separado, el estructurador de proceso de titularización y cualquier persona que participe en la gestión de la compañía titularizadora, le serán aplicables las inhabilidades establecidas en el Artículo 216 (inhabilidades) del presente Reglamento.

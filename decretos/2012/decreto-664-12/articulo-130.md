@@ -1,0 +1,5 @@
+Artículo 130.- Mercados secundarios de valores de clientes no profesionales. Los mercados secundarios de valores de clientes no profesionales se definen como los sectores del mercado secundario donde toma lugar la negociación de títulos valores aprobados por la Superintendencia entre clientes no profesionales como principales, por una parte, y por la otra un participante adscrito a un mercado secundario bursátil o extrabursátil de valores, como agente, autorizado para actuar por cuenta de terceros.
+
+Párrafo I. Pueden ser participantes adscritos a un mercado secundario extrabursátil de valores, según corresponda, los agentes de valores, los puestos de bolsa, las entidades de intermediación financiera sólo por cuenta propia, el Gobierno Central y el Banco Central de la República Dominicana.
+
+Párrafo II. Los participantes adscritos a un mercado secundario bursátil o extrabursátil de valores, que están autorizados para actuar por cuenta de terceros, son los que se especifican en este Reglamento.
