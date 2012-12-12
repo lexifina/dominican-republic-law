@@ -1,0 +1,1 @@
+Artículo 18.- No podrán acogerse a la amnistía tributaria los contribuyentes que presenten deudas por investigación de falsificación en el uso de Números de Comprobantes Fiscales (NCFs) como tampoco aquellos en investigación por falsedad en materia aduanera.
