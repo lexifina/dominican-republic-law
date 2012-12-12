@@ -1,0 +1,3 @@
+Artículo 260.- Comité de arbitraje. El comité de arbitraje es un órgano superior, cuya función principal es servir de mediador para subsanar cualquier diferencia que surja entre las partes contratantes, relacionadas con incumplimiento, cancelación de contratos, desacuerdos por la calidad de la mercancía entregada, problemas de transporte y retraso en la entrega y despacho de las mercancías.
+
+Párrafo. Las decisiones del Comité son inapelables, todos los puestos de bolsa deberán aceptar de manera voluntaria y expresa el dictamen del comité de arbitraje, la creación y actuación de este comité será establecida mediante norma de carácter general dictada por la Superintendencia.

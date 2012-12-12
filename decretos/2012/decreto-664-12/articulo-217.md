@@ -1,0 +1,3 @@
+Artículo 217.- Documentos societarios y operativos. Los estatutos sociales, reglamentos internos, manuales de procedimientos, estructura organizativa, mecanismos de operación y control interno, estructura tarifaria y cualquier otro documento requerido por la Superintendencia o el Consejo mediante norma de carácter general para la inscripción y el funcionamiento del participante, deberán ser sometidos previamente a la Superintendencia para fines de autorización.
+
+Párrafo. Toda modificación realizada a los documentos descritos en este artículo, deberán también ser sometidos para la autorización previa de la Superintendencia.

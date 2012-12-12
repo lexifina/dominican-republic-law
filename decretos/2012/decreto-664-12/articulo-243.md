@@ -1,0 +1,1 @@
+Artículo 243.- Modalidad de garantía. Las garantías otorgadas por los puestos de bolsa a favor de la bolsa de valores serán exclusivamente bajo la forma de garantía personal incondicional otorgada por una Entidad de Intermediación Financiera, o garantía prendaría sobre cierta categoría de valores de deuda.
