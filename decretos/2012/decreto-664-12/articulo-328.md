@@ -1,0 +1,3 @@
+Artículo 328.- Mecanismos de minimización de riesgo. Las sociedades autorizadas a ofrecer los servicios de cámara de compensación y de depósito centralizado de valores, sin perjuicio de las facultades que le otorgue la Ley, el presente Reglamento y las normas de carácter general que establezca la Superintendencia, deberán establecer medidas para minimizar los riesgos que asuman en el desempeño de sus operaciones, contemplando, entre otros, mecanismos de provisión de fondos y de valores, salvaguardas operativas, planes de contingencias y sistemas de seguridad.
+
+Párrafo. Estas disposiciones aplicarán a las bolsas, mientras ofrezcan las funciones de cámara de compensación y de depósito centralizados de valores.

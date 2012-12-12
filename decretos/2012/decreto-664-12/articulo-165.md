@@ -1,0 +1,7 @@
+Artículo 165.- Régimen de determinación y método de constitución de garantías. En el momento que la sociedad anónima registre una transacción, nace la obligación del cliente y del afiliado comisionista de constituir la garantía diaria. Los afiliados serán responsables de la constitución y mantenimiento, con los ajustes procedentes, de las garantías diarias, tanto por las transacciones por cuenta propia como por las transacciones por cuenta de sus clientes. El importe de las garantías diarias es fijado por la sociedad anónima de acuerdo con su reglamento y las normas que a tal efecto establezca la Superintendencia. Dicho importe corresponde al neto de todos los contratos de futuros y opciones registrados en la cuenta del afiliado y sus clientes y se fija según la relación entre el precio de ejercicio y el valor corriente de cada contrato. La garantía diaria será exigible al menos una vez al día.
+
+Párrafo I. No se podrá compensar entre sí las posiciones de los distintos clientes de un mismo afiliado.
+
+Párrafo II. Cualquier déficit en las garantías diarias de un cliente, deberá ser cubierto por el afiliado que actúe como comisionista para dicho cliente.
+
+Párrafo III. Los afiliados podrán a su vez exigir a sus clientes garantías para atender las obligaciones que aquellos asuman como comisionistas en el mercado de futuros y opciones, incluyendo la obligación de constituir garantías a favor de la sociedad anónima.

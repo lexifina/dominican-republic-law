@@ -1,0 +1,3 @@
+Artículo 246.- Sistema de interconexión bursátil. Las bolsas de valores establecerán un sistema de interconexión bursátil, integrado a través de una red informática, en el que se negociarán aquellos valores que establezca la Superintendencia, de entre los que estén previamente admitidos a negociación en al menos dos (2) bolsas de valores, a solicitud del emisor, de conformidad con lo que establezca a tal efecto la Superintendencia en normas de carácter general.
+
+Párrafo. La gestión del sistema de interconexión bursátil corresponderá a las bolsas de valores interconectadas. La Superintendencia mediante norma de carácter general establecerá la instrumentación, implantación y gestión de los sistemas de interconexión bursátil.
