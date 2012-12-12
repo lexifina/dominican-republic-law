@@ -1,0 +1,1 @@
+Artículo 463.- Fideicomisos de oferta pública de valores respaldados por bienes inmuebles. El fideicomiso de oferta pública de valores respaldado por bienes inmuebles es el fideicomiso constituido por bienes inmuebles con el propósito de emitir valores de oferta pública por parte del fiduciario respaldados por el patrimonio del fideicomiso.

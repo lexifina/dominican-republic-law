@@ -1,0 +1,3 @@
+Artículo 416.- Proceso de titularización. La titularización es un proceso que se inicia con la transferencia irrevocable de bienes o activos con características comunes, a una compañía titularizadora, para la constitución de un patrimonio separado. Dicho proceso continúa con la emisión y colocación de los valores titularizados y termina con la extinción del patrimonio separado.
+
+Párrafo. La extinción del patrimonio separado se da una vez que se hayan redimido todos los valores emitidos, se hayan terminado de pagar todas las obligaciones del patrimonio separado y se haya culminado con su liquidación.
