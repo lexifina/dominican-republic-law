@@ -1,0 +1,3 @@
+Artículo 351.- Ausencia de limitaciones al número de cuentas de depósito en cabeza de un titular. Los depositantes profesionales y los depositantes ordinarios pueden abrir múltiples cuentas como titulares. Las cuentas de depósito pueden tener titulares y cotitulares.
+
+Párrafo. En el caso previsto en el numeral 11 del Artículo 348 (depositantes profesionales) del presente Reglamento, el depósito centralizado de valores podrá establecer, a solicitud del custodio autorizado extranjero, una cuenta de depósito para clientes, a condición que el custodio pueda demostrar fehacientemente que está autorizado en su jurisdicción para prestar el servicio de custodia para clientes, bajo un sistema de tenencia indirecta o sistema de propiedad registral.

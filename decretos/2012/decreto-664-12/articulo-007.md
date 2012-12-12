@@ -1,0 +1,3 @@
+Artículo 7.- Del Registro del Mercado de Valores y Productos. La Superintendencia tendrá un Registro del Mercado de Valores y Productos (en lo adelante Registro), el cual podrá ser electrónico, en donde se inscribirá la información pública respecto de los valores, emisores y demás participantes del Mercado de Valores regulados por la Ley, el presente Reglamento y las normas de carácter general que establezca la Superintendencia.
+
+Párrafo. El emisor de valores y demás participantes inscritos en el Registro están obligados a remitir a la Superintendencia la información establecida en la Ley, el presente Reglamento y las normas de carácter general que establezca dicha institución o el Consejo Nacional de Valores (en lo adelante Consejo), según corresponda.

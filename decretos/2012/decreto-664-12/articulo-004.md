@@ -1,0 +1,1 @@
+Artículo 4.- Ámbito territorial. Los preceptos de este Reglamento, salvo las excepciones que se contemplan en el marco legal vigente, se aplican a todos los valores que se oferten o negocien en el Mercado de Valores nacional y a todos los participantes que intervengan en la emisión y negociación de estos valores.
