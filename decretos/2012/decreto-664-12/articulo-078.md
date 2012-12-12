@@ -1,0 +1,1 @@
+Artículo 78.- Facultad normativa de la Superintendencia sobre el gobierno corporativo. La Superintendencia a través de normas de carácter general podrá requerir disposiciones de gobierno corporativo adicionales a las establecidas en el presente capítulo.

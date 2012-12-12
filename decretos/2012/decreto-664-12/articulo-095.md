@@ -1,0 +1,1 @@
+Artículo 95.- Monto del programa. El prospecto de emisión deberá establecer el monto del programa o cantidad de valor nominal máxima de los valores a ser emitidos y puestos en circulación durante la vigencia del programa de emisiones.
