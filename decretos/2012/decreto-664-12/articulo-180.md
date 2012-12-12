@@ -1,0 +1,1 @@
+Artículo 180.- Reglamento interno para el funcionamiento del Consejo. Las funciones del Consejo deberán estar establecidas mediante reglamento que apruebe dicho Consejo, ajustándose a las atribuciones que les asigna la Ley.

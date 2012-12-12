@@ -1,0 +1,7 @@
+Artículo 338.- Información al emisor. Los depósitos centralizados de valores deberán mantener disponible a los emisores de valores la información relativa de los titulares y el saldo de los valores emitidos por estos y que se encuentren depositados en la entidad, según establezca el reglamento interno del depósito centralizado de valores.
+
+Párrafo I. Los emisores de valores a los que se refiere este artículo son los emisores de valores cuya oferta pública haya sido aprobada por la Superintendencia. Igualmente se incluyen a los emisores diferenciados cuyos valores se encuentren inscritos en el Registro.
+
+Párrafo II. Salvo los casos de mandato judicial y de disposiciones de la Superintendencia, el depósito centralizado de valores se abstendrá de proporcionar información, a terceras personas que no tengan derechos sobre los datos que aparezcan en sus registros.
+
+Párrafo III. El depósito centralizado de valores suscribirá un contrato de servicio con los emisores de valores depositados en la entidad, donde se establecerán los servicios de información, de agencia de pago a ser prestados por la entidad, las condiciones que aplican a la prestación de estos servicios y las tarifas correspondientes por dichos servicios. La Superintendencia autorizará previamente el formato del contrato estandarizado de servicio que debe ser suscrito por el depósito centralizado de valores con los emisores depositantes para cada tipo de servicio.
