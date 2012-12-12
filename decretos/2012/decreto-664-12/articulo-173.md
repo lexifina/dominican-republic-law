@@ -1,0 +1,3 @@
+Artículo 173.- Información al público relativa a los mercados de futuros y opciones. A fin de procurar la transparencia de los mercados y la eficiencia en la formación de los precios de los contratos de futuros y de opciones, la sociedad anónima de mercados de futuros y opciones estará obligada a difundir información de carácter público sobre las operaciones que se realicen en dicho mercado. La Superintendencia establecerá mediante normas de carácter general los términos, condiciones, el contenido y la frecuencia de la información que ha de ser revelada al público.
+
+IX.4 DE LOS SISTEMAS DE INTERCONEXIÓN DE MERCADOS DE FUTUROS Y OPCIONES

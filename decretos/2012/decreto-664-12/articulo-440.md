@@ -1,0 +1,3 @@
+Artículo 440.- Remuneración de las compañías titularizadoras. En el prospecto de emisión y el contrato de emisión marco del programa de valores titularizados o sus anexos, se determinarán los montos o factores sobre los cuales se fijará la remuneración que percibirá la compañía titularizadora por su gestión, así como la forma y oportunidad en que la misma será liquidada y cobrada.
+
+Párrafo. No se podrán establecer formas de remuneración que encubran la garantía de un resultado o que desnaturalicen la obligación de la compañía titularizadora de administrar el patrimonio separado velando por la seguridad antes que por la rentabilidad.

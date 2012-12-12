@@ -1,0 +1,5 @@
+Artículo 170.- Precios oficiales. Los precios de los contratos e instrumentos admitidos a negociación que se formen en los mercados organizados de futuros y opciones constituirán los precios a los cuales deben pactarse los contratos entre los agentes de valores o puestos
+
+de bolsa afiliados a dicho mercado, tanto para los contratos pactados en nombre propio y por cuenta propia, como para los contratos pactados como comisionistas de sus clientes; y, los precios oficiales de referencia para la determinación de los precios aplicables a los procesos de valoración y ajuste a valor de mercado de los contratos e instrumentos admitidos a negociación.
+
+Párrafo. Los mercados organizados de futuros y opciones, remitirán a la Superintendencia para su aprobación, la determinación, explicación y justificación del método a ser usado para la derivación de los precios aplicables a los procesos de valoración y ajuste a valor de mercado de los valores admitidos a negociación en los mercados de futuros y opciones.

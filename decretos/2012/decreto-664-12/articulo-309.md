@@ -1,0 +1,3 @@
+Artículo 309.- Préstamos de margen. Los agentes de valores o puestos de bolsa podrán celebrar contratos de préstamo o financiamiento de margen, siempre que el contrato conste por escrito y contenga los requerimientos mínimos a establecer por la Superintendencia mediante norma de carácter general.
+
+Párrafo. El préstamo o financiamiento de margen podrá además consistir en préstamos de dinero del agente de valores o puesto de bolsa a favor del cliente, con el respaldo de un portafolio de valores aportado por el cliente. Las particularidades de dicho respaldo serán definidas por la Superintendencia mediante norma de carácter general.
