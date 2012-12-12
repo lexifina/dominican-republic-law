@@ -1,0 +1,1 @@
+Artículo 18.- Verificación previa a la exclusión del Registro. La Superintendencia deberá comprobar, previo la exclusión del valor del Registro, que los derechos de los valores emitidos por el emisor se hayan extinguido, ya sea por amortización, rescate o por cualquiera otra causa.

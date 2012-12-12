@@ -1,0 +1,1 @@
+Artículo 211.- Ejercicio social. El ejercicio social de los participantes del Mercado de Valores iniciará el primero (1) de enero y finalizará el treinta y uno (31) de diciembre del mismo de cada año.

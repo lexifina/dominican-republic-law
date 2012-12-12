@@ -1,0 +1,3 @@
+Artículo 500.- Inscripción en el Registro. Las firmas de auditoría, que deseen ofrecer servicios de auditoría externa a los emisores y demás participantes del mercado, deberán inscribirse en el Registro, para lo cual presentarán una solicitud a la Superintendencia acompañada de los documentos que ésta les requiera a través de normas de carácter general.
+
+Párrafo. Sólo podrán inscribirse en el Registro, las firmas de auditorías que prestan este servicio y que se hayan constituido como tales, con apego a las normas vigentes de actuación y funcionamiento para estos profesionales, así como las leyes aplicables.

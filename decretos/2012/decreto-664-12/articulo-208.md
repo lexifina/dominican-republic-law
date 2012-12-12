@@ -1,0 +1,1 @@
+Artículo 208.- Publicidad de la autorización. La autorización para operar otorgada a los participantes del Mercado de Valores, debe ser publicada por estos en uno o más periódicos de amplia circulación nacional y exhibida permanentemente en su local, en lugar visible al público así como en su página de Internet.
