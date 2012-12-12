@@ -1,0 +1,3 @@
+Artículo 145.- Solicitación organizada de ofertas de venta. Queda autorizada la sociedad anónima, para organizar y conducir las solicitaciones organizadas de ofertas de venta dirigidas a afiliados oferentes a que hace referencia el numeral 3 del Párrafo I del Artículo 140 (modalidad de negociación en los mercados secundarios extrabursátiles organizados de valores de deuda) del presente Reglamento.
+
+Párrafo. La organización y conducción de solicitaciones organizadas de ventas de valores de deuda admitidos, que circulan en el mercado secundario, se instalará en el sistema de corretaje de valores de deuda a cargo de la sociedad anónima.

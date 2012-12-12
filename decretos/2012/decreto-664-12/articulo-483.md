@@ -1,0 +1,1 @@
+Artículo 483.- Valoración de los valores de fideicomiso. La valoración de los valores de fideicomiso se realizará de conformidad al procedimiento y metodología que establezca la Superintendencia mediante normas de carácter general.

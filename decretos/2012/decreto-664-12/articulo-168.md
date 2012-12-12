@@ -1,0 +1,1 @@
+Artículo 168.- Formación de precio. La sociedad anónima establecerá en su reglamento el sistema y la metodología de la formación del precio de los contratos e instrumentos financieros admitidos a negociación en dicho mercado.

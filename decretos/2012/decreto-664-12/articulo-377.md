@@ -1,0 +1,1 @@
+Artículo 377.- Autorización de inscripción en el Registro. La Superintendencia autorizará la inscripción de un fondo de inversión en el Registro previa verificación de que el solicitante cumple con los requisitos establecidos por la Ley, el presente Reglamento y las normas de carácter general que establezca la Superintendencia y/o el Consejo, según corresponda.
