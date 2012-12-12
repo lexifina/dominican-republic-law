@@ -1,0 +1,1 @@
+ARTICULO 1.- Se crea la Comisión Presidencial para el Desarrollo del Mercado Hipotecario y el Fideicomiso, como un organismo interinstitucional adscrito al Ministerio de la Presidencia, cuyas funciones serán estudiar y proponer las medidas necesarias para la implementación de la Ley No. 189-11, para el Desarrollo del Mercado Hipotecario y Fideicomiso en la República Dominicana
