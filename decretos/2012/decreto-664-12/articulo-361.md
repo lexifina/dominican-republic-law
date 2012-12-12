@@ -1,0 +1,1 @@
+Artículo 361.- Registro contable de los valores admisibles en depósito. Los valores admisibles para ser depositados en un depósito centralizado de valores se reconocerán contablemente en cuentas de custodia y otros encargos de confianza fuera de las cuentas del balance general del depósito centralizado de valores para reflejar contablemente el principio de separación patrimonial.
