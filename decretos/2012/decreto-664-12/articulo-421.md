@@ -1,0 +1,9 @@
+Artículo 421.- Constitución del patrimonio separado. La constitución del patrimonio separado se perfecciona de manera automática mediante la suscripción del contrato de emisión marco del programa de valores titularizados realizada entre la compañía titularizadora y el representante de tenedores de valores titularizados. La constitución del patrimonio separado supone la transferencia irrevocable del activo subyacente en virtud del contrato de compraventa suscrito entre el originador y la compañía titularizadora, de acuerdo a lo establecido en la Ley No. 189-11.
+
+Párrafo I. Para la constitución del patrimonio separado, el contrato de emisión marco del programa de valores titularizados deberá llevar como anexo el contrato de compraventa.
+
+Párrafo II. Con la suscripción del contrato de emisión marco del programa de valores titularizados, se perfecciona de pleno derecho la separación patrimonial tanto del activo subyacente, las coberturas y los valores titularizados emitidos por la compañía titularizadora con cargo exclusivo al patrimonio separado. La fecha de creación del patrimonio separado corresponderá a la fecha de suscripción del contrato de emisión marco del programa de valores titularizados entre la compañía titularizadora y el representante de tenedores de valores titularizados.
+
+Párrafo III. El contrato de emisión marco del programa de valores titularizados y el contrato de compraventa deberán contener la información y los requisitos adicionales que establezca la Superintendencia mediante norma de carácter general.
+
+Párrafo IV. El patrimonio separado es irrevocable e inembargable, no forma parte de la garantía general de los acreedores de los originadores, ni de la compañía titularizadora, respondiendo únicamente por las obligaciones derivadas de la oferta pública de valores efectuada dentro del proceso de titularización.

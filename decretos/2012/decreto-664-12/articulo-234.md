@@ -1,0 +1,1 @@
+Artículo 234.- Estructura de precio único. El precio de los valores que se forma en una bolsa de valores debe tener una estructura de precio único, producto del casamiento de una oferta de venta con una oferta de compra a un mismo precio.
