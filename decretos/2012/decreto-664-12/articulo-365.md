@@ -1,0 +1,1 @@
+Artículo 365.- Realización de pagos relativos al efectivo y a los valores depositados. El depósito centralizado de valores realizará los pagos en dinero efectivo relativos al efectivo y a los valores depositados en las cuentas contempladas en el Artículo 352 (cuenta para pagos) de este Reglamento.

@@ -1,0 +1,1 @@
+Artículo 312.- Perfil de inversionista y liquidez de los valores objeto de préstamo o financiamiento de margen. Los valores objeto de préstamo o financiamiento de margen deberán corresponder con el perfil de inversionista del cliente con el cual se contrata y contar con un mercado secundario consolidado, amplio y líquido.
