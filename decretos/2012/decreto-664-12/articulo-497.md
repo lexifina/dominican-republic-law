@@ -1,0 +1,1 @@
+Artículo 497.- Periodicidad de la calificación. Las compañías calificadoras deberán revisar las calificaciones de riesgos que efectúen de forma trimestral o con la periodicidad que establezca la Superintendencia mediante normas de carácter general.

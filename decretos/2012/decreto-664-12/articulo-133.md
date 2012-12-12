@@ -1,0 +1,1 @@
+Artículo 133.- Otros requerimientos. La Superintendencia podrá establecer, mediante normas de carácter general, otros índices, niveles de endeudamiento, suficiencia patrimonial y políticas contables para el registro de transacciones y la elaboración de estados financieros por parte de las entidades que participan en el mercado secundario.
