@@ -1,0 +1,1 @@
+Artículo 254.- Apertura de cuenta en Banco Central de la República Dominicana. La bolsa de valores abrirá una cuenta en el Banco Central de la República Dominicana para realizar exclusivamente labores de liquidación y pago de las transacciones pactadas entre puestos de bolsa, con sujeción a las normas y procedimientos que determine a tal efecto la Junta Monetaria.

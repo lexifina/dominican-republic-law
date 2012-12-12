@@ -1,0 +1,7 @@
+Artículo 480.- Estructura organizativa y funcional. Los fiduciarios que administren fideicomisos de oferta pública de valores deberán contar con una estructura adecuada a su objetivo, tanto a nivel administrativo como funcional, la cual debe establecerse en el acto constitutivo del fideicomiso, y se deberá comunicar a los inversionistas mediante un apartado en el prospecto de emisión.
+
+Párrafo I. La estructura administrativa del fiduciario a que hace referencia el presente artículo debe contemplar la existencia de personal con un perfil técnico, profesional o científico, según sea el caso, necesario para la administración de los fideicomisos de oferta pública de valores y la consecución de los objetivos perseguidos por ellos.
+
+Párrafo II. La estructura funcional debe incluir las políticas y procedimientos que rigen el fideicomiso de oferta pública de valores. Igualmente debe definir en términos generales las políticas y criterios de selección de terceros que realizarán actividades relacionadas con el fideicomiso. El acto constitutivo del fideicomiso debe indicar quién o quiénes son los responsables de la elaboración y aprobación de las políticas y procedimientos que componen la estructura funcional. Dichos procedimientos y políticas deben estar a disposición del público inversionista.
+
+Párrafo III. El fiduciario es responsable de la capacitación de su personal en materia de fideicomisos de oferta pública de valores, por lo que anualmente deberá establecer un programa de capacitación continua para su personal clave.
