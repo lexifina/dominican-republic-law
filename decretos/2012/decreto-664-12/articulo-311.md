@@ -1,0 +1,1 @@
+Artículo 311.- Valores objeto del financiamiento de margen. Pueden ser objeto de financiamiento, los valores que se especifican en el Artículo 304 (valores objeto del contrato de préstamo o mutuo de valores) del presente Reglamento.
