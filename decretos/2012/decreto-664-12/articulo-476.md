@@ -1,0 +1,5 @@
+Artículo 476.- Responsabilidad del fiduciario frente a terceros. Cuando en un fideicomiso de oferta pública de valores se hubiere previsto la participación de otras personas físicas o jurídicas, además del fiduciario, en la administración de los activos del fideicomiso, en el acto constitutivo del fideicomiso deberá especificarse el alcance de las obligaciones y el nivel de responsabilidad de dichas personas.
+
+Párrafo I. Los contratos o poderes que suscriba el fiduciario con otras personas para el desarrollo de determinadas actividades del fideicomiso, no la exime de las responsabilidades que le corresponden por la administración del fideicomiso a su cargo, manteniendo la responsabilidad sobre aquellas actividades que haya subcontratado, así como su obligación de presentar información sobre tales actividades a la Superintendencia en la oportunidad que ésta lo requiera.
+
+Párrafo II. Una copia de los contratos o poderes que suscriba el fiduciario con terceros para la administración de determinadas actividades relacionadas con los activos del fideicomiso, deberá remitirse a la Superintendencia.

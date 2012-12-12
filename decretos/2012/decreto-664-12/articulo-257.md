@@ -1,0 +1,3 @@
+Artículo 257.- Productos susceptibles de ser negociados en las bolsas de productos. Los productos susceptibles de ser negociados en las bolsas de productos, pueden ser físicos o contratos derivados de productos. Dichos productos y sus características generales serán establecidos mediante norma de carácter general y autorizados por la Superintendencia.
+
+Párrafo. La solicitud para la aprobación de cada uno de los productos, derivados y contratos de derivados que realicen los puestos de bolsa debe estar acompañada de su correspondiente manual, de acuerdo con la definición establecida en el Artículo 6 (definiciones) del presente Reglamento, el cual deberá ser aprobado por la Superintendencia e inscrito en el Registro.

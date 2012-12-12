@@ -1,0 +1,1 @@
+Artículo 457.- Constitución del fideicomiso de oferta pública de valores. Los fideicomisos de oferta pública de valores se constituirán mediante acto auténtico instrumentado ante un notario público por el o los fideicomitente o sus representantes legales, en caso de ser una persona jurídica, y por los representantes legales del fiduciario.

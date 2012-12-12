@@ -1,0 +1,1 @@
+Artículo 376.- Constitución. Dada su condición de patrimonios autónomos, los fondos de inversión se constituirán mediante acto auténtico otorgado por los representantes legales de la sociedad administradora y con sujeción al procedimiento que será establecido por la Superintendencia mediante norma de carácter general.

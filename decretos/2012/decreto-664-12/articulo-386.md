@@ -1,0 +1,1 @@
+Artículo 386.- Portafolio de inversiones. El portafolio de inversión de los fondos de inversión deberá estar constituido por los bienes y valores descritos en la Ley para los fondos de inversión, según corresponda, de acuerdo a los límites y las especificaciones que determine la Superintendencia mediante norma de carácter general aprobada a tal efecto.
