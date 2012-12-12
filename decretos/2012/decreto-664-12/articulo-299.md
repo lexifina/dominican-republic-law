@@ -1,0 +1,1 @@
+Artículo 299.- Depósito de valores y de dinero. El depósito de los valores y del dinero objeto de las operaciones de intermediación deberá efectuarse en cuentas de custodia de valores y de dinero separadas entre sí de acuerdo a la norma de carácter general que establezca la Superintendencia.

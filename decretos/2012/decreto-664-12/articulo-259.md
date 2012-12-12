@@ -1,0 +1,1 @@
+Artículo 259.- Contenido de los contratos de transacciones en bolsas de productos. La Superintendencia requerirá a través de normas de carácter general el contenido mínimo de los contratos de las transacciones en bolsas de productos.

@@ -1,0 +1,1 @@
+Artículo 118.- Determinación de una oferta de valores como oferta privada de valores. La oferta de valores que cumpla con todas las condiciones establecidas en el Artículo 85 (oferta privada) de este Reglamento, se considera una oferta privada, la cual no requiere de autorización previa por parte de la Superintendencia.
