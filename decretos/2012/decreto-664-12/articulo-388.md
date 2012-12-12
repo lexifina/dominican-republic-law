@@ -1,0 +1,1 @@
+Artículo 388.- Rendimientos. La metodología de cálculo de los rendimientos de los fondos de inversión, producto de las inversiones realizadas, será establecida mediante norma de carácter general que a tal efecto establezca la Superintendencia.
