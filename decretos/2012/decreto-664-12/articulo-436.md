@@ -1,0 +1,3 @@
+Artículo 436.- Autorización para operar e inscripción en el Registro. La sociedad anónima que decida actuar como compañía titularizadora deberá solicitar a la Superintendencia la autorización para funcionar como tal y obtener la inscripción correspondiente en el Registro, previa presentación de los documentos y requisitos que establezca la Ley No. 189-11, la Ley, el presente Reglamento y los que establezca la Superintendencia mediante normas de carácter general.
+
+Párrafo. La sociedad deberá incluir en su denominación la expresión “Titularizadora”. Los documentos que identifiquen la compañía titularizadora y toda publicidad que esta realice, deberá incluir las palabras “Compañía Titularizadora”.
