@@ -1,0 +1,1 @@
+Artículo 367.- Instrumentación de los procesos de inscripción de garantías prendarías. El depósito centralizado de valores establecerá sistemas y procedimientos para instrumentar los procesos requeridos para inscribir garantías prendarías de valores y sobre dinero efectivo, los cuales serán aprobados por la Superintendencia.

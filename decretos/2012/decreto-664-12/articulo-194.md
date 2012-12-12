@@ -1,0 +1,1 @@
+Artículo 194.- Recepción de denuncias o quejas. La Superintendencia podrá recibir denuncias o quejas de parte de cualquier persona con información relevante. La Superintendencia realizará un análisis preliminar para determinar si da curso a la investigación y sanción de las quejas.

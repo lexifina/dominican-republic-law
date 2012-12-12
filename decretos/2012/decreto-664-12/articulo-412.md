@@ -1,0 +1,1 @@
+Artículo 412.- Cuotas de fondos mutuos o abiertos representados mediante títulos físicos. El título físico de un fondo mutuo o abierto consistirá en un certificado de cuotas o de suscripción de cuotas. Este documento deberá contener la información que establezca la Superintendencia mediante norma de carácter general.
