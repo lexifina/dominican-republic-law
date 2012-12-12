@@ -1,0 +1,1 @@
+Artículo 477.- Inhabilidades. El administrador del fideicomiso de oferta pública y cualquier otra persona que participe en la gestión de la entidad fiduciaria, le serán aplicables las inhabilidades establecidas en el Artículo 216 (inhabilidades) del presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 353.- Movilización irrestricta de cuentas de depósito. Los depositantes profesionales y los depositantes ordinarios podrán movilizar sus cuentas sin limitación alguna pudiendo instruir transferencias de valores entre depositantes bajo la modalidad de entrega libre de pago, de acuerdo a los procedimientos establecidos por la Superintendencia.

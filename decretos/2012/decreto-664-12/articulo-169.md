@@ -1,0 +1,1 @@
+Artículo 169.- Estructura de precio. La sociedad anónima establecerá en su reglamento la estructura que ha de adoptar el precio de los contratos e instrumentos financieros admitidos a negociación, que se formará en dicho mercado.
