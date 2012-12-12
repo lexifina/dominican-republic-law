@@ -1,0 +1,3 @@
+Artículo 437.- Coeficiente de adecuación patrimonial. Cuando las compañías titularizadoras se involucren en operaciones de endeudamiento propio, otorguen mecanismos de cobertura o con cargo a sus propios recursos adquieran activos subyacentes dentro de un proceso de titularización, deberán mantener en todo momento un coeficiente
+
+de adecuación patrimonial con relación a los activos adquiridos, ponderados según riesgo, hasta que dichos activos subyacentes sean trasferidos a los patrimonios separados correspondientes. Dicho coeficiente y ponderación se establecerán mediante norma de carácter general que al efecto establezca la Superintendencia.
