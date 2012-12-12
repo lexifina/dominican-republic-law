@@ -1,0 +1,1 @@
+Artículo 8.- Efectos legales del Registro. La inscripción en el Registro no implica certificación, ni responsabilidad alguna, por parte de la Superintendencia sobre la conveniencia del valor, la solvencia del emisor, ni respecto a la veracidad de la información suministrada por el emisor y demás participantes del mercado.

@@ -1,0 +1,1 @@
+Artículo 396.- Ejecutivos principales. Los ejecutivos principales de las sociedades administradoras deberán ser personas calificadas profesionalmente, con experiencia relevante en el área financiera y de inversiones.
