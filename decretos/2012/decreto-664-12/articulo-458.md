@@ -1,0 +1,1 @@
+Artículo 458.- Irrevocabilidad del fideicomiso de oferta pública de valores. Los fideicomisos de oferta pública de valores son irrevocables y no podrá estar sujeto a modificaciones, lo cual debe establecerse de manera expresa en el acto constitutivo de fideicomiso de oferta pública.

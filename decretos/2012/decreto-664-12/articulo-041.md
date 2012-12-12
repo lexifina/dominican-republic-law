@@ -1,0 +1,1 @@
+Artículo 41.- Instrumentos de patrimonio. Los instrumentos de patrimonio son cualquier contrato que ponga de manifiesto una participación residual en los activos de una entidad, después de deducir todos sus pasivos.
