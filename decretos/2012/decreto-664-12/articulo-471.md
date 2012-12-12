@@ -1,0 +1,1 @@
+Artículo 471.- Naturaleza jurídica. Podrán fungir como fiduciarios de fideicomisos de oferta pública de valores las personas jurídicas constituidas de conformidad con lo establecido en la Ley No. 189-11.
