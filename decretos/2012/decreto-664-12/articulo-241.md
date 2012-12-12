@@ -1,0 +1,1 @@
+Artículo 241.- Garantía para bolsas de valores. En virtud de la Ley, las bolsas de valores exigirán a los puestos de bolsa una garantía, que tendrá por objeto asegurar el cumplimiento de las obligaciones frente a sus comitentes y a la respectiva bolsa como comisionista, derivadas exclusivamente del pacto de contratos de compraventa de valores en la correspondiente bolsa.
