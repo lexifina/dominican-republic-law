@@ -1,0 +1,1 @@
+Artículo 126.- Organización del mercado bursátil de valores. El mercado secundario bursátil de valores se conducirá a través de las bolsas de valores, las cuales deberán constituirse en sociedades anónimas, con arreglo a las normas de la Ley de Sociedades y la Ley.
