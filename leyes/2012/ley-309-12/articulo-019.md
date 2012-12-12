@@ -1,0 +1,1 @@
+Artículo 19.- Las declaraciones efectuadas por los contribuyentes tras acogerse al régimen de amnistía previsto en la presente ley, estarán protegidas por el Artículo 47 del Código Tributario, que establece el Deber de Reserva de la Administración Tributaria sobre las declaraciones e informaciones que obtiene de los contribuyentes.
