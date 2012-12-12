@@ -1,0 +1,5 @@
+Artículo 14.- Los actos jurídicos que representan una transferencia de propiedad que a la fecha no han sido registrados por el contribuyente ante la Administración Tributaria, deberán formalizar su solicitud de acogerse a la amnistía tributaria establecida por la presente ley, ante la Administración Local correspondiente o la sede central, a más tardar sesenta (60) días después de la entrada en vigencia de la presente ley.
+
+Párrafo I.- El monto a pagar producto de este procedimiento podrá ser saldado en un pago único eximido de multas, recargos e intereses, pagadero dentro de los primeros veinte (20) días, contados a partir de la fecha de expedición del documento de autorización de pago emitido por la Dirección General de Impuestos Internos (DGII). El contribuyente deberá presentar el contrato de compraventa debidamente legalizado, copia de la cédula de identidad de los involucrados y el certificado de título correspondiente.
+
+Párrafo II.- Los contribuyentes se podrán acoger a la amnistía tributaria del Capítulo V de la presente ley.
