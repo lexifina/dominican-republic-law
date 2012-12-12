@@ -1,0 +1,1 @@
+Artículo 106.- Comisión por colocación primaria. La fijación de la comisión por colocación primaria es libre, pudiendo adoptar tanto la forma de porcentajes calculados sobre una base variable preestablecida en el contrato de colocación primaria, como la forma de montos fijos de honorarios.

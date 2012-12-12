@@ -1,0 +1,3 @@
+Artículo 258.- Garantía para bolsas de productos. Las bolsas de productos para asegurar el cumplimiento de sus obligaciones deberán constituir un patrimonio de garantía líquido establecido por la Superintendencia. El régimen de constitución de garantías, tipos y manejo de las mismas, deberá estar definido en los reglamentos internos de las bolsas, clasificadas de acuerdo al tipo de operación realizado.
+
+Párrafo. Los puestos de bolsa afiliados a las bolsas de productos deberán constituir garantías y cumplir con las condiciones de liquidez indicadas en el presente Reglamento y en las normas de carácter general que para tales fines establezca la Superintendencia.
