@@ -1,0 +1,3 @@
+Artículo 35.- Salvaguarda de la información privilegiada. Todas las personas o entidades que actúen en el Mercado de Valores o ejerzan actividades relacionadas en el mismo y, en general, cualquiera que posea información privilegiada, tiene la obligación de salvaguardarla, sin perjuicio de su deber de comunicación y colaboración con la
+
+Superintendencia y las autoridades judiciales. Por lo tanto, deberán adoptar las medidas que sean necesarias para evitar que tal información pueda ser objeto de uso abusivo o desleal y, en su caso, tomarán de inmediato las decisiones necesarias para corregir las consecuencias que de ello se hubieran derivado.

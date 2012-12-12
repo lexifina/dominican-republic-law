@@ -1,0 +1,1 @@
+Artículo 160.- Creación y supervisión de mercados de futuros y opciones. La creación de mercados organizados de futuros y opciones ha de ser autorizada por la Superintendencia, y se regirán por el presente Reglamento y las normas dictadas por la Superintendencia quien estará a cargo de su supervisión.
