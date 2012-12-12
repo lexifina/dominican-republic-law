@@ -1,0 +1,1 @@
+Artículo 30.- Responsabilidad del consejo de administración. Cuando los miembros del consejo de administración de un emisor contribuyan con su voto a la adopción de un acuerdo que califique como reservada una información, fundamentados en supuestos falsos, responderán solidariamente entre sí y con dicho emisor, por los perjuicios que puedan ocasionar a terceros.
