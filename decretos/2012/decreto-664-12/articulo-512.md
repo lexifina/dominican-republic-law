@@ -1,0 +1,3 @@
+Artículo 512.- Sanciones a miembros del consejo de administración. La Superintendencia, de conformidad con lo establecido en el literal a) del Artículo 21 de la Ley y haber cumplido lo dispuesto en los literales f) y g) del referido artículo, podrá aplicar sanciones administrativas, sea de carácter cualitativo o cuantitativo, de manera directa y personal a los miembros del consejo de administración de las personas jurídicas que infrinjan las disposiciones contenidas en la Ley, el presente Reglamento y las normas que dicte la Superintendencia o Consejo, según corresponda, previo sometimiento del caso al Consejo, acorde con lo dispuesto en el literal f) del Artículo 112 de la Ley.
+
+CAPITULO II DE LAS BOLSAS Y CAMARAS DE COMPENSACION

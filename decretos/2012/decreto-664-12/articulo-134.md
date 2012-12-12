@@ -1,0 +1,1 @@
+Artículo 134.- Publicidad en el mercado secundario. Las actividades publicitarias que realicen los participantes del mercado secundario, dirigidas a los inversionistas, con el fin de promover la negociación de los valores y productos serán reguladas por la Superintendencia mediante norma de carácter general.

@@ -1,0 +1,3 @@
+Artículo 222.- Facultad autorreguladora. Las bolsas, como entidades autorreguladoras, deben reglamentar sus actividades y las de sus miembros, vigilando su estricto cumplimiento. Las bolsas tienen la facultad de ejercer acciones disciplinarias, incluyendo la
+
+suspensión y exclusión, sobre sus afiliados cuando estos incumplan con las disposiciones establecidas en la Ley, el Reglamento y las normas dictadas por la Superintendencia, así como las normas internas y manuales emitidas por las propias bolsas. La Superintendencia podrá delegar en las bolsas, una o más de las facultades que la Ley y el presente Reglamento le confiere respecto a los puestos de bolsa, miembros de las mismas.

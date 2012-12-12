@@ -1,0 +1,3 @@
+Artículo 237.- Construcción del libro de órdenes. Los puestos de bolsa deberán construir un libro de órdenes para cada valor, definido como el listado, ordenado cronológicamente por hora y fecha, de todas las ofertas de venta y de compra instruidas por sus clientes comitentes y de todas las ofertas de venta y de compra por cuenta propia. Las órdenes deberán especificar la cantidad de valor nominal a ser negociada, el precio de negociación y la fecha en la cual debe realizarse la postura de la orden en la bolsa de valores.
+
+Párrafo. En la construcción del libro de órdenes, las órdenes instruidas por clientes siempre tendrán prioridad sobre las órdenes por cuenta propia del puesto de bolsa.

@@ -1,0 +1,1 @@
+Artículo 59.- Personas que pueden fungir como representante de la masa de obligacionistas. El mandato para ser representante de la masa de obligacionistas no podrá ser dado a personas vinculadas al emisor y sólo podrá ser confiado a personas domiciliadas en el territorio nacional, así como a las sociedades y asociaciones que tengan su domicilio en el mismo.
