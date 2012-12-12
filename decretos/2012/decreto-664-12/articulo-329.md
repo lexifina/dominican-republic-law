@@ -1,0 +1,1 @@
+Artículo 329.- Proceso de liquidación de valores. Proceso mediante el cual se extinguen las obligaciones asumidas por dos (2) o más partes en una operación respecto a la entrega de valores o el pago de fondos y que implica la transferencia de valores y de fondos de forma irrevocable e incondicional.

@@ -1,0 +1,1 @@
+Artículo 391.- Transferencia a otra sociedad administradora. La transferencia de un fondo de inversión a otra sociedad administradora deberá acogerse a las formalidades y procedimientos establecidos en la norma de carácter general que establezca la Superintendencia o el Consejo a tal efecto.
