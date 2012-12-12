@@ -1,0 +1,1 @@
+Artículo 431.- Transferencia voluntaria. La compañía titularizadora podrá, previa autorización de la asamblea de tenedores de valores titularizados y aprobación de la Superintendencia, transferir voluntariamente los patrimonios separados que administra a otra compañía titularizadora, previo cumplimiento de la normativa de carácter general a ser emitida por la Superintendencia.

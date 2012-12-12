@@ -1,0 +1,5 @@
+Artículo 200.- Supervisión y vigilancia ejercida por la Superintendencia. La Superintendencia velará porque los emisores de valores y los demás participantes del mercado operen conforme a las disposiciones sobre supervisión y vigilancia de las entidades relacionadas con dicho mercado, establecidas en la Ley, el presente Reglamento y las normas de carácter general que establezca al efecto.
+
+Párrafo I. Para tales fines, la Superintendencia evaluará periódicamente el funcionamiento, los servicios y las operaciones de los participantes del Mercado de Valores, con el objeto de identificar y prevenir situaciones que puedan poner en peligro su normal funcionamiento.
+
+Párrafo II. En el caso de las entidades autorreguladoras, la Superintendencia deberá verificar que las mismas posean los mecanismos y sistemas de supervisión efectivos para detectar los incumplimientos a las disposiciones legales y las establecidas en sus reglamentos internos, respecto de sus regulados, así como para aplicar las acciones disciplinarias correspondientes.

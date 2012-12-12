@@ -1,0 +1,5 @@
+Artículo 204.- Obligación de facilitar la inspección. Las personas físicas y jurídicas están obligadas a permitir y facilitar las labores de inspección en sus propias dependencias, así como suministrar los datos, informes, registros, libros, correspondencias, y en general, la documentación que los inspectores, debidamente acreditados por la Superintendencia, estimen necesaria para el cumplimiento de su cometido.
+
+Párrafo I. En la documentación detallada anteriormente, queda comprendida la información contenida en los sistemas automatizados de procesamiento y conservación de datos, así como cualesquiera procedimientos técnicos establecidos para ese efecto, tales como archivos magnéticos, archivos de documentos microfilmados o de cualquiera otra naturaleza.
+
+Párrafo II. El personal de la Superintendencia que en virtud de sus funciones tenga acceso a la información descrita en el presente artículo, está obligado a mantener completa confidencialidad y en caso de violación a esta disposición, estará sujeto a las sanciones previstas en la Ley y el presente Reglamento.
