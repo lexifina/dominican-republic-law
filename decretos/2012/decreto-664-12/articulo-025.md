@@ -1,0 +1,1 @@
+Artículo 25.- Información incompleta, inexacta o falsa. La Superintendencia podrá requerir la corrección, precisión o exigir que se abunde sobre toda información que deba ser inscrita en el Registro, cuando estime que la misma es incompleta, inexacta o falsa, sin perjuicio de la aplicación de las sanciones que correspondan en cada caso.
