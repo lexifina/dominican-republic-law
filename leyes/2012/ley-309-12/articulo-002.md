@@ -1,0 +1,7 @@
+Artículo 2.- Los contribuyentes que deseen acogerse a la presente amnistía para el Impuesto a la Transferencia de Bienes Industrializados y Servicios (ITBIS) y el Impuesto sobre la Renta (ISR), deberán formalizar su solicitud ante la Administración Local correspondiente o la sede central de la Dirección General de Impuestos Internos (DGII), a más tardar sesenta (60) días después de la entrada en vigencia de la presente ley. En dicha solicitud deberá indicarse la actividad económica del contribuyente, así como el domicilio social de su empresa.
+
+Párrafo I.- En el caso del Impuesto a la Transferencia de Bienes Industrializados y Servicios (ITBIS) asociado a las importaciones, la solicitud referida en el presente artículo deberá ser realizada por ante la Dirección General de Aduanas (DGA).
+
+Párrafo II.- La Administración Local o sede central correspondiente a la Dirección General de Impuestos Internos (DGII) o la Dirección General de Aduanas (DGA), responderán dentro de los quince (15) días posteriores a la recepción de la indicada solicitud, señalando el monto correspondiente de acuerdo a lo prescrito en el Artículo 3 de la presente ley y autorizando o rechazando dicha solicitud.
+
+Párrafo III.- Al efectuar el pago correspondiente, los ejercicios fiscales no prescritos hasta el ejercicio fiscal 2011 (inclusive), se considerarán libres de auditorías para los impuestos sujetos a amnistía.

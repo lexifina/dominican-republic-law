@@ -1,0 +1,1 @@
+Artículo 4.- El monto a pagar que resulte de aplicar las disposiciones definidas en el Artículo 3 de la presente ley, aplicará para los periodos no prescritos hasta el año fiscal 2011 inclusive, del Impuesto a las Transferencias de Bienes Industrializados y Servicios (ITBIS) y del Impuesto sobre la Renta (ISR).
