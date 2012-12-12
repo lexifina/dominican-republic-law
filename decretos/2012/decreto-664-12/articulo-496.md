@@ -1,0 +1,5 @@
+Artículo 496.- Contenido mínimo de la calificación. Las compañías calificadoras deberán ajustarse a los criterios mínimos de calificación que establezca la Superintendencia a través de normas de carácter general.
+
+Párrafo I. Las compañías calificadoras de riesgo constituidas en el país que cuenten con la participación de una calificadora de riesgo internacional de reconocido prestigio o hayan suscrito un acuerdo o alianza estratégica con ésta, podrán utilizar las denominaciones de categorías de riesgo de títulos de deuda de estas últimas. En este caso, las compañías calificadoras deberán informar a la Superintendencia, en forma previa a su aplicación, las equivalencias entre sus categorías de calificación y las categorías definidas por la norma indicada en este artículo.
+
+Párrafo II. La Superintendencia reconocerá como válidos los manuales de calificación depositados en el Registro por las compañías calificadoras, siempre y cuando satisfagan los criterios mínimos establecidos en la Ley, el presente Reglamento y las normas de carácter general que establezca la Superintendencia.

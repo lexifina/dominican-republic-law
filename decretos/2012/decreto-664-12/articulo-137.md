@@ -1,0 +1,1 @@
+Artículo 137.- Creación y supervisión de los mercados secundarios extrabursátiles de valores de deuda. La creación de mercados de valores de deuda aprobada o registrada será autorizada por la Superintendencia de acuerdo a lo previsto en la Ley y por las normas dictadas por la Superintendencia quien estará a cargo de su supervisión.

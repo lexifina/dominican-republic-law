@@ -1,0 +1,1 @@
+Artículo 189.- Funciones de las dependencias de la Superintendencia. En adición a las disposiciones de la Ley, en cuanto a las funciones del Superintendente y del Intendente, el Estatuto Orgánico definirá las funciones y ámbito de acción de cada una de las dependencias de la Superintendencia.

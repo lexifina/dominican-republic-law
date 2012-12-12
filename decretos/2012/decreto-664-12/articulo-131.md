@@ -1,0 +1,1 @@
+Artículo 131.- Libros, registros y gobierno corporativo. Las entidades del mercado secundario bursátil extrabursátil estarán sujetas a las normas de funcionamiento, información y gobierno corporativo de las sociedades que realicen oferta pública de valores.
