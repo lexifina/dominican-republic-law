@@ -1,0 +1,1 @@
+Artículo 456.- Concepto de fideicomiso de oferta pública de valores. El fideicomiso de oferta pública de valores es la modalidad de fideicomiso constituido con el fin ulterior y exclusivo de respaldar programa de emisiones de valores de oferta pública realizadas por el fiduciario, con cargo al patrimonio del fideicomiso.
