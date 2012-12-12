@@ -1,0 +1,13 @@
+Artículo 13.- Los contribuyentes con deudas pendientes ante la Administración Tributaria o pendientes en las diferentes instancias tributarias, contra las cuales hayan intentado algunos de los recursos que les establece la ley, deberán desistir sin condiciones de los recursos incoados y proceder al pago del total del impuesto adeudado eximido de recargos e intereses.
+
+Párrafo I.- Podrán acogerse a las disposiciones de este artículo aquellos contribuyentes a los que al momento de publicada la presente ley, las direcciones correspondientes de la Administración Tributaria, les haya determinado una deuda correspondiente a los años fiscales anteriores al 2011 (inclusive), mediante un proceso de fiscalización externa o por fiscalización de escritorio que se encontrare debidamente notificada.
+
+Párrafo II.- Para lo anterior, los contribuyentes deberán formalizar su solicitud de acogerse a la amnistía tributaria establecida por la presente ley, ante la Administración Local correspondiente o la sede central de la Dirección General de Impuestos Internos (DGII) o la Dirección General de Aduanas (DGA), a más tardar sesenta (60) días después de la entrada en vigencia de la presente ley. Para los contribuyentes que se acogieren a este artículo, sus beneficios se refieren única y exclusivamente a las disposiciones del mismo.
+
+Párrafo III.- El monto a pagar producto de este procedimiento podrá ser saldado en un pago único eximido de multas, recargos e intereses, pagadero dentro de los primeros veinte (20) días, contados a partir de la fecha de expedición del documento de autorización o rechazo de pago emitido por la Dirección General de Impuestos Internos (DGII) o la Dirección General de Aduanas (DGA), según corresponda.
+
+Párrafo IV.- Cuando un contribuyente opte por pagar de forma fraccionada el monto del impuesto aplicable, deberá solicitarlo antes del vencimiento de la fecha límite para el pago del mismo. En este mismo orden, y como requisito para fraccionar el pago indicado deberá avanzar el cuarenta por ciento (40%) del total del monto adeudado. Las cuotas otorgadas, no podrán exceder de dos (2) períodos mensuales y sucesivos, contados a partir de la fecha del pago inicial, aplicándoles los intereses moratorios establecidos en el Código Tributario.
+
+Párrafo V.- En el caso de los importadores, se eliminarán todas las multas previstas por la Ley 3489, para el Régimen de Aduanas y sus modificaciones, y sólo se aplicará la sanción del veinte por ciento (20%) prevista en las consideraciones generales del Anexo I de la Ley 146-00, sobre Arancel de Aduanas y sus modificaciones.
+
+CAPÍTULO VIII AMNISTÍA APLICABLE AL IMPUESTO A LA TRANSFERENCIA INMOBILIARIA Y EL IMPUESTO SOBRE SUCESIONES
