@@ -1,0 +1,1 @@
+Artículo 195.- Autoridad de investigación. Para la realización de las investigaciones que le faculta la Ley, la Superintendencia tendrá autoridad para requerir de cualquier persona, física o jurídica, la entrega de informaciones que puedan contribuir a esclarecer el objeto de una investigación.
