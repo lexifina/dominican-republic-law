@@ -1,0 +1,1 @@
+Artículo 75.- Participación del comisario en las juntas de accionistas y reuniones del consejo. El comisario deberá participar, con voz pero sin voto, en las reuniones de la junta general ordinaria o extraordinaria y del consejo de administración, de las que llevará su propio Libro de Actas en el que deberá dar constancia de todo lo acontecido en las mismas.

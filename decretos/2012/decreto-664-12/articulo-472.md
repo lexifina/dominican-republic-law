@@ -1,0 +1,3 @@
+Artículo 472.- Capital mínimo. El capital social de las sociedades que actúen como fiduciarias de objeto exclusivo y que realicen fideicomisos de oferta pública de valores estará dividido en acciones nominativas, pudiendo ser accionistas personas físicas o jurídicas de acuerdo a la norma de carácter general que establezca la Superintendencia o el Consejo, según corresponda.
+
+Párrafo. Mediante norma de carácter general, aprobada por la Superintendencia o el Consejo, según corresponda, se establecerá el capital mínimo requerido a las entidades fiduciarias que actúen como fiduciarios de objeto exclusivo y que administren fideicomisos de oferta pública de valores
