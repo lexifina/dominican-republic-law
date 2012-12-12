@@ -1,0 +1,1 @@
+Artículo 444.- Vinculación. Las compañías titularizadoras no podrán participar en procesos de titularización que involucren activos que hayan sido originados por una entidad relacionada con la compañía titularizadora de que se trate, excepto si se trata de carteras hipotecarias, de conformidad con la Ley No. 189-11.

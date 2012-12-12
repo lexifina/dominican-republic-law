@@ -1,0 +1,1 @@
+Artículo 344.- Fungibilidad de los valores. Los valores que consten en anotaciones en cuenta correspondientes a una misma emisión que tengan unas mismas características, tienen carácter fungible. Por lo tanto, quien aparezca como titular en el registro contable lo será de una cantidad determinada de los mismos sin referencia que identifique individualmente los valores.

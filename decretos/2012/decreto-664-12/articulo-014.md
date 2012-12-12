@@ -1,0 +1,1 @@
+Artículo 14.- Registro de documentación de inscripciones. La Superintendencia, a través del Registro, llevará un archivo de la documentación e información en que se haya basado cada inscripción, las cuales estarán a disposición del público, debiendo permanecer actualizadas.

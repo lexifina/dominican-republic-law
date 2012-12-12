@@ -1,0 +1,3 @@
+Artículo 326.- Naturaleza jurídica. Los servicios de compensación y liquidación de valores podrán ser efectuados por las bolsas de valores, las cámaras de compensación y las sociedades anónimas que se constituyan para ofrecer los servicios de depósitos centralizados de valores, de acuerdo con lo dispuesto en la Ley de Sociedades.
+
+Párrafo I. La bolsa de valores que desee ofrecer estos servicios, deberá solicitar la autorización del Consejo para tales fines, anexando la documentación comprobatoria de que ha cumplido con los requisitos establecidos en la Ley, el presente Reglamento y las normas de carácter general que establezca la Superintendencia, además, notificar que posee la infraestructura administrativa y técnica que le permite desarrollar dichas actividades.
