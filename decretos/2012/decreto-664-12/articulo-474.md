@@ -1,0 +1,3 @@
+Artículo 474.- Actuación de una entidad de intermediación financiera como fiduciario de un fideicomiso de oferta pública de valores. De conformidad con lo establecido por la Ley No. 189-11 cada vez que una entidad de intermediación financiera autorizada por la Junta Monetaria actúe como fiduciario de uno o más fideicomisos de oferta pública de valores, deberá establecer claramente y en forma destacada, en el contrato de programa de
+
+emisiones y en el prospecto de emisión de los valores de fideicomiso, el alcance de esa participación, así como las obligaciones y responsabilidades asumidas por dicha institución en el cumplimiento de lo que establezca al respecto la Superintendencia mediante norma de carácter general.
