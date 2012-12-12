@@ -1,0 +1,1 @@
+Artículo 277.- Requisitos de capital neto y de liquidez. Los agentes de valores o puestos de bolsa deben mantener el capital mínimo necesario para cumplir con las obligaciones asumidas con sus clientes y con sus acreedores, calculado en base de reglas de capital neto, establecidos por la Superintendencia mediante normas de carácter general.
