@@ -1,0 +1,1 @@
+Artículo 307.- Requerimiento de cobertura. La Superintendencia establecerá, mediante normas de carácter general, requerimientos de garantía o cobertura para los préstamos de valores otorgados por el agente de valores o puesto de bolsa.

@@ -1,0 +1,5 @@
+Artículo 375.- Denominación. La sociedad administradora, al establecer la denominación de un fondo de inversión que gestione considerará características tales como duración y plazo de la cartera, porcentajes máximos a invertir en valores o bienes específicos, así como hacer referencia a otros aspectos como áreas geográficas, actividades y sectores económicos específicos, entre otros.
+
+Párrafo I. En la medida en que la política de inversiones contemple la inversión como mínimo de un sesenta por ciento (60%) de sus recursos en un mismo sector, área o actividad económica, como puede ser: financiero, no financiero, inmobiliario, internacional u otro, la denominación del fondo así lo reflejará. La denominación de los fondos no podrá contradecir o ser inconsistente con lo establecido por su política de inversiones.
+
+Párrafo II. La sociedad administradora es responsable de que la denominación de los fondos que administre no induzca a confusión o error a los aportantes ni al público en general.
