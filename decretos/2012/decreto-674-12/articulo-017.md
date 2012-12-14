@@ -1,0 +1,1 @@
+Artículo 17. Delegación de poderes. El Consejo Directivo podrá delegar actuaciones particulares en el o la Director(a) General, en los Órganos de Trabajo del Consejo o en las Unidades Técnicas de PROINDUSTRIA creadas para fines específicos, para dar cumplimiento a mandatos establecidos en la Ley.
