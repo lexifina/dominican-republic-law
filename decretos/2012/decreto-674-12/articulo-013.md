@@ -1,0 +1,1 @@
+Artículo 13. Silencio Administrativo.- A falta de respuesta dentro de los plazos legales o reglamentarios establecidos, procederá el recurso de retardación por ante el Tribunal Superior Administrativo, conforme lo establece el Artículo 5 de la Ley 13-07.
