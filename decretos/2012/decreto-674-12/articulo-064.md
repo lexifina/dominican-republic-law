@@ -1,0 +1,1 @@
+Artículo 64. Gastos de auditoría. El presupuesto anual de PROINDUSTRIA contará con una partida presupuestaria especial, destinada a solventar todos los gastos generados por concepto de auditorías externas anuales y/o especiales, dispuestas por el Consejo Directivo.
