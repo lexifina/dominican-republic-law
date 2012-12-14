@@ -1,0 +1,1 @@
+Artículo 61. Auditorías anuales. El Consejo Directivo podrá disponer anualmente una auditoría externa, de los balances anuales presentados por el Director General, y para dicho propósito podrá disponer de la contratación de auditores independientes y/o firmas de auditoría calificados.
