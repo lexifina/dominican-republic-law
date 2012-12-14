@@ -1,0 +1,1 @@
+Artículo 39. No remuneración. En ningún caso un miembro designado en una Unidad Técnica, recibirá remuneraciones adicionales a las que le corresponden como parte del ejercicio normal de sus funciones.
