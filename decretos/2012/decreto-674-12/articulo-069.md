@@ -1,0 +1,1 @@
+Artículo 69.- Palabras y Géneros Gramaticales. Cualquier singular utilizado será interpretado como incluyendo el plural y viceversa. Asimismo, las palabras que impliquen cualquier género, incluyen cada género y viceversa.
