@@ -1,0 +1,1 @@
+ARTÍCULO 19. Los titulares de las entidades estatales y las asociaciones industriales, que conforman el Consejo Directivo de PROINDUSTRIA, cuando sustituyan a sus representantes ante dicho Conejo, deberán notificarlo por escrito, con por lo menos diez (10) días de antelación a la próxima sesión.
