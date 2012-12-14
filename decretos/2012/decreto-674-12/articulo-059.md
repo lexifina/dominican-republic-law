@@ -1,0 +1,1 @@
+Artículo 59. Objetivos de la función de fiscalización. Las funciones de fiscalización y supervisión del Consejo Directivo tendrán como objetivo la recaudación y manejo adecuado de los recursos de la institución, de conformidad con los principios de eficacia, eficiencia, economía, responsabilidad, transparencia, confiabilidad, legalidad y probidad.
