@@ -1,0 +1,3 @@
+Artículo 36. Creación de las Unidades Técnicas. Las Unidades Técnicas de la Dirección General pueden ser creadas por disposición de un reglamento de la Ley o por resolución del Consejo Directivo, ya sea por iniciativa de este último o a solicitud del o la Directora(a) General y por iniciativa del o la Directora(a) General. Las Unidades Técnicas, dependiendo de su objetivo, se integran de conformidad con las disposiciones de la resolución del Consejo Directivo que las crea, y podrán ser: operativas o sustantivas; temporales o permanentes, y generales o especiales.
+
+Párrafo I: El o la Directora(a) General y el Subdirector Técnico, serán miembros de pleno derecho de todas las Unidades Técnicas creadas como parte de la Dirección General.
