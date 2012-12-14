@@ -1,0 +1,1 @@
+Artículo 8. PROINDUSTRIA deberá desarrollar los vínculos de trabajo y de comunicación con las instituciones públicas y privadas, que permitan ejecutar, de manera viable y efectiva, las disposiciones de la Ley, estableciendo los enlaces y mecanismos de trabajo que fueren necesarios.
