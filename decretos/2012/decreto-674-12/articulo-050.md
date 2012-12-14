@@ -1,0 +1,1 @@
+Artículo 50. Aprobación del Plan Estratégico Institucional. La propuesta de Plan Estratégico Institucional deberá ser sometida al Consejo Directivo, el cual podrá presentar sus observaciones y modificaciones. Para fines de la aprobación definitiva del Plan, se requerirá el voto favorable de la mayoría simple de los miembros del Consejo Directivo.
