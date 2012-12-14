@@ -1,0 +1,1 @@
+Artículo 63. Medios e información. En todos los casos, la Dirección General de PROINDUSTRIA, con el soporte de sus distintas dependencias, garantizará la entrega oportuna a los auditores externos de todos los medios e información requeridos para el desempeño de sus labores.
