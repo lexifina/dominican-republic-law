@@ -1,0 +1,3 @@
+Artículo 23. De la Presidencia del Consejo Directivo de PROINDUSTRIA. El Consejo Directivo de PROINDUSTRIA estará presidido por el Ministro de Industria y Comercio o por un viceministro que éste designe. El Presidente del Consejo Directivo, o quien haga sus veces, tendrá dentro de sus atribuciones, las siguientes:
+
+a) Dirigir las sesiones del Consejo; b) Mantener el orden en el Consejo; c) Determinar y moderar los turnos solicitados para las intervenciones; d) Someter resoluciones para fines de votación; e) Constituir el voto decisivo en caso de empate; f) Introducir o aceptar solicitudes de puntos adicionales en el orden del día.

@@ -1,0 +1,1 @@
+Artículo 15. Composición Orgánica. PROINDUSTRIA está compuesta por el Consejo Directivo como órgano rector del Centro de Desarrollo y Competitividad Industrial, y por él o la Director(a) General; junto a el/la Subdirector(a) técnico (a), y las unidades técnicas y de coordinación como los órganos de administración de la institución.
