@@ -1,0 +1,5 @@
+Artículo 55. Resoluciones de autorización. Atendiendo a la naturaleza del o de los bienes, y a la normativa legal aplicable para dicha operación, el Consejo Directivo emitirá autorizaciones provisionales o definitivas de enajenación o disposición de bienes.
+
+Párrafo I: Las autorizaciones provisionales de enajenación o disposición de bienes autorizan el inicio de procedimientos de obtención de manifestaciones de interés, solicitud de ofertas o procesos de concursos públicos tendentes a la enajenación o disposición del bien en cuestión. En ningún caso la autorización provisional aprobará la conclusión definitiva de la operación de enajenación o disposición.
+
+Párrafo II: El o la Director(a) de PROINDUSTRIA someterá los resultados de las actuaciones realizadas en virtud de la autorización provisional, a la consideración del Consejo Directivo. En caso de estimarlo conveniente, el Consejo Directivo podrá emitir una autorización definitiva, en la cual se autorice la suscripción definitiva del contrato de enajenación o disposición del bien en cuestión.
