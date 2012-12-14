@@ -1,0 +1,1 @@
+Artículo 70. Vigencia. El presente Reglamento entrará en vigencia a partir de su publicación oficial, cuando se hayan vencido los plazos establecidos en el Artículo 1 del Código Civil de la República Dominicana.
