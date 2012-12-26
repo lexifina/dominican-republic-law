@@ -1,0 +1,1 @@
+Artículo 42.- La ejecución de los presupuestos comprendidos en la presente Ley, tanto para el Gobierno Central como para las Instituciones Descentralizadas y Autónomas no Financieras y las Instituciones Públicas de la Seguridad Social, se regirá por las disposiciones de la Ley 423-06 y por las normas que se establecen en este Titulo y en los dos Títulos anteriores.
