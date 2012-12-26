@@ -1,0 +1,1 @@
+Artículo 12.- Se dispone que durante el ejercicio 2013 del Presupuesto General del Estado se asignen apropiaciones equivalentes al 0.7% del Producto Interno Bruto para el pago de los intereses emitidos por concepto de Recapitalización del Banco Central, modificándose en forma transitoria y en lo que corresponda el Artículo 6° de la Ley No. 167-07.
