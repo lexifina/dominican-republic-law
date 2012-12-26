@@ -1,0 +1,1 @@
+Artículo 51.- Se autoriza al Poder Ejecutivo suspender durante el periodo fiscal 2013 la aplicación del Artículo 34 de la Ley 253-12, por lo que se restaura la transferibilidad del crédito fiscal previsto en el Artículo 39 de la Ley No. 108-10 y sus modificaciones.
