@@ -1,0 +1,1 @@
+Artículo 22.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a colocar el remanente de los bonos de Deuda Administrativa aprobados mediante la Ley 193-11 y sus modificaciones, por un monto de Mil Ochocientos Millones de Pesos dominicanos (RD$1,800,000,000).
