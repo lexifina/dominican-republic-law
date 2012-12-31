@@ -1,0 +1,3 @@
+ARTICULO 1
+
+El propósito de este Acuerdo será el de operativizar la cooperación social de la Organización en beneficio de la niñez y juventud dominicana en estado de abandono, a través de la creación y funcionamiento de las Aldeas SOS para dotar a estos niños y jóvenes de un ambiente familiar y de capacitación, que les permita integrarse productivamente a la vida nacional, acorde con las disposiciones de la Ley 136-03, que instituye el Código para el Sistema de Protección de Niños, Niñas y Adolescentes. La Organización desarrollará programas de prevención del abandono infantil a través del fortalecimiento de la familia y desarrollo de la comunidad.
