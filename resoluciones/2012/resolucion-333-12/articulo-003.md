@@ -1,0 +1,3 @@
+ARTICULO 3
+
+La Organización se compromete en la medida de sus recursos económicos y humanos a seguir contribuyendo en la creación y funcionamiento de Aldeas Infantiles SOS en aquellas poblaciones del territorio dominicano que lo soliciten debido a problemas de niñez abandonada o en estado de vulnerabilidad. De igual forma la Organización promoverá la construcción y funcionamiento de proyectos complementarios a Aldeas Infantiles SOS en la medida que éstos se hagan necesarios para un desarrollo integral de los niños y jóvenes. Los programas a desarrollar deben comunicarse con antelación a su ejecución al CONANI para registro y supervisión de dicho Consejo Nacional, en virtud de lo dispuesto en el Artículo 456 de la Ley 136-03.
