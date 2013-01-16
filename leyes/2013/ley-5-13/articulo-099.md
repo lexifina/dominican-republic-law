@@ -1,0 +1,1 @@
+Artículo 99. Requerimientos de Becas. El CONADIS está facultado a requerir becas a los establecimientos educativos privados, a todos los niveles, a fin de otorgarlas a personas con discapacidad que lo requieran y estén en condiciones de recibirlas, previa evaluación de sus condiciones socioeconómicas.

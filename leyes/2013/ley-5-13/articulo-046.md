@@ -1,0 +1,3 @@
+Artículo 46. Convocatorias. El/la presidente/a del Consejo convoca las reuniones o sesiones ordinarias o extraordinarias del Comité Ejecutivo, siempre con un plazo no menor de siete (7) días, pudiendo en cada junta ordinaria dejar por convocada la próxima con fecha y hora. En tal caso, el acta de la misma dará constancia de la convocatoria.
+
+Párrafo. Las convocatorias deben contener el orden del día y las agendas son configuradas por el/la presidente/a y el secretario/a. Igualmente está obligado el/la presidente/a con el/la secretario/a a confirmar las actas y correspondencias que emanen del Comité en representación del mismo.
