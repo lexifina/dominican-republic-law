@@ -1,0 +1,1 @@
+Artículo 85. Acreditación. El CONADIS tiene la facultad de acreditar a las instituciones que reciban apoyo del Estado para ejecutar programas o acciones de integración laboral a personas con discapacidad.

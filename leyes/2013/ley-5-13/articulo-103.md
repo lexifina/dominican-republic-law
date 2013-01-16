@@ -1,0 +1,1 @@
+Artículo 103. Actividades deportivas y culturales. El CONADIS procura la integración de las personas con discapacidad en las actividades deportivas y culturales, impulsando la creación de organizaciones destinadas a fomentar el desarrollo de sus integrantes y realizar actividades conjuntas.
