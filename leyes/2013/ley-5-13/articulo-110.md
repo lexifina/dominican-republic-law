@@ -1,0 +1,1 @@
+Artículo 110. Inobservancia. En caso de que el incumplimiento o inobservancia de los reglamentos antes dichos sea verificado en obras del Estado dominicano, el CONADIS procede a solicitar por ante el Ministerio de Estado de Obras Públicas o ante las autoridades correspondientes, su suspensión y reparo.
