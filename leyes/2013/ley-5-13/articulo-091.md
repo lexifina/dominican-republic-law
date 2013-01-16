@@ -1,0 +1,1 @@
+Artículo 91. Ajustes. El CONADIS procurará que las instituciones públicas y privadas realicen los ajustes razonables para equiparar las oportunidades a las personas con discapacidad en el lugar de trabajo.
