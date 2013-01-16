@@ -1,0 +1,1 @@
+Artículo 86. Certificación. El CONADIS certifica y supervisa los centros de servicio al público que ofrezcan servicios de rehabilitación profesional, y desarrolla investigaciones destinadas a considerar los resultados obtenidos por estos centros.

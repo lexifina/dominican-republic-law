@@ -1,0 +1,1 @@
+Artículo 48. Quórum. El quórum para sesionar y dirimir es el de mayoría simple, dando constancia de presencia y de votación en el acta que se levantará de la junta al efecto y siendo validadas en la próxima asamblea por lectura en punto previa a la reunión de que se trata. Las actas deben ser firmadas por el/la secretario/a y el/la presidente/a del Comité Ejecutivo.
