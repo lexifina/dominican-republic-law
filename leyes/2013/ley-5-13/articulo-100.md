@@ -1,0 +1,1 @@
+Artículo 100. Sección pedagógica. Todos los centros de salud tienen que contar con una sección pedagógica para prevenir y evitar la marginación del proceso educativo de los/as alumnos/as en edad escolar internados/as en dichos hospitales.
