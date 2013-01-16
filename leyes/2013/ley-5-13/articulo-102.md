@@ -1,0 +1,1 @@
+Artículo 102. Imagen ante los medios de comunicación. El CONADIS aboga para que los medios de comunicación masiva presenten una imagen comprensiva y exacta de las personas con discapacidad. Asimismo, velará porque estos medios cumplan con las normas éticas y de estilo correspondientes.
