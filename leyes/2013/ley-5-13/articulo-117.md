@@ -1,0 +1,1 @@
+Artículo 117. Acceso electrónico. El CONADIS debe procurar que las personas con discapacidad tengan acceso a las informaciones y transacciones realizadas de forma electrónica, de acuerdo a lo establecido en la ley que rige la materia.
