@@ -1,0 +1,1 @@
+Artículo 92. De los empleos protegidos. Las personas con discapacidad que, por razón de la naturaleza de las consecuencias de sus deficiencias, no puedan, provisional o definitivamente, ejercer una actividad laboral en las condiciones de igualdad habitual, deben ser empleados en centros de empleos protegidos, acordes con su capacidad.
