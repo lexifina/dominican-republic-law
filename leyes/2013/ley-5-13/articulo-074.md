@@ -1,0 +1,1 @@
+Artículo 74. Inclusión planes sociales. El CONADIS debe promover y tiene que procurar la inclusión de las personas con discapacidad a todos los planes, programas y proyectos de políticas sociales del Estado, tendentes a reducir la pobreza en cumplimiento de la Ley vigente de Seguridad Social, para lo cual debe aplicar mecanismos de evaluación y seguimiento.
