@@ -1,0 +1,1 @@
+Artículo 3. Utilización de los términos. Los términos utilizados en esta ley son entendidos en su sentido expresado o, en caso de duda, en el sentido de aceptación internacional de acuerdo con las predicciones incluidas en tratados internacionales, convenciones y acuerdos sobre la materia en vigor para el país.

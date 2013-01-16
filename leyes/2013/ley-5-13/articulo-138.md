@@ -1,0 +1,1 @@
+Artículo 138. Mecanismos de Gerencia, Funcionamiento y Operatividad del FONADIS. Los mecanismos de gerencia, funcionamiento y operatividad en general del FONADIS, son definidos mediante reglamento por el Directorio Nacional del CONADIS.
