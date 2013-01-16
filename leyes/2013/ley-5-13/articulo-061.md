@@ -1,0 +1,3 @@
+Artículo 61. Valoración de la Discapacidad. Para los fines de la presente ley, o cualquier otro fin legal referido a la materia, la valoración de la discapacidad se regirá por la última versión en español de la Clasificación Internacional del Funcionamiento de la Discapacidad y de la Salud (CIF), adoptada por la Organización Mundial de la Salud (OMS), o cualquier clasificación similar aceptada por este organismo internacional.
+
+Párrafo. Una vez se detecte alguna deficiencia en una persona, deberá ser referida de inmediato a una unidad de valoración donde se determinará el grado de discapacidad y el nivel de intervención.
