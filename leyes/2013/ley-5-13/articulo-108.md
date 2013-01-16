@@ -1,0 +1,3 @@
+Artículo 108. Departamento de Accesibilidad Universal. Se crea el Departamento de Accesibilidad Universal, con la finalidad de asegurar que las personas con discapacidad tengan acceso efectivo al entorno físico, al transporte, al conocimiento y a la tecnología de la información y la comunicación.
+
+Párrafo. El CONADIS coordinará con el Ministerio de Obras Públicas y Comunicaciones (MOPC), con el Colegio Dominicano de Ingenieros, Arquitectos y Agrimensores (CODIA), con los ayuntamientos y cualquier otra entidad pública o privada responsable de construir espacios físicos de uso público, la efectiva aplicación de las normas vigentes en materia de accesibilidad universal.
