@@ -1,0 +1,3 @@
+Artículo 123. Creación. Se crea el Departamento de Asistencia Legal cuya finalidad es defender el cumplimiento de la ley adjetiva en lo que se refiere a la consolidación, preservación y mantenimiento de los derechos inherentes y constitucionales de las personas con discapacidad, y funciona como organismo consultor del CONADIS, en el aspecto legal, con la creación de una consultoría permanente interna así como al servicio de asesoría a las personas con discapacidad y sus entidades representativas.
+
+Párrafo. El Departamento de Asistencia Legal, estimula a las instituciones a ofrecer la asistencia legal requerida por las personas con discapacidad, según su área de competencia.

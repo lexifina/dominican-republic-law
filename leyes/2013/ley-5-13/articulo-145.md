@@ -1,0 +1,1 @@
+Artículo 145. Garantías constitucionales y legales. Toda persona tiene derecho a utilizar las garantías y acceder a los mecanismos constitucionales y legales para demandar la protección y obtener la satisfacción de los derechos contenidos en esta ley.
