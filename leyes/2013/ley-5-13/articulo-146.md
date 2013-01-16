@@ -1,0 +1,1 @@
+Artículo 146. A partir de la promulgación de la presente ley, el CONADIS queda incorporado a todos los consejos sectoriales y de desarrollo nacional y la representación en los diferentes espacios será definida por el Directorio Nacional, mediante reglamento interno elaborado para tales fines.

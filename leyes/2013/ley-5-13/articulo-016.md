@@ -1,0 +1,3 @@
+Artículo 16. Política de promoción y desarrollo social. El Estado, a través del CONADIS, tiene la obligación de cumplir la legislación vigente en materia de seguridad social aplicable a las personas con discapacidad, la inclusión y participación efectiva de estas personas en todos los programas, planes y proyectos de políticas sociales del gobierno tendentes a reducir la pobreza y mejorar su calidad de vida.
+
+Párrafo. El Estado, a través del Ministerio de la Mujer, y en coordinación con el CONADIS, debe tomar todas las medidas pertinentes para asegurar el pleno desarrollo, adelanto y potenciación de la mujer con discapacidad, con el propósito de garantizar el ejercicio pleno de los derechos humanos y libertades fundamentales.
