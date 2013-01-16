@@ -1,0 +1,3 @@
+Artículo 118. INDOTEL. El CONADIS debe procurar que el Instituto Dominicano de Telecomunicaciones (INDOTEL), junto con las instituciones o empresas involucradas en la producción, distribución e intercambio de información de voz, video y data, aseguren el acceso a la información y la comunicación a las personas con discapacidad sensorial.
+
+Párrafo. El CONADIS coordina con el Instituto Dominicano de Telecomunicaciones (INDOTEL) o las autoridades de lugar, a fin de que las empresas que brinden los servicios de información, video y data lo ofrezcan en condiciones de diversidad y calidad a las personas con discapacidad, de modo que sean equiparables a los que ofertan a los demás.
