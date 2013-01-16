@@ -1,0 +1,1 @@
+Artículo 136. Creación. Se crea el Fondo Nacional para la Discapacidad (FONADIS) a los fines de disponer de recursos económicos especializados y estimular la participación plena y el desarrollo integral de las personas con discapacidad, mediante el desarrollo de acciones de atención a sus demandas y necesidades.
