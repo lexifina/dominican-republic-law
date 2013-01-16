@@ -1,0 +1,3 @@
+Artículo 106. Obligación de acceso. Todos los sitios abiertos al público, de carácter recreacional o cultural, como teatros y cines, deben disponer de espacios determinados, para personas usuarias de silla de ruedas.
+
+Párrafo. Para estos efectos se debe utilizar un área igual a la de dos sillas de teatro y no se dispondrá de más de dos espacios contiguos en la misma fila. La determinación del número de espacios de esta clase, será del dos por ciento (2%) de la capacidad total de la sala o teatro. Un porcentaje similar se aplicará en los vestidores de los centros recreacionales, para las personas en silla de ruedas.

@@ -1,0 +1,1 @@
+Artículo 76. Centros de Atención y Acogida. El Estado, a través del CONADIS, tiene la obligación de asegurar la creación de centros de atención y acogida a personas con discapacidad severa y/o en situación de desamparo, que garanticen a estas personas servicios de salud integral, seguridad física y emocional, brindando además, servicio de orientación familiar.

@@ -1,0 +1,1 @@
+Artículo 141. Penalización empresas públicas y privadas. Son penalizados con no menos de cinco y no más de veinte (20) salarios mínimos, el funcionario que dirija las entidades y órganos públicos y las empresas privadas, que no cumplan con las cuotas de empleo establecidas en la presente ley.
