@@ -1,0 +1,1 @@
+Artículo 127. Creación de Unidades Técnicas. El CONADIS puede crear los departamentos y unidades técnicas que considere necesarios para el eficaz desempeño de su misión, así como los cuerpos consultivos necesarios para las diferentes áreas de intervención de la presente ley.
