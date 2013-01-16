@@ -1,0 +1,1 @@
+Artículo 87. Coordinación. El CONADIS debe coordinar las relaciones y convenios entre asociaciones de trabajadores/as y de empleadores/as, con miras a incluir en sus programas generales espacios vacantes para personas con discapacidad, y su consecuente sensibilización y reeducación sobre el tema de la discapacidad, como realidad normal en la sociedad activa y productiva.
