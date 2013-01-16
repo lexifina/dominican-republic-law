@@ -1,0 +1,1 @@
+Artículo 111. Actualización. Para los fines de la presente ley, el CONADIS, junto a las instancias correspondientes, debe elaborar las propuestas necesarias para la actualización de las disposiciones legales existentes en el ámbito de la accesibilidad universal.
