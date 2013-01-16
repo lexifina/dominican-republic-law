@@ -1,0 +1,1 @@
+Artículo 25. Objetivo principal. El CONADIS tiene como objetivo principal garantizar el cumplimiento de las atribuciones y los deberes consignados en la presente ley; los compromisos y acuerdos nacionales e internacionales asumidos por el Estado, en materia de discapacidad.
