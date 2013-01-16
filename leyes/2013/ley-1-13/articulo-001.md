@@ -1,0 +1,1 @@
+Artículo 1. Objeto. Esta ley tiene por objeto declarar el 12 de enero de cada año como día de la Resistencia Heroica en honor a los hombres y mujeres que lucharon por una sociedad más justa, basada en la cultura de la paz, la verdad, la justicia y el respeto de los derechos fundamentales consagrados en nuestra Constitución.
