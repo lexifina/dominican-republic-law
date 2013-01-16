@@ -1,0 +1,1 @@
+Artículo 124. Representación en Justicia. El CONADIS debe establecer la representación en justicia, como demandante o demandado, de los intereses y derechos colectivos o individuales de las personas con discapacidad, asistencia legal a las personas con discapacidad, la que incluye, entre otras, informaciones sobre sus derechos, recursos e instancias amigables y legales.
