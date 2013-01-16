@@ -1,0 +1,3 @@
+Artículo 140. Sanciones. Las violaciones infringidas a la presente ley, son sancionadas de acuerdo a lo estipulado por la misma ley, por el Código Penal, Código Civil y legislaciones especiales, pudiéndose incoar demandas por reparación en daños y perjuicios en las que figuren como demandantes, agrupaciones de personas con discapacidad o individuos, en cuyos casos se podrá solicitar indemnización a favor del CONADIS.
+
+Párrafo. Los valores resultantes del antedicho concepto, serán depositados de manera especial en un fondo común que se destinará exclusivamente para las actividades y funciones del CONADIS, de conformidad obra en el decurso de la presente ley.
