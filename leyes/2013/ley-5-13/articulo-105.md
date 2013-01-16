@@ -1,0 +1,1 @@
+Artículo 105. Asesoría formulación planes. El CONADIS debe garantizar que estas disposiciones se cumplan y asegurar la asesoría necesaria para la formulación de programas en que participen las personas con discapacidad, sean actividades religiosas, culturales o educativas masivas.
