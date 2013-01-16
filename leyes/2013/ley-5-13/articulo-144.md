@@ -1,0 +1,1 @@
+Artículo 144. En todo caso, los empleados/as del CONADIS están sujetos a la ley vigente sobre Carrera Administrativa y la función pública, sus modificaciones existentes, y los programas de proteccionismo, seguridad y continuidad laboral del servidor público.
