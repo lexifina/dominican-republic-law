@@ -1,0 +1,3 @@
+Artículo 116. Señal Universal de Accesibilidad. El CONADIS debe asegurar que los establecimientos públicos y privados, coloquen en forma visible la señal universal de accesibilidad en parqueos, espacios de libre acceso y en las entradas de rampas, baños y ascensores, así como la adecuación de las ventanillas y mostradores de información en lugares de servicio al público y de los cajeros automáticos.
+
+Párrafo. El CONADIS puede intimar al establecimiento en cuestión que no cumpliere con las disposiciones establecidas para el libre acceso a personas con discapacidad; en caso de no obtemperar, puede presentar queja a las instancias reguladoras de señalización y solicitar la aplicación de las sanciones a que este incumplimiento diere lugar.
