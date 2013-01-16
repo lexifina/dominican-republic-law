@@ -1,0 +1,1 @@
+Artículo 2. Actividades de Celebración. Para recordar esta fecha histórica se realizarán actividades conmemorativas que promuevan su importancia y la valía de los héroes que cayeron abatidos, en defensa de la libertad y la soberanía nacional, a través de la producción y difusión de documentales, mesas redondas, seminarios y exposiciones.
