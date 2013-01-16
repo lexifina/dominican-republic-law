@@ -1,0 +1,1 @@
+Artículo 70. Normas técnicas de servicios y de calidad en la rehabilitación. Las organizaciones que ejecuten o deseen ejecutar programas de atención en salud o de rehabilitación deben cumplir con las normas técnicas de servicio y de calidad en la rehabilitación establecidas por el Ministerio de Salud Pública.
