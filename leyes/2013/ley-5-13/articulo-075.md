@@ -1,0 +1,1 @@
+Artículo 75. Beneficios complementarios. Los beneficios y las diferentes prestaciones otorgados por la Ley de Seguridad Social a las personas con discapacidad, no limitan las acciones positivas o los beneficios complementarios que puedan ser establecidos a favor de las mismas.
