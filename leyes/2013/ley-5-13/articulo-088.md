@@ -1,0 +1,1 @@
+Artículo 88. Registro para la inserción en el mercado laboral. El CONADIS tiene que llevar un registro de personas con discapacidad en condiciones de ser insertadas en el mercado laboral, que incluya los inscritos en la Bolsa Electrónica del Ministerio de Trabajo.

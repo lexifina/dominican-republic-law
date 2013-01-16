@@ -1,0 +1,3 @@
+Artículo 130. Deberes de la familia. Las personas con discapacidad tienen derecho a la protección de la familia, en línea directa hasta el segundo grado, y en línea colateral hasta el primer grado, en lo referente al acceso a los servicios de la educación, la capacitación, la inserción socioeconómica, la salud o la subvención mínima para su sustento.
+
+Párrafo. La familia debe procurar y promover la salud integral de la persona con discapacidad, asegurándole el acceso a los dispositivos de apoyos requeridos para su integración e inclusión en la sociedad, así como la orientación y apoyo necesario para la vida independiente. Para tales fines, la familia recibirá la ayuda necesaria.
