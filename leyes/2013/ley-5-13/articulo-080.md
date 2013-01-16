@@ -1,0 +1,5 @@
+Artículo 80. Departamento de trabajo y empleo. Se crea el Departamento de Trabajo y Empleo, cuya finalidad primordial es garantizar la inclusión de las personas con discapacidad en el sistema ordinario de trabajo, o en su defecto, su incorporación a un sistema de empleos protegido, o por cuenta propia que aseguren su independencia siguiendo el espíritu de las normativas nacionales e internacionales que favorecen la inclusión laboral de las personas con discapacidad.
+
+Párrafo I. El CONADIS debe procurar que las instancias públicas y privadas garanticen la participación y la inclusión laboral de las personas con discapacidad en su nómina de empleados y gocen de las mismas condiciones, salarios y protección contra abusos laborales que el resto de las personas.
+
+Párrafo II. Esta participación no será nunca inferior al cinco por ciento (5%) en el sector público y dos por ciento (2%) en el sector privado, en entornos laborales abiertos, inclusivos y accesibles, y en condiciones de igualdad con las demás personas.
