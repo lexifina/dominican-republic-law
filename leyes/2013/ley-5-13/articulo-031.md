@@ -1,0 +1,1 @@
+Artículo 31. Quórum. El quórum para sesionar y dirimir en las asambleas es el de mayoría simple, dando constancia de presencia de votación en el acta que se levanta al efecto y siendo validadas en la próxima asamblea por lectura en punto previa a la reunión de que se trata.

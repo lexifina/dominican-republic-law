@@ -1,0 +1,3 @@
+Artículo 35. Instituciones No Estatales. Las instituciones no estatales que formen parte del Directorio Nacional tendrán una permanencia de cuatro (4) años en el mismo, pudiendo ser sustituidas en casos excepcionales antes de ser cumplido su período por causa de desaparición, renuncia de su membrecía ante el Directorio, cancelación de la certificación o por falta al cumplimiento de los objetivos para los cuales fueron creadas.
+
+Párrafo. La sustitución se realizará en asamblea del sector que estatuya sobre el particular, cuya acta será validada por un Notario Público depositada en el CONADIS y refrendada por la Consultoría Jurídica.
