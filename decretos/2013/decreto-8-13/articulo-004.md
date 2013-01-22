@@ -1,0 +1,1 @@
+ARTÍCULO 4. La extensión territorial del referido parque industrial podrá ser ampliada a solicitud de la operadora de dicho parque, previo cumplimiento de las disposiciones de la Ley No. 8-90, del 15 de enero de 1990, para estos fines.
