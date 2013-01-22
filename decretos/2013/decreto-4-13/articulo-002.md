@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio Santo Domingo Este, provincia Santo Domingo, a vender al señor Nelson Antonio Caballero Rodríguez, por la suma de un millón ciento veintiséis mil quinientos pesos dominicanos con 00/100 (RD$1,126,500.00),
+
+una porción de terreno que mide cuatrocientos cincuenta punto sesenta metros cuadrados (450.60 Mts.2), ubicada dentro de la Parcela 137-B-7-A-REF-24, D.C. No.6, calle Arcángel del Residencial Los Ángeles, municipio Santo Domingo Este, provincia Santo Domingo, solar marcado con el No.17, con los siguientes linderos: Norte, Parcela No.137-B-7-AREF-23 y calle; Sur, Parcela No.137-B-7-A- REF -24 (Resto); Este, Parcela No.137-B-7A-REF-24 (Resto); y Oeste, Parcela No.134-REF.
