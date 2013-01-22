@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se otorga Poder Especial al Ministro de Industria y Comercio, para que en nombre y en representación del Estado dominicano suscriba con la compañía PARQUE INDUSTRIAL LOS RIELES, S. R. L., los contratos correspondientes que regulen las relaciones y manejo de este parque industrial.

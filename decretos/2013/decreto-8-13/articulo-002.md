@@ -1,0 +1,1 @@
+ARTÍCULO 2. El PARQUE INDUSTRIAL LOS RIELES, S. R. L. estará ubicado en el municipio y provincia de Santiago, República Dominicana, en una extensión territorial de diecisiete mil ciento dos punto veinte metros cuadrados (17,102.20 mts.2), dentro del ámbito de las parcelas números 302 y 303, del Distrito Catastral No.06, del municipio y provincia Santiago.
