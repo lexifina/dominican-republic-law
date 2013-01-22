@@ -1,0 +1,1 @@
+ARTÍCULO 12. Los fondos del Patronato serán los consignados en el presupuesto del Ministerio de Deportes y Recreación, y los que se generen del aprovechamiento del Complejo Deportivo de Barahona, el Play de Beísbol Nadin J. Hazoury, y el Play de Sóftbol de la provincia de Barahona, en la realización de eventos.
