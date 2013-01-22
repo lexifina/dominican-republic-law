@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las condiciones bajo las cuales se desarrollará y operará dicho parque industrial, estarán contenidas en un contrato que deberá ser firmado entre el Estado dominicano y la empresa PARQUE INDUSTRIAL LOS RIELES, S. R. L.
