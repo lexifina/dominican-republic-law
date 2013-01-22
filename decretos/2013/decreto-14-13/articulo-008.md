@@ -1,0 +1,1 @@
+ARTÍCULO 8. El Patronato, con apoyo de sus órganos operativos, será responsable directo de dichas instalaciones. Tendrá la dirección de su personal técnico y administrativo y tendrá bajo su directa responsabilidad implementar un riguroso programa de ahorro de energía y conservación de las infraestructuras deportivas.
