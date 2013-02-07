@@ -1,0 +1,1 @@
+Artículo 6: La Comisión Presidencial del Sistema Integrado de Emergencias y Seguridad 9-1-1 tendrá un plazo de nueve (9) meses para poner en funcionamiento un sistema de atención telefónico único de atención para las emergencias y seguridad ciudadana (9-1-1), a partir de la entrada en vigencia del presente decreto.
