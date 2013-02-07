@@ -1,0 +1,1 @@
+ARTICULO 2.- Se crea la Comisión para la Readecuación de "La Barquita", cuya misión será realizar estudios, consultas, elaborar informes técnicos y propuestas de políticas públicas, que permitan ejecutar soluciones definitivas a los factores de riesgo que afectan a las comunidades de la zona, y a mejorar la calidad de vida de sus habitantes.
