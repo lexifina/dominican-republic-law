@@ -1,0 +1,1 @@
+ARTÍCULO 1: Se crea la Comisión para el Manejo de Desastres Naturales, en calidad de organismo de coordinación interinstitucional, responsable del cumplimiento de la Iniciativa HOPEFOR por parte del gobierno dominicano.
