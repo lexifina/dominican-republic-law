@@ -1,0 +1,1 @@
+Artículo 4.- La presente ley modifica el Artículo 1 de la Ley No.917, de fecha 12 de agosto de 1978, que modifica la Ley No.5220, del 21 de septiembre de 1959, sobre División Territorial de la República Dominicana, y sus modificaciones, y deroga cualquier otra ley, decreto o resolución que le sea contraria.
