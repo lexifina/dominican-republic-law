@@ -1,0 +1,1 @@
+Artículo 5: La Comisión Presidencial del Sistema Integrado de Emergencias y Seguridad 9-1-1, dispondrá de una unidad ejecutora, integrada por un director ejecutivo, quien se reportará al Ministro de la Presidencia y un equipo técnico de apoyo para garantizar capacidad operativa suficiente y una adecuada ejecución de sus decisiones.
