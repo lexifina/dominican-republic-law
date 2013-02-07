@@ -1,0 +1,1 @@
+Artículo 11.- Aprobación. Estas operaciones deberán ser aprobadas por el Poder Ejecutivo, previa opinión favorable del Consejo de la Deuda Pública e informadas al Congreso Nacional en los informes trimestrales sobre el Crédito Público, elaborado por el Ministerio de Hacienda.
