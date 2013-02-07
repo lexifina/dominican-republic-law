@@ -1,0 +1,1 @@
+Artículo 3.- Para el cumplimiento de la presente ley el Poder Ejecutivo, el Ministerio de Interior y Policía, la Junta Central Electoral y las autoridades municipales, adoptarán todas las medidas de carácter administrativo que sean necesarias.
