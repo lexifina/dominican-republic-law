@@ -1,0 +1,1 @@
+ARTÍCULO 4: La Comisión podrá reclutar y contratar el personal técnico especialista nacional o internacional necesario, a los fines de cumplir con el objetivo previsto en la Iniciativa HOPEFOR y la aplicación de la Iniciativa en la República Dominicana.
