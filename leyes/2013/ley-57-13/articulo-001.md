@@ -1,0 +1,1 @@
+Artículo 1.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a la emisión de bonos internacionales por un monto máximo de mil millones de dólares de los Estados Unidos de América con 00/100 (US$1,000,000,000.00) para ser colocados en los mercados internacionales en las condiciones más favorables para el país.
