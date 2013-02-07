@@ -1,0 +1,1 @@
+Artículo 1.- Se dispone que el paraje Mango Limpio, de la sección Trinidad, municipio Bayaguana, provincia Monte Plata, quede incorporado a la sección San Rafael, del municipio El Valle, provincia Hato Mayor.
