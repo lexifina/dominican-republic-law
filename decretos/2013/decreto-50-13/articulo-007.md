@@ -1,0 +1,3 @@
+Artículo 7. Impuestos deducibles. Entre los impuestos que se pueden deducir al efecto de lo dispuesto en el Artículo 287 Literal b) del Código Tributario, está el Impuesto sobre Circulación de Vehículos, el Impuesto a la Propiedad Inmobiliaria, el Impuesto sobre Transferencia Inmobiliaria, el Impuesto sobre Constitución de Compañías, el Impuesto a la Transferencia de Bienes Industrializadas y Servicios (ITBIS) y el Impuesto Selectivo al Consumo cuando sean parte del costo del bien o servicio adquirido.
+
+Párrafo. En particular, no se podrán deducir el Impuesto a la Transferencia de Bienes Industrializados y Servicios (ITBIS) ni el Impuesto Selectivo al Consumo en los casos que constituyan un crédito de los referidos impuestos.
