@@ -1,0 +1,1 @@
+Artículo 2. Se transfieren al Consejo Dominicano de Pesca y Acuicultura, la Estación Modelo de Producción Acuícola (EMPA); el Proyecto Piloto de Producción de Camarones Marinos, de Puerto Viejo, Azua; el Centro de Desarrollo Pesquero de Samaná, y la estación acuícola del embalse de la Presa de Hatillo.
