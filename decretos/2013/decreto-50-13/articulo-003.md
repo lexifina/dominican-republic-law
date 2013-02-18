@@ -1,0 +1,1 @@
+Artículo 3. Precisiones al Artículo 270 del Código Tributario. El período de 6 meses dentro de un período anual al que se refiere el Párrafo II del Artículo 270 del Código Tributario, se entenderá como el período de 6 meses, continuos o no, dentro de un período de 12 meses.
