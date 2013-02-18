@@ -1,0 +1,1 @@
+Artículo 4. Medios de pago. El Párrafo I, del Artículo 287, del Código Tributario, al tratar los medios de pagos que podrán utilizar los contribuyentes para sustentar sus transacciones, se refiere a cheques, transferencias electrónicas y tarjetas de crédito o de débito, así como a cualquier otro medio de pago autorizado por las autoridades competentes.
