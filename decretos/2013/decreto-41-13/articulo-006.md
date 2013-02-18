@@ -1,0 +1,1 @@
+Artículo 6: Se le otorga poder especial al Ministro de Industria y Comercio, para que en nombre y representación del Estado, suscriba con la compañía "INVERSIONES RSA, S. R. L.", los contratos correspondientes que regulen las relaciones y el manejo de esta Zona Franca de Exportación.
