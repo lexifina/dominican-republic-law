@@ -1,0 +1,1 @@
+Artículo 18. Todas las menciones que se hacen conjuntamente a “los exportadores y productores de bienes exentos” en el Código Tributario, leyes complementarias y reglamentos, ya sean explícitas o implícitas, se entenderán hechas exclusivamente a los exportadores.
