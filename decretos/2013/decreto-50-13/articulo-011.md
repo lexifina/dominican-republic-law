@@ -1,0 +1,1 @@
+Artículo 11. Aplicación de la escala de ganancias patrimoniales a premios de lotería. Para fines de la escala contenida en el Literal c) del Artículo 309 del Código Tributario, se aplicará la tasa correspondiente a cada proporción del monto total del premio.
