@@ -1,0 +1,1 @@
+Artículo 9. Título Gratuito u Oneroso. La compra, venta o traspaso de los Títulos Valores emitidos por el Gobierno, sea a título gratuito u oneroso, estarán exentos de toda retención impositiva o cualquier clase de impuestos, pudiendo ser objeto de toda clase de operaciones sin necesidad de permiso ni autorización.
