@@ -1,0 +1,1 @@
+Artículo 10. Intereses. Los intereses pagados o acreditados a personas físicas o jurídicas, residentes o no residentes en el país, de los Títulos Valores emitidos y colocados mediante el presente Decreto, la Central de Valores seleccionada, le retendrá e ingresará a la Administración Tributaria, como pago único y definitivo, el diez por ciento (10%) de ese monto.
