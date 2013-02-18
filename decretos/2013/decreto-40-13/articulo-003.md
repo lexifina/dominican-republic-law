@@ -1,0 +1,1 @@
+Artículo 3. Se crea el Fondo Rotativo para la Promoción y el Desarrollo de la Pesca, a través del financiamiento de materiales y equipos para la pesca y la acuicultura, el cual será administrado por el Consejo Dominicano de Pesca y Acuicultura (CODOPESCA).
