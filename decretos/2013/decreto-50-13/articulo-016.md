@@ -1,0 +1,3 @@
+Artículo 16. A los fines de lo dispuesto en el Párrafo III, del Artículo 2, de la referida Ley No. 18-88, se entenderá que un inmueble constituye la vivienda de su propietario si se trata de un inmueble apto para ser habitado como vivienda de conformidad con la normativa vigente, en particular, de lo dispuesto en el Artículo 14, Literal g), Párrafo I, del Reglamento del ITBIS aprobado por el Decreto 293-11, y si el propietario reside en el mismo de forma habitual, lo cual deberá probarse, a solicitud de la Administración Tributaria, por cualquier medio admisible en derecho.
+
+Párrafo. Se entenderá por patrimonio inmobiliario rural todo terreno ubicado en zona rural y que esté destinado a la explotación agrícola, pecuaria, forestal o situado en áreas protegidas.
