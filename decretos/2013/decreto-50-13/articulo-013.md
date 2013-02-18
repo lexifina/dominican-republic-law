@@ -1,0 +1,1 @@
+Artículo 13. Precios de transferencia. Las nuevas disposiciones establecidas desde el Artículo 281 hasta el Artículo 281 quáter del Código Tributario surtirán efectos para las transacciones que se produzcan en los ejercicios fiscales que inicien a partir del 1 de enero de 2013.
