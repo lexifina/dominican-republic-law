@@ -1,0 +1,1 @@
+Artículo 1: Se crea la Zona Franca Industrial que se denominará "ZONA FRANCA INDUSTRIAL LOS ROBLES", bajo la administración técnica y operativa de la empresa "INVERSIONES RSA, S. R. L.”, la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley No. 8-90, del 15 de enero del 1990.
