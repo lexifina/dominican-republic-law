@@ -1,0 +1,1 @@
+ARTÍCULO 1.- La Comisión Reguladora de Prácticas Desleales en el Comercio y sobre Medidas de Salvaguardia, creada mediante la Ley Núm. 1-02, de fecha 18 de enero de 2002, estará integrada por los señores Lic. Iván Ernesto Gatón Rosa, quien la presidirá, Francisco Fantino Polanco Tejada, Milagros J. Puello, Alejandro Arredondo y Mario E. Pujols Ortíz, miembros.
