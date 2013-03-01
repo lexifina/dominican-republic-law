@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se le otorga Poder Especial al Ministro de Industria y Comercio, para que en nombre y representación del Estado dominicano, suscriba con la compañía "BANIS BUSINESS, INC.", los contratos correspondientes que regulen las relaciones y el manejo de esta zona franca de exportación.
