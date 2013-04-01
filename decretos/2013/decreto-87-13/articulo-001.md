@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifican las bases generales de los premios anuales de música clásica y popular que otorga el Estado dominicano a través del Ministerio de Cultura, para que en lo adelante se otorguen en diferentes categorías y modalidades, como se indican en lo adelante.
