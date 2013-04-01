@@ -1,0 +1,1 @@
+Artículo 9. El premio tendrá una dotación de dos (2) premios en metálico de veinticinco mil dólares (US$25,000.00), un (1) diploma de acreditación y una (1) escultura creada por un artista dominicano.
