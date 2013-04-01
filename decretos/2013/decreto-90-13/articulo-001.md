@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Decreto 753-04, del 5 de agosto del 2004, para ampliar el área de terreno de la Zona Franca Industrial Andrés, de manera que ésta sea y se lea como se indica a continuación:
+
+a) "La ZONA FRANCA INDUSTRIAL ANDRES, estará ubicada en una porción de terreno con un área de 80,025.59 M2, dentro del ámbito de la Parcela No. 403319214989, ubicada en el municipio de Boca Chica, provincia Santo Domingo, con los siguientes linderos: Al norte: Resto de la parcela No. 512; Al este: Resto de la parcela No. 512; Al sur: Carretera hacia Mega Puerto Multimodal Caucedo, y al oeste: Resto de la parcela No. 512".
