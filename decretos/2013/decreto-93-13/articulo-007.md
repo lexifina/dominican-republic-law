@@ -1,0 +1,1 @@
+Artículo 7. Los veredictos, inapelables, de los jurados se harán públicos, a más tardar, la primera mitad del mes de marzo de cada año y los premios se entregarán durante la celebración de la Feria Internacional del Libro de Santo Domingo, en un acto solemne y artístico.
