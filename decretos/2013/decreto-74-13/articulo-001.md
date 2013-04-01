@@ -1,0 +1,1 @@
+Artículo 1. Se modifica el Artículo 1, del Decreto No.418-06, del 14 de septiembre de 2006, que designó como miembros de la Carrera del Ministerio Público a varios magistrados, para que donde figura el nombre de Juan Manuel Aguiló, se lea José Manuel Aguiló Talavera.
