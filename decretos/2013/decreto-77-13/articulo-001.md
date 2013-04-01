@@ -1,0 +1,1 @@
+Artículo 1. La Coordinadora del Gabinete de Coordinación de las Políticas Sociales, queda integrada en calidad de miembro, a la Comisión Nacional para la Sociedad de la Información y el Conocimiento (CNSIC), creada mediante el Decreto No.212-05.
