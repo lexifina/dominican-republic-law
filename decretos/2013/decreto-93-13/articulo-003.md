@@ -1,0 +1,1 @@
+Artículo 3. El premio será concedido a dos creadores iberoamericanos en cualquiera de los géneros en que se manifiesta la inventiva literaria, la crítica literaria, o el pensamiento humanístico en su despliegue histórico o contemporáneo y donde se articule una reflexión en torno a la expresión iberoamericana.
