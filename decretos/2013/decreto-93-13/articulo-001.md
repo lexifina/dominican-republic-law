@@ -1,0 +1,1 @@
+Artículo 1. El Ministerio de Cultura de la República Dominicana concederá cada año el "Premio Internacional Pedro Henríquez Ureña a la productividad literaria, la crítica y la creación de pensamiento en la obra de toda una vida".
