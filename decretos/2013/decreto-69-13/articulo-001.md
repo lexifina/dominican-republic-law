@@ -1,0 +1,1 @@
+ARTICULO 1.- Se declara Duelo Oficial, con motivo del fallecimiento del Comandarte Hugo Chávez Frías, Presidente de la República Bolivariana de Venezuela, los días 6, 7 y 8 de marzo del año en curso. En consecuencia, la Bandera Nacional deberá ondear a media asta durante los días señalados, en los recintos militares y edificios públicos de todo el país.
