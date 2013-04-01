@@ -1,0 +1,1 @@
+Artículo 2.- Vigencia.- Se dispone que el valor de la Unidad de la Reserva Radioeléctrica (URR), ratificado en el artículo anterior, mantendrá plena vigencia para los cálculos del Derecho de Uso (DU) de los usuarios del espectro radioeléctrico, hasta tanto se decida actualizar o modificar ese valor.
