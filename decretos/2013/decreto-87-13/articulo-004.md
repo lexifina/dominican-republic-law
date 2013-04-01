@@ -1,0 +1,1 @@
+ARTÍCULO 4. Los demás aspectos relacionados a los premios anuales de música, serán contemplados en las bases de los premios que elabore el Ministerio de Cultura, incluyendo las respectivas dotaciones económicas o de cualquier otra modalidad, que se aplicarán según lo estipulado en el presupuesto aprobado por dicha cartera para tales fines.
