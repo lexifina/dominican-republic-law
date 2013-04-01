@@ -1,0 +1,1 @@
+ARTÍCULO 2. La ZONA FRANCA CONACADO INDUSTRIAL PARK estará ubicada en la provincia Duarte, República Dominicana, en una extensión territorial de diez mil novecientos cincuenta punto treinta y dos metros cuadrados (10,950.32 M2), dentro del ámbito de la Parcela No. 06, del D.C. No. 16, San Francisco de Macorís, provincia Duarte.
