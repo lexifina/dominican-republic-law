@@ -1,0 +1,11 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del Distrito Nacional, a vender a los señores Emilio Amable Báez Henríquez y María Susana Torres Díaz, portadores de las Cédulas de Identidad y Electoral Nos.001-1463134-4 y 055-0028847-6, respectivamente, por la suma de novecientos mil pesos dominicanos con 00/100 (RD$900,000.00), una porción de terreno que mide trescientos treinta y tres metros cuadrados punto treinta y seis decímetros cuadrados (333.36 Mts.2), dividida de la siguiente manera:
+
+1. Una porción de terreno con un área de doscientos veinte metro cuadrados (220.00 Mts.2), dentro del ámbito de los solares Nos.3 y 4, de la Manzana No.1501, del D.C. No.1, del Distrito Nacional, cuya área de ocupación dentro de cada solar es igual a: veinticuatro metros cuadrados punto treinta y cinco decímetro cuadrados (24.35 Mts.2) y ciento noventa y cinco metros cuadrados con punto sesenta y cinco decímetros cuadrados (195.65 Mts.2), respectivamente, con una edificación de block de dos niveles, con los siguientes linderos: al norte, solares Nos.3 (resto) y 4 (resto); al sur, solares Nos.3 (resto) y 4 (resto); al este, calle 41; y al oeste, solar No.3 (resto).
+
+2. Una porción de terreno con un área de ciento trece metros cuadrados punto treinta y seis decímetros (113.36 Mts.2), dentro del ámbito del Solar No.5, de la Manzana No.1501, con tres edificaciones de las siguientes características:
+
+ Casa de block, techo de concreto, dos niveles, con una superficie de cincuenta y cuatro metros cuadrados punto diecisiete decímetros cuadrados (54.17Mts.2), con los siguientes linderos: al norte, Solar No.5 (resto); al sur, callejón (Solar Nos.5, resto); al este, Solar No.5 (resto); al oeste, Solar No.5 (resto).
+
+ Casa de block, techo de concreto, dos niveles, con una superficie de veinticinco metros cuadrados punto noventa y dos decímetros cuadrados (25.92Mts.2), con los siguientes linderos: al norte, Solar No.5 (resto); al sur, callejón (Solar No.5, resto); al este, calle 41; al oeste, Solar No.5 (resto).
+
+ Casa de block, techo de concreto, dos niveles, con una superficie de treinta y tres metros cuadrados punto veintisiete decímetros cuadrados (33.27 Mts.2), con los siguientes linderos; al norte, callejón (Solar No.5, resto); al sur, Solar No.5 (resto); al este, calle 41; al oeste, Solar No.5 (resto).
