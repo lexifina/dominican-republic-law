@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Ministerio de Cultura determinará las dependencias, organismos dependientes o independientes o particulares técnicos del área, que se encarguen de la ejecución de los premios, la dinámica operativa y la selección de los jurados calificadores.
