@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Considerando Decimotercero del Decreto No. 47-13, del 13 de febrero de 2013, para que en lo adelante se lea de la siguiente manera:
+
+“CONSIDERANDO: Que la Ley No. 253-12, sobre el Fortalecimiento de la Capacidad Recaudatoria del Estado para la Sostenibilidad Fiscal y el Desarrollo Sostenible, en sus artículos Nos. 6 y 7, que se refieren al pago o acreditación en cuenta de intereses de fuente dominicana a personas físicas o jurídicas no residentes en el país, y a las personas físicas residentes, establece que se les deberán retener e ingresar a la Administración Tributaria, como pago único y definitivo, el diez por ciento (10%) de ese monto, y designan como agente de retención de ese impuesto a la Central de Valores designada”.
