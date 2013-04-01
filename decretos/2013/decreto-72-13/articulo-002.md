@@ -1,0 +1,1 @@
+ARTÍCULO 2. La ZONA FRANCA DE SERVICIO VIRTUAL estará ubicada en la provincia Puerto Plata, República Dominicana, con una extensión territorial de dos mil quinientos quince punto cincuenta y un metros cuadrados (2,515.51 M2), dentro del ámbito de la Parcela No. 1-REF. 36, Distrito Catastral No. 02, provincia Puerto Plata.
