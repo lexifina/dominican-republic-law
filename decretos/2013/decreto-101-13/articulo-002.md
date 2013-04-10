@@ -1,0 +1,1 @@
+ARTICULO 2.- Se instruye a1 Ministerio de Agricultura y a1 Consejo Dominicano del Cafe para que procedan a dar inicio, en lo inmediato, a un amplio programa nacional de manejo integrado de la roya del cafeto.
