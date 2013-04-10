@@ -1,0 +1,1 @@
+ART~CULO 3.- Se dispone un fondo inicial de ciento cincuenta y cuatro millones de pesos (RD$154,000,000.00) para 10s prbximos 8 meses, destinado a financiar las actividades del Programa Nacional de Manejo Integrado de la Roya del Cafeto, el cual quedara bajo la responsabilidad y vigilancia del Ministerio de Agricultwa.
