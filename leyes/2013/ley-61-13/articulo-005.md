@@ -1,0 +1,1 @@
+Artículo 5.- Se consideran actividades de bien común o interés general aquellas desarrolladas en beneficio de terceras personas, que sean orientadas a ofrecer servicios básicos en beneficio de toda la sociedad o de segmentos del conjunto de ésta.
