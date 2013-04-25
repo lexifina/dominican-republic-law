@@ -1,0 +1,1 @@
+ARTÍCULO 12.- Se instruye al Ministerio de Administración Pública para que designe un equipo técnico de apoyo y fortalecimiento organizacional, para consolidar las capacidades institucionales de rectoría del Consejo Nacional para la Niñez y Adolescencia, CONANI, previstas en la Ley 136-03 y en el presente decreto.
