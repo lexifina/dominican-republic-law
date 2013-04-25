@@ -1,0 +1,3 @@
+Artículo 3.- Modificación del Artículo 2 Ley 314-06. Se modifica el Artículo 2 de la Ley No.314-06, del 17 de julio del 2006, que eleva la sección de Maimón, del municipio de Puerto Plata, provincia Puerto Plata, a la categoría de distrito municipal, con asiento en la comunidad de Maimón, para que en lo adelante diga:
+
+“Artículo 2.- El Distrito Municipal Maimón queda integrado por las siguientes secciones: Maimón, con su paraje Los Bonilla; Don Gregorio, con su paraje Las Cienes, La Bahía de Maimón, La Isla y Barba Rusia; San Cristóbal; Los Caños; Los Dajaos; Los Tejada, con sus parajes Los Boboses y El Chavón; Las Avispas, con su paraje Guarda Raya; Los Cacaos; La Seiba; y Guzmancito, con sus parajes La Perrita, El Toro, Palo Indio y El Burro”.
