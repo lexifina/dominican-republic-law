@@ -1,0 +1,1 @@
+Artículo 2.- Se considera voluntariado como el mecanismo de participación mediante el cual las personas motivadas por un espíritu altruista, se articulan a fin de poner en acción los valores de cooperación y solidaridad en beneficio de la comunidad.
