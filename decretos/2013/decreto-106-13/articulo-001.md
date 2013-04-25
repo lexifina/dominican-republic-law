@@ -1,0 +1,1 @@
+Artículo 1.- Queda derogado el Artículo 4 del Decreto No.561-12, de fecha 7 de septiembre de 2012, que designa un representante del Fondo Patrimonial de las Empresas Reformadas (FONPER) ante el Consejo de Administración de la Empresa Generadora de Electricidad ITABO, S. A.
