@@ -1,0 +1,1 @@
+ARTÍCULO 10.- Se adscribe el Consejo. Nacional para la Niñez y Adolescencia (CONANI), al Ministerio de la Presidencia, en consonancia con lo establecido en la Constitución política de la República Dominicana, en su Artículo 141.
