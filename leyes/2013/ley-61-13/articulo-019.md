@@ -1,0 +1,1 @@
+Artículo 19.- El Estado deberá promover, en colaboración con las organizaciones de la sociedad civil, el establecimiento de mecanismos de asistencia técnica, campañas de divulgación y reconocimiento de las actividades de voluntariado.
