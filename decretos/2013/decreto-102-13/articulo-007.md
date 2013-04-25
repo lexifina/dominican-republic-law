@@ -1,0 +1,5 @@
+ARTÍCULO 7: Se crea el Instituto Nacional de Atención Integral a la Primera Infancia, para brindar servicios de atención integral a los niños y niñas menores de 5 años. El mismo será un órgano desconcentrado funcional y territorialmente, adscrito al Ministerio de Educación de la República Dominicana (MINERD), de manera transitoria, de conformidad con lo establecido por la Ley Orgánica de la Administración Pública No. 247-12, hasta tanto sea promulgada la ley del Sistema Nacional de Protección y Atención Integral de la Primera Infancia, que le conferirá autonomía y descentralización.
+
+PÁRRAFO: El Instituto Nacional de Atención Integral a la Primera Infancia tendrá a su cargo organizar y gestionar la prestación de servicios integrales a la primera infancia, en sus diferentes modalidades, en forma directa o mediante contratos y convenios con otras organizaciones e instituciones gubernamentales, no gubernamentales, de base social y basadas en la fe, en coherencia con el Plan Nacional y el modelo de atención establecido.
+
+PÁRRAFO: Se establece un plazo de seis meses para la conformación, organización y puesta en operación del mencionado Instituto Nacional.
