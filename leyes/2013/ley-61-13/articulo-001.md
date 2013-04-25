@@ -1,0 +1,1 @@
+Artículo 1.- La presente ley tiene por objeto establecer el régimen jurídico del voluntariado desarrollado por los ciudadanos y ciudadanas a través de entidades sin ánimo de lucro, regulando los derechos y obligaciones que surgen de la relación entre las personas voluntarias y las entidades, así como su colaboración con la administración nacional y municipal.
