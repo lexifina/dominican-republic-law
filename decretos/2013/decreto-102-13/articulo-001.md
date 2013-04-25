@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se declara de alto interés nacional la protección y atención integral de todas las personas entre 0 y 5 años de edad que habitan en el territorio nacional, y la inclusión de todos los niños y niñas de 5 años de edad a la educación inicial, específicamente al grado preprimario.
