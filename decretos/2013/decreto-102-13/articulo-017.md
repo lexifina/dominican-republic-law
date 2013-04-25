@@ -1,0 +1,1 @@
+ARTÍCULO 17.- Se deroga el Decreto 511-06 del 17 de octubre de 2006, que crea un Programa de Atención Integral a la Primera Infancia dentro del Consejo Nacional para la Niñez y la Adolescencia (CONANI).

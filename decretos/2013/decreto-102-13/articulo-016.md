@@ -1,0 +1,1 @@
+ARTÍCULO 16.- Los servicios de atención integral a la primera infancia actualmente provistos por el Consejo Nacional para la Niñez y la Adolescencia (CONANI), seguirán siendo brindados por esta institución por un periodo de seis meses, o hasta tanto se ponga en funcionamiento el Instituto Nacional de Atención Integral a la Primera Infancia.
