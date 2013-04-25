@@ -1,0 +1,1 @@
+Artículo 11.- Las personas físicas que desarrollen actividades de servicio voluntario deberán adherirse o vincularse mediante la suscripción de un acuerdo de servicio voluntario con la entidad pública o privada que ejecute el programa proyecto.
