@@ -1,0 +1,1 @@
+ARTÍCULO 14.- Se exhorta a los organismos de cooperación internacional multilateral y bilateral, a brindar su apoyo al Plan Nacional de Protección y Atención Integral a la Primera Infancia "Quisqueya Empieza Contigo".
