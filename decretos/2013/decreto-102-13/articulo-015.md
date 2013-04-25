@@ -1,0 +1,1 @@
+ARTÍCULO 15.- Se instruye al Ministerio de la Presidencia para definir los términos de los acuerdos y contratos que, dentro del marco legal nacional vigente, deban firmarse a nivel nacional e internacional, para promover la conformación de alianzas con otras dependencias estatales y organizaciones de la sociedad civil, para la mejor ejecución del Plan Nacional.
