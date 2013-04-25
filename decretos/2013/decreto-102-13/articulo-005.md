@@ -1,0 +1,1 @@
+ARTICULO 5: El Plan Nacional de Protección y Atención Integral a la Primera Infancia asegurará la inclusión permanente e integral, en todos los servicios y modalidades de atención, de los siguientes contenidos: salud, nutrición, educación inicial, detección temprana de necesidades especiales, protección, registro oportuno de identidad y participación de la familia y la comunidad.
