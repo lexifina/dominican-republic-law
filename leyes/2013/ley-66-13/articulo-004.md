@@ -1,0 +1,1 @@
+Artículo 4.- Creación sección Cambiaso. El paraje Cambiaso, perteneciente al municipio Luperón, provincia Puerto Plata, queda elevado a la categoría de sección, con el nombre Sección Cambiaso, con su cabecera en el pueblo Cambiaso.
