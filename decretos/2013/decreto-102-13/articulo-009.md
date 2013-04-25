@@ -1,0 +1,5 @@
+ARTÍCULO 9.- La Comisión Presidencial para la Protección y Atención Integral de la Primera Infancia, estará conformada por la máxima autoridad de las siguientes instituciones:
+
+1. El Ministerio de la Presidencia, quien la coordina. 2. El Ministerio de Educación. 3. El Ministerio de Salud Pública. 4. El Ministerio de la Mujer. 5. La Presidencia Ejecutiva del CONANI. 6. La Gerencia General del Consejo Nacional de la Seguridad Social. 7. La Dirección General de Programas Especiales de la Presidencia. 8. La Dirección General del Programa Progresando con Solidaridad. 9. Un representante del Despacho de la Primera Dama. 10. Un representante de la Liga Municipal Dominicana. 11. El Instituto de Formación Técnico Profesional, INFOTEP. 12. El Consejo Nacional sobre Discapacidad, CONADIS. 13. La Federación Dominicana de Municipios, FEDOMU.
+
+PÁRRAFO: El Coordinador podrá invitar otras instituciones gubernamentales y no gubernamentales, así como especialistas y actores claves del sector, para integrar la Comisión, y conformará los equipos de trabajo que se consideren necesarios para el mejor desarrollo del Plan Nacional.
