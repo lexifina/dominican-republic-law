@@ -1,0 +1,1 @@
+ARTÍCULO 11.- El Consejo Nacional para la. Niñez y Adolescencia (CONANI), ejercerá las funciones de órgano rector del Sistema Nacional de Protección y Atención Integral de la Primera Infancia, en consonancia con la Ley 136-03, que creó el Código para el Sistema de Protección de los Derechos Fundamentales de Niños, Niñas y Adolescentes.
