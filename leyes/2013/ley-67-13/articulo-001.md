@@ -1,0 +1,1 @@
+Artículo 1. Se modifican los artículos 27 y 28, de la Sección III, del Capítulo II, de la Ley de Aviación Civil de la República Dominicana No. 491-06, a los fines de que en lo sucesivo se lean de la siguiente manera:
