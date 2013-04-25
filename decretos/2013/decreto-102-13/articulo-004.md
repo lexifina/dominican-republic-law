@@ -1,0 +1,1 @@
+ARTÍCULO 4.- El Plan Nacional de Protección y Atención Integral a la Primera Infancia, estará amparado bajo el lema "Quisqueya Empieza Contigo", como un componente de la estrategia de inclusión social "Quisqueya sin Miseria".
