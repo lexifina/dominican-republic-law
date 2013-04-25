@@ -1,0 +1,1 @@
+Artículo 3.- Se considera servicio voluntario el conjunto de actividades de bien común o interés general coordinadas por personas físicas o morales, públicas o privadas, como expresión del espíritu altruista y la participación solidaria, realizadas sin recibir beneficios económicos, remuneración ni cualquier otra forma de contraprestación.
