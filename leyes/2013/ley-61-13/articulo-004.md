@@ -1,0 +1,1 @@
+Artículo 4.- Para los fines de la presente ley se considera persona voluntaria aquella persona física que desarrolla por su libre determinación, actividades de bien común o interés general sin recibir salario, remuneración ni cualquier otra forma de contraprestación.

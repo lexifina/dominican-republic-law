@@ -1,0 +1,3 @@
+Artículo 8.- Las asociaciones sin fines de lucro e instituciones públicas podrán desarrollar programas con personas voluntarias. Dichos programas deberán estar relacionados al cumplimiento de sus objetivos institucionales en el caso de instituciones públicas, o en la realización de actividades de bien común o interés general en el caso de las asociaciones sin fines de lucro e instituciones privadas.
+
+Párrafo.- Las empresas públicas y privadas sólo podrán desarrollar programas con personas voluntarias para la realización de actividades puntuales relacionadas con la responsabilidad social empresarial y que las mismas no se encuentren directamente vinculadas con las actividades comerciales que desarrolle la referida empresa.
