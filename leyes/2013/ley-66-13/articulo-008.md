@@ -1,0 +1,1 @@
+Artículo 8.- Segregación de la sección Maggiolo y paraje Loma de Las Bestias. La sección de Maggiolo, con su paraje Maggiolo Adentro y el paraje Loma de las Bestias se segregan del Distrito Municipal Maimón y se agregan al municipio de Puerto Plata, provincia Puerto Plata.
