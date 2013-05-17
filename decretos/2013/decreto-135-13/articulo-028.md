@@ -1,0 +1,1 @@
+Artículo 28. El INAP y el Ministerio de Administración Pública informarán al Ministerio de Educación Superior, Ciencia y Tecnología, sobre la demanda de formación profesional que se presenten en el sector público, para que sean tomados en cuenta en los programas de educación superior.
