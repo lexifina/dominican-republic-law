@@ -1,0 +1,1 @@
+Artículo 23. El Consejo Académico conocerá los planes de inducción para servidores públicos, orientados a los diferentes niveles y sectores de la administración pública, velando porque los mismos se encuentren acorde con los criterios, reglamentos y resoluciones de reclutamiento y selección establecidos por el Ministerio de Administración Pública.
