@@ -1,0 +1,3 @@
+Artículo 26. La certificación es el mecanismo mediante el cual se reconoce y dá constancia que los programas impartidos por entidades de capacitación, institutos técnicos y centros de educación superior, públicos o privados, responden y se encuentran conforme a los requisitos establecidos en los perfiles requeridos para ocupar puestos de carrera en la administración pública.
+
+PÁRRAFO: Estos programas podrán ser uno de los impartidos de manera regular por alguna de las instituciones mencionadas en el artículo anterior, preparados por el INAP o alguna de las escuelas sectoriales de la administración pública o diseñados de manera conjunta por distintas entidades del sector.
