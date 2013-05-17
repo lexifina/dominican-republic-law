@@ -1,0 +1,1 @@
+Artículo 3.- Creación del municipio Baitoa. El Distrito Municipal Baitoa, perteneciente al municipio Santiago, provincia Santiago, queda elevado a la categoría de municipio con el nombre municipio Baitoa, con su cabecera en el pueblo Baitoa.
