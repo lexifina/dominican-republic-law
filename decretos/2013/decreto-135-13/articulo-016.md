@@ -1,0 +1,3 @@
+Artículo 16. Todas las unidades, escuelas e instituciones de capacitación sectoriales en las distintas entidades del Estado quedan integradas al Sistema Nacional de Capacitación de Personal de la Administración Pública, y establecerán relaciones de coordinación y colaboración con el Instituto Nacional de Administración Pública, como órgano rector del mismo, para la optimización, informe, registro y acreditación de las actividades que realizan.
+
+PÁRRAFO: Los órganos señalados en el artículo anterior realizarán sus actividades observándo las disposiciones del presente Reglamento y en las normativas complementarias emitidas por el Instituto Nacional de Administración Pública (INAP), como órgano rector del sistema.
