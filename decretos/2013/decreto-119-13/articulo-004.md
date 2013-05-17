@@ -1,0 +1,1 @@
+ARTICULO 4. El Consejo deberá elaborar un proyecto de reglamento para su funcionamiento, en un plazo no mayor de cuarenta y cinco (45) días, contados a partir de la fecha de emisión del presente decreto.
