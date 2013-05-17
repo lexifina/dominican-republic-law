@@ -1,0 +1,1 @@
+ARTÍCULO 7. El funcionamiento tanto de la Mesa Nacional como de las Mesas Locales sobre Seguridad, Ciudadanía y Género será definido en sus respectivos protocolos, elaborados por los integrantes de la Mesa Nacional de Seguridad, Ciudadanía y Género, para lo cual se les otorga un plazo de 45 días, contados a partir de la promulgación del presente Decreto.
