@@ -1,0 +1,1 @@
+Artículo 34. El Consejo Académico apoyará las iniciativas de investigación y desarrollo realizadas por el INAP y otras instituciones del Estado, como función fundamental e íntimamente ligada a la capacitación.
