@@ -1,0 +1,1 @@
+Artículo 39. Las disposiciones del presente Reglamento serán aplicables y de carácter obligatorio a todas las instituciones del sector público, referidas en la Ley No. 41-08, con alcance a nivel nacional o casos especiales que sean establecidos por las autoridades y el Consejo Académico del Instituto Nacional de Administración Pública (INAP).
