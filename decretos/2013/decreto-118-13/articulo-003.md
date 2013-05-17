@@ -1,0 +1,1 @@
+Articulo 3. Los ministerios de las Fuerzas Armadas y de Turismo, así como la Oficina de la Cruz Roja Dominicana, dispondrán las medidas necesarias para garantizar la seguridad de los participantes en el referido torneo de pesca y del público asistente al evento.
