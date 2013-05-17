@@ -1,0 +1,1 @@
+Artículo 7. Para el cumplimiento de sus atribuciones y responsabilidades académicas y de investigación, el Instituto Nacional de Administración Pública establecerá, en su estructura orgánica, las áreas sustantivas que fueran necesarias y las someterá para su aprobación ante el Ministerio de Administración Pública.
