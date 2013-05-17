@@ -1,0 +1,1 @@
+Artículo 9. La Dirección del Instituto Nacional de Administración Pública estará a cargo de un Director, designado por el Presidente de la República, quien contará con la asistencia de un Consejo Académico.
