@@ -1,0 +1,1 @@
+Artículo 37. El Consejo Académico coadyuvará a desarrollar la capacidad de relación del INAP, con su entorno e instituciones afines a nivel nacional como internacional, de manera que estas relaciones contribuyan a fortalecer el rol del INAP como órgano rector de la capacitación del personal de la administración pública y faciliten el logro de los objetivos de la institución.
