@@ -1,0 +1,1 @@
+Artículo 1. La Ensenada de Cabeza de Toro queda habilitada como "Puerto Internacional" durante los días comprendidos desde el 11 al 25 de mayo del presente año, con motivo de la celebración del Torneo Internacional de Pesca al Marlín Blanco, en su versión numero XLVIII.
