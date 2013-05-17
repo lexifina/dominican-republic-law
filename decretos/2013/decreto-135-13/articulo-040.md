@@ -1,0 +1,1 @@
+Artículo 40. Cualquier modificación a este Reglamento y a reglamentos complementarios que fueren necesarios, debe ser propuesta por la Dirección General al Consejo Académico, para fines de aprobación.
