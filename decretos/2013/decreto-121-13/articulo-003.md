@@ -1,0 +1,3 @@
+ARTÍCULO 3. La coordinación de la Mesa Nacional y de las Mesas Locales de Seguridad, Ciudadanía y Genero estará a cargo del Ministerio de Interior y Policía, a fin de garantizar la interacción e intervención, en acciones de prevención y fortalecimiento de seguridad ciudadana de los gobiernos intermedios (gobernadores provinciales), las autoridades locales, las organizaciones de la Sociedad Civil, organismos internacionales, entidades académicas y cualquier otra institución organizada.
+
+PÁRRAFO: El Ministerio de Interior y Policía es el responsable de mantener un contacto fluido de la Mesa Nacional y las Mesas Locales de Seguridad, Ciudadanía y Género, con el Consejo Nacional de Seguridad Ciudadana.
