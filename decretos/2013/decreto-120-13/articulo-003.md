@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se autoriza la incorporación a la Unidad Técnica Operativa del Observatorio de Seguridad Ciudadana, de los técnicos designados por los observatorios de seguridad ciudadana que se instituyan en las localidades, designados por el Plan Nacional del Seguridad Ciudadana como puntos críticos de criminalidad.
