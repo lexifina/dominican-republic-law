@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Mesa Nacional y las Mesas Locales de Seguridad, Ciudadanía y Género, como espacios de diálogo, tienen la misión fundamental de propiciar y gestionar la ejecución de las políticas públicas y los programas sobre prevención de violencia y criminalidad, que a su vez fomenten la convivencia pacífica entre moradores de las comunidades definidas en sus planes de trabajo.
