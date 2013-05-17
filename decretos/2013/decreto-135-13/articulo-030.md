@@ -1,0 +1,1 @@
+Artículo 30. La convalidación es el proceso mediante el cual los servidores públicos pueden someter los cursos de capacitación y formación que han tomado dentro o fuera del INAP y de las instituciones de capacitación acreditadas y certificadas, a los fines de completar los requisitos que les sean requeridos en los distintos procesos que participen.
