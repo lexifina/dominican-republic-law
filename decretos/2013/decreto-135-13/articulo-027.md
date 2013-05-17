@@ -1,0 +1,1 @@
+Artículo 27. Cuando se trate de programas impartidos por centros de educación superior para formar o desarrollar capacidades de servidores públicos, en materias que sean competencias de la administración del Estado, el Ministerio de Educación Superior, Ciencia y Tecnología solicitará colaboración del INAP, para su estudio y opinión.
