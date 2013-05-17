@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se declara de alto interés la creación de observatorios de ciudadanía, dependientes de los gobiernos locales, en miras a la implementación de políticas públicas de seguridad orientadas al desarrollo y a la convivencia pacífica de munícipes.
