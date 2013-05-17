@@ -1,0 +1,1 @@
+Artículo 35. El Director del INAP presentará al Consejo Académico, los planes de acción para impulsar la investigación y divulgación de las ciencias administrativas, políticas públicas e investigación sobre la realidad administrativa dominicana, que contribuyan a proponer mejoras en la gestión pública.
