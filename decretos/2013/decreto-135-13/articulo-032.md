@@ -1,0 +1,1 @@
+Artículo 32. La convalidación no incluye las carreras universitarias, los cursos de postgrados, maestrías y doctorados los cuales son acreditados y certificados por la institución legalmente responsable; es decir, por el Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT).
