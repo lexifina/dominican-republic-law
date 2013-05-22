@@ -1,0 +1,1 @@
+ARTÍCULO 41. SOLICITUD DE LAS PENSIONES SOLIDARIAS. Las pensiones Solidarias serán solicitadas por el comité de certificación del municipio donde reside el interesado y/o identificado mediante el estudio socioeconómico realizado.
