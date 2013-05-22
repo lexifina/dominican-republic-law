@@ -1,0 +1,1 @@
+ARTÍCULO 54. COMPETENCIA PARA IMPONER SANCIONES: La Superintendencia de Salud y Riesgos Laborales y la Superintendencia de Pensiones, tendrán plena competencia para determinar las infracciones e imponer las sanciones, de acuerdo al presente Reglamento y al Artículo 183 de la Ley No.87-01, que le respalda.
