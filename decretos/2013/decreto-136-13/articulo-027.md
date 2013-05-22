@@ -1,0 +1,1 @@
+ARTÍCULO 27. FUENTES DE FINANCIAMIENTO DEL RÉGIMEN SUBSIDIADO. Las aportaciones del Estado dominicano al Sistema Dominicano de Seguridad Social (SDSS), para el régimen subsidiado, provendrán de las fuentes contempladas en el Artículo 20 de la Ley No.87-01.
