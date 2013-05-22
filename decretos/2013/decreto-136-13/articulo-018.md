@@ -1,0 +1,7 @@
+ARTÍCULO 18.- ACUERDO FAMILIAR SOCIAL. El formulario de certificación incluirá un acuerdo familiar social en el que el beneficiario titular del subsidio, a nombre de sí mismo y sus dependientes, si es el caso, declara su disposición de participar y colaborar en programas de prevención y control de sus propios riesgos, de su familia y la comunidad. En
+
+el caso de los desempleados, declara, además, su compromiso de prestar servicios comunitarios al sector público de salud o a los ayuntamientos, en situaciones de emergencia nacional y/o durante campañas y otros programas especiales, orientados a prevenir enfermedades y discapacidad.
+
+PÁRRAFO I: Cada titular beneficiario tendrá una cartilla familiar para el registro del cumplimiento de las actividades comunitarias realizadas. La institución en la cual se desarrolle dicha actividad será la responsable del registro de la misma.
+
+PÁRRAFO II: Todo afiliado deberá validar su estado de beneficiario del régimen subsidiado cada dos años, o cuando el comité de certificación de los beneficiarios del subsidio o el Seguro Nacional de Salud lo soliciten, siempre que no sea en un período menor a seis (6) meses, para lo cual deberá presentar la cartilla familiar, que contenga el registro del cumplimiento de las actividades comunitarias realizadas en el período correspondiente. Esta validación podrá ser solicitada en cualquier momento, en caso de que se comprueben las condiciones expresadas en el Artículo 19 del presente Reglamento.
