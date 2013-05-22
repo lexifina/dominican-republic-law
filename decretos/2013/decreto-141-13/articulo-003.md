@@ -1,0 +1,3 @@
+ARTÍCULO 3. El Premio Nacional a la Calidad del Sector Privado de República Dominicana tiene como objeto promover el mejoramiento continuo de las organizaciones del sector privado, promoviendo su comparación y adecuación a un Modelo de Excelencia en la Gestión de estándares internacionales, con miras a mejorar su desempeño, competitividad y desarrollo sostenible, para contribuir con esto a que se conviertan en organizaciones de clase mundial.
+
+ARTCULO 4. Este Premio contará con una estructura organizacional en la que estarán representados: gremios empresariales, universidades, instituciones gubernamentales, entidades de certificación de calidad y profesionales y técnicos vinculados al sector industrial.
