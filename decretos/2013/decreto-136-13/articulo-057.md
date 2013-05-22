@@ -1,0 +1,1 @@
+ARTÍCULO 57. NORMAS COMPLEMENTARIAS. Las Superintendencias podrán someter al CNSS propuestas de normas complementarias, en las respectivas áreas de su incumbencia, procedimientos y mecanismos supletorios o adicionales a los no previstos en el presente Reglamento, que garanticen los derechos de los afiliados de este régimen, de conformidad con las disposiciones de la Ley No.87-01.
