@@ -1,0 +1,1 @@
+ARTÍCULO 47. INCOMPATIBILIDAD. Las pensiones solidarias son incompatibles con cualquier otro tipo de pensión y cesarán al fallecer el titular y su cónyuge, o cuando éste haya superado las condiciones que lo hicieron merecedor de la misma, o en caso de que se dedicara a las actividades prohibidas, descritas en el Párrafo II del Artículo 63 de la Ley No.87-01.

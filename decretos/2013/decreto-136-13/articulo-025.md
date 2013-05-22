@@ -1,0 +1,1 @@
+ARTÍCULO 25. APORTES EXCLUSIVOS DEL ESTADO. El régimen subsidiado será financiado en su totalidad con aportes mensuales del Estado dominicano, con cargo a la Ley de Presupuesto de Ingresos y Gastos Públicos.
