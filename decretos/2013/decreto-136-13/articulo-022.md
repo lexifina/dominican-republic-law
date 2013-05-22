@@ -1,0 +1,1 @@
+ARTÍCULO 22. VIGILANCIA DE LA CONDICIÓN SOCIOECONÓMICA DE LOS AFILIADOS. Para conocer y actualizar los criterios socioeconómicos para la identificación de los beneficiarios del régimen subsidiado, el Consejo Nacional de Seguridad Social dispondrá periódicamente la realización de los estudios e investigaciones requeridas.
