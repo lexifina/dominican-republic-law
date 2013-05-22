@@ -1,0 +1,1 @@
+ARTÍCULO 48. MONTO DE LAS PENSIONES SOLIDARIAS. Todos los beneficiarios recibirán una pensión solidaria mensual equivalente al sesenta por ciento (60%) del salario mínimo público, incluyendo un pago extra similar en Navidad.
