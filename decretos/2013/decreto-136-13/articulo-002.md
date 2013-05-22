@@ -1,0 +1,1 @@
+ARTÍCULO 2. PRINCIPIOS EN QUE SE FUNDAMENTA EL RÉGIMEN SUBSIDIADO. El régimen subsidiado descansa en la aplicación de los principios fundamentales de universalidad, integralidad, equidad, solidaridad, separación de funciones, establecidos en el Artículo 3 de la Ley No. 87-01, que crea el Sistema Dominicano de Seguridad Social.
