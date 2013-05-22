@@ -1,0 +1,1 @@
+ARTÍCULO 46. EVALUACIÓN BIANUAL DE LOS BENEFICIARIOS. Todo beneficiario de una pensión solidaria será evaluado por el comité de certificación, por lo menos cada dos (2) años, a fin de verificar si se mantienen las condiciones que lo hicieron merecedor de dicha pensión. Los criterios, formas y reglas para la evaluación se establecerán mediante normas complementarias.

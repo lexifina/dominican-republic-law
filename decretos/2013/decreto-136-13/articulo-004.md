@@ -1,0 +1,1 @@
+ARTÍCULO 4. ÁMBITO DE APLICACIÓN. El presente Reglamento tiene aplicación obligatoria en el territorio nacional, en lo relativo a regular la prestación de los beneficios, contenidos y condiciones del régimen subsidiado y obliga a todas las entidades públicas, privadas o mixtas, debidamente autorizadas para participar en el mismo, al cumplimiento de sus enunciados.
