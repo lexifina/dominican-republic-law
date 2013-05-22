@@ -1,0 +1,1 @@
+ARTÍCULO 40. GRADUALIDAD DE LA ASIGNACIÓN. La asignación y concesión de pensiones solidarias serán aplicadas de manera gradual hasta cubrir la totalidad de la población beneficiada, en base a los estudios socioeconómicos y al índice de pobreza, a que se refieren el Párrafo III, del Artículo 7 y el Artículo 8 de la Ley No.87-01.
