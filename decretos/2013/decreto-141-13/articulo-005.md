@@ -1,0 +1,1 @@
+ARTÍCULO 5. La estructura del Premio estará compuesta por los siguientes órganos: Un Consejo del Premio Nacional del Sector Privado de República Dominicana, una Secretaría Técnica ejercida por la Asociación de Empresas Industriales de Herrera y Provincia Santo Domingo, Inc. (AEIH), un Cuerpo de Evaluadores y un Jurado.
