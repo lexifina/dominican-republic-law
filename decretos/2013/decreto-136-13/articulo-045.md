@@ -1,0 +1,1 @@
+ARTÍCULO 45. EVALUACIÓN SOCIOECONÓMICA. Los candidatos a pensión solidaria serán sometidos a una evaluación socioeconómica, a fin de determinar su calificación en los términos establecidos por la Ley No.87-01 y de acuerdo a los criterios establecidos en el presente Reglamento.
