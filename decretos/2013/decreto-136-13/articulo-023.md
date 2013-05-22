@@ -1,0 +1,1 @@
+ARTÍCULO 23. COSTO DEL RÉGIMEN SUBSIDIADO. El monto anual del subsidio gubernamental para cubrir la población del régimen subsidiado será determinado multiplicando la población cubierta por el costo per cápita del Seguro Familiar de Salud y por el monto de las pensiones solidarias.
