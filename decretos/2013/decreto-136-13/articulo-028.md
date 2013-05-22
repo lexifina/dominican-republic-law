@@ -1,0 +1,1 @@
+ARTÍCULO 28. COSTO DEL SEGURO FAMILIAR DE SALUD DEL RÉGIMEN SUBSIDIADO. El monto anual del subsidio gubernamental para cubrir el Seguro Familiar de Salud de la población del régimen subsidiado será determinado multiplicando la población a ser beneficiaria del subsidio, por el costo per cápita del Seguro Familiar de Salud.
