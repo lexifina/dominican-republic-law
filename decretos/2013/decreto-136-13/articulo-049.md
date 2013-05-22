@@ -1,0 +1,1 @@
+ARTÍCULO 49. FUENTES DE FINANCIAMIENTO. Las pensiones solidarias serán financiadas conforme a las fuentes establecidas en el Artículo 20 de la Ley No.87-01, y 23, del presente Reglamento. Los montos para su financiamiento serán consignados en la Ley de Presupuesto de Ingresos y Gastos Públicos de cada año.
