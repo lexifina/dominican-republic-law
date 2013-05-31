@@ -1,0 +1,1 @@
+Artículo 3. La Liga Municipal Dominicana suplirá al Ministerio de Hacienda, a la mayor brevedad posible, la nómina, la resolución o instrumento de la disolución del Plan de Retiro, por el órgano competente, y todo el apoyo logístico necesario para el traspaso de dicha nómina de jubilados y pensionados de los ayuntamientos y de la Liga Municipal Dominicana.
