@@ -1,0 +1,1 @@
+Artículo 4. Para el mes de enero de 2014, todas las instancias implicadas deben haber adoptado los procedimientos operativos del Sistema Único de Gestión de Medicamentos e Insumos (SUGEMI), los protocolos terapéuticos y conformados los comité de farmacia y terapéutica.
