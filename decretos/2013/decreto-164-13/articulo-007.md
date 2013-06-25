@@ -1,0 +1,1 @@
+ARTÍCULO 7. La Contraloría General de la República queda a cargo de velar porque los titulares de los órganos de la administración central, los organismos autónomos descentralizados instituidos por leyes, y todas las entidades incluidas en el ámbito de aplicación de la Ley No.340- 06, y sus modificaciones, den cumplimiento a las disposiciones contenidas en este decreto.
