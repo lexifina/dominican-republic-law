@@ -1,0 +1,3 @@
+ARTICULO 4. Si la institución requeriente del bien o servicio a contratar determina que dos o más empresas o personas físicas que participan en un proceso tienen un mismo domicilio y comprueban que no existe en el mismo una unidad productiva o, de ser el caso, no existen unidades productivas diferenciadas, la institución requeriente descalificará a todas las empresas y/o personas jurídicas que se encuentren en esa situación.
+
+PARRAFO I. El Ministerio de Industria y Comercio y la Dirección General de Contrataciones Públicas establecerán los mecanismos y controles necesarios, a fin de evitar que los (as) proveedores (as) presenten varias ofertas en un mismo proceso, utilizando compañías sin operaciones o creadas al efecto.
