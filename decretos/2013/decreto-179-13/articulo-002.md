@@ -1,0 +1,1 @@
+Artículo 2. La "ZONA FRANCA INDUSTRIAL DHB", estará ubicada en la provincia Hato Mayor, República Dominicana, en una extensión territorial de treinta y cinco mil doscientos noventa y ocho punto once metros cuadrados (35,298.11 mts2), dentro del ámbito de la Parcela No. 3-B-3-B- 2, del Distrito Catastral No. 7, municipio y provincia de Hato Mayor.
