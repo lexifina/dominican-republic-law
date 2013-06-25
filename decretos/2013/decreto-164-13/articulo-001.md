@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se instruye a las instituciones públicas sujetas al ámbito de aplicación de la Ley No. 340-06, y sus modificaciones, a que las compras y contrataciones que deben efectuar a las micros, pequeñas y medianas empresas (MIPYMES), por mandato legal y reglamentario, sean exclusivamente de bienes y servicios de origen, manufactura o producción nacional, siempre y cuando existan Mipymes que puedan ofrecerlos.
+
+PÁRRAFO. Las instituciones incluidas en el ámbito de aplicación de la Ley No. 340-06, y sus modificaciones, al establecer las especificaciones técnicas y los criterios de evaluación del bien o servicio a contratar con fondos públicos, deberán garantizar la adopción de criterios objetivos que contribuyan a seleccionar los de producción nacional.
