@@ -1,0 +1,1 @@
+ARTÍCULO 10. Las máximas autoridades de los órganos de la administración central, de los organismos autónomos descentralizados instituidos por leyes, adoptarán las medidas necesarias a fin de que el personal bajo su dependencia conozca e implemente las disposiciones de este decreto.
