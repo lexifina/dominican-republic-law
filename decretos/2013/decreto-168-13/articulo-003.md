@@ -1,0 +1,1 @@
+Artículo 3. En el menor tiempo posible, deberán estar definidos los mecanismos de transferencias y gestión financiera y creadas las capacidades para ampliar la cobertura de los servicios de PROMESE/CAL, así como los mecanismos de transferencia presupuestaria por parte del Ministerio de Hacienda.
