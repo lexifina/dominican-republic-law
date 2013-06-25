@@ -1,0 +1,1 @@
+ARTICULO 6. El presente decreto deroga cualquier disposición de igual o inferior rango que le sea contraria, muy especialmente los decretos Nos. 894-09, 358-10 y 143-11, del 10 de diciembre de 2009, 2 de julio de 2010 y 15 de marzo de 2011, respectivamente.
