@@ -1,0 +1,11 @@
+ARTÍCULO 3. En las compras y contrataciones de bienes y servicios, destinadas a MIPYMES, se privilegiará también la contratación con micros, pequeñas y medianas empresas, personas físicas, técnicos, profesionales y artesanos, preferiblemente domiciliados en la región, provincia o municipio en el que se vaya a realizar la compra o contratación, cuyos proveedores deberán acreditar tal condición de acuerdo a las disposiciones que se establezcan en los pliegos de condiciones.
+
+PÁRRAFO I. De no existir en la provincia o municipio de la institución requeriente MIPYMES que puedan ofertar los bienes y servicios de producción nacional que acrediten las condiciones indicadas en el Artículo 2 de este decreto, las instituciones podrán contratar con MIPYMES proveedoras de otras regiones o municipios del país, lo que deberá estar debidamente documentado y justificado en el expediente administrativo que corresponda al proceso.
+
+PÁRRAFO II. En todos los casos, en el domicilio de elección deberá haber instalado y en condiciones de operación una unidad económicamente productiva que refleje el tipo de actividad relacionada con la obra, bien o servicio que se desee proveer, y sea conocido como tal, lo que podrá ser demostrado por todos los medios posibles, incluido un descenso al lugar por la entidad requeriente.
+
+PARRAFO III. La entidad requeriente al realizar el descenso levantará acta de la visita realizada y para tales fines se hará acompañar de notario (a) público (a). La comprobación de que no existe una unidad productiva será motivo suficiente para su descalificación del proceso que se trate.
+
+PÁRRAFO IV. La Dirección General de Contrataciones Públicas deberá concluir en un período no mayor de tres (3) meses, el proceso de auditoría, mejora y actualización del Registro de Proveedores del Estado, de manera tal, que el mismo incluya información actualizada sobre los (as) proveedores (as), las MIPYMES y en especial las MIPYMES de producción nacional y las lideradas por mujeres o en las que las mujeres tengan un porcentaje de participación accionaria superior al 50%.
+
+PÁRRAFO V. En ambos casos, las bases de datos establecidas en los párrafos anteriores, serán construidas por etapas, de manera tal, que la información se encuentre disponible según vaya concluyendo cada etapa.
