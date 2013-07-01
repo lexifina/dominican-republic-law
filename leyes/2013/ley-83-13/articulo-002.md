@@ -1,0 +1,1 @@
+Artículo 2.- Colocación de rótulo y tarja alegórica. El Ministerio de Educación queda encargado de la colocación del rótulo y una tarja alegórica que identifiquen la escuela primaria rural de Pontezuela al Medio, municipio Santiago, provincia Santiago, con el nombre de "Profesora Marcelina Emilia Muñoz Colón (Doña Minga)".

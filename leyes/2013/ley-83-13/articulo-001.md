@@ -1,0 +1,1 @@
+Artículo 1.- Designación de nombre. Se designa con el nombre de "Profesora Marcelina Emilia Muñoz Colón (Doña Minga)", la escuela primaria rural de Pontezuela al Medio, municipio Santiago, provincia Santiago.
