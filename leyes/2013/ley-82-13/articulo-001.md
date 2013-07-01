@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta Ley tiene por objeto modificar el Artículo 39 de la Ley No.10810, de fecha 29 de julio de 2010, sobre Fomento a la Actividad Cinematográfica en la República Dominicana y derogar el Artículo 34 de la Ley 253-12, de fecha 9 de noviembre de 2012, para el Fortalecimiento de la Capacidad Recaudatoria del Estado para la Sostenibilidad Fiscal y el Desarrollo.
