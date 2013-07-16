@@ -1,0 +1,1 @@
+Artículo 3.- Elevación de categoría. Se eleva el distrito municipal San Víctor, del municipio de Moca, provincia Espaillat, a la categoría de municipio, con el nombre de municipio San Víctor y se designa el pueblo San Víctor como ciudad cabecera.
