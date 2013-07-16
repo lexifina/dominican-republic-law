@@ -1,0 +1,1 @@
+Artículo 5.- Queda derogado el Decreto No. 144-98, del 27 de abril de 1998, que creó e integró la Comisión Nacional de Titulación, cuyas atribuciones fueron asignadas a la Comisión Permanente de Titulación de Terrenos del Estado (CPTTE), presidida por el Ministro de la Presidencia.
