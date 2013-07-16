@@ -1,0 +1,1 @@
+Artículo 3.- Los planes y/o programas que se encuentren en ejecución en la Comisión Nacional de Titulación, creada mediante el Decreto No. 144-98, serán asumidos por el Instituto Agrario Dominicano y por la Comisión Permanente de Titulación de Terrenos del Estado (CPTTE), presidida por el Ministerio de la Presidencia, según corresponda.
