@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se otorga Poder Especial al Ministro de Industria y Comercio, para que, a nombre y en representación del Estado, suscriba con la compañía O. P. Industry Parck, S.R.L., los contratos correspondientes que regulen las relaciones y manejo de esta Zona Franca de Exportación.
