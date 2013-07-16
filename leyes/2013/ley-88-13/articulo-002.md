@@ -1,0 +1,1 @@
+Artículo 2.- Objetivo. El Día Nacional del Emprendedor tendrá como objetivo la promoción de la cultura y la actividad emprendedora para potenciar la creación de empresas y empleos, la consolidación e internacionalización de empresas, la mejoría del nivel de competitividad, la colaboración empresarial y el uso de las nuevas tecnologías en los proyectos emprendedores.
