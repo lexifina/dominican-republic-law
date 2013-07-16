@@ -1,0 +1,1 @@
+Artículo 1. Se instruye al Ministerio de Agricultura, para que inicie de forma inmediata las gestiones necesarias para la puesta en operación del Mercado Central de Mayoristas de Santo Domingo (MERCA SANTO DOMINGO), previendo y asegurando los requerimientos de transición y traspaso de funciones a favor de un nuevo y definitivo ente gestor.
