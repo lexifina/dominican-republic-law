@@ -1,0 +1,1 @@
+Artículo 1.- Se suprime la Comisión Nacional de Titulación, creada mediante el Decreto No. 144-98, del 27 de abril del 1998, con el objeto de recomendar al Director del Instituto Agrario Dominicano (IAD), la titulación definitiva de las parcelas que cultivan los parceleros y parceleras de la reforma agraria que tengan cinco o más años cultivando sus parcelas.
