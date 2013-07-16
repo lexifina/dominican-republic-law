@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las condiciones bajo las cuales se desarrollará y operará la Zona Franca Industrial indicada en el Artículo 1, estarán contenidas en un contrato que deberá ser firmado entre el Estado dominicano y la empresa O. P. Industry Parck, S.R.L.
