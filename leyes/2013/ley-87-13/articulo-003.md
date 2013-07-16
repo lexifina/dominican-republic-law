@@ -1,0 +1,1 @@
+Artículo 3.- Fondos. Los fondos que serán asignados para la ejecución de la presente ley, provendrán de los recursos económicos designados a la Comisión Nacional de Espectáculos Públicos a través del Ministerio de Cultura.
