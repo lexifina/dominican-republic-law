@@ -1,0 +1,1 @@
+Artículo 2.- Actividades. El Ministerio de Cultura, conjuntamente con el Círculo de Locutores Dominicanos, para el Día del Locutor deberá organizar actividades culturales y sociales, resaltando la importancia para el desarrollo del país.
