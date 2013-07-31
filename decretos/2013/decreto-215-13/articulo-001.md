@@ -1,0 +1,1 @@
+Artículo 1. Se concede la autorización para que el Coronel Piloto Manuel Abad García Lithgow, Fuerza Aérea Dominicana, Agregado Militar, Naval y Aéreo de la Embajada de la República Dominicana en la República Federativa de Brasil, para que pueda aceptar y usar la Medalla al Mérito ´´ Santos-Dumont´´, otorgada por el Jefe del Gabinete del Comandante de Aeronáutica del Brasil.
