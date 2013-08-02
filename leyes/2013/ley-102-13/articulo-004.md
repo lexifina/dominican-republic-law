@@ -1,0 +1,1 @@
+Artículo 4.- En los lugares públicos donde se instalen cámaras de seguridad, podrán utilizarse simultáneamente otras de carácter móvil, en todo caso, supeditadas a la toma de imágenes a la concurrencia, sólo en caso de peligro inminente de la seguridad ciudadana.
