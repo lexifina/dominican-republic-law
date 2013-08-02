@@ -1,0 +1,1 @@
+ARTÍCULO 4: El Ministerio de Energía y Minas tiene como su máxima autoridad a el(la) Ministro(a) de Energía y Minas, quien, en su calidad, dispone de las prerrogativas jerárquicas y de la tutela administrativa, necesarias para garantizar la adecuada organización y funcionamiento de los sectores de su competencia.
