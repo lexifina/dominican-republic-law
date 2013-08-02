@@ -1,0 +1,1 @@
+ARTÍCULO 13: La Ley General de Electricidad No. 125-01, modificada por la Ley 18607, mantendrá su vigencia como marco regulador del subsector eléctrico, con las modificaciones introducidas por la presente ley.
