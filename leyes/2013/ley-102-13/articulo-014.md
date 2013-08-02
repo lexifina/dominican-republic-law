@@ -1,0 +1,1 @@
+Artículo 14.- Cuando las infracciones establecidas en los artículos 12 y 13 de la presente ley, sean cometidas por una autoridad pública llamada a investigar la comisión de los hechos, se sancionará con las penas de 5 a 10 años de prisión y multas de 8 a 10 salarios mínimos del sector público.
