@@ -1,0 +1,1 @@
+Artículo 9.- Las imágenes y sonidos captados por las cámaras de seguridad serán monitoreadas por el Ministerio Público a través de la Policía Nacional, garantizando la privacidad de las filmaciones. Si surgiera algún hecho delictivo, las imágenes serán aportadas al juez como prueba.
