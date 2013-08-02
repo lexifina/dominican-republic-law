@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. El presente Reglamento Interno tiene por objeto regir el funcionamiento del CONAVIHSIDA, dando fiel cumplimiento a las disposiciones contempladas en la Ley de VIH y SIDA de la República Dominicana, No.135-11.
