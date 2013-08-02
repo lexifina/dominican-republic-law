@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la Ley. Promover el uso de vehículos que no contaminen el medio ambiente, y reducir los niveles de contaminación ambiental ocasionada por las emisiones de los vehículos de motor que funcionan con combustibles fósiles.
