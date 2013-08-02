@@ -1,0 +1,5 @@
+Artículo 12.- Selección de los miembros. Los representantes titulares y los suplentes de las asociaciones sin fines de lucro o grupo poblacional, y de las organizaciones de la sociedad civil a las que se hace referencia en los numerales 10, 11, 12, 13, 15 y 16 del Artículo 22, de la Ley No.135-11, deberán ser legítimamente seleccionados, en foro propio, conforme los mecanismos definidos por dichas organizaciones para tales fines.
+
+Párrafo I.- La selección de los representantes titulares y de los suplentes a los que se hace referencia en el presente artículo, deberá ser notificada al CONAVIHSIDA, a través de un documento físico que contemple una descripción del mecanismo definido para su selección, las asociaciones sin fines de lucro o grupo poblacional y las organizaciones de la sociedad civil participantes en la referida selección, y las firmas de los representantes de dichas entidades, con calidad para ello.
+
+Párrafo II.- Para la remoción de los representantes titulares y suplentes a los que se hace referencia en el presente artículo, se aplicarán las disposiciones contempladas en el Párrafo II, del Artículo 17, del presente Reglamento.
