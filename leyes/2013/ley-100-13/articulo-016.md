@@ -1,0 +1,3 @@
+ARTÍCULO 16: La presente ley deroga el Artículo 1, de la Ley 50-10, que crea el Servicio Geológico Nacional para adscribir dicha entidad autónoma al Ministerio de Energía y Minas, creado por la presente ley; y modifica el Artículo 13 de la misma Ley No. 50-10, para incluir, de manera expresa, al Ministro de Energía y Minas como Presidente del Consejo de Administración del Servicio Geológico Nacional.
+
+PÁRRAFO: Toda mención al Secretario de Estado de Economía, Planificación y Desarrollo, en la Ley 50-10, se entenderá como atribución de el(la) Ministro(a) de Energía y Minas; sin que esta modificación sustituya a el(la) Ministro(a) de Economía, Planificación y Desarrollo como miembro del Consejo de Administración del Servicio Geológico Nacional.
