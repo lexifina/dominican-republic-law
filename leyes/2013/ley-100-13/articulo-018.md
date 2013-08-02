@@ -1,0 +1,1 @@
+ARTÍCULO 18: A partir de la entrada en vigor de la presente ley, los departamentos de Biocombustibles y de Energía no Convencional, del Ministerio de Industria y Comercio, quedan suprimidos por duplicar las competencias legalmente establecidas al Ministerio de Energía y Minas.
