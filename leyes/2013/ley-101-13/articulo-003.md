@@ -1,0 +1,1 @@
+Artículo 3.- Solicitud de aprobación de envío de tropas. El Presidente de la República solicitará, mediante oficio, la aprobación del Senado de la República para el envío al extranjero de tropas, de conformidad con el numeral 7) del Artículo 80 de la Constitución de la República.
