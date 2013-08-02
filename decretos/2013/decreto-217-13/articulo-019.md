@@ -1,0 +1,7 @@
+Artículo 19.- Mecanismo de elaboración de la terna para la selección de la o del Director Ejecutivo del CONAVIHSIDA. La terna para la selección de una nueva o de un nuevo Director Ejecutivo del CONAVIHSIDA, se elaborará a partir de la elección de tres (3) candidatas o candidatos, seleccionados por el Consejo con el voto favorable de la mayoría absoluta de sus miembros, y como resultado de la evaluación de cada una de las postulaciones recibidas por la instancia designada al efecto por el Consejo, luego de la publicación de la convocatoria, en uno (1) o en varios periódicos de circulación nacional.
+
+Párrafo I.- Para la escogencia de las o de los tres (3) candidatas o candidatos para ocupar la Dirección Ejecutiva del CONAVIHSIDA, se deberá priorizar el cumplimiento de los requisitos establecidos para tales fines, en el Artículo 32 de la Ley No.135-11.
+
+Párrafo II.- La publicación en uno (1) o en varios periódicos de circulación nacional de la convocatoria para la selección de una o de un nuevo Director Ejecutivo del CONAVIHSIDA, deberá realizarse durante cinco (5) días laborables consecutivos.
+
+Párrafo III.- El CONAVIHSIDA deberá proceder con la escogencia de las o de los tres (3) candidatas o candidatos para la Dirección Ejecutiva del CONAVIHSIDA, en un plazo de hasta diez (10) días laborables, contados a partir de la realización de la última publicación de la convocatoria para la selección de una o de un nuevo Director Ejecutivo.
