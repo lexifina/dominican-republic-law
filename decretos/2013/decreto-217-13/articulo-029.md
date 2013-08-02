@@ -1,0 +1,3 @@
+Artículo 29.- Decisiones. De conformidad con las disposiciones contenidas en el Artículo 27, de la Ley No.135-11, en las sesiones del CONAVIHSIDA, las decisiones se toman con el voto favorable de la mitad más uno de los votos de los miembros del CONAVIHSIDA presentes en la sesión, es decir, con el voto favorable de la mayoría simple. En caso de empate, el Presidente del Consejo tendrá el voto decisivo.
+
+Párrafo.- La toma de decisiones por parte de las comisiones técnicas, tanto permanentes como para asuntos específicos, se regirá de la misma manera como se rige la toma de decisiones en las sesiones del CONAVIHSIDA, es decir, con el voto favorable de la mayoría simple. En caso de empate, quien presida la comisión técnica de que se trate, tendrá el voto decisivo.
