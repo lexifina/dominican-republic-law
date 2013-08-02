@@ -1,0 +1,1 @@
+Artículo 23.- Vicepresidencia. La o el Vicepresidente del CONAVIHSIDA será elegido, cada dos (2) años, con el voto favorable de, al menos, la mitad más uno de sus miembros, priorizándose la participación como candidatos, de representantes de las asociaciones sin fines de lucro, grupo poblacional o las organizaciones de la sociedad civil miembros del CONAVIHSIDA.
