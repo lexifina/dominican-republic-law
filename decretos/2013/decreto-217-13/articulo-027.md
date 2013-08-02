@@ -1,0 +1,1 @@
+Artículo 27.- Sesiones ordinarias y extraordinarias. El CONAVIHSIDA sesionará, ordinariamente, la primera semana de enero, abril, julio y octubre de cada año y, extraordinariamente, las veces que sea requerido.
