@@ -1,0 +1,3 @@
+ARTÍCULO 15: El Ministerio de Administración Pública deberá notificar formalmente a cada Ministerio, Dirección General, Superintendencia y cualquier organismo desconcentrado con interés en la presente legislación, de los cambios que introduce en el organigrama estatal y, se asegurará que la misma contribuya eficientemente a la racionalización de la función pública, de los servicios gubernamentales y a la simplificación de los procedimientos, evitando el surgimiento o la continuación de tareas que impliquen duplicación de esfuerzos o usurpación de funciones.
+
+CAPITULO II DEROGACIONES Y MODIFICACIONES
