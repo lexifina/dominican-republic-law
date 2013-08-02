@@ -1,0 +1,1 @@
+Artículo 2.- El Ministerio Público es el organismo responsable de la supervisión en la instalación de las cámaras de seguridad, custodia, tratamiento de imágenes y sonidos, reproducción, y su ulterior destino captados en lugares públicos, garantizando el derecho a la intimidad y el honor personal.
