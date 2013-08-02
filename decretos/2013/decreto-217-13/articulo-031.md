@@ -1,0 +1,1 @@
+Artículo 31.- Carácter público de las resoluciones. Las Resoluciones del CONAVIHSIDA, tendrán carácter público y estarán a disposición de las personas interesadas, a través de las publicaciones y página web del Consejo, o mediante solicitud expresa realizada a la Dirección Ejecutiva del CONAVIHSIDA.
