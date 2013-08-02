@@ -1,0 +1,1 @@
+ARTÍCULO 12: El Ministerio de Energía y Minas administrará el Fondo Especial creado por la Ley 112-00, para uso en el Fomento de Programas de Energía Alternativa, Renovables o Limpias y para los Programas de Ahorro de Energía.
