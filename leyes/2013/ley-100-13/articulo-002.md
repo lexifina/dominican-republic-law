@@ -1,0 +1,5 @@
+ARTÍCULO 2: Corresponde al Ministerio de Energía y Minas, en su calidad de órgano rector del sistema, la formulación, adopción, seguimiento, evaluación y control de las políticas, estrategias, planes generales, programas, proyectos y servicios relativos al sector energético y sus subsectores de energía eléctrica, energía renovable, energía nuclear, gas natural y la minería, asumiendo todas las competencias que la Ley No.290, del 30 de junio del 1966, y su Reglamento de Aplicación otorgaban al Ministerio de Industria y Comercio en materia de minería y energía, y ejerciendo la tutela administrativa de todos los organismos autónomos y descentralizados adscritos a su sector.
+
+PÁRRAFO: La tutela y supervigilancia implica asegurar que el funcionamiento de las instituciones descentralizadas se ajuste a las prescripciones legales que les dieron origen; velar que cumplan con las políticas y normas vigentes y que operen en un marco de eficacia, eficiencia y calidad.
+
+CAPÍTULO II DE LOS OBJETIVOS DEL MINISTERIO
