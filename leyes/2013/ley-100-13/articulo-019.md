@@ -1,0 +1,3 @@
+ARTÍCULO 19: A partir de la entrada en vigor de la presente ley, toda referencia a la Secretaría de Estado de Industria y Comercio, hoy Ministerio de Industria y Comercio, en atribuciones de energía de conformidad con la Ley No. 290, del 30 de junio de 1966; y en atribuciones de minería, de conformidad con la Ley 146 del año 1971 y el Decreto 207-09, así como la referencia que en materia de energía, minas e hidrocarburos se hagan en cualquier disposición legal o reglamentaria, contrato, convenio, concesión, licencia o documento legal anterior a la entrada en vigor de la presente ley, serán entendidas como referencias y competencias del Ministerio de Energía y Minas.
+
+CAPÍTULO III DISPOSICIONES TRANSITORIAS
