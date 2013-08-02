@@ -1,0 +1,1 @@
+Artículo 24.- Funciones de la Vicepresidencia del CONAVIHSIDA. Las funciones de la persona que asume la Vicepresidencia del CONAVIHSIDA serán las mismas de la persona que asume la Presidencia, en caso de ausencia de su representante titular y de su suplente.
