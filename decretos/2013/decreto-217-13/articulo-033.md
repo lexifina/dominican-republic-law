@@ -1,0 +1,1 @@
+Artículo 33.- Géneros gramaticales. Los géneros gramaticales que se adoptan en la redacción del texto de este Reglamento Interno, no significan, en modo alguno, restricción al principio de la igualdad de derechos de la mujer y del hombre.
