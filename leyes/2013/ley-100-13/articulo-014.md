@@ -1,0 +1,1 @@
+ARTÍCULO 14: Hasta tanto sean dictados los reglamentos de aplicación de la presente ley, la organización interna y las funciones de los(las) viceministros(as), que no hayan sido establecidas en la presente ley, serán establecidas por el(la) Ministro(a) de Energía y Minas, de conformidad con los lineamientos de la ley.
