@@ -1,0 +1,1 @@
+ARTÍCULO 22: El presupuesto del Ministerio de Energías y Minas se completará para el corriente año fiscal, con aportes del presupuesto de la Presidencia de la República. A partir del próximo ejercicio fiscal, este Ministerio gozará de su propio presupuesto.
