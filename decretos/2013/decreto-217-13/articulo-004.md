@@ -1,0 +1,1 @@
+Artículo 4.- Principios y valores. Los principios y valores por los que se rige el CONAVIHSIDA, son, entre otros: equidad, confidencialidad, respeto a los derechos humanos, perspectiva de género, cumplimiento del marco legal, solidaridad, no estigmatización, no discriminación, excelencia.
