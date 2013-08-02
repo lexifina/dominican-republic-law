@@ -1,0 +1,1 @@
+Artículo 28.- Quórum. De conformidad con las disposiciones contenidas en el Artículo 26, de la Ley No.135-11, el CONAVIHSIDA podrá sesionar válidamente con la mitad más uno de sus miembros, es decir, con la presencia de la mayoría absoluta de los mismos.

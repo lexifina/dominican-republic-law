@@ -1,0 +1,3 @@
+Artículo 30.- Actas. De cada sesión del CONAVIHSIDA, se redactará un acta que será remitida a cada miembro del Consejo, en un plazo no mayor de cuarenta y ocho (48) horas antes de la siguiente sesión del CONAVIHSIDA, junto con la convocatoria y la Agenda Diseñada para la ocasión. Dicha acta deberá someterse a votación en la próxima sesión y deberá ser firmada por cada uno de los miembros del CONAVIHSIDA que asistieron a la sesión a la cual corresponde dicha acta.
+
+Párrafo.- El contenido de las actas se circunscribirá a los acuerdos arribados en el marco de las sesiones del CONAVIHSIDA, las medidas complementarias y las resoluciones adoptadas por el Consejo.
