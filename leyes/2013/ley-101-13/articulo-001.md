@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto regular el procedimiento de aprobación y participación de unidades militares de las Fuerzas Armadas de la República Dominicana en misiones de mantenimiento de paz, autorizadas por organismos internacionales.
