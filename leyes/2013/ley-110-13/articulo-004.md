@@ -1,0 +1,3 @@
+Artículo 4.- Del Registro Nacional. El registro nacional para el comercio y la exportación de desperdicios de metales, chatarras y otros desechos de cobre, aluminio y sus aleaciones, estará a cargo del Consejo Nacional de Registro para el Comercio y Licencias de Exportación de Materiales Ferrosos y no Ferrosos, para aquellas empresas o personas físicas que no se encuentren amparadas en su actividad bajo el régimen de zonas francas.
+
+Párrafo.- Los interesados deben formalizar su registro ante el Centro de Exportaciones e Inversiones de la República Dominicana (CEI-RD). Este requisito es obligatorio para dedicarse a la actividad de exportador nacional de desperdicios de metales fuera del régimen de zonas francas.
