@@ -1,0 +1,1 @@
+Artículo 31.- Transferencia de propiedad. Todos los activos propiedad del Programa de Mercados, Frigoríficos e Invernaderos (PROMEFRIN) del Ministerio de Agricultura, pasan a ser propiedad de MERCADOM, incluyendo las apropiaciones presupuestarias contempladas en la Ley de Presupuesto General del Estado para el año en curso.
