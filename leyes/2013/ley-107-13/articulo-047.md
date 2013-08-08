@@ -1,0 +1,1 @@
+Artículo 47. Actos recurribles. Los actos administrativos que pongan fin a un procedimiento, imposibiliten su continuación, produzcan indefensión, lesionen derechos subjetivos o produzcan daños irreparables podrán ser directamente recurridos en vía administrativa.
