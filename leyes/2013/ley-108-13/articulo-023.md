@@ -1,0 +1,1 @@
+Artículo 23.- Designación de los gerentes locales. Las gerencias locales serán dirigidas por un Gerente designado por el Consejo Directivo, previa verificación de los requisitos de idoneidad establecidos en el manual de cargos.
