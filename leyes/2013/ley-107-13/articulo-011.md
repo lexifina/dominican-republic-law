@@ -1,0 +1,1 @@
+Artículo 11. Efectos de los actos administrativos. Los actos administrativos válidamente dictados, según su naturaleza, serán ejecutivos y ejecutorios cuando se cumplan sus condiciones de eficacia, en los términos de la ley.
