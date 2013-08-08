@@ -1,0 +1,1 @@
+Artículo 8. Concepto Acto Administrativo. Acto administrativo es toda declaración unilateral de voluntad, juicio o conocimiento realizada en ejercicio de función administrativa por una Administración Pública, o por cualquier otro órgano u ente público que produce efectos jurídicos directos, individuales e inmediatos frente a terceros.
