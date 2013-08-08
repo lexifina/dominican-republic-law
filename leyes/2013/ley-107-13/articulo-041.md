@@ -1,0 +1,1 @@
+Artículo 41. Procedimiento Sancionador. El ejercicio de la potestad sancionadora de la Administración Pública se realizará siempre en el marco del procedimiento que reglamentariamente se determine, que será común tanto para la Administración nacional como para la Administración local.
