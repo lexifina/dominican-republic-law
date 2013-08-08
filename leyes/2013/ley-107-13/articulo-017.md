@@ -1,0 +1,3 @@
+Artículo 17. Interesados. Se consideran interesados en el procedimiento administrativo: quienes lo promuevan como titulares de derechos o intereses legítimos individuales o colectivos; los que, sin haber iniciado el procedimiento, tengan derechos o intereses que puedan resultar afectados por las decisiones que se adopten en el mismo; aquellos cuyos intereses legítimos, individuales o colectivos, puedan resultar afectados por la resolución e intervengan en el procedimiento en tanto no se haya dictado resolución definitiva.
+
+Párrafo. Las asociaciones y organizaciones representativas de intereses económicos y sociales serán titulares de intereses legítimos colectivos en los términos que la ley reconozca.
