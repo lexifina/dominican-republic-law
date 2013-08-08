@@ -1,0 +1,1 @@
+Artículo 35. Reserva de ley. La potestad sancionadora de la Administración Pública sólo podrá ejercerse en virtud de habilitación legal expresa. Su ejercicio corresponde exclusivamente a los órganos administrativos que la tengan legalmente atribuida.
