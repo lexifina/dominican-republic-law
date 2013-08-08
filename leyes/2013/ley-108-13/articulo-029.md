@@ -1,0 +1,1 @@
+Artículo 29.- Creación del FONRENA. Se crea el Fondo General de la Red Nacional Alimentaria (FONRENA), como principal instrumento económico de MERCADOM, destinado a cubrir sus gastos administrativos, operativos y de inversión, así como a financiar los programas y proyectos definidos y aprobados por el Consejo Directivo.
