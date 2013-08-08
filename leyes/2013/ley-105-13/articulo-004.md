@@ -1,0 +1,1 @@
+Artículo 4.- Sistema remunerativo. Se instituye el Sistema Remunerativo para el Sector Público, integrado por el conjunto de principios, normas, políticas y procesos utilizados para la determinación de las prestaciones de los servidores públicos.
