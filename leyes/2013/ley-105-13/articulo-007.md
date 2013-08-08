@@ -1,0 +1,1 @@
+Artículo 7.- Órgano rector del sistema. El Ministerio de Administración Pública, como órgano rector del empleo público de la Administración del Estado, es el órgano responsable de la actualización y administración del Sistema Remunerativo.
