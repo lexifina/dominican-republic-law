@@ -1,0 +1,1 @@
+Artículo 16. Capacidad de obrar. Tendrán capacidad de obrar en el procedimiento administrativo los órganos y entidades administrativas, las personas jurídicas y las personas físicas mayores de edad. Los menores tendrán capacidad cuando el ordenamiento jurídico lo permita.
