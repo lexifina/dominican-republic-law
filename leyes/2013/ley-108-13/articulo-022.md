@@ -1,0 +1,1 @@
+Artículo 22.- Creación de las gerencias locales. Se crean las gerencias locales de MERCADOM, como órganos encargados de la administración de las unidades alimentarias adscritas a la Red Nacional Alimentaria (RENA). Por consiguiente, MERCADOM tendrá tantas gerencias locales como jurisdicciones territoriales establezca su Consejo Directivo.
