@@ -1,0 +1,1 @@
+Artículo 18.- Responsabilidades del Administrador General. El Administrador General es responsable por el óptimo funcionamiento de MERCADOM y de todo su personal técnico, administrativo y de apoyo, protege los bienes de la institución y tiene la obligación de presentar informes periódicos al Consejo Directivo cada tres meses.
