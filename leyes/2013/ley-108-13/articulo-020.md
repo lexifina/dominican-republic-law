@@ -1,0 +1,1 @@
+Artículo 20.- Subadministrador General. Habrá igualmente un Subadministrador General designado por el Poder Ejecutivo, que tendrá la responsabilidad de asistir al Administrador General en los asuntos que le sean asignados y de sustituirlo de forma provisional en caso de ausencia o impedimento temporal.
