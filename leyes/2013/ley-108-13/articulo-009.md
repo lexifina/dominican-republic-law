@@ -1,0 +1,1 @@
+Artículo 9.- Fines. MERCADOM tendrá como finalidad articular y administrar de forma efectiva la integración de la Red Nacional Alimentaria (RENA), bajo modernos sistemas de gestión que aseguren su adecuado funcionamiento y garanticen la calidad de los productos alimenticios que en ella se acopien, manipulen y expendan.
