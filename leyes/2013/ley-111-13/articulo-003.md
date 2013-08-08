@@ -1,0 +1,1 @@
+Artículo 3.- Elevación de categoría. Se eleva el distrito municipal Matanzas, del municipio Baní, provincia Peravia, a la categoría de municipio, con el nombre de municipio Matanzas, y se designa el pueblo Matanzas como ciudad cabecera.
