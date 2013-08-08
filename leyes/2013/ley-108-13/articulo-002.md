@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Esta ley se aplica a los mercados mayoristas, minoristas y mataderos regionales que sean integrados a la Red Nacional Alimentaria (RENA), en todo el territorio nacional.
