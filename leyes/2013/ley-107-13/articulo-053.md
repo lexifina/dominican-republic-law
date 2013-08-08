@@ -1,0 +1,3 @@
+Artículo 53. Recurso de reconsideración. Plazo para su interposición. Los actos administrativos podrán ser recurridos ante los órganos que los dictaron en el mismo plazo de que disponen las personas para recurrirlos a la vía contencioso-administrativa.
+
+Párrafo. El órgano competente para resolver el recurso administrativo dispondrá de un plazo de treinta (30) días para dictar su decisión. Si el recurso de reconsideración no fuera resuelto dentro del plazo fijado, el interesado podrá reputarlo denegando tácitamente, pudiendo interponer a su opción el recurso jerárquico, si procede, o el contencioso administrativo, sin plazo preclusivo.
