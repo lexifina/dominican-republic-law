@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto regular el comercio y exportación de desperdicios y desechos de metales ferrosos y no ferrosos, chatarras, y desechos de cobre, aluminio y sus aleaciones, radiadores de aluminio, de cobre, de bronce, zinc y toda clase de metal.
