@@ -1,0 +1,1 @@
+Artículo 19.- Inembargabilidad del salario. En ningún caso pueden ser objeto de embargo los salarios devengados por los funcionarios y empleados públicos, salvo en los casos establecidos en las leyes. _________________________________________________________________________ CAPÍTULO V DE LAS CARGAS SALARIALES INDIRECTAS
