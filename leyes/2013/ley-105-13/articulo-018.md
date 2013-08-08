@@ -1,0 +1,1 @@
+Artículo 18.- Integridad del salario. Sobre los sueldos o salarios de los funcionarios y empleados sujetos al ámbito de aplicación de esta ley no pueden efectuarse más descuentos que los previstos en las leyes, los autorizados por ellos mismos para actividades cooperativistas o lo dispuesto por sentencia dictada por los tribunales de la República.
