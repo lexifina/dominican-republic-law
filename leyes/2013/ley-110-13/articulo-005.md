@@ -1,0 +1,3 @@
+Artículo 5.- Empresas de Zonas Francas. El Registro Nacional para el Comercio y la Exportación de Desperdicios de Metales, Chatarras y otros Desechos de Cobre, Aluminio y sus Aleaciones, cuando se trate de empresas establecidas bajo el régimen de zonas francas, es responsabilidad del Consejo Nacional de Zonas de Exportación.
+
+Párrafo.- Las empresas amparadas bajo ese régimen, someterán a dicho Consejo toda la información referente a la actividad que desarrollan con relación a los desechos y desperdicios de metales, independiente de que cualquier otra que sea requerida conforme a la Ley No.8-90, del 15 de enero de 1990, sobre el Fomento de Zonas Francas, de manera que permita su identificación y control respecto de la presente ley.

@@ -1,0 +1,3 @@
+Artículo 6.- Actividades que requieren registro. La persona física o jurídica que realiza alguna actividad de recolección, acopio, almacenamiento, transporte, procesamiento, refundición y exportación de desperdicios de metales, chatarras y otros desechos de cobre, aluminio y sus aleaciones debe formalizar su registro, conforme a las previsiones establecidas en la presente ley.
+
+Párrafo.- En ningún caso, se realizarán actividades de recolección y acopio de estos materiales en las calles, avenidas u autopistas del país, por razones de seguridad y para el control por parte de las autoridades correspondientes, sino que las mismas deberán ser realizadas en lugares que reúnan los requisitos previstos en la presente ley.
