@@ -1,0 +1,1 @@
+Artículo 4.- Creación de la RENA. Se crea la Red Nacional Alimentaria (RENA) como un sistema integrado por los mataderos regionales y los mercados mayoristas y minoristas públicos del país que cumplan los criterios técnicos establecidos en el reglamento de aplicación de la presente ley.

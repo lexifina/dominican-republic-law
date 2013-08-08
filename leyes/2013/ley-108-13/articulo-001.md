@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto crear el ente estatal Mercados Dominicanos de Abasto Agropecuario (MERCADOM) y la Red Nacional Alimentaria (RENA), con la finalidad de establecer y operar una nueva y adecuada política de gestión de mataderos regionales y mercados públicos en la República Dominicana.

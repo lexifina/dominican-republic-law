@@ -1,0 +1,1 @@
+Artículo 24.- Responsabilidades de los gerentes locales. Los gerentes locales son responsables por el óptimo funcionamiento de la unidad alimentaria puesta bajo su dirección y de todo su personal técnico, administrativo y de apoyo, protegiendo sus bienes y demás activos. Tienen la obligación de presentar los informes que le sean requeridos por la Administración General.
