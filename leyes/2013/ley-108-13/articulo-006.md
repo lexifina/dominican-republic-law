@@ -1,0 +1,1 @@
+Artículo 6.- Administración de unidades alimentarias. Las unidades alimentarias integradas a la Red Nacional Alimentaria (RENA) en virtud del Artículo 5 y sus párrafos, serán administradas por MERCADOM, cumpliendo las normativas y regulaciones pertinentes.
