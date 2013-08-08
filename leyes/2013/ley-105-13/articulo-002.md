@@ -1,0 +1,1 @@
+Artículo 2.- Obligatoriedad. Las disposiciones de esta ley son aplicables de manera obligatoria a todas las categorías de cargos diseñados y establecidos en los órganos y entes comprendidos dentro de su ámbito de aplicación.

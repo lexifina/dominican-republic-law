@@ -1,0 +1,1 @@
+Artículo 10.- Componentes salariales. Los componentes salariales de los servidores públicos sujetos al ámbito de aplicación de esta ley, están conformados por los siguientes: 1) Salario o sueldo base. 2) Salario número 13.

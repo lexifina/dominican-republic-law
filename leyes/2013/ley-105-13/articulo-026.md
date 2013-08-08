@@ -1,0 +1,1 @@
+Artículo 26.- Prohibición de beneficios por gestión. Queda prohibida la concesión de beneficios e incentivos a todo funcionario o empleado público sujeto al ámbito de aplicación de esta ley, por resultados de gestiones administrativas que se encuentren dentro del ámbito de su competencia.
