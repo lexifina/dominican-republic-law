@@ -1,0 +1,1 @@
+Articulo 13. Retroactividad actos favorables. Podrá concedérseles motivadamente efecto retroactivo a los actos administrativos cuando sólo produzcan efectos favorables y sus presupuestos de hecho y derecho se dieran ya en la fecha a la que se retrotraiga la eficacia del acto.
