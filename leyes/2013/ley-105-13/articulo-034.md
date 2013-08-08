@@ -1,0 +1,1 @@
+Artículo 34.- Supervisión. El Ministerio de Administración Pública es el órgano competente para la supervisión de la aplicación de esta ley en los entes y órganos dependientes o vinculados al Poder Ejecutivo.
