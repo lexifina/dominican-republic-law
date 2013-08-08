@@ -1,0 +1,1 @@
+Artículo 48. Forma de presentación. Los recursos administrativos se presentarán por escrito en los registros de los órganos competentes para resolverlos, que deberá admitirlos y tramitarlos siempre que de su contenido se pueda deducir la actuación administrativa recurrida, la voluntad de impugnación y los motivos concretos de inconformidad.
