@@ -1,0 +1,1 @@
+Artículo 3.- Derogación del Artículo 12, de la Ley 139-11. Se deroga el Artículo 12 de la Ley No.139-11, del 24 de junio de 2011, para aumentar los Ingresos Tributarios y Destinar Mayores Recursos en Educación.
