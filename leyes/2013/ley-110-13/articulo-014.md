@@ -1,0 +1,1 @@
+Artículo 14.- Reglamento. Para fines de aplicación de esta ley, el establecimiento de la normativa referente a las formalidades necesarias y para llevar a cabo todas las operaciones antes descritas, el Poder Ejecutivo dictaminará un reglamento el cual regirá la operatividad de la misma.
