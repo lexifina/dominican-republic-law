@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto declarar el 9 de febrero de cada año “Día Nacional de la Solidaridad Estudiantil”, en conmemoración a la lucha patriótica protagonizada por los estudiantes dominicanos desde la década de 1950, que desencadenó los hechos violentos del 9 de febrero del año 1966.
