@@ -1,0 +1,1 @@
+Artículo 24. De las infracciones. Las infracciones a las disposiciones de este Reglamento serán del conocimiento y sanción de los tribunales competentes, en virtud de denuncia formal de los afectados por dichas violaciones, del público o de las instituciones oficiales responsables de velar por su cumplimiento.
