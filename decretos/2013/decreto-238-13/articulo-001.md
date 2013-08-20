@@ -1,0 +1,1 @@
+Artículo 1. DEL ALCANCE. El presente Reglamento tiene por finalidad, promover y mejorar la producción y distribución de plantas de viveros de cítricos, estableciendo, para tal fin, los procedimientos y requisitos fitosanitarios que regulen la producción y comercialización en toda la República Dominicana.
