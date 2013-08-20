@@ -1,0 +1,3 @@
+Artículo 5. A los fines de asegurar la transparencia del evento y la veeduría social del Pacto Nacional para la Reforma Educativa, se invita a los representantes de los siguientes organismos internacionales, en calidad de testigos del proceso:
+
+1. Agencia de los Estados Unidos para el Desarrollo Internacional (USAID). 2. Banco Interamericano de Desarrollo. 3. Banco Mundial. 4. Fondo de las Naciones Unidas para la Infancia (UNICEF). 5. Fondo de Población de las Naciones Unidas (UNFPA). 6. Organización de los Estados Americanos (OEA). 7. Organización de las Naciones Unidas para la Educación (UNESCO). 8. Programa de las Naciones Unidas para el Desarrollo (PNUD). 9. Unión Europea (UE).
