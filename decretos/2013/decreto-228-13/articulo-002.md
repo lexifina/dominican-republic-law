@@ -1,0 +1,5 @@
+Artículo 2. El Pacto Nacional para la Reforma Educativa deberá ser el resultado de un proceso que incluya las fases de consulta, discusión, concreción y firma de compromisos asumidos por el Estado, la comunidad educativa y demás instancias de la sociedad civil con capacidad para incidir en la mejoría del sistema educativo. La metodología de conducción del proceso deberá establecer los plazos, condiciones y términos de cada una de las cuatro fases mencionadas en este artículo.
+
+Párrafo I: La metodología deberá ser de público conocimiento y deberá garantizar la transparencia y participación inclusiva en el proceso.
+
+Párrafo II: La fase de consulta debe garantizar los medios para que toda persona que tenga interés en abordar la solución de los problemas del sistema educativo pueda expresarse y participar en los términos y tiempos definidos en la metodología. Los resultados de la fase de consulta deberán ser tomados en consideración en las posteriores fases de discusión, concreción y firma de compromisos.
