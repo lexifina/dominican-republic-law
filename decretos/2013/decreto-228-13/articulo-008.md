@@ -1,0 +1,1 @@
+Artículo 8: En los puntos en los que no haya sido posible pactar en el tiempo establecido, el Poder Ejecutivo podrá ejercer el derecho a iniciativas legislativas por ante el Congreso Nacional, y/o dictar decretos, resoluciones, reglamentos e instrucciones sobre estos temas.
