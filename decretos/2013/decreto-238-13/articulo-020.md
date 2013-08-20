@@ -1,0 +1,1 @@
+Artículo 20. DE LOS LABORATORIOS Los diagnósticos de los patógenos, incluidos en el presente Reglamento, deben ser realizados por laboratorios oficiales o privados autorizados o acreditados en las técnicas correspondientes.
