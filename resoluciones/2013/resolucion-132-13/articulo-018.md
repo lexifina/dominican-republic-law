@@ -1,0 +1,5 @@
+ARTÍCULO 18.- DIRECCIÓN DE LAS OBRAS
+
+EL CONTRATISTA dirigirá personalmente las Obras o nombrará a un representante suyo para que lo haga. El representante de EL CONTRATISTA tendrá plena autoridad para adoptar cualquier decisión que sea necesaria para la ejecución de las Obras, para recibir y llevar a cabo órdenes administrativas. En cualquier caso, será responsabilidad de EL CONTRATISTA cuidar de que las Obras se realicen de forma satisfactoria y según el Proyecto aprobado, incluido el garantizar que sus propios empleados y los subcontratistas observen las especificaciones técnicas y las órdenes administrativas.
+
+En ninguno caso y bajo ninguna circunstancia, el CONTRATISTA, sus sucesores, proveedores, subcontratistas, directores, accionistas o empleados serán responsables frente al CONTRATANTE o terceras personas, daños indirectos, punitivos, incidentales o consecuenciales ocasionados, específicamente lucro o producción cesante, gastos financieros, pérdidas de producción y/o costos de capital, quedando limitada su responsabilidad a las fianzas y garantías prestadas bajo el Artículo 9.1 del presente Contrato de Ejecución de Obra.
