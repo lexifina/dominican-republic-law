@@ -1,0 +1,3 @@
+ARTICULO 3.- TERMINOS Y CONDICIONES DEL PRESTAMO
+
+Sección 3.01 Monto Sección 3.02 Plazo y Período de Gracia Sección 3.03 Moneda Sección 3.05 Condiciones Aplicables al Pago de Intereses, Comisiones y Cargos Sección 3.06 Lugar de Pago Sección 3.07 Imputación de Pagos Sección 3.08 Amortización Sección 3.09 Pagos en Día Inhábil Sección 3.10 Intereses Sección 3.11 Cargos por Mora Sección 3.13 Pagos Anticipados Sección 3 14 Cargos por Pagos Anticipados Sección 3.15 Penalización por Pagos Anticipados (Recursos BCIE) Sección 3.16 Penalización por Pagos Anticipados (Recursos Externos) Sección 3.17 Penalización por Pagos Anticipados (Recursos Mixtos)
