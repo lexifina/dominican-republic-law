@@ -1,0 +1,3 @@
+ARTÍCULO 26.- REPRESENTACIONES.
+
+Las Partes, cada una y de manera recíproca, representan que tienen la autorización, poder y calidad suficiente emanado del órgano competente, para suscribir, firmar y comprometerse a las obligaciones establecidas bajo el presente Contrato, no pudiendo ninguna de las Partes alegar falta de calidad o autorización correspondiente para fines de alegar algún incumplimiento de las disposiciones y obligaciones a las que se contraen en el presente Contrato. En caso de que esta representación sea cuestionada, la Parte en falta deberá mantener indemne a la otra Parte, bajo reserva de derecho, de la Parte a quien se le oponga dicha falta de representación y calidad.
