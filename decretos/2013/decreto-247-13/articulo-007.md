@@ -1,0 +1,1 @@
+ARTÍCULO 7. Se eleva a la suma de diez mil pesos con 00/100 (RD$10,000.00), la pensión asignada por el Estado dominicano, a la señora Carmen Hortensia Almánzar, portadora de la Cédula de Identidad y Electoral No.055-0000476-6.
