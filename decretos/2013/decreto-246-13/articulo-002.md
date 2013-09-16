@@ -1,0 +1,1 @@
+Artículo 2. Se concede la autorización para que el Mayor Amaury Francisco Guerrero, E.N., exoficial de enlace de inteligencia de la ´´CFAC´´, pueda usar la ´´Condecoración Distintiva de la CFAC’’, en reconocimiento a sus méritos y relevantes contribuciones con los fines de la CFAC.
