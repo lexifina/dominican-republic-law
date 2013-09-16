@@ -1,0 +1,1 @@
+Artículo 3.- Actividades. Se establece este día para que se celebren actividades en las instituciones educativas de todo el territorio nacional, durante el mes de marzo de cada año, donde se impartirán charlas, seminarios, excursiones y documentales a los estudiantes sobre el uso y la importancia del agua.
