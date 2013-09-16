@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se traspasa la pensión otorgada por el Estado dominicano al señor Guillermo de los R Mañón Ramírez, a favor de la señora Mirtha Mercedes Barinas Alies de Mañón, portadora de la Cédula de Identidad y Electoral No.002-0017853-1, y la misma se eleva a la suma de cinco mil ciento diecisiete pesos con 50/100 (RD$5,117.50) mensuales.
