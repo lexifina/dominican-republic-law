@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se concede el beneficio de una pensión especial del Estado dominicano, al señor Rafael Armando Quiroz Pérez, portador de la Cédula de Identidad y Electoral No.402-2464124-7, por un monto de cincuenta mil pesos con 00/100 (RD$50,000.00), mensuales.
