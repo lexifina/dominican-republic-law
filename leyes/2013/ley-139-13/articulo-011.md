@@ -1,0 +1,1 @@
+Artículo 11.- Reserva de las Fuerzas Armadas. Las Fuerzas Armadas se integran por cuadros activos y cuadros pasivos, de estos últimos se conforma la Reserva de las Fuerzas Armadas acorde con los términos del Artículo 171, Párrafo I, de la presente ley.

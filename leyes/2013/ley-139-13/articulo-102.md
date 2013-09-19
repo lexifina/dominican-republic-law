@@ -1,0 +1,1 @@
+Artículo 102.- En Caso de Estado de Excepción. En caso de ser declarado el estado de excepción y mientras dure el mismo, el Poder Ejecutivo se reservará la facultad de retener en las filas de las Fuerzas Armadas, a aquellos miembros que hayan solicitado su retiro o que cumplan su período de alistamiento.
