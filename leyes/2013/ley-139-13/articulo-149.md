@@ -1,0 +1,1 @@
+Artículo 149.- Incompatibilidad entre Funciones y Rangos. Los oficiales, suboficiales y alistados podrán desempeñar interina o accidentalmente (nunca como titulares), los cargos asignados a grados superiores; pero no se designarán como titulares o de manera interina para funciones que correspondan a un grado inferior, salvo que sea de manera accidental.
