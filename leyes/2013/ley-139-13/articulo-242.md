@@ -1,0 +1,1 @@
+Artículo 242.- Derecho a uso de Edificios e Instalaciones. El Poder Ejecutivo tendrá el derecho de utilizar todas las construcciones e instalaciones, los edificios públicos o privados, para el alojamiento de la tropa o con destino a otros servicios militares.
