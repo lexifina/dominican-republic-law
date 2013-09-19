@@ -1,0 +1,1 @@
+Artículo 110.- Reconocimiento de Derechos por Suspensión. Al militar suspendido en sus funciones y puesto a disposición de los tribunales ordinarios, que fuere descargado por sentencia con autoridad de la cosa irrevocablemente juzgada, se le reconocerán los derechos establecidos en el Artículo 109, Párrafo II.

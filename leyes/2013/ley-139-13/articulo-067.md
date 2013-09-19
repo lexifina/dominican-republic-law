@@ -1,0 +1,1 @@
+Artículo 67.- Clasificación. La clasificación de los suboficiales y alistados como de combate y especialistas, se hará en base al estudio de especialidad en cada institución militar, de acuerdo al reglamento de aplicación de la presente ley.
