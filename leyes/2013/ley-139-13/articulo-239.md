@@ -1,0 +1,1 @@
+Artículo 239.- Indemnización por lo Requisado. Toda prestación dará derecho a una indemnización del servicio prestado o del valor requisado. La indemnización será fijada por peritos y abonada por el Estado dominicano.

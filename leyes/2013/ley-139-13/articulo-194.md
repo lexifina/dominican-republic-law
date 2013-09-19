@@ -1,0 +1,1 @@
+Artículo 194.- Participación en Asociaciones. Los miembros de las Fuerzas Armadas en servicio activo pueden formar parte de asociaciones religiosas, recreativas, culturales, de socorro y otras similares de carácter civil, pero en ningún caso podrán pertenecer a partidos o agrupaciones de carácter político.
