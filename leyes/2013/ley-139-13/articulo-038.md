@@ -1,0 +1,5 @@
+Artículo 38.- Funciones del Ministro de Defensa. Es el principal Asesor del Presidente de la República en materia de seguridad y defensa, además es responsable de la elaboración y ejecución de la política de defensa, así como la implementación de la estrategia militar nacional y la dirección de la política presupuestaria de las Fuerzas Armadas.
+
+Párrafo I.- Los comandantes generales de las instituciones militares, conjuntamente con los organismos correspondientes, son los responsables de la formulación y ejecución presupuestaria de los diferentes programas de acuerdo a la estructura orgánica y necesidades de sus respectivas instituciones militares.
+
+Párrafo II.- Tanto el Ministerio de Defensa, como las instituciones militares, contarán con sistemas de planificación, desarrollo presupuestario y ejecución financiera, así como de los mecanismos de supervisión y control para estas actividades, procurando siempre avances en sus procesos de modernización, debiendo someterse al control administrativo y contable de la Contraloría General de la República y a las normas de la Dirección General de Presupuesto.
