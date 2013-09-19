@@ -1,0 +1,1 @@
+Artículo 72.- Grados Adquiridos. Los grados militares adquiridos constituyen un derecho de la carrera militar y sólo podrán ser retirados o reducidos por sentencia definitiva que imponga pena aflictiva o infamante y lo especificado en la presente ley.
