@@ -1,0 +1,3 @@
+Artículo 212.- Permiso de Uso de Condecoraciones Extranjeras. Los miembros de las Fuerzas Armadas que sean propuestos para recibir o que hayan recibido una condecoración extranjera, deberán solicitar al Presidente de la República, vía Ministro de Defensa, el permiso para usarla.
+
+Párrafo.- El Ministerio de Defensa tendrá y podrá otorgar, cuando el caso lo amerite y previa ponderación del Estado Mayor General, las condecoraciones apropiadas para diferentes categorías. La clasificación y características de estas condecoraciones serán establecidas en el reglamento de aplicación de la presente ley y los reglamentos especiales sobre este aspecto.
