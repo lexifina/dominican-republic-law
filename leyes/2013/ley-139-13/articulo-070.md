@@ -1,0 +1,1 @@
+Artículo 70.- Concesión de Grados. Los grados militares se concederán por escalafón jerárquico, evaluación de desempeño en el servicio, calificaciones académicas en los cursos realizados y por antigüedad en el servicio. Se prohíbe la concesión de grados honoríficos en las Fuerzas Armadas.

@@ -1,0 +1,1 @@
+Artículo 256.- Retiro por Vulneración de Derechos. Cuando un miembro de las Fuerzas Armadas en servicio activo considere que sus derechos hayan sido vulnerados, podrá solicitar al Estado Mayor General de las Fuerzas Armadas, a través del órgano regular, la revisión de su caso, quedando facultado este organismo para pronunciarse al respecto.

@@ -1,0 +1,1 @@
+Artículo 179.- Asignaciones Económicas Complementarias. Los principios, pautas y criterios para asignaciones económicas complementarias deberán ajustarse a los lineamientos del Ministerio de Administración Pública en materia salarial, el cual mediante resolución homologará y adecuará la propuesta que al efecto le someta el Ministerio de Defensa.

@@ -1,0 +1,1 @@
+Artículo 142.- Pautas Ascensos en Estado de Excepción. Estos ascensos se concederán siguiendo las disposiciones de la presente ley, pudiendo el Presidente de la República no adoptar determinadas reglas, atendiendo sólo a las exigencias de la movilización y las necesidades que demanda el estado de excepción.
