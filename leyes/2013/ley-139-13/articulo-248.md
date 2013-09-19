@@ -1,0 +1,1 @@
+Artículo 248.- Examen Médico Anual. La Dirección de Recursos Humanos del Ministerio de Defensa en coordinación con la Dirección General del Cuerpo Médico y Sanidad Militar, estarán en la obligación de disponer que cada año se practique el examen médico reglamentario a todos los miembros de las Fuerzas Armadas.

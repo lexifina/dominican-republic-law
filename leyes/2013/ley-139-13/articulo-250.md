@@ -1,0 +1,1 @@
+Artículo 250.- Incompatibilidad de Pensiones. Es incompatible percibir la pensión militar con cualquier otra pensión o remuneración del Estado. El militar retirado que ingrese a cualquier institución pública no podrá percibir pensión mientras dure en el servicio público.

@@ -1,0 +1,1 @@
+Artículo 89.- Órdenes a Subordinados. Las órdenes que se emitan a los subordinados, verbales o escritas, deberán ser lícitas, claras, precisas y concisas, de tal manera que en ningún caso, éstas puedan ser contradictorias ni sujetas a diferentes interpretaciones.

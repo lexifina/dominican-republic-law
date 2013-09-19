@@ -1,0 +1,1 @@
+Artículo 100.- Facultades de los Comandantes Generales de Fuerzas. Los Comandantes Generales de Fuerzas tienen la facultad para aprobar o rechazar cualquier solicitud de realistamiento, así como de rescindir el contrato de alistamiento de conformidad con la legislación y reglamentos vigentes.
