@@ -1,0 +1,1 @@
+Artículo 126.- Condiciones para Ascensos con Limitaciones de Salud. Cuando una junta médica designada, juzgue que los defectos físicos y mentales descubiertos en un miembro de las Fuerzas Armadas determinado, no interfirieren en el desempeño de su servicio, éste deberá ser declarado apto para el ascenso, con la consiguiente observación y reserva al respecto.

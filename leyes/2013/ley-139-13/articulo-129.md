@@ -1,0 +1,1 @@
+Artículo 129.- Concurso para el Ascenso. Los miembros a que se refiere el artículo anterior, entrarán al concurso para el ascenso con esta apreciación, pudiendo diferirse el examen médico por este motivo, cuando las necesidades del servicio así lo requieran.
