@@ -1,0 +1,1 @@
+Artículo 127.- Exámenes de Capacidad y Psicofísico. Los exámenes de capacidad y psicofísico, serán previos a todos los otros requisitos, y la junta médica deberá comprobar y declarar si el militar es apto para el desempeño de todas las funciones del servicio correspondientes a su rango o especialidad.
