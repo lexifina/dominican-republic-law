@@ -1,0 +1,1 @@
+Artículo 196.- Contenido de Reglamentos Militares. Los reglamentos militares establecerán las bases sobre las cuales deben desarrollarse las actividades de organización, procedimiento, planificación, entrenamiento y operación de las Fuerzas Armadas.
