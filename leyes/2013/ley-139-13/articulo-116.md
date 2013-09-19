@@ -1,0 +1,1 @@
+Artículo 116.- Ascenso por Aptitudes. Para ser ascendido será obligatorio acreditar las aptitudes profesionales, físicas y morales correspondientes, además del imprescindible mérito de antigüedad del miembro considerado para ello.

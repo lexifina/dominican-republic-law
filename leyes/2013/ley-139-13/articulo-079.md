@@ -1,0 +1,1 @@
+Artículo 79.- Ilicitud del Mando Militar. Todo mando indebidamente ejercido por un militar, fuera de las condiciones establecidas en la presente ley, es ilícito y será considerado como usurpación de funciones.
