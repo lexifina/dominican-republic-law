@@ -1,0 +1,1 @@
+Artículo 60.- Inteligencia Militar. Las Fuerzas Armadas disponen y administran un subsistema de inteligencia militar, integrado al sistema de inteligencia del Estado, en apoyo al proceso de toma de decisiones para la seguridad y defensa nacional.
