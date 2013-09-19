@@ -1,0 +1,1 @@
+Artículo 88.- Subordinación. Al oficial, suboficial o alistado que ejerza el mando, estarán subordinados todos los miembros de las Fuerzas Armadas que estén bajo esa unidad, inclusive los de su misma graduación.

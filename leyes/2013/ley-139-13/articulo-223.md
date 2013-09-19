@@ -1,0 +1,1 @@
+Artículo 223.- Permiso por Urgente Necesidad. En caso de urgente necesidad debidamente comprobada, los comandantes de unidades podrán conceder permisos de salida hasta cinco (5) días dentro del territorio nacional. En caso de necesitar mayor tiempo se recabará la autorización de la autoridad superior correspondiente. Dicho período no se computará con el de las vacaciones anuales.
