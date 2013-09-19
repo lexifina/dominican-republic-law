@@ -1,0 +1,1 @@
+Artículo 266.- Vigencia de la Seguridad Social. En lo referente a la seguridad social, de salud y servicios sociales especiales de los miembros de las Fuerzas Armadas, continuarán rigiéndose como hasta ahora, hasta tanto sea promulgada la Ley del Sistema Integral de Seguridad Social de las Fuerzas Armadas.

@@ -1,0 +1,1 @@
+Artículo 135.- Ascensos en Tiempo de Paz. Los ascensos en tiempo de paz responden a la necesidad de cubrir con el personal adecuado los puestos previstos en los cuadros orgánicos en virtud de la Tabla de Organización y Equipo (TOE) vigente.
