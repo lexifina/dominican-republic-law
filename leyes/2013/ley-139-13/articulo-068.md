@@ -1,0 +1,1 @@
+Artículo 68.- Atributos Inherentes al Grado. Son atributos inherentes al grado, los honores, el tratamiento, las preeminencias, el sueldo y las prerrogativas determinadas por la presente ley y las demás leyes, así como los reglamentos complementarios. El grado en la situación de actividad da derecho al mando y al cargo y obliga a su desempeño.

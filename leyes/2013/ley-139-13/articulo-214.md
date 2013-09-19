@@ -1,0 +1,1 @@
+Artículo 214.- Jerarquía Institucional. Los miembros de las Fuerzas Armadas podrán dirigirse al Presidente de la República y a los superiores jerárquicos, siempre que lo hagan en términos respetuosos y por vía del órgano regular.
