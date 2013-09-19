@@ -1,0 +1,3 @@
+Artículo 202.- Propuestas de Modificaciones de Uniformes. Cada institución militar deberá someter al Estado Mayor General de las Fuerzas Armadas, por vía del Ministro de Defensa, las propuestas de modificaciones de sus respectivos uniformes y otros aspectos de naturaleza no tradicional. Los cambios que fueren aprobados en esta instancia serán remitidos al Presidente de la República para su aprobación definitiva, luego de lo cual deberán ser incorporados en los reglamentos específicos de cada institución, los cuales serán publicados.
+
+Párrafo.- Todos los reglamentos militares deberán ser aprobados y puestos en vigencia mediante decreto del Presidente de la República.
