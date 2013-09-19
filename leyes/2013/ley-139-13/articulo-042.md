@@ -1,0 +1,1 @@
+Artículo 42.- Consultas Adicionales. El Estado Mayor General de las Fuerzas Armadas podrá ser consultado, además, sobre cualquier otro aspecto que a juicio del Ministro de Defensa o a proposición de cualquiera de sus miembros sea conveniente conocer, discutir o resolver.
