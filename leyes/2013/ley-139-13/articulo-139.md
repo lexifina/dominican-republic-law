@@ -1,0 +1,1 @@
+Artículo 139.- Ascensos Regulados por Reglamento. Cuando en el mismo rango haya más de un miembro con iguales calificaciones, se procederá de acuerdo a lo estipulado en el reglamento de la presente ley.

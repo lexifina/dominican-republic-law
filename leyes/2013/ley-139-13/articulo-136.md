@@ -1,0 +1,1 @@
+Artículo 136.- Prohibición de Ascenso a Grado no Inmediato. Ningún miembro de las Fuerzas Armadas podrá ser ascendido a un grado que no sea el inmediato superior al que posee en el momento del ascenso.

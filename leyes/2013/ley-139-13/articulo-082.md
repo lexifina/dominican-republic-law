@@ -1,0 +1,1 @@
+Artículo 82.- Mando por Sucesión. El mando por sucesión le corresponderá automáticamente al militar de mayor jerarquía en la unidad u organismo donde se produzca la plaza vacante, de acuerdo a lo establecido en la cadena de mando vigente.
