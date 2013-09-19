@@ -1,0 +1,1 @@
+Artículo 83.- Obligatoriedad de Funciones. Todo militar en servicio activo está obligado a desempeñar las funciones para las cuales ha sido designado, no pudiendo excusarse de ejercer un cargo o mando en las Fuerzas Armadas, a menos que exista una causa justificada y que sea comprobada por la superioridad correspondiente.

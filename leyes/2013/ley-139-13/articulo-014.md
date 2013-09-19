@@ -1,0 +1,1 @@
+Artículo 14.- Atribuciones Reguladas por Reglamentos. La organización y atribuciones de cada Estado Mayor de las instituciones militares, así como la denominación, clasificación, organización, distribución y equipos aprobados para cada una de las unidades o dependencias, serán establecidas en sus respectivos reglamentos internos y el reglamento de aplicación de la presente ley.
