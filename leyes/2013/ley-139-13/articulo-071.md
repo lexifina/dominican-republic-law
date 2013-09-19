@@ -1,0 +1,1 @@
+Artículo 71.- Igualdad de Grado. Los grados para los oficiales de servicios auxiliares y especialistas y para los de suboficiales y alistados de combate y especialistas, serán los mismos que para los de comando, especificándose la condición de su profesión o especialidad.

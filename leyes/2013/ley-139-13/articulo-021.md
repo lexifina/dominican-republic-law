@@ -1,0 +1,1 @@
+Artículo 21.- Miembros Oficiales de las Fuerzas Armadas. Son oficiales aquellos miembros de las Fuerzas Armadas que cumplen con las condiciones establecidas en los artículos 23, 24 y 25, de esta ley. El reglamento de aplicación de la presente ley, establecerá los requisitos necesarios para optar por el nivel de oficial dentro de la escala jerárquica de la carrera militar.

@@ -1,0 +1,1 @@
+Artículo 91.- Mecanismos de Órdenes. Las órdenes se darán a los subordinados inmediatos. Sin embargo, en caso de urgencia se podrán omitir los conductos regulares de la cadena de mando. En tales casos, tanto el que emitió la orden como quien la recibió, notificará su contenido a los intermedios omitidos en el menor tiempo posible y por la vía más rápida.
