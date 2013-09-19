@@ -1,0 +1,1 @@
+Artículo 184.- Nombramientos y Destituciones. Los integrantes de la jurisdicción militar, en virtud de lo establecido en la Constitución de la República, serán nombrados o destituidos por el Presidente de la República, en su condición de Jefe de Estado y Autoridad Suprema de las Fuerzas Armadas, por recomendación del Ministro de Defensa.
