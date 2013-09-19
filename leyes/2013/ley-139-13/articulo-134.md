@@ -1,0 +1,3 @@
+Artículo 134.- Cursos de Calificación Militar. Los cursos para la calificación profesional abarcarán preferentemente los estudios sobre las disciplinas reglamentarias de la ciencia militar, naval y aérea, con el fin de establecer las bases para la justa apreciación de la carrera militar, técnica y espíritu de investigación de los miembros de las Fuerzas Armadas.
+
+Párrafo.- Los militares que por dos veces consecutivas o tres no consecutivas, no alcanzaren las calificaciones aprobatorias en los cursos de aptitud profesional establecidos para cada grado, serán separados de las Fuerzas Armadas, conforme a lo consagrado en la presente ley.
