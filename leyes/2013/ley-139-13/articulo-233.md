@@ -1,0 +1,1 @@
+Artículo 233.- Régimen Aplicable en Estado de Excepción. A partir de la fecha del decreto que establezca la movilización, regirán para las Fuerzas Armadas movilizadas, todas las disposiciones constitucionales, legales y reglamentarias que se refieren al estado de excepción.

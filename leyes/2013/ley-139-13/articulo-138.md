@@ -1,0 +1,1 @@
+Artículo 138.- Condiciones y Requisitos para Ascensos. Los ascensos de suboficiales y alistados de las Fuerzas Armadas se producirán bajo las mismas condiciones y requisitos establecidos para los oficiales y según lo disponen los reglamentos internos de cada institución y de acuerdo al reglamento de aplicación de la presente ley.
