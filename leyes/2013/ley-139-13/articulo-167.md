@@ -1,0 +1,1 @@
+Artículo 167.- Prescripción de Reclamos de Beneficios. El derecho para reclamar haberes de retiro o compensación por parte de los familiares no prescribe salvo los casos que establece la Ley del Sistema Integral de Seguridad Social de las Fuerzas Armadas.
