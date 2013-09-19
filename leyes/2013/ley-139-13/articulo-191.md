@@ -1,0 +1,1 @@
+Artículo 191.- Prohibiciones a Cadetes. Los cadetes y guardiamarinas, por su condición de estudiantes militares, no podrán contraer matrimonio, ni procrear hijos durante su permanencia en los referidos centros de educación superior militar.
