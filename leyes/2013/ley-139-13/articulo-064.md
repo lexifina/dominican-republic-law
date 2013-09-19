@@ -1,0 +1,1 @@
+Artículo 64.- Jerarquía. Jerarquía es la posición que tiene un militar con respecto a los demás dentro de un orden establecido, en virtud del rango, función o antigüedad. Se basa fundamentalmente en la autoridad legítima, disciplina, aceptación de valores y principios de la vida militar y reconocimiento del grado como elemento de mando y función militar.
