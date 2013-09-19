@@ -1,0 +1,1 @@
+Artículo 267.- En lo referente al límite de tiempo en el rango establecido en el Artículo 157, de la presente ley, su aplicación se hará de manera gradual y escalonada, y en apego estricto a la antigüedad en el servicio.

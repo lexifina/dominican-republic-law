@@ -1,0 +1,3 @@
+Artículo 98.- Ingreso al Nivel de Alistado. El ingreso al nivel de alistado se hará en virtud de un contrato convenido entre el Estado dominicano, representado por los respectivos comandantes generales de las instituciones militares y el interesado, quedando este último obligado por el mismo a servir por un período de cuatro (4) años.
+
+Párrafo.- El ingreso para alistados siempre se hará como conscripto o grumete a través del organismo correspondiente de las instituciones militares, siendo obligatorio el cumplimiento del período respectivo de formación básica militar antes de ser asignado al servicio.
