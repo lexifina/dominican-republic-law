@@ -1,0 +1,1 @@
+Artículo 168.- Condiciones de Retiro de Militares y Asimilados. Los militares y asimilados que queden inutilizados física o mentalmente para el servicio, serán retirados conforme a lo establecido en la presente ley y en la Ley del Sistema Integral de Seguridad Social de las Fuerzas Armadas.

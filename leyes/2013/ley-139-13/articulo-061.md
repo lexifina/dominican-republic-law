@@ -1,0 +1,1 @@
+Artículo 61.- Enlace y Órgano Coordinador. La Dirección de Inteligencia del Estado Mayor Conjunto de las Fuerzas Armadas es el enlace con los demás subsistemas del Sistema de Inteligencia del Estado y es el órgano coordinador del proceso de producción de inteligencia del Ministerio de Defensa.

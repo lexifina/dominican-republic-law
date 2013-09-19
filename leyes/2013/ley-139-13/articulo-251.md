@@ -1,0 +1,1 @@
+Artículo 251.- Efectividad del Pago de la Pensión. Tanto los haberes de retiro, como las pensiones de sobrevivencia, se harán efectivo a partir del día siguiente del pase a situación de retiro o defunción, y se pagarán a más tardar treinta (30) días después de haberse producido tal situación.

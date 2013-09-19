@@ -1,0 +1,1 @@
+Artículo 124.- Evaluación del Personal. La aptitud física del personal militar será establecida mediante evaluación por parte de la comisión correspondiente y de acuerdo a instructivo, elaborada al efecto por cada institución militar.

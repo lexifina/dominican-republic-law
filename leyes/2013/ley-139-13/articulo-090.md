@@ -1,0 +1,1 @@
+Artículo 90.- Órdenes Institucionales. Las órdenes o disposiciones deberán ceñirse a la Constitución, leyes y reglamentos vigentes. Sin embargo, no podrá alegarse falta de órdenes en circunstancias que requieran medidas de emergencia, en cuyo caso se comunicarán de inmediato y por la vía más rápida dichas medidas a la autoridad superior correspondiente.
