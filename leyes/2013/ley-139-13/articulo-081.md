@@ -1,0 +1,1 @@
+Artículo 81.- Mando por Designación. El mando por designación lo concederá la autoridad competente al militar con el grado que corresponda a la categoría del cargo descrita en la TOE, el cual debe haber completado los requerimientos académicos y del servicio necesarios para ejercerlo.
