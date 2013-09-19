@@ -1,0 +1,1 @@
+Artículo 255.- Creación de las Escuelas de Suboficiales. A partir de la promulgación de la presente ley, los comandantes generales de las instituciones militares dispondrán la creación de las escuelas de suboficiales de sus respectivas instituciones a fin de especializar, capacitar y profesionalizar al personal militar que opte por esta condición.
