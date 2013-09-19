@@ -1,0 +1,1 @@
+Artículo 246.- Pensión a Discapacitados. A los militares y asimilados militares con discapacidad se les otorgará la pensión correspondiente según lo establece el Sistema Integral de Seguridad Social de las Fuerzas Armadas y su reglamento de aplicación.

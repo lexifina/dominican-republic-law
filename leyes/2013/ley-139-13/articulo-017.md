@@ -1,0 +1,1 @@
+Artículo 17.- Facultad de Organización de la Reserva. El Ministro de Defensa aprobará y dispondrá la forma en que deberá estar organizada la Reserva, así como los planes y procedimientos para su activación, cuando sea ordenada por el Presidente de la República en las condiciones establecidas por la Constitución y las leyes.

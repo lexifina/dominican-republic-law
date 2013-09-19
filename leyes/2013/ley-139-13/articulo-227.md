@@ -1,0 +1,1 @@
+Artículo 227.- Licencia por Maternidad. Al personal femenino se le concederá licencia médica pre y post natal consistente en doce (12) semanas, divididas en períodos de seis (6) semanas, de acuerdo con el certificado médico correspondiente.

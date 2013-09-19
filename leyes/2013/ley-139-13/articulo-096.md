@@ -1,0 +1,1 @@
+Artículo 96.- Ingreso Voluntario. El ingreso a las Fuerzas Armadas será voluntario en tiempo de paz y obligatorio o forzoso cuando sea declarado el estado de excepción, de acuerdo con lo establecido en la Constitución de la República.
