@@ -1,0 +1,5 @@
+Artículo 24.- Oficiales Especialistas. Los oficiales especialistas son aquellas personas egresadas de cualquier centro de estudios donde hayan adquirido conocimientos de utilidad para las Fuerzas Armadas o provenientes de la categoría de suboficial, que prestan el servicio de su especialidad en las Fuerzas Armadas. La designación como tales se realizará mediante procedimientos establecidos en el reglamento de aplicación de la presente ley.
+
+Párrafo I.- También pueden ser nombrados como oficiales especialistas, aquellos oficiales que pierdan su condición de oficiales de comando, por haber incumplido uno o más de los requisitos establecidos, o por solicitar dedicarse a otra rama especializada del servicio, previa decisión del Estado Mayor de la fuerza conforme a lo dispuesto por el reglamento de aplicación de la presente ley.
+
+Párrafo II.- Esta clasificación impide el ejercicio del mando de las unidades de combate y no podrán ser destinados a ocupaciones y misiones que no sean inherentes a su especialidad.
