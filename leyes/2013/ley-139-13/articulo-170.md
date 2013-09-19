@@ -1,0 +1,1 @@
+Artículo 170.- Pensión por Sobrevivencia. Pensión por sobrevivencia es la prestación económica vitalicia o temporal en efectivo a que tienen derecho los familiares de los miembros de las Fuerzas Armadas activos o en retiro y los asimilados militares, en los casos y condiciones que establece esta ley y la Ley del Sistema Integral de Seguridad Social de las Fuerzas Armadas.

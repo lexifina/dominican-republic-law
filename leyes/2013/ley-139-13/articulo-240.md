@@ -1,0 +1,1 @@
+Artículo 240.- Autorización para Requisición. Para el inicio del proceso de requisición por parte de la autoridad competente designada, será indispensable la autorización del Presidente de la República. La autoridad que ejecute la requisición levantará un acta, la cual deberá determinar la clase y cuantía de la prestación y deberá darse recibo de la misma.
