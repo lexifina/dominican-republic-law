@@ -1,0 +1,1 @@
+Artículo 43.- Conclusiones Definitivas. Excepciones. Las conclusiones a que llegue el Estado Mayor General de las Fuerzas Armadas tienen carácter definitivo, salvo aquellas que corresponda al Presidente de la República tomar la decisión final, luego de ser tramitada la recomendación correspondiente por órgano del Ministro de Defensa.

@@ -1,0 +1,1 @@
+Artículo 144.- Requisitos para Ordenar en Estado de Defensa. Los ascensos en estados de defensa y de conmoción interior a que se refiere la Constitución de la República, se harán por propuesta de los comandantes de unidades de las diferentes armas empeñadas en el teatro de operaciones, siempre que se tengan informes favorables de la autoridad militar inmediata.

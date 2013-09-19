@@ -1,0 +1,1 @@
+Artículo 3.- Denominación. Para los efectos de la presente ley, el ministerio responsable de la dirección y conducción general de las Fuerzas Armadas y sus dependencias, se denominará Ministerio de Defensa.
