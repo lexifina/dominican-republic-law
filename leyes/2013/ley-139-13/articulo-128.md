@@ -1,0 +1,1 @@
+Artículo 128.- Limitaciones por Enfermedad Curable. Los militares que en el examen médico aparezcan padeciendo de alguna enfermedad curable en breve tiempo y que la misma no interfiera el desempeño de sus funciones, serán declarados aptos, pero con las reservas del tiempo de incapacidad física transitoria.
