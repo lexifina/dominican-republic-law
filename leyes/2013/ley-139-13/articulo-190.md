@@ -1,0 +1,1 @@
+Artículo 190.- Prohibiciones de Emitir Declaraciones no Autorizadas. Los miembros de las Fuerzas Armadas en servicio activo no podrán dar declaraciones ni hacer publicaciones por ningún medio de comunicación, cualquiera que sea la naturaleza de la misma, sin la debida autorización del Ministro de Defensa.

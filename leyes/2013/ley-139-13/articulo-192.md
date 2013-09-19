@@ -1,0 +1,1 @@
+Artículo 192.- Actividades Laborales no Militares. Los miembros de las Fuerzas Armadas en servicio activo, podrán formar parte de compañías por acciones y asociaciones profesionales, que no sea con la calidad de administradores o promotores de negocios, ni afecte los actos del servicio, ni entre en conflicto de intereses con las Fuerzas Armadas.
