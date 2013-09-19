@@ -1,0 +1,1 @@
+Artículo 220.- Vacaciones a Militares en Misiones Extranjeras. Los miembros de las Fuerzas Armadas que se encuentren prestando servicio en países extranjeros en misión especial, podrán obtener sus vacaciones anuales para disfrutarlas en cualquier otro país o en el territorio nacional, después de llenar los requisitos establecidos en el artículo anterior.
