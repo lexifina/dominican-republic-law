@@ -1,0 +1,1 @@
+Artículo 219.- Autorizaciones de Vacaciones, Licencias o Permisos. Las vacaciones, licencias o permisos concedidos a los miembros de las Fuerzas Armadas para disfrutarse en el extranjero, requerirán la autorización del Ministro de Defensa.
