@@ -1,0 +1,1 @@
+Artículo 180.- Beneficios por Cargos o Misiones en el Exterior del País. Los miembros de las Fuerzas Armadas en misión en el exterior, recibirán sueldos o viáticos por el cargo que desempeñen, proporcional a su grado y de acuerdo al costo de la vida en el país o lugar de que se trate, de acuerdo a la tasa oficial publicada por el Banco Central.
