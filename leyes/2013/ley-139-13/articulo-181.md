@@ -1,0 +1,1 @@
+Artículo 181.- Beneficios por Misión en el Interior del País. Se pagarán viáticos a los militares que se encuentren cumpliendo misiones especiales en el interior del país, que impliquen condiciones diferentes a las tareas rutinarias.

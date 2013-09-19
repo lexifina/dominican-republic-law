@@ -1,0 +1,1 @@
+Artículo 150.- Causas de Cambios de Cargos. Los cambios de cargos obedecerán a razones exclusivas del servicio y a la necesidad de ejercitar el mando del oficial, suboficial o alistado en la práctica del comando y demás funciones militares operativas y administrativas.

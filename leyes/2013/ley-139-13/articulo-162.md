@@ -1,0 +1,1 @@
+Artículo 162.- Derecho de Uso de Uniforme e Insignias. Los militares retirados tienen derecho a usar el uniforme e insignias correspondientes en la forma y con las limitaciones que establezcan los reglamentos de uniforme de cada institución militar, los días de fiesta nacional y el día del retirado, a quienes se les guardarán las consideraciones y respeto al grado que ostenten.
