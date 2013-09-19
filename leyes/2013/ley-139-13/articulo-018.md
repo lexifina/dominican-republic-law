@@ -1,0 +1,5 @@
+Artículo 18.- Régimen del Personal Perteneciente a la Reserva. El personal perteneciente a la Reserva, que sea activado de acuerdo a lo establecido en la Constitución y esta ley, se destinará a la institución militar donde prestó servicio activo con el rango que ostentaba cuando fue puesto en esa condición. Si en el tiempo de reservista acumula méritos para ser reclasificado, la recomendación para tales fines será sometida por el Ministro de Defensa a la consideración y decisión final del Presidente de la República, de acuerdo al procedimiento establecido en el reglamento de aplicación de la presente ley.
+
+Párrafo I.- Cuando cese la movilización, el personal de reserva que fue llamado a servicio activo, retornará a su condición de reservista, con el grado que ostentó durante su activación, con las prerrogativas y los beneficios correspondientes a su grado.
+
+Párrafo II.- El Comando Conjunto de la Reserva de las Fuerzas Armadas deberá mantener un archivo con la ubicación y clasificación de su personal al día, a fin de determinar los cambios físicos, conductuales, profesionales y técnicos que hayan experimentado sus miembros.

@@ -1,0 +1,1 @@
+Artículo 94.- Inicio de la Carrera Militar. La carrera militar se inicia con el ingreso, luego de cumplir con los procedimientos establecidos, continúa con el desarrollo profesional de la carrera y concluye con el retiro, salvo que por causas establecidas en esta ley la misma no pueda ser concluida de manera exitosa y por el tiempo máximo proyectado.

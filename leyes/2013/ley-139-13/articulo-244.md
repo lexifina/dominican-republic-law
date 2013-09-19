@@ -1,0 +1,1 @@
+Artículo 244.- Cumplimiento de Acuerdos Internacionales. El personal de las Fuerzas Armadas deberá conocer y cumplir estrictamente todas las normas, reglas y principios instituidos por el Derecho Internacional Humanitario y convenios internacionales, que hayan sido ratificados por República Dominicana.
