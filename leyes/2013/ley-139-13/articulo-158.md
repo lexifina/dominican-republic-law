@@ -1,0 +1,1 @@
+Artículo 158.- Beneficios Derivados del Retiro. Todo lo relativo a la compensación por retiro, haberes de retiro, así como también cualquier otro beneficio social o económico derivado del retiro militar, se aplicará de acuerdo a lo establecido en la presente ley y en la Ley del Sistema Integral de Seguridad Social de las Fuerzas Armadas.
