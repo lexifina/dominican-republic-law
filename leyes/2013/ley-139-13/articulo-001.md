@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la Ley. Esta ley tiene por objeto establecer la estructura, organización y funcionamiento de los órganos e instituciones que conforman las Fuerzas Armadas, así como el accionar de sus miembros y las bases de la carrera militar.

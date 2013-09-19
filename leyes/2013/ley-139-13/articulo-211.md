@@ -1,0 +1,3 @@
+Artículo 211.- Concesión de Condecoraciones y Medallas. Para recompensar los actos de heroísmo, valor, servicios distinguidos o años de servicios, así como para estimular el desarrollo de todas las virtudes, principios y valores que caracterizan a los miembros de las Fuerzas Armadas que hayan observado una conducta intachable, existen las condecoraciones y medallas. Las reglamentaciones para su otorgamiento y uso serán especificadas en los reglamentos del Ministerio de Defensa y de cada institución militar.
+
+Párrafo.- Para estimular el buen desempeño de los miembros de las Fuerzas Armadas, serán otorgadas cartas de encomio, placas y pergaminos de reconocimiento, las cuales deben ser expedidas por la autoridad de mando correspondiente.

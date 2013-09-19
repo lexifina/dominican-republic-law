@@ -1,0 +1,3 @@
+Artículo 146.- Definición de Cargo. El cargo es el desempeño de una función real y efectiva que se encomienda al miembro de las Fuerzas Armadas, según su grado, antigüedad y capacidad, de acuerdo con la Tabla de Organización y Equipo (TOE), de las Fuerzas Armadas.
+
+Párrafo.- Los miembros de las Fuerzas Armadas, al momento de ser designados en funciones que entrañen la administración de fondos públicos deberán enviar por vía del Comandante General de la institución militar a la cual pertenezcan, una declaración jurada de bienes al Ministro de Defensa para fines de registro, de acuerdo a lo establecido en la ley que regula la materia.
