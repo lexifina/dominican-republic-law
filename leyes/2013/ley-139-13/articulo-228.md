@@ -1,0 +1,1 @@
+Artículo 228.- Facultad de Concesión de Permisos. Los comandantes generales de instituciones militares podrán conceder permisos dentro del territorio nacional por un período de hasta diez (10) días en caso de urgencia.
