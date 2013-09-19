@@ -1,0 +1,1 @@
+Artículo 226.- Prohibición para el Uso de Licencia en el Extranjero. Las licencias médicas que sean concedidas a los miembros de las Fuerzas Armadas, no podrán pasarse en el extranjero, excepto en caso de que la situación amerite un tratamiento especializado, debiendo solicitarse previamente el permiso correspondiente.
