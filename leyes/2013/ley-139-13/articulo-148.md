@@ -1,0 +1,1 @@
+Artículo 148.- Sucesión de Cargos. Cuando la superioridad no designe al que deba llenar una vacante, le corresponderá accidentalmente al de mayor graduación, igual clasificación y más antiguo en la unidad o dependencia en donde aquella se hubiera producido.

@@ -1,0 +1,1 @@
+Artículo 15.- Empleados de Contratación Temporal. Son empleados de contratación temporal, los ciudadanos que sin ser asimilados militares, prestan servicios a las Fuerzas Armadas en base a los términos de la Ley de Función Pública.
