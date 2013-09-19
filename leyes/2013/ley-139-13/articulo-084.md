@@ -1,0 +1,1 @@
+Artículo 84.- Limitantes en Designación de Mando. En ningún caso se designará para el mando a un oficial, suboficial o alistado de grado inferior al de mayor jerarquía de comando existente en una unidad de combate; iguales medidas deberán ser tomadas en las unidades de apoyo de combate y apoyo de servicio de combate, dependencias o departamentos de las Fuerzas Armadas.
