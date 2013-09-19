@@ -1,0 +1,1 @@
+Artículo 265.- Beneficios de Retiro por Aplicación de la Ley. Los oficiales que sean puestos en retiro conforme el artículo anterior, en la condición de tiempos límites en los rangos de general y coronel, les serán reconocidos el cien por ciento (100 %) de los haberes de retiro.

@@ -1,0 +1,3 @@
+Artículo 189.- Prohibición de Opiniones Públicas Denigrantes. En virtud de lo consagrado en la Constitución de la República, en lo que respecta a que los miembros de las Fuerzas Armadas no tienen facultad en ningún caso para deliberar, se prohíbe exteriorizar públicamente opiniones que denigren o censuren a las Fuerzas Armadas, sus autoridades y que atenten contra el orden público y la seguridad del Estado.
+
+Párrafo.- La anterior prohibición no excluye la obligación de denunciar ante la autoridad militar competente la comisión de hechos y delitos, y de informar a sus superiores de las anomalías que cometan otros miembros de las Fuerzas Armadas.

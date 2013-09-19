@@ -1,0 +1,1 @@
+Artículo 131.- Prohibición de Ascenso sin Evaluación. Ningún miembro de las Fuerzas Armadas podrá ascender al grado de teniente coronel o capitán de fragata, sin ser declarado por la junta de evaluación correspondiente, física y mentalmente apto para el desempeño de todas las funciones del servicio establecidas para el mismo.
