@@ -1,0 +1,1 @@
+Artículo 261.- Exclusión de Aplicación Tiempo de Retiro. En lo referente a los veinticinco (25) años como tiempo mínimo para pensión y retiro voluntario, será aplicable al personal que ingrese a las Fuerzas Armadas a partir de la promulgación de la presente ley.
