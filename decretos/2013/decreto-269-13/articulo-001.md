@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano Fausto Rafael Díaz, por motivo del cargo que se le imputa en la Acusación Núm.06-619 (WHW), registrada el 10 de agosto de 2006, en la Corte Distrital de los Estados Unidos para el Distrito Judicial de Nueva Jersey, el cual es el siguiente:
+
+Cargo Uno: Conspirar para distribuir y poseer con la intención de distribuir un kilogramo o más de heroína, en violación de las Secciones 841 (a) (1), 841 (b) (1) (A) (i) y 846, del Título 21, del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Fausto Rafael Díaz, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
