@@ -1,0 +1,1 @@
+ARTÍCULO 2. Ámbito de Aplicación. El Sistema de Evaluación del Desempeño Institucional (EDI) rige para las instituciones del Sector Público, definidas en el Artículo 1, de la Ley No. 41-08, de Función Pública, con las excepciones señaladas en la propia ley.
