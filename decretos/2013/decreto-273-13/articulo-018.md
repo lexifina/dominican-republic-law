@@ -1,0 +1,1 @@
+ARTÍCULO 18. Incorporación de Planes de Mejora. Las instituciones participantes deberán desarrollar planes de mejora, en función de los resultados de la evaluación, de lo cual, se deberá dejar constancia en el Informe de Autoevaluación Anual, que será remitido al Ministerio de Administración Pública.
