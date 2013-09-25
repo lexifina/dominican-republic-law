@@ -1,0 +1,5 @@
+ARTÍCULO 9. Líneas de Acción. El Sistema de Evaluación del Desempeño Institucional tiene dos líneas de acción:
+
+a. Evaluación del Desempeño Institucional (EDI), que es un proceso de evaluación anual de la institución, apoyado en el autodiagnóstico CAF, en base al cual, el MAP, dentro del marco de sus atribuciones y mediante un acuerdo compromiso con ésta, establecerá los indicadores de resultados y productos que evidencien el desempeño esperado, en términos de eficacia y eficiencia, en la gestión y calidad de los servicios que brinda a la ciudadanía.
+
+b. Evaluación del Desempeño Institucional Especial, que es un proceso integral, que consiste, en el monitoreo y la evaluación de los resultados de indicadores económicos y de impacto, establecidos en los Contratos por Resultados y Desempeño firmados por la institución con los tres órganos rectores (Ministerio de Hacienda, Ministerio de Economía, Planificación y Desarrollo y Ministerio de Administración Pública). Puede abarcar todos los objetivos y programas de la institución o los programas específicos.
