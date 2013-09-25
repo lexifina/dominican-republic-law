@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se prorroga hasta el 31 de diciembre de 2013, la vigencia del Decreto No. 499- 12, del 22 de agosto de 2012, que establece medidas de austeridad aplicables a todos los órganos que conforman la administración central del Estado, así como a los organismos autónomos y descentralizados instituidos por leyes.
