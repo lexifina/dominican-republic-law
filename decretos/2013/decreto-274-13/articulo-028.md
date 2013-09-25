@@ -1,0 +1,1 @@
+Artículo 28. La persona que razonablemente considere que figura en una grabación, deberá solicitar el acceso a la grabación al Centro de Control y Gestión mediante comunicación por escrito dirigida al encargado del Centro de Monitoreo a la que anexe su fotografía y datos que permitan ubicar la grabación (fecha, lugar, hora).
