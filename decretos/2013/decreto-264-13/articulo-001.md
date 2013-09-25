@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Comisión Interinstitucional para la Coordinación del Plan Nacional para la Prevención de Embarazos en Adolescentes, 2011-2016, con el objetivo de coordinar y dar seguimiento a la implementación del Plan.
