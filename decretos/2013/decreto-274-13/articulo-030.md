@@ -1,0 +1,1 @@
+Artículo 30. La cancelación podrá ser total o parcial; la primera consistirá en borrar totalmente una o varias secuencias de imágenes, y la segunda en hacer ilegible o indescifrable alguna parte de una o varias secuencias de imágenes.
