@@ -1,0 +1,1 @@
+Artículo 27. Los datos personales registrados y almacenados con fines policiales o judiciales se cancelarán cuando las autoridades competentes indiquen que no son necesarios para las averiguaciones que motivaron su almacenamiento.
