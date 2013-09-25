@@ -1,0 +1,1 @@
+ARTÍCULO 16. Sobre el Proceso de Retroalimentación. Tomando en consideración el resultado del informe, el Ministerio de Administración Pública generará un proceso de retroalimentación a los responsables de las instituciones evaluadas y sus diferentes áreas, para diseñar e implementar un plan de acción, a fin de fortalecer la institución en las áreas o procesos que ésta requiera.
