@@ -1,0 +1,3 @@
+Artículo 11. El Centro de Monitoreo estará ubicado dentro del Museo de la Policía situado en la Calle Isabel La Católica de la Ciudad Colonial y operará las veinticuatro (24) horas, en tres turnos de 8 horas, y estará integrado por al menos cuatro (4) oficiales, encargados de monitoreo en cada turno, encargados de observar las imágenes, y de reportar los incidentes.
+
+Párrafo: Los viernes y sábados, y cuando en razón de feriados o actividades especiales así lo determine el Comité, se podrá integrar personal adicional al monitoreo de imágenes, que deberá ser asignado por el Ministerio de Interior y Policía.
