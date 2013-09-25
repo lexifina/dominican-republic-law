@@ -1,0 +1,1 @@
+Artículo 6. La instalación de las cámaras fijas o móviles en los espacios públicos y sobre inmuebles privados, será una atribución de las autoridades competentes quienes deberán notificar previamente a quienes lo posean u ocupen a cualquier título, debiendo éstos expresar su consentimiento, facilitar y permitir su instalación.
