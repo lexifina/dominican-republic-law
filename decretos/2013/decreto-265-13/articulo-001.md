@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone la construcción de los Centros de Atención Integral de la “Ciudad del Niño”, para albergar a los niños, niñas y adolecentes en situación de vulnerabilidad o en conflicto con la ley, a quienes se aplicará un programa integral de formación académica, artística y en valores.
