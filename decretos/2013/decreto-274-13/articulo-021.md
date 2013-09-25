@@ -1,0 +1,1 @@
+Artículo 21. Las imágenes continuas grabadas por las videocámaras serán almacenadas por un período máximo de treinta (30) días por el Centro de Control y Gestión a menos que las mismas generen un reporte de incidente.
