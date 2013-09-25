@@ -1,0 +1,3 @@
+ARTÍCULO 12. Sobre la Evaluación del Desempeño Institucional Especial. La Evaluación del Desempeño Institucional Especial constituye un estudio integral y específico de los planes, programas y gestión financiera de la institución participante, complementario a la Evaluación del Desempeño Institucional General, que podrá involucrar, según fuere necesario, las áreas internas del Ministerio de Administración Pública, a especialistas debidamente calificados o a entidades especializadas.
+
+PÁRRAFO: En caso de que sea necesario contratar especialistas para la Evaluación del Desempeño Institucional Especial, el Ministerio de Administración Pública solicitará al Ministro o Ministra de los otros órganos participantes, colaborar con los recursos requeridos a dichos fines.
