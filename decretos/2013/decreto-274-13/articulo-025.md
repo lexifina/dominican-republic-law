@@ -1,0 +1,1 @@
+Artículo 25. Toda grabación en la que aparezca una persona identificada o identificable se considerará dato personal y por tanto información confidencial; en caso de ser requerida su difusión o uso, deberá asegurarse que las personas identificables y que no formen parte de la investigación sean irreconocibles mediante el bloqueo de datos.
