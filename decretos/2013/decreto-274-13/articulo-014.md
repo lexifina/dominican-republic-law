@@ -1,0 +1,1 @@
+Artículo 14. Al Centro de Monitoreo únicamente tendrán acceso los empleados, debidamente identificados para agotar sus turnos de trabajo, los miembros de la Policía Nacional y del Ministerio Público debidamente autorizados por escrito por una autoridad competente. Cualquier otro personal deberá ser previamente autorizado por el Gerente y sólo en los casos que proceda.
