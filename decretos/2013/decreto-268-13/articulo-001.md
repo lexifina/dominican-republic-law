@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Zona Franca Industrial que se denominará ZONA FRANCA INDUSTRIAL DE AZUA, bajo la administración técnica y operativa de la empresa INVERSIONES FUTURO XXI, SRL, la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley 8-90 del 15 de enero del año 1990.
