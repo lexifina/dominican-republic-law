@@ -1,0 +1,1 @@
+Artículo 18. Los reportes le serán notificados a las dependencias correspondientes siguiendo los protocolos de actuación, todo lo cual deberá quedar registrado en un ticket con la fecha, hora, persona contactada y luego verificada la acción tomada para proceder a cerrar el ticket indicando la respuesta de la institución.
