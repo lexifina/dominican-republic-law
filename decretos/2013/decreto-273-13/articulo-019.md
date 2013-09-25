@@ -1,0 +1,3 @@
+ARTÍCULO 19. Consecuencias del proceso. La Evaluación del Desempeño Institucional se apoyará en un sistema de consecuencias que se aplicará a través del Ministerio de Administración Pública a las instituciones, en base a sus resultados, a fin de fortalecer la gestión institucional e impulsar la mejora continua de la Administración Pública.
+
+PARRAFO: El Ministerio de Administración Pública, en coordinación con los demás órganos rectores del sistema integral de evaluación del desempeño, elaborará y presentará a la aprobación del Presidente de la República el sistema de consecuencias que aplicará a las instituciones, en base a los resultados de sus evaluaciones.
