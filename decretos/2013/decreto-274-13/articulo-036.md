@@ -1,0 +1,1 @@
+Artículo 36. Se ordena a la Unidad Coordinadora del Programa de Fomento al Turismo Ciudad Colonial de Santo Domingo (UCP), del Ministerio de Turismo, convocar la primera sesión del Comité de Video-Vigilancia en un plazo no mayor de 10 días, contados a partir de la publicación del presente Reglamento.

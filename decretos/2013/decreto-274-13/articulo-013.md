@@ -1,0 +1,1 @@
+Artículo 13. El Centro de Monitoreo no tiene funciones de central telefónica. Todas las llamadas generadas por particulares aún se originen en la Ciudad Colonial, serán atendidas por el Sistema Nacional de Respuesta a Emergencias 9-1-1.
