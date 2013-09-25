@@ -1,0 +1,1 @@
+Artículo 2. Dentro del perímetro de la Ciudad Colonial únicamente podrán instalarse sistemas soterrados de video-vigilancia, telecomunicación o de redes eléctricas, o por medios inalámbricos que no impliquen ruido visual y que permitan preservar el valor histórico ambiental y la belleza arquitectónica de la zona.
