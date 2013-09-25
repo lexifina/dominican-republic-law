@@ -1,0 +1,1 @@
+Artículo 37. Se instruye a las instituciones que conforman el Comité de Video-Vigilancia, para que designe un representante de alto nivel y competencia y notificar dicha designación a la Unidad Coordinadora del Programa de Fomento al Turismo Ciudad Colonial de Santo Domingo (UCP), del MITUR.
