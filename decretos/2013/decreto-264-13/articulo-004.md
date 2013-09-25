@@ -1,0 +1,1 @@
+Artículo 4. La Comisión tendrá como misión principal coordinar la implementación del Plan Nacional para la Prevención de Embarazos en Adolescentes, 2011-2016, y velar por la debida ejecución de las acciones contempladas en el mismo.
