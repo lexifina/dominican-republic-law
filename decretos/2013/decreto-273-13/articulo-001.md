@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente Decreto establece el Reglamento mediante el cual se instituyen las normas básicas que regulan el Sistema de Evaluación del Desempeño Institucional (EDI) en la Administración Pública, en atención a las disposiciones contenidas en el Numeral 15, del Artículo 8, de la Ley No.41-08, de Función Pública y otras normativas afines.
