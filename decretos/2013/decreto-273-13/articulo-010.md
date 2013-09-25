@@ -1,0 +1,3 @@
+ARTÍCULO 10. Sobre la Periodicidad. La Evaluación del Desempeño Institucional (EDI) se realizará una vez al año, mientras que la Evaluación del Desempeño Institucional Especial se realizará en el tiempo y de conformidad con las disposiciones previamente acordadas en el Contrato por Resultados y Desempeño, con la institución de que se trate.
+
+PÁRRAFO: Las disposiciones establecidas en el presente artículo no constituyen obstáculos, para que las instituciones participantes desarrollen procesos de autoevaluación más frecuentes, con la finalidad de colectar y medir trimestral o semestralmente, informaciones que luego registrarán en los informes anuales.
