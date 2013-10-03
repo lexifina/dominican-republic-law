@@ -1,0 +1,1 @@
+Artículo 18.- Es competencia del Consejo de los Ministros Responsables de la Integración Económica y Desarrollo Regional, ejecutar las decisiones de la REUNIÓN DE PRESIDENTES en materia de integración económica e impulsar la política económica integracionista en la región.
