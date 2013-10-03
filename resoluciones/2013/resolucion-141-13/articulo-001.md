@@ -1,0 +1,1 @@
+Artículo 1.- Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua y Panamá son una comunidad económico-política que aspira a la integración de Centroamérica. Con tal propósito se constituye el SISTEMA DE LA INTEGRACION CENTROAMERICANA, integrado por los Estados Miembros originales de ODECA y por Panamá, que se incorpora como Estado Miembro.
