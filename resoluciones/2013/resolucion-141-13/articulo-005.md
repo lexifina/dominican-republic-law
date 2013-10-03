@@ -1,0 +1,1 @@
+Artículo 5.- Son Miembros del SISTEMA DE LA INTEGRACION CENTROAMERICANA, los Estados centroamericanos que acepten plenamente las obligaciones de esta Carta, mediante su aprobación, ratificación o adhesión, y que lo pongan en vigor de conformidad con las disposiciones contenidas en el Artículo 36 del presente Instrumento.
