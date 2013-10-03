@@ -1,0 +1,1 @@
+Artículo 20.- La Reunión intersectorial de los Ministros de Relaciones Exteriores y de los Responsables de la Integración Económica y Desarrollo Regional tendrá como atribución analizar, discutir y proponer a los Señores Presidente la estrategia regional con respecto a la participación activa de la región en el sistema económico internacional y ejecutarla concertadamente.
