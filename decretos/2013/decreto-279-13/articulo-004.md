@@ -1,0 +1,1 @@
+ARTÍCULO 4. Este Patronato cuidará la integridad de dicha instalación e implementará las medidas que fueren necesarias para evitar que la misma, sus parqueos y cualesquier otros anexos sean ocupados o utilizados por personas y/o actividades ajenas a los fines para los cuales están destinados.
