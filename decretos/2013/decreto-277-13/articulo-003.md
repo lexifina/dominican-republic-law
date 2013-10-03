@@ -1,0 +1,1 @@
+ARTÍCULO 3.- Serán partes en el FIDEICOMISO RD VIAL, el Estado dominicano, que actúa a través del Ministerio de Obras Públicas y Comunicaciones, como FIDEICOMITENTE y FIDEICOMISARIO y la sociedad Fiduciaria Reservas, S. A., como FIDUCIARIA.
