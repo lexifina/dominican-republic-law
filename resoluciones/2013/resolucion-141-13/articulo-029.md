@@ -1,0 +1,1 @@
+Artículo 29.- El SISTEMA DE LA INTEGRACION CENTROAMERICANA tendrá personalidad jurídica y su sede en San Salvador, República de El Salvador, Estado con el cual concluirá un Acuerdo de Sede para la organización central del Sistema.
