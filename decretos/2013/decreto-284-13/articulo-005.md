@@ -1,0 +1,1 @@
+Artículo 5. Las empresas que se establezcan en el PARQUE INDUSTRIAL ANDREA BERROA una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de los incentivos y las exenciones contenidas en las leyes, decretos y reglamentos vigentes y de aquellos que se pudiesen establecer en el futuro.
