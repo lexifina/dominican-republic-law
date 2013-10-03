@@ -1,0 +1,1 @@
+ARTÍCULO 6. Los recursos captados en la forma antes indicada serán destinados exclusivamente para el cuidado y conservación de las instalaciones, incluyendo los pagos de servicios y las reparaciones necesarias para el mantenimiento preventivo y correctivo de su infraestructura.
