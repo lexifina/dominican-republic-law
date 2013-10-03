@@ -1,0 +1,1 @@
+ARTÍCULO 2. El objetivo principal de este Patronato es coadyuvar al mantenimiento, mejoramiento y funcionamiento óptimo del Centro Acuático ubicado dentro del Centro Olímpico Juan Pablo Duarte (COJPD).
