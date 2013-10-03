@@ -1,0 +1,1 @@
+Artículo 6.- Los Estados Miembros se obligan a abstenerse de adoptar medidas unilaterales que pongan en peligro la consecución de los propósitos y el cumplimiento de los principios fundamentales del SISTEMA DE LA INTEGRACION CENTROAMERICANA.
