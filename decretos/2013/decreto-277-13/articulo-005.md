@@ -1,0 +1,1 @@
+ARTÍCULO 5.- La duración del fideicomiso público será de 30 años, contados a partir de la suscripción del contrato constitutivo del fideicomiso. Transcurrido este plazo, salvo prórroga expresa por decisión del FIDEICOMITENTE, se extinguirá el FIDEICOMISO RD VIAL y se revertirá el patrimonio fideicomitido al Estado dominicano en su calidad de FIDEICOMISARIO.
