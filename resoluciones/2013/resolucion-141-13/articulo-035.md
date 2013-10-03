@@ -1,0 +1,3 @@
+Artículo 35.- Este Protocolo y sus instrumentos complementarios y derivados prevalecerán sobre cualquier Convenio, Acuerdo o Protocolo suscrito entre los Estados Miembros, bilateral o multilateralmente, sobre las materias relacionadas con la integración centroamericana. No obstante, quedan vigentes entre dichos Estados las disposiciones de aquellos Convenios, Acuerdos o Tratados siempre que las mismas no se opongan al presente instrumento u obstaculicen el logro de sus propósitos y objetivos.
+
+Toda controversia sobre la aplicación o interpretación de las disposiciones contenidas en el presente Protocolo y demás instrumentos a que se refiere el párrafo anterior, deberá someterse a la Corte Centroamericana de Justicia.
