@@ -1,0 +1,1 @@
+ARTÍCULO 9: Se instruye a los ministerios de Obras Públicas y Comunicaciones y de Hacienda, para que lleven a cabo los actos necesarios en términos de las disposiciones legales aplicables, para constituir el FIDEICOMISO RD VIAL, objeto del presente Decreto, incluyendo, de manera expresa, negociar y convenir el contrato constitutivo del fideicomiso con FIDUCIARIA RESERVAS, S. A.
