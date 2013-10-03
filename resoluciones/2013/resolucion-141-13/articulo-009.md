@@ -1,0 +1,1 @@
+Artículo 9.- Los órganos e instituciones del SISTEMA DE LA INTEGRACION CENTROAMERICANA, deberán guiarse por los propósitos y principios de este Protocolo e inspirarse en ellos tanto en sus decisiones, estudios y análisis como en la preparación de todas sus reuniones.
