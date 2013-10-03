@@ -1,0 +1,1 @@
+ARTÍCULO 12: El Ministerio de Hacienda, a través de sus dependencias, en términos de las disposiciones legales vigentes, realizará los trámites que correspondan a efecto de que se lleve a cabo la transferencia de los bienes y derechos afectos al FIDEICOMISO RD VIAL, en cuanto sea aplicable, previa aprobación del Congreso Nacional.
