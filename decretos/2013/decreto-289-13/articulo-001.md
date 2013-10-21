@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el Artículo 2, de los Decretos Nos.245-12 y 666-12, del 12 de mayo y 7 de diciembre de 2012, respectivamente, que concedió pensiones especiales a trabajadores del Consejo Estatal del Azúcar (CEA), de la Corporación de Empresas Estatales (CORDE) y de la Corporación Dominicana de Electricidad (CDE).
