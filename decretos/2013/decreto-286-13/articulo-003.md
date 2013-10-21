@@ -1,0 +1,1 @@
+ARTÍCULO 3.- En el marco de los trabajos de la Comisión, se realizarán esfuerzos para garantizar la participación tripartita de los sectores privado, público y de los trabajadores. En ese orden, la Comisión llevará a cabo consultas y jomadas de participación con ios sectores involucrados, en busca de garantizar la inclusión de propuestas con niveles adecuados de consenso.
