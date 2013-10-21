@@ -1,0 +1,1 @@
+ARTÍCULO 4.- El informe final contentivo de las propuestas deberá ser entregado por la Comisión Especial al Ministro de la Presidencia, en un plazo no mayor de 4 meses, contado a partir de la fecha de publicación del presente Decreto.
