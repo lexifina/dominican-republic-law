@@ -1,0 +1,3 @@
+Artículo 52.- Se autoriza al Poder Ejecutivo a través del Ministerio de Hacienda, a realizar la emisión de bonos internacionales por un monto máximo de Mil Quinientos Millones de Dólares Estadounidenses (US$1,500,000,000), a un plazo mínimo de diez (10) años y una tasa de interés compatible con las condiciones vigentes en el mercado internacional de capitales al momento de la colocación.
+
+Párrafo. En virtud de lo establecido en la Constitución de la República, para la colocación de los referidos bonos se requerirá la aprobación del Congreso Nacional mediante una ley específica para estos fines.
