@@ -1,0 +1,1 @@
+Artículo 1. Se deroga el Decreto No. 338-01, del 7 de marzo de 2001, que coloca el Programa Industria Nacional de la Aguja (INAGUJA), como dependencia en la estructura programática del Ministerio de la Mujer (MMUJER).
