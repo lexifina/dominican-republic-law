@@ -1,0 +1,1 @@
+Artículo 25.- Se establece que los fondos que recauden los Ministerios y sus dependencias, detallados en el Artículo 26 de la presente ley, en el ámbito de la Cuenta Única del Tesoro, tal como se establece en la Ley No. 576-05, serán incorporados en el Presupuesto General del Estado del ejercicio 2014, con la debida individualidad, en sus respectivas cuentas especiales.
