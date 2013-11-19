@@ -1,0 +1,35 @@
+Artículo 54.- Se autoriza al Poder Ejecutivo a través del Ministerio de Hacienda, a concertar las siguientes operaciones de crédito público para proyectos específicos:
+
+1. Plan de Reconversión Agrícola para la provincia San Juan de la Maguana (Ejecutor: Ministerio de Agricultura - MA), cuyo monto máximo de contratación asciende a Doscientos Treinta y Seis Millones Cuarenta y Cinco Mil Treinta y Tres Dólares Estadounidenses (US$236,045,033), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+2. Construcción Carretera San Pedro de Macorís - La Romana y Ampliación Variante (Circunvalación) San Pedro de Macorís. (Ejecutor: Ministerio de Obras Públicas y Comunicaciones - MOPC), cuyo monto máximo de contratación asciende a Ochenta y Dos Millones Quinientos Once Mil Cuatrocientos Noventa dólares estadounidenses (US$82,511,490), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+3. Construcción Planta de Generación Termoeléctrica. (Ejecutor: Corporación Dominicana de Empresas Eléctricas Estatales - CDEEE), cuyo monto máximo de contratación asciende a Mil Quinientos Millones de dólares estadounidenses (US$1,500,000,000), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+4. Mejoramiento del Sistema de Distribución Eléctrica a Nivel Nacional (Ejecutor: Corporación Dominicana de Empresas Eléctricas Estatales - CDEEE), cuyo monto máximo de contratación asciende a Trescientos Cuatro Millones de dólares estadounidenses (US$304,000,000), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+5. Rehabilitación de Redes y Normalización de Usuarios del Servicio de Energía (Ejecutor: Corporación Dominicana de Empresas Eléctricas Estatales - CDEEE), cuyo monto máximo de contratación asciende a Cuatrocientos Noventa Millones de dólares
+
+estadounidenses (US$490,000,000), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+6. Construcción del Alcantarillado Sanitario de Azua, provincia Azua (Ejecutor: Instituto Nacional de Aguas Potables y Alcantarillados - INAPA), cuyo monto máximo de contratación asciende a Cuarenta y Dos Millones Ochocientos Setenta Mil Novecientos Cincuenta y Cuatro dólares estadounidenses (US$42,870,954), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+7. Catastro Nacional de la República Dominicana (Ejecutor: Dirección General de Catastro Nacional), cuyo monto máximo de contratación asciende a Treinta y Dos Millones Seiscientos Sesenta Mil dólares estadounidenses (US$32,660,000), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+8. Construcción Hospital Sosúa (Ejecutor: Ministerio de Salud Pública y Asistencia Social - MSP AS), cuyo monto máximo de contratación asciende a Veintisiete Millones Novecientos Cuarenta y Tres Mil Ochocientos Ochenta y Seis dólares estadounidenses (US$27,943,886), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+9. Construcción y Equipamiento Hospital Regional Valverde Mao, Región Noroeste, República Dominicana. (Ejecutor: Ministerio de Salud Pública y Asistencia Social MSPAS), cuyo monto máximo de contratación asciende a Treinta y Dos Millones Seiscientos Cincuenta y Cinco Mil Doscientos Treinta y Ocho dólares estadounidenses (US$32,655,238), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+10. Construcción Hospital provincia María Trinidad Sánchez (Ejecutor: Ministerio de Salud Pública y Asistencia Social - MSPAS), cuyo monto máximo de contratación asciende a Un Millón Doscientos Un Mil Novecientos Veintitrés dólares estadounidenses (US$1,201,923), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+11. Construcción Saneamiento Pluvial y Sanitario de la Cañada de Guajimía, provincia Santo Domingo, Municipio Santo Domingo Oeste (Fase II) (Ejecutor: Corporación del Acueducto y Alcantarillado de Santo Domingo - CAASD), cuyo monto máximo de contratación asciende a Ciento Sesenta y Ocho Millones Cuatrocientos Ochenta y
+
+Un Mil Novecientos Setenta y Un dólares estadounidenses (US$168,481,971), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+12. Construcción de Sistemas de Agua Potable en Zonas Periurbanas de la provincia Santo Domingo (Ejecutor: Corporación del Acueducto y Alcantarillado de Santo Domingo - CAASD), cuyo monto máximo de contratación asciende a Seis Millones Novecientos Cincuenta y Un Mil Cuatrocientos Sesenta y Cinco euros (EUR6,951,465), a ser concertado con el Instituto de Crédito Oficial de España, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+13. Equipamiento del Instituto Nacional del Cáncer Rosa Emilia Tavárez (Ejecutor: Oficina de Ingenieros Supervisores de Obras del Estado - OISOE), cuyo monto máximo de contratación asciende a Veinte Millones Trescientos Treinta y Un Mil dólares estadounidenses (US$20,331,000), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+14. Acueducto Higuey-Bávaro (financiamiento adicional) (Ejecutor: Instituto Nacional de Aguas Potables y Alcantarillados - INAPA), cuyo monto máximo de contratación asciende a Treinta y Cuatro Millones Cuatrocientos Mil dólares estadounidenses (US$34,400,000), a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de 7 años.
+
+Párrafo.- El Poder Ejecutivo remitirá, luego de firmados, los contratos que surjan de las citadas operaciones de crédito público para la aprobación del Congreso Nacional.
