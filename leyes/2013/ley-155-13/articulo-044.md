@@ -1,0 +1,3 @@
+Artículo 44.- La Dirección General de Contabilidad Gubernamental emitirá una norma de cierre presupuestario aplicable a todas las Instituciones del Gobierno Central y a las Instituciones Descentralizadas y Autónomas no Financieras. Los encargados de las áreas administrativo financieras de dichas instituciones serán responsables de dar fiel cumplimiento a lo establecido en la referida norma.
+
+Párrafo: El no cumplimiento de las obligaciones y restricciones contenidas en este artículo, comprometen la responsabilidad administrativa de los funcionarios involucrados en el ciclo presupuestario y los hace pasibles de las sanciones establecidas en el Título VIII, de la Ley Orgánica de Presupuesto para el Sector Público, No. 423-06, del 17 de noviembre de 2006.
