@@ -1,0 +1,1 @@
+Artículo 51.- Se autoriza al Ministerio de Hacienda a reclasificar, a través de la Dirección General de Presupuesto, algunas partidas en la subfunción del gasto, originadas en la implementación del nuevo Manual de Clasificadores Presupuestarios para el Sector Publico, a partir de la formulación del 2014.
