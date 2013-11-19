@@ -1,0 +1,1 @@
+Artículo 15.- La presente ley, habilita las categorías 0998 “Administración de Deuda Pública y Otros Activos Financieros” y 0999 “Administración de Obligaciones del Tesoro Nacional” con carácter exclusivamente presupuestario, lo cual no significa la creación de organismos de tipo jurídico institucional.
