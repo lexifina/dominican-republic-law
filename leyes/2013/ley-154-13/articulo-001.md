@@ -1,0 +1,1 @@
+Artículo 1.- Se designa con el nombre de “Mary Pérez Vda. Marranzini” el tramo de la calle San Francisco de Macorís, comprendido entre la avenida Leopoldo Navarro y la calle Paseo de los Periodistas, del sector Miraflores, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
