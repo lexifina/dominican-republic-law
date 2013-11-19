@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede la autorización para que el Coronel Piloto Winston A. Cruz Sepúlveda, Fuerza Aérea Dominicana (DEM), pueda usar la medalla especial y cintillo con dos Estrellas doradas de la Junta Interamericana de Defensa, la cual le fue otorgada por la Junta Interamericana de Defensa (JID), en Washington, DC.
