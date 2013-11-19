@@ -1,0 +1,1 @@
+Artículo 55.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incorporar en el Presupuesto General del Estado, las operaciones de crédito público detalladas en los artículos 51, 52, 53 y 54 de la presente ley, así como otras operaciones aprobadas por el Congreso Nacional sin exceder el tope de financiamiento autorizado en la presente ley.
