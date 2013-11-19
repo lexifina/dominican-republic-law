@@ -1,0 +1,3 @@
+Artículo 53.- Se autoriza al Poder Ejecutivo a través del Ministerio de Hacienda, a concertar para el ejercicio presupuestario 2014, operaciones de crédito público para apoyo presupuestario con la banca multilateral por un monto de hasta Trescientos Millones de Dólares Estadounidenses (US$300,000,000) y con la banca bilateral y comercial por un monto de hasta Cuatrocientos Millones de Dólares Estadounidenses (US$400,000,000).
+
+Párrafo. El Poder Ejecutivo remitirá, luego de firmados, los contratos que surjan de las citadas operaciones de crédito público para la aprobación del Congreso Nacional.
