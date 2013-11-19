@@ -1,0 +1,3 @@
+Artículo 50.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a disponer la emisión y a contratar hasta un monto máximo de treinta y tres mil seiscientos catorce millones cuatrocientos cuarenta y seis mil sesenta y un pesos dominicanos con 00/100 (RD$33,614,446,061.00), tanto por medio de Títulos Valores a ser emitidos en el mercado local de capitales mediante subastas, como por medio de créditos bancarios obtenidos en el sistema financiero doméstico.
+
+Párrafo. En virtud de lo establecido en la Constitución de la República, para la colocación de los referidos títulos valores y bonos, se requerirá la aprobación del Congreso Nacional mediante una ley específica para estos fines.
