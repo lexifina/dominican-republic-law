@@ -1,0 +1,1 @@
+Artículo 2. Designación. Se designa con el nombre Corredor Ecológico Padre Luis Quinn, la Carretera Cibao-Sur, que une la Autopista Duarte con la Carretera Sánchez, enlazando a las comunidades de Piedra Blanca, Juan Adrián, Rancho Arriba, Nizao, Sabana Larga, San José de Ocoa y Cruce de Ocoa.
