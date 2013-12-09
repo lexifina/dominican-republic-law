@@ -1,0 +1,3 @@
+ARTÍCULO 4.- Se modifica el Numeral 1, del Artículo 25, de la Ley No. 311-12, de Presupuesto General de Estado del 2013, para que sustituya la operación de Apoyo Presupuestario, por la siguiente:
+
+Programa de Apoyo al Fortalecimiento Fiscal (DR-L1064) (Ejecutor: Ministerio de Hacienda), cuyo monto máximo de contratación asciende a Cuatrocientos Millones de Dólares Estadounidenses (US$400,000,000), a ser concertado con el Banco Interamericano de Desarrollo (BID), a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de amortización de 7 años.
