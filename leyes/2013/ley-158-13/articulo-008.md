@@ -1,0 +1,3 @@
+ARTÍCULO 8.- Se modifica el Numeral 14, del Artículo 26, de la Ley No. 311-12, de Presupuesto General del Estado de 2013, para que sustituya el monto de la contratación por la siguiente:
+
+Proyecto Reconstrucción y Mejoramiento de la Carretera Cibao-Sur (Piedra Blanca-Cruce de Ocoa) (Ejecutor: Ministerio de Obras Públicas y Comunicaciones - MOPC), cuyo monto máximo de contratación asciende a Doscientos Millones de Dólares Estadounidenses (US$200,000,000.00) a ser concertado con el Banco Nacional de Desarrollo Económico y Social (BNDES), a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de amortización de 7 años.
