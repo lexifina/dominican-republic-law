@@ -1,0 +1,1 @@
+Artículo 8.- Se autoriza al Ministerio de Hacienda a agregar y consolidar, en acuerdo con el Banco de Reservas de la República Dominicana, todas o algunas de las operaciones de financiamiento descritas anteriormente, en la medida en que ello favorezca la administración de las mismas.
