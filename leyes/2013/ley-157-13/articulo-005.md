@@ -1,0 +1,1 @@
+Artículo 5.- Ejecución de la ley. La Junta Central Electoral será la institución encargada de la ejecución de la presente ley, y deberá ser aplicada a partir de las elecciones congresionales del año 2016, inclusive.
