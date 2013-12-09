@@ -1,0 +1,3 @@
+Artículo 2.- Forma de elección. Para la elección de los diputados y diputadas en las circunscripciones electorales establecidas, el ciudadano podrá votar por un(a) candidato(a) determinado(a), marcando el recuadro con la foto del mismo(a) y si es por el partido o agrupación política, con solo marcar el recuadro con el emblema y/o las siglas del mismo, estableciéndose que en este caso el voto emitido no favorecería a ningún candidato en particular y, en consecuencia, será sumado a la totalidad de votos obtenidos por el partido de que se trate.
+
+Párrafo.- Cuando el elector decide marcar la fotografía del candidato o la candidata a diputado(a) de su preferencia está favoreciendo con su voto al partido de éste(a) y por ende al candidato(a) a senador(a) de dicho partido.
