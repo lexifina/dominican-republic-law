@@ -1,0 +1,1 @@
+Artículo 3.- Propuestas de candidatos. Las propuestas de candidatos o candidatas para cada circunscripción electoral serán sustentadas por decisión de las convenciones internas de los partidos y agrupaciones políticas reconocidas, de conformidad con sus estatutos y la Ley Electoral, respetando lo que concierne a la cuota femenina.
