@@ -1,0 +1,1 @@
+Artículo 1. Objeto. Esta ley tiene por objeto designar con el nombre de Manuel Arsenio Ureña, la carretera que comunica las comunidades Pedregal, Los Montones, Mata Grande, del municipio San José de las Matas, provincia Santiago.
