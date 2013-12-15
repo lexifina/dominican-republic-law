@@ -1,0 +1,1 @@
+Artículo 41.- Creación de archivos de datos personales de titularidad privada. Los particulares que formen archivos, registros o bancos de datos que no sean para un uso exclusivamente personal deberán satisfacer los requisitos estipulados en la presente ley.
