@@ -1,0 +1,1 @@
+Artículo 19. Categoría migratoria según vínculos con la sociedad. Toda persona puede optar por una de las categorías migratorias establecidas en la Ley General de Migración cuando estén presentes al menos dos (2) de las condiciones establecidas en el artículo precedente del presente Plan.
