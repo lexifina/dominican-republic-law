@@ -1,0 +1,1 @@
+Artículo 4.- Elevación de parajes a secciones. Los parajes Gozuela, Carnero, Clavellina, La Pinta, y Recta de Sanita, del distrito municipal Santa María, quedan elevados a la categoría de secciones, así como las comunidades de Palmerito y Guanito, quedan elevadas a parajes, manteniendo cada uno de los citados parajes sus actuales límites territoriales.
