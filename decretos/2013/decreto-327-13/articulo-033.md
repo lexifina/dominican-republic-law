@@ -1,0 +1,3 @@
+Artículo 33. Plazo decidir la solicitud. En el plazo de cuarenta y cinco (45) días prorrogables desde la recepción de la solicitud, el Ministerio de Interior y Policía adoptará la decisión que corresponda, siguiendo los criterios previstos en el presente Plan y la notificará al interesado o a su representante legal, así como a la Dirección General de Migración, a los fines de que proceda a dotar al interesado del estatus migratorio correspondiente.
+
+Párrafo.- En caso de resolución negativa ésta deberá estar suficientemente motivada. Se le notificará al interesado, o a su representante legal, por escrito, informándole de los recursos que contra esta resolución puede interponer, así como los plazos y alternativas de los que dispone a este fin.
