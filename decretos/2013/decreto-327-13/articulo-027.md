@@ -1,0 +1,1 @@
+Artículo 27. Prueba de filiación de hijos menores. Para el caso del menor de edad hijo de extranjeros radicados que ingresó en compañía de ambos o uno solo de sus padres, se requerirán presentar prueba de la filiación.
