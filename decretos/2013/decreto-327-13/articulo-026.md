@@ -1,0 +1,1 @@
+Artículo 26. Tramitación por núcleo familiar. Los expedientes de extranjeros que formen parte de un grupo familiar, esto es, esposos o convivientes con o sin hijos menores de edad, se tramitarán conjuntamente y éstos seguirán la condición de los primeros.
