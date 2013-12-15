@@ -1,0 +1,1 @@
+Artículo 28. Hijos de extranjeros irregulares. Para el caso del menor de edad que forme parte de un grupo familiar compuesto por extranjeros radicados que ingresaron ilegalmente, en que se alegue que éste nació en el territorio de la República, sus padres se harán proveer de acta certificada de constancia de nacimiento del menor ante la Oficialía del Estado Civil correspondiente.
