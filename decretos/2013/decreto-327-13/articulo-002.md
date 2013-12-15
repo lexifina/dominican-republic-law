@@ -1,0 +1,1 @@
+Artículo 2. Situación migratoria irregular. Se considera extranjero en situación migratoria irregular, toda persona de nacionalidad extranjera que se encuentre habitando de manera estable y pacífica bajo los términos y condiciones establecidos en este Plan, en el territorio de la República Dominicana antes de la promulgación del Reglamento No. 63111, del 19 de octubre de 2011.
