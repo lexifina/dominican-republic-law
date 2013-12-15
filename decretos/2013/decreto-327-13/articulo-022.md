@@ -1,0 +1,1 @@
+Artículo 22. Categoría migratoria según condiciones laborales y socio-económicas. Toda persona extranjera en situación migratoria irregular podrá optar por una de las categorías migratorias establecidas en la Ley General de Migración.
