@@ -1,0 +1,1 @@
+Artículo 31.-La solicitud para operar como Sociedad de Información Crediticia (SIC) se formalizará por ante la Superintendencia de Bancos, la cual tramitará la solicitud con su opinión a la Junta Monetaria.
