@@ -1,0 +1,1 @@
+Artículo 48.- Derechos de acceso, rectificación o cancelación. Cuando el interesado ejerza su derecho de acceso en relación con la inclusión de sus datos en un archivo de datos personales común de información de crédito, se regirá según lo establecido en la presente ley.
