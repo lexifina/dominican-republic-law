@@ -1,0 +1,1 @@
+Artículo 2.- Alcance. La presente ley es de aplicación a los datos de carácter personal registrados en cualquier banco de datos que los haga susceptibles de tratamiento, y a toda modalidad de uso posterior de estos datos en los ámbitos público y privado.
