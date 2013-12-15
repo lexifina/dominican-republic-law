@@ -1,0 +1,1 @@
+Artículo 46.- Guías de servicios de telecomunicaciones. Los datos que figuren en las guías de servicios de telecomunicaciones disponibles al público se considerarán datos provenientes de fuentes accesibles al público.

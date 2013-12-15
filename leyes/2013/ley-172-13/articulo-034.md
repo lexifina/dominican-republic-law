@@ -1,0 +1,1 @@
+Artículo 34.- Previo al inicio de actividades, las Sociedades de Información Crediticia (SIC) deberán inscribirse en el registro público de Sociedad de Información Crediticia (SIC) que estará a cargo de la Superintendencia de Bancos.
