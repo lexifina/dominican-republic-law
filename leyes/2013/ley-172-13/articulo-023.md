@@ -1,0 +1,1 @@
+Artículo 23.- Contestación del informe. Al contestar el informe, el archivo, registro o banco de datos deberá expresar las razones por las cuales incluyó la información cuestionada y aquellas por las que no obtemperó al pedido efectuado por el interesado.

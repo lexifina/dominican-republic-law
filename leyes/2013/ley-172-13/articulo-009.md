@@ -1,0 +1,1 @@
+Artículo 9.- Independencia de los derechos de acceso, rectificación, cancelación y oposición. Los derechos de acceso, rectificación, cancelación y oposición son derechos independientes. No puede entenderse que el ejercicio de ninguno de ellos sea requisito previo para el ejercicio de otro.

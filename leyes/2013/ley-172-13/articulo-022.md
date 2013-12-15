@@ -1,0 +1,1 @@
+Artículo 22.- Trámite de la demanda de hábeas data. Sometida la acción, el juez requerirá, mediante resolución motivada, al archivo, registro o banco de datos la remisión de la información concerniente al demandante. Podrá, asimismo, solicitar informes sobre el soporte técnico de datos.
