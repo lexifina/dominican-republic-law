@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre de profesor Héctor Bienvenido García López, la Escuela Básica Maguana Abajo, del pueblo Maguana Abajo, distrito municipal Las Maguanas-Hato Nuevo.
