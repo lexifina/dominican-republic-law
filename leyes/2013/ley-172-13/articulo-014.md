@@ -1,0 +1,1 @@
+Artículo 14.- Derechos de rectificación y cancelación. Toda persona tiene derecho a que sean rectificados, actualizados, y, cuando corresponda, suprimidos, los datos personales de los que sea titular y que estén incluidos en un banco de datos.
