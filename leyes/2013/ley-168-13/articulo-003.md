@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de profesor Héctor Bienvenido García López, la Escuela Básica Maguana Abajo, del pueblo Maguana Abajo, distrito municipal Las Maguanas-Hato Nuevo, municipio San Juan de la Maguana, provincia San Juan.
