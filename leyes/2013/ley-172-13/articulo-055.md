@@ -1,0 +1,3 @@
+Artículo 55.- Está prohibido a las Sociedades de Información Crediticia (SIC) otorgar o traspasar, de manera total o parcial, las informaciones suministradas por un aportante de datos, para ser utilizadas por otro aportante de datos, usuario, suscriptor o afiliado, o un
+
+tercero, en prácticas de competencia desleal; las Sociedades de Información Crediticia (SIC) no confeccionarán, prepararán, ni venderán o cederán, listas de deudores o consumidores selectos a sus suscriptores o afiliados, ni a ninguna otra persona física o jurídica, siempre y cuando dichas listas de prospectos no hayan sido previamente elaboradas y entregadas a las Sociedades de Información Crediticia (SIC) por los mismos suscriptores o afiliados, para los fines de hacer consultas en lotes.
