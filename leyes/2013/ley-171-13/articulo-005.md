@@ -1,0 +1,1 @@
+Artículo 5.- Integración. El distrito municipal Santa María, queda integrado de la siguiente manera: Las secciones de Gozuela, Carnero, Clavellina, La Pinta y La Recta de Sanita, con sus respectivos parajes.
