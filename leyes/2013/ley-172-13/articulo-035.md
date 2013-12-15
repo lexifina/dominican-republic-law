@@ -1,0 +1,1 @@
+Artículo 35.- Las Sociedades de Información Crediticia (SIC) llevarán a cabo las actividades necesarias para la realización de su objeto, incluyendo el servicio de calificación de créditos o de riesgos, así como las análogas y conexas.
