@@ -1,0 +1,1 @@
+Artículo 16.- Derecho a indemnización. Los interesados que como consecuencia del incumplimiento de lo dispuesto en la presente ley, sufran daños y perjuicios, tienen el merecimiento a ser indemnizados conforme al derecho común.
