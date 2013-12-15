@@ -1,0 +1,1 @@
+Artículo 19.- Legitimación pasiva. La acción judicial procederá con respecto a los responsables y usuarios de bancos de datos públicos y privados destinados a proveer informes, cuando actúen contrario a las disposiciones establecidas en la presente ley.
