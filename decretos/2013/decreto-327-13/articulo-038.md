@@ -1,0 +1,1 @@
+Artículo 38. Confidencialidad. Toda información o documentación presentada por el extranjero para los fines de acogerse al presente Plan Nacional de Regularización será confidencial y sólo para uso oficial.
