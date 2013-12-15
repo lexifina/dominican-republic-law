@@ -1,0 +1,1 @@
+Artículo 34. Denegación de solicitud. Si una vez culminado el proceso de evaluación, el Ministerio de Interior y Policía considera que el extranjero no califica para su regularización migratoria, procederá conforme a las disposiciones de los artículos 121, 124, 125, 126 y 127, de la Ley No. 285-04, y 129, 130, 131, 132 y 133, del Reglamento de Aplicación 631-11.
