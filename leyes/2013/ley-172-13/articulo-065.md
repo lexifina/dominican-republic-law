@@ -1,0 +1,1 @@
+Artículo 65.- Los plazos especificados en el artículo anterior no serán aplicables en los casos en que exista una sentencia definitiva en la que se condene al cliente o consumidor por la comisión de un delito o cuasidelito relacionado con algún crédito y que se haya hecho del conocimiento de la Sociedad de Información Crediticia (SIC).
