@@ -1,0 +1,1 @@
+Artículo 3.- Creación del distrito municipal Santa María. La sección Santa María, perteneciente al municipio Pepillo Salcedo, queda elevada a la categoría de distrito municipal, con el nombre de distrito municipal Santa María y con su cabecera en el poblado Santa María.
