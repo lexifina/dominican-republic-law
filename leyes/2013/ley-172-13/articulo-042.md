@@ -1,0 +1,1 @@
+Artículo 42.- Registro de archivos de datos. Todo archivo, registro, base o banco de datos, público o privado, deberá contar con políticas de información adecuadas que garanticen las medidas de seguridad y control, a fin de evitar el manejo indebido de las informaciones de los titulares de los datos.
