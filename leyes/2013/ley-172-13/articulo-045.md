@@ -1,0 +1,1 @@
+Artículo 45.- Fuentes de acceso al público. Las fuentes de acceso al público que se editen en forma de libro u otro soporte físico o en formato electrónico no pierden el carácter de fuente accesible con la nueva edición que se publique.
