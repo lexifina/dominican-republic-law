@@ -1,0 +1,1 @@
+Artículo 18.- Legitimación activa. La acción de protección de los datos personales o de hábeas data será ejercida por el afectado, sus tutores, los sucesores o sus apoderados. Cuando la acción judicial sea ejercida por personas jurídicas deberá ser interpuesta por sus representantes legales o los apoderados que éstas designen a tal efecto.
