@@ -1,0 +1,1 @@
+Artículo 89.- Tratamientos creados por convenios internacionales. Todo lo relacionado con la protección de las personas físicas, en lo que respecta al tratamiento de datos de carácter personal, en relación a cualquier convenio o tratado internacional del que sea signataria la República Dominicana, se regirá conforme a sus disposiciones.
