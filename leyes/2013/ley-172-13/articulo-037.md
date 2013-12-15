@@ -1,0 +1,1 @@
+Artículo 37.- Creación, modificación o supresión. La creación, modificación o supresión de los archivos de datos personales de la administración pública sólo puede hacerse por medio de las disposiciones contenidas en la Ley de Función Pública, y por medio de la Ley General de Libre Acceso a la Información Pública.
