@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre en bronce, en la parte frontal del edificio escolar y una tarja identificativa con datos biográficos del profesor Héctor Bienvenido García López.
