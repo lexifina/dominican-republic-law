@@ -1,0 +1,1 @@
+Artículo 37. Prohibición de deportación. Durante la ejecución del presente Plan, las autoridades se abstendrán de adoptar las medidas previstas en los artículos 121 y siguientes de la Ley General de Migración, respecto de los extranjeros en situación migratoria irregular que se encuentren radicados en el territorio de la República Dominicana que se hayan acogido al mismo.
