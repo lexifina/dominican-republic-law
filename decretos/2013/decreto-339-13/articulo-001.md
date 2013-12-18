@@ -1,0 +1,1 @@
+Artículo 1. Se crea el Comité Nacional RAMSAR, como organismo asesor en la formulación de políticas nacionales, planificación y seguimiento en la implementación de la Convención RAMSAR, relativa a los Humedales de Importancia Internacional, especialmente como Hábitat de Especies Acuáticas y en la ejecución del Plan de Trabajo Nacional.
