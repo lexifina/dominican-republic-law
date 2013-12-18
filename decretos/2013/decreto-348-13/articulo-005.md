@@ -1,0 +1,1 @@
+ARTICULO 5. Las personas que designen la Oficina Nacional de Estadística y el Ministerio de Agricultura para realizar los trabajos censales estarán obligadas a ejecutarlos, salvo en caso de fuerza mayor, oportunamente justificado y aceptado por esa oficina, tal y como lo refiere el Artículo 25, de la Ley No.5096.
