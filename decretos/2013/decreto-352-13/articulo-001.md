@@ -1,0 +1,1 @@
+Artículo 1. Se concede la autorización para que el Coronel William Díaz Medina, ERD, (DEM), Agregado Militar, Naval y Aéreo de la República Dominicana en la República Bolivariana de Venezuela, pueda aceptar y usar la Medalla Naval ´´ Almirante Sebastián Francisco de Miranda´´, en su única clase, otorgada por el Comandante General de la Armada Bolivariana.
