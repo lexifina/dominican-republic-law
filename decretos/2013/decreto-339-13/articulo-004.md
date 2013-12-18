@@ -1,0 +1,1 @@
+Artículo 4. El Comité Nacional RAMSAR elaborará su reglamento operativo y funcional y lo presentará a la Autoridad Nacional RAMSAR, en un plazo de seis (6) meses, contado a partir de la emisión del presente decreto.
