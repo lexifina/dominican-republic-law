@@ -1,0 +1,1 @@
+Artículo 9. El reglamento interno de la RED deberá ser elaborado por el Consejo de la misma, dentro de los noventa (90) días siguientes a la promulgación del presente decreto. En el mismo se definirán sus funciones y el correspondiente mecanismo de coordinación, sin perjuicio de lo que establezca el presente decreto.
