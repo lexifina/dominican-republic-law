@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye al Ministerio de Educación (MINERD) y al Instituto Nacional de Bienestar Magisterial (INABIMA), a realizar las coordinaciones y disposiciones administrativas correspondientes a los fines de aplicar el aumento de las pensiones y jubilaciones a los beneficiarios de las disposiciones del presente decreto.
