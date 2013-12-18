@@ -1,0 +1,1 @@
+ARTÍCULO 11. La ejecución del presente Decreto queda bajo la responsabilidad de los titulares del Ministerio de Economía, Planificación y Desarrollo, la Oficina Nacional de Estadística y el Ministerio de Agricultura.
