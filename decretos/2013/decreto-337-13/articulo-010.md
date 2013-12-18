@@ -1,0 +1,1 @@
+Artículo 10. El régimen sancionatorio será establecido en el Código de Conducta de la RED, que deberá ser elaborado por la Junta de Miembros, dentro de los noventa (90) días siguientes a la promulgación del presente decreto.
