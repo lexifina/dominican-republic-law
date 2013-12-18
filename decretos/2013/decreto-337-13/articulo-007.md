@@ -1,0 +1,1 @@
+Artículo 7. La RED será coordinada por el Ministerio de Medio Ambiente y Recursos Naturales, con asiento en el Viceministerio de Gestión Ambiental, siendo el responsable directo, el Director del Programa Nacional de Producción Más Limpia.
