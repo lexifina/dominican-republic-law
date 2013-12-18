@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye al Instituto Nacional de Bienestar Magisterial (INABIMA), a realizar las coordinaciones y disposiciones administrativas correspondientes a los fines de aplicar las pensiones y jubilaciones del personal que figura en el presente Decreto.
