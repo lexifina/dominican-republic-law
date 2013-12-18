@@ -1,0 +1,1 @@
+ARTÍCULO 10. El Poder Ejecutivo proporcionará los recursos económicos necesarios para la ejecución de las actividades y las tareas correspondientes a la preparación y ejecución del VIII Censo Nacional Agropecuario.
