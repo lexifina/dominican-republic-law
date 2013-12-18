@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a RD$15,000.00 mensuales el monto mínimo de las pensiones y jubilaciones asignadas a los servidores educativos del Ministerio de Educación de la República Dominicana (MINERD), con carácter de retroactividad a partir del mes de octubre del año 2013.
