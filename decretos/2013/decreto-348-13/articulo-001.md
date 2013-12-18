@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de interés nacional y prioridad para la promoción del desarrollo rural, consignado en la Estrategia Nacional de Desarrollo, la preparación, organización, levantamiento, procesamiento y difusión del VIII Censo Nacional Agropecuario.
