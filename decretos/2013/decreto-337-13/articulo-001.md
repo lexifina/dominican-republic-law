@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Red Nacional de Producción Más Limpia y Uso Eficiente y Sostenible de los Recursos, en lo adelante la RED, como una unidad coordinada por el Ministerio de Medio Ambiente y Recursos Naturales, el Ministerio de Industria y Comercio y el Ministerio de Agricultura.
