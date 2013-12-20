@@ -1,0 +1,3 @@
+Artículo 13- La carrera policial exige patriotismo, clara concepción del cumplimiento del deber, inmaculado espíritu de sacrificio, firmeza de carácter, sentido de la responsabilidad, disciplina, veracidad, honradez, transparencia, pulcritud, valentía, obediencia, subordinación, compañerismo, preocupación por cultivar y desarrollar el más alto grado de virtudes y deberes, constituyendo éstos un conjunto de principios que se denominan valores policiales.
+
+Párrafo- Las virtudes policiales del valor, lealtad, rectitud y decoro, colocan a los agentes policiales en condiciones de estimación dentro de la institución y la sociedad a que se deben y pertenecen.
