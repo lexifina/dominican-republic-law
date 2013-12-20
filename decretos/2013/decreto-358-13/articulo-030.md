@@ -1,0 +1,1 @@
+Artículo 30- Los miembros de la Policía Nacional reconocen que la primera norma de su profesión es la disciplina, lo cual conlleva actuar con transparencia y sujeción a un régimen de rendición de cuentas ante sus superiores, los poderes públicos y la sociedad.
