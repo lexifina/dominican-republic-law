@@ -1,0 +1,1 @@
+Artículo 20- Los derechos humanos y la dignidad humana son inherentes de las personas, los agentes policiales como encargados de velar por el cumplimiento de las leyes, respetarán y cumplirán en todo momento las normas y principios que sustentan tales prerrogativas.
