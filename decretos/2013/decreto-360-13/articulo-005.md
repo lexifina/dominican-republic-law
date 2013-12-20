@@ -1,0 +1,1 @@
+Artículo 5. Se instruye al Ministerio de Hacienda a hacer la asignación de los fondos correspondientes para la solución de las necesidades de la zona del Parque, identificadas en el Plan Estratégico que será elaborado por la Comisión Especial para el Parque Nacional Los Haitises.
