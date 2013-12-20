@@ -1,0 +1,1 @@
+Artículo 23- Los miembros de la Policía Nacional deben rehusarse a la realización de actos que impliquen deshonor, indisciplina o socavamiento de la reputación de la Policía Nacional o de algún miembro de forma particular.
