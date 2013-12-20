@@ -1,0 +1,1 @@
+Artículo 4- Los miembros de la Policía Nacional, en cumplimiento de los principios éticos de toda profesión, tienen el deber de la autodisciplina en consonancia con las normas y preceptos establecidos en la misma, ya que los actos de cada uno de ellos estarán sometidos al escrutinio de la sociedad.

@@ -1,0 +1,1 @@
+Artículo 9- Los principios establecidos en el presente Código deberán ser observados y cumplidos en igualdad de condiciones tanto por el hombre y la mujer policía, sin discriminación o distinción alguna, no importa el rango.

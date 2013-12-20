@@ -1,0 +1,1 @@
+Artículo 34- El respeto a la vida, a los derechos y a la dignidad de las personas es la esencia de los principios y valores éticos de la Policía Nacional, razón por la cual los agentes policiales deben asumir esos valores en su actuación diaria en el ámbito institucional, familiar, personal y comunitario.
