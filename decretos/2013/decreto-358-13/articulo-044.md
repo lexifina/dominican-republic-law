@@ -1,0 +1,1 @@
+Artículo 44- El miembro de la Policía Nacional actuará por iniciativa propia, a requerimiento de autoridad competente o atendiendo la petición de auxilio de algún ciudadano, en forma ágil y oportuna ante cualquier situación que atente contra el orden público y la seguridad de las personas, aún si se encuentra fuera de servicio.
