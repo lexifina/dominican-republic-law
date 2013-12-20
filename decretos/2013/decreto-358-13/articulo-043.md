@@ -1,0 +1,1 @@
+Artículo 43- El miembro de la Policía Nacional debe mantener relaciones positivas y constructivas con los sectores sociales de la comunidad a la que sirve; igualmente brindará su aporte personal para el logro de vida comunal socialmente sana y segura.
