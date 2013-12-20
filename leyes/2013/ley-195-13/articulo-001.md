@@ -1,0 +1,1 @@
+Artículo 1. Objeto de la Ley. Esta ley tiene por objeto modificar los artículos 1, 4, 6, 7 y 14 de la Ley No.158-01, del 9 de octubre de 2001, sobre Fomento al Desarrollo Turístico para los Polos de Escaso Desarrollo y Nuevos Polos en provincias y localidades de gran potencialidad.
