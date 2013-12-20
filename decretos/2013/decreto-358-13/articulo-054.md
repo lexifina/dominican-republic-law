@@ -1,0 +1,1 @@
+Artículo 54- Es deber de todos los miembros de la Policía Nacional oponerse a la violación de la Constitución y las leyes, debiendo actuar de forma diligente para prevenirla, cuando la naturaleza de los hechos lesione los derechos de los ciudadanos.
