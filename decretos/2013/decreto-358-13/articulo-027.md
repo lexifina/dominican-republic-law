@@ -1,0 +1,1 @@
+Artículo 27- Queda prohibido a todos los miembros de la Policía Nacional, prevalerse de influencias internas o externas para obtener ascensos, designaciones, permisos u otros beneficios personales en detrimento de las normas institucionales.

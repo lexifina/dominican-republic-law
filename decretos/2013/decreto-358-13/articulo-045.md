@@ -1,0 +1,1 @@
+Artículo 45- Todo miembro de la Policía Nacional promoverá relaciones familiares armoniosas, basadas en el amor, el respeto y la solidaridad, alejado de actos de violencia, humillaciones, discriminaciones, amenazas u ofensas que lesionen los derechos humanos y las buenas relaciones familiares.
