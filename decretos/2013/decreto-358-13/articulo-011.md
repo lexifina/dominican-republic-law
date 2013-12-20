@@ -1,0 +1,1 @@
+Artículo 11- Los superiores jerárquicos de la Policía Nacional deberán ser para sus subordinados, modelos de los más altos niveles de comportamiento y decoro, conforme a las normas establecidas en el presente Código de Ética.
