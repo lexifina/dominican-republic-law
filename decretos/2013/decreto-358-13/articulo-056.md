@@ -1,0 +1,1 @@
+Artículo 56- Todo miembro de la Policía Nacional es personalmente responsable de las acciones u omisiones en que haya incurrido u ordenado y que no estén normadas en la Constitución y las leyes, así como en la legislación policial.
