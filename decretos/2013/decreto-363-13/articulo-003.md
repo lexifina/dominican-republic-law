@@ -1,0 +1,1 @@
+Artículo 3. El Ministerio de Medio Ambiente y Recursos Naturales, con el apoyo de otras instituciones públicas y privadas, coordinará cada año la realización de distintas actividades, en todo el territorio nacional, para conmemorar el “Día Amigable de la Familia con el Ambiente (Un Día sin Emisiones)”.
