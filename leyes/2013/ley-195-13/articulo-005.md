@@ -1,0 +1,9 @@
+Artículo 5. Modificación del Párrafo III, del Artículo 1. Se modifica el Párrafo III, del Artículo 1, de la Ley No.158-01, del 9 de octubre de 2001, sobre Fomento al Desarrollo Turístico para los Polos de Escaso Desarrollo y Nuevos Polos en provincias y localidades de gran potencialidad, modificado por la Ley No.318-04, del 23 de diciembre de 2004, para que en lo adelante se lea como sigue:
+
+“Párrafo III. Los polos turísticos ubicados en todo el territorio nacional, que hubiesen sido beneficiados o no con incentivos en instalaciones hoteleras, serán beneficiados de acuerdo a las siguientes condiciones y alcance:
+
+a) Las inversiones que se realicen en el desarrollo de las actividades turísticas, hoteleras y ofertas complementarias establecidas en el Art.3, se beneficiarán del cien por ciento (100%) del régimen de exención establecido en el Art. 4 de la presente ley.
+
+b) Las inversiones en las actividades turísticas que se indican en el Numeral 1, del Art.3 de la presente ley, correspondientes a instalaciones hoteleras, resorts o complejos hoteleros en las estructuras existentes, se beneficiarán de la exención del cien por ciento (100%) del Impuesto sobre la Transferencia de Bienes Industrializados y Servicios (ITBIS) y otros impuestos que fueren aplicables sobre las maquinarias, equipos, materiales, y bienes muebles que sean necesarios para la modernización, mejoramiento y renovación de dichas instalaciones, siempre que tengan un mínimo de cinco (5) años de construidas.
+
+c) Las instalaciones hoteleras, resort y/o complejos hoteleros en las estructuras existentes que tengan un mínimo de quince (15) años de construidas que se sometan a un proceso de reconstrucción o remodelación que sobrepase el cincuenta por ciento (50%) de sus instalaciones y cuyo destino final sea instalaciones hoteleras, se beneficiarán del cien por ciento (100%) del régimen de exención que establece el Art.4 de la presente ley”.
