@@ -1,0 +1,1 @@
+Artículo 31- La carrera policial es profesional y técnica, la capacitación es obligatoria, continua y progresiva desde el ingreso hasta la salida de la institución, por tanto, los miembros de la Policía Nacional tienen el compromiso ineludible de capacitarse, con sujeción a los programas educativos diseñados por la institución, para alcanzar su perfeccionamiento.
