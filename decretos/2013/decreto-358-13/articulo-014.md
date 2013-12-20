@@ -1,0 +1,1 @@
+Artículo 14- El respeto mutuo entre superiores, iguales y subalternos es obligatorio para todo el personal de la Policía Nacional, cualquiera que sea la dotación policial a la cual pertenezcan, el lugar donde se encuentren, estén o no de servicio y si portan o no el uniforme. La confianza y solidaridad deben caracterizar a las personas que están bajo un régimen disciplinario.
