@@ -1,0 +1,1 @@
+Artículo 24- Los miembros de la Policía Nacional cumplirán los deberes que les imponen la Constitución, las leyes y los reglamentos, protegiendo a sus conciudadanos contra la violencia y otros actos perjudiciales definidos por las leyes penales, en conformidad con las responsabilidades propias de la función policial.
