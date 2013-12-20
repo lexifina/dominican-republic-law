@@ -1,0 +1,5 @@
+Artículo 9. Modificación del Artículo 7. Se modifica el Artículo 7 de la Ley 158-01 del 9 de octubre de 2001, sobre Fomento al Desarrollo Turístico para los Polos de Escaso Desarrollo y Nuevos Polos en provincias y localidades de gran potencialidad, para que en lo adelante se lea como sigue:
+
+“Art.7. El periodo de exención fiscal otorgado a las empresas dedicadas a las actividades turísticas indicadas en el Art.3, de la presente ley, será de quince (15) años, a partir de la fecha de terminación de los trabajos de construcción y equipamiento del proyecto objeto de estos incentivos. Se otorga un plazo que no excederá en ningún caso los (3) tres años para iniciar en forma sostenida e ininterrumpida la operación del proyecto aprobado, plazo cuyo incumplimiento conllevará a la pérdida ipso-facto del derecho de exención adquirido”.
+
+“Párrafo: El periodo de exención fiscal establecido en el presente artículo aplicará también para los proyectos turísticos ya clasificados que se encuentren en uso de las exenciones impositivas establecidas”.
