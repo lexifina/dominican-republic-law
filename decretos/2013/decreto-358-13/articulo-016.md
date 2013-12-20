@@ -1,0 +1,1 @@
+Artículo 16- Corresponde al agente policial, cualquiera que sea su jerarquía, asumir con diligencia su compromiso institucional en el cargo que desempeña, en situaciones imprevistas tomar las acciones que correspondan a cada caso, siempre preservando la dignidad y el honor.
