@@ -1,0 +1,1 @@
+Artículo 42- Los agentes de la Policía Nacional deben exhibir una actitud personal dentro del seno de la sociedad y la familia, encaminada al fomento de aquellas normas morales y altruistas que les permitan aportar las condiciones favorables para el normal desenvolvimiento y crecimiento de las mismas.
