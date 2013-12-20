@@ -1,0 +1,1 @@
+Artículo 6. Envíese al Ministerio de Medio Ambiente y Recursos Naturales, al Ministerio de Defensa, al Instituto Agrario Dominicano (IAD), al Consejo Estatal del Azúcar (CEA), al Instituto Nacional de la Vivienda (INVI) y al Abogado del Estado, para las gestiones necesarias y la coordinación de las acciones correspondientes.
