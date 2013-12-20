@@ -1,0 +1,1 @@
+Artículo 29- Todo miembro de la Policía Nacional está en el deber de guardar absoluta discreción en todos los asuntos institucionales que tengan carácter confidencial de los cuales tenga conocimiento, a menos que el interés de la justicia lo obligue dar a conocer la información que celosamente debe guardar.
