@@ -1,0 +1,1 @@
+Artículo 21- A los oficiales de la Policía Nacional les corresponde fomentar y fortalecer los valores éticos y morales, así como el apego a los modales profesionales en los demás miembros de la institución; procederán con honestidad, rectitud y altruismo, proscribiendo cualquier acto de abuso, favoritismo, corrupción o inmoralidad.
