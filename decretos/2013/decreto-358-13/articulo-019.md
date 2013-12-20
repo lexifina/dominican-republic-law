@@ -1,0 +1,1 @@
+Artículo 19- Se considera falta de compromiso institucional y ausencia de espíritu policial, subestimar la importancia de la carrera policial, mostrar dejadez por la preparación a través de la capacitación, reducir la actividad del servicio a lo imprescindible, llegar tarde a los actos del servicio y dar excusas infundadas.
