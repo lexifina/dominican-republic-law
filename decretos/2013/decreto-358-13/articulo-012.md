@@ -1,0 +1,1 @@
+Artículo 12- El desempeño de las funciones de los miembros de la Policía Nacional se realizará observando los principios rectores establecidos en el presente Código, que constituyen los valores sobre los que se cimenta la carrera policial.
