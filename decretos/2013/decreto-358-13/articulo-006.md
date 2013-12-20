@@ -1,0 +1,1 @@
+Artículo 6- Este Código establece los principios rectores del accionar policial, dirigidos a garantizar la ejecución de procedimientos imparciales ante las denuncias presentadas contra cualquier miembro de la institución.
