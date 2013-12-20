@@ -1,0 +1,1 @@
+Artículo 49- Los miembros de la Policía Nacional fomentarán el respeto, equidad e integración entre los hombres y mujeres de la institución, promoverán la igualdad y la ampliación de espacios de interacción entre ambos.
