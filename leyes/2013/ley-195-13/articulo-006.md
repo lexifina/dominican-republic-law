@@ -1,0 +1,1 @@
+Artículo 6. Derogación del Párrafo IV, del Artículo 1. Se deroga el Párrafo IV, del Artículo 1, de la Ley No.158-01 del 9 de octubre de 2001, sobre Fomento al Desarrollo Turístico para los Polos de Escaso Desarrollo y Nuevos Polos en provincias y localidades de gran potencialidad, modificado por la Ley 184-02, del 23 de noviembre de 2002.
