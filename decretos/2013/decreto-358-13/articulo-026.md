@@ -1,0 +1,1 @@
+Artículo 26- El servicio policial es gratuito, en consecuencia, queda prohibido a los miembros de la Policía Nacional y a los superiores de sus subordinados, aceptar obsequios de los ciudadanos con motivo de la prestación de algún servicio.
