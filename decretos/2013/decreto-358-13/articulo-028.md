@@ -1,0 +1,1 @@
+Artículo 28- Los oficiales, suboficiales y clases de la Policía Nacional en el ejercicio del mando, deberán impartir a sus subordinados, instrucciones claras y precisas, sobre la manera y las circunstancias en las cuales se debe proceder en el servicio.
