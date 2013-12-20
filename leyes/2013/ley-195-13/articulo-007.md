@@ -1,0 +1,3 @@
+Artículo 7. Adiciona Párrafo IV Artículo 4. Se adiciona el Párrafo IV al Artículo 4 de la Ley 158-01, del 9 de octubre de 2001, sobre Fomento al Desarrollo Turístico para los Polos de Escaso Desarrollo y Nuevos Polos en provincias y localidades de gran potencialidad, para que en lo adelante se lea como sigue:
+
+“Párrafo IV. Las exenciones establecidas por esta ley la aprovecharán las personas físicas o morales que realicen una o varias inversiones directamente con los promotores o desarrolladores en cualquiera de las actividades indicadas en el Art.3, de la presente ley, que se desarrollen en todo el territorio nacional, quedando excluida de tales beneficios cualquier transferencia posterior a favor de terceros adquirientes”.
