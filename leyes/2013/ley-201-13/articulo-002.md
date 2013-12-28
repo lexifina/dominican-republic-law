@@ -1,0 +1,3 @@
+Artículo 2.- Inmuebles a desafectar: El inmueble a desafectar es el que se describe a continuación:
+
+1) Resto de vía que tiene un área igual a ochenta y ocho metros cuadrados punto cuarenta y siete decímetros cuadrados (88.47 mts2), localizado en la Ave. Nicolás de Ovando esquina calle Juan Erazo. Este tramo se localiza al Este de la parcela N0.118-77-D, del Distrito Catastral No.4, del Distrito Nacional, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional, y tiene los siguientes linderos: al Norte, Ave. Nicolás de Ovando; al Este, calle Juan Erazo; al Sur, parcela N0.118-77-E; al Oeste, parcela No.ll8-77C, la cual está ocupada por el señor Manuel Leónidas Avalo Medina.
