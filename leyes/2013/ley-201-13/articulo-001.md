@@ -1,0 +1,1 @@
+Artículo 1.-Objeto: La presente ley tiene por objeto desafectar del dominio público un inmueble que pertenece al Ayuntamiento del Distrito Nacional, que se encuentra bajo la ocupación ilegal de particulares y que es de difícil recuperación.
