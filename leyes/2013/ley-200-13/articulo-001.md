@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la Ley. Esta ley tiene por objeto la desafectación del dominio público de varias porciones de terreno del Ayuntamiento del Distrito Nacional, ubicadas en la ciudad de Santo Domingo de Guzmán.
