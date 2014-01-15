@@ -1,0 +1,7 @@
+ARTÍCULO 15
+
+Colaboración con otras organizaciones
+
+1) El Consejo podrá tomar medidas para la consulta y colaboración con las Naciones Unidas y sus organismos especializados; con otras organizaciones intergubernamentales apropiadas; y con las pertinentes organizaciones internacionales y regionales. Se valdrá al máximo de las oportunidades que le ofrezca el Fondo Común para los Productos Básicos y otras fuentes de financiación. Podrán figurar entre dichas medidas las de carácter financiero que el Consejo considere oportunas para el logro de los objetivos de este Acuerdo. Ello no obstante, y por lo que se refiere a la ejecución de proyectos en virtud de las referidas medidas, la Organización no contraerá ningún género de obligaciones financieras por garantías dadas por un Miembro o Miembros o por otras entidades. Ningún Miembro incurrirá, por razón de su afiliación a la Organización, en ninguna obligación resultante de préstamos recibidos u otorgados por cualquier otro Miembro o entidad en relación con tales proyectos.
+
+2) Siempre que sea posible, la Organización podrá también recabar de los Miembros, de países no miembros y de entidades donantes y de otra índole, información acerca de proyectos y programas de desarrollo centrados en el sector cafetero. La Organización podrá, si fuere oportuno, y con el asentimiento de las partes interesadas, facilitar esa información a tales organizaciones así como también a los Miembros.
