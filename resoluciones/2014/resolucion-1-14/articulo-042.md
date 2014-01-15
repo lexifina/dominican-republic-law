@@ -1,0 +1,11 @@
+ARTÍCULO 42
+
+Entrada en vigor
+
+1) Este Acuerdo entrará en vigor definitivamente cuando los Gobiernos Signatarios que tengan por lo menos las dos terceras partes de los votos de los Miembros exportadores, y los Gobiernos Signatarios que tengan por lo menos las dos terceras partes de los votos de los Miembros importadores, calculados al 28 de septiembre de 2007, sin referirse a la posible suspensión en virtud de lo dispuesto en el Artículo 21, hayan depositado instrumentos de ratificación, aceptación o aprobación. Podrá también entrar en vigor definitivamente en cualquier fecha si, encontrándose en vigor provisionalmente con arreglo a lo dispuesto en el Párrafo 2 del presente artículo, se depositan instrumentos de ratificación, aceptación o aprobación con los que se cumplan los referidos requisitos en cuanto a porcentajes.
+
+2) Si, llegado el 25 de septiembre de 2008, este Acuerdo no hubiere entrado en vigor definitivamente, entrará en vigor provisionalmente en la citada fecha, o en cualquier otra dentro de los 12 meses siguientes, si los Gobiernos Signatarios que tengan los votos que se definen en el Párrafo 1 del presente artículo han depositado instrumentos de ratificación, aceptación o aprobación, o han notificado al Depositario de conformidad con las disposiciones del Artículo 41.
+
+3) Si, llegado el 25 de septiembre de 2009, este Acuerdo hubiere entrado en vigor provisionalmente, pero no definitivamente, dejará de estar en vigor provisionalmente, a no ser que los Gobiernos Signatarios que hayan depositado instrumentos de ratificación, aceptación o aprobación, o hayan notificado al Depositario de conformidad con las disposiciones del Artículo 41, decidan de mutuo acuerdo que siga en vigor provisionalmente durante un período determinado. Esos Gobiernos Signatarios podrán decidir también, de mutuo acuerdo, que este Acuerdo entre en vigor definitivamente entre ellos.
+
+4) Si, llegado el 25 de septiembre de 2009, este Acuerdo no hubiere entrado en vigor definitiva o provisionalmente con arreglo a las disposiciones de los párrafos 1 ó 2 del presente artículo, los Gobiernos Signatarios que hubieren depositado instrumentos de ratificación, aceptación o aprobación, con arreglo a sus leyes y reglamentos, podrán decidir de mutuo acuerdo que entre en vigor definitivamente entre ellos.
