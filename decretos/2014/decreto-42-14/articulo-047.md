@@ -1,0 +1,1 @@
+ARTÍCULO 47.-Los escrutadores que acepten trabajar como tales en cada sesión tendrán a su cargo la tarea de distribuir las boletas de votación, contarlas una vez terminadas las votaciones y certificar los resultados de las elecciones delante de todos los presentes.
