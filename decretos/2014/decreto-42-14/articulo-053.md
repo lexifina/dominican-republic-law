@@ -1,0 +1,1 @@
+ARTÍCULO 53.- Cada autor asumirá la responsabilidad exclusiva de los asertos y las opiniones del trabajo suyo que se admita en las publicaciones de la Academia. Asimismo, deberá dicho autor ajustarse a las normas editoriales establecidas tanto para libros como para publicar trabajos en CLÍO, si su trabajo se inserta en esta revista.
