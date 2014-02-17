@@ -1,0 +1,1 @@
+ARTÍCULO 41.- Como una distinción especial, cuando visite el país algún ilustre pensador o maestro, principalmente si fuere historiador extranjero, la Academia podrá invitarlo a dictar o leer una conferencia sobre el tema libremente elegido por el conferencista.
