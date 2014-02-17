@@ -1,0 +1,1 @@
+ARTÍCULO 40.- En la sesión consagrada a honrar la memoria de algún Miembro fallecido, o de algún dominicano que se haya distinguido como historiador, también fenecido. Un Miembro de Número, elegido expresamente, hará el elogio del finado.
