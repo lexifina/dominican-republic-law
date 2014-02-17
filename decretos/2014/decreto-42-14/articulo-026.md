@@ -1,0 +1,1 @@
+ARTÍCULO 26.- Cuando el Presidente no asista a las sesiones, o cuando falte por licencia, lo sustituirá el Vicepresidente hasta el término de la ausencia temporal. En caso de renuncia o muerte, lo sustituirá el Vicepresidente hasta el término del mandato por el que fue electo.

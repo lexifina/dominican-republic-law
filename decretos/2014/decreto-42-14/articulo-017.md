@@ -1,0 +1,3 @@
+ARTÍCULO 17.- Cuando se produzcan una o varias vacantes a Miembro de Número o Miembro Correspondiente Nacional, el Presidente de la Academia, en nombre de la Junta Directiva, convocará a una Asamblea General Eleccionaria, con el propósito de llenar esa vacante. En esa convocatoria, indicará la letra del sillón a que corresponda la vacancia y el nombre del Miembro que lo ocupaba, y solicitará a todos los Miembros de Número que indiquen por escrito los candidatos de su preferencia para llenar esa vacante.
+
+PÁRRAFO.- Las recomendaciones de los candidatos deberán ser recibidas en las oficinas de la Academia, por lo menos setenta y dos (72) horas antes de la celebración de la Asamblea Eleccionaria.
