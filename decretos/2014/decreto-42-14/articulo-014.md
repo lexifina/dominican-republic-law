@@ -1,0 +1,1 @@
+ARTÍCULO 14.- Los Miembros de Número podrán usar en actos públicos un botón dorado que tendrá grabado el emblema de la Academia. También tendrán derecho a un carné de identificación. Los Miembros Correspondientes tendrán derecho a usar un botón plateado similar al de los Miembros de Número.
