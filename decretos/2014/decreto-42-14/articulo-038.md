@@ -1,0 +1,1 @@
+ARTÍCULO 38.- Las reuniones extraordinarias tratarán sobre modificación de los Estatutos y los Reglamentos, así como de cualquier asunto de importancia y gravedad que afecte la Academia, a juicio de los convocantes.
