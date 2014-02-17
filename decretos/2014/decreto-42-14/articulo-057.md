@@ -1,0 +1,1 @@
+ARTÍCULO 57.- La Junta Directiva podrá establecer concursos y premios anuales sobre temas históricos. Dicha Junta establecerá las normas para dichos concursos, así como los premios y la forma de publicación de los trabajos ganadores.
