@@ -1,0 +1,1 @@
+ARTÍCULO 11.- Todo Miembro está obligado a defender la integridad del patrimonio histórico de la Nación, denunciando sin demora al Presidente de la Junta Directiva cualquier desaparición o daño que advierta contra dicho patrimonio, a fin de que la Academia pueda actuar, en consecuencia, frente a las autoridades correspondientes.
