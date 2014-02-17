@@ -1,0 +1,1 @@
+ARTÍCULO 19.- Cuando sea elegido un Miembro de Número, y comunicada su elección al mismo, se le invitará para que, en un plazo de seis meses, pronuncie su discurso de ingreso en sesión pública y solemne.
