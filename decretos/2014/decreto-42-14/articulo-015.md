@@ -1,0 +1,1 @@
+ARTÍCULO 15.- La Academia Dominicana de la Historia, en memoria y honra de los Miembros de Número, colocará en su sala de actos, bustos o retratos de los fenecidos, así como los retratos que forman la Galería de Pasados Presidentes, vivos o fallecidos.
