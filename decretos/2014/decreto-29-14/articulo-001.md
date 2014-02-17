@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede la autorización para que el Mayor Piloto Víctor A. Rojas Franco, Fuerza Aérea Dominicana, pueda usar las ´´Barras Insignias Honor al Mérito´´, la cual le fue otorgada por el Grupo de Operaciones Especiales No. 10, de la Aviación Militar Bolivariana de Venezuela y el Ministerio de Defensa del Ejército Bolivariano de Venezuela de la 44 Brigada Blindada.
