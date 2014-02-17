@@ -1,0 +1,3 @@
+ARTÍCULO 21.- Los Miembros de Número y Miembros Correspondientes electos deberán depositar en la Secretaría, con un mes de antelación, sus correspondientes discursos de ingreso que deben ser conocidos por la Junta Directiva antes de ser pronunciados y, especialmente, por el Miembro encargado del Discurso de Recepción, cuando se trate de un nuevo Miembro de Número. Cuando se trate de un Miembro de Número, luego de presentados y leídos ambos discursos, el Presidente le entregará el título y le impondrá el botón correspondiente al recipiendario y lo pondrá en posesión del correspondiente sillón académico.
+
+CAPÍTULO IV DEL GOBIERNO DE LA ACADEMIA
