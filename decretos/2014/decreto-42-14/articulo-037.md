@@ -1,0 +1,1 @@
+ARTÍCULO 37.- Habrá por lo menos una reunión ordinaria anual de los Miembros de Número, que se celebrará durante el mes de febrero. En esa reunión anual, la Junta Directiva someterá un resumen de sus actividades durante el año anterior, así como un estado de la situación económica de la Academia, al 31 de diciembre del año anterior.
