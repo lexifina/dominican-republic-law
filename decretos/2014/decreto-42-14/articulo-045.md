@@ -1,0 +1,1 @@
+ARTÍCULO 45.- Cuando haya un empate en las votaciones para elegir un nuevo Miembro de Número o uno Correspondiente, se realizará un segundo ciclo de votación, y si en este segundo ciclo hay empate, se celebrará un tercero. Si después de esas tres rondas continúa el empate, el voto del Presidente será decisorio, en cuyo caso no será secreto.

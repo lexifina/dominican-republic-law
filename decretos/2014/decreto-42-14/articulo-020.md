@@ -1,0 +1,3 @@
+ARTÍCULO 20.- Cuando el elegido sea un Miembro Correspondiente Nacional, se le participará su elección para que acepte o decline su designación y, en caso de aceptación, se comprometa a enviar o presentar a la Academia, en un plazo de seis (6) meses, un trabajo sobre cualquier punto histórico que deberá presentar como discurso de ingreso, en sesión pública de la Academia. En esa misma sesión, recibirá el título que lo acredita como Miembro Correspondiente de la Academia Dominicana de la Historia.
+
+PÁRRAFO.- El plazo de seis (6) meses para la presentación de los discursos de ingreso, podrá ser prorrogado hasta un año, pero vencido ese término, se considerará la vacante no cubierta y se procederá a la elección de un nuevo Miembro.
