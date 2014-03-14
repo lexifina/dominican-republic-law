@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se autoriza al Ayuntamiento del Distrito Nacional, a donar a la Parroquia Santa María Mazzarello, Arquidiócesis de Santo Domingo, representada por el Reverendo Padre Wilfredo Montaña Mercedes, una porción de terreno que mide un mil trescientos cuatro punto sesenta y nueve metros cuadrados (1,304.69Mts.2), desafectada mediante la Ley No.200-13, del 23 de diciembre de 2013, ubicada en la parte Sureste de la Manzana No.1608, del Distrito Catastral No.1, del Distrito Nacional, con acceso a la calle Yolanda Guzmán, la cual está dividida de la siguiente manera, con sus respectivos linderos:
+
+a) Ochocientos doce punto veintisiete metros cuadrados (812.27 Mts.2), limitando al Norte, con la Manzana No.1608 (resto); al Sur, con el tramo de la calle objeto de la donación; al Este, con la calle Yolanda Guzmán; y al Oeste, con la Manzana No.1608 (resto).
+
+b) Cuatrocientos noventa y dos punto cuarenta y dos metros cuadrados (492.42Mts.2), limitando al Norte, con la Manzana No.1608 (resto); al Sur, resto calle; al Este, calle Yolando Guzmán; y al Oeste, Manzana No.1608 (resto).
