@@ -1,0 +1,1 @@
+ARTÍCULO 6. El Viceministerio de Desarrollo Industrial, del Ministerio de Industria y Comercio, será responsable de elaborar un documento donde se consignen los temas tratados, los planteamientos expresados por cada uno de los miembros de la Mesa y las conclusiones de cada sesión.
