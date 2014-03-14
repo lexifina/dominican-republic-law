@@ -1,0 +1,3 @@
+Artículo 11. Ajustes bienes exportados. Para las operaciones de exportación entre partes relacionadas que tengan por objeto bienes respecto de los cuales pueda establecerse el precio internacional de público y notorio conocimiento a través de mercados transparentes, deberá utilizarse el menor de dichos precios a los fines de la determinación de la renta neta de fuente dominicana, siempre que sea superior al precio pactado y salvo prueba en contrario.
+
+Párrafo. Lo dispuesto en este inciso, regirá para operaciones de exportación relativas a mercancías embarcadas a partir de la vigencia del presente Reglamento.
