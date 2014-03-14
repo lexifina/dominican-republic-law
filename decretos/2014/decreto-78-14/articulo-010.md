@@ -1,0 +1,7 @@
+Artículo 10. Existencia efectiva del intermediario. A efectos de lo dispuesto en el Párrafo X, de Artículo 281 del Código Tributario, se entenderá que un intermediario internacional:
+
+a. Tiene presencia real y efectiva en su país de residencia, cuando dispone de los medios materiales y humanos suficientes para desarrollar su labor, y que las funciones realizadas, los activos utilizados y los riesgos asumidos corresponden al volumen de operaciones o remuneración obtenida; en tales casos, se deberá remitir a la Administración Tributaria, entre otros, las siguientes informaciones: residencia fiscal, certificaciones de actividad económica, declaraciones juradas, expedidos por el órgano competente en cada caso;
+
+b. Se dedica de forma mayoritaria a esta actividad, cuando su actividad principal no consista en la obtención de rentas de intereses, dividendos, regalías o ganancias de capital; o en la intermediación en la comercialización de bienes con los miembros del mismo grupo económico. Para estos efectos, se entenderá por actividad principal aquella que durante el ejercicio gravable anterior representó el mayor monto de sus ingresos.
+
+No obstante, si el contribuyente hubiera suscrito un instrumento con fines de cobertura total del riesgo de cambio de precio respecto de los bienes exportados cuyos resultados declare en el Impuesto Sobre la Renta, no se considerará lo dispuesto en este artículo.
