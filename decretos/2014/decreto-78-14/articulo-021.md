@@ -1,0 +1,1 @@
+Artículo 21. Derogación. El presente Reglamento deroga la Norma General No. 04-2011, emitida por la Dirección General de Impuestos Internos, sobre Precios de Transferencia que Establece las Reglas Aplicables a las Operaciones Efectuadas entre Partes Relacionadas o Vinculadas, del 2 de junio de 2011, así como toda disposición de igual o menor rango que le sean contraria.
