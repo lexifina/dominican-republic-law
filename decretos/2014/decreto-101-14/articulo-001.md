@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 23, del Artículo 1, del Decreto No.367-13, de 18 de diciembre de 2013, para que se lea de la manera siguiente:
+
+“23. a) una porción de terreno de 8,640.00 mts2, dentro del ámbito de la parcela 217-Ref. del Distrito Catastral No.3, de Puerto Plata; b) una porción de terreno de 7,200.00 mts2, dentro del ámbito de la parcela 217-Ref. del Distrito Catastral No.3, de Puerto Plata; c) una porción de terreno de 2,500.00 Mts2, dentro del ámbito de la parcela 217-Ref. del Distrito Catastral No.3, de Puerto Plata; d) la Parcela No.313823378597, de Puerto Plata, propiedad del BANCO CENTRAL DE LA REPUBLICA DOMINICANA.
