@@ -1,0 +1,1 @@
+ARTÍCULO 8.- Los bonos serán libremente negociables en el mercado secundario, bursátil y extrabursátil, que aplique de acuerdo a la legislación donde se suscriba la emisión y en el mercado de negociación de Títulos Valores de Deuda Pública del Ministerio de Hacienda, administrado por la Dirección General de Crédito Público, al cual hace referencia esta ley.
