@@ -1,0 +1,1 @@
+Artículo 44.- Recurso jerárquico. En caso de que el titular catastral no esté de acuerdo con la decisión de la Comisión de Avalúos, podrá interponer, en un plazo de veinte (20) días, contados a partir de la notificación de la decisión, un recurso jerárquico por ante el Ministerio de Hacienda.
