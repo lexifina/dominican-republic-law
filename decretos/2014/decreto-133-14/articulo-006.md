@@ -1,0 +1,1 @@
+Artículo 6.- Se concede el beneficio de la incorporación a la Cooperativa de Producción y Servicios Múltiples Matayaya (COOPROSEMA), con su asiento principal en la calle Salomé Ureña (Centro Comunal Matayaya), San Juan de la Maguana, cuyos estatutos fueron aprobados en asamblea constitutiva celebrada en fecha veintitrés (23) del mes de noviembre del año dos mil trece (2013).
