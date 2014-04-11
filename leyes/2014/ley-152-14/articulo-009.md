@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Los recursos provenientes de esta emisión deberán ser transferidos a la Tesorería Nacional, entidad que deberá ejecutar las estrategias financieras que permitan minimizar el costo de oportunidad (“cost of carry”) que la operación generará.
