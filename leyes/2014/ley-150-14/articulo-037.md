@@ -1,0 +1,1 @@
+Artículo 37.- Acceso a la información catastral. Todo titular catastral podrá acceder a la información de los inmuebles de su propiedad y a la información de datos no protegidos de otros inmuebles contenidos en el sistema de información catastral.
