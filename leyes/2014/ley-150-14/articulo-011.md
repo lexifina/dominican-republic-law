@@ -1,0 +1,1 @@
+Artículo 11.- Pertenencia de los inmuebles. Los inmuebles pueden pertenecer a un propietario o a varios, ya sea en copropiedad o en condominio o poseído por una persona o por varias en común, cuya existencia y elementos esenciales consten en el documento cartográfico del levantamiento.
