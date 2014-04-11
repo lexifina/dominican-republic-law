@@ -1,0 +1,1 @@
+Artículo 1. Se deja sin efecto y sin valor jurídico, el Decreto No 219-12, del 7 de mayo de 2012, que autorizó la transferencia de los terrenos y las instalaciones de la Fortaleza de La Vega, a favor de la Universidad Autónoma de Santo Domingo.
