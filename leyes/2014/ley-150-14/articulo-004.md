@@ -1,0 +1,1 @@
+Artículo 4.- Competencia. Es competencia exclusiva de la Dirección General del Catastro Nacional ejecutar las tareas de formación del Catastro, como órgano rector de la actividad catastral en la República Dominicana.
