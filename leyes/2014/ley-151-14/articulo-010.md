@@ -1,0 +1,1 @@
+ARTÍCULO 10.- El principal y los intereses de los bonos que se emitan por el Ministerio de Hacienda al amparo de esta ley, estarán exentos de cualquier clase de impuestos, derechos, tasas, recargos, arbitrios, honorarios o contribución pública gubernamental o municipal.
