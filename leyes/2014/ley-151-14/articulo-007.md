@@ -1,0 +1,1 @@
+ARTÍCULO 7.- Los bonos serán emitidos en múltiplos que no sean inferiores a Un Mil Dólares Estadounidenses (US$1,000.00) para los bonos denominados en Dólares de Estados Unidos de América y Un Mil Pesos Dominicanos (RD$1,000.00) para los bonos denominados en Pesos Dominicanos.
