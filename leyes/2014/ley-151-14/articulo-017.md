@@ -1,0 +1,1 @@
+ARTÍCULO 17.- Los recursos provenientes de la emisión que se aprueba mediante la presente ley deberán ser transferidos a la Tesorería Nacional Dominicana, entidad que deberá ejecutar las estrategias financieras que permitan minimizar el costo de oportunidad (“cost of carry”) que la operación generará.
