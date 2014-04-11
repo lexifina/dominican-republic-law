@@ -1,0 +1,1 @@
+Artículo 27.- Determinación del valor catastral. La determinación del valor catastral se obtiene aplicando los índices de precios y las normas de valoración establecidas por la Dirección General del Catastro Nacional.
