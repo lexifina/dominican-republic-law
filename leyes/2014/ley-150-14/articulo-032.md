@@ -1,0 +1,1 @@
+Artículo 32.- Emisión de certificación de inscripción catastral. Una vez concluido el proceso de inscripción de un inmueble, la Dirección General del Catastro Nacional expedirá a favor del titular una certificación de inscripción catastral donde consten los datos físicos, jurídicos y económicos del inmueble.
