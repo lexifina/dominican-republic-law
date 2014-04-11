@@ -1,0 +1,1 @@
+Artículo 48.- Suministro de información. Las entidades locales y los órganos de la administración pública suministrarán a la Dirección General del Catastro Nacional las informaciones necesarias para la formación, conservación y actualización del Catastro Nacional.
