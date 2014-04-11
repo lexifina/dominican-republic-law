@@ -1,0 +1,3 @@
+Artículo 2. El Ministerio de Medio Ambiente y Recursos Naturales deberá asumir, de forma inmediata, la administración y manejo del área descrita anteriormente y promover que los terrenos que comprenden el Parque Ecológico Profesor Eugenio de Jesús Marcano y los terrenos declarados de utilidad pública mediante el Decreto No.540-11, del 31 de agosto de 2011, sean integrados para la creación del “Jardín Botánico de Santiago”,
+
+donde se conserven las especies botánicas, los bancos de germoplasma y el material genético de la zona, los cuales tienen un valor incalculable para la flora y la fauna dominicanas.
