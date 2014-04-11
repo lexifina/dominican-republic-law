@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, para que dependiendo de las condiciones financieras de los mercados internos y externos, pueda disponer la colocación en Pesos Dominicanos o en dólares de Estados Unidos de América, de una parte del monto total de la presente emisión en los mercados internacionales.
