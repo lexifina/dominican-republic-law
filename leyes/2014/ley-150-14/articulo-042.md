@@ -1,0 +1,1 @@
+Artículo 42.- Instancias para recurrir. Para los casos de objeción sobre la valoración de un inmueble, tanto en el proceso de formación como en el de actualización, el interesado podrá interponer un recurso de reconsideración, jerárquico o administrativo, según el caso.

@@ -1,0 +1,1 @@
+Artículo 33.- Efectos de la inscripción del inmueble. La inscripción de un inmueble en la Dirección General del Catastro Nacional no establece el derecho de propiedad del titular catastral, pero puede ser usado en el proceso de saneamiento y adjudicación de los derechos de propiedad.
