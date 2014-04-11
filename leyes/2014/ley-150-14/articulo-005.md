@@ -1,0 +1,1 @@
+Artículo 5.- Función del catastro. La Dirección General del Catastro Nacional es un órgano de carácter nacional, dependiente del Ministerio de Hacienda, que tiene como función realizar el inventario de todos los bienes inmuebles del país, con sus características físicas, jurídicas y económicas, organizada de acuerdo con esta ley.

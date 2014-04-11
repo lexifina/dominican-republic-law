@@ -1,0 +1,1 @@
+Artículo 38.- Datos protegidos. Se consideran datos protegidos los nombres y los apellidos, la razón social, la cédula de identidad y electoral u otro documento de identificación personal, el domicilio y la residencia del titular catastral, así como el valor catastral de los inmuebles inscritos en el Catastro Nacional.
