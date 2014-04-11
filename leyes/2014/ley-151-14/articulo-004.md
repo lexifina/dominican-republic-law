@@ -1,0 +1,1 @@
+ARTÍCULO 4.- La forma de colocación y adjudicación de la Oferta Primaria de bonos será mediante las condiciones normalmente utilizadas en los mercados externos o de acuerdo a la legislación en la que se suscriba la emisión.
