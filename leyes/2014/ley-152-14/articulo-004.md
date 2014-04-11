@@ -1,0 +1,1 @@
+ARTÍCULO 4.- El monto de la emisión de los Títulos Valores que se aprueba por la presente ley estará determinado por la modalidad de colocación de los mismos que establezca el Ministro de Hacienda, mediante el correspondiente acto administrativo.
