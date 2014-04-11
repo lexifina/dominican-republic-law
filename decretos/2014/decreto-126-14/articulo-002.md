@@ -1,0 +1,3 @@
+Artículo 2. Se modifica el Numeral 7, del Artículo 1, del Decreto No.333-13, de 10 de diciembre de 2013, para que se lea de la manera siguiente:
+
+“7. Una porción de terreno con una extensión superficial de cinco mil metros cuadrados (5,000.00 mts2), ubicada en el Solar No.2, Porción B, del Distrito Catastral No.6, del municipio Villa Vásquez, provincia Montecristi, República Dominicana, provista del correspondiente Certificado de Título No.79, propiedad de los señores MARIA ROSA CONDE RUBIO, AMADEA ELENA CONDE RUBIO, EMILIO NARCISO CONDE RUBIO, LUIS MANUEL CONDE RUBIO, MANUEL EDUARDO RUBIO CRISTOFORIS, GINA ROSA RUBIO CRISTOFORIS Y RICARDO MANUEL RUBIO CRISTOFORIS y MARIA RUBIO POLANCO Y ANGEL RUBIO POLANCO”.
