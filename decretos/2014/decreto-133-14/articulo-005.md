@@ -1,0 +1,1 @@
+Artículo 5.- Se concede el beneficio de la incorporación a la Cooperativa Agropecuaria y Servicios Múltiples Ganadero de Jimani (COOPAGAJI), con su asiento principal en la calle Mella # 25, Jimani, provincia Independencia, cuyos estatutos fueron aprobados en asamblea constitutiva celebrada en fecha siete (07) del mes de febrero del año dos mil catorce (2014).
