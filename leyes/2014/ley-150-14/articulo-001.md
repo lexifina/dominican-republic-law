@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto regular la formación, la conservación y la actualización del inventario de todos y cada uno de los bienes inmuebles del país en sus aspectos físico, económico y jurídico. Estas operaciones se declaran de interés público.
