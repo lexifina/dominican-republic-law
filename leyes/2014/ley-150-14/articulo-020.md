@@ -1,0 +1,3 @@
+Artículo 20.- Reglamento de los procedimientos de formación. Los procedimientos de formación del Catastro Nacional, tanto de manera individual como de manera colectiva y sectorial, se establecerán en el reglamento de aplicación de la ley.
+
+Párrafo.- Cuando la Dirección General del Catastro Nacional realice el proceso de formación y de actualización del catastro en un municipio, notificará por escrito con acuse de recibo a los titulares catastrales de la localidad el resultado de los indicados procesos, quienes tendrán un plazo de quince (15) días para presentar la solicitud de corrección de cualquier error material.
