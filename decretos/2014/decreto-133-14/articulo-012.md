@@ -1,0 +1,1 @@
+Artículo 12.- Se concede el beneficio de la incorporación a la Cooperativa Agropecuaria y Servicios Múltiples Productores de Bahoruco (COOPROBA), con su asiento principal en la calle Apolinar Perdomo # 1, Neyba, Bahoruco, cuyos estatutos fueron aprobados en asamblea constitutiva celebrada en fecha primero (1) del mes de septiembre del año dos mil trece (2013).
