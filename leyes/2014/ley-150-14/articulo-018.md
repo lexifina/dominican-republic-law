@@ -1,0 +1,1 @@
+Artículo 18.- Parámetros para la formación. La Dirección General del Catastro Nacional iniciará el proceso de formación del catastro de acuerdo a la división político territorial del país, realizando el levantamiento de las informaciones de todos los inmuebles.
