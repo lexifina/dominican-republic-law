@@ -1,0 +1,1 @@
+Artículo 28.- Normas y procedimientos técnicos de valoración. La Dirección General del Catastro Nacional, mediante resolución, establecerá las normas y los procedimientos técnicos de valoración catastral para todo el país.
