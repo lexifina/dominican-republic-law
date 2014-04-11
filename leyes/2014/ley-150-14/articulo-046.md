@@ -1,0 +1,1 @@
+Artículo 46.- Colaboración. Toda persona natural o jurídica, pública o privada, colaborará con los datos y las informaciones que requiera la Dirección General del Catastro Nacional para la formación y mantenimiento del catastro.
