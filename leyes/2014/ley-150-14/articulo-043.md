@@ -1,0 +1,1 @@
+Artículo 43.- Comisión de avalúos. La Dirección General del Catastro Nacional designará una Comisión de Avalúos, que tendrá a su cargo conocer y decidir sobre cualquier recurso de reconsideración que presente un propietario sobre el valor asignado a su inmueble. La Comisión rendirá su informe en un plazo de quince (15) días, manteniendo o modificando el referido valor.
