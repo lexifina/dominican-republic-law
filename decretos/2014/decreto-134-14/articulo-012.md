@@ -1,0 +1,5 @@
+ARTÍCULO 12. Los recursos asignados a los programas y los proyectos prioritarios con apropiaciones presupuestarias protegidas deberán estar incluidos en el Presupuesto Plurianual y en el Proyecto de Ley de Presupuesto General del Estado, así como en los proyectos de presupuestos municipales, cuando se trate de programas y proyectos ejecutados con base en la modalidad de cofinanciamiento entre el gobierno nacional y un ayuntamiento o junta de distrito.
+
+PÁRRAFO I: Los programas y los proyectos prioritarios y protegidos contemplados en el PNPSP tienen garantizadas las apropiaciones presupuestarias previstas en los presupuestos anuales, y deberán tener prioridad en la programación de cuotas de compromisos y pagos, salvo que se dieran las circunstancias previstas en los artículos 44 y 45, de la Ley Orgánica No.423-06, de Presupuesto para el Sector Público.
+
+PÁRRAFO II: El Ministerio de Hacienda gestionará el establecimiento de un régimen especial que facilite la ejecución presupuestaria de los programas y los proyectos protegidos.
