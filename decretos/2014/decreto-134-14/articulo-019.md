@@ -1,0 +1,1 @@
+ARTÍCULO 19. Cada organismo responsable deberá desarrollar estudios y análisis para la generación de nuevos conocimientos que permitan avanzar en la aplicación de la política transversal correspondiente.
