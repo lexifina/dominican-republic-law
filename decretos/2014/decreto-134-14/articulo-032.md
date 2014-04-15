@@ -1,0 +1,1 @@
+ARTÍCULO 32. Los representantes de las fuerzas económicas, sociales y laborales que han de intervenir en el proceso de concertación de un pacto deberán ser designados por los órganos de conducción de las respectivas fuerzas. En todos los casos, deberá designarse un titular y un suplente.
