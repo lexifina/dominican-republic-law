@@ -1,0 +1,1 @@
+ARTÍCULO 21. La descripción, metodología de cálculo y fuente de información de los indicadores, que ordena establecer el Párrafo del Artículo 18, de la Ley No.1-12, se presentan en el Título V, del presente Reglamento.
