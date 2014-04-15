@@ -1,0 +1,7 @@
+ARTÍCULO 4. El MEPyD, como órgano rector del Sistema Nacional de Planificación e Inversión Pública, es el responsable de certificar que los objetivos, las políticas, las metas y los indicadores, incluidos en los planes estratégicos sectoriales, institucionales, regionales, provinciales y municipales son consistentes con la Visión de la Nación a Largo Plazo, los Objetivos, las Líneas de Acción, los Indicadores y las Metas de la END 2030, así como con las prioridades de la gestión de gobierno plasmadas en el Plan Nacional Plurianual del Sector Público (PNPSP).
+
+PÁRRAFO I: Todas las instituciones públicas deben presentar sus planes estratégicos sectoriales e institucionales y los planes regionales, provinciales y municipales, de acuerdo a las normas, metodologías y calendarios que dicte el MEPyD.
+
+PÁRRAFO II: Los órganos rectores de las políticas transversales, indicados en el Capítulo IV del presente Reglamento, certificarán que en los planes estratégicos sectoriales, institucionales y regionales está debidamente incorporada la respectiva política transversal.
+
+PÁRRAFO III: Aquellas instituciones que a la fecha cuentan con planes estratégicos sectoriales e institucionales elaborados con metodologías diferentes a las establecidas por el MEPyD, deberán asegurar la provisión, en formatos compatibles, de todas las informaciones requeridas para la elaboración del PNPSP y sus actualizaciones.
