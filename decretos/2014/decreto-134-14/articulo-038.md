@@ -1,0 +1,1 @@
+ARTÍCULO 38. En el mes de mayo, el Poder Ejecutivo identificará las recomendaciones emanadas de la Reunión Anual de Seguimiento, las cuales serán incorporadas a los lineamientos para la actualización del Plan Nacional Plurianual del Sector Público.
