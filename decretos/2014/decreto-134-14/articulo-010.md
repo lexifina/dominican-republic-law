@@ -1,0 +1,3 @@
+ARTÍCULO 10. Las propuestas referidas en el artículo precedente serán compatibilizadas por el Ministerio de Economía, Planificación y Desarrollo, tomando en consideración el marco financiero a mediano plazo, establecido por el Ministerio de Hacienda, la coherencia intersectorial y el grado de consistencia, con los objetivos de la END 2030, y los lineamientos para la elaboración y actualización del PNPSP.
+
+PÁRRAFO: El Ministerio de Economía, Planificación y Desarrollo, a través del Viceministerio de Planificación, verificará el cumplimiento de los requisitos para que un programa o proyecto sea considerado prioritario, tal como lo prevén los artículos 7 y 8, del presente Reglamento, y emitirá la certificación correspondiente.
