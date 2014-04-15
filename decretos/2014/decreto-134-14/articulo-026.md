@@ -1,0 +1,1 @@
+ARTÍCULO 26. Las solicitudes de cambio de indicadores y metas deberán ser presentadas a consideración del Ministerio de Economía, Planificación y Desarrollo y de la Oficina Nacional de Estadística, para fines de revisión de pertinencia técnica y factibilidad, con una antelación mínima de 60 días antes de la Reunión Anual de Revisión de la END 2030.
