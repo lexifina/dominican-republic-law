@@ -1,0 +1,1 @@
+ARTÍCULO 9. Cada ministerio propondrá, para su ámbito y para sus organismos incorporados o adscritos, los programas y proyectos prioritarios a ser incluidos en el Plan Nacional Plurianual del Sector Público, siguiendo los criterios y las metodologías mencionadas en el Artículo 7 del presente Reglamento.
