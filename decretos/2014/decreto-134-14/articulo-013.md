@@ -1,0 +1,1 @@
+ARTÍCULO 13. En el PNPSP se establecerán los programas y los proyectos dirigidos a atacar problemas de naturaleza intersectorial, identificando la producción de bienes y servicios, a cargo de cada una de las instituciones participantes.

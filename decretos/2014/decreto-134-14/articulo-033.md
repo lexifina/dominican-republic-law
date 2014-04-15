@@ -1,0 +1,1 @@
+ARTÍCULO 33. El Poder Ejecutivo, en acuerdo con el CES, invitará a la mesa de discusión a aquellos sectores que no estén representados de manera directa en el CES, pero que tienen injerencia directa en el tema objeto de concertación.
