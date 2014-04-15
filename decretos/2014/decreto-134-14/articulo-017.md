@@ -1,0 +1,1 @@
+ARTÍCULO 17. Las instituciones ejecutoras de planes, programas y proyectos deberán indicar de forma explícita la incorporación de las prioridades y directrices de las políticas transversales, lo que será verificado por el organismo responsable; asimismo, deberán informar a dicho organismo de su cumplimiento.
