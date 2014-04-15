@@ -1,0 +1,1 @@
+ARTÍCULO 29. El Ministerio de la Presidencia definirá los organismos del Poder Ejecutivo responsables de coordinar los Comités de Trabajo que se establezcan para el cumplimiento de los compromisos asumidos por el Estado.
