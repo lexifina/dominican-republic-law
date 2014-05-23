@@ -1,0 +1,1 @@
+Artículo 3.- Excepción. Quedan excluidos del beneficio de lo dispuesto en los artículos anteriores los registros instrumentados con falsedad de datos, suplantación de identidad, o cualquier otro hecho que configure el delito de falsedad en escritura pública, siempre y cuando el hecho le sea imputable directamente al beneficiario.
