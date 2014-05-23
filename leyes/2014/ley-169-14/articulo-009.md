@@ -1,0 +1,1 @@
+Artículo 9.- Falsedades. La falsedad en que incurra una persona al realizar una solicitud de registro de extranjero, en nombre propio o en su condición de padre, ascendiente, colateral privilegiado o tutor, o en el procedimiento de naturalización especial, será castigada con pena de reclusión de dos (2) a cinco (5) años y multas de diez (10) a veinte (20) salarios mínimos.
