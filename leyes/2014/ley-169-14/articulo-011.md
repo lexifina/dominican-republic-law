@@ -1,0 +1,1 @@
+Artículo 11.- Vigencia. Lo establecido en los capítulos II y III de esta ley estará vigente mientras dure la ejecución del Plan Nacional de Regularización de extranjeros en situación migratoria irregular.
