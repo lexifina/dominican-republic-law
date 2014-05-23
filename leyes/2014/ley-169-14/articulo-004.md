@@ -1,0 +1,1 @@
+Artículo 4.- Cédula de Identidad. La Junta Central Electoral dispondrá que las personas beneficiarias de este régimen especial, a las que en el pasado se les haya expedido cédulas de identidad y electoral sean dotadas del mismo documento con su numeración anterior, y a los que no hayan tenido este documento, se les otorgará.
