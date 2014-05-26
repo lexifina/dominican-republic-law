@@ -1,0 +1,1 @@
+ARTÍCULO 10. Se traspasa la pensión otorgada por el Estado dominicano al señor Raimundo Silverio Ventura, a favor de la señora Ana Delia Barclay Cueto de Silverio, portadora de la Cédula de Identidad y Electoral No.040-0000499-6.
