@@ -1,0 +1,1 @@
+Artículo 1. Se modifica el Artículo 2 del Decreto No. 146-95, del 25 de junio del 1995, a los fines de incluir a los terrenos de "EXCEL BOCA CHICA ZONA FRANCA INDUSTRIAL, las parcelas Nos. 479-D-21, con un área de 3,000.00 Mts2 y la Parcela No. 479-D-22, con un área de 3,000.00 Mts2.
