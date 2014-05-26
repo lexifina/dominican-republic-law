@@ -1,0 +1,1 @@
+ARTÍCULO 17. Se traspasa la pensión otorgada por el Estado dominicano a la señora Altagracia Deschamps F. de Molina, a favor del señor Leandro Alberto Peláez Deschamps, portador de la Cédula de Identidad y Electoral No.001-0020388-4.
