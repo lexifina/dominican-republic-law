@@ -1,0 +1,1 @@
+ARTICULO 1. Se crea la Mesa de Competitividad Nacional, integrada tanto por el sector público como por el privado, con el objetivo de dar seguimiento y de velar de forma coordinada la implementación de reformas que coadyuven, como meta principal, a elevar significativamente la competitividad y mejorar el clima de negocios en la República Dominicana para el 2016.
