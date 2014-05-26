@@ -1,0 +1,1 @@
+ARTÍCULO 20. Estas pensiones serán pagadas con cargo al Fondo de Pensiones y Jubilaciones de la Ley de Presupuesto General del Estado, y las mismas serán ejecutadas por la Dirección General de Jubilaciones y Pensiones a Cargo del Estado, del Ministerio de Hacienda.
