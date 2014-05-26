@@ -1,0 +1,1 @@
+ARTÍCULO 1. El Ministerio de Economía, Planificación y Desarrollo (MEPyD) queda incorporado como Miembro de la Mesa Interinstitucional de Seguimiento a las Propuestas del Segundo Congreso de la Industria Dominicana.
