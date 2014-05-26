@@ -1,0 +1,1 @@
+ARTÍCULO 33. Una vez analizados los argumentos que se exponen en el recurso y los documentos aportados, el CEI-RD y el CNZFE procederán a ratificar o revocar la decisión recurrida, en un plazo no mayor de diez días laborales.
