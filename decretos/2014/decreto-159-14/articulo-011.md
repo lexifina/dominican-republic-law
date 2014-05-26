@@ -1,0 +1,1 @@
+ARTÍCULO 11. Se traspasa la pensión otorgada por el Estado dominicano al señor Ramón Hernández Hernández, a favor de la señora María Estevanía Pérez Martínez de Hernández, portadora de la Cédula de Identidad y Electoral No.001-0054359-4.
