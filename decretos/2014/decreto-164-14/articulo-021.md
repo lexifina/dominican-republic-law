@@ -1,0 +1,3 @@
+ARTÍCULO 21. Los beneficiarios del Registro Nacional para el Comercio y Exportación de Desperdicios de Metales, que cierren o cesen en sus operaciones, deberán notificar, por escrito, según corresponda, al CEI-RD, la decisión, en un plazo no mayor de 10 días, a partir del cierre o cese de sus operaciones.
+
+PÁRRAFO: En el caso de que el beneficiario del Registro Nacional para el Comercio y Exportación de Desperdicios de Metales se encuentre amparado bajo el Régimen de Zonas Francas, deberá hacer la notificación del cierre de sus operaciones, de conformidad con lo dispuesto en el Artículo 44, y Párrafo, de la Ley No.8-90, sobre Zonas Francas.

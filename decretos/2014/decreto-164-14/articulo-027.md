@@ -1,0 +1,1 @@
+ARTÍCULO 27. El CEI-RD y el CNZFE, en su calidad de reguladores, tendrán la facultad de suspender, de manera provisional, el permiso de exportación a las personas físicas o jurídicas que incurran en violación a las disposiciones contempladas en la Ley No.110-13, y en su Reglamento de Aplicación.
