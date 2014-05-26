@@ -1,0 +1,1 @@
+ARTÍCULO 18. En virtud de lo que establece el Párrafo III, del Artículo 7 de la Ley No.110-13, el CEI-RD y el CNZFE, en sus respectivas competencias, podrán establecer las tarifas o las contribuciones correspondientes para la formalización del registro. Dichas tarifas podrán ser revisadas anualmente por cada institución.
