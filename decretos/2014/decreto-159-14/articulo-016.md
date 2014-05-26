@@ -1,0 +1,1 @@
+ARTÍCULO 16. Se traspasa la pensión otorgada por el Estado dominicano a la señora Mercedes Suncar, a favor del señor José Ramón Honrado Jiménez, portador de la Cédula de Identidad y Electoral No.001-0017790-6.
