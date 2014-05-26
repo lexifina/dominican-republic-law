@@ -1,0 +1,1 @@
+ARTÍCULO 18. Se traspasa la pensión otorgada por el Estado dominicano al señor Antonio de Jesús Morel, a favor de la señora Tomasina Eponima Rodríguez Peña de Morel, portadora de la Cédula de Identidad y Electoral No.045-0007220-4.
