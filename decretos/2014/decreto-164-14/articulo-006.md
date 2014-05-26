@@ -1,0 +1,1 @@
+ARTÍCULO 6. El Consejo Nacional de Registro para el Comercio y Licencias de Exportación de Materiales Ferrosos y No Ferrosos fungirá como órgano consultivo sobre aspectos relacionados a la operatividad de la Ley No.110-13, y el presente Reglamento.
