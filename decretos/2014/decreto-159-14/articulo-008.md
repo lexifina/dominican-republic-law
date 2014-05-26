@@ -1,0 +1,1 @@
+ARTÍCULO 8. Se traspasa la pensión otorgada por el Estado dominicano al señor José del Carmen Batista Concepción, a favor de la señora Miledis Altagracia Concepción Reinoso de Batista, portadora de la Cédula de Identidad y Electoral No.001-0771682-1, y la misma se eleva a la suma de treinta mil pesos dominicanos con 00/100 (RD$30,000.00) mensuales.

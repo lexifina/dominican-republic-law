@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se traspasa la pensión otorgada por el Estado dominicano al señor Piro Marcelino Almonte, a favor de la señora Miguelina Peguero O de Almonte, portadora de la Cédula de Identidad y Electoral No.001-0873490-6.
