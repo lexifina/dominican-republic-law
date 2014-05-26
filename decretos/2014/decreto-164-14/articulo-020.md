@@ -1,0 +1,1 @@
+ARTÍCULO 20. El Registro Nacional para el Comercio y la Exportación de Desechos de Metales tendrá un período de vigencia de un (1) año, renovable. La solicitud de Renovación del Registro Nacional de Comercio y Exportación de Metales se deberá solicitar con 30 días de antelación al vencimiento del mismo, en cumplimiento con los requisitos del Artículo 15 del presente Reglamento.
