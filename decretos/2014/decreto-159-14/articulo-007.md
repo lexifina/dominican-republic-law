@@ -1,0 +1,1 @@
+ARTÍCULO 7. Se traspasa la pensión otorgada por el Estado dominicano al señor Vetilio Antonio Suncar Rojas, a favor de la señora Marina Yolanda Moloon Bou, portadora de la Cédula de Identidad y Electoral No.001-0034520-6.
