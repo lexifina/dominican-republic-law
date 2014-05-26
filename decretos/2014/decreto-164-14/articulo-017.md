@@ -1,0 +1,1 @@
+ARTÍCULO 17. Los tres tipos de registros establecidos en el Artículo 12 del presente Reglamento, tendrán un período de vigencia de un (1) año renovable, cuya solicitud de renovación se debe realizar con un mínimo de 30 días de antelación al vencimiento de la misma.
