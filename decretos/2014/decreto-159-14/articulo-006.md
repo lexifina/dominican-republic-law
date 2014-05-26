@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se traspasa la pensión otorgada por el Estado dominicano al señor Luis Báez Rivera, a favor de la señora Carmen Aura Durán, portadora de la Cédula de Identidad y Electoral No.224-0078235-9.
