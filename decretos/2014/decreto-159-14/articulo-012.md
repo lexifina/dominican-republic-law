@@ -1,0 +1,1 @@
+ARTÍCULO 12. Se traspasa la pensión otorgada por el Estado dominicano al señor Francisco Antonio Alejo Mejía, a favor de la señora María Rosario Sanz Gómez de Alejo, portadora de la Cédula de Identidad y Electoral No.001-0168957-8.
