@@ -1,0 +1,1 @@
+ARTÍCULO 9. El Registro Nacional para el Comercio y la Exportación de Desperdicios de Metales estará a cargo del Centro de Exportación e Inversión de la República Dominicana (CEI-RD), quien tendrá la responsabilidad de emitir y entregar dichos registros, con lo cual se reputarán válidos y efectivos, sin necesidad de requisitos adicionales.
