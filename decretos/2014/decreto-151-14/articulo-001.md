@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Queda derogado el Decreto número 184-00, del 4 de mayo del año 2000, que pone a disposición de las Fuerzas Armadas una porción de terreno correspondiente al Proyecto La Cruz de Manzanillo, propiedad del Estado dominicano.
