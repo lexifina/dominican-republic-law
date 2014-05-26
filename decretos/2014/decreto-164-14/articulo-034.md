@@ -1,0 +1,1 @@
+ARTÍCULO 34. La decisión emitida por el CEI-RD, como resultado del recurso de reconsideración está sujeta a un recurso contencioso-administrativo, ante el Tribunal Superior Administrativo y la decisión emitida por el CNZFE, como resultado del recurso de reconsideración, está sujeta a un recurso jerárquico, ante el Ministerio de Industria y Comercio.
