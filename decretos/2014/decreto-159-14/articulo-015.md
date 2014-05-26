@@ -1,0 +1,1 @@
+ARTÍCULO 15. Se traspasa la pensión otorgada por el Estado dominicano a la señora Pía Antonia Rodríguez López, a favor del señor Danilo Omar Goris Rodríguez, portador de la Cédula de Identidad y Electoral No.001-0158202-1.
