@@ -1,0 +1,1 @@
+ARTÍCULO 25. Conforme a los procedimientos establecidos en el Código Penal dominicano, en caso de verificar, el CEI-RD o el CNZFE, que las empresas se encuentran operando sin contar con su debido Registro, tomarán las medidas de lugar y pondrán a disposición del Ministerio Público, el caso de que se trate.
