@@ -1,0 +1,1 @@
+ARTÍCULO 14. Se traspasa la pensión otorgada por el Estado dominicano al señor José Altagracia Salvador, a favor de la señora Eleonsa Sánchez, portadora de la Cédula de Identidad y Electoral No.108-0002694-9.
