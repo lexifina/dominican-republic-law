@@ -1,0 +1,1 @@
+ARTÍCULO 31. Las decisiones adoptadas por el CEI-RD y el CNZFE serán objeto de recurso de reconsideración, el cual se presentará por escrito ante la institución de que se trate, en un plazo de diez días laborales, contado a partir de la fecha de notificación de la decisión adoptada.
