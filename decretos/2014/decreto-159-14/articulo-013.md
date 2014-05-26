@@ -1,0 +1,1 @@
+ARTÍCULO 13. Se traspasa la pensión otorgada por el Estado dominicano al señor Rafael Augusto Sánchez Molano, a favor de la señora Virginia Nereyda Inoa Peña de Sánchez, portadora de la Cédula de Identidad y Electoral No.001-0163475-4.

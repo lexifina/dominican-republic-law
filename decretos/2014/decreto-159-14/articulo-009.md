@@ -1,0 +1,1 @@
+ARTÍCULO 9. Se traspasa la pensión otorgada por el Estado dominicano a la señora Blanca Margarita De Los Santos Manzano, a favor de la señora Carmen Alejandra Manzano De los Santos, portadora de la Cédula de Identidad y Electoral No.001-10198926.
