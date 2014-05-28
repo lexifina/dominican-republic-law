@@ -1,0 +1,1 @@
+ARTÍCULO 29. El Patronato y la Administración llegarán a los acuerdos pertinentes en relación a la administración e inversión de dichos fondos. En casos urgentes, el Administrador podrá tomar las medidas pertinentes, a reserva de convocar al Patronato y rendir cuentas.
