@@ -1,0 +1,1 @@
+ARTÍCULO 11. Todo beneficiario o usufructuario de locales comerciales y de oficinas gubernamentales tendrá que contar con la aprobación por mayoría absoluta de los miembros que conforman el Patronato para poder transferir sus derechos de usufructo respecto al local que ocupe.
