@@ -1,0 +1,1 @@
+ARTÍCULO 25. El presupuesto anual de gastos, sometido por el Administrador de la Plaza, tomará en consideración la cuota contributiva a cargo de los beneficiarios o usufructuarios, según la unidad que ocupen, considerando los gastos e ingresos por partidas que se estimen procedentes.
