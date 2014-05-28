@@ -1,0 +1,1 @@
+ARTÍCULO 20. Todo beneficiario o usufructuario tiene la obligación de asistir a las reuniones ordinarias y extraordinarias a las cuales se le invite, y tendrá el derecho de exponer y defender su punto de vista sobre los temas a tratar.
