@@ -1,0 +1,1 @@
+ARTÍCULO 19. En caso de que el beneficiario o usufructuario de un local esté ausente y se produzca cualquier siniestro o eventualidad, que se origine o que afecte sus propiedades o las de los demás, el Administrador podrá entrar en el local a fin de tomar las medidas que en el momento se consideren oportunas.
