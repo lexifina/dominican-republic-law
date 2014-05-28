@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se considerará que hay quórum para celebrar las reuniones del Patronato cuando asista la mayoría absoluta de sus miembros. Las decisiones serán adoptadas por mayoría absoluta de los miembros del Patronato; es decir, en la composición actual, con el voto favorable de por lo menos tres (3) de sus miembros.
