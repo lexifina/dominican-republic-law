@@ -1,0 +1,1 @@
+ARTÍCULO 16. Las obras realizadas por los usufructuarios en el interior de sus unidades funcionales, serán hechas a su cargo, debiendo comunicarlas o solicitarlas previamente por escrito al Administrador, a fin de obtener si fuere pertinente, la correspondiente autorización del Patronato.
