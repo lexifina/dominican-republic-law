@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Patronato de la Plaza Comercial y Oficinas Gubernamentales Juan Pablo Duarte, encargado de la administración, la operación y el mantenimiento de dicha plaza, ubicada en el municipio de San Francisco de Macorís, provincia Duarte.
