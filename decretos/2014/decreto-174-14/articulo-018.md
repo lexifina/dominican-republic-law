@@ -1,0 +1,1 @@
+ARTÍCULO 18. Todo beneficiario o usufructuario tiene la obligación de permitir la entrada al local que ocupe, de las personas encargadas de realizar trabajos de interés común, sea que afecten los bienes comunes o las unidades vecinas. Estas deberán ser realizadas con la mayor celeridad y cuidado, a fin de evitar dificultades o molestias a los ocupantes.
