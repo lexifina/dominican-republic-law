@@ -1,0 +1,1 @@
+ARTÍCULO 13. Cada beneficiario o usufructuario es responsable de la conservación, mantenimiento, operación y reparación del local que ocupe, no pudiendo hacer innovaciones o modificaciones que afecten la seguridad o estética del inmueble, ni perturbar la paz de los demás beneficiarios o usufructuarios, para lo cual, en todo caso, será supervisado por el Administrador.
