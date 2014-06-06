@@ -1,0 +1,1 @@
+ARTÍCULO 10. Acceso por parte de personas con discapacidad. El SISTEMA 9-1-1 deberá contar con la tecnología y el personal capacitado en aras de garantizar el acceso al Sistema de personas con discapacidad, a través de las alternativas de comunicación existentes. _________________________________________________________________________
