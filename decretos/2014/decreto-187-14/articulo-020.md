@@ -1,0 +1,1 @@
+ARTÍCULO 20. Acceso a las imágenes de vídeo vigilancia. Los operadores del SISTEMA 9-1-1 podrán tener a su disposición, el acceso a las imágenes captadas por la red de cámaras de video vigilancia gestionadas por el Ministerio Público y la Policía Nacional, con la finalidad de facilitar la respuesta a las solicitudes de atención a emergencias.

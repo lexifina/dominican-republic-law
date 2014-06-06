@@ -1,0 +1,1 @@
+ARTÍCULO 30. Persecución penal. El Director Ejecutivo informará al Ministerio Público, sin demora innecesaria, sobre cualquier hecho que pueda constituir una infracción penal. Al dar la información deberá suministrar todos los datos recibidos por el SISTEMA 9-1-1. CAPÍTULO IX DISPOSICIONES FINALES, DEROGATORIAS Y TRANSITORIAS
