@@ -1,0 +1,1 @@
+ARTÍCULO 32. Transitorio. La puesta en marcha del SISTEMA 9-1-1, para dar cobertura a todo el territorio nacional, se estará implementando por etapas y de manera progresiva e iniciará con el Gran Santo Domingo.
