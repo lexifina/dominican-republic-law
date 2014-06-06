@@ -1,0 +1,1 @@
+ARTÍCULO 5. Competencia del SISTEMA 9-1-1 en el Tratamiento de Emergencias. Al SISTEMA 9-1-1 le compete la recepción de solicitudes de atención a emergencia y su tramitación, cuando proceda, a las instituciones de respuesta correspondientes.
