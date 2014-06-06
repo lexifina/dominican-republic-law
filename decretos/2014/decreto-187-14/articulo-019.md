@@ -1,0 +1,1 @@
+ARTÍCULO 19. Centro de Contacto. En el SISTEMA 9-1-1 habrá un Centro de Contacto que estará compuesto por el Centro de Recepción y el Centro de Despacho. PÁRRAFO: El Consejo del SISTEMA 9-1-1 reglamentará la organización y el funcionamiento del Centro de Contacto y sus dependencias.
