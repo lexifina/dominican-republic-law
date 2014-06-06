@@ -1,0 +1,1 @@
+ARTÍCULO 15. Adopción de decisiones. Las decisiones del Consejo del SISTEMA 9-1-1 serán válidas con el voto favorable de la mayoría de los presentes en la reunión. En caso de empate, decidirá el voto del Presidente del Consejo del SISTEMA 9-1-1.
