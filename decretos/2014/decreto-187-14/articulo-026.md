@@ -1,0 +1,1 @@
+ARTÍCULO 26. Obligación de respuesta. Las instituciones de respuesta y apoyo vinculadas al SISTEMA 9-1-1, están obligadas a atender las situaciones de emergencias, de conformidad con sus protocolos de operación y respetando lo convenido en los acuerdos de compromisos suscritos con el SISTEMA 9-1-1. _________________________________________________________________________
