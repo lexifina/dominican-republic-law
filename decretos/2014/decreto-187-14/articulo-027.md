@@ -1,0 +1,1 @@
+ARTÍCULO 27. Obligaciones del personal. El personal de las instituciones de repuesta y apoyo, vinculadas al SISTEMA 9-1-1, desempeñará sus funciones con estricto apego a las normas operativas y éticas propias de su institución, así como al Código de Normas Éticas, al Manual de Operaciones y Seguridad del SISTEMA 9-1-1 y al acuerdo de compromiso suscrito por su institución.

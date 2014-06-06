@@ -1,0 +1,1 @@
+ARTÍCULO 6. Competencia de las Instituciones de Respuesta. De conformidad con las normas que rigen su funcionamiento, a las instituciones de respuesta que apoyan al SISTEMA 9-1-1, les corresponde gestionar el despacho y la respuesta a las emergencias que les sean tramitadas. CAPÍTULO III DEL ACCESO AL SISTEMA 9-1-1
