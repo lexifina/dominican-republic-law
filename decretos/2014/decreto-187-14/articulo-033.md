@@ -1,0 +1,1 @@
+ARTÍCULO 33. Transitorio. El Ministerio de Interior y Policía, de conformidad con lo dispuesto por la Ley No.140-13, a partir del mes de septiembre del año 2016, deberá contemplar en su presupuesto anual los costos propios del mantenimiento del SISTEMA 9- 1-1.
