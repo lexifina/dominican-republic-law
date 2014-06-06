@@ -1,0 +1,1 @@
+ARTÍCULO 34. Transitorio. Las empresas prestadoras de servicios de telecomunicaciones tendrán que adecuar su plataforma tecnológica a lo dispuesto en la Ley No.140-13 y el presente Reglamento, con carácter obligatorio, a más tardar el 31 de agosto de 2014.
