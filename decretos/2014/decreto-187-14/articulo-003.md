@@ -1,0 +1,1 @@
+ARTÍCULO 3. Alcance del Sistema. El SISTEMA 9-1-1 es el órgano encargado, en el ámbito nacional, de gestionar la recepción de solicitudes de atención a emergencias y de apoyar la coordinación de la respuesta ante las mismas. Ante la ocurrencia de desastres, se integra a los organismos responsables de coordinar la respuesta.

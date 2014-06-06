@@ -1,0 +1,1 @@
+ARTÍCULO 24. Información reservada. Los datos producidos por el SISTEMA 9-1-1, se consideran información reservada, y se pueden obtener a solicitud del Ministerio Público, a raíz de una investigación penal, sin perjuicio de lo que disponen los artículos 26, 27, 28 y 29, de la Ley No.200-04, del 28 de julio de 2004, General de Libre Acceso a la Información Pública.
