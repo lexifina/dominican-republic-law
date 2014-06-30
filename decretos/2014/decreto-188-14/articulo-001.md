@@ -1,0 +1,1 @@
+Artículo 1. Objeto. El presente Decreto tiene por objeto definir y establecer los principios y las normas generales que servirán de pautas a las Comisiones de Veeduría Ciudadana para observar, vigilar y monitorear los procesos de compras y contrataciones que se realicen en las instituciones donde fueren integradas.
