@@ -1,0 +1,1 @@
+Artículo 5. Las empresas que se establezcan en la ZONA FRANCA INDUSTRIAL Y DE SERVICIOS NORTE INFIESTO, una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de los incentivos y las exenciones contenidas en las leyes, los decretos y los reglamentos vigentes, y de aquellos que pudiesen establecerse en el futuro.
