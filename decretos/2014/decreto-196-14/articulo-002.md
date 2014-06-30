@@ -1,0 +1,1 @@
+Artículo 2. El presente aporte de capital se realiza a favor del Banco Nacional de Fomento de la Vivienda y la Producción (BNV), bajo la condición de que éste proceda con recursos propios y de socios privados a ejecutar un proyecto inmobiliario y de desarrollo urbanístico dentro del entorno de los terrenos aledaños al Estadio Quisqueya.
