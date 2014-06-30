@@ -1,0 +1,3 @@
+ARTÍCULO 2.-Se crea la Unidad Ejecutora para la Readecuación de La Barquita y Entornos (URBE), que tiene por misión, ejecutar y poner en funcionamiento las obras civiles que se requieran para los reasentamientos de los habitantes de La Barquita que resulten necesarios, y para mejorar el acceso de los habitantes que permanezcan en La Barquita, a los servicios básicos de agua potable, energía, escuelas, iglesias y canchas deportivas, entre otros.
+
+PÁRRAFO: El Proyecto de Readecuación de “La Barquita” se desarrollará tomando en consideración el impacto ambiental y garantizando la recuperación de las zonas habitadas dentro del cinturón verde de la ribera del Río Ozama.
