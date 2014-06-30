@@ -1,0 +1,1 @@
+Artículo 19.- Aprobación de los textos de educación. El Ministerio de Educación y el Instituto Geográfico Nacional José Joaquín Hungría Morell (IGN- JJHM) son los organismos encargados de la aprobación definitiva de los textos de educación referidos a la enseñanza de la geografía.

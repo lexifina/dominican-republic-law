@@ -1,0 +1,1 @@
+Artículo 17.- Instancia. El Ministerio de las Fuerzas Armadas es la instancia encargada de clasificar los niveles de seguridad que se relacionen con los trabajos cartográficos que se realicen en el país.
