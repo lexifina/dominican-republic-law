@@ -1,0 +1,1 @@
+ARTÍCULO 6. Inscripción. Los Títulos Valores emitidos por el Ministerio de Hacienda serán inscritos en el Registro de Mercado de Valores y de Productos, de la Superintendencia de Valores, de acuerdo con lo dispuesto por la Ley No.19-00, del 8 de mayo de 2000, que regula el Mercado de Valores en la República Dominicana.
