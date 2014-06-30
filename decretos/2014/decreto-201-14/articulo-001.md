@@ -1,0 +1,1 @@
+ARTÍCULO 1.-Se declara como alta prioridad del Gobierno, la readecuación de los asentamientos humanos en la barriada denominada “La Barquita”, en los sectores de Sábana Pérdida y Los Mina, de la provincia de Santo Domingo, zona de influencia del Río Ozama y vulnerable a sus desbordamientos.
