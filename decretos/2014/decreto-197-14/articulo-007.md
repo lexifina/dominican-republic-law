@@ -1,0 +1,1 @@
+ARTÍCULO 7. Registro. Los Títulos Valores emitidos por el Estado dominicano, a través del Ministerio de Hacienda, serán registrados electrónicamente en un Sistema de Registro Electrónico de Valores, que el Ministerio de Hacienda designe y que aplique de conformidad con la legislación vigente en la República Dominicana.
