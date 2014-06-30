@@ -1,0 +1,1 @@
+Artículo 7. Se ordena a todas las instituciones públicas, donde se integren las Comisiones de Veeduría, a entregar toda la información relacionada con los procesos de compras y contrataciones públicas, incluyendo los recursos, las reclamaciones y las denuncias, presentadas por proveedores o cualquier ciudadano.
