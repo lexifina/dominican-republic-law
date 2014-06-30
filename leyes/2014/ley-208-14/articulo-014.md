@@ -1,0 +1,3 @@
+Artículo 14.- Documentos Oficiales. La cartografía y las informaciones geográficas elaboradas por el Instituto Geográfico Nacional José Joaquín Hungría Morell (IGN-JJHM) en cumplimiento de las funciones que le atribuye esta ley, son consideradas como documentos oficiales del Estado dominicano.
+
+Párrafo: Las coordenadas establecidas mediante el Servicio Geodésico, las estaciones y las redes que lo integran, los datos, la información o los resultados recogidos u obtenidos mediante este sistema, disponen de carácter oficial, siempre que se sigan los procedimientos establecidos por los Reglamentos de aplicación de esta ley.
