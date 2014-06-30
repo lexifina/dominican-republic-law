@@ -1,0 +1,3 @@
+Artículo 5.- Creación del bulevar. Se crea el Bulevar del Trofeo Deportivo, el cual destacará los méritos de los atletas, propulsores y dirigentes que han trascendido a nivel local e internacional durante los últimos treinta y cuatro años que se han celebrado los Juegos Deportivos Provinciales Barranquiteños, y aquellos que se destaquen en el futuro.
+
+Párrafo.- El Poder Ejecutivo, con la participación del Ministerio de Deportes y Recreación, emitirá un reglamento que regulará los méritos y condiciones que deberán tener los atletas que sean distinguidos con la inclusión en el Bulevar del Trofeo Deportivo.
