@@ -1,0 +1,1 @@
+Artículo 4.- Difusión. Como patrimonio histórico deportivo de la provincia Valverde y del país, los Juegos Deportivos Provinciales Barranquiteños serán difundidos y promovidos en todas las escuelas públicas y privadas establecidas en el territorio nacional.
