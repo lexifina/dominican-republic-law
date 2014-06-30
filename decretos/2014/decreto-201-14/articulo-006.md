@@ -1,0 +1,1 @@
+ARTÍCULO 6.- La Unidad Ejecutora para la Readecuación de La Barquita y Entornos (URBE) tendrá una caducidad automática al cabo del cumplimiento de su misión y por la suspensión de la atribución de recursos presupuestarios.
