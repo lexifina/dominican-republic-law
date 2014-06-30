@@ -1,0 +1,1 @@
+Artículo 2. Integración. Las Comisiones de Veeduría estarán integradas por ciudadanos y ciudadanas representantes de la sociedad civil, moralmente solventes, reconocidos por la sociedad como ejemplos en sus respectivos ámbitos profesionales, a solicitud o por invitación del Presidente de la República.
