@@ -1,0 +1,1 @@
+Artículo 11.- Creación de la Dirección Nacional. Se crea la Dirección Nacional del Instituto Geográfico Nacional José Joaquín Hungría Morell (IGN-JJHM), como la responsable del manejo administrativo y técnico del Instituto y estará a cargo de un (a) Director General.
