@@ -1,0 +1,1 @@
+ARTÍCULO 8. Custodia. Los Títulos Valores serán custodiados en la entidad de custodio que el Ministerio de Hacienda designe y que aplique de conformidad con la legislación vigente en la República Dominicana.
