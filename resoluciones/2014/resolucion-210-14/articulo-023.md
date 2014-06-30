@@ -1,0 +1,5 @@
+ARTÍCULO 23
+
+TRANSFERENCIA DE TECNOLOGIA, COLABORACION Y COOPERACIÓN
+
+De conformidad con los artículos 15, 16, 18 y 19 del Convenio, las Partes colaborarán y cooperarán en programas.de investigación técnica y científica y desarrollo, incluyendo actividades de investigación biotecnológica, como un medio para lograr el objetivo de este Protocolo. Las Partes procurarán promover y alentar el acceso a la tecnología por las Partes que son países en desarrollo, en particular los países menos adelantados y los pequeños Estados insulares en desarrollo entre ellos y las Partes con economías en transición, y la transferencia de tecnología a éstos, a fin de permitir el desarrollo y fortalecimiento de una base tecnológica y científica sólida y viable para lograr los objetivos del Convenio y el presente Protocolo. Cuando resulte posible y apropiado, dichas actividades de colaboración se llevarán a cabo en una Parte o las Partes, y con una Parte o las Partes, que proporcionan recursos genéticos que es o son el país o los países de origen de tales recursos, o una Parte o Partes que hayan adquirido los recursos genéticos de conformidad con el Convenio.
