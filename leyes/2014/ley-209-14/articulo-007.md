@@ -1,0 +1,1 @@
+Artículo 7.- Levantamiento de tarja. El Ministerio de Deportes y Recreación levantará una tarja en conmemoración de los treinta y cuatro años de celebración de los Juegos Deportivos Provinciales Barranquiteños, en el Complejo Deportivo Mao 97, dentro del primer año de la entrada en vigencia de la presente ley.
