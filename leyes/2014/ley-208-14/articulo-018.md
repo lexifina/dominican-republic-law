@@ -1,0 +1,1 @@
+Artículo 18.- Supervisión del trazado de líneas. El Ministerio de Relaciones Exteriores, en coordinación con el Instituto Geográfico Nacional José Joaquín Hungría Morell (IGNJJHM) supervisa el trazado de las líneas que correspondan a los límites internacionales de conformidad con la Constitución de la República Dominicana.
