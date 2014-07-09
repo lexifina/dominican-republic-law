@@ -1,0 +1,1 @@
+Artículo 2.- Promoción. El Estado dominicano promoverá la preservación de las manifestaciones auténticas del Merengue, y fomentará su expansión a la vez que consolidará el mismo, como ritmo auténtico de la República Dominicana.
