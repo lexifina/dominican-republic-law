@@ -1,0 +1,7 @@
+ARTICULO 12. SESIONES DEL CONSEJO DE MINISTRAS DE LA MUJER DE CENTROAMERICA.
+
+El Consejo de Ministras de la Mujer de Centroamérica se reunirá en sesiones ordinarias, convocadas por la Presidencia Pro-Témpore dos veces al año, conforme la planificación de la Sede Pro Témpore del Sistema de Integración Centroamericana y, en sesiones extraordinarias, conforme a solicitud del Consejo de Ministros de Relaciones Exteriores, Reuniones o Cumbres Presidenciales, la planificación de actividades del Programa Regional del Consejo de Ministras de la Mujer de Centroamérica en las fechas establecidas por dicho Consejo y/o cuando así lo decida dicho Consejo, para tratar temas relacionados con las mujeres, de urgencia o emergencia, en el país que ostente la Presidencia Pro Témpore, o si así lo acordaren las Señoras Ministras que integran el Consejo, en alguno de
+
+los países que integran la región, o en la sede de los países que integran este Consejo en calidad de observadores previo consenso de quienes integran el Consejo. En cada uno de los casos anteriores las reuniones serán presididas por el Estado miembro que ostente la Presidencia Pro Tempore quien también será el convocante.
+
+El Consejo de Ministras de la Mujer, también podrá reunirse en otras fechas con grupos sectoriales o intersectoriales vinculados con los temas de su competencia; se realizarán con la frecuencia que fuere necesaria o a solicitud de uno de sus miembros, previo acuerdo con la Presidencia Pro-Témpore, quien en este caso girará las convocatorias a todos los Estados miembro.
