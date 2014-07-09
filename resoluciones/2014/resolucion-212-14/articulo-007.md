@@ -1,0 +1,5 @@
+Artículo 7
+
+1. En todo lo que no esté expresamente previsto en el presente Convenio así como para su interpretación, las partes acuerdan aplicar el Convenio de Viena sobre las Relaciones Diplomáticas, del 18 de abril de 1961 y las disposiciones de derecho internacional.
+
+2. Cualquier discrepancia que pudiese presentarse en la interpretación y aplicación de las disposiciones de este Convenio será objeto de consultas entre las dos partes contratantes con el objetivo de concluir un acuerdo. En el caso extraordinario de que un acuerdo no sea posible en un plazo razonable, la cuestión será sometida a un árbitro independiente designado de común acuerdo por las dos partes y en el caso de falta de acuerdo sobre el nombre del árbitro en el plazo de un mes, éste será designado por el Secretario General del Tribunal Permanente de Arbitraje de La Haya. Este arbitraje, cuya decisión es vinculante, se realizará conforme a las disposiciones jurídicas aplicables al Tribunal Permanente de Arbitraje de La Haya.
