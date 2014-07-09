@@ -1,0 +1,5 @@
+Artículo 4
+
+1. El Gobierno de la República Dominicana adoptará todas las medidas necesarias para proteger los locales de la Delegación local del BEI contra toda intromisión o daño en la Delegación local, así como de todo acto destinado a perturbar el orden público en los inmuebles del BEI en los mismos términos que aquellos otorgados a las misiones diplomáticas acreditadas ante la República Dominicana. El BEI comunicará oportunamente al Gobierno de la República Dominicana las informaciones necesarias sobre la situación y características de los locales de la Delegación, así como de la residencia del jefe de la Delegación local del BEI.
+
+2. La República Dominicana, consciente de la dimensión regional e internacional de las funciones atribuidas a la Delegación del BEI que excede del propio territorio del Estado sede, facilitará la entrada y salida de su territorio nacional de las personas que sean convocadas a reuniones, actividades o trabajos organizados por la Delegación local del .BEL Las partes podrán celebrar acuerdos concretos con este objetivo.
