@@ -1,0 +1,1 @@
+ARTÍCULO 1: LAS PARTES acuerdan modificar los numerales 3.1 y 3.2 del Artículo Tercero del Contrato. Los nuevos textos de los numerales 3.1 y 3.2 del Artículo Tercero, modificado, del Contrato del 20 de julio de 2009, se leerán de la forma siguiente.
