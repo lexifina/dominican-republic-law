@@ -1,0 +1,9 @@
+ARTÍCULO NOVENO: INTERESES POR MORA. LAS PARTES acuerdan agregar el Numeral 4.6 al Artículo Cuarto del Contrato. El texto del Numeral 4.6 del Artículo Cuarto, del Contrato del 20 de julio de 2009, se leerá de la forma siguiente:
+
+4.6 Intereses de mora
+
+4.6.1. Si EL CONTRATISTA no recibe los pagos dentro de los plazos contractuales establecidos, tendrá derecho a percibir una compensación financiera por mora, sobre la cantidad no pagada, calculada durante todo el periodo de retraso. Se considerará que este periodo comienza al día siguiente del vencimiento del plazo contractual. Esta compensación financiera se calculará a una tasa anual de tres puntos porcentuales sobre la tasa de descuento primaria del Banco de la Reserva Federal de los Estados Unidos de América, y se abonará en dólares estadounidenses.
+
+PARRAFO 1: EL CONTRATISTA no demandará su derecho contractual de cobro por los atrasos, hasta el 30 de junio del 2011, en los pagos del anticipo y de las diez primeras cubicaciones correspondientes a la Fase II del proyecto, de conformidad con el Artículo Octavo de la Primera Acta de Renegociación de Precios.
+
+PARRAFO 2: Si EL CONTRATISTA no recibe los pagos dentro de los plazos contractuales establecidos, relativos a gastos en su momento no contemplados en el Acuerdo de Contrato para los estudios, diseño, construcción y gestión de financiamiento del Proyecto Múltiple de la Presa Montegrande y rehabilitación y complementación de la Presa de Sabana Yegua, tendrá derecho a percibir una compensación financiera por mora, sobre la cantidad no pagada, calculada durante todo el periodo de retraso. Se considerará que este periodo comienza al día siguiente del vencimiento del plazo contractual. Esta compensación financiera se calculará a la tasa de interés activa del Banco de Reservas de la República Dominicana, y se abonará en dólares estadounidenses.
