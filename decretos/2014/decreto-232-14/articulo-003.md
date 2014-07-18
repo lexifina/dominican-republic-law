@@ -1,0 +1,1 @@
+ARTÍCULO 3. Para actuar como Consignatario de Aeronaves de Operadores Aéreos Extranjeros en Vuelos no Regulares o Chárters, el interesado deberá obtener de la Junta de Aviación Civil, la licencia correspondiente, conforme a los requisitos establecidos en el presente Reglamento y en el Manual de Requisitos para Solicitar Servicios de la Junta de Aviación Civil.
