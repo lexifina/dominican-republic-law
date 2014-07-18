@@ -1,0 +1,1 @@
+ARTÍCULO 24. Para actuar como Agente de Asistencia en Tierra, el interesado deberá obtener del Instituto Dominicano de Aviación Civil (IDAC), el certificado correspondiente, conforme a los requisitos que establezca dicho organismo.
