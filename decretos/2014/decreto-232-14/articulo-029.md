@@ -1,0 +1,1 @@
+ARTÍCULO 29. Entrada en Vigencia. Este Reglamento entrará en vigencia para el Distrito Nacional, el día siguiente al de su publicación oficial, y en todas las provincias que componen el resto del territorio nacional, el segundo día.
