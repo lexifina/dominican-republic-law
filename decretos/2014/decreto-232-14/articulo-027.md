@@ -1,0 +1,1 @@
+ARTÍCULO 27. Plazo. A partir de la fecha de entrada en vigencia de este Reglamento, se otorga a todas las empresas que suministran uno o varios de los Servicios de Asistencia en Tierra descritos en el mismo, un plazo de seis (6) meses para obtener del Instituto Dominicano de Aviación Civil, el Certificado que los autorice a brindar tales servicios.
