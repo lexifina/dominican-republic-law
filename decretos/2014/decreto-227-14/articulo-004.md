@@ -1,0 +1,3 @@
+Artículo 4. Queda derogado el Artículo 1, del Decreto No. 184-14, del 26 de marzo de 2014, el cual modificaba el Numeral 5, del Artículo 1, del Decreto No.334-13, del 10 de diciembre de 2013¸ el Numeral 50, del Artículo 1, del Decreto No.320-13, del 8 de noviembre de 2013, el Numeral 88, del Articulo 1, del Decreto No.6-14, del 30 de enero de
+
+2014; Numerales 15 y 28, del Artículo 1, del Decreto No.384-13, del 24 de diciembre de 2013, Numeral 12, del Artículo 1, del Decreto No.335-13, del 10 de diciembre de 2013; el Artículo 3, del Decreto No.101-14, del 18 de marzo de 2014, que a su vez modificaba el Numeral 10, del Artículo 1, del Decreto No.318-13, de 8 de noviembre de 2013 y el Numeral 1, del Artículo 1, del Decreto No.83-14, del 6 de marzo de 2014.
