@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 5, del Artículo 1, del Decreto No.334-13, del 10 de diciembre de 2013, para que se lea de la manera siguiente:
+
+“5. Un solar con una extensión superficial de cien metros cuadrados (100.00 mts2), con mejora consistente en una casa construida de block y techada de zinc, ubicado en el municipio de Moca, provincia Espaillat, con los linderos siguientes: Al Norte, la señora Ana Dilia Mercedes, Al Sur, la señora Bracelina Baret, Al Este y al Oeste, el señor Rafael López, usufructuada por los señores ANA DILIA MERCEDES TEJADA PÉREZ DE HERÍNQUEZ Y LUIS MANUEL HENRIQUEZ PERALTA”.
