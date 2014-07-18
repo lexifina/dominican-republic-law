@@ -1,0 +1,3 @@
+Artículo 4. Se modifica el Numeral 2, del Poder Especial No.119-08, del 18 de junio de 2008, para que en lo adelante se lea como sigue:
+
+“2. Rafael Ygnacio Toribio Estévez y María Teófila Reynoso Rodríguez de Toribio, portadores de las Cédulas de Identidad y Electoral Nos.001-0784786-5 y 001-0784689-1, respectivamente, una porción de terreno, con una extensión superficial de cuarenta y uno punto cuarenta metros cuadrados (41.40Mts2.), dentro del ámbito de la Parcela No.122-A1-A (Parte), del Solar No.41 (Resto), Manzana No.4154, del Distrito Catastral No.3, de esta ciudad, valorada en la suma de ciento treinta y seis mil seiscientos veinte pesos dominicanos con 00/100 (RD$136,620.00)”.
