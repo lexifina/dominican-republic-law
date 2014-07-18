@@ -1,0 +1,5 @@
+Artículo 2. El ´´PARQUE INDUSTRIAL CTQ´´ estará ubicado en la provincia Santiago, República Dominicana, en una extensión territorial de veinte mil setecientos cincuenta y tres punto treinta metros cuadrados (20,753.30Mt2), dentro de las siguientes porciones de terrenos
+
+a) Una porción de terreno con un área de 9,053.30 Mt2, dentro del ámbito del Solar No. 1-B, Porción “D”, del Distrito Catastral No. 1, provincia Santiago, correspondiéndole los siguientes linderos: al norte, solares Nos. 1-A y 1-C; al sur, Carretera Luperón; al este, Solar No. 1-C; al oeste, Solar No. 1-A.
+
+b) Una porción de terreno con un área de 11,700.00 Mt2, dentro del ámbito de las parcelas Nos. 2193 (1,888.00 Mt2); 2194 (681.00 Mt2); 2195 (1,036.00 Mt2); 2196 (7,084.00 Mt2) y 2198 (1,011.00 Mt2), del Distrito Catastral No.11, municipio Licey al Medio, provincia Santiago, correspondiéndole los siguientes linderos: al norte, parcela No. 2192; al sur, Parcela No. 2198 Resto y Carretera Duarte; al este, parcela No. 2197; al oeste, parcela No. 2192.
