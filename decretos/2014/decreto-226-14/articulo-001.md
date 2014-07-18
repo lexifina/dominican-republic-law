@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 31, del Artículo 1, del Decreto No.366-13, del 18 de diciembre de 2013, para que se lea de la manera siguiente:
+
+“31. Una porción de terreno de ocho mil seiscientos cuarenta metros cuadrados (8,640.00 mts.2), ubicada dentro de la Parcela No.159-RefE, del Distrito Catastral No.7, Moca, provincia Espaillat, , la cual tiene un área total de 04 Has, 57 As, 40 Cas, amparado por el Certificado de Título No.73-465, con las siguientes colindancias: al Norte: Arroyo Cacique; al Este: Parcela No.172, separada en parte por el callejón y Parcela No.173; al Sur: carretera Moca- Salcedo y al Oeste: Parcela No.159-Ref-B, Parcela No.158 y Parcela No.159-C, propiedad del señor LUIS MANUEL COMPRES FERMIN”.
