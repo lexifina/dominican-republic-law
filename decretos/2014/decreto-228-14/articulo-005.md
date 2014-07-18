@@ -1,0 +1,3 @@
+Artículo 5. Se modifica el Numeral 12, del Poder Especial No.377-02, del 9 de mayo de 2002, para que en lo adelante se lea como sigue:
+
+“12. REMBERTO DÍAZ NÚÑEZ, portador de la Cédula de Identidad y Electoral No.0010250097-2, referido a una porción de terreno con una extensión de trescientos diez punto diecisiete metros cuadrados (310.17 mts.2), dentro del ámbito de la Parcela No.10 (Parte), del Distrito Catastral No.12, del Distrito Nacional, valorada en la suma de sesenta y nueve mil setecientos ochenta y ocho pesos dominicanos con 00/100, (RD$69,788.00), a razón de doscientos veinticinco pesos dominicanos con 00/100 (RD$225.00) el metro cuadrado, para ser pagada de acuerdo al contrato suscrito entre el comprador y el Administrador General de Bienes Nacional”.
