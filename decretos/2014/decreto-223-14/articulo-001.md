@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 7, del Poder Especial del 14 de noviembre del 1995, para que en lo adelante se lea como sigue:
+
+“7.- A ILEANA MERCEDES TERESITA DE JS CERDA MARCELINO, portadora de la Cédula de Identidad y Electoral No.001-0162452-6, el local comercial No.2-8, Edificio No.l-A, Manzana “1”, del Proyecto Habitacional José Contreras, valorado en la suma de ciento veintisiete mil quinientos pesos dominicanos (RD$127,500.00)" para ser pagados con un inicial de diez mil pesos dominicanos (RD$10,000.00), y la cantidad restante en mensualidades iguales y consecutivas de cuatrocientos noventa pesos dominicanos (RD$490.00) cada una”.
