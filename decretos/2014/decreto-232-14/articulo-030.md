@@ -1,0 +1,1 @@
+ARTÍCULO 30. El presente Reglamento deroga el Decreto No.832-09, del 7 de noviembre de 2009, y el Decreto No.392-11, del 28 de junio de 2011, así como cualquier otra disposición de igual o menor rango que le sea contraria.
