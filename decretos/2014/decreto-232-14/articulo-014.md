@@ -1,0 +1,3 @@
+ARTÍCULO 14. Solicitud de Permiso para la Realización de Vuelos no Regulares o Chárters. Todo operador aéreo extranjero que no esté amparado en un Permiso de Operación expedido por la Junta de Aviación Civil, deberá solicitar permisos para la realización de vuelos no regulares o chárters, a través de un Consignatario de Aeronaves de Operadores Aéreos Extranjeros en Vuelos no Regulares o Chárters.
+
+Párrafo: Previa autorización de la Junta de Aviación Civil, los operadores aéreos nacionales, podrán realizar las funciones de Consignatarios de Aeronaves de Operadores Aéreos Extranjeros en Vuelos no Regulares o Chárters.
