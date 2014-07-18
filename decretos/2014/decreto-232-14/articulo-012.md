@@ -1,0 +1,1 @@
+ARTÍCULO 12. Supervisión. La Junta de Aviación Civil supervisará que los Consignatarios de Aeronaves de Operadores Aéreos Extranjeros en Vuelos no Regulares o Chárters, brinden adecuadamente los servicios requeridos, y posean las facilidades e instalaciones para recibir y despachar adecuadamente los vuelos de los operadores aéreos extranjeros.
