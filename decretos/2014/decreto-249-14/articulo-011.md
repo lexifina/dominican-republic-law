@@ -1,0 +1,1 @@
+ARTÍCULO 11. El Ministerio de Defensa deberá realizar una solicitud formal a la Cruz Roja Dominicana señalando la cantidad de personal, las unidades y los medios de transporte que necesite para la asistencia en una situación de conflicto armado.
