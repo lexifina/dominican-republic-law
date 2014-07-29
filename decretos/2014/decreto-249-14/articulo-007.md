@@ -1,0 +1,1 @@
+ARTÍCULO 7. El emblema deberá estar compuesto por una cruz roja formada por cinco cuadrantes iguales, siempre sobre fondo blanco. No podrá contener ningún otro logotipo, publicidad o escritura y será de las mayores dimensiones posibles, conforme el reglamento relativo a la identificación.
