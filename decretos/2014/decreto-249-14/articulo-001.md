@@ -1,0 +1,1 @@
+ARTÍCULO 1. El presente Reglamento tiene por objeto establecer las regulaciones necesarias para la aplicación de la Ley No.220-07, sobre la Protección y Uso de los Emblemas y las Denominaciones de la Cruz Roja y la Media Luna Roja.
