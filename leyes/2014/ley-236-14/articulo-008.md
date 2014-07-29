@@ -1,0 +1,3 @@
+Artículo 8.- Niveles de formación. La Universidad Tecnológica del Cibao Oriental (UTECO) podrá ofrecer programas académicos regulares conducentes a grados de nivel técnico superior, licenciaturas y postgrado, de conformidad con las leyes y los reglamentos que rigen el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y por las normas y reglamentos académicos de la institución.
+
+Párrafo.- Los requisitos para obtener uno de los grados y títulos en los diferentes niveles serán los establecidos por las leyes y los reglamentos que rigen el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y por las normas y reglamentos académicos de la Universidad Tecnológica del Cibao Oriental (UTECO).
