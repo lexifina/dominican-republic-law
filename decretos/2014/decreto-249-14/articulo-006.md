@@ -1,0 +1,1 @@
+ARTÍCULO 6. Las unidades y los medios de transporte sanitarios que utilicen el personal sanitario civil se identificarán con el emblema de la Cruz Roja a título protector; podrán portar el emblema en banderas o en medios de fácil remoción, los cuales deberán ser visibles a distancia, y en horas de la noche se podrán iluminar mediante el empleo de material reflectivo.
