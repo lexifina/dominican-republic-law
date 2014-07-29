@@ -1,0 +1,1 @@
+Artículo 15.- Elección del Presidente. El Consejo de Regencia elegirá cada cuatro (4) años de entre sus integrantes a un presidente, un vicepresidente y un secretario, quienes podrán ser reelectos como directivos por sólo un período adicional.
