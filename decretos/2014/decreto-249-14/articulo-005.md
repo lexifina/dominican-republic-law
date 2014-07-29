@@ -1,0 +1,7 @@
+ARTÍCULO 5. El personal sanitario civil, los hospitales y demás instalaciones sanitarias civiles, bajo la dirección del Ministerio de Salud Pública, destinados a transportar y asistir a los heridos, enfermos y náufragos, serán señalados, en tiempo de conflicto armado, mediante el emblema a título protector, previa autorización del Ministerio de Defensa.
+
+Párrafo I: El personal sanitario y religioso se identificará mediante un brazal confeccionado en material impermeable, que contendrá el emblema de la Cruz Roja, a título protector, con las dimensiones adecuadas que permitan su visibilidad; también contendrá el nombre de la unidad del Ministerio de Defensa a la que pertenece quien lo porta.
+
+Párrafo II: De igual modo, todos los miembros del servicio sanitario y religioso portarán una tarjeta de identificación provista del emblema de la Cruz Roja, de conformidad con lo que establece el Reglamento relativo a la identificación, Anexo I, del Protocolo Adicional I, del 1977, que contenga como mínimo fotografía del portador, datos personales, datos militares, fecha de expedición y caducidad, numeración interna y la firma de la autoridad competente del Ministerio de Defensa que expide la tarjeta.
+
+Párrafo III: Las autoridades competentes determinarán el procedimiento para la emisión de la tarjeta de identidad y la provisión del brazal, así como la sustitución de los mismos, por pérdida o deterioro.
