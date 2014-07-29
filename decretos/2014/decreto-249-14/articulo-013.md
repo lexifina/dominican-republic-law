@@ -1,0 +1,1 @@
+ARTÍCULO 13. La Cruz Roja Dominicana fijará las condiciones para el uso del emblema, en su Reglamento Interno, el cual contendrá lo referente tanto al uso protector como al uso indicativo, siempre apegado a lo establecido por la Ley No.220-07, y a este Reglamento para su Aplicación.
