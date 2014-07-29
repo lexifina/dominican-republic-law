@@ -1,0 +1,1 @@
+ARTÍCULO 4. El servicio sanitario y religioso del Ministerio de Defensa, tanto en tiempo de paz como en tiempo de conflicto armado, utilizará el emblema de la Cruz Roja a título protector, según lo establecido en el Artículo 5, de la Ley No.220-07.
