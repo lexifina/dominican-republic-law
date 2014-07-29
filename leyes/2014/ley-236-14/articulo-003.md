@@ -1,0 +1,3 @@
+Artículo 3.- Institución de servicio público. La Universidad Tecnológica del Cibao Oriental (UTECO) será una institución de servicio público sin fines de lucro, creada para coadyuvar al progreso económico, social y cultural del país, al mejoramiento de la calidad de vida de la población dominicana, y a la conservación del patrimonio espiritual, cultural, material e histórico de la nación, a través de la educación superior, la investigación, la creación y difusión del conocimiento científico y tecnológico.
+
+Párrafo.- En su condición de institución pública, la Universidad Tecnológica del Cibao Oriental (UTECO) está sujeta a todas las normas y reglamentos que rigen el Sistema de Educación Superior de la República Dominicana.
