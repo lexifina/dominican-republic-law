@@ -1,0 +1,1 @@
+ARTÍCULO 15. Las inobservancias del presente Reglamento, que impliquen violaciones a la Ley No. 220-07, sobre Protección y Uso del Emblema de la Cruz Roja o de la Media Luna Roja, así como las controversias relativas al uso del emblema de la Cruz Roja, se conocerán y sancionarán de acuerdo a las normas establecidas en dicha ley.
