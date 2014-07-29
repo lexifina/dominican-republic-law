@@ -1,0 +1,1 @@
+Artículo 22.- Consejo Académico.- El Consejo Académico es el organismo que tiene a su cargo la consecución de políticas, normas y procedimientos académicos de carácter general de la Universidad Tecnológica del Cibao Oriental (UTECO).
