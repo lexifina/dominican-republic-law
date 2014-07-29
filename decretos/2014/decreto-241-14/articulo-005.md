@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se otorga Poder Especial al Ministro de la Presidencia, para que, a nombre y en representación del Estado dominicano, suscriba el contrato constitutivo de fideicomiso antes descrito, así como todos los documentos que resulten necesarios para hacer efectiva la creación y fiel ejecución de los propósitos perseguidos con la constitución del Fideicomiso VBC RD.
