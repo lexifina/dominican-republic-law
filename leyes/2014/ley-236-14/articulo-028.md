@@ -1,0 +1,1 @@
+Artículo 28.- Supervisión, cuidado y administración. El Estado dominicano a través del Ministerio de Educación Superior, Ciencia y Tecnología delega al momento de la promulgación de la presente ley, a la Universidad Tecnológica del Cibao Oriental (UTECO), toda la responsabilidad de supervisión, cuidado y administración de sus bienes y propiedades.
