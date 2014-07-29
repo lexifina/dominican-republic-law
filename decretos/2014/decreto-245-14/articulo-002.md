@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye al Instituto Nacional de Bienestar Magisterial (INABIMA), a realizar las coordinaciones y las disposiciones administrativas correspondientes, a los fines de aplicar las pensiones a las personas que figuran en el presente Decreto.
