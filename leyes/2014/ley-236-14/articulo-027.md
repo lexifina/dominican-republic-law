@@ -1,0 +1,1 @@
+Artículo 27.- Bienes y propiedades. Todos los bienes, derechos, privilegios y prerrogativas que al momento de la promulgación de la presente ley, le pertenezcan al Instituto Tecnológico del Cibao Oriental (ITECO), pasan a formar parte del patrimonio del Estado.
