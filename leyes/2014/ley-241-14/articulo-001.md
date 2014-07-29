@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre de Profesora Irma Isabel Inés Marmolejos y La Hoz, la Escuela Básica Sur 4, del municipio Nagua, provincia María Trinidad Sánchez.
