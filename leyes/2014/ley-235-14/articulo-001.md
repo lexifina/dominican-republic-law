@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre de Profesor Juan Silvestre Peguero, la Escuela Inicial y Básica del barrio Villa Ortega, del municipio Hato Mayor, provincia Hato Mayor.
