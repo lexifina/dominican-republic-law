@@ -1,0 +1,1 @@
+Artículo 6.- Prioridad. La Universidad Tecnológica del Cibao Oriental (UTECO) otorgará prioridad a todos aquellos asuntos y actividades de carácter académico y científico, y privilegiará las carreras y programas relacionados con las ciencias y la tecnología, manteniendo un alto sentido de pertinencia en su oferta curricular.
