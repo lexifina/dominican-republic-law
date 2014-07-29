@@ -1,0 +1,1 @@
+Artículo 11.- Consejo de Regencia. El Consejo de Regencia es el representante oficial del Estado dominicano y la autoridad máxima para el gobierno de la Universidad Tecnológica del Cibao Oriental (UTECO).
