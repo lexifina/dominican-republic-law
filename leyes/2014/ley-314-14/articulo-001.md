@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre de “Profesor Marino Caraballo Rodríguez”, la escuela del paraje Libonao, de la sección Don López, del municipio y provincia Hato Mayor.
