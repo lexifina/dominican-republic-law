@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene como objeto regular el envío de comunicaciones comerciales, publicitarias o promocionales no solicitadas, realizadas vía correos electrónicos, sin perjuicio de las disposiciones vigentes en materia comercial sobre publicidad y protección al consumidor.
