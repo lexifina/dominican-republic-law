@@ -1,0 +1,1 @@
+Artículo 15.- Delito de falseamiento de datos. Quien en razón de su cargo estuviere obligado por ley a presentar declaración jurada de bienes y falseare los datos que las referidas declaraciones deban contener, será sancionado con prisión de uno (1) a dos (2) años y multa de veinte (20) a cuarenta (40) salarios mínimos del Gobierno Central.
