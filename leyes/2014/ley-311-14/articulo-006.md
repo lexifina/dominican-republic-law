@@ -1,0 +1,1 @@
+Artículo 6.- Declaración de finalización. Dentro del plazo máximo de treinta (30) días de haber cesado en el cargo, los funcionarios públicos obligados tienen que presentar una declaración jurada final, indicando su patrimonio y el de la comunidad conyugal. _________________________________________________________________________
