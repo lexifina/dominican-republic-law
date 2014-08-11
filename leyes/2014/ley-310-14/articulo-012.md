@@ -1,0 +1,1 @@
+Artículo 12.- Autoridad competente. El Ministerio Público será el órgano encargado de velar por el fiel cumplimiento y ejecución de las disposiciones de esta ley y de cualquier otro aspecto concerniente a las comunicaciones comerciales electrónicas, con el auxilio del Departamento de Investigación de Crímenes y Delitos de Alta Tecnología (DICAT), de la Policía Nacional.
