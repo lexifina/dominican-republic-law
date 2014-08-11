@@ -1,0 +1,1 @@
+Artículo 22.- Publicación de las declaraciones. La sección de carácter no confidencial de la declaración de bienes patrimoniales de cada funcionario público será publicada por la Cámara de Cuentas de la República Dominicana en su página web, así como en cualquier otro formato que considere apropiado.

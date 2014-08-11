@@ -1,0 +1,1 @@
+Artículo 11.- Designación del director. El director de la Oficina de Evaluación y Fiscalización del Patrimonio de los Funcionarios Públicos es designado por el Pleno de la Cámara de Cuentas de la República Dominicana, mediante concurso público de oposición.
