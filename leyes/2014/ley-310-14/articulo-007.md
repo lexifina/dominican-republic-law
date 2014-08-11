@@ -1,0 +1,1 @@
+Artículo 7.- Prohibición de envío de comunicaciones comerciales no solicitadas o Spam. Queda prohibida la remisión, directa o indirecta, de comunicaciones comerciales cuya recepción no haya sido solicitada o consentida por el interesado receptor de la misma.
