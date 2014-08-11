@@ -1,0 +1,1 @@
+Artículo 14.- Sanciones por omisión de declaración. El servidor público en funciones que esté obligado a presentar declaración jurada de su patrimonio y no obtempere dentro del plazo establecido en esta ley u omitiere declarar algún bien, incurrirá en faltas graves o de tercer grado, según sea el caso, previstas en la Ley No.41-08, de Función Pública.
