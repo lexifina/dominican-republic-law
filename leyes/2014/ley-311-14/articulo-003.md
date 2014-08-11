@@ -1,0 +1,1 @@
+Artículo 3.- Modalidad de la declaración. La declaración jurada de patrimonio consiste en un inventario de bienes autenticados por notario público, el cual se publicará por cualquier medio, electrónico o impreso.
