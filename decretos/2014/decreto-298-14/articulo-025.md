@@ -1,0 +1,1 @@
+Artículo 25. Designación del Comandante del Comando Conjunto. La designación del Comandante General Conjunto está supeditada a que el Ministro de Defensa no sea militar, debiendo ostentar el grado de Teniente General conforme al Artículo 73 de la Ley y ser escogido entre los generales o almirantes de comando que hayan cumplido con las disposiciones del Artículo 33 de la misma.
