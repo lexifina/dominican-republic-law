@@ -1,0 +1,1 @@
+Artículo 46. De la Carrera Militar. Comprende el régimen de ingreso, nombramiento, ascenso, destinos, cursos, desempeño y retiro de los miembros activos de las Fuerzas Armadas, y demás aspectos consignados en la Ley y reglamentaciones complementarias de cada institución.
