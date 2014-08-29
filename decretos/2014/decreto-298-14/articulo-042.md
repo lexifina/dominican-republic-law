@@ -1,0 +1,1 @@
+Artículo 42. Ningún militar podrá obtener en un ascenso más del grado subsiguiente y siguiendo el escalafón se deberá observar el tiempo de permanencia en cada jerarquía antes de la evaluación para el próximo grado.
