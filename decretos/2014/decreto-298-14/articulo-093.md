@@ -1,0 +1,1 @@
+Articulo 93. Requisitos para Compensación. Sin perjuicio a lo dispuesto en el Artículo 169 de la Ley, los militares honrosamente retirados recibirán una compensación consistente en el valor de un sueldo por cada año de servicio.
