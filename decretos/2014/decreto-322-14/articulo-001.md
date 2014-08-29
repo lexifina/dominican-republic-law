@@ -1,0 +1,1 @@
+Artículo 1. Se concede la autorización para que el Coronel Melvin L. Arias Padilla, FARD, pueda aceptar y usar la ´´Medalla Especial y Cintillo con dos Estrella Doradas´´, la cual le fue otorgada por la Junta Interamericana de Defensa, en la ciudad de Washington, D.C.
