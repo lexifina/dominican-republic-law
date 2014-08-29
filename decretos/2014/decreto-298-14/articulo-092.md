@@ -1,0 +1,1 @@
+Artículo 92. En cuanto al ingreso a las Fuerzas Armadas, la Ley en su Artículo 97 establece que debe ser dominicano conforme a lo establecido en la Constitución dominicana, se agrega que debe ser dominicano de nacimiento u origen, es decir, hijo de padres dominicanos y nacido en territorio dominicano.

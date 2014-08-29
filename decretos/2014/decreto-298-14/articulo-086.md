@@ -1,0 +1,1 @@
+Artículo 86. El Cuerpo Normativo a que se refiere el Artículo 197 será revisado y actualizado cada cuatro años por una comisión especialmente nombrada por el Ministro de Defensa, el Comandante General Conjunto o los comandantes generales de fuerza según el reglamento o norma de que se trate.

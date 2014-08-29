@@ -1,0 +1,1 @@
+Artículo 81. Para la designación de los integrantes de la jurisdicción militar, se tomará en cuenta las condiciones profesionales, la experiencia en el área y una comprobada trayectoria apegada a principios y valores.
