@@ -1,0 +1,1 @@
+Artículo 88. Las becas que ofrece el INSUDE al personal de la clase civil para cursar especialidades en las áreas de seguridad y defensa, no podrán ser ofrecidas a las mismas personas en forma consecutiva atendiendo a la necesidad ampliar la cultura de defensa.
