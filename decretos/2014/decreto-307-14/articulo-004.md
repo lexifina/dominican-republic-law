@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se mantienen vigentes, en todos sus efectos, aquellas disposiciones del Decreto No.167-13, del 21 de junio de 2013, modificado por el Decreto No.197-13, del 11 de julio de 2013, que no hayan sido modificadas por medio del presente Decreto.
