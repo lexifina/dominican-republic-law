@@ -1,0 +1,5 @@
+Artículo 4. Conformación de los Cuadros Activos. De conformidad con el Artículo 12 de la Ley, y en concordancia con su Artículo 20, los cuadros de miembros activos de las Fuerzas Armadas están integrados por los oficiales, cadetes y guardiamarinas, suboficiales y alistados en servicio activo, así como los asimilados militares, estos últimos, tal y como lo específica el Artículo 30 de la Ley.
+
+Párrafo I. Igual proporción que la establecida en el artículo antes indicado, será aplicable a los asimilados de la Comandancia General Conjunta y del MIDE.
+
+Párrafo II. Los asimilados militares ejercen sus derechos civiles y políticos, salvo hacer pronunciamientos o propaganda de carácter político partidista dentro de los recintos y actividades militares, ni participar en condición de candidatos a cargos electivos, en cuyo caso deberán renunciar de inmediato por ante la institución de su pertenencia, de acuerdo al procedimiento establecido en el Reglamento de Asimilados Militares y Contratados del Ministerio de Defensa.
