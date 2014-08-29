@@ -1,0 +1,1 @@
+Articulo 83. Prohibiciones de emitir Declaraciones no Autorizadas. Los miembros de las Fuerzas Armadas en servicio activo no podrán dar declaraciones ni hacer publicaciones por ningún medio de comunicación, cualquiera que sea la naturaleza de la misma, sin la debida autorización del Ministro de Defensa o por el Comandante General Conjunto cuando el Ministro no sea militar.
