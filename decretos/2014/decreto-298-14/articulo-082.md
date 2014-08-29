@@ -1,0 +1,1 @@
+Articulo 82. Ejercicio de la Autoridad Disciplinaria. La autoridad disciplinaria será ejercida por el Ministro de Defensa, Comandante General Conjunto cuando el Ministro no sea militar, por los comandantes generales de instituciones militares y por los oficiales en ejercicio de un comando, sobre los miembros de su dependencia.

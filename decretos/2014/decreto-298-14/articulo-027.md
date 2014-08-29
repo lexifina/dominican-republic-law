@@ -1,0 +1,1 @@
+Artículo 27. Del Estado Mayor Conjunto. En lo que respecta a los artículos 50 y 51 de la Ley, sobre la dependencia directa del Estado Mayor Conjunto, éste dependerá del Comandante General Conjunto cuando el Ministro no sea militar.
