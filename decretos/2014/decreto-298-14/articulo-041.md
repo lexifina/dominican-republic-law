@@ -1,0 +1,1 @@
+Artículo 41. Otorgamiento de Grados. Los grados militares para oficiales y suboficiales son otorgados por un nombramiento del Presidente de la República, previa recomendación del Ministro de Defensa o del Comandante General Conjunto cuando el Ministro no sea militar y que ha sido canalizada previamente por los Comandantes Generales de las diferentes fuerzas.
