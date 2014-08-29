@@ -1,0 +1,1 @@
+Artículo 49. Formas de Ingreso. El ingreso a la Carrera Militar de manera voluntaria se realizará en cumplimiento a los términos establecidos en el Artículo 97 de la Ley, y de deber patriótico cuando sea declarado el Estado de Excepción de acuerdo al Art. 262 de la Constitución dominicana (2010).
