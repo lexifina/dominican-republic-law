@@ -1,0 +1,1 @@
+Artículo 18. Para el cumplimiento de sus funciones el Ministerio de Defensa, cuando el Ministro no sea militar, contará con un órgano de consulta denominado Secretaría General y los órganos administrativos que requiera para el buen funcionamiento del Ministerio.
