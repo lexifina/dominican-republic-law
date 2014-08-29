@@ -1,0 +1,1 @@
+Articulo 98. Este Reglamento de aplicación refiere que al momento de su implementación que los alistados que ostenten el rango de Sargento no estarán penalizados para su ascenso a 2do. Teniente, siempre y cuando cumplan con los requisitos establecidos en la Ley y el presente Reglamento.
