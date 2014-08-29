@@ -1,0 +1,1 @@
+Artículo 68. Requisitos para las posiciones. Cada área de las Fuerzas Armadas establecerá los requisitos que demandan las posiciones para el cumplimiento de las responsabilidades otorgadas a dicha área.
