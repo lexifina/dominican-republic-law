@@ -1,0 +1,3 @@
+Artículo 96. Trámite de Solicitudes. Se instituye el silencio administrativo positivo en las Fuerzas Armadas, en consecuencia, cuando un soldado realice una solicitud por escrito a un superior jerárquico, este ultimo tendrá un plazo de 15 días laborales para tramitar dicha solicitud, si dicho superior no tramitare en el plazo establecido el subalterno que solicita, dará como afirmativa la respuesta a su solicitud, bajo la responsabilidad solidaria del superior que se negó a darle curso a su solicitud, en virtud del Artículo 148 de la Constitución dominicana.
+
+Párrafo. Toda solicitud realizada en virtud de este articulo debe ir acorde a los principios establecidos consuetudinariamente de moral y buenas costumbres.
