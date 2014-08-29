@@ -1,0 +1,1 @@
+Artículo 97. Se establece el criterio de que cuando un coronel o capitán de navío cumpla con las normas para ascensos establecidas en los artículos 114 párrafo I, 116, 118, 125, 135 y 140, y al mismo tiempo la causal del retiro establecido en el Artículo 157, primero sea considerado para ascender al grado inmediatamente superior, conforme a lo que establece la Ley 139-13.
