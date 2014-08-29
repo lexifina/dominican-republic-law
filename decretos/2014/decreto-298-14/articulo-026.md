@@ -1,0 +1,1 @@
+Artículo 26. El Comandante General Conjunto, cuando sea la máxima autoridad uniformada designada, asumirá todas las funciones de trámite, procedimiento y autorizaciones, que como autoridad militar correspondía al Ministro Militar debiendo tramitar todo requerimiento hacia instancias superiores a través del Ministro de Defensa.
