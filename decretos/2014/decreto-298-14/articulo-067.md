@@ -1,0 +1,1 @@
+Artículo 67. Evaluación de desempeño de los Alistados. Los alistados serán evaluados sólo cuando hayan cumplido el tiempo mínimo requerido para ascenso, serán tomados en cuenta primero para los cursos de capacitación los alistados que tengan mejor calificación en su más reciente evaluación.

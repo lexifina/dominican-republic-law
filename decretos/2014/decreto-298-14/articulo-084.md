@@ -1,0 +1,1 @@
+Artículo 84. Actividades Comerciales. Toda actividad comercial excepcional desarrollada por un militar en servicio activo y que no altere el desempeño del servicio ni la buena imagen de las Fuerzas Armadas, debe contar con la autorización previa, que deberá llevar consigo al momento de ejercer la actividad.
