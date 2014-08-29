@@ -1,0 +1,1 @@
+Artículo 28. Organización y funcionamiento del Estado Mayor Conjunto. La organización y funciones del Estado Mayor Conjunto serán establecidas en el Manual de Funcionamiento de la Comandancia General Conjunta.
