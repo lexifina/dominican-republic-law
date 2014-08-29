@@ -1,0 +1,1 @@
+Artículo 89. Estudio de los miembros de las Fuerzas Armadas. Los miembros de las Fuerzas Armadas que obtengan beneficios de becas o que la institución incurra en gastos de entrenamiento y formación académica para médicos o pilotos aviadores, deberán servir a la institución un periodo no menor de 10 años.
