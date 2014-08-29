@@ -1,0 +1,1 @@
+Artículo 51. Ascensos. El ascenso en la escala jerárquica de la Carrera Militar está basado en los principios de igualdad, no discriminación, justicia, antigüedad y de atención a las necesidades de la fuerza, de acuerdo a la TOE.
