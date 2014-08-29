@@ -1,0 +1,1 @@
+Artículo 33. La designación del personal funcional y operativo para las agencias de inteligencia de las instituciones de las FFAA, será responsabilidad de cada dirección de inteligencia, quienes escogerán y designarán el personal correspondiente para cada una de sus dependencias.
