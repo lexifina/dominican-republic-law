@@ -1,0 +1,1 @@
+Artículo 70. Los comandantes generales recibirán un currículo militar y la certificación de la escuela especializada para alistados, de la aprobación de los cursos otorgados en cada grado y la Comisión de Evaluación de Ascensos seleccionará los candidatos/a mejores, conforme las plazas existentes.
