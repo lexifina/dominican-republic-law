@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 11, del Artículo 1, del Decreto No.304-13, de 21 de octubre de 2013, para que se lea de la manera siguiente:
+
+“11. Una porción de terreno con una extensión superficial de siete mil doscientos metros cuadrados (7,200.00 mts2), inmueble que tiene un área total de ocho mil novecientos setenta y dos metros cuadrados (8,972.00 mts2), ubicada en la Parcela No.102, del Distrito Catastral No.22, del municipio y provincia San Cristóbal, provisto del Certificado de Título No.17947, emitido por el Registrador de Títulos de San Cristóbal, propiedad del señor DIOJENES RAFAEL GUERRERO MOTA”.
