@@ -1,0 +1,3 @@
+ARTÍCULO 1. Queda modificado el primer CONSIDERANDO, del Decreto No.234-14, del 11 de julio de 2014, por haberse incurrido en un error material, para que en lo adelante diga de la siguiente manera:
+
+“CONSIDERANDO: Que el Gobierno de la República de Chile, mediante las Notas Diplomáticas Nos.97/13 y 107/13, del 14 y el 26 de agosto de 2013; 111/13 y 114/13, de 17 y el 25 de septiembre de 2013; 120/13, del 18 de octubre de 2013, de la Embajada de Chile en la República Dominicana, solicitó al Gobierno dominicano, la entrega en extradición de la nacional dominicana Clara Josefina Corporán Minaya, por motivo del cargo de Tráfico de Inmigrantes”.
