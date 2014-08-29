@@ -1,0 +1,1 @@
+Artículo 66. Evaluación de desempeño de los Suboficiales. La evaluación de desempeño de los suboficiales será habilitada a partir de la entrada en funcionamiento de la escuela para suboficiales de las diferentes fuerzas, debiendo integrar un reglamento para tales fines.

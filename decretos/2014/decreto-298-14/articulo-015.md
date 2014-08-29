@@ -1,0 +1,3 @@
+Artículo 15. Las Comandancias Generales designarán comisiones especiales que revisarán la readecuación de la Tabla de Organización y Equipos (TOE) vigente hasta la fecha de publicación del presente Reglamento, además realizará un levantamiento de los distintos cargos y funciones de las diferentes dependencias de las Fuerzas Armadas, a los fines de crear las plazas adecuadas para los suboficiales y alistados.
+
+Párrafo. En virtud de la Ley, sólo será posible el ingreso como oficial o suboficial de las Fuerzas Armadas en la clasificación de servicios auxiliares o especialistas, cuando existan plazas disponibles y cumplan con los requisitos de ingreso.
