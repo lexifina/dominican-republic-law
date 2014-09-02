@@ -1,0 +1,1 @@
+Artículo 40.- La Movilidad Territorial por conveniencia del servicio es el mecanismo que permite que los integrantes de la Carrera Sanitaria sean trasladados temporalmente, por no menos de treinta (30) días y un máximo de seis (6) meses, a cualquier otro establecimiento del Sistema Regional de Salud, aun cuando éste estuviera ubicado en un ámbito territorial diferente.

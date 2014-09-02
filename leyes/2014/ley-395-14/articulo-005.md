@@ -1,0 +1,1 @@
+Artículo 5.- Clasificación y Valoración de Cargos: Los cargos dentro de la Carrera Sanitaria se clasificarán atendiendo a las disposiciones contenidas en los artículos del 26 al 31 de la Ley No. 41-08, de Función Pública, y los artículos 8, 9 y 10 del Reglamento de los Recursos Humanos del Sistema Nacional de Salud, No. 732-04, de la Ley General de Salud, No. 42-01.

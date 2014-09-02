@@ -1,0 +1,1 @@
+Artículo 30.- A los fines de promover de nivel en la Carrera Sanitaria, los integrantes de la misma deben cumplir con las exigencias de capacitación y desarrollo de competencias para el cargo, que se determinan para cada agrupamiento y nivel en el que se encuentran, para lo cual se establecerá una cantidad de créditos mínimos.

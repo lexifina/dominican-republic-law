@@ -1,0 +1,1 @@
+Artículo 53.- El registro y certificación de los profesionales, técnicos y auxiliares del sector salud, tendrán validez limitada en tiempo y ámbito geográfico, adecuándose ambos aspectos, según aplique, a los cambios que requiera la situación demo epidemiológica de la población cubierta por el sector salud, y a los avances tecnológicos.
