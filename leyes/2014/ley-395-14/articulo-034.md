@@ -1,0 +1,3 @@
+Artículo 34.- Promoción: La Promoción en la Carrera Sanitaria consiste en el movimiento horizontal o vertical que pueden experimentar los recursos humanos del Sistema Nacional de Salud, según las categorías, niveles o grados previamente definidos, y que tiene como base la formación y capacitación, los resultados de la evaluación del desempeño y la antigüedad en el servicio.
+
+Párrafo. La Promoción Horizontal es cuando el movimiento se dá dentro de una misma categoría o nivel de cargo y la Promoción Vertical es cuando implica un movimiento hacia un cargo de categoría o nivel de mayor jerarquía que el que se ocupa.
