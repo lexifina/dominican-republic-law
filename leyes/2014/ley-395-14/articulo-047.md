@@ -1,0 +1,1 @@
+Artículo 47.- Régimen Disciplinario: El personal que integra la Carrera Sanitaria estará regulado por el Régimen Disciplinario contenido en los artículos 81 al 89 de la Ley de Función Pública y su reglamentación.
