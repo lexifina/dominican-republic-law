@@ -1,0 +1,1 @@
+Articulo 21.- Los profesionales, técnicos y auxiliares que resulten seleccionados para ocupar cargos de la Carrera Sanitaria deberán superar un período de prueba según disponga el Manual de Cargos de la Carrera Sanitaria, el cual no deberá ser mayor de doce (12) meses.
