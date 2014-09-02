@@ -1,0 +1,1 @@
+Artículo 29.- Los programas de capacitación y desarrollo del personal de la Carrera Sanitaria, además de los temas específicos de cada área técnica o profesional del Sistema Nacional de Salud, deberán contener temas vinculados a la ética, bioética, deontología y humanismo.
