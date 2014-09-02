@@ -1,0 +1,1 @@
+Artículo 23.- Para el caso del personal de la Carrera Sanitaria perteneciente a profesiones colegiadas, los procesos selectivos se regirán conforme a lo establecido en el Artículo 95 de la Ley General de Salud, No. 42-01, en la Ley de Organización del Cuerpo Médico de los Hospitales, No. 6097, y en las respectivas las leyes de colegiación correspondientes.
