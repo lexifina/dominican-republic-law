@@ -1,0 +1,1 @@
+Artículo 57.- El Presidente de la República complementará por vía reglamentaria, y a propuesta del Ministerio de Administración Pública y el Ministerio de Salud Pública, las disposiciones de la presente ley que lo requieran.

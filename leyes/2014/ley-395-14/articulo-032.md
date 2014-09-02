@@ -1,0 +1,3 @@
+Articulo 32.- Evaluación del Desempeño: La Evaluación del Desempeño del personal perteneciente a la Carrera Sanitaria se hará de conformidad con lo que disponen los artículos 46 al 48 de la Ley de Función Pública No. 41-08, y su reglamentación, con los instrumentos elaborados por el Ministerio de Salud Pública y con la asesoría técnica del Ministerio de Administración Pública, atendiendo a las características y naturalezas propias de los cargos que ocupan y con la estricta garantía de la mayor objetividad posible, a partir de objetivos, metas e indicadores de desempeño.
+
+Párrafo. El empleado de la Carrera Sanitaria que en dos (2) evaluaciones del desempeño consecutivas obtenga resultados insatisfactorios, pierde el derecho de permanecer en ella.
