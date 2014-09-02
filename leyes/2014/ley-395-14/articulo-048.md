@@ -1,0 +1,1 @@
+Artículo 48.- Recursos: Para todos los casos de conflictos, como consecuencia de la aplicación de la presente ley, regirán los recursos administrativos y contenciosoadministrativos, según disponen los artículos del 72 al 76 de la Ley de Función Pública, No. 41-08.
