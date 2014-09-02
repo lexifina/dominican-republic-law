@@ -1,0 +1,1 @@
+Artículo 50.- Los profesionales, técnicos y auxiliares que conforman la Carrera Sanitaria deberán someterse a las normas y procesos de registro, certificación y recertificación de acuerdo con los reglamentos dictados para tal efecto.
