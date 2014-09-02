@@ -1,0 +1,1 @@
+Artículo 10.- Sistema Retributivo: En consonancia con lo que disponen la Ley General de Salud en su Artículo 95 y la Ley de Función Pública en su Artículo 31, el Ministerio de Salud Pública, en coordinación con el Ministerio de Administración Pública, elaborará el Sistema Retributivo de la Carrera Sanitaria, para su aprobación por parte del Presidente de la República.
