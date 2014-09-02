@@ -1,0 +1,1 @@
+Artículo 18.- La convocatoria de los procesos selectivos para personal de la Carrera Sanitaria tendrá la más adecuada y amplia publicidad y accesibilidad, de forma que los ciudadanos interesados puedan conocer las condiciones y tramitar en igualdad de condiciones su solicitud.
