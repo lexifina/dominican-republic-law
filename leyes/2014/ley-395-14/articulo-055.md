@@ -1,0 +1,1 @@
+Artículo 55.- El Ministerio de Salud Pública actualizará periódicamente, en consulta con las instituciones correspondientes, la lista de competencias profesionales cuya capacitación y experiencia debe estar acreditada mediante el título de especialista.
