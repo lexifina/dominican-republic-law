@@ -1,0 +1,1 @@
+Artículo 22.- Una vez superado el período de prueba, deberá emitirse el nombramiento de carrera correspondiente, a partir de lo cual el servidor goza de estabilidad en el ejercicio de sus funciones y de los demás derechos especiales que ésta ofrece.
