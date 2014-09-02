@@ -1,0 +1,1 @@
+Artículo 24.- En caso de que la cantidad de postulantes que aprueben el concurso sea superior a la cantidad de plazas vacantes, con aquellos candidatos que calificaron y no fueron seleccionados se formará un Registro de Elegibles ordenado de mayor a menor, según la calificación. Dicho registro de elegibles tendrá una vigencia de dieciocho (18) meses.
