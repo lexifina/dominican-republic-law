@@ -1,0 +1,1 @@
+Artículo 12.- El Sistema Retributivo de la Carrera Sanitaria estará integrado por componentes fijos, conformados por el sueldo base, las compensaciones y los beneficios, y por los componentes variables, conformados por los incentivos.
