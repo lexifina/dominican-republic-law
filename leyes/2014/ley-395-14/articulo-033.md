@@ -1,0 +1,1 @@
+Artículo 33.- Los objetivos de gestión y desempeño en el marco de la Carrera Sanitaria deberán ser establecidos en términos operativos, mensurables y contrastables y deben ser conocidos por los servidores con anterioridad al inicio del período de evaluación correspondiente.
