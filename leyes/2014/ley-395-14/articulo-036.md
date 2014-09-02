@@ -1,0 +1,1 @@
+Artículo 36.- Como forma de destacar y estimular el desarrollo del personal de la salud se instituye el “Reconocimiento a la Excelencia en la Carrera Sanitaria", al cual tienen derecho a optar quienes hayan acumulado veinte (20) años o más en el servicio público y pertenezcan a la Carrera Sanitaria.

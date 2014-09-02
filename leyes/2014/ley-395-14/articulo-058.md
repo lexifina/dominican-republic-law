@@ -1,0 +1,1 @@
+Artículo 58.- Para el desarrollo e implementación de la Carrera Sanitaria, el Ministerio de Salud Pública, en coordinación con el Ministerio de Administración Pública, emitirá los instructivos que sean necesarios.
