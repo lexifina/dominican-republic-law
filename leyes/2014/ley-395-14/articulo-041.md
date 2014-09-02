@@ -1,0 +1,1 @@
+Artículo 41.- La Movilidad Territorial por conveniencia del servicio la deciden las autoridades del Ministerio de Salud Pública, del Instituto Dominicano de Seguros Sociales o de la Red Regional de que se trate.
