@@ -1,0 +1,1 @@
+Artículo 10. Obligaciones tributarias. En el proceso de venta de la totalidad de los activos relacionados con el principal objeto social de La Tabacalera, deberá cumplirse estricta y oportunamente con el pago de las obligaciones tributarias previstas por la legislación fiscal dominicana para este tipo de transacciones.
