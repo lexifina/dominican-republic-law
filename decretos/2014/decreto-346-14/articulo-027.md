@@ -1,0 +1,1 @@
+Artículo 27. De la modificación del Reglamento. El Consejo o cualquier miembro, a través del Consejo, podrán proponer los cambios que estime necesarios al presente Reglamento y de cualquier otro documento adicional, que puedan ser necesarios. Estas propuestas serán consideradas por la Junta de Miembros.
