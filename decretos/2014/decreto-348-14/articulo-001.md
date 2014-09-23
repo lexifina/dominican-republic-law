@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Zona Franca Industrial que se denominará “ZONA FRANCA DE INNOVACIÓN MÉDICA", bajo la administración técnica y operativa de la empresa "PYHEX FREE ZONE DEVELOPMENT, S. R. L., la cual se beneficiará del régimen de incentivos y de las obligaciones, contenidos en la No. Ley 8-90, del 15 de enero del 1990.
