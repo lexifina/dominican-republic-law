@@ -1,0 +1,1 @@
+Artículo 29. La evaluación de nuevos miembros se suspenderá durante un año a partir de la fecha de lanzamiento de la RED. Luego de transcurrido este periodo, la evaluación de nuevos miembros será realizada el mes de enero de cada año.
