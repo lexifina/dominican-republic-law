@@ -1,0 +1,5 @@
+Artículo 7. Criterio de selección. Una vez recibidas las ofertas de compra por parte de las personas naturales o jurídicas que participaron en la licitación, el Consejo de Administración de La Tabacalera deliberará sobre el contenido de las mismas, escogiendo la que mayor beneficio económico para la empresa.
+
+Párrafo I: Serán rechazadas aquellas ofertas de compra que propongan una suma menor al precio mínimo establecido, así como aquellas que no contemplen la adquisición total del paquete de activos puesto en venta. También serán rechazadas aquellas que no hayan sido acompañadas de las garantías exigidas en el pliego de condiciones, y las provenientes de entidades sin la solvencia económica requerida en el mencionado pliego.
+
+Párrafo II: Se podrá declarar desierta la licitación pública convocada para la venta de la totalidad de los activos de La Tabacalera, si las ofertas presentadas por los participantes no resultaren satisfactorias. En este caso, se volverá a convocar una licitación pública internacional para concretizar la venta de dichos activos, de conformidad con lo que establece el presente Decreto, fijando el mismo precio mínimo de venta.
