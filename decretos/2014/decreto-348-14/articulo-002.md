@@ -1,0 +1,1 @@
+ARTICULO 2. La "ZONA FRANCA DE INNOVACIÓN MÉDICA" estará ubicada en la provincia San Pedro de Macorís, en el municipio Ramón Santana, República Dominicana, en una extensión territorial de cinco mil punto ochenta y nueve metros cuadrados (5,000.89 mt2); dentro del ámbito del inmueble con designación catastral No. 408309053791, con Matricula No. 2100029104.
