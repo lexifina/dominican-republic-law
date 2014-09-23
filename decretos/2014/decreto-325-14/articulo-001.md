@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano Luis Manuel Estévez (a) Lou, por motivo del cargo que se le imputa en el Acta de Acusación No.08-09 (KSH), registrada el 3 de enero de 2008, en la Corte Distrital de los Estados Unidos para el Distrito de Nueva Jersey, el cual es el siguiente:
+
+Cargo Uno: Confabulación para distribuir, poseer con la intención de distribuir un kilogramo o más de heroína, en violación a las secciones 846, 841 (a), (1) (A), del Título 21, del Código de los Estados Unidos de América.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Luis Manuel Estévez (a) Lou, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
