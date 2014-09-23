@@ -1,0 +1,1 @@
+ARTÍCULO 1. La Comisión Reguladora de Prácticas Desleales en el Comercio y sobre Medidas de Salvaguardias (CDC), queda integrada como Miembro de la Comisión Nacional de Negociaciones Comerciales (CNNC).
