@@ -1,0 +1,3 @@
+Artículo 11. Composición. El Consejo estará compuesto por el Ministerio de Medio Ambiente, representado por el Viceministerio de Gestión Ambiental; el Ministerio de Industria y Comercio, que a esos fines, estará representado por el Viceministerio de Desarrollo Industrial; el Ministerio de Agricultura, representado por Viceministerio de Extensión y Capacitación Agropecuarias y por dos representantes de las demás instituciones que conforman la RED.
+
+PÁRRAFO: Este Consejo se establecerá de manera permanente para el funcionamiento de la RED, según lo citado en el Decreto No.337-13, del 10 de diciembre de 2013 y tendrá su sede en el Ministerio de Medio Ambiente y Recursos Naturales.
