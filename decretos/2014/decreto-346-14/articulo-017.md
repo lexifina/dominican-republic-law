@@ -1,0 +1,1 @@
+Artículo 17. Composición. La Junta de Miembros estará compuesta por el Consejo de la RED y por un representante de cada uno de los miembros de la RED, aceptados, y que estén al día en el pago de sus cuotas anuales.
