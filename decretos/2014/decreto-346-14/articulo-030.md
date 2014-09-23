@@ -1,0 +1,1 @@
+Artículo 30.- La Junta de Miembros es responsable de discutir y opinar sobre las revisiones del presente Reglamento o de los documentos adicionales que puedan ser necesarios, y de proponer las enmiendas que se entiendan pertinentes al mismo, para el mejor funcionamiento de la RED.
