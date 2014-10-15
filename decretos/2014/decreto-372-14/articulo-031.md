@@ -1,0 +1,1 @@
+ARTÍCULO 31. Las resoluciones que concedan beneficios al amparo de la Ley, deberán ser firmadas e inicialadas por los miembros del CONFOTUR que las aprobaron, para que las mismas adquieran validez ante las autoridades correspondientes.
