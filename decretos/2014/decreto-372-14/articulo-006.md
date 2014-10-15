@@ -1,0 +1,1 @@
+ARTÍCULO 6. Para fines de concesión de los incentivos a los establecimientos que merezcan el beneficio de la Ley No.158-01, y sus modificaciones, el CONFOTUR se guiará por la jerarquía de prioridades de los polos y zonas turísticas contenidas en los planes trazados y aprobados por el Ministerio de Turismo y atendiendo a las diferentes etapas de desarrollo de los mismos.
