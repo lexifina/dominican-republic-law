@@ -1,0 +1,1 @@
+ARTÍCULO 11. Las inversiones que se realicen en el desarrollo de las actividades turísticas, hoteleras y ofertas complementarias establecidas en el Artículo 3, de la Ley No.158-01, luego de obtenida la aprobación definitiva del CONFOTUR, se beneficiarán del 100 % del régimen de exención establecido en el Artículo 4, de la Ley No.158-01, y sus modificaciones.
