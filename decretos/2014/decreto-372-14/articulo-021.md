@@ -1,0 +1,3 @@
+ARTÍCULO 21. Las empresas operadoras de proyectos turísticos previamente clasificadas en las actividades contenidas en el Artículo 3, de la Ley No.158-01, y sus modificaciones, que opten por ser clasificadas, deberán presentar a la Dirección Técnica los documentos contenidos en la guía elaborada por el CONFOTUR. El plazo de exención se limitará al establecido en los contratos de operación suscritos con los desarrolladores del proyecto, siempre y cuando no exceda el plazo de exención que establece la Ley No.158-01, y sus modificaciones, para el proyecto.
+
+CAPÍTULO VI DEL CONSEJO DE FOMENTO TURISTICO (CONFOTUR)
