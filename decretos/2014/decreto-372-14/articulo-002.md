@@ -1,0 +1,1 @@
+ARTÍCULO 2. Corresponderá al CONFOTUR la facultad de determinar, mediante Resolución debidamente motivada, la clasificación de los proyectos turísticos o actividades turísticas que resultarán beneficiarias de los incentivos contemplados en la Ley No.158-01 y sus modificaciones.

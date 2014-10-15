@@ -1,0 +1,3 @@
+ARTÍCULO 43. DISPOSICIONES TRANSITORIAS: Los proyectos turísticos que cuenten con la Clasificación Definitiva emitida mediante Resolución por el CONFOTUR, y que, a la fecha no han iniciado la construcción y/u operación del proyecto clasificado, como establece el Artículo 7, de la Ley No.158-01, y sus modificaciones, podrán someter una nueva solicitud de clasificación mediante instancia motivada dirigida al CONFOTUR, anexando los documentos que al efecto serán establecidos.
+
+El plazo para presentar las solicitudes será de seis (6) meses a partir de la entrada en vigencia del presente Reglamento, siempre y cuando los desarrolladores no hayan hecho uso de las exenciones concedidas.
