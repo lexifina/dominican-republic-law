@@ -1,0 +1,1 @@
+ARTÍCULO 30. Cada solicitud de clasificación u otros asuntos relacionados con la Ley No.158-01, y sus modificaciones, conocida por el CONFOTUR, será objeto de una resolución que contendrá las motivaciones de su aprobación o rechazo y las condiciones que procedan.
