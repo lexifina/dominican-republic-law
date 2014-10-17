@@ -1,0 +1,1 @@
+Artículo 5. El Ministerio de Salud Pública y la Dirección General de Coordinación de los Servicios Públicos de Atención a la Salud (DGCSS) realizarán una distribución equitativa del personal actual del Ministerio que labora en las áreas de recursos humanos, administrativo financiero, legal, tecnología de la información y de cualquier otra que se considere necesario.
