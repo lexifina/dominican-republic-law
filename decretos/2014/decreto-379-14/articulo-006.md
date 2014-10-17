@@ -1,0 +1,1 @@
+Artículo 6. El Ministerio de Salud Pública transferirá a la Dirección General de Coordinación de los Servicios Públicos de Atención a la Salud (DGCSS), los activos que corresponden actualmente a todas las instancias del Viceministerio de Atención a las Personas y a los Servicios Regionales de Salud, así como a cualquier otra instancia que determine el Ministerio de Salud Pública.
