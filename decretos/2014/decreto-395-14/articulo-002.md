@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se faculta al Administrador General de Bienes Nacionales para que inicie los trabajos de saneamiento de los terrenos dados en calidad de préstamo a uso o comodato, a la EMPRESA GENERADORA DE ELECTRICIDAD HAINA, S. A., (“EGE HAINA”), conforme a la
