@@ -1,0 +1,1 @@
+Artículo 2. Los Servicios Regionales de Salud (SRS) son entidades públicas desconcentradas del Ministerio de Salud Pública, a través de la Dirección General de Coordinación de los Servicios Públicos de Atención a la Salud (DGCSS), que gestionan, organizan y articulan los establecimientos y servicios de atención de la salud.

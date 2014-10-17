@@ -1,0 +1,1 @@
+Artículo 11. La Dirección General de Coordinación de los Servicios Públicos de Atención a la Salud (DGCSS), preparará una ruta crítica conteniendo las actividades principales del primer año de la separación de funciones, en los primeros 30 días calendarios luego de la emisión de este decreto.
