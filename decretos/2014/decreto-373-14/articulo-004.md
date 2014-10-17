@@ -1,0 +1,1 @@
+ARTÍCULO 4. Tratándose de transferencia de bienes entre instituciones del propio Estado dominicano y no estando éste sujeto al pago de impuestos de transferencias, sobre las mismas no se aplicará tributo alguno.
