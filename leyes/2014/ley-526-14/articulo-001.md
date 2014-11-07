@@ -1,0 +1,1 @@
+Artículo 1.- Objeto y declaración. Se declara al “Teatro Cocolo Danzante, Los Guloyas”, de San Pedro de Macorís, del municipio San Pedro de Macorís, de la provincia del mismo nombre, Patrimonio Folklórico de la Nación Dominicana.
