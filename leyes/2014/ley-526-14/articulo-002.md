@@ -1,0 +1,1 @@
+Artículo 2.- Obligación del Estado. Es obligación del Estado proteger, conservar, salvaguardar y promover al “Teatro Cocolo Danzante, Los Guloyas”, de San Pedro de Macorís, como Patrimonio Folklórico de la Nación.
