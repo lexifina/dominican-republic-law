@@ -1,0 +1,3 @@
+ARTÍCULO 3. No obstante la excepción emitida por esta declaratoria de emergencia nacional, ni la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE) ni ninguna de las Empresas Distribuidoras, que tengan que intervenir, estarán exentas del cumplimiento de las obligaciones previstas en el Artículo 4, Numeral 8, del Reglamento de
+
+Aplicación de la Ley sobre Compras y Contrataciones, emitido mediante el Decreto No.543-12, del 6 de septiembre de 2012, incluyendo, pero no limitado, a la rendición de los informes que fuesen requeridos, a los fines de sustentar sus ejecutorias, con ocasión del estado de emergencia nacional declarado y las medidas tomadas con relación al mismo.
