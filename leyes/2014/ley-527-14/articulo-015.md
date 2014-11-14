@@ -1,0 +1,1 @@
+Artículo 15.- El Ministerio de Hacienda, a través de la Dirección General de Presupuesto, elaborará el Régimen de Modificaciones Presupuestarias, para aprobar los cambios en las apropiaciones correspondientes al año 2015, que han sido distribuidas de acuerdo al Artículo 7 de la presente Ley.
