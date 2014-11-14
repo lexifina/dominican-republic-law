@@ -1,0 +1,1 @@
+Artículo 59.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incorporar en el Presupuesto General del Estado 2015, las operaciones de crédito público detalladas en los artículos 55, 57 y 58 de la presente Ley, así como otras operaciones aprobadas por el Congreso Nacional sin exceder el tope de financiamiento autorizado en la presente Ley.
