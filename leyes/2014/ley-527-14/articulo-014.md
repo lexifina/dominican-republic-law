@@ -1,0 +1,1 @@
+Artículo 14.- El Poder Ejecutivo, a través del Ministerio de Hacienda, queda autorizado a clasificar presupuestariamente al Poder Ejecutivo en Capítulos y Subcapítulos u otras Categorías, que sea necesario, a los fines de una mejor administración, seguimiento y evaluación de la ejecución de los recursos públicos.
