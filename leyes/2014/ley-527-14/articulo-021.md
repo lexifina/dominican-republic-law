@@ -1,0 +1,1 @@
+Artículo 21.- Se dispone que durante el ejercicio presupuestario 2015, se asignen apropiaciones por concepto de pago de intereses por la Recapitalización del Banco Central, equivalentes al 0.7% del Producto Interno Bruto, modificándose en lo que corresponda el Artículo 6 de la Ley No. 167- 07.
