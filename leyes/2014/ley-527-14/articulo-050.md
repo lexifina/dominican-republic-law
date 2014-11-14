@@ -1,0 +1,3 @@
+Artículo 50.- Las Instituciones del Gobierno Central y los Organismos Descentralizados y Autónomos no Financieros que hayan sido afectados por sentencias que condenen a su institución y que hayan adquirido el carácter de la autoridad irrevocablemente juzgada, deberán satisfacer el pago de las mismas con cargo a su presupuesto, en virtud de lo establecido en la Ley No. 86-11 de Disponibilidad de Fondos Públicos.
+
+Párrafo: En los casos en que la sentencia a que se refiere el presente artículo, haya sido dictada durante el año 2013 o en una fecha anterior, el Poder Ejecutivo, a través del Ministerio de Hacienda queda facultado para ordenar el pago con cargo a las apropiaciones de la institución correspondiente, en los casos que se considere necesario.
