@@ -1,0 +1,3 @@
+Artículo 17.- El Ministro de Hacienda queda facultado para ordenar pagos con cargo a los presupuestos de las instituciones del Gobierno Central, con la finalidad de cancelar atrasos en el pago de prestación de servicios públicos básicos correspondiente al ejercicio fiscal 2015. Se aplicará para estos propósitos lo dispuesto en el Reglamento de Aplicación de la Ley No. 423-06, Decreto No. 492, del 30 de agosto de 2007.
+
+Párrafo: En el caso de instituciones que perciban transferencias del Gobierno Central, el Ministerio de Hacienda podrá realizar el pago de la prestación de servicios públicos básicos, afectando directamente las apropiaciones de las cuentas presupuestarias que correspondan, en base a las recomendaciones previas de la Dirección General de Presupuesto.
