@@ -1,0 +1,1 @@
+Artículo 27.- Se exime del cumplimiento de lo establecido en el Artículo 48 de la Ley Orgánica de Presupuesto para el Sector Público, No. 423-06, las apropiaciones para gastos que se financien mediante los ingresos de captación directa adicionales, que produzcan los Ministerios y sus dependencias descritos en el artículo anterior durante la ejecución del presupuesto 2015.
