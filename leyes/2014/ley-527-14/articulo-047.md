@@ -1,0 +1,1 @@
+Artículo 47.- Los gastos comprometidos no devengados al 31 de diciembre del 2015, afectarán automáticamente el ejercicio siguiente, imputando los mismos a las apropiaciones disponibles para ese ejercicio.
