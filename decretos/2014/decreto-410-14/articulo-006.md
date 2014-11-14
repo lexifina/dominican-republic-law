@@ -1,0 +1,1 @@
+Artículo 6. Quedan derogados: el numeral 1, del Artículo 1, del Decreto No.334-13, del 10 de diciembre de 2013, el numeral 29, del Artículo 1, del Decreto No.8-14, del 30 de enero de 2014 y el numeral 18, del Artículo 1, del Decreto No.7-14, del 30 de enero de 2014.
