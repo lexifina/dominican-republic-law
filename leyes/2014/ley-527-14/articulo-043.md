@@ -1,0 +1,1 @@
+Artículo 43.- Las apropiaciones presupuestarias asignadas al Gobierno Central y a las Instituciones Descentralizadas y Autónomas no Financieras para los pagos correspondientes a la Seguridad Social, así como las destinadas al Seguro Familiar de Salud del Régimen Contributivo de la Seguridad Social, no podrán destinarse a otros usos.
