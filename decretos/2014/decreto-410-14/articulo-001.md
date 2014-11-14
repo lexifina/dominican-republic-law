@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 22, del Artículo 1, del Decreto No.8-14, del 30 de enero de 2014, para que se lea de la manera siguiente:
+
+“22. Una porción de terreno con una extensión superficial de ocho mil doscientos metros cuadrados (8,200.00 mts2), ubicada dentro de la Parcela No. 120, del Distrito Catastral No. 04, ubicada en el municipio de Moca, provincia Espaillat, identificado mediante constancia anotada Matricula No. 1100012826, con los linderos actuales siguientes: al norte, resto de la Parcela; al sur, resto de la Parcela; al este, resto de la Parcela; y al oeste, un camino, expedido a favor de la señora MENCIA COMPRES GUZMÁN DE SANTOS, por el Registrado de Títulos de Moca”.
