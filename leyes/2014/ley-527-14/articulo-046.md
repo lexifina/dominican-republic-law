@@ -1,0 +1,1 @@
+Artículo 46.- Los gastos devengados y no pagados al 31 de diciembre del año 2015, se cancelarán durante el año siguiente, con cargo a las disponibilidades no especializadas de caja y banco de la Tesorería Nacional, existentes a esa fecha.
