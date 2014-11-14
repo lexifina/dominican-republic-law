@@ -1,0 +1,1 @@
+Artículo 25.- Se establece la incorporación en el Presupuesto General del Estado del ejercicio fiscal 2015, los recursos que recauden los Ministerios y sus dependencias con la debida individualidad, en sus respectivas cuentas especiales, detallados en el Artículo 26 de la presente Ley, relativo a la Cuenta Única del Tesoro, tal como se establece en la Ley No. 576-05.
