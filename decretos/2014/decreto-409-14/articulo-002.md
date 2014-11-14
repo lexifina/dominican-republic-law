@@ -1,0 +1,3 @@
+Artículo 2. Se modifica el Numeral 18, del Artículo 1, del Decreto No.6-14, del 30 de enero de 2014, para que se lea de la manera siguiente:
+
+“18. Una porción de terreno con una extensión superficial de diecisiete mil doscientos ochenta metros cuadrados (17,280.00 mis.2), ubicada en la Parcela No.l99-A, del Distrito Catastral No. 32, de la provincia Santo Domingo, provisto en la Carta-constancia del Certificado de Titulo Matricula No.0100077057, expedido por el Registro de Títulos de Santo Domingo, a favor de la razón social LOS FRAILES, S.A, (antiguamente Carta-constancia del Certificado de Titulo No. 632962, a nombre de la sociedad comercial Los Frailes, S.A.)”.
