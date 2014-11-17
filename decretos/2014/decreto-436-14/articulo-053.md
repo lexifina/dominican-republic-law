@@ -1,0 +1,1 @@
+Artículo 53. La extracción a donantes vivos sólo podrá realizarse en centros expresamente acreditados y habilitados para ello, cuyos requisitos y procedimientos deberán estar debidamente reglamentados por el Consejo Nacional de Trasplante (CNT).

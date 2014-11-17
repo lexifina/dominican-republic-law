@@ -1,0 +1,1 @@
+Artículo 60. Al establecerse el diagnóstico clínico y por procedimientos de muerte cerebral en donantes potenciales, el coordinador de trasplantes o los profesionales encargados de la atención del paciente fallecido deberán informar a los familiares del mismo y solicitarle la donación de los órganos.
