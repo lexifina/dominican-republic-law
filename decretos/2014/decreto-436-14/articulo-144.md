@@ -1,0 +1,1 @@
+Artículo 144. Dado el carácter no lucrativo de estas instituciones, EL MISPAS por recomendación del CNT y avalada por estudios de gestión establecerá un régimen de recuperación de costos que podrán aplicar los bancos de tejidos para cubrir los gastos de su actividad.

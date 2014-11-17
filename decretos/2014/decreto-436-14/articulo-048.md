@@ -1,0 +1,1 @@
+Artículo 48. Podrán ser posibles donantes las gestantes después del parto, de forma voluntaria y expresado su consentimiento de forma previa y escrita, de sangre proveniente de la placenta vía cordón umbilical, de segmentos de cordón y de progenitores hematopoyéticos.
