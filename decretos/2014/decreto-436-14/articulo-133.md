@@ -1,0 +1,1 @@
+Artículo 133. La finalidad de este laboratorio será la de garantizar la determinación de una adecuada histocompatibilidad entre donante y receptor en materia de donación y trasplante de órganos y tejidos.
