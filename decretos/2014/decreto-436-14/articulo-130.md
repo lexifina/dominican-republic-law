@@ -1,0 +1,1 @@
+Artículo 130. Los salarios y retribuciones financieras de los profesionales, auxiliares y técnicos de las instituciones del Sistema Nacional de Salud, serán uniformes y equitativos según el acápite b) del Artículo 95 de la Ley General de Salud No.42-01.

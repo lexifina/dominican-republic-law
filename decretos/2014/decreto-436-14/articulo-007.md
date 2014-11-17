@@ -1,0 +1,1 @@
+Artículo 7. El Ministerio de Salud Pública y Asistencia Social (MISPAS), en su calidad de institución rectora del Sistema Nacional de Salud, coherente con su política de desconcentración y descentralización, coordinará con el CNT el diseño de las políticas generales relacionadas con la donación y el trasplante de órganos y tejidos y encargará la ejecución de las mismas al INCORT.
