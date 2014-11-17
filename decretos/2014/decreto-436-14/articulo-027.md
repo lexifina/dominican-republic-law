@@ -1,0 +1,1 @@
+Artículo 27. El INCORT estudiará, propondrá y asesorará, al CNT y a las autoridades sanitarias, sobre las normas que regulan la ablación e implantación de órganos y tejidos provenientes de personas o cadáveres humanos.
