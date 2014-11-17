@@ -1,0 +1,1 @@
+Artículo 112. Los médicos especialistas dominicanos y extranjeros cuyas carreras de grado, post-grado, subespecialidad u otro tipo de grado académico como maestrías y doctorados, para poder ejercer deberán cumplir con los requerimientos de los artículos 92, 93 y sus párrafos I, II, y III, y el Artículo 94, Capítulo II, como lo establece la Ley General de Salud No.42-01.
