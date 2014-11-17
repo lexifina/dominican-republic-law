@@ -1,0 +1,1 @@
+Artículo 94. Duración: Concedida la autorización ésta tendrá una duración por un período de vigencia de cuatro (4) años al término del cual podrá proceder a su renovación previa constatación por el INCORT de que persisten en las condiciones y requisitos que dieron lugar a la concesión de la misma. En ningún caso se prorrogará automáticamente.

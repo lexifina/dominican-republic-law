@@ -1,0 +1,1 @@
+Artículo 65. El equipo de coordinación de trasplante encargado de las maniobras de mantenimiento, preservación y extracción solo iniciará sus procedimientos cuando el equipo médico encargado de la reanimación cardiopulmonar haya dejado constancia escrita del fallecimiento especificando la hora del suceso.

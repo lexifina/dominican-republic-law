@@ -1,0 +1,1 @@
+Artículo 9. El Ministerio de Salud Pública y Asistencia Social (MISPAS), en su rol de rector del Sistema Nacional de Salud, a través del Consejo Nacional de Trasplante (CNT) someterá al Consejo Nacional de Salud (CNS), la revisión y actualización, de acuerdo a necesidades, de las normas y reglamentos sobre donación y trasplante de órganos y tejidos
