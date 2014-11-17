@@ -1,0 +1,1 @@
+Artículo 56. La conformidad u oposición expresa del disponente originario a que después de su muerte se realicen extracciones de órganos y tejidos deberá ser por escrito, haciéndola constar en la ficha de ingreso hospitalaria, según lo establece el literal c, del Artículo 13, de la Ley No. 329-98.
