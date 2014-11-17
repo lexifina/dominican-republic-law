@@ -1,0 +1,1 @@
+Artículo 111. La solicitud de acreditación profesional deberá ser sometida al CNT, vía el INCORT, por el centro de trasplante que solicita su acreditación o por un centro al que ya le ha sido otorgado, cuyo especialista es nuevo en el grupo de trasplante.
