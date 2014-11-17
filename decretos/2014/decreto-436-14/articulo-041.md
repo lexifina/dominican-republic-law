@@ -1,0 +1,1 @@
+Artículo 41. Antes de la obtención de órganos o tejidos de un donante vivo deben realizarse las investigaciones e intervenciones médicas y psicológicas adecuadas, para evaluar y limitar el riesgo para la salud de la persona que donará sus órganos o tejidos.
