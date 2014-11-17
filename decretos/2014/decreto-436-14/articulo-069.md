@@ -1,0 +1,1 @@
+Artículo 69. La extracción de órganos procedentes de donantes vivos para su ulterior trasplante en otra persona, sólo podrá realizarse en los establecimientos de salud expresamente habilitados y acreditados por el Ministerio de Salud Pública vía el Consejo Nacional de Trasplante.

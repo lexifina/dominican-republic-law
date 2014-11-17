@@ -1,0 +1,1 @@
+Artículo 13. El MISPAS, como organismo rector de la política de donación y trasplante de órganos y tejidos, estará representado por el Consejo Nacional de Trasplantes (CNT), como organismo de carácter normativo conforme lo establece la Ley No.329-98, Capitulo II Artículo 4.
