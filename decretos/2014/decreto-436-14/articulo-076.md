@@ -1,0 +1,1 @@
+Artículo 76. En la historia clínica del receptor se recogerán los datos necesarios que permitan identificar al donante, al órgano, su tipo de sangre y HLA, el centro hospitalario de donde procede el órgano trasplantado, con claves que garanticen el anonimato y la confidencialidad.
