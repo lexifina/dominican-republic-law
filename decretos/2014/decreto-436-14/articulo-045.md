@@ -1,0 +1,1 @@
+Artículo 45. El donante vivo deberá dejar constancia por escrito de su conformidad para la donación, de forma libre, consciente y desinteresada, al firmar un documento oficial elaborado para tales fines por el CNT entregado y adecuadamente explicado por un profesional de la salud con experiencia.
