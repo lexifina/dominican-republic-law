@@ -1,0 +1,1 @@
+Artículo 126. Para la preparación, manipulación y trasplante de progenitores hematopoyéticos, así como la extracción y transfusión de medula ósea, su seguimiento y tratamiento de sus posibles complicaciones: médicos hematólogos y Oncólogos.
