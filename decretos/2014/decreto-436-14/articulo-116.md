@@ -1,0 +1,1 @@
+Artículo 116. La preparación, ablación e implante de corazón, vasos y estructuras vasculares su seguimiento y tratamiento de sus posibles complicaciones deberá realizarlo un equipo de médicos y técnicos compuesto por cardiólogos, hemodinamistas, intensivistas y cirujanos cardiovasculares.

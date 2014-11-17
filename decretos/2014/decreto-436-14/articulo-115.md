@@ -1,0 +1,1 @@
+Artículo 115. La preparación, ablación e implante de riñón y uréter, su seguimiento y el tratamiento de sus posibles complicaciones deberá ser realizado por un equipo médico compuesto por cirujanos urólogos, cirujanos generales, cirujanos vasculares y médicos nefrólogos.
