@@ -1,0 +1,1 @@
+Artículo 44. El donante vivo deberá ser mayor de edad y en goce de plena facultad física y mental; debe recibir una información adecuada del o los procedimientos que se le realizarán, el fin de su donación, así como las posibles consecuencias de su decisión.

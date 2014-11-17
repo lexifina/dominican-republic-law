@@ -1,0 +1,1 @@
+Artículo 49. El centro de salud donde se realizará la extracción y la implantación de órganos y tejidos deberán expedir al donante y al receptor certificaciones dirigidas a los empleadores, a los fines de que éstos puedan justificar su incapacidad o inasistencia a sus labores, especificando los derechos y garantías previstas en la Ley 329-98.
