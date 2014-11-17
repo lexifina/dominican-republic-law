@@ -1,0 +1,1 @@
+Artículo 57. Los centros acreditados para la realización de ablación o implante de órganos y tejidos deberán presentar un documento al ingreso de los pacientes que les permita establecer su voluntad. El documento deberá estar firmado por el paciente, el médico que realiza el ingreso, dos testigos y deberá ser archivado en la historia clínica del paciente.
