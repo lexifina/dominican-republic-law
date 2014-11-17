@@ -1,0 +1,1 @@
+Artículo 38. Se dispondrá de un adecuado servicio de comunicación, información y coordinación permanente, para las actividades propias y para orientar a la población en materia de donación y trasplante.

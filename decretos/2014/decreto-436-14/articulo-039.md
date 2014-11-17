@@ -1,0 +1,1 @@
+Artículo 39. La extracción de órganos de donante vivo, solo podrá realizarse de uno de los órganos pares o partes de órganos y tejidos cuya extracción no implique graves riesgos de muerte o significativa reducción de la calidad de vida del donante.

@@ -1,0 +1,1 @@
+Artículo 125. Para la preparación, ablación e implantes de elementos del sistema nervioso periférico: médicos neurocirujanos, cirujanos ortopédicos y especialistas en cirugía plástica y reconstructiva.
