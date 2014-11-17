@@ -1,0 +1,1 @@
+Artículo 78. El trasplante de órganos humanos habrá de realizarse en establecimientos de salud que hayan sido habilitados y acreditados específicamente para cada una de sus modalidades por el MISPAS, vía el CNT.
