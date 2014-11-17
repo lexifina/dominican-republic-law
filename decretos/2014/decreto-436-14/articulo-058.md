@@ -1,0 +1,1 @@
+Artículo 58. Se podrá realizar la extracción de tejidos, autorizado por el legista, a los fallecidos que a las 6 horas de certificarse su muerte los disponentes secundarios se han mantenido ausentes, conforme disponen los párrafos I y II, del Artículo 13, de la Ley No.329-98.

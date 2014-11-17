@@ -1,0 +1,1 @@
+Artículo 82. El CNT notificará al MISPAS, las decisiones que se adopten en relación con los establecimientos de salud trasplantadores de órganos humanos que se regulan en la presente disposición y que deban figurar en el registro general de centros, servicios y establecimientos sanitarios.
