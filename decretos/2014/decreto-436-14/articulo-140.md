@@ -1,0 +1,1 @@
+Artículo 140. Deberán tomarse todas las medidas necesarias de seguridad en los Bancos de Tejidos para minimizar la posibilidad de transmisión de enfermedades u otros riesgos, cuyos protocolos de actuación deberán ser propuestos por el banco de tejidos vía el INCORT y aprobados por el CNT. El protocolo será de acuerdo al órgano o tejido requerido.
