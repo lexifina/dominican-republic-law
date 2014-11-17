@@ -1,0 +1,1 @@
+Artículo 3. Objeto. Definir el papel rector del Ministerio de Salud Pública y Asistencia Social (MISPAS) en lo concerniente a la supervisión de las actividades, y acciones puntuales que en materia de donación y trasplantes de órganos y tejidos se realicen en nuestro país.
