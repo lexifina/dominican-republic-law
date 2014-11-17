@@ -1,0 +1,1 @@
+Artículo 120. Para la preparación, ablación e implantes de piel: médicos cirujanos especialistas en cirugía plástica-reconstructiva, quemado y cualquier especialidad quirúrgica cuya esfera de tratamiento incluya manejo de donante de piel.
