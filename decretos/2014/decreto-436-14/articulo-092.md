@@ -1,0 +1,1 @@
+Artículo 92. Deberá evaluarse el trabajo del laboratorio de histocompatibilidad mediante un programa de control de calidad y sus actividades se realizarán con las más estrictas garantías de confidencialidad.
