@@ -1,0 +1,1 @@
+Artículo 42. La obtención de órganos y tejidos de un donante vivo sólo podrá realizarse en interés terapéutico, para un receptor vinculado familiarmente hasta el cuarto grado en la categoría de disponente secundario, en aquellos receptores que califiquen en la sistemática general de asignación de órganos contemplados en el presente reglamento.
