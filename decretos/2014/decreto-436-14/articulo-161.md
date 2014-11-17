@@ -1,0 +1,1 @@
+Artículo 161. Para el desarrollo de estas actividades deberán cumplirse los requisitos y criterios establecidos por la Dirección de Habilitación y Acreditación del Ministerio de Salud Pública y el INCORT.

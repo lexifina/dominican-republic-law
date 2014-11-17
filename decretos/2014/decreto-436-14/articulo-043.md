@@ -1,0 +1,1 @@
+Artículo 43. La donación de órganos de donante vivo sólo podrá realizarse a una persona relacionada familiarmente hasta el cuarto grado del disponente secundario, o por autorización expresa del CNT en caso de que no califique lo anterior.
