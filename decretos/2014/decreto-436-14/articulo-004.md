@@ -1,0 +1,1 @@
+Artículo 4. Alcance, ámbito, aplicación. Su ámbito de aplicación estará dado por aquellos establecimientos públicos y privados donde se realicen técnicas de donación y trasplante de órganos y tejidos.
