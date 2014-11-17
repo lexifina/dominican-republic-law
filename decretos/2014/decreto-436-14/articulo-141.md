@@ -1,0 +1,1 @@
+Artículo 141. De igual forma, deberá evaluarse el trabajo del banco de tejidos mediante un programa de control de calidad y sus actividades se realizarán con las más estrictas garantías de confidencialidad.
