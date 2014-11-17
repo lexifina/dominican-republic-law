@@ -1,0 +1,1 @@
+Artículo 134. Participará con el INCORT en la elaboración de los listados de receptores y la correcta aplicación de las prioridades y exclusiones que determinen el presente reglamento y que deben garantizar la justeza e idoneidad de la distribución.

@@ -1,0 +1,1 @@
+Artículo 18. Por la importancia de sus actividades en su desarrollo y funciones se crearán comités, comisiones y/o subcomisiones que el CNT crea pertinente, las cuales contarán con sus normativas de funcionamiento interno.

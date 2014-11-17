@@ -1,0 +1,1 @@
+Artículo 98. Deberán tomarse todas las medidas necesarias de seguridad para minimizar la posibilidad de transmisión de enfermedades u otros riesgos cuyos protocolos de actuación deberán ser propuestos por el laboratorio, vía el INCORT, y aprobados por el CNT.
