@@ -1,0 +1,1 @@
+Artículo 87. La extracción y el trasplante de órganos sólo podrán realizarse en los establecimientos privados que hayan sido habilitados y acreditados específicamente en cada una de las modalidades por el MISPAS, vía el CNT.

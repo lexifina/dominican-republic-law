@@ -1,0 +1,1 @@
+Artículo 84. El trasplante de órganos humanos podrá realizarse en aquellos establecimientos de salud que dispongan de habilitación y acreditación para su práctica conforme con los requisitos señalados en el capítulo anterior.
