@@ -1,0 +1,1 @@
+Artículo 5. El Ministerio de Salud Pública y Asistencia Social (MISPAS), en su condición de rector del Sistema Nacional de Salud, dictará las normas reglamentarias que sean necesarias para la correcta aplicación del presente reglamento.
