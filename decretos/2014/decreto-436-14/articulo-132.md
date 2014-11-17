@@ -1,0 +1,1 @@
+Artículo 132. EL MISPAS garantizará la disponibilidad de un laboratorio de inmunología e histocompatibilidad, con los medios técnicos y humanos necesarios para la correcta realización de los estudios inmunológicos y para la monitorización pre y post-trasplante entre donantes y receptores.

@@ -1,0 +1,1 @@
+Artículo 145. Obtención de donantes vivos. La obtención de tejidos humanos de un donante vivo mayor de edad requiere que haya sido previamente informado de las consecuencias de su decisión y otorgue su consentimiento de forma expresa, libre, consciente y desinteresada.
