@@ -1,0 +1,1 @@
+Artículo 29. El INCORT formulará criterios, previo consenso con los profesionales y sociedades especializadas del área, designados en comisiones y subcomisiones escogidas por el CNT, en lo concerniente a métodos de preparación, modalidades de tratamiento, aplicación de nuevas técnicas, así como los criterios para la selección de donantes y receptores de órganos y tejidos.
