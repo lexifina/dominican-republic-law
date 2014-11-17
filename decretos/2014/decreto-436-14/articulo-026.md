@@ -1,0 +1,1 @@
+Artículo 26. El domicilio o sede principal del INCORT estará localizado en Santo Domingo y podrá establecer expresiones territoriales conforme sus necesidades y previamente aprobada por el Consejo Nacional de Trasplante.
