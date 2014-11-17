@@ -1,0 +1,1 @@
+Artículo 154. Manejo de tejidos e implantación. Los establecimientos de salud públicos y privados habilitados y acreditados podrán solicitar los tejidos para su uso e implantación, garantizando al banco la remisión de la información correspondiente, a los fines de poder realizar la trazabilidad del tejido.

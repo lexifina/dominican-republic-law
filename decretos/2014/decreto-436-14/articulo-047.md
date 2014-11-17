@@ -1,0 +1,1 @@
+Artículo 47. Los menores de edad podrán ser donantes de residuos quirúrgicos, de progenitores hematopoyéticos y de médula ósea con la autorización por escrito al CNT, vía INCORT, de sus padres o tutores, decisión que deberá ser avalada por el Organismo de Protección al Menor.
