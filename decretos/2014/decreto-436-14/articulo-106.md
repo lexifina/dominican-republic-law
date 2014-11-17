@@ -1,0 +1,1 @@
+Artículo 106. La unidad de coordinación hospitalaria estará formada por un (1) médico especialista, el coordinador hospitalario, personal médico o de enfermería y coordinadores hospitalarios auxiliares adiestrados con los métodos de coordinación, igual al número de programas activos de trasplante de órganos del hospital.

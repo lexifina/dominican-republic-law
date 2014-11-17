@@ -1,0 +1,1 @@
+Artículo 70. Para poder ser habilitados y acreditados los centros donde se realizarán estas actividades deberán estar autorizados como centro de extracción de órganos procedentes de donantes fallecidos y como centro de trasplante de órgano para el que solicita la autorización de extracción de donante vivo.

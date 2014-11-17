@@ -1,0 +1,1 @@
+Artículo 17. El CNT deberá estructurar los comités, las comisiones, subcomisiones y grupos de trabajo que considere necesarios, las cuales serán de carácter permanente o transitorio según los objetivos propuestos, y estarán coordinadas por el INCORT.
