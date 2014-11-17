@@ -1,0 +1,1 @@
+Artículo 74. El trasplante de órganos sólo podrá realizarse en establecimientos de salud habilitados y acreditados para ello, con el consentimiento previo y escrito del receptor si es mayor de edad o por los representantes legales o tutores autorizados para ello en caso de menores de edad, según el Artículo 20, de la Ley No. 329-98.
