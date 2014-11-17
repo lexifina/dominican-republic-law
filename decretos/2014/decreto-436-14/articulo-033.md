@@ -1,0 +1,1 @@
+Artículo 33. Este Comité estará integrado por un representante de cada uno de los grupos que se dedican al trasplante de órganos provenientes de donantes fallecidos y el Coordinador del INCORT, quien lo coordinará.
