@@ -1,0 +1,1 @@
+Artículo 139. Las presentes disposiciones regulan las actividades relacionadas con la obtención y utilización clínica de los tejidos de origen humano, incluida su donación, obtención, preparación, procesamiento, preservación, almacenamiento, transporte, entrada y salida de la República Dominicana, así como distribución, suministro e implantación.
