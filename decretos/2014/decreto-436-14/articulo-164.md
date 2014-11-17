@@ -1,0 +1,1 @@
+Artículo 164. El CNT y el INCORT tendrán autoridad para conocer e investigar la existencia de infracciones al presente reglamento dentro de sus respectivas jurisdicciones. En ese sentido, podrán actuar por propias iniciativas, a requerimiento del Ministerio Público o ante las denuncias que le formularen particulares.

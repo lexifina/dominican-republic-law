@@ -1,0 +1,1 @@
+Artículo 108. El Subcomité de Trasplante Hospitalario estará integrado por el director de la institución, el coordinador hospitalario y el titular o su representante de los departamentos, servicios o unidades del hospital vinculados al trasplante de órganos y tejidos.

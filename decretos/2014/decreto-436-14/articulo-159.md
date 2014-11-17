@@ -1,0 +1,1 @@
+Artículo 159. Las exigencias y garantías a las que se hace mención en el punto anterior, se entenderán satisfechas cuando a juicio del MISPAS acredite documentalmente haberlas cumplido en el país de origen con el mismo rigor al que se establece en las disposiciones vigentes dominicanas y otros tratados internacionales suscritos por República Dominicana si existieran.
