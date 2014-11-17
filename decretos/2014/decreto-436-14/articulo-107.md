@@ -1,0 +1,1 @@
+Artículo 107. El coordinador hospitalario es un médico especialista del hospital con adiestramiento en los métodos de la coordinación de trasplantes y será un colaborador directo de la dirección médica, sin dependencia jerárquica de los equipos de trasplantes, en estrecha relación con ellos e interdependencia con el INCORT y el CNT.
