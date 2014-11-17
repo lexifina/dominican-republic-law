@@ -1,0 +1,1 @@
+Artículo 117. Para la preparación, ablación e implantes de pulmón, su seguimiento y tratamiento de sus posibles complicaciones el equipo de trabajo deberá estar constituido por médicos neumólogos, intensivistas, médicos fisiatras, cirujanos torácicos y/o cirujanos cardiovasculares.

@@ -1,0 +1,3 @@
+Artículo 135. Los laboratorios que a la fecha de publicación del presente reglamento se encuentren realizando pruebas de histocompatibilidad deberán someter su solicitud de habilitación y acreditación a la Dirección General de Habilitación del MISPAS vía el INCORT a los fines de cumplir con los requerimientos técnicos establecidos para su habilitación.
+
+Párrafo: Los establecimientos que a la fecha de la publicación del presente reglamento estén realizando pruebas de histocompatibilidad dispondrán de un plazo de 6 meses para adecuarse al cumplimiento de lo establecido en el presente reglamento.
