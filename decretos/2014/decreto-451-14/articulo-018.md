@@ -1,0 +1,1 @@
+ARTÍCULO 18. Cada beneficiario o usufructuario tiene la obligación de contribuir, de forma proporcional, con las cargas y los gastos comunes, tomando como referencia el espacio en metros cuadrados que ocupa y la ubicación del local. Esta será pagada por adelantado, dentro de los primeros diez (10) días de cada mes. El monto de dicha cuota será fijado por el Patronato.
