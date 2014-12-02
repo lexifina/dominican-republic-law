@@ -1,0 +1,1 @@
+Artículo 10.- El Ministerio de Cultura realizará, a través de la Editora Nacional y previa concesión de los derechos de autor correspondientes, una publicación con una selección de obras del escritor premiado para su exclusiva distribución en el territorio dominicano.
