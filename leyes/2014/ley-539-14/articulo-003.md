@@ -1,0 +1,1 @@
+Artículo 3.- Creación del distrito municipal. El paraje Doña Ana, perteneciente al municipio Yaguate, provincia San Cristóbal, queda elevado a la categoría de distrito municipal, con el nombre de distrito municipal Doña Ana.
