@@ -1,0 +1,1 @@
+Artículo 3.- Actividades. Se establece este día para que se celebren actividades en todas las instituciones educativas de todo el territorio nacional, donde se impartirán charlas, seminarios y se presentarán documentales a los estudiantes sobre la vida y labor del insigne Eugenio María de Hostos.
