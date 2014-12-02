@@ -1,0 +1,1 @@
+ARTÍCULO 11. Todo beneficiario o usufructuario de locales comerciales podrá transferir los derechos de usufructo de su respectivo local. Las transferencias de locales deberán ser autorizadas por el Patronato, para lo cual deberá ser aprobado por mayoría absoluta de los miembros que conforman el Patronato.
