@@ -1,0 +1,1 @@
+Artículo 3.- El Ministerio de Cultura queda encargado de dar cumplimiento a la presente ley, de elaborar y ejecutar los planes de gestión culturales correspondientes a las áreas de influencia y amortiguamiento de cada sitio, en coordinación con las instituciones relacionadas y los propietarios de los terrenos.
