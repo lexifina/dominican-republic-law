@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el Literal g), del Artículo 1, del Dec. No.193-93, del 9 de julio de 1993, en el cual se autoriza la venta de varias porciones de terrenos al Ayuntamiento de Santiago, para que se lea de la siguiente manera:
+
+“g) A los sucesores de la señora María Cabrera de Aybar, por la suma de diecinueve mil ciento cincuenta y cuatro pesos dominicanos con 85/100 (RD$19,154.85), una porción de terreno que mide trescientos cuarenta y ocho metros cuadrados punto veintisiete decímetros cuadrados (348.27mts.2), ubicada dentro de la Manzana Catastral No.67, D.C. No.1, con designación municipal de un Solar Municipal marcado con el No.1643, Manzana No.119”.
