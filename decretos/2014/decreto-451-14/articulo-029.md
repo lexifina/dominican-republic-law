@@ -1,0 +1,1 @@
+ARTÍCULO 29. El Patronato deberá constituir un “Fondo de Reserva” para responder a los gastos extraordinarios o urgentes, ordinarios o extraordinarios o innovaciones, que afecten a toda la plaza o a los bienes y elementos comunes.
