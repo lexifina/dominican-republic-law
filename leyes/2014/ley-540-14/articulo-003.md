@@ -1,0 +1,1 @@
+Artículo 3.- Creación del distrito municipal Hatillo. La sección Hatillo, perteneciente al municipio y provincia San Cristóbal, queda elevada a la categoría de distrito municipal, con el nombre de distrito municipal Hatillo.
