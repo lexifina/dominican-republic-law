@@ -1,0 +1,1 @@
+Artículo 6.- La obra y personalidad premiada deberá haber hecho destacados aportes para el desarrollo de las humanidades. Habrá mostrado, a través de su producción, solidaridad y compromiso con la promoción de la cultura iberoamericana, dándole continuidad espiritual a los postulados de Pedro Henríquez Ureña en torno a los principios de la justicia social.
