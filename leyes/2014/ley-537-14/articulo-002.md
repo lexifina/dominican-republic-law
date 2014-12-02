@@ -1,0 +1,1 @@
+Artículo 2.- Quedan incluidas en esta declaratoria de Monumento Nacional los vestigios arqueológicos que en el futuro pudieran encontrarse en lugares cercanos a los bienes culturales anteriormente mencionados.
