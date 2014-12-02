@@ -1,0 +1,3 @@
+ARTÍCULO 28. El Patronato y la Administración de la Plaza, de común acuerdo, procurarán contar con una póliza de seguro permanente contra los riesgos de incendios, terremotos y otras causas fortuitas, por su valor real establecido en una póliza de seguro. Producido un siniestro de fuerza mayor, la indemnización será hecha efectiva a favor de los beneficiarios o usufructuarios, en la proporción que corresponda. Además cada beneficiario o usufructuario tiene derecho a asegurar la unidad funcional que ocupa y, en caso de producirse un siniestro, la indemnización será pagada según la póliza.
+
+SECCIÓN II Del Fondo de Reserva
