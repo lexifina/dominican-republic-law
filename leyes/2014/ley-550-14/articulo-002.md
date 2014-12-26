@@ -1,0 +1,1 @@
+Artículo 2. Supremacía de principios generales del derecho penal. Este código reconoce, asimismo, la supremacía de los principios generales del derecho penal contenidos en el Artículo 3, los cuales prevalecen sobre cualquier disposición legal contenida en este código o en cualquier otra ley de carácter penal.
