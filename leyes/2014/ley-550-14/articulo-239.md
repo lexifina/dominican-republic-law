@@ -1,0 +1,1 @@
+Artículo 239.Ocultamiento de cadáver. Quien oculte o encubra el cadáver de una persona muerta a consecuencia de un delito será sancionado con uno a dos años de prisión menor y multa de tres a seis salarios mínimos del sector público.
