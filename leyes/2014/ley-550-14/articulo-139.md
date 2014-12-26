@@ -1,0 +1,1 @@
+Artículo 139. Sanción por otras agresiones sexuales que causan la muerte. Las agresiones sexuales diferentes a la violación y al incesto que causan la muerte a la víctima serán sancionadas con veinte a treinta años de prisión mayor y multa de treinta a cuarenta salarios mínimos del sector público.
