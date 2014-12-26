@@ -1,0 +1,1 @@
+Artículo 71. Aplicación de las medidas socio-judiciales. Las medidas socio-judiciales se aplicarán no solo a las infracciones que de modo especial se indican en este código, sino también a las contenidas en otras leyes con sanciones penales.
