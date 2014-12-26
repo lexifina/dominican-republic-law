@@ -1,0 +1,1 @@
+Artículo 264. Sanción por disponer de bien que no se es propietario. Quien disponga a sabiendas de un bien o valor que no le pertenece, o sobre el cual no tiene derecho, será sancionado con un día a un año de prisión menor y multa de uno a dos salarios mínimos del sector público.
