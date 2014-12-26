@@ -1,0 +1,1 @@
+Artículo 100. Feminicidio. Quien, en el marco de tener, haber tenido o pretender tener una relación de pareja, mate dolosamente a una mujer comete feminicidio. El feminicidio será sancionado con treinta a cuarenta años de prisión mayor.
