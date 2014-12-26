@@ -1,0 +1,1 @@
+Artículo 220. Difamación. Constituye difamación la imputación pública a una persona, física o jurídica, de algo que le afecta en su honor o en su consideración, buen nombre, imagen, dignidad e integridad familiar.
