@@ -1,0 +1,1 @@
+Artículo 147. Circunstancias agravantes de atentados que causen daños temporales. Si la infracción descrita en el Artículo 146 de este código concurre una de las circunstancias agravantes enumeradas en el Artículo 105 de este código será sancionada con uno a dos años de prisión menor y multa de tres a seis salarios mínimos del sector público.

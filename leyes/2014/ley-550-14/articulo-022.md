@@ -1,0 +1,1 @@
+Artículo 22. Estado de necesidad. Se presume haber actuado en estado de necesidad y, por tanto, no es penalmente responsable, quien, ante un peligro actual o inminente que lo amenaza o amenaza a otra persona, realiza o ejecuta un acto u omisión, tipificado como infracción por este código o por la legislación penal especial.
