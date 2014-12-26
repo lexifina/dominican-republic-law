@@ -1,0 +1,3 @@
+Artículo 145. Sanción por atentados que causen incapacidad por más de 90 días. Los golpes, heridas o violencias descritos en el Artículo 104 de este código que no causen la muerte a la víctima, pero sí una incapacidad total de trabajo durante más de noventa días, se sancionarán con uno a dos años de prisión menor y multa de tres a seis salarios mínimos del sector público.
+
+Párrafo. Esta infracción será sancionada con dos a tres años de prisión mayor y multa de siete a nueve salarios mínimos del sector público si concurre una de las circunstancias agravantes enumeradas en el Artículo 105 de este código.
