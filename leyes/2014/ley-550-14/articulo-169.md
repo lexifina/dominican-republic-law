@@ -1,0 +1,1 @@
+Artículo 169. Secuestro. El arresto ilegal o rapto de una o varias personas para obtener el pago de una suma de dinero o el cumplimiento de alguna condición para su rescate o liberación constituye secuestro.

@@ -1,0 +1,1 @@
+Artículo 50. Imposición de penas por concurso de infracciones. Cuando una persona perseguida es encontrada culpable de varias infracciones en concurso real, con ocasión de un mismo proceso, se le impondrá cada una de las penas aplicables a éstas. En cambio, si se trata de un concurso ideal de infracciones, solo se impondrá la pena más grave.
