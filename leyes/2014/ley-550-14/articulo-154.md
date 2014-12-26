@@ -1,0 +1,1 @@
+Artículo 154. Amenaza. Quien advierta o anuncie a otro, mediante palabras, escritos, imágenes o gestos, el propósito de inferirle un daño a su persona, a sus bienes o a un tercero, en circunstancias que hacen aparecer verosímil la materialización del hecho, es culpable de amenaza.

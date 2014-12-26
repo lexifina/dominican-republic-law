@@ -1,0 +1,1 @@
+Artículo 235. Sanción a quien cometa infracciones acompañado de menor. Quien se haga acompañar de un niño, niña o adolescente para cometer infracciones será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.
