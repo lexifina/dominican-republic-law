@@ -1,0 +1,1 @@
+Artículo 12. Responsabilidad por imprudencia o negligencia. No queda exenta de responsabilidad penal la persona jurídica que comete el hecho punible si se comprueba que ha actuado de forma imprudente o negligente.

@@ -1,0 +1,1 @@
+Artículo 187. Prostitución. Para los fines de este artículo y de este código, se entenderá por prostitución toda relación sexual realizada a cambio de una remuneración (o promesa de remuneración) económica.

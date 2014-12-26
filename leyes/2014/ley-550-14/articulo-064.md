@@ -1,0 +1,1 @@
+Artículo 64. Semilibertad. La semilibertad es el régimen que obliga al condenado a pasar un mínimo de horas o de días en prisión y le permite destinar el resto del tiempo fuera de esta, cumpliendo una de las actividades previstas en este código.
