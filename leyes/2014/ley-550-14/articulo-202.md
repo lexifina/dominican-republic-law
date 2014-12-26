@@ -1,0 +1,3 @@
+Artículo 202. Sanción por violación de domicilio. Quien se introduzca o mantenga en el interior del domicilio de otra persona, sin el consentimiento de ésta o sin autorización legal para ello, será sancionado con un día a un año de prisión menor y multa de uno a dos salarios mínimos del sector público, o a penas mayores si en el hecho se comete otra infracción sujeta a dichas penas.
+
+Párrafo. Si esta infracción se comete por medio de maniobras, amenazas, vías de hechos o cualquier otro tipo de constreñimiento, la sanción será cuatro a diez años de prisión y multa de cuatro a diez salarios mínimos del sector público.

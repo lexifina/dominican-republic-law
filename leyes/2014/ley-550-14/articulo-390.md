@@ -1,0 +1,1 @@
+Artículo 390. Sanción por levantar las fuerzas armadas. Quien tome o retenga, sin derecho o sin autorización legal, un recinto militar, o levante las fuerzas armadas, sin derecho o autorización legal para ello, será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.
