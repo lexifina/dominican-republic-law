@@ -1,0 +1,1 @@
+Artículo 357. Sanción por declaración falsa. Quien presente una declaración falsa a la administración pública o a una dependencia encargada de un servicio público, con el fin de obtener una asignación, un pago, una exención de pago u otra ventaja indebida, será sancionado con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público.

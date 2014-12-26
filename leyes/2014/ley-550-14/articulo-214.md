@@ -1,0 +1,1 @@
+Artículo 214. Sanción por manipulación de genes en forma dolosa. Quien manipule genes humanos y altere de forma imprudente el genotipo, con una finalidad distinta a la eliminación o disminución de taras o enfermedades graves, será sancionado con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público.

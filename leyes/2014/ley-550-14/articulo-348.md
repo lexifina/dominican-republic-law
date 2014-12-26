@@ -1,0 +1,1 @@
+Artículo 348. Exención de responsabilidad por evasión. Quedará exento de responsabilidad penal la persona que, habiendo intentado facilitar o preparar la evasión, luego advierte a la autoridad judicial o a la administración penitenciaria competente sobre ésta y evita así su ocurrencia.
