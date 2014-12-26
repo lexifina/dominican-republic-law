@@ -1,0 +1,1 @@
+Artículo 149. Sanción por causar incapacidad por más de 90 días. Quien, por torpeza, imprudencia, inadvertencia o negligencia, provoque a otro una enfermedad o una incapacidad total para el trabajo durante más de noventa días será sancionado con uno a dos años de prisión menor y multa de tres a seis salarios mínimos del sector público.

@@ -1,0 +1,3 @@
+Artículo 347. Sanción por facilitar la evasión. La persona encargada de la administración o vigilancia de un centro penitenciario que facilite o prepare la evasión de un detenido, aun sea con su simple abstención, será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez veces el salario mínimo del sector público que perciba el culpable al momento de perpetrar la infracción.
+
+Párrafo. Con iguales penas será sancionada la persona que facilite o prepare la evasión de un detenido si en razón de sus funciones es capaz de penetrar o brindar un servicio a la administración penitenciaria.
