@@ -1,0 +1,1 @@
+Artículo 109. Penas por muerte de la mujer. Si los hechos incriminados en los artículos 107 y 108 de este código causan la muerte de la mujer, el culpable será sancionado con diez a veinte años de prisión mayor.

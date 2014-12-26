@@ -1,0 +1,1 @@
+Artículo 193. Sanción por explotación sexual de niños, niñas y adolescentes. La explotación sexual comercial de niños, niñas y adolescentes será sancionada con diez a veinte años de prisión mayor y multa de diez a veinte salarios mínimos del sector público.
