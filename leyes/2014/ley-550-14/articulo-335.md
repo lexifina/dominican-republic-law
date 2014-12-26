@@ -1,0 +1,1 @@
+Artículo 335. Sanción a juez que se niegue a juzgar. El juez que se niegue a juzgar, después de haber sido legalmente emplazado a ello, sin alegar causa legal alguna o so pretexto de oscuridad, insuficiencia o silencio de la ley, será sancionado con multa de tres a seis veces el salario mínimo del sector público que perciba al momento de cometer la infracción.
