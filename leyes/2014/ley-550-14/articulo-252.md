@@ -1,0 +1,1 @@
+Artículo 252. Chantaje. Constituye chantaje el hecho de obtener, mediante la amenaza de revelar o imputar a otra persona hechos de naturaleza tal que puedan lesionar su honor o consideración, la entrega de fondos o valores, o la firma o entrega de documentos o de cualquier otro soporte de la expresión del pensamiento.
