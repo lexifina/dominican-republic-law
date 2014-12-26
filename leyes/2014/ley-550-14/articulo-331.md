@@ -1,0 +1,1 @@
+Artículo 331. Sanción por omisión de informar sobre maltratos a menores. Quien omita informar a las autoridades judiciales o administrativas sobre las privaciones, malos tratos o atentados sexuales infligidos a un niño, niña o adolescente será sancionado con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público.

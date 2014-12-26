@@ -1,0 +1,1 @@
+Artículo 150. Multa por causar incapacidad por más de 90 días. Cuando la incapacidad para el trabajo es de noventa días o menos, la infracción definida en el Artículo 149 de este código será sancionada con multa de tres a seis salarios mínimos del sector público.
