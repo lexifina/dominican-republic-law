@@ -1,0 +1,1 @@
+Artículo 142. Acoso sexual. Constituye acoso sexual el acto de apremiar, perseguir, hostigar o constreñir, mediante requerimientos, promesas, órdenes o amenazas a una persona, cometido por otra que abusa de su posición de autoridad o jerarquía, o de la función que ostenta, o de cualquier otra situación ventajosa, para obtener un favor sexual para sí o para un tercero.

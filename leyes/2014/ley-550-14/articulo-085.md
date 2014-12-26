@@ -1,0 +1,3 @@
+Artículo 85. Rehabilitación. La rehabilitación permite a la persona condenada recuperar sus derechos cívicos, civiles y políticos una vez cumplida la sanción que le ha sido impuesta. La rehabilitación produce los mismos efectos jurídicos sobre la pena que el indulto y la amnistía, y hace desaparecer todas las incapacidades y caducidades que resultaron de las sanciones que le fueron impuestas al condenado.
+
+Párrafo. Si a la persona condenada se le ha impuesto una medida de seguimiento sociojudicial además de una pena, la rehabilitación no se producirá sino al cumplirse el tiempo tanto para la pena como para la medida de seguimiento impuesta.
