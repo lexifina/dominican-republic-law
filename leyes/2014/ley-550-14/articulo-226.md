@@ -1,0 +1,1 @@
+Artículo 226. No restricción del deber de denunciar. El régimen de responsabilidad previsto en los artículos 219 al 225 no implica prohibición o restricción al derecho y el deber que tiene toda persona de denunciar ante la autoridad pública o judicial competente la infracción que cometa cualquier funcionario o empleado público en el desempeño de sus funciones.

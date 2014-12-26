@@ -1,0 +1,1 @@
+Artículo 204. Sanción por difusión de imágenes sin consentimiento. Quien publique o difunda sonidos o imágenes de otra persona sin su consentimiento, por medio de montaje o por otra cualquier vía, será sancionado con un día a un año de prisión menor y multa de uno a dos salarios mínimos del sector público.
