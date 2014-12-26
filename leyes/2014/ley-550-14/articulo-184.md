@@ -1,0 +1,1 @@
+Artículo 184. Responsabilidad de las personas jurídicas por discriminación. Las personas jurídicas podrán ser declaradas penalmente responsables de discriminación en las condiciones previstas en los artículos 7 a 12 de este código, en cuyo caso serán sancionadas con la pena dispuesta en el Artículo 42.

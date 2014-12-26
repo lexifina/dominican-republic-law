@@ -1,0 +1,1 @@
+Artículo 94. Sanción al superior negligente o imprudente. El superior que por negligencia o imprudencia grave no ejerza un control apropiado sobre sus subordinados, permitiendo que éstos cometan cualquiera de los crímenes de guerra enumerados en los artículos 92 y 93, será sancionado con treinta a cuarenta años de prisión mayor.

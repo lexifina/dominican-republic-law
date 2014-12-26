@@ -1,0 +1,3 @@
+Artículo 78. Asociación de malhechores. Constituye una asociación de malhechores el acuerdo, sea permanente o temporal, intervenido entre dos o más personas con el objeto de planificar, preparar o materializar una o varias infracciones graves o menos graves, o contribuir a su planificación, preparación o materialización, sin importar que el acuerdo se haya formado antes o durante la comisión del ilícito penal o que las acciones se hayan ejecutado de manera conjunta o separada.
+
+Párrafo. También constituye una asociación de malhechores el acuerdo que, aun teniendo un objeto lícito, emplea en forma permanente y definida medios violentos, intimidatorios o ilícitos para alcanzarlos.
