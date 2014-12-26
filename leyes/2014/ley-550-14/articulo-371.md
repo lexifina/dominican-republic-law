@@ -1,0 +1,1 @@
+Artículo 371. Sanción por el uso de las imitaciones. Quien haga uso de estas imitaciones o falsificaciones será sancionado con diez a veinte años de prisión mayor y multa de diez a veinte salarios mínimos del sector público.
