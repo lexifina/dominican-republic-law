@@ -1,0 +1,1 @@
+Artículo 175. Sanción por falsa información que comprometa transportes. Quien comunique a otro o propague falsa información que comprometa la seguridad de una nave o aeronave, o cualquier otro medio de transporte, será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.
