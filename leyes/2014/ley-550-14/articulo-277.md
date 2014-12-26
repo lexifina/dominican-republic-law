@@ -1,0 +1,3 @@
+Artículo 277. Sanción por disimulo u ocultamiento de bienes para insolvencia. El deudor que, con ocasión de una demanda o condena en un asunto penal, de responsabilidad civil o en materia de prestaciones alimentarias, organice o agrave su insolvencia, bien aumentando el pasivo o reduciendo el activo de su patrimonio, bien ocultando o disimulando total o parcialmente sus ingresos, bien ocultando algunos de sus bienes, será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.
+
+Párrafo. Con las mismas penas será sancionado el socio o miembro directivo, de derecho o de hecho, de una persona jurídica que realice a favor de ésta una de las actuaciones fraudulentas definida en este artículo.
