@@ -1,0 +1,1 @@
+Artículo 72. Duración de las medidas socio-judiciales. La duración de las medidas de seguimiento socio-judicial no podrá exceder de tres años, en caso de condenación por la comisión de infracciones graves, y de un mes a un año, en caso de condenación por la comisión de infracciones menos graves.
