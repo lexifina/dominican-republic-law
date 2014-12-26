@@ -1,0 +1,1 @@
+Artículo 273. Destrucción de bien dado en prenda. Quien destruya o distraiga bienes constituidos en prenda, siendo deudor, prestatario o tercero dador de prenda, será sancionado con un día a un año de prisión menor y multa de uno a dos salarios mínimos del sector público.

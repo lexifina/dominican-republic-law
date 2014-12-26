@@ -1,0 +1,1 @@
+Artículo 108. Penas a profesionales médicos o parteras. Los médicos, enfermeras, farmacéuticos y otros profesionales de la medicina, así como las parteras, que, abusando de su profesión u oficio, causen o ayuden a causar el aborto serán sancionados con cuatro a diez años de prisión mayor.
