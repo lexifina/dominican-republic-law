@@ -1,0 +1,1 @@
+Artículo 135. Incesto. Constituye incesto todo acto de naturaleza sexual realizado por una persona, mediante engaño, violencia, amenaza, sorpresa o constreñimiento, en perjuicio de otra persona que sea su pariente natural, legítimo o adoptivo, hasta el cuarto grado por consanguinidad y hasta el tercer grado por afinidad.

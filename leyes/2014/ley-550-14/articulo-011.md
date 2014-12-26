@@ -1,0 +1,1 @@
+Artículo 11. Extensión de la responsabilidad de la persona jurídica. Cuando existan varias personas jurídicas o pluralidad de sociedades, la responsabilidad penal se extiende a la persona jurídica que mantiene el control legal o fáctico de la que cometió la infracción, según los criterios de culpabilidad fijados en los artículos 7, 8 y 9 de este código.
