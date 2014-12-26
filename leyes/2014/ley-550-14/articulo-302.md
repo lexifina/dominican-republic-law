@@ -1,0 +1,1 @@
+Artículo 302. Cohecho. Comete cohecho el funcionario o servidor público que solicite u otorgue, directa o indirectamente, valores, comisiones, ofertas, promesas, dádivas, regalos u otras ventajas de cualquier índole para cumplir o abstenerse de ejecutar un acto inherente a su cargo.

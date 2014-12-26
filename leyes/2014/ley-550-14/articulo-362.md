@@ -1,0 +1,1 @@
+Artículo 362. Sanción por transporte o circulación de billetes falsos. Quien transporte, ponga en circulación o detente, con el fin de poner en circulación, las monedas o billetes imitados o falsificados descritos en el Artículo 361 será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.

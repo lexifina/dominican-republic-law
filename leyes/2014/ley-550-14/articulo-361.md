@@ -1,0 +1,1 @@
+Artículo 361. Falsificación de billetes y monedas. Quien emita o falsifique monedas o billetes de banco con curso legal en la República Dominicana o en el extranjero será sancionado con diez a veinte años de prisión mayor y multa de diez a veinte salarios mínimos del sector público.
