@@ -1,0 +1,3 @@
+Artículo 15. Excepción de imputación penal. No se podrá imputar a quien, al momento de cometer la infracción, está afectado de alguna perturbación síquica o trastorno mental que anule por completo su discernimiento o el control de sus actos. En estos casos, el tribunal solamente podrá ordenar una medida de seguridad, según lo dispone el Código Procesal Penal.
+
+Párrafo. Si la perturbación síquica o el trastorno mental afecta de manera parcial a la persona que comete la infracción, el tribunal tomará en cuenta esta situación al momento de imponer la pena que le corresponda. La perturbación síquica o el trastorno mental transitorio no eximirá de pena si dicha perturbación o trastorno ha sido provocado por el mismo culpable para la comisión de la infracción.
