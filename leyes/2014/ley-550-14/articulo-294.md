@@ -1,0 +1,3 @@
+Artículo 294. Sanción por inacción ante conocimiento de atentado contra la libertad. El funcionario o servidor público que, en el ejercicio o con ocasión del ejercicio de sus funciones, tenga conocimiento de alguna privación ilegal de libertad y se abstenga de modo voluntario de ponerle fin, teniendo poder para ello, será sancionado con uno a dos años de prisión menor y multa de dos a tres veces el salario mínimo del sector público que perciba el imputado al momento de la comisión de la infracción.
+
+Párrafo. Con las mismas penas será sancionado el funcionario o servidor público que, no teniendo poder para ponerle fin a la privación ilegal de libertad de la que tiene conocimiento, se abstiene de reclamar la intervención de una autoridad competente que sí lo tenga.

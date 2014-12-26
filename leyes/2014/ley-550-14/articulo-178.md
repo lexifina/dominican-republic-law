@@ -1,0 +1,1 @@
+Artículo 178. Sanción por actos contra transportes masivos de pasajeros. Las infracciones establecidas en los artículos 173, 176 y 177 que se cometan contra medios de transporte masivo de pasajeros serán sancionadas con veinte a treinta años de prisión mayor y multas de veinte a treinta salarios mínimos del sector público.
