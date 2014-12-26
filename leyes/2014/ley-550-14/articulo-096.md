@@ -1,0 +1,1 @@
+Artículo 96. Penas complementarias a infracciones capítulos II y III.A las personas físicas imputables de cometer las infracciones previstas en los artículos 89 al 95, se les impondrá, además de las penas de prisión ya dispuestas, una o varias de las penas complementarias establecidas en este código.
