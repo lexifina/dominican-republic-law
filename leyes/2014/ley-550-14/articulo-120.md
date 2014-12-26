@@ -1,0 +1,1 @@
+Artículo 120. Sanción por violencia doméstica o intrafamiliar. La violencia doméstica o intrafamiliar será sancionada con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.
