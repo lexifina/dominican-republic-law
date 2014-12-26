@@ -1,0 +1,1 @@
+Artículo 124. Orden de protección. Definición. Constituyen órdenes de protección las obligaciones con carácter provisional y cautelar que puede imponer la autoridad judicial competente para prevenir la comisión, omisión o reiteración de infracciones contra una o varias personas.
