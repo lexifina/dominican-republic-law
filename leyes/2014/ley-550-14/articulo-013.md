@@ -1,0 +1,1 @@
+Artículo 13. Entes exentos de responsabilidad penal. El Estado dominicano, el Distrito Nacional, los municipios, los distritos municipales y los partidos políticos reconocidos por la Junta Central Electoral no estarán regidos por las disposiciones que preceden relativas a la responsabilidad penal de las personas jurídicas.
