@@ -1,0 +1,3 @@
+Artículo 115. Tortura, tratos crueles, inhumanos y degradantes. Quien por acción u omisión inflija dolosamente a otra persona dolores o sufrimientos graves, sean físicos o mentales, con el objeto de investigarlo, intimidarlo, coaccionarlo, castigarlo o con cualquier otro fin, es culpable de tortura y otros tratos crueles, inhumanos o degradantes.
+
+Párrafo. Constituye, asimismo, tortura la aplicación de métodos tendentes a anular la personalidad de la víctima o a disminuir su capacidad física o mental, así como la aplicación de otros tratamientos sádicos, aunque no causen dolor físico o angustia síquica.
