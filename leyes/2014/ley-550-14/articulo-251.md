@@ -1,0 +1,1 @@
+Artículo 251.Extorción. Constituye extorsión el hecho de obtener, mediante el uso de violencias, amenazas de violencias o constreñimiento, la firma o entrega de un documento —así como de cualquier otro soporte de la expresión del pensamiento– que contenga u opere obligación, disposición o descargo, la revelación de un secreto o la entrega de valores o fondos o de un bien.
