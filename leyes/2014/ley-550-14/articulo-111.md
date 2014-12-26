@@ -1,0 +1,1 @@
+Artículo 111. Penas por atentado imprudente contra la vida. Quien por torpeza, imprudencia, inadvertencia o negligencia mate a otro será sancionado con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público.
