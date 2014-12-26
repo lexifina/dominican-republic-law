@@ -1,0 +1,1 @@
+Artículo 238. Sanción por inhumación sin autorización previa. La inhumación de un cadáver sin autorización previa de la autoridad competente se sancionará con un día a un año de prisión menor y multa de uno a dos salarios mínimos del sector público.
