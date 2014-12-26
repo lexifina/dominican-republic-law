@@ -1,0 +1,1 @@
+Artículo 70. Definición de medidas de seguimiento socio-judicial. Son medidas de seguimiento socio-judicial aquellas que puede ordenar el tribunal para obligar al condenado, una vez cumplida la pena de prisión que se le impuso, a sujetarse a controles de vigilancia o asistencia bajo la inspección o control del juez de la ejecución de la pena.

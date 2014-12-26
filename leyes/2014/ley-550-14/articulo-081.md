@@ -1,0 +1,1 @@
+Artículo 81. Acechanza. La acechanza consiste en esperar, por más o menos tiempo, en uno o varios lugares, a un individuo cualquiera con el fin de darle muerte o de ejercer contra él actos de violencia.

@@ -1,0 +1,1 @@
+Artículo 87. Rehabilitación de una persona física. Toda persona física condenada a una pena obtendrá su rehabilitación de pleno derecho con el cumplimiento de la pena y las medidas de seguimiento que se le han impuesto, siempre que no haya sido objeto de una nueva condenación.
