@@ -1,0 +1,1 @@
+Artículo 230. Sanción por abandono de menor. Quien abandone a un niño, niña o adolescente u ordene que se haga, en cualquier lugar, si existe un deber de vigilancia o cuidado a cargo del imputado, será sancionado con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público.
