@@ -1,0 +1,3 @@
+Artículo 73. Actuación por incumplimiento de medida socio-judicial. La sentencia que disponga una medida de seguimiento socio-judicial ordenará la prisión del condenado en caso de que éste incumpla dicha medida de seguimiento. El tiempo máximo de prisión a que se expondrá el condenado por este motivo será de dos a tres años, en caso de condenación por infracciones graves, y de un mes a un año, en caso de condenación por infracciones menos graves.
+
+Párrafo. El tribunal le advertirá al condenado, después de dictar la sentencia, las obligaciones que resultan de la medida de seguimiento que se imponga, así como las consecuencias que entrañaría su incumplimiento.
