@@ -1,0 +1,3 @@
+Artículo 318. Rebelión. Comete rebelión quien oponga resistencia violenta contra un funcionario o servidor público que, actuando en el ejercicio de sus funciones, se limita a cumplir con atribuciones legales inherentes a su cargo. La rebelión será sancionada con uno a dos años de prisión menor y multa de dos a tres veces el salario mínimo del sector público que perciba, al momento de la infracción, el funcionario o servidor público que ha sido su víctima.
+
+Párrafo. La rebelión que ocurra con ocasión de una reunión o con el uso de armas será sancionada con prisión mayor de cuatro a diez años y multa de cuatro a diez veces el salario mínimo del sector público que perciba, al momento de la infracción, el funcionario o servidor público que ha sido víctima.

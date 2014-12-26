@@ -1,0 +1,1 @@
+Artículo 213. Exención de infracción. No habrá infracción si los hechos incriminados en el Artículo 212 son efectuados por la autoridad judicial competente en el desempeño de sus funciones durante una investigación judicial preliminar en curso, conforme a lo dispuesto en el Código Procesal Penal para los exámenes corporales y otros de igual naturaleza.
