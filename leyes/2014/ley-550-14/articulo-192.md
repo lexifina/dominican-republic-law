@@ -1,0 +1,1 @@
+Artículo 192. Explotación sexual de niños, niñas y adolescentes. Constituye explotación sexual comercial de niños, niñas y adolescentes la utilización de menores de edad en actividades sexuales por una o varias personas, empresas o instituciones, a cambio de dinero, favores en especie o de cualquier otra forma de remuneración.

@@ -1,0 +1,1 @@
+Artículo 367. Falsificación de sellos postales o títulos o valores. Quien imite o falsifique sellos postales o títulos valores, fiduciarios o no, al igual que quien imite o falsifique sellos o recibos expedidos por un órgano público competente, será sancionado con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público.
