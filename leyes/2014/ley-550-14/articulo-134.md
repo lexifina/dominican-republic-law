@@ -1,0 +1,1 @@
+Artículo 134. Sanción por violación y muerte de la víctima. La violación que es seguida o acompañada de la muerte de la víctima será sancionada con treinta a cuarenta años de prisión mayor y multa de treinta a cuarenta salarios mínimos del sector público.

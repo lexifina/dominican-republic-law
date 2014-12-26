@@ -1,0 +1,1 @@
+Artículo 104. Homicidio preterintencional. Sanción. Quien mediante golpes, heridas o violencias mate a otro de modo preterintencional, o sea, sin haber querido matarlo, aunque sí hubiese querido infligirle otros daños corporales, será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.
