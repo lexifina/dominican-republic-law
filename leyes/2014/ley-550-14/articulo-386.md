@@ -1,0 +1,3 @@
+Artículo 386. Atentado. Constituye atentado el hecho de ejercer un acto de violencia que ponga en peligro el carácter civil, republicano, democrático y representativo del Gobierno nacional, o que afecte de algún modo la integridad del territorio nacional. El atentado será sancionado con veinte a treinta años de prisión mayor y multa de veinte a treinta salarios mínimos del sector público.
+
+Párrafo. Si el atentado es cometido por un funcionario o servidor público en el ejercicio o con ocasión del ejercicio de sus funciones, las penas serán aumentadas a treinta a cuarenta años de prisión mayor y multa de treinta a cuarenta salarios mínimos del sector público.
