@@ -1,0 +1,1 @@
+Artículo 130. Violación. Constituye violación todo hecho de penetración sexual perpetrado por una persona contra otra por la vagina, el ano o la boca, mediante violencia, constreñimiento, amenaza, sorpresa, engaño o por cualquier otro medio que invalide o anule la voluntad de la víctima.
