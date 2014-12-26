@@ -1,0 +1,1 @@
+Artículo 174. Sanción por atentado contra el tráfico acompañado de torturas. Si la infracción establecida en el Artículo 173 de este código es acompañada de torturas u otros tratos crueles, inhumanos o degradantes, o causa la muerte a la víctima, la sanción será de veinte a treinta años de prisión mayor y multa de veinte a treinta salarios mínimos del sector público.
