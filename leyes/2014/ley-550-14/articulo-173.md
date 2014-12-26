@@ -1,0 +1,1 @@
+Artículo 173. Sanción por apoderamiento de aeronave o vehículo con pasajeros. Quien se apodere o tome el control, con violencia o amenaza de violencia, de una aeronave, nave, o cualquier otro medio de transporte, con una o varias personas a bordo, será sancionado con diez a veinte años de prisión mayor y multa de diez a veinte salarios mínimos del sector público.

@@ -1,0 +1,1 @@
+Artículo 137. Sanción por otras agresiones sexuales. Las agresiones sexuales diferentes a la violación y al incesto serán sancionadas con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.

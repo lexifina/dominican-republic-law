@@ -1,0 +1,1 @@
+Artículo 7. Responsabilidad penal de las personas jurídicas. Las personas jurídicas son penalmente responsables de las infracciones cometidas por los actos u omisiones de sus órganos o representantes que hayan sido incurridos por cuenta de aquellas, según lo previsto en este código.
