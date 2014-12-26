@@ -1,0 +1,3 @@
+Artículo 182. Discriminación. Constituye discriminación el hecho de incurrir en cualquier trato desigual o vejatorio contra una persona física en razón de su origen, edad, sexo, preferencia u orientación sexual, color, situación de familia, estado de salud, discapacidad, costumbre, opinión política, actividad sindical, oficio o su pertenencia o no a una etnia, nación o religión determinada.
+
+Párrafo. Asimismo, constituye discriminación todo trato desigual dado por uno, varios o todos los miembros de una persona jurídica a una persona física en razón de una de las circunstancias antes enunciadas.

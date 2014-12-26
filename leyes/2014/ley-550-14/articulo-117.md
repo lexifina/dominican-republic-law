@@ -1,0 +1,1 @@
+Artículo 117. Sanción a autoridad pública por tortura, tratos crueles, inhumanos y degradantes. Si la infracción no ocasiona daño, pero la comete una persona depositaría de la autoridad pública o encargada de un servicio público, la sanción será de veinte a treinta años de prisión mayor.
