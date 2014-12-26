@@ -1,0 +1,1 @@
+Artículo 233. Sanción por encubrimiento con fines de modificar filiación. Quien sustituya, simule o encubra de manera dolosa a un niño, niña o adolescente con el fin de modificar su filiación será sancionado con cuatro a diez años de prisión mayor y multa de cuatro a diez salarios mínimos del sector público.

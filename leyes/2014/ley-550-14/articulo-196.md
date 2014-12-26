@@ -1,0 +1,1 @@
+Artículo 196. Sanción por espectador de espectáculos sexuales de menores de edad. Se sancionará con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público a quien participe dolosamente como espectador en cualquier exhibición o representación sexual en las que se involucren o utilicen niños, niñas y adolescentes.

@@ -1,0 +1,1 @@
+Artículo 126. Duración de las órdenes de protección. Las órdenes de protección que se impongan por decisión del tribunal de juicio fondo tendrán una vigencia no menor de tres meses, la cual podrá extenderse por igual período tantas veces como éste lo estime procedente.

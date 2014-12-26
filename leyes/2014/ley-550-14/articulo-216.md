@@ -1,0 +1,1 @@
+Artículo 216. Sanción por reproducción asistida sin consentimiento. Quien practique la reproducción asistida a una mujer sin su consentimiento será sancionado con dos a tres años de prisión menor y multa de siete a nueve salarios mínimos del sector público.
