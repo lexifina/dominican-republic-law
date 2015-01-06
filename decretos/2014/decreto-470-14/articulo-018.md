@@ -1,0 +1,1 @@
+Artículo 18. Se crea el Comité Consultivo del Sistema de Ventanilla Única de Comercio Exterior de la República Dominicana, como el espacio de socialización, no vinculante, en el que participan organizaciones de carácter privado y entidades gubernamentales vinculadas al comercio exterior.
