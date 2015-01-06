@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre Miguel Amparo García, al Centro Educativo El Cercado, Distrito Educativo No.05-04, Hato Mayor, distrito municipal San Francisco-Vicentillo, de la provincia El Seibo.
