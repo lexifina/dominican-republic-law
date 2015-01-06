@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano Bernardo Santana, por motivo del cargo que se le imputa en el Acta de Acusación No.2:11-cr20177, del Tribunal de Distrito de los Estados Unidos, Distrito Este de Michigan, el cual es el siguiente:
+
+ “Cargo Uno: confabulación para poseer con la intención de distribuir, y de confabulación para distribuir un kilogramo o más de heroína, en violación de las secciones 84 (a)(1) y (b)(I)(B)(i) del Título 21 del Código de los Estados Unidos, todo en violación de la Sección 846 del Título 21 del Código de los Estados Unidos”.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Bernardo Santana, bajo ninguna circunstancia, se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
