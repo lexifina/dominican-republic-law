@@ -1,0 +1,3 @@
+Artículo 1. Se adiciona un párrafo al Artículo 1, del Decreto No. 395-14, del 16 de octubre de 2014, el cual dispondrá como sigue:
+
+“Párrafo: El Contrato de Préstamo a Uso o Comodato de la porción de terreno descrita en este artículo tendrá un plazo de vigencia idéntico al plazo de vigencia de la Concesión Definitiva para la instalación y explotación del “Parque Eólico Larimar ” (la Concesión). La prórroga, renovación o extensión del plazo de vigencia de la Concesión causará, de pleno derecho, la prórroga, renovación o extensión, por igual período, del plazo de vigencia del Contrato de Préstamo a Uso o Comodato. De igual modo, la terminación de la Concesión, por cualquier causa, antes de la llegada del término, pondrá término al Contrato de Préstamo a Uso o Comodato”.
