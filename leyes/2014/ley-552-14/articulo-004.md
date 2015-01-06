@@ -1,0 +1,1 @@
+Artículo 4.- Identificación de fondos. Los fondos para la ejecución de la presente ley provendrán de los recursos económicos consignados en la Ley de Presupuesto General del Estado, en el capítulo correspondiente al Ministerio de Educación (MINERD).
