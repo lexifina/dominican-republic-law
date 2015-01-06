@@ -1,0 +1,1 @@
+Artículo 9. La Oficina Nacional de Ventanilla Única de Comercio Exterior (ONVUCE) estará adscrita a la Dirección General de Aduanas (DGA) y será gestionada por ésta, utilizando el Sistema Integrado de Gestión Aduanera (SIGA) para el funcionamiento de la VUCE.
