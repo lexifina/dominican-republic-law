@@ -1,0 +1,1 @@
+Artículo 21. El Comité Consultivo del Sistema de Ventanilla Única de Comercio Exterior deberá reunirse, previa convocatoria escrita de la Dirección General de Aduanas (DGA), al menos una (1) vez al mes durante los primeros 12 meses del período de transición y posteriormente al menos una (1) vez cada tres meses..
