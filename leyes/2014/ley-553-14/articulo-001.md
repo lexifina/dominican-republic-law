@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene como objeto designar con el nombre Miguel Amparo García, al Centro Educativo El Cercado, Distrito Educativo No. 05-04, Hato Mayor, distrito municipal San Francisco-Vicentillo, de la provincia El Seibo.
