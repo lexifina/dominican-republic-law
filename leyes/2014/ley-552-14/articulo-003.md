@@ -1,0 +1,1 @@
+Artículo 3.- Colocación del nombre y tarja. Se ordena la colocación del nombre en bronce en la parte frontal del edificio escolar y una tarja identificativa con datos biográficos del Profesor Eladio Antonio Aquino Rojas.
