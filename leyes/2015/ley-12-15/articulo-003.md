@@ -1,0 +1,1 @@
+Artículo 3.- Ejecución. El Ministerio de Obras Públicas y Comunicaciones y el Ayuntamiento del Municipio de Santiago adoptarán las medidas de carácter administrativo necesarias para la ejecución de la presente ley.
