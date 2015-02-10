@@ -1,0 +1,1 @@
+Artículo 4.- Identificación de Fondos. Los fondos para la ejecución de esta ley, provendrán de los recursos económicos asignados al Ayuntamiento del municipio de Santiago, en la Ley General de Gastos Públicos.
