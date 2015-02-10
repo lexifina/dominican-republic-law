@@ -1,0 +1,1 @@
+Artículo 5. Fondos. Los fondos para la rotulación y la construcción de la estatua, deberán ser consignados en la Ley de Presupuesto General del Estado, en el capítulo correspondiente al Ministerio de Deportes y Recreación (MIDEREC).
