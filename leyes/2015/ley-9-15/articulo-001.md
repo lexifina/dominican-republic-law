@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre de Dr. Frank Bienvenido Jiménez Santana, el edificio del Tribunal de Niños, Niñas y Adolescentes del Distrito Judicial de San Cristóbal.
