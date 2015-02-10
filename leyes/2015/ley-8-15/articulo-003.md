@@ -1,0 +1,1 @@
+Artículo 3.- Creación del distrito municipal Quita Sueño. La sección Quita Sueño, perteneciente al municipio Bajos de Haina, queda elevada a la categoría de distrito municipal, con el nombre de distrito municipal Quita Sueño y con su cabecera en el poblado Quita Sueño.
