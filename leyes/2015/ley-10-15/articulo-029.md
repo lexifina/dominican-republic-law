@@ -1,0 +1,5 @@
+Artículo 29.- Se modifica la parte capital del Artículo 103 de la Ley No.76-02, del 19 de julio de 2002, que establece el Código Procesal Penal de la República Dominicana, para que diga:
+
+“Artículo 103.- Oportunidad o autoridad competente. El imputado no puede ser obligado a declarar, salvo que voluntaria y libremente decida hacerlo. En este último caso, durante el procedimiento preparatorio, el imputado sólo puede ser interrogado por el ministerio público que tenga a su cargo la investigación. Los funcionarios o agentes policiales sólo tienen derecho a requerir del imputado los datos correspondientes a su identidad, cuando éste no se encuentre debidamente individualizado. Si manifiesta su deseo de declarar, se le hace saber de inmediato al ministerio público correspondiente.
+
+Durante las audiencias y el juicio, el juez o el tribunal deben permitir al imputado declarar cuantas veces manifieste interés en hacerlo, siempre que su intervención sea pertinente y no aparezca como un medio dilatorio del procedimiento y sin que esta facultad dé lugar a indefensión material”.
