@@ -1,0 +1,3 @@
+Artículo 100.- Se modifica el Artículo 419 de la Ley No.7 6 -02, que establece el Código Procesal Penal de la República Dominicana, para que diga en lo adelante del modo siguiente:
+
+“Artículo 419.- Comunicación a las partes y remisión. Presentado el recurso, el secretario lo notifica a las demás partes para que lo contesten por escrito depositado en la secretaría del tribunal dentro de un plazo de diez días y, en su caso, presenten prueba. El secretario, sin más trámite, dentro de las veinticuatro horas siguientes al vencimiento del plazo anterior, remite las actuaciones a la Corte de Apelación, para que ésta decida”.
