@@ -1,0 +1,5 @@
+Artículo 16- Se modifica el Artículo 63 de la Ley No.76-02, del 19 de julio del 2002, que establece el Código Procesal Penal de la República Dominicana, para que diga:
+
+“Artículo 63.- Competencia durante la investigación. En los distritos judiciales con dos o más jueces de la instrucción, todos son competentes para resolver los asuntos y solicitudes planteados por las partes, sin perjuicio de las normas prácticas de distribución establecidas por la Ley No.50-2000, para los distritos judiciales de Santo Domingo y Santiago, y las normas prácticas de distribución que establezca la Corte de Apelación correspondiente en los demás distritos judiciales y aún en los mencionados distritos.
+
+Cuando el ministerio público investiga hechos punibles cometidos en distintos distritos o departamentos judiciales, es competente para todas las diligencias investigativas que requieran autorización judicial el juez de la instrucción de la jurisdicción a la que pertenezca el representante del ministerio público que dirige la investigación principal”.
