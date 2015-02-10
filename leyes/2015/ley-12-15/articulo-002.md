@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre de “Luis Crouch Bogaert” la avenida Circunvalación Norte, de la provincia Santiago, iniciando en la autopista Duarte, desde el cruce de Canabacoa hasta la autopista Joaquín Balaguer, próximo al municipio de Villa González.
