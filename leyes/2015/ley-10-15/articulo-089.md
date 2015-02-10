@@ -1,0 +1,3 @@
+Artículo 89.- Se modifica el Artículo 369 de la Ley No.7 6 -02, que establece el Código Procesal Penal de la República Dominicana, para que diga en lo adelante del modo siguiente:
+
+“Artículo 369.- Procedencia. Cuando la tramitación sea compleja a causa de la pluralidad de hechos, del elevado número de imputados o víctimas o por tratarse de casos de delincuencia organizada, a solicitud del ministerio público apoderado de la investigación, antes de la presentación de cualquier requerimiento conclusivo, el juez puede autorizar, por resolución motivada, la aplicación de las normas especiales previstas en este título. La decisión rendida es apelable”.
