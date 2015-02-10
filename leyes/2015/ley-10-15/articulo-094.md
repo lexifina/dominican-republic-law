@@ -1,0 +1,3 @@
+Artículo 94.- Se modifica el Artículo 409 de la Ley No.7 6 -02, que establece el Código Procesal Penal de la República Dominicana, para que diga en lo adelante del modo siguiente:
+
+“Artículo 409.- Oposición fuera de audiencia. Fuera de la audiencia, la oposición procede solamente contra las decisiones que no son susceptibles del recurso de apelación. Se presenta por escrito motivado, dentro de los tres días que siguen a la notificación de la decisión. El tribunal resuelve dentro del plazo de tres días, mediante decisión que es ejecutoria en el acto. La oposición procede también para acreditar la justa causa que justifica la ausencia de una de las partes de un acto procesal en que era obligatoria su presencia o representación”.
