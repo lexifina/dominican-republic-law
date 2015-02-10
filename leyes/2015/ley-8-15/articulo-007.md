@@ -1,0 +1,1 @@
+Artículo 7.- Autoridades de Ejecución. La Procuraduría General de la República, el Ministerio de Interior y Policía, la Suprema Corte de Justicia, la Junta Central Electoral, la Liga Municipal Dominicana y todas las instituciones que la ley faculte, adoptarán las medidas de carácter administrativo necesarias para la aplicación y efecto de la presente ley.
