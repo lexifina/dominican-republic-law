@@ -1,0 +1,3 @@
+Artículo 4. Se modifica el Artículo 5, del Decreto No.261-14, del 23 de julio de 2014, que a su vez modificaba el Numeral 6, del Artículo 1, del Decreto No.169-14, del 16 de mayo de 2014, para que se lea de la manera siguiente:
+
+“6. Una porción de terreno de dos mil novecientos setenta y uno punto cero cero metros cuadrados (2,971.00 mts.2), no registrada, ubicada en municipio San Juan de la Maguana, provincia San Juan, con los siguientes linderos colindantes siguientes: Al norte, propiedad de Pedro De Los Santos Santos R; al este, Cañada; al sur, propiedad de Altagracia Romero, y al oeste, propiedad de Issa Santana, propiedad del señor JAVIEL SANTANA ECHAVARRIA”.
