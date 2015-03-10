@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, de la nacional dominicana Ana J. Betances Reyes, alias Josefina y/o Josie, por motivo del cargo que se le imputa en la denuncia querella Núm.06-2-059-01738, registrada el 16 de junio de 2006, en el Tribunal General de Justicia, Tribunal de Primera Instancia, Sala de Arecibo, Distrito de Puerto Rico, el cual es el siguiente:
+
+● Cargo Uno: Asesinato en primer grado, en violación del Artículo 106, del Código Penal, Título 33 de las Leyes Anotadas de Puerto Rico (LPRA), Sección 4734, en perjuicio de Juan José Pérez Rodríguez;
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que a la nacional dominicana, Ana J. Betances Reyes, alias Josefina y/o Josie, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgada.
