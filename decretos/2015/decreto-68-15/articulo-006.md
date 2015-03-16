@@ -1,0 +1,1 @@
+Artículo 6. Se le otorga poder especial al Ministro de Industria y Comercio, para que a nombre y en representación del Estado dominicano, suscriba con la compañía “PARQUE INDUSTRIAL INETAB, S. R. L.,", los contratos correspondientes que regulen las relaciones y manejo de esta Zona Franca de Exportación.
