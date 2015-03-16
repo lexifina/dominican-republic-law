@@ -1,0 +1,1 @@
+Artículo 1. Se crea la zona franca industrial que se denominará "ZONA FRANCA INDUSTRIAL GUAZUMAL" bajo la administración técnica y operativa de la empresa "PARQUE INDUSTRIAL GUAZUMAL G.L.H., S. R. L.,” la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley 8-90, del 15 de enero del 1990.
