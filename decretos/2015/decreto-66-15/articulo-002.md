@@ -1,0 +1,1 @@
+Artículo 2. La "ZONA FRANCA INDUSTRIAL GUAZUMAL" estará ubicada en el municipio de Tamboril, provincia Santiago, República Dominicana, en una extensión territorial de cincuenta y cuatro mil ciento veintiuno punto setenta y siete metros cuadrados (54,121.77Mts²), dentro del ámbito de las Parcelas Nos. 1547 (45,720.20 Mts2) y 1548 (8,401.57 Mts2) del DC. No. 04.
