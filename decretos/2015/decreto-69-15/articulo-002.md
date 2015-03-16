@@ -1,0 +1,1 @@
+Artículo 2. La "ZONA FRANCA INTERCONTINENTAL" estará ubicada en el Km. 24 de la antigua Carretera Duarte, provincia Santo Domingo, República Dominicana, en una extensión territorial de veintiún mil novecientos cuarenta y siete punto cuarenta y seis metros cuadrados (21,947.46M2), dentro del ámbito de la Parcela No.15-Z del DC. No. 8.
