@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Ministerio de Salud Pública y Asistencia Social realizará el traspaso de las funciones y las atribuciones, los recursos humanos y los bienes asignados o puestos a su disposición, de dicha Dirección General de Protección a la Vejez, en un plazo de 60 días, a partir de la entrada en vigencia de este decreto.
