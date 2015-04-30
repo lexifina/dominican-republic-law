@@ -1,0 +1,1 @@
+ARTÍCULO 7. En toda norma de igual o menor jerarquía que el presente decreto, donde se refiera o se diga Dirección General de Drogas y Farmacias o Departamento de Control de Riesgos en Alimentos y Bebidas, en lo adelante se leerá Dirección General de Medicamentos, Alimentos y Productos Sanitarios (DIGEMAPS).
