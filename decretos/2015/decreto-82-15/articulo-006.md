@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se instruye al Ministerio de Salud Pública y Asistencia Social, a que en el plazo de seis (6) meses, a partir de la entrada en vigencia del presente decreto, elabore la propuesta del Reglamento Técnico de Productos Sanitarios para los fines pertinentes.
