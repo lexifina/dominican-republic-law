@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se suprime la Dirección General de Protección a la Vejez, del Ministerio de Salud Pública y Asistencia Social, y se dispone la transferencia de sus funciones y atribuciones, sus recursos humanos y de los bienes asignados o puestos a su disposición, a la Dirección Ejecutiva del Consejo Nacional de la Persona Envejeciente (CONAPE), a los fines.
