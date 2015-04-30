@@ -1,0 +1,1 @@
+ARTÍCULO 8. Las partidas presupuestales indicadas en el Artículo 51, de la Ley No.35298, sobre Protección de la Persona Envejeciente serán transferidas a la Dirección Ejecutiva del Consejo Nacional de la Persona Envejeciente.
