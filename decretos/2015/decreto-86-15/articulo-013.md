@@ -1,0 +1,1 @@
+ARTÍCULO 13. De la Dirección y Administración de Banca Solidaria. La Dirección y Administración de la BS estarán a cargo de él o la Director(a) General del Consejo Nacional PROMIPYMES, y realizará las funciones señaladas por dicho Consejo, la ley que lo crea, sus reglamentos y este decreto.
