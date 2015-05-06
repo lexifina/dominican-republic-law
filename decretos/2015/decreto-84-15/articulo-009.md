@@ -1,0 +1,1 @@
+ARTÍCULO 9. El Comité de Coordinación Conjunta es responsable de la elaboración y presentación de un informe anual que consolide la información provista por el Comité de Monitoreo y Evaluación y por el Comité de Veeduría respecto del grado de avance en el cumplimiento del Pacto.
