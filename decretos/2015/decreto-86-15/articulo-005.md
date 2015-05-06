@@ -1,0 +1,1 @@
+ARTÍCULO 5. Estructura Operativa. La estructura de BS, desde el punto de vista gerencial, funcionará de manera integrada y con los mismos sistemas de gestión, control, contabilidad y auditoría del Consejo Nacional PROMIPYMES.
