@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se crea Banca Solidaria como el Programa Especial dependiente del Consejo Nacional de Promoción y Apoyo a la Micro, Pequeña y Mediana Empresa (PROMIPYMES), con la determinación de afianzar la inclusión financiera, integrando al sistema productivo a los micros y pequeños empresarios, para provocar una democratización del derecho al crédito y a la creación del capital social, que se utilizará mediante la metodología de grupos solidarios y solicitud individual.
+
+PÁRRAFO: Para fines del presente Decreto Banca Solidaria se denominará BS, y tendrá un logo e imagen corporativa propios, y podrá establecer, instalar o suprimir sucursales en todo el territorio de la República Dominicana.
