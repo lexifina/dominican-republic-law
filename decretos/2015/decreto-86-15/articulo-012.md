@@ -1,0 +1,1 @@
+ARTÍCULO 12. En adición a los servicios financieros, BS promoverá acciones de capacitación, asistencia técnica y educación financiera para sus clientes, en todo el territorio nacional, sin ningún costo para el beneficiario.
