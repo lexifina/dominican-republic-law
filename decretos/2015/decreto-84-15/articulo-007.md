@@ -1,0 +1,1 @@
+ARTÍCULO 7. DEL COMITÉ DE COORDINACIÓN CONJUNTA. El Comité de Coordinación Conjunta, es el responsable de promover la continuidad y transparencia de los procesos, así como proponer a la Asamblea Plenaria del Pacto Nacional para la Reforma Educativa, metodologías de trabajo y acciones vinculadas a la implementación del Pacto.
