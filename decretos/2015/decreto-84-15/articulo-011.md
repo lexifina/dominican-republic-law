@@ -1,0 +1,7 @@
+ARTÍCULO 11: DE LA COMPOSICIÓN. El Comité de Veeduría Social estará compuesto por ocho (8) integrantes pertenecientes a las organizaciones que no tienen responsabilidad directa en la ejecución del Pacto, a saber: el Presidente del Consejo Económico y Social y tres (3) miembros del CES, elegidos uno por cada sector representado en el CES y cuatro (4) integrantes a ser seleccionados entre los integrantes de las organizaciones signatarias del Pacto, que no tienen responsabilidad directa en la ejecución de planes de acción, quienes serán escogidos por consenso entre ellos mismos asegurando la diversidad de los actores
+
+PÁRRAFO I: A partir del segundo (2do.) año, se rotan cuatro de los integrantes del Comité de Veeduría Social, dos (2) del CES y dos (2) de las organizaciones representadas. La Presidencia del Consejo Económico y Social permanece en el Comité de Veeduría Social.
+
+PÁRRAFO II: El quórum del Comité de Veeduría Social deberá contar con la presencia de los titulares o suplentes de al menos la mitad más uno de las organizaciones que lo conforman, siempre con presencia de los sectores empresarial, laboral y social.
+
+PÁRRAFO III: En caso de que algún representante no pueda continuar formando parte del Comité de Veeduría Social del Pacto Nacional para la Reforma Educativa, lo deberá notificar por escrito al Comité de Coordinación Conjunta. La elección del suplente se realizará manteniendo el número y la representación anteriormente establecida.
