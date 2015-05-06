@@ -1,0 +1,1 @@
+ARTÍCULO 10. Función Financiera de BS y el Acceso a Financiamiento. Para los beneficiarios acceder a los fondos del programa de BS, serán cuidadosamente seleccionados, a través de la evaluación de los niveles potenciales de rentabilidad y viabilidad de los proyectos a emprender. BS, tiene el objetivo de promover el financiamiento a la Micro y Pequeña Empresa.
