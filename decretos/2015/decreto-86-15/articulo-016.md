@@ -1,0 +1,1 @@
+ARTÍCULO 16. Para el buen funcionamiento del Programa creado mediante el presente Decreto, las instituciones del gobierno que tomen parte o no del Consejo Nacional PROMIPYMES, deberán prestar todo el apoyo y la colaboración que les serán requeridas.
