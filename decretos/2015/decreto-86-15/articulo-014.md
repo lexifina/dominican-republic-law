@@ -1,0 +1,1 @@
+ARTÍCULO 14. Control Financiero. Banca Solidaria, como Programa Especial, estará sometido, desde el punto de vista financiero, a la Contraloría General de la República y a la Cámara de Cuentas, en la forma establecida en la Constitución y en las leyes de la República.
