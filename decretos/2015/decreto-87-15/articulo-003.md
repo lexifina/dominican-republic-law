@@ -1,0 +1,1 @@
+Artículo 3. Se instruye al Banco Agrícola y al Fondo Especial para el Desarrollo Agropecuario (FEDA), que propicien en la medida de sus posibilidades, el financiamiento a proyectos y actividades productivas que promuevan el manejo sostenible de los suelos de la cuenca del Río Ozama y eviten financiar aquellas actividades que puedan afectarla negativamente.
