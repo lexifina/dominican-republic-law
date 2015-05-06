@@ -1,0 +1,7 @@
+ARTÍCULO 14. DE LA ASAMBLEA PLENARIA DEL PACTO NACIONAL PARA LA REFORMA EDUCATIVA. La Asamblea Plenaria del Pacto Nacional para la Reforma Educativa es el máximo organismo de seguimiento y rendición de cuentas para el cumplimiento de los compromisos contenidos en el Pacto Nacional para la Reforma Educativa.
+
+PÁRRAFO I: Los integrantes de la Asamblea Plenaria del Pacto Nacional para la Reforma Educativa serán aquellas organizaciones que formen parte del Consejo Económico y Social, las entidades gubernamentales firmantes del Pacto, así como todas las organizaciones y expertos o expertas firmantes del Pacto Nacional para la Reforma Educativa y las demás organizaciones, miembros o no del Consejo Económico y Social que hayan hecho uso del Mecanismo de Adhesión contemplado en el Artículo 3 de este Reglamento.
+
+PÁRRAFO II: El quórum de la Asamblea Plenaria del Pacto Nacional para la Reforma Educativa deberá contar con la presencia de los titulares o suplentes de al menos la mitad más uno de las organizaciones que lo conforman, siempre con presencia de los sectores empresarial, laboral, social y gubernamental.
+
+PÁRRAFO III: El titular de una organización participante de la Asamblea Plenaria del Pacto Nacional para la Reforma Educativa podrá enviar a un suplente para suplir su ausencia, para lo cual deberá enviar por escrito, firmado y sellado por el titular, la carta que expresa la designación del suplente para la celebración de la Plenaria del día.
