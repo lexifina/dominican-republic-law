@@ -1,0 +1,3 @@
+Artículo 1. Se declara de alto interés nacional la preservación de la cuenca alta del Río Ozama y se instruye al Ministerio de Medio Ambiente y Recursos Naturales dar fiel cumplimiento a lo establecido en el Artículo 122, de la Ley No.64-00, relativo a la prohibición de (desarrollar actividades agropecuarias intensivas en los suelos cuya pendiente o inclinación sobrepase, el sesenta por ciento (60%), para dar preferencia al mantenimiento de la cobertura boscosa y el desarrollo de plantaciones de cultivos
+
+permanentes en sistemas agroforestales y silvopastoriles, excluyendo en estos territorios la aplicación de las disposiciones de las leyes sobre Reforma Agraria y el establecimiento de asentamientos humanos que hagan peligrar la estabilidad de estos ecosistemas.
