@@ -1,0 +1,1 @@
+ARTÍCULO 6. Desde el punto de vista legal, BS depende del Consejo Nacional PROMIPYMES, como Programa Especializado en Microcrédito. Contará con una estructura logística y de recursos humanos, con características propias o particulares, con sucursales compuestas de profesionales con formación en microcrédito.
