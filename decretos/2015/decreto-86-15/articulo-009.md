@@ -1,0 +1,1 @@
+ARTÍCULO 9. Los recursos que financiarán las actividades de BS, como Programa Especial, se administrarán de conformidad con la legislación que rige la Administración Pública y el control de los recursos del Estado dominicano, las compras gubernamentales y contratación pública y la Ley de Libre Acceso a la Información Pública.
