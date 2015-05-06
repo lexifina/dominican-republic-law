@@ -1,0 +1,1 @@
+ARTÍCULO 19. Al momento de formular el proyecto de presupuesto del año siguiente, las distintas entidades públicas deberán contemplar las necesidades de recursos para el cumplimiento de los compromisos asumidos en el Pacto para el año que se presupueste.
