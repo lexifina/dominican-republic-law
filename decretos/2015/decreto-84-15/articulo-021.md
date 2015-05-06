@@ -1,0 +1,1 @@
+ARTÍCULO 21. Las metas y actividades de los planes de acción de las entidades del sector público deberán ser incorporadas en el Plan Nacional Plurianual del Sector Público y sus actualizaciones, conforme a la metodología establecida por el Ministerio de Economía, Planificación y Desarrollo.
