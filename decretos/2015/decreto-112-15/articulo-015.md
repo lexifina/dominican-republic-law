@@ -1,0 +1,1 @@
+ARTÍCULO 15. Las instituciones miembro del CTP deberán designar de manera oficial a sus representantes. En caso de cambios en la designación inicial, se deberá comunicar al Coordinador Técnico del CTP.
