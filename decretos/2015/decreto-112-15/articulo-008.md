@@ -1,0 +1,1 @@
+ARTÍCULO 8. EL CTP podrá invitar a las sesiones y/o desarrollos de los trabajos a representantes de instituciones académicas, centros de investigación, organizaciones no gubernamentales, organismos multilaterales y expertos, con conocimientos y experiencias en el uso y análisis de informaciones sobre pobreza en la República Dominicana.
