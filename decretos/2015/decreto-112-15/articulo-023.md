@@ -1,0 +1,1 @@
+ARTÍCULO 23. El Comité Técnico Interinstitucional de Medición de la Pobreza (CTP), para el adecuado ejercicio de sus funciones, tendrá un Coordinador Técnico quien, junto al punto de contacto, será el órgano de coordinación central para todas las actividades que se desarrollen en el país.
