@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se crea el Comité Técnico Interinstitucional de Medición de la Pobreza (CTP), como una instancia consultiva y de coordinación técnica entre las entidades públicas que tienen entre sus funciones, en el ámbito de sus competencias, la generación, recolección y análisis de informaciones necesarias para la medición oficial de pobreza y otros indicadores relacionados.
