@@ -1,0 +1,1 @@
+ARTÍCULO 33. El quórum para validez de las reuniones del Comité Técnico Interinstitucional de Medición de la Pobreza (CTP) será la representación de cuatro (4) de las instituciones miembro, incluyendo entre ellas el MEPyD y la ONE.
