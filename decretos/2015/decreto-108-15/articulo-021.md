@@ -1,0 +1,1 @@
+ARTÍCULO 21. Copias certificadas. A pedido de cualquier interesado y previo pago de la tasa respectiva, la Oficina podrá expedir copias certificadas de los asientos e inscripciones que consten en el Registro, así como certificaciones de existencia o no de inscripción de una variedad. Esto sin afectar la confidencialidad descrita en la Ley No.45006, y en este Reglamento.
