@@ -1,0 +1,1 @@
+ARTÍCULO 34. La ausencia de cualquiera de los representantes designados por las entidades miembro en las reuniones del Comité Técnico Interinstitucional de Medición de la Pobreza (CTP) será informada, por oficio del Coordinador Técnico, a la autoridad de la institución correspondiente.
