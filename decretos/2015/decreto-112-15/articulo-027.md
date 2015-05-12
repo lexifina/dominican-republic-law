@@ -1,0 +1,1 @@
+ARTÍCULO 27. El punto de contacto del Comité Técnico Interinstitucional de Medición de la Pobreza (CTP) actuará como receptor inicial de los documentos, publicaciones y disposiciones del CTP y, por consiguiente, es el enlace entre el CTP y el gobierno central.
