@@ -1,0 +1,1 @@
+ARTÍCULO 1. El presente decreto tiene por objeto crear y conformar el Comité Técnico Interinstitucional de Medición de la Pobreza y establecer las directrices y orientaciones generales para su funcionamiento.
