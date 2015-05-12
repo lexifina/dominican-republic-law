@@ -1,0 +1,1 @@
+ARTÍCULO 12. Retiro de la solicitud. El solicitante podrá retirar la solicitud mediante una manifestación por escrito dirigida a la Oficina, quedando sin derecho al reclamo de la inversión económica hecha a la fecha.

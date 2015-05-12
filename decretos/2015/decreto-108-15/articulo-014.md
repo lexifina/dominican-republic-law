@@ -1,0 +1,9 @@
+ARTÍCULO 14. Oposición. Una vez publicada la solicitud, cualquiera que estime que no se debería otorgar el título de obtentor al solicitante podrá presentar oposición por escrito ante la Oficina de Registro de Variedades y Protección de los Derechos de Obtentor para la Protección a los Derechos de las Obtenciones de Variedades Vegetales, en el plazo de sesenta (60) días hábiles contados a partir de la fecha de publicación. Esta deberá estar debidamente fundamentada y acompañada de las pruebas correspondientes.
+
+PÁRRAFO I: En el caso que se presente una oposición, la Oficina de Registro de Variedades y Protección de los Derechos de Obtentor lo comunicará al solicitante del derecho de obtentor para que pueda responder a los alegatos en un plazo de treinta (30) días hábiles posteriores a su notificación.
+
+PÁRRAFO II: Transcurrido los plazos para presentar oposiciones y de respuesta a los alegatos de oposiciones interpuestas, se procederá al examen de fondo por parte del Comité Técnico Calificador de Variedades. En la resolución de rechazo o admisión de la solicitud, la Oficina de Registro de Variedades y Protección de los Derechos de Obtentor se pronunciará sobre cualquier oposición presentada.
+
+PÁRRAFO III: Una vez presentada una oposición ante la Oficina de Registro de Variedades y Protección de los Derechos de Obtentor, se aplazará el conocimiento de cualquier solicitud de registro de variedades presentada por la parte opositora, por un plazo de treinta (30) días hábiles contados a partir de la notificación al solicitante del derecho de obtentor objeto de oposición.
+
+PÁRRAFO IV: Cualquier indemnización por daños y perjuicios a que tenga derecho el titular, con base en el Artículo 15, de la Ley No.450-06, deberá ser reclamada en la vía jurisdiccional, una vez concedido el título de obtentor.
