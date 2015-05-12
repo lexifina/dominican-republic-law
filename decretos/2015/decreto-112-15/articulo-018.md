@@ -1,0 +1,1 @@
+ARTÍCULO 18. Las instituciones miembros del CTP deberán preservar la confidencialidad de todas las informaciones y los datos proporcionados, en calidad de miembro; no se podrá divulgar ninguna información que no sea previamente autorizada por el Comité, en sesiones de trabajo, o que no haya sido publicada como oficial.
