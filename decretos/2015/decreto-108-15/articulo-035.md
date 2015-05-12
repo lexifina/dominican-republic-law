@@ -1,0 +1,1 @@
+ARTÍCULO 35. Conservación de Expedientes. La Oficina conservará los elementos de los expedientes, los originales o las reproducciones durante un plazo de cinco (5) años a partir de la fecha de retiro o de rechazo de la solicitud, o si es del caso, de la fecha de extinción del derecho de obtentor.
