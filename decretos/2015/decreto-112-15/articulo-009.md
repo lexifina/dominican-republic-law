@@ -1,0 +1,1 @@
+ARTÍCULO 9. La designación de los representantes de las instituciones mencionadas en los artículos 6 y 7 de este Decreto, será realizada por la autoridad correspondiente de cada institución y notificada formal y oportunamente al Coordinador Técnico.
