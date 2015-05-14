@@ -1,0 +1,1 @@
+Artículo 11.- Coordinación interinstitucional. Las instituciones del Poder Ejecutivo brindarán al Programa Nacional de Consumo y Producción Sostenible su colaboración e información para el eficaz cumplimiento de sus funciones, sin más limitaciones que las establecidas por la legislación vigente.
