@@ -1,0 +1,1 @@
+Artículo 10.- Ámbito territorial de actuación. El Programa Nacional de Consumo y Producción Sostenible tiene un alcance de acción en todo el territorio nacional en los asuntos relacionados con su finalidad orgánica.
