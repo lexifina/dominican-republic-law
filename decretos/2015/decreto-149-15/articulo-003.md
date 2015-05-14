@@ -1,0 +1,1 @@
+ARTÍCULO 3. Una vez nombrados los Asimilados Militares del Ministerio de Defensa adscritos a la Dirección Nacional de Control de Drogas serán remunerados mediante sueldo mensual, con cargo a la nómina del presupuesto de la DNCD, con un peso (RD$1.00) sobre la nómina del Ministerio de Defensa.
