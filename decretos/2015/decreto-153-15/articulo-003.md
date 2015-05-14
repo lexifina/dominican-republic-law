@@ -1,0 +1,1 @@
+Artículo 3.- El Programa Nacional de Consumo y Producción Sostenible trabajará con las instituciones y organizaciones públicas, privadas y de la sociedad civil ligadas al tema de producción más limpia, con la finalidad de introducir la gestión ambiental preventiva.
