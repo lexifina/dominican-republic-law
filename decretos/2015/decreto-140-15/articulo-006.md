@@ -1,0 +1,1 @@
+ARTICULO 6. Se le otorga poder especial al Ministro de Industria y Comercio, para que en nombre y representación del Estado, suscriba con la compañía “PARQUE INDUSTRIAL ELVA MARIA E & M, S. R. L.,", los contratos correspondientes que regulen las relaciones y manejo de esta zona franca de exportación.
