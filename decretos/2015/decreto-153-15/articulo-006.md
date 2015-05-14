@@ -1,0 +1,1 @@
+Artículo 6.- Se crea el Comité Interinstitucional de Consumo y Producción Sostenible, con el objetivo de formular políticas y planes de acción para incentivar la implementación de la estrategia de P+L y el uso eficiente y sostenible de los recursos en las actividades productivas y de servicios a nivel nacional.
