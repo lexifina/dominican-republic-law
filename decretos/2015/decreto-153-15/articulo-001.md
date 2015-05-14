@@ -1,0 +1,1 @@
+Artículo 1.- Se crea el Programa Nacional de Consumo y Producción Sostenible, como Unidad del Ministerio de Medio Ambiente y Recursos Naturales, con asiento en el Viceministerio de Gestión Ambiental, siendo el responsable directo el(la) Director(a) del mismo.
