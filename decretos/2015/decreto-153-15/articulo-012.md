@@ -1,0 +1,1 @@
+Artículo 12.- Envíese al Ministerio de Medio Ambiente y Recursos Naturales, al Ministerio de Industria y Comercio (MIC), Ministerio de Agricultura, Ministerio de Trabajo, Ministerio de Energía y Minas, Consejo Nacional de Competitividad (CNC) y a la Comisión Nacional de Energía (CNE).
