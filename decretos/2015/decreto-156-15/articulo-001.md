@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 31, del Artículo 1, del Decreto No.318-13, de 8 de noviembre de 2013, para que se lea de la manera siguiente:
+
+“31. Con el señor RAMON FRANCISCO RODRIGUEZ PEÑA, dominicano, mayor de edad, soltero, portador de la Cédula de Identidad y Electoral No.046-0019157-3, para adquirir una porción de terreno con una extensión superficial de dos mil cuatrocientos veintiún punto noventa y ocho metros cuadrados (2,421.98 mts2), no registrada, ubicada en la sección La Leonor, municipio San Ignacio de Sabaneta, provincia Santiago Rodríguez, con los linderos colindantes siguientes: al norte: la iglesia La Leonor; al sur: resto de la parcela; al este: resto de la parcela y al oeste: carretera La Leonor Sabaneta”.
