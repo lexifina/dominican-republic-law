@@ -1,0 +1,3 @@
+Artículo 2.- El objetivo general del Programa Nacional de Consumo y Producción Sostenible es promover e incentivar la aplicación de las prácticas e innovaciones orientadas a la producción sostenible, para contribuir con la competitividad de los sectores productivos y con la prevención de la contaminación.
+
+Párrafo: El Programa Nacional de Consumo y Producción Sostenible apoyará el cumplimiento de los compromisos derivados de los acuerdos nacionales e internacionales firmados por el Ministerio de Medio Ambiente y Recursos Naturales, relacionados con la Producción más Limpia (P+L) y el uso eficiente y el sostenible de los recursos.
