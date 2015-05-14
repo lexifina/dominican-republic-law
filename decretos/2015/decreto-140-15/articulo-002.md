@@ -1,0 +1,1 @@
+ARTICULO 2. El "PARQUE INDUSTRIAL ELVA MARIA" estará ubicado en una porción de terreno, con una área de 9,536.64 metros cuadrados, en Monte Adentro, municipio Licey al Medio, provincia Santiago, dentro del ámbito de la Parcela No. 131, del Distrito Catastral No.11, provincia Santiago, República Dominicana.
