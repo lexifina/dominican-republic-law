@@ -1,0 +1,1 @@
+ARTÍCULO 6. El Ministro de Defensa y el Director Nacional de Control de Drogas quedan autorizados a realizar todos los trámites necesarios para que a los Agentes que pasen a ser Asimilados del Ministerio de Defensa adscritos a la Dirección Nacional de Control de Drogas, se les apliquen las cotizaciones mensualmente para el Sistema de Seguridad Social de las Fuerzas Armadas.

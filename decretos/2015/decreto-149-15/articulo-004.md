@@ -1,0 +1,1 @@
+ARTÍCULO 4. Mediante el presente Decreto, se autoriza al Director Nacional de Control de Drogas a realizar las coordinaciones correspondientes con el Ministro de Defensa, para llevar a cabo el proceso de asimilación de los Agentes de esa institución, que cumplan con los requisitos y las disposiciones legales establecidas.
