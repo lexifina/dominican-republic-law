@@ -1,0 +1,1 @@
+Artículo 1.- Se declara la necesidad de modificar el artículo 124 de la Constitución de la República del 26 de enero del año 2010, así como el establecimiento de un artículo transitorio en el texto de la misma, conforme se indica en el siguiente artículo.
