@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, del nacional dominicano Samuel Bautista Alcibíades, por motivo del cargo que se le imputa en el Acta de Acusación Núm.12 CRIM. 849, registrada el 16 de noviembre de 2012, en el Tribunal de Distrito de los Estados Unidos de América para el Distrito Sur de Nueva York, el cual es el siguiente:
+
+● Cargo Uno: Asociación delictuosa para distribuir y poseer con la intención de distribuir una sustancia controlada, en transgresión de lo dispuesto en la Sección 841 (a) (1), del Título 21 del Código de los Estados Unidos.
+
+El gran jurado imputó que las sustancias controladas involucradas en el delito fueron mezclas y sustancias que contenían una cantidad detectable de oxicodona, una sustancia contralada categoría II, vendida en una forma conocida comúnmente como “percocet”, en transgresión de lo dispuesto en la Sección 841 (b) (1) (c), del Título 21 del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Samuel Bautista Alcibíades, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
