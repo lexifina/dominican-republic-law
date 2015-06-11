@@ -1,0 +1,1 @@
+ARTÍCULO 6. La duración de este fideicomiso público será de 30 años, contados a partir de la suscripción del contrato constitutivo del fideicomiso. Transcurrido este plazo, salvo prórroga expresa, por decisión del Fideicomitente, se extinguirá el Fideicomiso DTP RD y se revertirán los bienes del patrimonio fideicomitido al Estado dominicano, en su calidad de Fideicomisario.
