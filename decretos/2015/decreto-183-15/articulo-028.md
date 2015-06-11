@@ -1,0 +1,1 @@
+ARTÍCULO 28. TRANSITORIO. Se deberá convocar la celebración de la Asamblea General de Veedores, en la cual participarán los Coordinadores de las Comisiones de Veedurías existentes a la fecha, a los fines de socialización del presente Reglamento.
