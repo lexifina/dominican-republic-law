@@ -1,0 +1,1 @@
+Artículo 2. Ámbito de aplicación. Esta ley se aplica en todo el territorio de la República Dominicana y como parte de la promoción cultural de las embajadas, consulados y legaciones de dominicanos en el extranjero.
