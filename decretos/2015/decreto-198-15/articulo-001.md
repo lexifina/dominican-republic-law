@@ -1,0 +1,17 @@
+ARTICULO 1.-Se autoriza a la Corporación Aeroportuaria del Este, S. A. S. (CAE), proceder, por cuenta del Estado dominicano, a la adquisición de 1os sistemas y equipos referidos a1 "Proyecto de Modernización (Up Grade) de la Estación Radar Primario/Secundario THALES STAR 2000-RSM, instalado en el Aeropuerto Internacional de Punta Cana (AIPC)" y de la Segunda Etapa del Sistema para las Gestiones de Tránsito Aéreo del Centro de Control del Edificio sede de Navegación Aérea y Control de Vuelos "Norge Botello", sujeto a 1os requerimientos y especificaciones técnicas establecidos por la -Dirección General del Instituto Dominicano de Aviación Civil (IDAC), y previo el cumplimiento de la modalidad de contratación que corresponda de conformidad con la Ley 340-06, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones, modificada por la Ley 449-06, y su Reglamento de Aplicación.
+
+PARRAFO: Los equipos de dichos proyecto tendrán las siguientes especificaciones técnicas:
+
+1.- Sustitución de 1os componentes electrónicos Estación Radar Primaria/Secundaria STAR –RSM (AIPC)
+
+2.- Sistema Procesamiento de Datos Radar sede Navegación Aérea RDP (EUR0CAT/ SKY ATC) que incluye Expansión Sistema para las Gestiones de Tránsito Aéreo de la sede de Navegación Aérea (Edificio Norge Botello), siete (7) posiciones Sky ATC para las Torres de Control de 1os aeropuertos internacionales de Puerto Plata, Romana, Cibao, Higüero, Catey, FAD, Arroyo Barril.
+
+3.- Sistema de Facturación Radar Automático Equipamiento, Softwares.
+
+4.- Sistemas de Gestión y de Mensajería para las Torres de Control expansión y soporte Ubimex AMHS & Spatia más programa soporte por dos (2) años.
+
+PARRAFO I: La selección del suplidor, calidad, valoración y garantías de 1os mismos estarán a cargo del Instituto Dominicano de Aviación Civil (IDAC), previo cumplimiento de la modalidad de contratación que corresponda de conformidad con la Ley 340-06, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones, modificada por la Ley 449-06, y su Reglamento de Aplicación. Una vez hecha esta selección por el IDAC y notificada a la Corporación Aeroportuaria del Este, S. A. S. (CAE), ésta procederá, dentro de 1os diez (10) días siguientes a dicha notificación, a pagar por cuenta del IDAC dichos equipos y a la instalación y puesta en funcionamiento de 1os mismos en coordinación con el IDAC.
+
+PARRAFO II: El Director General del Instituto Dominicano de Aviación Civil (IDAC) y la Corporación Aeroportuaria del Este, S. A.S. (CAE), suscribirán un Protocolo en el cual se estipularán 1os compromisos y obligaciones que asumirán ambas instituciones para facilitar la adquisición, instalación y puesta en funcionamiento de 1os equipos de dicho Proyecto, de conformidad con lo indicado en el Articulo 1 de este Decreto.
+
+PARRAFO III: De igual modo, el Protocolo establecerá el procedimiento para las conciliaciones necesarias para determinar 1os montos invertidos en la adquisición, instalación y mantenimiento de 1os equipos y de 1os montos recibidos por la Corporación de manos de las empresas de transporte aéreo, así como 1os plazos para la emisión por parte del IDAC de las Cartas Constancia de Conformidad, 1os costos financieros que aplicarán a 1os pagos realizados por la Corporación por cuenta del IDAC para la adquisición, instalación y puesta en funcionamiento de 1os equipos del Proyecto, así como el momento a partir del cual se aplicarán 1os costos financieros a 1os montos desembolsados por la Corporación.
