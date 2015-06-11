@@ -1,0 +1,1 @@
+Art. 1.- Se aprueba el cobro de una tarifa de Cuatrocientos Cincuenta Mil Pesos Dominicanos Moneda de Curso Legal (RD$450,000.00), por parte del IDAC, por concepto del costo de emisión del Certificado de Aeródromo Internacional.
