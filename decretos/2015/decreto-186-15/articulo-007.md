@@ -1,0 +1,1 @@
+ARTÍCULO 7. Queda establecida como zona a desarrollar, a través del Fideicomiso DTP RD, exclusivamente la zona comprendida entre Pedernales (inclusive) y La Cueva (entrada al Parque Nacional Jaragua y a la playa Bahía de las Águilas).
