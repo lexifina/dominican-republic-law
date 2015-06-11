@@ -1,0 +1,1 @@
+ARTÍCULO 18. SOBRE LAS RESOLUCIONES DE LAS ACTAS DE LAS COMISIONES. Las Comisiones de Veeduría recogerán los resultados de las reuniones a través de actas que serán levantadas durante las mismas, las cuales presentarán las resoluciones contentivas de las acciones, acuerdos, delegaciones particulares o cualquier otro punto de consideración que acuerde cada Comisión.
