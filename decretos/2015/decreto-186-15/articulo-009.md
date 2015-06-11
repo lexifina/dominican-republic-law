@@ -1,0 +1,1 @@
+ARTÍCULO 9. Los proyectos que puedan ser desarrollados en la zona objeto del Fideicomiso se llevarán a cabo mediante fideicomisos independientes, que podrán ser privados, públicos o mixtos, los cuales serán constituidos conforme a las condiciones que sean establecidas por el Comité Fiduciario, en función del objeto y las características del proyecto o acto a ejecutar.
