@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se autoriza al Ayuntamiento del municipio Moca, provincia Espaillat, a vender a la señora Iluminada Altagracia Espinal de Sánchez, portadora de la Cédula de Identidad y Electoral No.054-0012043-1, por la suma de doscientos diecisiete mil trescientos cuarenta pesos dominicanos con 5/100 (RD$217,340.5), una porción de terreno que mide trescientos treinta y cuatro metros cuadrados punto treinta y siete decímetros cuadrados (334.37mts.2), Parcela No.313487585332, con los siguientes linderos:
+
+a) Al norte, calle; b) Al sur, calle; c) Al este, parcela No.313487586288; y d) Al este, parcela No.313487583387.
