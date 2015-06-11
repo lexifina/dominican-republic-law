@@ -1,0 +1,1 @@
+ARTICULO 3.-Los recursos económicos remanentes que resultaren del proceso de conciliación previsto en el Decreto No. 271-12, del 25 de mayo de 2012, serán usados como completivo a1 monto de la inversión económica necesaria para la adquisición, instalación y puesta en funcionamiento de 1os equipos autorizados en el Articulo 1 de este Decreto.
