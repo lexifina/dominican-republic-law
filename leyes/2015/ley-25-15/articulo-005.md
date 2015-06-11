@@ -1,0 +1,1 @@
+Artículo 5.- Órgano de Ejecución. El Ministerio de Cultura se encargará de ejecutar las acciones correspondientes para la promoción, difusión y expansión de la bachata, como patrimonio cultural musical de la nación dominicana.
