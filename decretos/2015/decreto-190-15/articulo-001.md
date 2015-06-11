@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Numeral 18, del Artículo 1, del Decreto No.318-13, del 8 de noviembre de 2013, para que se lea de la manera siguiente:
+
+“18. la Parcela No.96, del Distrito Catastral No.16, con una extensión superficial de cuatro mil quinientos cincuenta y un metros cuadrados (4,551.00 mts.2), ubicada en la provincia Santo Domingo, identificada mediante el Certificado de Título matricula No.0100178121, expedido por el Registro de Títulos del Distrito Nacional, a favor de los señores CARLOS MIGUEL TERC RODRÍGUEZ, CARMEN LOURDES TERC MENDOZA, CARLOS ENRIQUE TERC MENDOZA, RENEYRO ANTONIO TERC RODRIGUEZ, JUAN STALIN TERC RODRÍGUEZ Y JUAN LUIS GABRIEL TERC DELGADO”.
