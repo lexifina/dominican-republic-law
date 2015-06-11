@@ -1,0 +1,5 @@
+ARTÍCULO 10. De los beneficios que deba percibir el Estado dominicano, a través del Fideicomiso DTP RD y de los demás fideicomisos independientes, se deberá constituir un fondo de garantía, destinado a salvaguardar los derechos de aquellas personas que pudieren obtener ganancia de causa en el proceso de litis sobre derechos registrados, en lo relativo a terrenos ubicados dentro del ámbito de la zona a desarrollar, proceso del cual se encuentra apoderada actualmente la jurisdicción inmobiliaria, el cual será desembolsado únicamente ante una decisión con autoridad de la cosa irrevocablemente juzgada. Igualmente, servirá dicho fondo de garantía para salvaguardar las inversiones realizadas en los proyectos a desarrollar en el área geográfica determinada.
+
+DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los cinco (5) días del mes de junio del año dos mil quince (2015), años 172 de la Independencia y 152 de la Restauración.
+
+DANILO MEDINA
