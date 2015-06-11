@@ -1,0 +1,9 @@
+ARTÍCULO 8. El fideicomiso contará con un Comité Fiduciario, como órgano auxiliar, el cual estará integrado por los siguientes miembros exoficio:
+
+1) Ministro de la Presidencia, como Presidente. 2) Ministro de Economía, Planificación y Desarrollo, como Vicepresidente. 3) Ministro de Hacienda, como Secretario. 4) Ministro de Turismo, Miembro. 5) Ministro de Medio Ambiente y Recursos Naturales, Miembro. 6) Ministro de Obras Públicas y Comunicaciones, Miembro. 7) Consultor Jurídico del Poder Ejecutivo, Miembro.
+
+PÁRRAFO I: Por cada miembro titular, se designará un suplente, que tendrá que ser un funcionario subalterno, de jerarquía inmediatamente inferior a la del titular. Todos los integrantes del Comité Fiduciario participarán con voz y voto y desempeñarán sus cargos de forma honorífica. El Comité Fiduciario, a través de su Presidente, podrá invitar a participar en sus sesiones a personas físicas o morales o a instituciones públicas, vinculadas o relacionadas con los asuntos a tratar en las mismas. Al Comité Fiduciario asistirá el representante de la Fiduciaria, con voz; pero sin voto.
+
+PÁRRAFO II: El Comité Fiduciario del Fideicomiso DTP RD aprobará los actos que se requieran para el cumplimiento de sus fines, de acuerdo con lo que se especifique en el contrato constitutivo del fideicomiso y lo dispuesto en la normativa legal aplicable.
+
+PÁRRAFO III: El Comité Fiduciario nombrará una Gerencia Técnica o Dirección Ejecutiva del Fideicomiso, la cual se ocupará de la ejecución de los actos aprobados por el Comité Fiduciario, y de la elaboración de los términos de referencia de todos los proyectos que puedan ser desarrollados en la zona geográfica determinada, a los fines del fideicomiso, así como los términos de referencia de todos los procesos que sean necesarios para la consecución de los fines del Fideicomiso DTP RD.
