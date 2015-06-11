@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto modificar el Artículo 1 de la Ley No.155-14, del 28 de abril de 2014, que designa con el nombre de Dr. Luis Enrique Adames Féliz, el Palacio de Justicia del Distrito Judicial de la provincia Elías Piña.
