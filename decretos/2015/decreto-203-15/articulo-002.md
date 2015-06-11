@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender al señor Manuel Darío Santos Guillén, por la suma de ochocientos setenta y dos mil ochocientos veinte pesos dominicanos con 00/100 (RD$872,820.00), una porción de terreno que mide quinientos ochenta y un metros cuadrados punto ochenta y ocho decímetros cuadrados (581.88 Mts.2), ubicada dentro de la Parcela No.219 (Parte), D.C. No.6, con designación municipal de un solar marcado con el No.P-117-A-1-A, Manzana No.2, con los siguientes linderos:
+
+a) Al norte, parcela núm.117-A-1; b) Al sur, parcela núm. 117-A-1-C; c) Al este, parcela núm. 117-A-1-B; y d) Al oeste, calle 3.
