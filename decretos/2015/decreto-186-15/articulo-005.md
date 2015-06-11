@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se otorga Poder Especial al Ministro de la Presidencia, para que, a nombre y en representación del Estado dominicano suscriba el contrato constitutivo de fideicomiso antes descrito, así como todos los documentos que resulten necesarios para hacer efectiva la creación y la fiel ejecución de los fines perseguidos con la constitución del Fideicomiso DTP RD.
