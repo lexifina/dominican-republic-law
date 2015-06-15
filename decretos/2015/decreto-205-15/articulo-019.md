@@ -1,0 +1,3 @@
+Artículo 19. Aturdimiento y sacrificio
+
+Se prohíben las técnicas de aturdimiento de bovinos que puedan producir la expansión del agente causal de la Encefalopatía Espongiforme Bovina (EEB); se incluye la inyección de aire o gas comprimido, en la bóveda craneana, y el corte de la médula espinal, de acuerdo a la versión vigente del Código Sanitario para los Animales Terrestres, de la Organización Mundial de Sanidad Animal (OIE). PÁRRAFO: La autoridad competente correspondiente podrá, mediante Resolución, restringir el uso de otros métodos de aturdimiento y sacrificio, cuando puedan causar riesgo de expansión del agente causal de la Encefalopatía Espongiforme Bovina (EEB).
