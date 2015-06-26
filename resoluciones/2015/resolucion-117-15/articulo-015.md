@@ -1,0 +1,5 @@
+Artículo 15. Independencia entre el Convenio y el Contrato
+
+15.1 A los efectos del cumplimiento de la obligación de pago del Acreditado frente al Banco, se hace constar expresamente la total independencia entre el Contrato Comercial y el Convenio, por lo que tal obligación de pago no se condiciona ni podrá ser alterada en modo alguno por cualquier reclamación que el Importador formule o pueda formular contra el Exportador.
+
+15.2 Como consecuencia de lo establecido en el Artículo 15.1, el Acreditado hace expresa renuncia a la posibilidad de oponer al Banco cualquier excepción derivada del incumplimiento por parte del Exportador de cualquiera de las obligaciones que para éste pudieran derivarse del Contrato Comercial y, en especial, a cualquiera derivada de la correcta recepción, estado o naturaleza de los bienes y servicios contratados, siempre que el Banco haya efectuado los pagos correctamente, contra presentación de los documentos que en cada caso corresponda, de acuerdo con lo establecido en los artículos 10.4 y 10.5 y limitada la responsabilidad del Banco en la revisión de los mismos a la definida en el Articulo 10.3.
