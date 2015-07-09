@@ -1,0 +1,1 @@
+ARTICULO 6. El Gabinete Turístico, para su funcionamiento, deberá emitir las reglas de organización y operación internas, plan de trabajo y calendario de sesiones ordinarias, y todas aquellas decisiones que sean necesarias para el cumplimiento de su objeto.
