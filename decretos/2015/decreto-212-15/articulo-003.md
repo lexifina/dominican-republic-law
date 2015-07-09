@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se crea el Consejo Consultivo del Gabinete Turístico, como órgano asesor del Gabinete Turístico, a ser consultado sobre la política de desarrollo turístico de las provincias de la Región Suroeste.
