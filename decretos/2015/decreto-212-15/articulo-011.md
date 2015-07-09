@@ -1,0 +1,1 @@
+ARTÍCULO 11. Las solicitudes de acceso a la información que se presenten ante cualquier dependencia o entidad, con relación al Gabinete Turístico, deberán ser atendidas y respondidas por el Titular de Acceso a la Información del Ministerio de Turismo, de conformidad con las disposiciones aplicables en materia de transparencia y acceso a la información.
