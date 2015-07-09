@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Gabinete Turístico sesionará de manera ordinaria, por lo menos cuatro veces al año, y de manera extraordinaria, por convocatoria de su Presidente, de su Coordinador, o por instrucción del Presidente de la República.
