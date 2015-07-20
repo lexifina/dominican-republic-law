@@ -1,0 +1,3 @@
+Artículo 21. Normas prudenciales, supervisión y transparencia: El Banco Nacional de las Exportaciones (BANDEX) estará sujeto a todas las disposiciones de la Ley Monetaria y Financiera, que rigen a los demás intermediarios financieros, así como a las normas especiales que le sean dictadas por la Junta Monetaria y la Superintendencia de Bancos.
+
+Párrafo: Transcurridos noventa (90) días de la promulgación de la presente ley, la Junta Monetaria, a propuesta de la Superintendencia de Bancos, dictará las normativas especiales para la supervisión y evaluación del Banco Nacional de las Exportaciones (BANDEX), incluyendo las Normas Bancarias y Prudenciales, en atención a la naturaleza de las operaciones de la entidad.
