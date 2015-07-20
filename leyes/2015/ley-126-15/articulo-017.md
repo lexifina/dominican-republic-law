@@ -1,0 +1,5 @@
+Artículo 17. Reuniones y resoluciones. El Consejo de Administración deberá reunirse por lo menos dos (2) veces al mes y podrá ser convocado por su Presidente cuando lo estime necesario, o a solicitud de tres (3) de sus miembros.
+
+Párrafo I: El Consejo de Administración sesionará válidamente con un quórum de la mitad más uno de sus miembros y los acuerdos se tomarán cuando cuente con el apoyo de por lo menos las dos terceras partes (2/3) de sus miembros.
+
+Párrafo II: Cuando un miembro del Consejo de Administración tuviese interés personal en cualquier asunto que deba discutirse o resolverse por dicho Consejo, deberá informarlo y abstenerse de participar en el mencionado asunto, haciéndolo constar en acta. Cualquier acto, resolución o decisión del Consejo de Administración que contravenga la presente disposición, hará incurrir a todos los miembros que hubiesen concurrido con su voto a formar resolución, en responsabilidad personal por los daños y perjuicios que con ello hubiesen causado.
