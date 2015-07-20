@@ -1,0 +1,1 @@
+Artículo 16. Remoción. Los miembros del Consejo de Administración podrán ser removidos de sus cargos observando el debido proceso, por faltar a los requisitos y deberes o por incurrir en algunas de las inhabilidades a las que se refiere el Párrafo I del artículo anterior y en el Reglamento de Gobierno Corporativo.
