@@ -1,0 +1,1 @@
+Artículo 11. De las Asambleas Generales de Accionistas. Las Asambleas Generales de Accionistas se constituirán válidamente cuando se reúnan los accionistas de la entidad en la proporción y mediante las formalidades previstas más adelante. Las Asambleas Generales de Accionistas regularmente constituidas representan la universalidad de los accionistas.
