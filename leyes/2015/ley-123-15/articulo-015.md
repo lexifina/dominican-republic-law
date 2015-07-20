@@ -1,0 +1,3 @@
+Artículo 15.- Funcionamiento del Servicio Nacional de Salud (SNS) y los Servicios Regionales de Salud (SRS). La Dirección Central del SNS y los Servicios Regionales de Salud (SRS) funcionarán en la forma prevista en esta ley a partir del período fiscal que siga al período fiscal en cuyo transcurso se promulgue la presente ley.
+
+Párrafo.- El SNS y el Ministerio de Salud Pública deben determinar los criterios de cálculo para establecer el monto de las transferencias que se deben incluir en el Presupuesto General del Estado. Sobre esta base, el SNS debe elaborar su presupuesto institucional, en forma anual, conforme a los lineamientos establecidos por la Dirección General de Presupuesto.
