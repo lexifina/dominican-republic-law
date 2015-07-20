@@ -1,0 +1,3 @@
+Artículo 5.- Composición de los Servicios Regionales de Salud. Los Servicios Regionales de Salud (SRS) se componen de los servicios de atención de carácter público que incluyen los del Ministerio de Salud Pública y Asistencia Social, los hospitales autogestionados, los del Instituto Dominicano de Seguros Sociales (IDSS) y otros que sean identificados en el Reglamento de la presente ley.
+
+Párrafo.- Se conformará una comisión constituida por representantes del SNS y del IDSS, encargada del diseño e implementación del plan de integración de la prestadora de servicios del IDSS al Servicio Nacional de Salud.
