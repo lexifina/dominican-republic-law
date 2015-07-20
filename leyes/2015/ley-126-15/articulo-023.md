@@ -1,0 +1,1 @@
+Artículo 23. Garantías de los títulos valores. Los títulos, bonos y demás valores y obligaciones emitidos por el Banco Nacional de las Exportaciones (BANDEX) a que hace referencia esta ley, y los intereses devengados por los mismos, estarán garantizados por los activos de dicha entidad y por la garantía ilimitada del Estado dominicano.
