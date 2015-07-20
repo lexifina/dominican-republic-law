@@ -1,0 +1,1 @@
+Artículo 13.- Órgano de Coordinación y Apoyo de los Servicios Regionales de Salud. La Dirección Central del SNS es la entidad superior inmediata de los Servicios Regionales de Salud que no han alcanzado su autonomía, y es el principal órgano de coordinación y de apoyo técnico de todos los Servicios Regionales de Salud.

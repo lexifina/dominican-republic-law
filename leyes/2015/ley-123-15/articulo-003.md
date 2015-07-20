@@ -1,0 +1,1 @@
+Artículo 3.- Creación. Se crea la Dirección Central del Servicio Nacional de Salud como una entidad pública, provista de personalidad jurídica, con autonomía administrativa, financiera y técnica y patrimonio propio, adscrita al Ministerio de Salud Pública y Asistencia Social.
