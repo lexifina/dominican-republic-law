@@ -1,0 +1,1 @@
+Artículo 24. Exenciones. El Banco Nacional de las Exportaciones (BANDEX) sólo estará exento de impuestos o derechos, tasa o contribución nacional o municipal o cualquier otro impuesto, con motivo de su transformación.
