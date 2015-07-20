@@ -1,0 +1,5 @@
+Artículo 2. Objeto. El Banco Nacional de las Exportaciones (BANDEX) es una entidad orientada a la promoción y el desarrollo del sector exportador, a través de la canalización de recursos a los sectores productivos que sustenten las exportaciones nacionales, operando como banca de primer y segundo piso.
+
+Párrafo I: Para fines de esta ley, se entenderá por sectores productivos aquellos dedicados a la agricultura, ganadería, avicultura, silvicultura, apicultura, pesca, minería, industria manufacturera, así como cualquier otro sector que contribuya a la producción de bienes y servicios nacionales, con fines de generar una oferta exportable.
+
+Párrafo II: Los préstamos del Banco Nacional de las Exportaciones (BANDEX), se podrán otorgar a personas físicas y jurídicas, incluyendo en ambos casos a las pequeñas y medianas empresas, conforme se definen en la Ley No.488-08, que establece el Régimen Regulatorio para el Desarrollo y Competitividad de las Micros, Pequeñas y Medianas Empresas, (MIPYMES), de fecha 19 de diciembre del 2008.
