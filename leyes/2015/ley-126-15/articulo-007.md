@@ -1,0 +1,1 @@
+Artículo 7. Capital Inicial: El capital inicial del Banco Nacional de las Exportaciones (BANDEX) será el resultante del proceso de depuración al que se hace mención en el Artículo 1 de la presente ley, más un aporte adicional en efectivo que hará el Estado Dominicano, representado por el Gobierno Central igual a mil millones de pesos dominicanos (RD$1,000,000,000.00).
