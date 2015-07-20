@@ -1,0 +1,1 @@
+Artículo 25. Tratamiento Fiscal. Los intereses devengados por los títulos-valores u otras obligaciones emitidas por el Banco Nacional de las Exportaciones (BANDEX), estarán sujetos al mismo tratamiento fiscal que los emitidos por el Ministerio de Hacienda y el Banco Central de la República Dominicana.
