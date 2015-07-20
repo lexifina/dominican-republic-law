@@ -1,0 +1,5 @@
+Artículo 14.- Financiamiento del Servicio Nacional de Salud. El presupuesto del Servicio Nacional de Salud (SNS) se financiará por transferencias del Gobierno Central, las cuales serán consignadas anualmente en el Presupuesto General del Estado, pagos por prestaciones de servicios contratados por administradoras de riesgos de salud y otros entes aseguradores y de prepago, aportes y contribuciones de la cooperación internacional vinculada a la función de provisión y otras fuentes de recursos que sean identificadas y gestionadas, conforme a la Ley No.423-06, del 17 de noviembre de 2006, Ley Orgánica de Presupuesto del Sector Público.
+
+Párrafo I.- Todo establecimiento y servicio del SNS contará con un sistema de facturación por servicios prestados a afiliados y beneficiarios de administradoras de riesgos de salud y otros entes aseguradores o de prepago.
+
+Párrafo II.- Toda administradora de riesgos de salud, habilitada en el marco del Sistema Dominicano de Seguridad Social, está obligada a establecer convenios y contratos con los establecimientos y servicios del SNS, para la prestación de servicios a sus afiliados.
