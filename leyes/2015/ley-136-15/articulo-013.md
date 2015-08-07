@@ -1,0 +1,1 @@
+Artículo 13.- Elaboración del texto articulado. En adición a los documentos de soporte de las iniciativas legislativas populares, las mismas deben estar redactadas en un texto articulado y conforme la estructura que impone el Manual de Técnica Legislativa de las cámaras del Poder Legislativo.
