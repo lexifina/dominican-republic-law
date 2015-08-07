@@ -1,0 +1,1 @@
+Artículo 10.- Elección del Consejo Directivo. Los miembros del Consejo Directivo serán electos por la Asamblea General Eleccionaria el último sábado del mes de octubre, cada dos (2) años. El presidente es, a su vez, presidente del Colegio, y podrá ser reelegido únicamente en el período subsiguiente al que le corresponde.
