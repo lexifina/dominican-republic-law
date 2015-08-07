@@ -1,0 +1,1 @@
+Artículo 18.- Número de notarios. El número de notarios en los municipios cuya población no supere los diez mil (10,000) habitantes, no podrá exceder de dos (2), y para el Distrito Nacional y los demás municipios habrá un notario por cada diez mil (10,000) habitantes, y uno más por la fracción que exceda de cinco mil (5,000).
