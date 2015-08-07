@@ -1,0 +1,1 @@
+Artículo 24.- Horario. El notario no está obligado a ejercer su función antes de la seis de la mañana (6:00 a.m.) ni después de las seis de la tarde (6:00 p.m.), ni en días no laborables, salvo el caso de ser requerido para la instrumentación de testamento o en caso de comprobada urgencia.
