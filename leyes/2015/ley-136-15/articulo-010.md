@@ -1,0 +1,1 @@
+Artículo 10.- Comisión Proponente. La Comisión Proponente es la encargada de representar a los ciudadanos que se adhieran a una determinada iniciativa legislativa popular y los representan en los trámites pertinentes ante la Junta Central Electoral y el Congreso Nacional. Esta Comisión designará entre sus miembros uno o varios expositores autorizados, a los fines procedentes.
