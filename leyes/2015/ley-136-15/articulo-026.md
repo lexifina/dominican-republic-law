@@ -1,0 +1,1 @@
+Artículo 26.- Remisión a la Comisión Coordinadora. La Secretaría General Legislativa presentará el proyecto de ley a la Comisión Coordinadora, en la primera reunión que se celebre, luego del depósito de la misma.
