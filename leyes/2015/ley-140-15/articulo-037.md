@@ -1,0 +1,1 @@
+Artículo 37.- Custodia. El protocolo será tutelado por el Estado y custodiado por el notario bajo su exclusiva y estricta responsabilidad, con la supervisión y fiscalización del Colegio Dominicano de Notarios, la Suprema Corte de Justicia y el Archivo General de la Nación.
