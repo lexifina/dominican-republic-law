@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto regular la iniciativa legislativa popular, como un mecanismo de participación que permite a la ciudadanía participar en forma directa en la presentación de proyectos de ley al Congreso Nacional.
