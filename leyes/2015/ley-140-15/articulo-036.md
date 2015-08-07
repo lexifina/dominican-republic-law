@@ -1,0 +1,1 @@
+Artículo 36.- Protocolo. Es el libro o conjunto de libros que se forma con los folios numerados de las actas notariales instrumentadas entre el primero (1°.) de enero y el treinta y uno (31) de diciembre de cada año, ambas fechas inclusive. Párrafo.- Todas las hojas de cada volumen serán foliadas con el orden progresivo que les corresponda, escritas en letras y números.

@@ -1,0 +1,1 @@
+Artículo 62.- Revocación. La revocación del nombramiento del notario procede por incapacitarse física o mentalmente para el desempeño de la función y por renuncia, previa decisión de la Suprema Corte de Justicia.
