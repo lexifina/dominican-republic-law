@@ -1,0 +1,1 @@
+ARTICULO 6. Se crea un Comité Técnico de Apoyo, para el diseño metodológico, técnico y conducción de las mesas de trabajo, así como para organizar la logística y dar respuesta a cualquier necesidad que surja durante el proceso o que le encomiende el Comité Ejecutivo. Los miembros del Comité Técnico de Apoyo serán seleccionados por el Comité Ejecutivo.
