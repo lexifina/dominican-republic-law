@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a España, del ciudadano dominicano Otoniel Almonte Cabrera, sobre la base de que, contra el reclamado se siguen diligencias previas al procedimiento abreviado No. 124/2012, en el Juzgado de Violencia sobre la Mujer, No. 5, de Madrid, por la comisión de hechos que pudieran ser constitutivos de los siguientes delitos:
+
+a) Un delito de homicidio del Artículo 138, del Código Penal. b) Un delito de falsedad en documento oficial del Artículo 392, del Código Penal. c) Dos delitos de amenazas condicionales del Artículo 169.1, del Código Penal.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Otoniel Almonte Cabrera, bajo ninguna circunstancia se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
