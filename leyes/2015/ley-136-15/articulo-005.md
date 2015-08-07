@@ -1,0 +1,1 @@
+Artículo 5.- Sujetos legitimados. Todos los ciudadanos debidamente inscritos y validados en el Registro Electoral están en calidad de impulsar el trámite de una iniciativa legislativa popular, conforme a la presente ley.
