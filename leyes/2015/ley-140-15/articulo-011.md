@@ -1,0 +1,1 @@
+Artículo 11.- La Escuela Nacional de Capacitación Notarial (ECANOT). Es el órgano de formación y capacitación notarial del Colegio Dominicano de Notarios, que tiene como responsabilidad la capacitación y actualización continua de los notarios.
