@@ -1,0 +1,1 @@
+Artículo 3.- Ejecución de las disposiciones de esta ley. El Ayuntamiento del municipio San Juan de la Maguana, provincia San Juan, es el órgano responsable para la correcta ejecución de lo dispuesto en esta ley.
