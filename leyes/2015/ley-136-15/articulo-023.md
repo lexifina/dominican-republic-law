@@ -1,0 +1,1 @@
+Artículo 23.- Depósito ante la Cámara Legislativa. El proyecto de ley proveniente de una iniciativa legislativa popular, la documentación de soporte justificativo y la validación del pliego de firmantes, se depositan en la Secretaría General Legislativa de la cámara correspondiente, en formatos físico y digital.
