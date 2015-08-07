@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la Iniciativa para la Productividad y la Competitividad Nacional (IPCN), con el objetivo de identificar y promover acciones y reformas que impacten la productividad y la competitividad de los diversos sectores productivos del país, con la finalidad de avanzar hacia el desarrollo sostenible de la República Dominicana.
