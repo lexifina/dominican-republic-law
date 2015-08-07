@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto la desafectación del dominio público de dos (2) porciones de terrenos pertenecientes al Ayuntamiento del municipio San Juan de la Maguana, provincia San Juan.
