@@ -1,0 +1,1 @@
+Artículo 7.- Objeto de las iniciativas legislativas populares. Las iniciativas legislativas populares pueden versar sobre cualquier materia por la que está facultado el legislador ordinario, a excepción de aquellas limitaciones expresamente citadas en la Constitución y la presente ley.
