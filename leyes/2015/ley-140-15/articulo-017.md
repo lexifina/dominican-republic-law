@@ -1,0 +1,1 @@
+Artículo 17.- Nombramiento. El notario es un profesional del derecho, a quien la Suprema Corte de Justicia nombra, el Poder Ejecutivo otorga exequátur y el Colegio Dominicano de Notarios registra para ejercer la función legal y válidamente. Párrafo.- La función del notario es vitalicia, salvo la pérdida de su investidura en los expresamente casos señalados por esta ley.
