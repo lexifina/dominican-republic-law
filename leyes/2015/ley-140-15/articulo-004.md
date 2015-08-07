@@ -1,0 +1,1 @@
+Artículo 4.- Sede. El Colegio Dominicano de Notarios (CODENOT) tiene su sede en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, y sus filiales o delegaciones en todos los municipios cabecera de las provincias.

@@ -1,0 +1,1 @@
+Artículo 35.- Inmuebles. En cuanto a los requisitos de forma, las actas notariales relativas a inmuebles o derechos registrados se regirán por las disposiciones establecidas por la Ley de Registro Inmobiliario, el Reglamento General de Registros de Títulos y las normas complementarias. CAPÍTULO V DEL PROTOCOLO

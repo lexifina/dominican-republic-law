@@ -1,0 +1,1 @@
+Artículo 29.- Sanciones. La violación a los artículos 26 al 28 será sancionada disciplinariamente por la corte de apelación constituida en Cámara de Consejo. CAPÍTULO IV DE LAS ACTAS NOTARIALES Y DE SU REDACCIÓN

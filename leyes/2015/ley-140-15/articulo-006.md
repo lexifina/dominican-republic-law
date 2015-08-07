@@ -1,0 +1,1 @@
+Artículo 6.- Estructura orgánica. El Colegio Dominicano de Notarios (CODENOT), para su funcionamiento cuenta con los siguientes órganos de dirección: 1) La Asamblea General; 2) El Consejo Directivo; 3) La Escuela Nacional de Capacitación Notarial (ECANOT).

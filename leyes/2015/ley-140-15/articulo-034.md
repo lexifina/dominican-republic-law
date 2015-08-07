@@ -1,0 +1,1 @@
+Artículo 34.- Características del papel. Las actas notariales deben ser redactadas en un papel de buen calibre que garantice durabilidad y sus dimensiones serán de veinte centímetros de ancho por treinta centímetros de largo.
