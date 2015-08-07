@@ -1,0 +1,1 @@
+Artículo 55.- Obligación de comunicar. La autoridad judicial, fiscal, administrativa o tributaria comunicará a la Suprema Corte de Justicia y al Colegio Dominicano de Notarios, cualquier investigación que se realice contra un notario.

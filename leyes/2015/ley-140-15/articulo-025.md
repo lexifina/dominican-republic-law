@@ -1,0 +1,1 @@
+Artículo 25.- Abstención. El notario podrá eximirse de actuar cuando una razón o motivo personal se constituya en un conflicto que pueda limitar su independencia o comprometer la justicia de una tesis que él defienda.

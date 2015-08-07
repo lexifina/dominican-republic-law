@@ -1,0 +1,1 @@
+Artículo 9.- Consejo Directivo. Es el órgano de dirección ejecutiva del Colegio y está integrado por: 1) Un presidente; 2) Un vicepresidente; 3) Un secretario general; 4) Un tesorero; 5) Un vicetesorero; 6) Un asesor; y 7) Ocho (8) vocales.
