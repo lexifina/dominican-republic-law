@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, de la ciudadana dominicana Martina A. Magdariaga (alias) Martina Altagracia Adames Santos, por motivo del cargo que se le imputa en la Querella No.2:11-CR-150, registrada el 8 de junio de 2011 en el Tribunal de Distrito de los Estados Unidos, Distrito Sur de Ohio, División del Este, el cual es el siguiente:
+
+ Cargo Uno: Transporte de personas con el propósito de prostituirse, en violación de la Sección 2421, del Título 18, del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que a la ciudadana dominicana Martina A. Magdariaga (alias) Martina Altagracia Adames Santos, bajo ninguna circunstancia se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de la infracción por la cual se dispone su extradición y deberá ser juzgada.
