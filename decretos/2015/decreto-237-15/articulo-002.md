@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se crea un Consejo Consultivo como instancia rectora de la Iniciativa para la Productividad y la Competitividad Nacional, el cual será responsable ante el Presidente de la República por el normal funcionamiento y logros de la mencionada iniciativa.
