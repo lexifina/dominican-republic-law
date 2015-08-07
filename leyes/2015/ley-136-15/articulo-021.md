@@ -1,0 +1,1 @@
+Artículo 21.- Certificación de validación. La Junta Central Electoral, completado el porcentaje de firmantes y agotado el plazo para la validación de las firmas, dispone de quince días hábiles para emitir a favor de la Comisión Proponente un certificado de obtención de las firmas adheridas, que notificará al Senado de la República y a la Cámara de Diputados.
