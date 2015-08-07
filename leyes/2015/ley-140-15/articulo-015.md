@@ -1,0 +1,1 @@
+Artículo 15.- Autoridades de la ejecución de ley. Se reconoce como autoridad para hacer cumplir la presente ley a: 1) La Suprema Corte de Justicia; 2) El Colegio Dominicano de Notarios; 3) La Procuraduría General de la República; 4) El Archivo General de la Nación.
