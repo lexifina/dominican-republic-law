@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre de avenida Alexis Jáquez, la avenida Doctor Morillo, en el municipio de San José de las Matas, provincia Santiago, iniciando desde la entrada de la calle Duarte, hasta la entrada de la carretera de Inoa.
