@@ -1,0 +1,1 @@
+Artículo 48.- Guarda de documentos. Los notarios están obligados a preservar los documentos de su archivo contra pérdidas y deterioros, y comprometen su responsabilidad siempre que no probaren que habían tomado todas las providencias y medidas posibles para evitar estos acontecimientos.
