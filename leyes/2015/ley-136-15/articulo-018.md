@@ -1,0 +1,1 @@
+Artículo 18.- Validación. La Junta Central Electoral una vez recibe el pliego de firmantes de la iniciativa legislativa popular, procede al proceso de conteo, autenticación y validación, conforme a los mecanismos de verificación general o muestreos aleatorios que establezca el organismo electoral para tales fines.

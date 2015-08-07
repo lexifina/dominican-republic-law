@@ -1,0 +1,1 @@
+Artículo 25.- Registro en el Sistema de Información Legislativa. El proyecto de ley, una vez depositado, se registra con un número único y se publica en el portal institucional como iniciativa depositada y los nombres de los integrantes de la Comisión Proponente.
