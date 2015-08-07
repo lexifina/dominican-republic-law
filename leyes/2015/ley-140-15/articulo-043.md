@@ -1,0 +1,1 @@
+Artículo 43.- Duplicados. Los notarios tienen la obligación de llevar por duplicado y por cada volumen un índice de todas las actas por ellos instrumentadas, observando el orden alfabético de apellidos de los otorgantes, con la expresión del acto o hecho, del número y fecha del acta y del número de folio en el cual se inició y la relación de registro.

@@ -1,0 +1,1 @@
+Artículo 23.- Honorarios. El notario tiene derecho a recibir honorarios en ocasión de prestar sus servicios, con arreglo a la tarifa de honorarios profesionales que será fijada por la presente ley, tomando en cuenta la realidad socioeconómica del país.

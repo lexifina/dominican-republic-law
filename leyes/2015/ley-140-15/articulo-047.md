@@ -1,0 +1,1 @@
+Artículo 47.- Número de actas. En todos los casos en que se expidan copias de actas notariales, los notarios harán constar el número de copias que corresponda según las actas expedidas, e igual dato harán constar en la escritura originaria.
