@@ -1,0 +1,1 @@
+Artículo 6.- Porcentaje de ciudadanos requeridos. El trámite y depósito formal de una iniciativa legislativa popular requiere la adhesión de al menos un dos por ciento (2%) de los inscritos en el Registro de Electores.
