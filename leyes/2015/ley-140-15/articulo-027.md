@@ -1,0 +1,1 @@
+Artículo 27.- Incompatibilidad. La función notarial es incompatible con las funciones judicial, electiva y administrativa; sólo se aplica para las legalizaciones o instrumentos de actos en el ámbito público, y otras incompatibilidades atribuidas en las leyes especiales.
