@@ -1,0 +1,1 @@
+Artículo 14.- Fiscalización de fondos. Los fondos provenientes de las contribuciones y tasas regulados por esta ley estarán sujetos a la fiscalización de la Cámara de Cuentas de la República Dominicana.
