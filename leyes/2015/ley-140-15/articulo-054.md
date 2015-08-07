@@ -1,0 +1,1 @@
+Artículo 54.- Responsabilidad civil. Los notarios son civilmente responsables de los daños y perjuicios que ocasionen con motivo del ejercicio de la función notarial, siempre que sean la consecuencia directa e inmediata de su intervención.
