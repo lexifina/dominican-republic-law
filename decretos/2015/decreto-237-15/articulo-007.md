@@ -1,0 +1,1 @@
+ARTICULO 7. El Comité Ejecutivo podrá recomendar la realización de gestiones frente a la cooperación internacional y los organismos multilaterales, para obtener los apoyos técnicos y financieros que favorezcan el trabajo de la Comisión y/o el desarrollo de la alianza y su puesta en funcionamiento.
