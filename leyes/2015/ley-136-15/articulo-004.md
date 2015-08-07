@@ -1,0 +1,1 @@
+Artículo 4.- Presentación. Se reconoce y garantiza a todos los ciudadanos el derecho de presentar iniciativas legislativas populares que les permitan tener una participación activa y directa en el ordenamiento jurídico del Estado, cumpliendo con las formalidades y requisitos establecidos por la Constitución y esta ley.
