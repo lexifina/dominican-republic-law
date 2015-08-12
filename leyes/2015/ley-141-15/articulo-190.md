@@ -1,0 +1,1 @@
+Artículo 190. Rendición de cuentas. El liquidador debe proceder a la rendición de cuentas ante el tribunal y es responsable de depositar, bajo inventario, todos los documentos que le han sido entregados en el curso del procedimiento, previo a la clausura del proceso.
