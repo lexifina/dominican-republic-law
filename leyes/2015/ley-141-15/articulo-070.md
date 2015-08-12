@@ -1,0 +1,1 @@
+Artículo 70. Reconocimiento del derecho de propiedad. El propietario de un bien mueble está dispensado de hacer reconocer su derecho de propiedad cuando el contrato relativo a dicho bien mueble ha sido objeto de la medida de publicidad que correspondiera según la ley.
