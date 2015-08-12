@@ -1,0 +1,3 @@
+Artículo 1. Objeto. Esta ley tiene como objeto establecer los mecanismos y procedimientos destinados a proteger a los acreedores ante la dificultad financiera de sus deudores, que puedan impedir el cumplimiento de las obligaciones asumidas, y lograr la continuidad operativa de las empresas y personas físicas comerciantes, mediante los procedimientos de reestructuración o liquidación judicial, conforme se definen en esta ley.
+
+Párrafo. A su vez, esta ley tiene como objeto establecer el marco jurídico aplicable en cuanto a la cooperación y coordinación de los procesos de reestructuración e insolvencia transfronterizos.
