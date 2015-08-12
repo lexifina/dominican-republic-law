@@ -1,0 +1,1 @@
+Artículo 203. Trato igualitario. Los acreedores extranjeros gozan de los mismos derechos civiles respecto de la apertura y participación en un procedimiento regido por esta ley que los acreedores nacionales.
