@@ -1,0 +1,9 @@
+Artículo 78. Supervisión del Conciliador. El conciliador debe vigilar el desempeño del régimen de gobierno corporativo, la contabilidad y operaciones que realice el deudor, tomando en consideración cualquier régimen regulatorio especial que aplique. Para lo
+
+anterior, el conciliador debe ser formalmente convocado, dentro de los mismos plazos previstos para los accionistas o socios, a participar en las reuniones de las asambleas de accionistas o socios y del consejo de administración, a pena de nulidad de las decisiones que allí se adopten. En el caso de deudores personas físicas, el conciliador vigilará el desempeño de sus actividades comerciales desde el punto de vista operativo y financiero.
+
+Párrafo I. El tribunal, a propuesta del conciliador, tomando en consideración la posición de la mayoría de los acreedores, y en base a las reglas previstas en esta ley, debe decidir sobre la resolución de contratos pendientes y aprobar o no la contratación de nuevos créditos, la constitución de garantías, la enajenación de activos y la disposición de activos cuando no estén vinculados con la operación ordinaria del deudor.
+
+Párrafo II. El conciliador debe mantener informado al tribunal, a los acreedores y a la Superintendencia de Valores, esta última en aquellos casos que el deudor sea un emisor de valores objeto de oferta pública, sobre los asuntos relevantes de la administración de la empresa. En caso de sustitución de garantías, el conciliador debe contar con el consentimiento previo y por escrito del acreedor de que se trate.
+
+Párrafo III. En caso de que un bien esté gravado con un privilegio, de una prenda o de una hipoteca, otra garantía puede sustituirla en caso de necesidad por otra de igual valor y categoría, a juicio y decisión del tribunal y con el consentimiento previo del acreedor afectado.
