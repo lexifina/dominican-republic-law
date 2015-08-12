@@ -1,0 +1,1 @@
+Artículo 32. Excepciones. El tribunal podrá, mediante decisión motivada, ordenar el inicio del proceso aún falte uno o algunos de los documentos e informaciones requeridas en el presente artículo, siempre y cuando el o los mismos no sean esenciales para el logro de los objetivos del proceso o pueda ser subsanado por otro medio.
