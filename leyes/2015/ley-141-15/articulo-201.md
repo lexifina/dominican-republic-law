@@ -1,0 +1,1 @@
+Artículo 201. Legitimación de acción. El representante extranjero debidamente autorizado está facultado para solicitar la apertura de un procedimiento con arreglo a esta ley ante el tribunal, siempre y cuando se cumplan las condiciones para la apertura de ese procedimiento.

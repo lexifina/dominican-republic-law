@@ -1,0 +1,1 @@
+Artículo 33. Solicitud por parte de los Acreedores. Cualquier acreedor, cuyas acreencias representen al menos cincuenta (50) salarios mínimos, y ante la existencia u ocurrencia de una o más de las condiciones o situaciones indicadas en el Artículo 29 de esta ley, puede solicitar al tribunal la reestructuración de su deudor.

@@ -1,0 +1,1 @@
+Artículo 88. Cumplimiento de contratos vigentes. Los contratos pendientes de ejecución deben ser cumplidos por el deudor, salvo que el tribunal, previa opinión del conciliador, se oponga a su continuación por así convenir a los intereses de la masa. En los casos en que el deudor sea prestatario de servicios públicos, el tribunal no podrá oponerse a su ejecución.
