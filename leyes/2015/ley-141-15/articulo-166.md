@@ -1,0 +1,1 @@
+Artículo 166. Terminación de contratos de trabajo. Las terminaciones de los contratos de trabajo que decida el tribunal, en aplicación de la sentencia que pronuncia la liquidación, están sometidas a las disposiciones del Código de Trabajo.
