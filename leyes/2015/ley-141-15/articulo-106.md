@@ -1,0 +1,1 @@
+Artículo 106. Plazo para acción. La acción en nulidad debe ser iniciada por ante el tribunal, dentro de los treinta (30) días hábiles contados a partir de la publicación prevista en el Artículo 47 de esta ley.
