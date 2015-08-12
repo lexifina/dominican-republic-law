@@ -1,0 +1,1 @@
+Artículo 167. Garantía. Las acreencias resultantes de un contrato de trabajo son garantizadas en caso de apertura del procedimiento de liquidación judicial, por los privilegios consagrados en el Código de Trabajo, en el orden que esta normativa establece.
