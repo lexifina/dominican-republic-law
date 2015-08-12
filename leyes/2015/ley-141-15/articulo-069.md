@@ -1,0 +1,1 @@
+Artículo 69. Limites en la reivindicación. El privilegio, la acción resolutoria y el derecho de reivindicación establecidos por el Cuarto Acápite del Artículo 2102 del Código Civil, a beneficio del vendedor de los muebles, sólo pueden ser ejercidos hasta el límite previsto por el Artículo 71 de esta ley.
