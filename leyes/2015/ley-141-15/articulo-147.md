@@ -1,0 +1,3 @@
+Artículo 147. Designación del Liquidador. En caso de que se decida el inicio de la liquidación, el tribunal debe designar un liquidador dentro de los tres (3) días hábiles siguientes, mediante el mecanismo aleatorio establecido en el reglamento de aplicación.
+
+Párrafo. Desde su entrada en funciones, el liquidador está facultado para requerir al deudor, o según el caso, efectuar por sí mismo, todos los actos necesarios para la conservación de los derechos involucrados. El liquidador tiene calidad para inscribir a favor de la empresa todas las hipotecas, prendas, y privilegios que el deudor no haya inscrito o renovado.
