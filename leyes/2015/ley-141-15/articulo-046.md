@@ -1,0 +1,1 @@
+Artículo 46. Aceptación. En caso de que la solicitud sea acogida, la decisión emanada del tribunal debe contener su pronunciamiento respecto de la aplicación o no del procedimiento abreviado de reestructuración previsto en esta ley. Asimismo, debe ordenar la notificación inmediata al deudor y los acreedores registrados.
