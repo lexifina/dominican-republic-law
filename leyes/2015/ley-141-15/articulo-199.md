@@ -1,0 +1,1 @@
+Artículo 199. Legitimación de comparecencia. Sujeto a las disposiciones de esta ley, todo representante extranjero está legitimado para comparecer directamente ante la jurisdicción de reestructuración y liquidación judicial en la República Dominicana en los procedimientos regulados por esta ley.

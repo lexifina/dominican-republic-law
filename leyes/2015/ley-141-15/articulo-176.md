@@ -1,0 +1,1 @@
+Artículo 176. Ejecución inmobiliaria. En el caso de la realización de inmuebles, será de aplicación el procedimiento abreviado de embargo previsto en el Artículo 149 y siguientes de la Ley No. 189-11, sobre Desarrollo del Mercado Hipotecario y el Fideicomiso en la República Dominicana.
