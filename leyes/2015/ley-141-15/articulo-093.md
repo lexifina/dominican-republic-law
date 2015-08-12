@@ -1,0 +1,1 @@
+Artículo 93. Tratamiento de acreencias. Cuando se ha decidido la prórroga de vigencia del contrato, las obligaciones del deudor son tratadas como acreencias posteriores al inicio del procedimiento de conciliación y negociación, conforme a lo establecido en el Artículo 86 de esta ley.
