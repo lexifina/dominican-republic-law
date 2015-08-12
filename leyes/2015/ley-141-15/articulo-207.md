@@ -1,0 +1,1 @@
+Artículo 207. Plazo de reconocimiento. La solicitud de reconocimiento de un procedimiento extranjero debe ser decidida por el tribunal en un plazo de quince (15) días hábiles, una vez se completenlos requisitos establecidos en el Artículo 209 de esta ley.
