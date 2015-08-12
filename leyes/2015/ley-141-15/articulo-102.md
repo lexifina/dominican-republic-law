@@ -1,0 +1,1 @@
+Artículo 102. Improcedencia de la acción en nulidad. Con respecto a la aplicación de los artículos 99, 100 y 101 de esta ley, no procede la nulidad cuando, a juicio del tribunal y previa opinión del conciliador, la transacción haya resultado provechosa para la masa.
