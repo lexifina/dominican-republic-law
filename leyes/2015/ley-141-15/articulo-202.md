@@ -1,0 +1,1 @@
+Artículo 202. Efectos del reconocimiento. El reconocimiento de un procedimiento extranjero establecido en esta ley, faculta al representante extranjero a participar en cualquier procedimiento abierto con arreglo a esta ley.

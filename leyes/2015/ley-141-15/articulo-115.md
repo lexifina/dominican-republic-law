@@ -1,0 +1,1 @@
+Artículo 115. Reglas generales de reconocimiento. El tribunal, previo informe del conciliador, debe reconocer aquellos créditos ciertos y los créditos que puedan ser determinados con base a la información provista por el deudor y los acreedores, en la cuantía, grado y prelación que a éstos corresponden conforme a esta ley.
