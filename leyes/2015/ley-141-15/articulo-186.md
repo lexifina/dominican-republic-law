@@ -1,0 +1,1 @@
+Artículo 186. Concurrencia con Acreedores quirografarios. Los acreedores privilegiados o hipotecarios no desinteresados sobre el precio de los inmuebles, concurren con los acreedores quirografarios por el resto de sus acreencias.
