@@ -1,0 +1,1 @@
+Artículo 4. Orden público. Esta ley tiene carácter de orden público, por lo que, salvo los casos previstos en ella, sus disposiciones no pueden ser derogadas o modificadas por convenciones particulares.
