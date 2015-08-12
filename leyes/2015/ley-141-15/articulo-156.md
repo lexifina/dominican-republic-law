@@ -1,0 +1,1 @@
+Artículo 156. Presentación lista provisional. En el plazo de veinte (20) días hábiles contados a partir de la publicación del extracto de la sentencia, el liquidador debe presentar al tribunal una lista actualizada de las acreencias declaradas con las propuestas de admisión o de rechazo.
