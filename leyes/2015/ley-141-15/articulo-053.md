@@ -1,0 +1,1 @@
+Artículo 53. Inicio del proceso. El proceso de conciliación y negociación queda formalmente abierto cuando la solicitud de reestructuración es aceptada por parte del tribunal y ésta adquiere el carácter irrevocable.
