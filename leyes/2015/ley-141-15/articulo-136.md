@@ -1,0 +1,1 @@
+Artículo 136. Contenido sobre créditos garantizados o privilegiados. El plan de reestructuración debe prever el pago del valor de las garantías correspondientes a los créditos garantizados o privilegiados, tomando en cuenta el orden de preferencia existente entre ellos.
