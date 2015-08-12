@@ -1,0 +1,1 @@
+Artículo 28. Solicitud de Reestructuración. La solicitud de reestructuración se realiza ante el tribunal, de manera escrita, debidamente motivada, y en cumplimiento de los requisitos previstos en esta ley y su reglamento de aplicación.
