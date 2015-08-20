@@ -1,0 +1,1 @@
+Artículo 12.- Facultad legal. El Presidente del CES será el representante legal, judicial y extrajudicial del Consejo Económico y Social. Su labor consiste en dirigir las actuaciones del Consejo Económico y Social y de la Comisión Ejecutiva.
