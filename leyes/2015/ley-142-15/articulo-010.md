@@ -1,0 +1,1 @@
+Artículo 10.- Designación del Presidente del CES. El Presidente del Consejo Económico y Social es designado por el Presidente de la República por un período de cuatro (4) años, renovable, por un sólo período consecutivo.
