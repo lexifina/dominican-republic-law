@@ -1,0 +1,1 @@
+ARTÍCULO 30. La convocatoria para concursos externos se debe publicar en un periódico de circulación nacional. Además se debe publicar en el portal de concursos públicos administrado por el MAP, en la página web de la institución. También se podrán utilizar, como un medio complementario, las redes sociales digitales disponibles, las bolsas de empleos, etc.
