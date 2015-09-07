@@ -1,0 +1,1 @@
+Artículo 10. Las mercancías que ingresen al centro logístico podrán también ser consignadas o endosadas en el documento de transporte a nombre del centro logístico o a la empresa operadora logística ubicada dentro de la misma.
