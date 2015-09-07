@@ -1,0 +1,1 @@
+Artículo 5. Salvo la Consultoría Jurídica del Poder Ejecutivo fundamentada en la Ley Orgánica de la Administración Pública, No. 247-12, los órganos bajo dependencia orgánica de la Presidencia de la República están regulados por decreto.
