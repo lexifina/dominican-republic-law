@@ -1,0 +1,5 @@
+Artículo 78. Desconcentración regional. Conforme a lo dispuesto en la Constitución y el Artículo 75, de la Ley Orgánica de la Administración Pública, No. 247-12, los ministerios adoptan para sus políticas de desconcentración supraprovincial, el perímetro de las regiones creadas por la ley en base a la Estrategia Nacional de Desarrollo o definidas, en base a la misma estrategia, por el Ministerio de Economía, Planificación y Desarrollo.
+
+Párrafo I: El Ministerio de Economía, Planificación y Desarrollo y el Ministerio de Administración Pública conciertan las oportunidades de delegaciones interministeriales de competencias a órganos regionales con los fines de facilitar y agilizar la eficacia y economía de la administración pública desconcentrada y transmiten su propuesta a la consideración del o la Presidente de la República y del Consejo de Ministros.
+
+Párrafo II: Los planes estratégicos de fortalecimiento institucional programan la transición progresiva hacia la regionalización de sus funciones operativas, salvo las que, por su naturaleza, no pueden ser cumplidas al nivel local.
