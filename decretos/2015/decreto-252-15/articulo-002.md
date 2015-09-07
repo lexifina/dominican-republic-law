@@ -1,0 +1,1 @@
+Artículo 2. Finalidad. El Reglamento General de la Administración Pública tiene por finalidad mejorar la juridicidad, racionalidad, eficacia, eficiencia, objetividad, igualdad, transparencia, economía, publicidad y coordinación de la administración pública.
