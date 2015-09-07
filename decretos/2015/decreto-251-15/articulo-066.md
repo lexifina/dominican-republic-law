@@ -1,0 +1,3 @@
+ARTÍCULO 66. La Contraloría General de la República, a través de las unidades de auditorías asignadas en las instituciones públicas, sólo autorizará el ingreso o la salida de nómina de un servidor de carrera, cuando reciba la solicitud del titular de la institución, acompañada de la opinión del Ministerio de Administración Pública, en su condición de administrador del sistema de carrera, o por una decisión judicial.
+
+PÁRRAFO: Estas disposiciones no aplican a los nuevos servidores que ingresen a ocupar cargos de las señaladas carreras especiales, hasta tanto sean aprobados los estatutos de dichos regímenes y para lo cual el presente Reglamento será complementario.
