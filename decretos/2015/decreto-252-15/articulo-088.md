@@ -1,0 +1,5 @@
+Artículo 88. De la implementación de las políticas organizativas por los municipios. En base al principio de unidad del Estado, y sin que se pueda restringir las prerrogativas de auto organización que la Constitución y la ley les reconozcan, los municipios prevén normas de aplicación de los objetivos y principios establecidos en la Ley Orgánica de la Administración Pública, No. 247-12, en el ámbito de su administración territorial.
+
+Párrafo: Para la evaluación de la eficacia y eficiencia de su gestión administrativa, los municipios transmitirán al Ministerio de Administración Pública los datos que éste les requiera y cualquier otro que juzguen útiles. Comunicarán una síntesis de desempeño institucional de su gestión que pondrán a disposición del público por medios de comunicación digital. Para apoyarles en su estrategia institucional el Ministerio de Administración Pública emite normas en forma de recomendaciones y guías metodológicas.
+
+SECCIÓN VI REESTRUCTURACIÓN DE LA ADMINISTRACIÓN PÚBLICA
