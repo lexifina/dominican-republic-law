@@ -1,0 +1,1 @@
+Artículo 2. Se instruye al Ministerio de Medio Ambiente y Recursos Naturales coordinar, a través del Programa Nacional de Ozono (PRONAOZ), los trabajos y las actividades requeridos para el cumplimiento del presente Decreto, conjuntamente con la Dirección General de Aduanas (DGA) y los proveedores de esta sustancia y equipos involucrados.
