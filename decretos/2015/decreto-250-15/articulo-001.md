@@ -1,0 +1,1 @@
+Artículo 1. Se prohíbe la importación o exportación, tanto pura como en mezcla, así como las partes o equipos (nuevos o usados) que utilicen la sustancia 1,1 dicloro-1-fluoroetano, llamada comúnmente como Diclorofluoroetano o HCFC-141b, con No.CAS 1717-00-6 y No. ASHRAE R-141b, regulada en el Anexo C, Grupo I, del Protocolo de Montreal.
