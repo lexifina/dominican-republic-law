@@ -1,0 +1,1 @@
+ARTÍCULO 33. Una vez publicado el aviso del concurso, la institución que convoca debe habilitar las facilidades y realizar las coordinaciones necesarias para la recepción de los expedientes y los documentos de los aspirantes.
