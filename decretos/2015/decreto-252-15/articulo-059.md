@@ -1,0 +1,3 @@
+Artículo 59. Régimen. En todos los aspectos que no sean establecidos por su norma de creación, los órganos colegiados en la administración pública, sean consultivos o decisorios, ajustarán sus reglas de organización y funcionamiento a las normas supletorias contenidas en el presente Capítulo, sin perjuicio de las peculiaridades organizativas de la administración pública en que se integran. Por lo demás, podrán completar sus propias normas de funcionamiento guiados por los principios fundamentales de imparcialidad, objetividad y transparencia.
+
+Párrafo: Por órgano colegiado se entiende todo órgano compuesto de dos o más personas, funcionarios o representantes, que deben formar su decisión u opinión de manera conjunta, concertada y simultánea.
