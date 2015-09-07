@@ -1,0 +1,1 @@
+ARTÍCULO 27. El propósito de las convocatorias y publicación de los concursos es dar la oportunidad de que se conozcan los cargos vacantes en las instituciones públicas y atraer a todos los aspirantes que reúnan los requisitos para ocuparlos.
