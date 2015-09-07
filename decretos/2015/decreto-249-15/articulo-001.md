@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se incluye al (la) Director (a) General de Medicamentos, Alimentos y Productos Sanitarios (DIGEMAPS), en la Comisión Presidencial de Política Farmacéutica Nacional, en calidad de miembro. A tal efecto, queda modificado el Artículo 2, del Decreto No.274-05, del 6 de mayo de 2005, que crea e integra la Comisión Presidencial de Política Farmacéutica Nacional.
