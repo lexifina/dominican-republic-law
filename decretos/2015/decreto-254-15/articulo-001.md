@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el nombre de la Academia para Cadetes “2 de Marzo’’, creada mediante Decreto No. 2368, del 6 de marzo de 1968 y la Orden General No. 49 de la Jefatura de la Policía Nacional del 20 de junio de 1968, para que en lo adelante se lea: “Escuela para Cadetes Mayor General (r) José Félix Rafael Hermida González, P.N. ’’
