@@ -1,0 +1,3 @@
+Artículo 56. Creación. Compete a la ley la creación de los consejos consultivos con carácter permanente y a la ley o decreto la creación de los consejos consultivos temporales cuyo plazo de vencimiento en ningún caso excederá la duración del período del gobierno que lo crea.
+
+Párrafo: Se reservará preferiblemente la denominación “Consejo” a los órganos consultivos regidos por el Artículo 35, de la Ley Orgánica de la Administración Pública, No. 247-12, sin perjuicio de la denominación en uso en los organismos autonómos y descentralizados para designar sus órganos colegiados de administración o dirección internos.
