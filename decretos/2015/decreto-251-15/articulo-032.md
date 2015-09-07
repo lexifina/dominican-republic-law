@@ -1,0 +1,1 @@
+ARTÍCULO 32. Los aspirantes a participar en los concursos públicos depositarán sus documentos en las formas y en el lugar que se indican en el aviso de cada concurso, siempre de acuerdo a las modalidades de concurso que se describe en el presente Reglamento.
