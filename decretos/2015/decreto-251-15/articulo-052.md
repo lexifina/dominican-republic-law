@@ -1,0 +1,1 @@
+ARTÍCULO 52. El recurso de reconsideración se deberá interponer por escrito ante el presidente del jurado del concurso, órgano administrativo que ha producido la decisión considerada injusta, indicando específicamente el derecho objeto de la violación.
