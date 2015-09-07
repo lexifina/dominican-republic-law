@@ -1,0 +1,1 @@
+ARTÍCULO 28. Los plazos establecidos en las convocatorias para la recepción de documentos se establecerán en el aviso de concurso y se computarán a partir del día siguiente a la publicación de la misma y finalizarán el último día señalado, en función de días laborables y no se tomarán en cuenta sábados ni domingos, ni días feriados.
