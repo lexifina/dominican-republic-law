@@ -1,0 +1,1 @@
+ARTÍCULO 51. Los ciudadanos que participen en concursos, para ocupar cargos de carrera administrativa, que entiendan que sus legítimos intereses han sido lesionados, tendrán derecho a interponer los recursos administrativos señalados en la ley.
