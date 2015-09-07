@@ -1,0 +1,5 @@
+Artículo 29. Gabinete ministerial. El gabinete ministerial es el órgano de coordinación interinstitucional de las políticas sectoriales e institucionales en el sector concreto de actividad pública asignada a un ministerio. Está integrado por el ministro o ministra, los viceministros o viceministras y las máximas autoridades de los órganos desconcentrados incorporados al sector y de los organismos autónomos y descentralizados adscritos al mismo. Por su composición, número y actividad constituye el pilar principal de la cooperación intrasectorial.
+
+Párrafo: Cada ministerio establecerá una regulación marco mínima del gabinete, adecuada a la configuración institucional del sector, que determinará el régimen de: la periodicidad, agenda, orden del día y de las sesiones; convocatoria por el ministro o ministra; presencia de los miembros y representación; transcripción de las conclusiones y firma de los acuerdos
+
+eventuales. Las reuniones pueden ser temáticas o territoriales, y por lo tanto subsectoriales. El gabinete ministerial desarrolla una actividad regular celebrando, en su pleno, por lo menos dos (2) reuniones por año.
