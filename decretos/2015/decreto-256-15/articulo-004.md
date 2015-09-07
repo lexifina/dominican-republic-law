@@ -1,0 +1,1 @@
+ARTÍCULO 4. Esta comisión tendrá un plazo de sesenta (60) días, a partir de la fecha de emisión del presente decreto y rendirá un informe mensual al Presidente de la República, sobre los avances de este proceso.
