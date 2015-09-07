@@ -1,0 +1,3 @@
+Artículo 41. Seguimiento a las decisiones del Consejo de Ministros. Una vez aprobada por el o la Presidente de la República, la relación de las decisiones del Consejo de Ministros se entregan a los ministros o ministras y, si fuese el caso, a los demás participantes.
+
+Párrafo: Los ministros y ministras son responsables de la correcta aplicación de las decisiones en lo que corresponde a su sector y, si fuese el caso, de fomentar la debida coordinación interministerial, en relación con el Ministro de la Presidencia y/o el órgano rector de las comisiones interministeriales que instituya el Consejo de Ministros.
