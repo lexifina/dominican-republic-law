@@ -1,0 +1,1 @@
+Artículo 6. Despacho Presidencial. Se designa por despacho presidencial a la unidad administrativa integrada por el conjunto de los asesores y personal de confianza del o de la Presidente de la República.
