@@ -1,0 +1,1 @@
+Artículo 68. Conducción estratégica institucional. Cada ministro o ministra se compromete a reforzar la capacidad de su ministerio de orientar, seguir, controlar y autoevaluar su gestión propia, así como la de orientar, seguir, controlar y evaluar la gestión pública de las unidades desconcentradas y descentralizadas incorporadas o adscritas a su ministerio.
