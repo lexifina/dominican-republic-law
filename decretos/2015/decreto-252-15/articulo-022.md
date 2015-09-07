@@ -1,0 +1,3 @@
+Artículo 22. Del control jerárquico de la gestión delegada. Los entes administrativos que actúan en nombre y bajo la responsabilidad del Estado, están sometidos, en todos los actos que conciernen la delegación, al poder jerárquico del ministro o ministra titular del ministerio de quien dependen. El control jerárquico sólo se podrá flexibilizar por razones de eficacia y eficiencia administrativa expresamente motivadas y según las modalidades explícitamente establecidas en el convenio o contrato de delegación.
+
+Párrafo: En todo caso, el ministro o ministra no podrá renunciar a las prerrogativas de dirección, instrucción, orientación, avocación, modificación, rescisión de la habilitación, control y evaluación de la gestión, así como sustituir el ente ineficiente.
