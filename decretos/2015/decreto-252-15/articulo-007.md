@@ -1,0 +1,1 @@
+Artículo 7. Unidades de asesoría y apoyo técnico presidencial. El o la Presidente de la República determina libremente las unidades de asesoría y de apoyo técnico que necesite con pleno respeto a las atribuciones de los ministerios.
