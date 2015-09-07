@@ -1,0 +1,5 @@
+Artículo 17. Adscripción. Cuando la ley no define el ministerio donde se debe adscribir el organismo autónomo y descentralizado que crea o regula, o cuando lo define en contradicción con la Ley Orgánica de la Administración Pública, No. 247-12, el o la Presidente de la República determina por decreto, a propuesta del ministro o ministra de Administración Pública, el ministerio idóneo, considerando los criterios siguientes: a) homogeneidad de la actividad administrativa y racionalidad organizacional; b) simplificación y agilización de los mecanismos de toma de decisión; c) fortalecimiento de
+
+la coordinación intrasectorial e intersectorial e interinstitucional del Estado; d) vinculación del nivel de gestión con el nivel político estratégico mediante la definición de productos y resultados, y e) entre otros indicios, la influencia determinante de un ministerio en los consejos directivos, presupuesto, proceso de decisión, ejecución, evaluación y control del ente.
+
+SECCIÓN II RELACIONES INTERORGÁNICAS E INTERSUBJETIVAS
