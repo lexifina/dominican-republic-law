@@ -1,0 +1,1 @@
+ARTÍCULO 47. El uso del registro de elegibles es obligatorio para la institución que realizó el concurso. Opcionalmente, otras instituciones públicas podrían utilizar los registros de elegibles de otras instituciones que hayan realizados concursos para los mismos cargos o cargos similares que éstas requieran.
