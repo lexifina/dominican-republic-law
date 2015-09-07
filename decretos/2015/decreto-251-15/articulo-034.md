@@ -1,0 +1,1 @@
+ARTÍCULO 34. El plazo para la recepción de documentos será mínimo tres (3) y máximo cinco (5) días laborables, el cual comprende el tiempo transcurrido entre la publicación del aviso del concurso y la fecha de cierre del período de recepción indicada en las bases del concurso.
