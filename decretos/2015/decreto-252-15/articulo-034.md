@@ -1,0 +1,1 @@
+Artículo 34. Refrendo. Los actos del o de la Presidente de la República concertados, deliberados o aprobados en Consejo de Ministros podrán ser refrendados por los ministros concernidos por la materia, que por este sólo hecho son responsables conjuntamente de su ejecución.
