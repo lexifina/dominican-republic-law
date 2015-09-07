@@ -1,0 +1,3 @@
+ARTÍCULO 59. La inducción tiene como objetivo principal brindar a los servidores públicos de nuevo ingreso y a los servidores de carrera administrativa que han sido promovidos o ascendidos, una efectiva orientación general sobre las funciones que desempeñará, los fines de la institución y del Estado. La orientación debe perseguir estimular a los empleados para que se puedan integrar sin obstáculos al equipo de trabajo de la institución.
+
+PÁRRAFO: El proceso de inducción es obligatorio para todo servidor público de nuevo ingreso, y para todos aquellos servidores promovidos o ascendidos que no la hayan recibido.
