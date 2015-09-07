@@ -1,0 +1,3 @@
+Artículo 21. Del control jerárquico de los órganos desconcentrados. El control jerárquico de los órganos desconcentrados sólo se podrá flexibilizar por razones de eficacia y eficiencia administrativa expresamente motivadas y en tal caso se ajustará a las modalidades explícitamente establecidas en el acto de delegación y/o convenio de gestión.
+
+Párrafo: En todo caso la autoridad jerárquica no podrá renunciar a las prerrogativas de dirección, instrucción, orientación, avocación, modificación, revocación de la habilitación, control y evaluación de la gestión, así como sustituir el órgano desconcentrado ineficiente.
