@@ -1,0 +1,9 @@
+Artículo 8. Consultoría Jurídica del Poder Ejecutivo. La Consultoría Jurídica es una dependencia directa del Presidente de la República que atiende, con seguridad jurídica y sentido de homogeneidad, los asuntos jurídicos que le corresponden y tiene las siguientes atribuciones:
+
+a. Velar por el respeto de los requisitos y coordinación de los procedimientos de elaboración de los proyectos de leyes, decretos y reglamentos, así como el fiel cumplimiento de los estudios de impacto económico, social y jurídico de los proyectos de leyes y decretos previamente a su tramitación al o la Presidente de la República.
+
+b. Velar por la evaluación cualitativa y estadística de la implementación efectiva, eficacia y eficiencia de las normas que estén establecidas, y requerir de los ministerios toda la información útil para ese efecto.
+
+Párrafo I: El Consultor o la Consultora Jurídica del Poder Ejecutivo podrá añadir a las dependencias previstas en el Reglamento del Decreto No. 287-08, del 28 de julio de 2008, la o las unidades que le permitan cumplir con la misión de coordinación jurídica y evaluación normativa que le imparte el Artículo 83, numerales 1, 2, 3 y 5, de la Ley Orgánica de la Administración Pública, No. 247-12, siempre que respete los principios organizativos establecidos en dicha ley.
+
+Párrafo II: Cuando la Consultoría Jurídica del Poder Ejecutivo tenga observaciones, requiera aclaraciones o sugiera modificaciones concretas sobre un anteproyecto de ley, decreto o reglamento, tramitará las mismas al ministerio autor de la propuesta para que las revise o coordinará con éste las reuniones necesarias para su discusión. Si luego de las discusiones la Consultoría Jurídica del Poder Ejecutivo mantuviere alguna opinión contraria ajuntará su dictamen al proyecto de que se trate al momento de tramitarlo al o la Presidente de la República.
