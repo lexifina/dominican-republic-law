@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, del nacional dominicano Raúl De la Rosa, alias Raúl Mercedes, alias Raúl De la Rosa Mercedes, por motivo de los cargos que se le imputan en la Querella Enmendada Núm.2012CF007795NC, registrada el 13 de julio de 2012, ante el Tribunal de Circuito en y para el Condado de Sarasota, del Estado de la Florida, los cuales son los siguientes:
+
+Cargos del uno al cuatro: Agresión sexual por una persona de dieciocho (18) años de edad o más, a una menor de doce (12) años, en violación de la Sección 794.011 (2)(a), de las leyes de la Florida.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Raúl De la Rosa, alias Raúl Mercedes, alias Raúl De la Rosa Mercedes, bajo ninguna circunstancia, se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
