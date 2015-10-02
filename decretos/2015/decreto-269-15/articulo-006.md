@@ -1,0 +1,1 @@
+Artículo 6. El presente Decreto deroga y sustituye el Decreto No. 278-13, del 25 de septiembre de 2013, que establece la Política Nacional de Cambio Climático, así como cualquier otra disposición de igual o menor jerarquía que le sea contraria.
