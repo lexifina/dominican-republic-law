@@ -1,0 +1,1 @@
+ARTÍCULO 2. Composición. El SNMyE estará regido por una Comisión Nacional de Monitoreo y Evaluación (CNMyE), cuyos miembros se establecen en el Artículo 8, del presente Reglamento, y estará compuesto por un Subsistema Nacional de Monitoreo (SSNM) y un Subsistema Nacional de Evaluación (SSNE).
