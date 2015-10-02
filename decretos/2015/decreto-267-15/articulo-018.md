@@ -1,0 +1,3 @@
+ARTÍCULO 18. Operatividad. El SSNE se desarrollará bajo el liderazgo conceptual y procedimental definido por la CNMyE. El MEPyD coordinará la conformación y el funcionamiento de un equipo de trabajo especializado en evaluación, que formará parte de la Unidad Técnica de Apoyo, a que se refiere el Artículo 11 del presente Reglamento.
+
+PÁRRAFO: En concordancia con lo establecido en el presente artículo, el MEPyD propondrá al CNMyE, mediante memorando, el esquema de trabajo que seguirá el equipo especializado en evaluación; una vez aprobado, esta información deberá quedar consignada en el Manual de Conceptos, Procedimientos y Roles del SNMyE.
