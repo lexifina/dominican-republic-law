@@ -1,0 +1,1 @@
+ARTÍCULO 1. El Centro de Exportación e Inversión de la República Dominicana (CEIRD), queda incorporado al Comité Consultivo del Sistema de Ventanilla Única de Comercio Exterior, dispuesto en el Artículo 20, del Decreto No.470-14.
