@@ -1,0 +1,1 @@
+ARTÍCULO 10. Operatividad. La CNMyE deberá generar, por simple acuerdo de sus miembros, el Reglamento Interno que fije sus procedimientos para el debido cumplimiento de sus obligaciones, dentro de los 60 días siguientes a la promulgación del presente Reglamento.
