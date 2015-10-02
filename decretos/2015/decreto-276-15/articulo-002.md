@@ -1,0 +1,1 @@
+Artículo 2. Queda derogado el Numeral 41, del Artículo 1, del Decreto No.411-14, del 4 de noviembre de 2014, relativo a la declaratoria de utilidad pública de una porción de terreno propiedad del señor Manuel Augusto Jáquez.
