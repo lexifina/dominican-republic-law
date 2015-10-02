@@ -1,0 +1,1 @@
+Artículo 2. Mantener invariables los demás aspectos contenidos en el Artículo No. 2, del Decreto 29-98, del 29 de enero del 1998, incluyendo lo establecido en los párrafos I y II. Las condiciones bajo las cuales se otorgarán estas atribuciones serán determinadas por el Poder Ejecutivo.
