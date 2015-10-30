@@ -1,0 +1,1 @@
+Artículo 2. Creación y objetivo. Se crea el Sistema de Prevención de Controversias derivadas de los Acuerdos de la OMC, de los Tratados de Libre Comercio y de los Tratados Internacionales de Inversión, con el objetivo de optimizar la respuesta y coordinación del sector público frente a las controversias internacionales y propiciar una oportuna y apropiada alerta y atención.
