@@ -1,0 +1,3 @@
+Artículo 45.- Decisiones sobre información considerada no confidencial. Si el Ministerio de Medio Ambiente y Recursos Naturales estima que la información propuesta como confidencial por el interesado no merece ese tratamiento, establecerá consultas con éste y comunicará su decisión. La acción del Ministerio estará fundamentada en consulta previa con instituciones competentes en la materia de que se trate.
+
+Párrafo.- Si el interesado retirase la notificación se respeta la confidencialidad de toda la información comercial e industrial clasificada como confidencial, incluida la información cuya confidencialidad esté y la autoridad esté en desacuerdo.
