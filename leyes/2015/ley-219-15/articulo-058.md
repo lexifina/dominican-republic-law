@@ -1,0 +1,1 @@
+Artículo 58.- Propósito. El Fondo Nacional para la Investigación de la Seguridad de la Biotecnología se crea con el propósito de promover y asegurar la investigación y el desarrollo de la biotecnología moderna en la República Dominicana.
