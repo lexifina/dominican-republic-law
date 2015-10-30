@@ -1,0 +1,1 @@
+Artículo 62.- Obligación de informaciones en etiquetas. Para la comercialización de derivados se requiere que tenga claramente impreso y de manera visible, en el rótulo o etiqueta, la información que para cada caso sea indicada por la autoridad competente, la cual se establecerá en el reglamento de la presente ley.
