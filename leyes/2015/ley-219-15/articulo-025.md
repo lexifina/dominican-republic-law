@@ -1,0 +1,5 @@
+Artículo 25.- Obligación de notificación. El Ministerio de Medio Ambiente y Recursos Naturales exigirá a la Parte de Exportación que esta notifique, o requerirá al exportador que garantice la notificación por escrito al Ministerio de Medio Ambiente y Recursos Naturales, antes del movimiento transfronterizo intencional de un organismo vivo modificado.
+
+Párrafo I.- El Ministerio de Medio Ambiente y Recursos Naturales notificará a la autoridad nacional competente del país de importación, antes de expedir una licencia o permiso para el movimiento transfronterizo de un organismo vivo modificado y sus derivados. La notificación contendrá como mínimo la información especificada en el anexo I del Protocolo de Cartagena sobre la Seguridad de la Biotecnología, según lo establezca el reglamento de aplicación de la presente ley.
+
+Párrafo II.- Cuando se trate de la importación de un organismo vivo modificado y sus derivados, el Ministerio de Medio Ambiente y Recursos Naturales requerirá la notificación a la autoridad nacional de aplicación del Protocolo de Cartagena del Estado exportador, previa la autorización de la introducción al país de tales organismos.
