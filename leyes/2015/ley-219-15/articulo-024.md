@@ -1,0 +1,3 @@
+Artículo 24.- Aplicación de procedimiento fundamentado previo. El procedimiento de acuerdo fundamentado previo es aplicado por el Ministerio de Medio Ambiente y Recursos Naturales, antes del primer movimiento transfronterizo intencional de un organismo vivo modificado, destinado a la introducción deliberada en el medio ambiente.
+
+Párrafo.- La introducción deliberada en el medio ambiente no se refiere a los organismos vivos modificados que esté previsto utilizar directamente como alimento humano o animal o para procesamiento, respecto a los cuales se aplicará, como en lo adelante lo establezca esta ley.
