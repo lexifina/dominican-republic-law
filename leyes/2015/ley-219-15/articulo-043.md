@@ -1,0 +1,1 @@
+Artículo 43.- Información confidencial. El solicitante del permiso o licencia debe informar por escrito al Ministerio de Medio Ambiente y Recursos Naturales acerca de cuál información comercial o industrial presentada requiere se trate como información confidencial, exponiendo las razones que a su juicio justifican ese tratamiento.
