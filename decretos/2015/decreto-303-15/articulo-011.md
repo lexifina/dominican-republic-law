@@ -1,0 +1,1 @@
+Artículo 11. Presupuesto. En la Ley de Presupuesto General del Estado, se deberán consignar las partidas presupuestarias destinadas a cubrir los gastos que generen los procesos de prevención y defensa del Estado dominicano.
