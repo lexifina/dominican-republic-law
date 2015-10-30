@@ -1,0 +1,1 @@
+Artículo 8.- Creación. Se crea la Comisión Nacional de Bioseguridad (CONABIO), como instancia encargada de asesorar al Ministerio de Medio Ambiente y Recursos Naturales en la toma de decisiones, así como en el desarrollo de las actividades relativas a la seguridad de la biotecnología.
