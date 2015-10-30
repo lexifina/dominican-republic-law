@@ -1,0 +1,1 @@
+Artículo 12. Gastos. La responsabilidad de cubrir todos los gastos relativos a la prevención y defensa del Estado dominicano, estará a cargo del órgano o ente público en cuya medida, acción u omisión se base el reclamo del potencial conflicto o la controversia.
