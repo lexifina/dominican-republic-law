@@ -1,0 +1,1 @@
+Artículo 48.- Medidas para evitar daños. En caso de que la información suministrada por el operador o los operadores indique que existe probabilidad de que se produzcan daños, se requiere que el operador adopte medidas de respuestas apropiadas para evitar los mismos. Infracción administrativa.
