@@ -1,0 +1,3 @@
+Artículo 22.- Autorización para actividades con organismos vivos. Todas las actividades con organismos vivos modificados que tengan lugar en el territorio de la República Dominicana quedan sujetas a una autorización administrativa, que se expresa en un permiso o licencia emitido por el Ministerio de Medio Ambiente y Recursos Naturales.
+
+Párrafo.-Las prácticas con organismos vivos modificados deben mantener en todo momento las condiciones de bioseguridad exigidas en la autorización. El quebrantamiento de estas condiciones dará lugar a la revocatoria de la autorización y aplicará las sanciones correspondientes.
