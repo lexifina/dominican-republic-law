@@ -1,0 +1,1 @@
+Artículo 32.- Lista de productos. El Ministerio de Medio Ambiente y Recursos Naturales en coordinación con el Ministerio de Industria y Comercio elaborará y publicará una lista actualizada de los productos derivados de organismos vivos modificados a fin de informar a la ciudadanía.

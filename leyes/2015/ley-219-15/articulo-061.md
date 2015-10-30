@@ -1,0 +1,7 @@
+Artículo 61.- Identificaciones contenidas en la documentación. El Ministerio de Medio Ambiente y Recursos Naturales debe requerir la documentación necesaria para la manipulación, envase y transporte de organismos vivos modificados y conteniendo las siguientes identificaciones:
+
+1. Organismos vivos modificados destinados a uso directo como alimento humano o animal o para procesamiento: identifique claramente si contienen o no organismos vivos modificados y, en caso afirmativo, que no están destinados para su introducción intencional en el medio, así como un punto de contacto para solicitar información adicional.
+
+2. Organismos vivos modificados destinados para uso confinado: identifique claramente como organismos vivos modificados; especifique los requisitos para su manipulación, el punto de contacto para obtener información adicional, incluido el nombre y los datos de la persona y la institución a que se envían los organismos vivos modificados.
+
+3. Organismos vivos modificados destinados a su introducción intencional en el medio ambiente contemplados en la presente ley: identifique claramente como organismos vivos modificados, especifique la identidad y los rasgos y características pertinentes, los requisitos para su manipulación, almacenamiento, transporte y uso seguros; el punto de contacto para obtener información adicional y, según proceda, el nombre y la dirección del importador y el exportador; y una declaración de que el movimiento, cuando sea el caso, se efectúa de conformidad con las disposiciones de la presente ley.
