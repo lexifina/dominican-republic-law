@@ -1,0 +1,1 @@
+Artículo 65.- Fomento de recursos humanos. Se fomentará en materia de bioseguridad en el fortalecimiento de los recursos humanos, la capacidad institucional y en la biotecnología en la medida que es necesaria para la aplicación de medidas de bioseguridad.
