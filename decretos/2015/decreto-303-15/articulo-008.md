@@ -1,0 +1,1 @@
+Artículo 8. Objetivo. Sentar las bases para la defensa del Estado dominicano ante controversias surgidas en virtud de los Acuerdos de la OMC, de los Tratados de Libre Comercio y de los Tratados Internacionales de Inversión, que estén en vigor en la República Dominicana.
