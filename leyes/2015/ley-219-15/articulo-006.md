@@ -1,0 +1,1 @@
+Artículo 6.- Autoridad Nacional de Aplicación. El Ministerio de Medio Ambiente y Recursos Naturales es la autoridad nacional de aplicación a los efectos de esta ley y la institución responsable de organizar, dirigir y controlar las actividades relacionadas a la biotecnología moderna y la bioseguridad en el territorio nacional.
