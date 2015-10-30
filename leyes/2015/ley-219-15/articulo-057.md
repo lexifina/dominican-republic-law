@@ -1,0 +1,1 @@
+Artículo 57.- Creación. Se crea el Fondo Nacional para la Investigación de la Seguridad de la Biotecnología, como una subcuenta del Fondo Nacional de Medio Ambiente y Recursos Naturales, creado por la Ley General de Medio Ambiente y Recursos Naturales.
