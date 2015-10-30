@@ -1,0 +1,3 @@
+Artículo 55.- Denuncias. En aquellos casos en que el Ministerio de Medio Ambiente y Recursos Naturales tenga conocimiento de actos u omisiones que pudieran constituir delitos conforme a lo previsto por esta ley, formulará ante la Procuraduría General para la Defensa del Medio Ambiente y Recursos Naturales la denuncia correspondiente.
+
+Párrafo.- El Ministerio de Medio Ambiente y Recursos Naturales proporcionará en las materias de su competencia, los dictámenes técnicos o periciales que le sean solicitados por la Procuraduría para la Defensa del Medio Ambiente y los Recursos Naturales, con motivo de las denuncias presentadas por la comisión de delitos previstos en las disposiciones en materia de bioseguridad.
