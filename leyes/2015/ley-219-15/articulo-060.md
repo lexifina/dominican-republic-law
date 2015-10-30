@@ -1,0 +1,1 @@
+Artículo 60.- Adopción de medidas. El Ministerio de Medio Ambiente y Recursos Naturales adoptará las medidas necesarias para requerir que los organismos vivos modificados (OVM) sean manipulados, envasados y transportados en condiciones de seguridad, teniendo en cuenta las normas y los estándares internacionales pertinentes.
