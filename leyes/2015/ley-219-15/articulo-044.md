@@ -1,0 +1,1 @@
+Artículo 44.- Protección de información confidencial. El Ministerio de Medio Ambiente y Recursos Naturales protegerá de modo efectivo la información reconocida como confidencial y para tal fin dispondrá de los procedimientos requeridos para ello y asegurará que no se utilice con fines comerciales, salvo que se cuente con el consentimiento escrito del interesado.
