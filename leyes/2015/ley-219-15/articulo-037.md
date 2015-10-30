@@ -1,0 +1,1 @@
+Artículo 37.- Consentimiento para exportar organismos vivos. Quien pretenda exportar un organismo vivo modificado debe acreditar, ante el Ministerio de Medio Ambiente y Recursos Naturales, que cuenta con el consentimiento dado por las autoridades competentes del país de importación, requisito sin el cual no se autorizará la exportación.
