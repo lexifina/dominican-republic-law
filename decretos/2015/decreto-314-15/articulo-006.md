@@ -1,0 +1,1 @@
+Artículo 6. El Puerto Turístico Internacional Amber Cove, ubicado en el municipio Maimón, provincia Puerto Plata, queda habilitado para las operaciones aduaneras y de tráfico internacional, cuya jurisdicción abarcará las operaciones de manejo de barcos de cruceros y los turistas que lo visitan y de manera excepcional carga y descarga de mercancías.
