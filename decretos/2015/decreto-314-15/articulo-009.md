@@ -1,0 +1,3 @@
+Artículo 9. Las condiciones bajo las cuales se desarrollará, funcionará y operará el Área Internacional de Libre Comercio serán convenidas mediante los correspondientes contratos a ser suscritos por las agencias y entidades gubernamentales competentes, y la compañía
+
+D.R. CRUISE PORT, LTD. Dichas condiciones se ajustarán a las disposiciones legales vigentes y a lo previsto en el presente Decreto. Dependiendo de su naturaleza y objeto, dichos contratos revestirán cualquier forma jurídica que garantice el ejercicio por parte de La Operadora, agencias y entidades gubernamentales competentes, de los derechos que son reconocidos por el presente Decreto.
