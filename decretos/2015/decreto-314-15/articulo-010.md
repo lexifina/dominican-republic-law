@@ -1,0 +1,1 @@
+Artículo 10. El área del puerto estará delimitada por linderos específicos, cercada, y bajo la vigilancia permanente de las autoridades de aduanas correspondientes y seguridad de La Operadora, y sólo habrá acceso a ella a través de puertas permanentemente vigiladas.
