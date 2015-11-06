@@ -1,0 +1,1 @@
+Artículo 11. Tomando en consideración las características del Área Internacional de Libre Comercio, las mercancías que circulen dentro de la misma, gozarán de libre tránsito mientras se mantengan dentro del área de dicha zona, por lo que las ventas que se realicen en dicha área serán consideradas fuera del mercado local.
