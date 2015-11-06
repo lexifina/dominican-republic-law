@@ -1,0 +1,1 @@
+Artículo 13. Dentro del Área Internacional de Libre Comercio, regirán todas las leyes de la República Dominicana, con la sola excepción de las leyes fiscales, en la medida del régimen fiscal aplicable a las empresas que allí operan.
