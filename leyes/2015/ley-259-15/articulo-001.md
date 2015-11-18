@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto modificar los artículos 3 y 4 de la Ley No.298-10, del 29 de diciembre de 2010, que eleva la sección Zambrana Abajo, perteneciente al municipio Cotuí, provincia Sánchez Ramírez, a la categoría de distrito municipal, con el nombre de distrito municipal de Zambrana Abajo.
