@@ -1,0 +1,1 @@
+Artículo 29. Toda edificación, que tenga una diferencia de nivel entre sus áreas, deberá tener los escalones o escaleras necesarias para suplir el acceso adecuado, según el uso para la cual sea diseñada, atendiendo a los requerimientos que correspondan.
