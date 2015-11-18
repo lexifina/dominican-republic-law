@@ -1,0 +1,1 @@
+Artículo 8. Los edificios que cuenten con medios de circulación vertical mecánica (ascensores, escaleras o rampas) podrán estar exentos de escaleras principales, siempre que dispongan de dos o más medios de egreso, que cumplan con los requisitos establecidos en el Reglamento de Seguridad y Protección contra Incendios.
