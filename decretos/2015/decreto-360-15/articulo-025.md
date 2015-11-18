@@ -1,0 +1,1 @@
+Artículo 25.- Del ejercicio ilegal del oficio de técnico en refrigeración y acondicionamiento de aire. La CONALTRAA, en coordinación con la Procuraduría General de la República Dominicana, elaborará un procedimiento para el control del ejercicio ilegal del oficio de técnico en refrigeración y acondicionamiento de aire, que contravenga las leyes penales vigentes.
