@@ -1,0 +1,1 @@
+Artículo 6. La Comisión Nacional para emitir las Licencias de Técnicos de Refrigeración y Acondicionamiento de Aire (CONALTRAA) podrá coordinar con otras instituciones u organizaciones afines, públicas o privadas, la participación de los técnicos del sector de refrigeración y acondicionamiento de aire, asociados o no, en todo el territorio nacional.
