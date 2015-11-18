@@ -1,0 +1,1 @@
+Artículo 6. Los planos de los proyectos de edificaciones deberán contener los detalles constructivos de todos los elementos que componen los medios de circulación vertical, tanto en planta como en secciones, que muestren claramente las pendientes, dimensiones, detalles estructurales y cualquier otra información importante para la correcta interpretación de dichos medios.
