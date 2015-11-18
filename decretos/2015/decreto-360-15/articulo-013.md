@@ -1,0 +1,1 @@
+Artículo 13. Expedición y Entrega de Licencias. La Comisión Nacional para otorgar Licencias de Técnicos de Refrigeración y Acondicionamiento de Aire (CONALTRAA) expedirá licencias para el ejercicio de la profesión de técnico en refrigeración y acondicionamiento de aire, a todas aquellas personas que cumplan con los requisitos establecidos en este Reglamento.
