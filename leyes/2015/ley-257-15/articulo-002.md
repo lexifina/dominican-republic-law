@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre “profesor Ramón Alberto Henríquez” el centro educativo de Seboruco, en la sección Carlos Díaz, distrito municipal Canca La Piedra, municipio Tamboril, provincia Santiago.
