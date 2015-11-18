@@ -1,0 +1,1 @@
+Artículo 12. La Comisión Nacional para otorgar Licencias de Técnicos de Refrigeración y Acondicionamiento de Aire (CONALTRAA), en el momento de la entrega de la licencia a cada técnico, deberá codificarla y la misma servirá como sello de calidad correspondiente al tipo de servicio prestado por el técnico.
