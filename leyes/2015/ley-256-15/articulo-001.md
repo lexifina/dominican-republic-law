@@ -1,0 +1,1 @@
+Artículo 1. Objeto de la Ley. Esta ley tiene por objeto enaltecer la memoria del Comandante Enrique Jiménez Moya, por sus valiosos aportes para la construcción de la democracia dominicana, ampliando la avenida de su nombre en el Centro de los Héroes de Constanza, Maimón y Estero Hondo.
