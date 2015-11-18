@@ -1,0 +1,1 @@
+Artículo 30. Todas las escaleras deberán ser desarrolladas y construidas en el área delimitada para la construcción, respetando los linderos establecidos, tanto a nivel de acceso al edificio como en los pisos superiores.
