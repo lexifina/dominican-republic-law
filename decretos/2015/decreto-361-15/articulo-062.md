@@ -1,0 +1,3 @@
+Artículo 62. El piso de la rampa deberá tener características antideslizantes, ser firme y sin salientes que estorben la circulación peatonal en la misma. Artículo 63. MEDIDAS DE SEGURIDAD EN RAMPAS. Todos los pisos de las rampas deberán presentar al inicio y al final de su desarrollo, un cambio de textura en relieve y de color contrastante, en una franja de 0.60 m. mínimo, por el ancho de la rampa. Artículo 64. Las rampas no deberán presentar obstáculos salientes, tales como: carteles, equipos, luminarias, maceteros u otros, en el espacio libre de circulación de las personas.
+
+TÍTULO IV SANCIONES CAPÍTULO I DISPOSICIONES ADMINISTRATIVAS
