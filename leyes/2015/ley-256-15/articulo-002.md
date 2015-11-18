@@ -1,0 +1,1 @@
+Artículo 2. Prolongación de avenida Jiménez Moya. Se prolonga la actual avenida Jiménez Moya desde la avenida George Washington hasta su intersección con la avenida 27 de Febrero, y se denomina con su nombre completo Enrique Jiménez Moya.
