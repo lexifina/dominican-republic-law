@@ -1,0 +1,1 @@
+Artículo 16. Todo medio de circulación vertical tendrá barandillas y/o pasamanos, dependiendo de su tipología, cumpliendo con los requerimientos particulares que le correspondan, según este Reglamento.
