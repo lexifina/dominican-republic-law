@@ -1,0 +1,3 @@
+Artículo 53. Toda edificación de uso público que en su interior tenga una diferencia de nivel de piso entre sus áreas adyacentes e intercomunicadas entre sí, deberá tener las rampas necesarias para permitir el acceso de las personas con discapacidad, además, de los escalones y las escaleras requeridos en el Artículo 29.
+
+PÁRRAFO: Para los fines del presente Reglamento, se considerará como una superficie plana a todo recorrido cuya diferencia de nivel no exceda de una pendiente menor o igual al 2%, en cuyo caso esta diferencia de nivel se integrará al desarrollo de la superficie, de manera paulatina, por lo que no se aplicarán las reglamentaciones para rampas.
