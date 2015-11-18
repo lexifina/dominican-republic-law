@@ -1,0 +1,1 @@
+Artículo 9. Toda edificación que tenga alguna diferencia de nivel, con respecto a su acceso desde el exterior, deberá disponer de una rampa que permita la accesibilidad a las personas con discapacidad física, que cumpla con las disposiciones del Título III.
