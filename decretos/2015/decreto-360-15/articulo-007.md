@@ -1,0 +1,1 @@
+Artículo 7. En un plazo de tres (3) meses, a partir de la fecha de emisión de este Reglamento, los ministerios e instituciones autorizados por el mismo, en coordinación con instituciones públicas y privadas interesadas deberán emitir el Reglamento Interno para el funcionamiento del proceso.
