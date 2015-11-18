@@ -1,0 +1,1 @@
+Artículo 18. En el diseño de las barandillas, no se permitirán espaciamientos o huecos libres superiores a los 0.10 mts. En edificios de manufactura (fábricas, industrias y talleres) estos espaciamientos podrán tener hasta 0.30 mts de separación.
