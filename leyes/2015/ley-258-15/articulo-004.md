@@ -1,0 +1,1 @@
+Artículo 4.- Presupuesto: Los recursos económicos para la ejecución de esta ley son con cargo al Presupuesto General del Estado, en el capítulo correspondiente al Ministerio de Salud Pública y Asistencia Social.
