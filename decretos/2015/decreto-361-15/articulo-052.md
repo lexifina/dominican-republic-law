@@ -1,0 +1,1 @@
+Artículo 52. Todos los edificios con diferencia de nivel entre la acera y el piso de acceso deberán contar con al menos una rampa peatonal que permita acceder, al interior de los mismos, a las personas con discapacidad. En caso de que este acceso no pueda ser ubicado en la fachada principal, se deberá disponer una señal informativa que indique su localización.
