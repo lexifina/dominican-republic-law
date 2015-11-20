@@ -1,0 +1,1 @@
+Artículo 49.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incorporar en el Presupuesto General del Estado 2016, las operaciones de crédito público detalladas en los artículos 44, 45, 47 y 48 de la presente ley, así como otras operaciones aprobadas por el Congreso Nacional sin exceder el tope de financiamiento autorizado en la presente ley.
