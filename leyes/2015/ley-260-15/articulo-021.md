@@ -1,0 +1,1 @@
+Artículo 21.- Se establece la incorporación en el Presupuesto General del Estado del ejercicio fiscal 2016, los recursos que recauden los ministerios y sus dependencias con la debida individualidad, en sus respectivas cuentas especiales, detallados en el Artículo 22 de la presente ley, relativo a la Cuenta Única del Tesoro, tal como se establece en la Ley No. 567- 05.
