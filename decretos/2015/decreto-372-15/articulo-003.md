@@ -1,0 +1,1 @@
+Artículo 3. Creación. Se crea el Instituto de Dominicanos y Dominicanas en el Exterior (INDEX), como instancia y entidad administrativa, con autonomía operativa, técnica y financiera, dependiente del Ministerio de Relaciones Exteriores (MIREX).
