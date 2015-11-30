@@ -1,0 +1,3 @@
+Artículo 3. Se modifica el Numeral 55, del Artículo 1, del Decreto No.8-14, del 30 de enero de 2014, para que se lea de la manera siguiente:
+
+“55. Una porción de terreno con una extensión superficial de mil quinientos metros cuadrados (1,500.00 mts.2), dentro del ámbito de la Parcela No.6, Porción 6R, del Distrito Catastral No.3, municipio Restauración, sitio Las Rosas, provincia Dajabón, con las colindancias siguientes: al norte, carretera que conduce de Las Rosas a Río Limpio y la Escuela Básica de Las Rosas; al sur, propiedad de Agustín Guzmán Báez; al este, camino de Las Rosas con Las Palmas; y al oeste, Parcela 6X, propiedad de José Guzmán Báez”.
