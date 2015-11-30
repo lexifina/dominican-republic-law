@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la zona franca industrial que se denominará "PARQUE INDUSTRIAL LOS CANDELONES", bajo la administración técnica y operativa de la empresa "PARQUE INDUSTRIAL LOS CANDELONES, S. R. L.” la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley No. 8-90, del 15 de enero del 1990.
