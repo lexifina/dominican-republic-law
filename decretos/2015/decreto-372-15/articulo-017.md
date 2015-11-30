@@ -1,0 +1,1 @@
+Artículo 17. Financiamiento. Los recursos económicos para el normal funcionamiento del INDEX serán asignados anualmente en la Ley General de Presupuesto del Estado, dentro del presupuesto del Ministerio de Relaciones Exteriores; y podrá recibir fondos de cooperación de organismos nacionales e internacionales, conforme a lo establecido en las normas legales vigentes.
