@@ -1,0 +1,1 @@
+Articulo 18. Para lograr la necesaria cooperación entre órganos y entidades administrativas, bajo criterio de racionalidad, eficacia y economía, se dispone el traspaso al INDEX de los programas y proyectos que se hayan formulado o de aquellos que se estén ejecutando a favor de los dominicanos y dominicanas en el exterior.
