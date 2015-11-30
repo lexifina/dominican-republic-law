@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede la autorización para que el Mayor General Piloto Elvis Marcelino Féliz Pérez, Comandante General de la Fuerza Aérea de República Dominicana, pueda aceptar y usar la Medalla ‘’Legión al Mérito’’ de la Confraternidad Aérea Interamericana, en el Grado de Gran Cruz, la cual le fue otorgada por el Comandante de la Fuerza Aérea Mexicana.
