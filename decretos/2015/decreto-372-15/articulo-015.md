@@ -1,0 +1,1 @@
+Artículo 15. Del Comité Consultivo. El Comité Consultivo es el responsable de asesorar a la oficina local del INDEX, en los programas, proyectos y acciones destinados a mejorar la calidad de vida de los dominicanos y dominicanas residentes en el exterior, así como también facilitar su integración a los procesos nacionales de desarrollo.
