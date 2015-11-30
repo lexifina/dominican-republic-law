@@ -1,0 +1,1 @@
+Artículo 20. Entrada en vigencia. El presente Decreto entrará en vigencia a partir de su publicación, según lo establecido en la Constitución de la República, y una vez transcurridos los plazos señalados en el Código Civil de la República Dominicana.
