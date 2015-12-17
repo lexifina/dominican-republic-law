@@ -1,0 +1,1 @@
+Artículo 6. Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incorporar en el Presupuesto General del Estado del año 2015, el saldo neto en las cuentas bancarias o en subcuentas de Cuenta Única del Tesoro de las Instituciones Descentralizadas y Autónomas no Financieras, determinado al cierre del ejercicio presupuestario 2014.
