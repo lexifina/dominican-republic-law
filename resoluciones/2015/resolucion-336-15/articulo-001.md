@@ -1,0 +1,1 @@
+Artículo 1: Los Estados Partes se comprometen a alcanzar de manera voluntaria, gradual, complementaria y progresiva, la integración social centroamericana, con el fin de promover mayores oportunidades y una mejor calidad de vida y de trabajo a la población centroamericana, asegurando su participación plena en los beneficios del desarrollo sostenible.
