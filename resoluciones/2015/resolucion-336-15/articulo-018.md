@@ -1,0 +1,1 @@
+Artículo 18. Se otorga personalidad jurídica de derecho internacional a la Secretaría de Integración Social, la cual suscribirá el convenio de sede con el respectivo Gobierno del Estado de su domicilio.
