@@ -1,0 +1,1 @@
+Artículo 1. Emisión y Colocación. Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a la emisión y colocación de valores de deuda pública por hasta un monto máximo de ciento catorce mil quinientos millones de pesos dominicanos (RD$114,500,000,000.00) o su equivalente en moneda extranjera.
