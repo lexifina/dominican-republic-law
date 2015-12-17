@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre en bronce en la parte frontal de la escuela básica y una tarja identificativa con los datos biográficos de la Profesora Altagracia Camelia Disla Rodríguez.
