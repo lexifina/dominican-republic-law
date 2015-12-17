@@ -1,0 +1,1 @@
+Artículo 20. Los órganos, instituciones y funcionarios del Subsistema de la Integración Social, gozarán en el territorio de los Estados Partes, de los privilegios e inmunidades que dichos Estados reconozcan a la institucionalidad regional, dentro del marco del SICA.
