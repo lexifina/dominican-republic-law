@@ -1,0 +1,1 @@
+Artículo 3.- Identificación de fondos. Los fondos para la ejecución provendrán de los recursos económicos asignados al Poder Judicial en la Ley de Presupuesto General del Estado, el cual queda encargado de ejecutar las medidas correspondientes para el cumplimiento de esta ley.
