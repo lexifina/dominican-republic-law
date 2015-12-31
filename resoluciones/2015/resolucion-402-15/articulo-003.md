@@ -1,0 +1,1 @@
+Artículo 3. La "CFAC” se instalará en uno de los países cuyas Fuerzas Armadas o Ejército es miembro de la Conferencia, denominándose país sede, cuya duración será de un año, rotándose en el siguiente orden; Guatemala, El Salvador, Honduras, Nicaragua, República Dominicana y otros de acuerdo a la fecha de incorporación.
