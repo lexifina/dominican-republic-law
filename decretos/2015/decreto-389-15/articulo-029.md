@@ -1,0 +1,3 @@
+ARTICULO 29.- “La Secretaria de Estado de Industria y Comercio otorgará concesiones de exploración a las personas que las solicitaren de acuerdo con las condiciones y requisitos establecidos en esta ley”.
+
+La Concesión de Exploración “HATILLO”, se otorgó al ING. MICHEL PHILIPPE LULO COLLADO, no a ABCO, S.A. (actual CEMENTOS SANTO DOMINGO, S.A.); mediante la Resolución No.IX/00, de fecha 28 de julio del año 2000, por el término de tres (3) años computables a partir de la fecha de su otorgamiento. Este plazo se venció válidamente el día veintiocho (28) de julio del año dos mil tres (2003). Al respecto, el Artículo 31 de la Ley Minera, expresa lo siguiente:
