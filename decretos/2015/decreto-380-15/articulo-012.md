@@ -1,0 +1,1 @@
+Artículo 12. Se otorga un plazo de noventa (90) días, a partir de la publicación del presente Decreto, para el inicio de la ejecución de los trabajos del Programa Nacional de Tamiz Neonatal y de Alto Riesgo, y la construcción del Laboratorio Nacional de Tamiz Neonatal y de Alto Riesgo.
