@@ -1,0 +1,1 @@
+Artículo 6. La inversión inicial del Programa Nacional de Tamiz Neonatal y de Alto Riesgo queda a cargo del Despacho de la Primera Dama, que incluye el diseño, la construcción y la puesta en operación del Laboratorio Nacional de Tamiz Neonatal.
