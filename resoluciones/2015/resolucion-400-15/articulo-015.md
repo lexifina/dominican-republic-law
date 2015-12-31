@@ -1,0 +1,5 @@
+Artículo 15
+
+1. A reserva de lo previsto en el artículo precedente, cualquier persona desembarcada de conformidad con el Artículo 8, Párrafo 1, entregada de acuerdo con el Artículo 9, Párrafo 1, o desembarcada después de haber cometido alguno de los actos previstos en el Artículo 11, párrafo 1, que desee continuar su viaje, podrá hacerlo tan pronto como sea posible hacia el punto de destino que elija, salvo que su presencia sea necesaria de acuerdo con las leyes del Estado de aterrizaje para la instrucción de un procedimiento penal o de extradición.
+
+2. Sin perjuicio de lo dispuesto en sus leyes sobre entrada, admisión, expulsión y extradición, el Estado Contratante en cuyo territorio sea desembarcada una persona, de acuerdo con lo dispuesto en el Artículo 8, Párrafo 1, o entregada de conformidad con el Artículo 9, Párrafo 1, o desembarque una persona a la que se impute alguno de los actos previstos en el Artículo 11, Párrafo 1, le concederá en orden a su protección y seguridad un trato no menos favorable que el dispensado a sus nacionales en las mismas circunstancias.
