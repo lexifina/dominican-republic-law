@@ -1,0 +1,5 @@
+Artículo 14
+
+1. Cuando una persona, desembarcada de conformidad con el Artículo 8, Párrafo 1, entregada de acuerdo con el Artículo 9, Párrafo 1, o desembarcada después de haber cometido alguno de los actos previstos en el Artículo 11, Párrafo 1, no pueda o no desee proseguir el viaje, el Estado de aterrizaje, si rehúsa admitirla y se trata de una persona que no sea nacional del mismo ni tenga en él su residencia permanente, podrá enviarla al territorio del Estado del que sea nacional o residente permanente o al del Estado donde inició su viaje aéreo.
+
+2. El desembarque, la entrega, la detención o la adopción de las medidas aludidas en el Artículo 13, Párrafo 2, o el envío de la persona conforme al párrafo anterior de este artículo no se considerarán como admisión en el territorio del Estado Contratante interesado a los efectos de sus leyes relativas a la entrada o admisión de personas y ninguna disposición del presente Convenio afectará a las leyes de un Estado Contratante que regulen la expulsión de personas de su territorio.
