@@ -1,0 +1,3 @@
+Artículo 11. El Consejo Nacional de la Seguridad Social (CNSS) establecerá las disposiciones necesarias para que las pruebas incluidas en el Programa de Tamiz Neonatal y de Alto Riesgo sean incluidas en el Plan Básico de Salud y cubiertas por el Seguro Familiar de Salud, en todos sus regímenes.
+
+PÁRRAFO: La Superintendencia de Salud y Riesgos Laborales (SISALRIL) adoptará las decisiones necesarias para definir los procedimientos requeridos para que los Prestadores de Servicios de Salud, en el marco del Seguro Familiar de Salud, apliquen el Programa de Tamiz Neonatal y de Alto Riesgo, y para asegurar que las Administradoras de Riesgos de Salud (ARS) den cumplimiento a las decisiones del CNSS sobre este Programa.
