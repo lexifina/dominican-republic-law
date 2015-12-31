@@ -1,0 +1,3 @@
+Artículo 7. El Estado, a través del Ministerio de Salud Pública y Asistencia Social, garantizará la implementación del Programa Nacional de Tamiz Neonatal y de Alto Riesgo, destinando los recursos que correspondan mediante las partidas presupuestarias que sean asignadas al desarrollo del mismo, y promoviendo la difusión de campañas educativas para la prevención, diagnóstico y tratamiento de enfermedades derivadas de las patologías que puedan ser detectadas.
+
+PÁRRAFO: El Despacho de la Primera Dama y el Ministerio de Salud Pública y Asistencia Social coordinarán la selección del personal, insumos y aspectos administrativos necesarios para el adecuado funcionamiento y la sostenibilidad del Programa Nacional de Tamiz Neonatal y de Alto Riesgo.
