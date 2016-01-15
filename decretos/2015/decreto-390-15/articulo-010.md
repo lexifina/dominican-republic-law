@@ -1,0 +1,1 @@
+ARTÍCULO 10.- El Consejo Nacional de Migración puede autorizar a los ingenios azucareros contratar braceros extranjeros de conformidad con el Artículo 135 del Código de Trabajo, aplicando el instructivo elaborado con tales fines, que compruebe la falta de dichos braceros.
