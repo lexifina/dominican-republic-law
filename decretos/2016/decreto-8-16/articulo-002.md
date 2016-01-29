@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para conmemorar tan importante efemérides nacional con el mayor esplendor posible, la Comisión Nacional para la Conmemoración del Bicentenario del Natalicio de Ramón Matías Mella preparará, organizará y coordinará los actos y festejos apropiados, así como las publicaciones sobre la vida y obra política del insigne patricio.
