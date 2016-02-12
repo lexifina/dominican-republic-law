@@ -1,0 +1,5 @@
+ARTÍCULO 4. Luego de la aprobación realizada por la Comisión establecida en el Artículo 3, de este Decreto, y tal y como establece el Artículo 4, numeral 8), letras b) y c), del Reglamento de la Ley No.340-06 y su modificación, aprobado mediante Decreto No.543-12, para los procesos declarados de emergencia, cada entidad incluida en el Artículo 2, de este Decreto, deberá asegurar lo siguiente:
+
+a) Que se publique en la página de inicio o en el menú principal del portal Web de la Dirección General de Compras y Contrataciones Públicas y en el portal institucional, los requerimientos de compras y contrataciones a ser llevados a cabo para dar respuesta a la situación de emergencia.
+
+b) Toda persona natural o jurídica que cumpla con los requerimientos establecidos para la compra o contratación de que se trate, y con las demás condiciones establecidas en el referido Reglamento, No. 543-12, tendrá derecho a presentar su oferta, la cual deberá ser evaluada a los fines de la adjudicación, debiendo prevalecer los criterios de calidad y mejor precio ofertado.
