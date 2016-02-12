@@ -1,0 +1,5 @@
+ARTÍCULO 3. Se conforma una Comisión, integrada por los titulares de las siguientes instituciones: Ministerio de la Presidencia, Ministerio de Salud Pública y Superintendencia de Salud y Riesgos Laborales, coordinada por el Ministro de la Presidencia y asesorada por la Organización Panamericana de la Salud, con el objeto de garantizar la fiel aplicación del presente Decreto.
+
+PÁRRAFO: Para asegurar que todas las compras y contrataciones de bienes, obras y servicios, relacionados con este Decreto, se correspondan con las necesidades prioritarias establecidas por el Decreto No. 7-16, del 23 de enero de 2016 y las que defina el Ministerio de Salud Pública para la prevención y para la atención integral de las personas afectadas por el virus Zika y sus posibles complicaciones, todas las instituciones incluidas en el
+
+Artículo 2, de este Decreto, deberán obtener la aprobación previa de la Comisión establecida en el presente artículo, para cada uno de los procedimientos que necesiten acogerse a la emergencia establecida en al Artículo 1, de este Decreto.
