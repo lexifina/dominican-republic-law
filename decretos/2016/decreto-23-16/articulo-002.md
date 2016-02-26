@@ -1,0 +1,1 @@
+ARTÍCULO 2. La “Comisión para el Desarrollo Sostenible” tiene como objeto propiciar la implementación de la Agenda 2030 para el Desarrollo Sostenible, en sus tres ámbitos, a través de las políticas públicas reflejadas en los instrumentos de planificación.
