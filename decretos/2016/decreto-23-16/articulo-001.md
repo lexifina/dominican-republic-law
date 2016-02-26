@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se crea la Comisión Interinstitucional de Alto Nivel para el Desarrollo Sostenible. Esta Comisión tiene como mandato trazar la ruta para una efectiva implementación de la Agenda para el Desarrollo Sostenible, de manera que las entidades con rectoría o ejecutoras de políticas públicas, en los ámbitos correspondientes, establezcan las vías de implementación de la Agenda 2030 para el Desarrollo Sostenible, en consonancia con la Estrategia Nacional de Desarrollo. En lo adelante, este mecanismo se denominará “Comisión para el Desarrollo Sostenible”.
+
+PÁRRAFO: La vigencia de la Comisión Interinstitucional de Alto Nivel Político para el Desarrollo Sostenible será hasta el 16 de agosto de 2016, fecha en que habrá cumplido los propósitos para los que ha sido creada.
