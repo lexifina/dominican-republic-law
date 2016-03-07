@@ -1,0 +1,3 @@
+ARTÍCULO 33. El contratista no podrá ceder, transferir, gravar, ni disponer en ninguna forma, parcial ni totalmente, de los derechos que le confiere el contrato, sin la autorización previa del Ministerio de Energía y Minas.
+
+PÁRRAFO: El que pretenda ser contratista mediante cesión, continuidad, transferencia o participación, deberá reunir las condiciones y los requisitos iguales y suficientes para asumir los derechos, las obligaciones y las responsabilidades del cedente o transferido. Cuando la cesión, transferencia o continuidad sea parcial, el cedente y el cesionario, el transferente y el transferido, serán solidariamente responsables por el cumplimiento de los términos del contrato frente al Estado y terceros.
