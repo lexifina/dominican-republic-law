@@ -1,0 +1,5 @@
+ARTÍCULO 29. Remisión al órgano legalmente facultado. La Oficina de Evaluación, luego de la autorización del Pleno de Miembros de la Cámara de Cuentas de la República, notificará las faltas administrativas en las que incurran los funcionarios públicos, al órgano administrativo competente, a fin de que éstos realicen el procedimiento administrativo disciplinario y apliquen las sanciones correspondientes, de conformidad a la Ley N.41-08.
+
+PÁRRAFO I: De igual manera, la Cámara de Cuentas de la República informará sobre este particular al Ministerio Público, a los fines de que dicho órgano determine si la omisión o la entrega tardía está motivada en hechos que constituyan indicios de responsabilidad penal o fuere realizada con intención dolosa.
+
+PÁRRAFO II: Los órganos administrativos y el Ministerio Público deberán informar a la Cámara de Cuentas, sobre las actuaciones que han realizado y sus resultados, en contra de los funcionarios que han incumplido con su obligación de presentar DJP, cuando hayan sido informados.
