@@ -1,0 +1,1 @@
+ARTÍCULO 28. Sanciones Disciplinarias y Penales. Los funcionarios públicos sujetos al ámbito de aplicación de este Reglamento, que incurran, por acción u omisión, en una de las conductas prohibidas en los artículo 14, 15 y 18, de la Ley No.311-14, estarán sujetos a las sanciones disciplinarias y penales, que les sean aplicables de conformidad con la ley.
