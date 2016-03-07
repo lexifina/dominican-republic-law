@@ -1,0 +1,1 @@
+ARTÍCULO 36. El MISPAS, establecerá mediante resolución, y actualizará anualmente, los centros de salud autorizados para la atención en el territorio nacional, de los viajeros enfermos, así como los mecanismos para el traslado de los mismos a estos centros de salud.

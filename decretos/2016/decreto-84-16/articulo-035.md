@@ -1,0 +1,3 @@
+ARTÍCULO 35. El MISPAS proporcionará, a través de los mecanismos más expeditos, los resultados de pruebas de laboratorio realizadas a los viajeros en el contexto de una investigación epidemiológica; esta información será procesada y resguardada, de acuerdo a las disposiciones de la norma especial sobre protección de datos personales.
+
+PÁRRAFO: Esta información sólo será compartida con el Centro Nacional de Enlace del país de procedencia y/o de destino, mediante los mecanismos establecidos por el RSI, con el objetivo de que se apliquen las medidas sanitarias pertinentes en los países correspondientes.
