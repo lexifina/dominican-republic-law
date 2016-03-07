@@ -1,0 +1,1 @@
+ARTÍCULO 34. La autoridad sanitaria del punto de entrada, de la Dirección Provincial o del Área de Salud, según aplique, solicitará a los viajeros, cuando lo amerite, la aprobación mediante consentimiento, informado por escrito, para proceder con toma de muestra o administración de productos farmacéuticos.
