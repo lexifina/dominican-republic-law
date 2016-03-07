@@ -1,0 +1,3 @@
+ARTÍCULO 14. Para explorar y explotar hidrocarburos deberá suscribirse el correspondiente contrato de otorgamiento de derechos de exploración o explotación con el Ministerio de Energía y Minas, en representación del Estado dominicano, sin desmedro de los permisos medioambientales que deba de emitir el Ministerio de Medio Ambiente y Recursos Naturales, cuyos pronunciamientos deberán producirse en un plazo máximo de
+
+noventa (90) días calendarios, contados a partir de la presentación de la solicitud. El Ministerio de Energía y Minas, junto al Ministerio de Medio Ambiente y Recursos Naturales, coordinará la evaluación, el control y el seguimiento de las medidas de seguridad, preservación y de conservación que se deban observar.
