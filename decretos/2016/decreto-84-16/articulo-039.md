@@ -1,0 +1,1 @@
+ARTÍCULO 39. La autoridad sanitaria se asegurará de que los expedidores utilizan en el tráfico internacional contenedores que se mantienen exentos de fuentes de infección o contaminación, incluidos vectores y reservorios, particularmente durante el proceso de empaque.
