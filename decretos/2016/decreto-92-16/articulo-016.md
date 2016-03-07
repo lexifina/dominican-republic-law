@@ -1,0 +1,3 @@
+ARTÍCULO 16. Del extracto de la DJP de acceso público. El formulario electrónico de la Oficina de Evaluación estará diseñado para producir, de manera inmediata, una versión de la DJP de acceso público, en la cual se excluirán aquellas informaciones y datos de carácter confidencial y personal, y el mismo será habilitado a los terceros, una vez la Oficina de Evaluación haya revisado y comprobado que no contiene información confidencial.
+
+PÁRRAFO: Esta versión de acceso público deberá contener como mínimo: el nombre del obligado y el de su cónyuge; la función o funciones que desempeña en el Estado; la suma total a la cual asciende su patrimonio; otras que determine la Cámara de Cuentas a través de instructivos o manuales.

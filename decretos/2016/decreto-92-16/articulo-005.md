@@ -1,0 +1,1 @@
+ARTÍCULO 5. Presentación de la declaración. La DJP de los funcionarios públicos deberá ser presentada en formato digital a la Oficina de Evaluación que crea el Sistema Nacional Automatizado y Uniforme.
