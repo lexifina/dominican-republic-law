@@ -1,0 +1,1 @@
+ARTÍCULO 25. La construcción de las infraestructuras de transporte que sean necesarias a consecuencia del ejercicio del otorgamiento de derechos de explotación de oleoductos y gaseoductos, están sujetas al cumplimiento del procedimiento y las normas que al efecto dicte el Ministerio de Energía y Minas, y al otorgamiento de la licencia correspondiente emitida por éste.
