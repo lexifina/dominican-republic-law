@@ -1,0 +1,3 @@
+ARTÍCULO 20. Conservación. Las DJP deberán ser conservadas de conformidad con la Ley General de Archivos de la Republica Dominicana No.481-08. Si el funcionario obligado o miembros de su grupo familiar fueren imputados penal o administrativamente, de haber participado en hechos contra la Administración Pública o el patrimonio público, las DJP deberán ser conservadas hasta que concluyan, de manera definitiva, todos los procedimientos relacionados con tales hechos.
+
+PÁRRAFO: La Oficina de Evaluación archivará todas las DJP presentadas por los funcionarios, ya sean digitales o físicas, estén incompletas, desactualizadas o contengan errores.
