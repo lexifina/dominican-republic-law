@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del Reglamento. Este Reglamento tiene por objeto establecer las normas que viabilicen la adecuada aplicación de la Ley No.311-14, que instituye el Sistema Nacional Automatizado y Uniforme de Declaraciones Jurada de Patrimonio.
