@@ -1,0 +1,1 @@
+ARTÍCULO 46. Disposiciones derogatorias: A partir de la publicación del presente Reglamento, queda derogado el Reglamento No.3906, del 19 de julio del 1958, del Servicio de Sanidad Marítima, Aérea y de Fronteras, y cualquier otra disposición legal o reglamentaria, de igual o menor jerarquía, que le sea contraria.
