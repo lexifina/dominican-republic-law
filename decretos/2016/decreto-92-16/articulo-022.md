@@ -1,0 +1,3 @@
+ARTÍCULO 22. Inicio de las actuaciones. La Oficina de Evaluación, como órgano especial de la Cámara de Cuentas, podrá iniciar el proceso de verificación, inspección y análisis, de manera oficiosa, de conformidad con las atribuciones conferidas en la Ley No.10-04 y la Ley No.311-14, previa aprobación del Pleno de Miembros de la Cámara de Cuentas de la República.
+
+PÁRRAFO: Las actuaciones también podrán iniciarse, previa aprobación del Pleno de Miembros de la Cámara de Cuentas, por denuncias orales o escritas, presentadas por ante la misma, por el rumor público, a petición de la Procuraduría General de la República, o del funcionario público declarante.
