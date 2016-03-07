@@ -1,0 +1,1 @@
+ARTÍCULO 17. Durante el viaje aéreo, marítimo o terrestre, o al llegar al punto de entrada, el responsable al mando, o su representante, se presentará y entregará a la autoridad sanitaria la documentación sanitaria correspondiente.
