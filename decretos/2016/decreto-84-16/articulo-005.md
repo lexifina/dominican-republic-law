@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Ministerio de Salud Pública y Asistencia Social (MISPAS), es responsable de establecer y de vigilar el cumplimiento de las disposiciones del presente Reglamento y de la normativa relacionada con la salud pública en los viajeros, así como la vigilancia, el control y la respuesta sanitaria, a nivel de los puntos de entrada del país.
