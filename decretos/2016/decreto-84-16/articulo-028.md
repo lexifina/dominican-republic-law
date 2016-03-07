@@ -1,0 +1,3 @@
+ARTÍCULO 28. Cuando la autoridad sanitaria competente sea informada de la existencia de una fuente de infección o contaminación en una embarcación o en una aeronave, sólo otorgará la libre plática, posterior a la inspección y a la aplicación de las medidas necesarias para prevenir la propagación de la infección o contaminación.
+
+PÁRRAFO: La autoridad sanitaria competente autorizará la libre plática, por radio u otro medio de comunicación, a una embarcación o en una aeronave cuando, sobre la base de la información que facilite antes de su llegada, consideren que no provocará la introducción o propagación de enfermedades o riesgos de salud pública.
