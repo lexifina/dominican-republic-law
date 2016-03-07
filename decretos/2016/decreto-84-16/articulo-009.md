@@ -1,0 +1,1 @@
+ARTÍCULO 9. Para fortalecer la gestión de riesgos específicos, el Estado, a través del MISPAS, debe desarrollar capacidades para implementar la gestión de los riesgos de notificación inmediata internacional, establecidos en el Reglamento Sanitario Internacional, así como los relacionados con la contaminación de alimentos y las sustancias químicas y radiactivas.
