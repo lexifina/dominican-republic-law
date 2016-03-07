@@ -1,0 +1,1 @@
+ARTÍCULO 19. Custodia y Guarda. La Oficina de Evaluación será responsable del archivo, seguridad y mantenimiento de las DJP, en su formato digital y físico, así como de los documentos soportes que sean presentados.
