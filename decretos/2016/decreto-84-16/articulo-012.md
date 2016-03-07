@@ -1,0 +1,1 @@
+ARTÍCULO 12. En cada punto de entrada, el servicio de sanidad estará integrado por una autoridad sanitaria competente y los funcionarios auxiliares, nombrados por el Poder Ejecutivo, quienes actuaran en cumplimiento de las disposiciones contenidas en este Reglamento, el Reglamento Sanitario Internacional y los procedimientos que establezca el MISPAS en esta materia.
