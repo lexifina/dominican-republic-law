@@ -1,0 +1,1 @@
+ARTÍCULO 47. Además de las regalías, el Estado tiene derecho a un porcentaje de todos los hidrocarburos extraídos y conservados en un área, con base en los términos convenidos en cada contrato y después de la deducción de regalías y del petróleo para recuperación de la inversión.
