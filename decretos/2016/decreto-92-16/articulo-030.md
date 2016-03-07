@@ -1,0 +1,5 @@
+ARTÍCULO 30. Autorización de retención de salarios. Se establece como una consecuencia jurídica de la inobservancia de presentar la DJP en el plazo estipulado en el Artículo 8 del presente Reglamento, la suspensión del pago de las remuneraciones que le corresponda al funcionario público obligado, la que se mantendrá hasta que sea subsanada la omisión. Para ello, la Cámara de Cuentas notificará a la Tesorería Nacional, en cualquier momento, de la inobservancia de presentar la DJP, el cargo y los nombres de los funcionarios obligados que no han presentado su DJP, a fin de que la Tesorería Nacional se abstenga de emitir los pagos de los sueldos de los funcionarios hasta tanto la Cámara de Cuentas le notifique que los mismos han cumplido con su presentación de manera satisfactoria. Cuando los pagos lo haga otro organismo o persona que no sea el Tesorero Nacional, la Cámara de Cuentas notificará a dicha institución, a fin de que cumpla con la obligación indicada.
+
+CAPÍTULO VII
+
+DISPOSICIONES TRANSITORIAS Y DEROGATORIAS
