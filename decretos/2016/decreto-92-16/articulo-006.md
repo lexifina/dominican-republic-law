@@ -1,0 +1,5 @@
+ARTÍCULO 6. Formato electrónico. La DJP en formato electrónico deberá ser presentada por el funcionario público en el formulario diseñado y administrado electrónica y digitalmente, a través de la plataforma web habilitada por la Cámara de Cuentas para estos fines. A tales efectos, se le proporcionará a todos los funcionarios obligados, una identificación de usuario y una contraseña que les permita ingresar a la plataforma web del Sistema Nacional Automatizado y Uniforme de Declaración Jurada de Patrimonio, a fin de que sea llenado y completado por los funcionarios con datos fidedignos, comprobables y verificables, mediante la documentación de soporte correspondiente.
+
+PÁRRAFO I: La Oficina de Evaluación de la Cámara de Cuentas tomará las medidas técnicas y de seguridad que garanticen confirmar la identidad de los usuarios y la confidencialidad de los datos suministrados.
+
+PÁRRAFO II: Al completar el formato electrónico de la DJP, el funcionario establecerá el domicilio donde desee recibir notificaciones, así como una dirección de correo electrónico a través de la cual le pueda ser requerida o comunicada información respecto de su DJP.
