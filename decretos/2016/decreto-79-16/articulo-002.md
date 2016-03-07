@@ -1,0 +1,1 @@
+ARTÍCULO 2. La designación de los integrantes del Equipo de Trabajo del Estado dominicano, dispuesta en el Artículo 1, del presente Decreto, deberá ser confirmada por el Senado de la República, de conformidad con lo establecido en la Sección 4.3, literal a), del referido Contrato Especial de Arrendamiento de Derechos Mineros (CEAM), y sus enmiendas.
