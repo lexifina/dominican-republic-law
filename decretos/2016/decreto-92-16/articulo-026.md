@@ -1,0 +1,1 @@
+ARTICULO 26. Colaboración. La Oficina de Evaluación, previa aprobación del Pleno de Miembros de la Cámara de Cuentas de la República, podrá solicitar la colaboración del Colegio Dominicano de Contadores Públicos y del Instituto de Tasadores Dominicanos, a fin de auxiliarse en su función de verificación, inspección y análisis de la DJP.
