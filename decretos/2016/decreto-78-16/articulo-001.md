@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Artículo 4, del Decreto No. 598-87, del 28 de noviembre de 1987, modificado por el Artículo 1, del Decreto No. 114-89, del 20 de marzo de 1989, modificado a su vez, por el Artículo 15, del Decreto No. 378-92, del 19 de diciembre de 1992, para que en lo adelante disponga como sigue:
+
+“Artículo 4. El Parque Industrial y Zona Franca Santo Domingo, S.A. (Nigua) funcionará dentro de los terrenos propiedad de dicha empresa, ubicados en la Parcela con designación catastral No. 308339931749, 15, del municipio San Gregorio de Nigua, provincia San Cristóbal, República Dominicana, que tiene una extensión superficial de noventa y dos mil seiscientos setenta y seis punto veintiséis metros cuadrados (92,676.26 mts²)”.
