@@ -1,0 +1,1 @@
+ARTÍCULO 43. Las regalías de que se trata este Capítulo se cobrarán después de descontar el petróleo crudo y el gas natural que se consuman en beneficio del respectivo contrato, dentro de los linderos del mismo.
