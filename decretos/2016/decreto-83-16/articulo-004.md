@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Ministerio de Energía y Minas, en representación del Estado dominicano, será la institución que promoverá y fomentará la exploración y la explotación de los hidrocarburos; y podrá efectuar esas actividades, directamente o por medio de contratos de evaluación técnica, y contratos de exploración y explotación de hidrocarburos de conformidad con este Reglamento.

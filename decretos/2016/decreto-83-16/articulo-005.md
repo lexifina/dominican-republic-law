@@ -1,0 +1,5 @@
+ARTÍCULO 5. El Ministerio de Energía y Minas, en ejercicio de las competencias asignadas por la Ley No.100-13, que crea dicho Ministerio, como órgano dependiente del Poder Ejecutivo, es el encargado de la formulación y administración de la política energética. El Ministerio de Energía y Minas fijará mediante este Reglamento y subsecuentes normas, las regulaciones necesarias para el eficaz aprovechamiento de los hidrocarburos y la protección de los intereses del Estado.
+
+PÁRRAFO I: Dentro del término de seis (6) meses, contados a partir de la entrada en vigencia del presente decreto, el Ministerio de Energía y Minas, de acuerdo con sus competencias, expedirá las normas, regulaciones, protocolos y procedimientos referentes a la exploración y explotación de los yacimientos no convencionales, para adelantar actividades de exploración y explotación de hidrocarburos en los citados yacimientos.
+
+PÁRRAFO II: Los yacimientos no convencionales incluyen gas natural y petróleo en arenas y carbonatos apretados, gas metano asociado a mantos de carbón, gas natural y petróleo de lutitas (shale), hidratos de metano y arenas bituminosas.
