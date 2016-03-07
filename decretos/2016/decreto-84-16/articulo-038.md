@@ -1,0 +1,1 @@
+ARTÍCULO 38. Las mercancías en tránsito sin trasbordo, a excepción de los animales vivos, no serán sometidas a medidas sanitarias, de acuerdo a lo establecido por la normativa nacional vigente, ni serán retenidas por motivos de salud pública.
