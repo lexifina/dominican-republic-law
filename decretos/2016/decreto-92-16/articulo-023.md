@@ -1,0 +1,1 @@
+ARTÍCULO 23. Registro de las actuaciones. La Oficina de Evaluación, como órgano especial de la Cámara de Cuentas, levantará actas de las diligencias realizadas durante el proceso de verificación, inspección y análisis.
