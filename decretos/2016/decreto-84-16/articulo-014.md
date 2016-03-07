@@ -1,0 +1,1 @@
+ARTÍCULO 14. El Ministerio de Salud Pública y Asistencia Social definirá y pondrá en marcha la estructura, sus funciones y modelo de gestión requeridos en el nivel central y de las instancias desconcentradas, en un plazo no mayor de seis (6) meses, a partir de la entrada en vigencia del presente Reglamento.
