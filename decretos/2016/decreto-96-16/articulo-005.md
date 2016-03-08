@@ -1,0 +1,1 @@
+ARTÍCULO 5. El presente Decreto modifica los artículos antes citados del Reglamento de la Tesorería de la Seguridad Social (TSS), No. 775-03, del 12 de agosto de 2003, y deroga o modifica cualquier otra disposición de igual o menor rango, que le sea contraria.
