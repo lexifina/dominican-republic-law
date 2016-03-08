@@ -1,0 +1,3 @@
+ARTÍCULO 21. Se autoriza al Ayuntamiento del municipio Moca, provincia Espaillat, a vender a la señora Julissa Carolina Castillo Alcántara, portadora de la Cédula de Identidad y Electoral No.054-0118426-1, por la suma de doscientos veinticuatro mil quinientos veintitrés pesos dominicanos con 00/100 (RD$224,523.00), una porción de terreno que mide trescientos cuarenta y cinco metros cuadrados punto cuarenta y dos decímetros cuadrados (345.42 mts.2), dentro del ámbito de la Parcela No.313487582077, en el municipio de Moca, provincia Espaillat, con los siguientes linderos:
+
+a) Al norte, calle. b) Al sur, Parcela No.313487572805. c) Al este, Parcela No.313487584022, y d) Al oeste, Parcela No.313487581121.
