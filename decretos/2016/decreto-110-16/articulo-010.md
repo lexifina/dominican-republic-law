@@ -1,0 +1,1 @@
+Artículo 10. Se le otorga Poder Especial al Ministro de Industria y Comercio, para que, en nombre y representación del Estado dominicano, suscriba con la compañía Haina International Terminals, S. A., el contrato correspondiente que regulará las relaciones y el manejo de esta Zona Franca Industrial y de Servicios.
