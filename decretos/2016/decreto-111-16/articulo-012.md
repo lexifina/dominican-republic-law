@@ -1,0 +1,3 @@
+ARTÍCULO 12. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender al señor Silverio Villa Villa, portador de la Cédula de Identidad y Electoral No.064-0022947-9, por la suma de cuarenta y tres mil setecientos cinco pesos dominicanos con 00/100 (RD$43,705.00), una porción de terreno de ochenta y siete metros cuadrados punto cuarenta y un decímetros cuadrados (87.41 mts.2), dentro de la Parcela No.56, del D.C. No.8, Solar Municipal No.31, Manzana No.74, del municipio de Santiago, con los siguientes linderos:
+
+a) Al norte, solares municipales nos.1 y 2. b) Al sur, solar municipal No.3. c) Al este, solar municipal No.5, y d) Al oeste, calle 11.
