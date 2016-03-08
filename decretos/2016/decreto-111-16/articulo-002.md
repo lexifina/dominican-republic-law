@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del Distrito Nacional, a vender al señor Luis Rey Del Rosario, portador de la Cédula de Identidad y Electoral No.001-0201260-6, por la suma de un millón trescientos cuarenta y un mil cinco pesos dominicanos 00/100 (RD$1,341,005.00), una porción de terreno que mide doscientos metros cuadrados punto quince decímetros cuadrados (200.15mts.2), ubicada dentro de la Manzana No.1538-A, del Distrito Catastral No.1, con los siguientes linderos:
+
+a) Al norte, Solar No.1, Manzana No.1539 y Solar No.1, Manzana No.1538. b) Al este, Solar No.1 Manzana No.1538 y Parcela No.6 Reformada-B-1-A-1-C-7-B. c) Al sur, Parcela No.6 Reformada-B-1-A-1-C-7-B, y d) Al oeste, actual calle Madrigal (Jácuba), Distrito Nacional.
