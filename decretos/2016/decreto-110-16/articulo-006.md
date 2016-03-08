@@ -1,0 +1,1 @@
+Artículo 6. Al área de la Zona Franca HIT sólo se tendrá acceso terrestre a través de puertas permanentemente vigiladas por las autoridades aduaneras. La misma, sin población residente, estará delimitada por linderos específicos.
