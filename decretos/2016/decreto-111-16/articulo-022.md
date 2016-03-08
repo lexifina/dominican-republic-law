@@ -1,0 +1,3 @@
+ARTÍCULO 22. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender al señor Gregorio Antonio Jiminián Taveras, portador de la Cédula de Identidad y Electoral No.031-0341807-9, por la suma de ciento veintidós mil doce pesos dominicanos con 50/100 (RD$122,012.50), una porción de terreno que mide ciento noventa y cinco metros cuadrados punto veintidós decímetros cuadrados (195.22mts.2), ubicada dentro de la Parcela No.129-A, del D.C. No.6, del municipio Santiago de los Caballeros, Solar Municipal No.33, Manzana No.16, con los siguientes linderos:
+
+a) Al norte, Solar Municipal No.9. b) Al sur, Solar Municipal No.32. c) Al este, calle No.3, y d) Al oeste, Solar Municipal No.34.
