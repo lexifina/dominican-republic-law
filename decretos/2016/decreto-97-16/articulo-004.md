@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Patronato, con apoyo de sus órganos operativos, será responsable directo del manejo diario del Coliseo “Carlos- Teo- Cruz”; tendrá la dirección de su personal administrativo y tendrá bajo su directa responsabilidad implementar un riguroso programa de ahorro de energía y de conservación de los terrenos y demás infraestructuras del coliseo.
