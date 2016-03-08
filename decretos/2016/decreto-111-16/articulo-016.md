@@ -1,0 +1,3 @@
+ARTÍCULO 16. Se autoriza al Ayuntamiento del municipio de Moca, provincia Espaillat, a vender al señor César Amado García Camacho, portador de la Cédula de Identidad y Electoral No.054-0101321-3, por la suma de noventa y siete mil trescientos pesos dominicanos con 00/100 (RD$97,300.00), una porción de terreno que mide doscientos setenta y ocho metros cuadrados (278.00mts.2), dentro del ámbito del Solar No.11, Parcela No.314339591217, en Moca, provincia Espaillat, con los siguientes linderos:
+
+a) Al norte, Solar No.12. b) Al sur, Solar No.10. c) Al este, calle en proyecto, y d) Al oeste, Solar No.02 y Solar No.03.
