@@ -1,0 +1,3 @@
+ARTÍCULO 19. Se autoriza al Ayuntamiento del municipio Moca, provincia Espaillat, a vender al señor Isrrael David Regalado Rojas, portador de la Cédula de Identidad y Electoral No.054-0104577-7, por la suma de ochenta y siete mil setecientos seis pesos dominicanos con 50/100 (RD$87,706.50), una porción de terreno que mide doscientos cincuenta metros cuadrados con cincuenta y nueve decímetros cuadrados (250.59mts.2), dentro del ámbito del Solar No.7, Parcela No.314339591217, en el municipio de Moca, provincia Espaillat, con los siguientes linderos:
+
+a) Al norte, Solar No.08. b) Al sur, calle en proyecto. c) Al este, calle en proyecto, y d) Al oeste, Solar No.06.
