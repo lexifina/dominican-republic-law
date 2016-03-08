@@ -1,0 +1,3 @@
+ARTÍCULO 17. Se autoriza al Ayuntamiento del municipio de Moca, provincia Espaillat, a vender a la señora Dominga Abréu Díaz, portadora de la Cédula de Identidad y Electoral No.048-0017985-7, por la suma de doscientos treinta mil setecientos cincuenta y seis pesos dominicanos con 50/100 (RD$230,756.50), una porción de terreno que mide trescientos cincuenta y cinco metros cuadrados punto un decímetro cuadrado (355.01mts.2), dentro del ámbito de la Parcela No.313487584022, en Moca, provincia Espaillat, con los siguientes linderos:
+
+a) Al norte, calle. b) Al sur, Parcela No.313487573851. c) Al este, Parcela No.313487575988, y d) Al oeste, Parcela No.313487582077.
