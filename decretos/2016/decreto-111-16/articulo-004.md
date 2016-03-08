@@ -1,0 +1,3 @@
+ARTÍCULO 4. Se autoriza al Ayuntamiento del municipio Puerto Plata, provincia Puerto Plata, a vender a los señores Francisco Bienvenido Matos Herrera y Carmen Rosa Ureña García, portadores de las Cédulas de Identidad y Electoral núms.037-0023525-6 y
+
+037-0023731-0, respectivamente, por la suma de tres millones quinientos cincuenta y siete mil seiscientos veintiocho pesos dominicanos con 00/100 (RD$3,557,628.00), una porción de terreno que mide mil novecientos setenta y tres metros cuadrados punto noventa y un decímetros cuadrados (1,973.91Mts.2), ubicada dentro del D.C. No.1, con designación municipal de un solar marcado con el No.15, Manzana No.175, del municipio de Puerto Plata.
