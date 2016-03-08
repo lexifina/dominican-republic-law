@@ -1,0 +1,3 @@
+ARTÍCULO 9. Se autoriza al Ayuntamiento del municipio de San Francisco de Macorís, provincia Duarte, a vender a los señores José Manuel Paulino Santos y Héctor Paulino De Jesús, portadores de las Cédulas de Identidad y Electoral Nos.056-0031153-3 y 0560031164-0, por la suma de un millón trescientos noventa y cuatro mil trescientos setenta y siete pesos dominicanos con 00/100 (RD$1,394,377.00), una porción de terreno que mide doscientos sesenta y tres metros cuadrados punto cero nueve decímetros cuadrados (263.09mts.2), Solar No.4, designación municipal Solar No.1440, dentro de la Manzana Catastral No.90 del D.C. No.1, con los siguientes linderos:
+
+a) Al norte, solares Nos.10 y 3. b) Al sur, solar No.5. c) Al este, calle La Cruz, y d) Al oeste, solar No.2.
