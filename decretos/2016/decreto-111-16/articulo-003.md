@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se autoriza al Ayuntamiento del Distrito Nacional, a vender al señor Linares Tapia Terrero, portador de la Cédula de Identidad y Electoral No.001-0861611-1, por la suma de cuarenta mil pesos dominicanos con 00/100 (RD$40,000.00), una porción de terreno que mide doscientos cuarenta metros cuadrados (240.00Mts.2), ubicada dentro del D.C. No.1, con designación municipal de un solar marcado con el No.1A, Manzana No.4020, del municipio Santo Domingo Este, con los siguientes linderos:
+
+a) Al norte, solar 1A (Resto). b) Al sur, solar 1A (Resto). c) Al este, calle 21, y d) Al oeste, Solar 1A (Resto).
