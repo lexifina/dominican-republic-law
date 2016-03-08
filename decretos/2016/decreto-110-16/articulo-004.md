@@ -1,0 +1,3 @@
+Artículo 4. La Operadora queda autorizada a construir y a administrar, dentro del área de la Zona Franca, los almacenes e infraestructuras adecuados para la recepción y el manejo de las cargas que lleguen consignadas a la Zona Franca HIT por los recintos portuarios y aeroportuarios.
+
+PÁRRAFO: Previo al establecimiento de cualquier empresa dentro de la Zona Franca HIT, La Operadora deberá elaborar y publicar un Reglamento Interno, que regule las operaciones y las actividades de la Zona Franca HIT, en el entendido de que las normas de dicho Reglamento serán obligatorias para todas las Empresas de la Zona Franca HIT y constituirán parte integral de los contratos de arrendamiento de espacios suscritos entre La Operadora y las empresas de Zona Franca HIT.

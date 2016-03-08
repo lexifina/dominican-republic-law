@@ -1,0 +1,1 @@
+Artículo 9. Todos los departamentos oficiales, autoridades gubernamentales y funcionarios públicos prestarán el más amplio apoyo y efectiva colaboración a La Operadora y a sus representantes, para el logro de sus objetivos y para el cabal cumplimiento de las disposiciones contenidas en el presente Decreto.
