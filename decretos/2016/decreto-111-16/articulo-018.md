@@ -1,0 +1,3 @@
+ARTÍCULO 18. Se autoriza al Ayuntamiento del municipio de Moca, provincia Espaillat, a vender a la señora Zoraida Altagracia Cuevas Toribio, portadora de la Cédula de Identidad y Electoral No.054-0096110-7, por la suma de noventa y siete mil trescientos pesos dominicanos con 00/100 (RD$97,300.00), una porción de terreno que mide doscientos setenta y ocho metros cuadrados (278.00mts.2), dentro del ámbito del Solar No.12, Parcela No.314339591217, en el municipio de Moca, provincia Espaillat, con los siguientes linderos:
+
+a) Al norte, Parcela No.25. b) Al sur, Solar No.11. c) Al este, calle en proyecto, y d) Al oeste, Solar No.01 y Solar No.02.
