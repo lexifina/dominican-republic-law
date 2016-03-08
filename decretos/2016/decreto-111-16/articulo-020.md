@@ -1,0 +1,3 @@
+ARTÍCULO 20. Se autoriza al Ayuntamiento del municipio Moca, provincia Espaillat, a vender al señor Paulino Antonio Hernández Camacho, portador de la Cédula de Identidad y Electoral No.054-0001696-9, por la suma de ochenta y tres mil cincuenta pesos dominicanos con 00/100 (RD$83,050.00), una porción de terreno que mide ciento cincuenta y un metros cuadrados (151.00mts.2), ubicada dentro del Solar No.6, Manzana No.122, D.C. No.1, en el municipio de Moca, provincia Espaillat, con los siguientes linderos:
+
+a) Al norte, Cooperativa de Criadores del Cibao (COOPCIBAO). b) Al sur, resto solar ayuntamiento Moca. c) Al este, resto Solar No.06, Manzana No.122, a nombre del señor Paulino Hernández, y d) Al oeste, calle Tunti Cáceres.
