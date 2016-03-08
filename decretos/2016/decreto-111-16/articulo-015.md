@@ -1,0 +1,3 @@
+ARTÍCULO 15. Se autoriza al Ayuntamiento del municipio de Moca, provincia Espaillat, a vender a la señora Verónica Cecilia Hiciano Polanco, portadora de la Cédula de Identidad y Electoral No.054-0044348-6, por la suma de doscientos doce mil ochenta y ocho pesos dominicanos con 50/100 (RD$212,088.50), una porción de terreno que mide trescientos veintiséis metros cuadrados punto veintinueve decímetros cuadrados (326.29mts.2), dentro del ámbito de la Parcela No.313487583387, en Moca, provincia Espaillat, con los siguientes linderos:
+
+a) Al norte, calle. b) Al sur, calle. c) Al este, Parcela No.313487585332, y d) Al oeste, Parcela No.313487582421.
