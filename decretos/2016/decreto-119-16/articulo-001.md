@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el literal hh), del Artículo 6, del Decreto No.664-12, del 7 de diciembre de 2012, para que en lo adelante disponga como sigue:
+
+"hh) Valores de fideicomiso: Son aquellos valores de oferta pública emitidos por una sociedad autorizada respaldados por fideicomisos de oferta pública previamente constituidos para ese fin, de conformidad a lo establecido en la Ley No. 19-00, sobre Mercado de Valores; la Ley No. 189-11, para el Desarrollo del Mercado Hipotecario y el Fideicomiso en la República Dominicana, el presente Reglamento y las normas de carácter general que establezca la Superintendencia de Valores”.
