@@ -1,0 +1,1 @@
+Articulo 3. Colocación de tarja. El Ministerio de Educación colocará el nombre a la escuela y una tarja biográfica de la profesora Lirda Suárez, en la entrada del indicado plantel escolar, dentro de los seis meses después de la entrada en vigencia de esta ley.
