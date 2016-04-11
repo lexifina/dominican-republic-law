@@ -1,0 +1,1 @@
+Articulo 1. Objeto. Esta ley tiene por objeto exaltar a la profesora Lirda Suárez, designando con su nombre a la escuela primaria Tierra Blanca, del barrio El Guayuyo, del municipio Cabral, provincia Barahona.
