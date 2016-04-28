@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el Artículo 13 del Decreto No.539-12, de fecha 1ero. de septiembre de 2012, que designa un Subdirector de Bienes y Servicios de la Dirección General de Compras y Contrataciones Públicas.
