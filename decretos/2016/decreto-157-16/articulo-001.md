@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara no laborable, en todo el territorio nacional, desde el día sábado catorce (14) de mayo del año 2016, a partir de las 12:00 del mediodía hasta las 6:00 a.m. del lunes dieciséis (16) de mayo del 2016.
