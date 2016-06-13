@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables, en todos sus efectos, todas aquellas disposiciones establecidas en el Decreto No.76-16, del 29 de febrero de 2016, que no hayan sido modificadas mediante el presente Decreto.
