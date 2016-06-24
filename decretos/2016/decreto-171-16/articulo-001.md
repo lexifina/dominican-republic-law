@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Se crea una Comisión Organizadora de los Actos de Juramentación Presidencial, a ser celebrados el día 16 de agosto de 2016, integrada por el Ministro de la Presidencia, quien la presidirá; el Ministro Administrativo de la Presidencia y el Ministro de Relaciones Exteriores, y el Vicepresidente Ejecutivo de la Corporación Dominicana de Empresas Eléctricas Estatales.
