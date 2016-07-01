@@ -1,0 +1,1 @@
+ARTÍCULO 7. El Comité Técnico podrá recomendar la realización de gestiones frente a la cooperación internacional y organismos multilaterales, para obtener los apoyos técnicos y financieros que favorezcan su trabajo.
