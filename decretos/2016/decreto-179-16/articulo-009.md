@@ -1,0 +1,1 @@
+ARTÍCULO 9. Los egresados de la Escuela de Graduados de Estudios Militares del Ejército de República Dominicana “Mayor Gral. Ramiro Matos González, E.N.” (EGEMERD), tendrán una formación militar de la más alta calidad en el ámbito operacional y táctico, aunadas con el conocimiento científico, socio-cultural, humanístico y tecnológico, en su relación con los aspectos militares.
