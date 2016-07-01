@@ -1,0 +1,1 @@
+ARTÍCULO 3. La Dirección General de la Escuela de Graduados de Estudios Militares del Ejército de República Dominicana “Mayor Gral. Ramiro Matos González E.N.” (EGEMERD), reglamentará todo lo concerniente a su funcionamiento académico, financiero, administrativo y disciplinario, mediante manuales de funciones y reglamento interno.
