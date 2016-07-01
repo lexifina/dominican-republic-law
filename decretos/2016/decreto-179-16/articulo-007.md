@@ -1,0 +1,1 @@
+ARTÍCULO 7. La Escuela de Graduados de Estudios Militares del Ejército de República Dominicana “Mayor Gral. Ramiro Matos González, E.N.” (EGEMERD), será la Escuela de más alto nivel profesional del Ejército de República Dominicana.
