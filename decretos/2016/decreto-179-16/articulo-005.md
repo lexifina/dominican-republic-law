@@ -1,0 +1,1 @@
+ARTÍCULO 5. Los gastos que demanden el funcionamiento administrativo y la implementación de los programas de estudios que desarrollará la "Escuela de Graduados de Estudios Militares del Ejército de República Dominicana “Mayor Gral. Ramiro Matos González, E.N.” (EGEMERD), serán atendidos de acuerdo al presupuesto asignado.
