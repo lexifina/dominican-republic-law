@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se crea el Comité Técnico para el Marco Nacional de Cualificaciones, cuyo objetivo es apoyar a la Comisión Nacional en sus trabajos para la creación de un Marco de Cualificaciones para la República Dominicana.
