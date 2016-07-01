@@ -1,0 +1,1 @@
+ARTÍCULO 4. Los requisitos para la Dirección General y demás funciones de la estructura organizativa estarán descritos en el manual de funciones de la Escuela de Graduados de Estudios Militares del Ejército de República Dominicana “Mayor Gral. Ramiro Matos González, E.N.” (EGEMERD).
