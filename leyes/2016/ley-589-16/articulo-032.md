@@ -1,0 +1,1 @@
+Artículo 32. Red Nacional para la Soberanía y Seguridad Alimentaria y Nutricional. Se instituye la Red Nacional para la Soberanía y Seguridad Alimentaria y Nutricional, cuyo propósito es coordinar las acciones encaminadas a la formulación, seguimiento a la ejecución y evaluación del Plan Nacional para la Soberanía y Seguridad Alimentaria y Nutricional.
