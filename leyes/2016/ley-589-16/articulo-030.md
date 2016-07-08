@@ -1,0 +1,1 @@
+Artículo 30. Designación. El Secretario Técnico para la Soberanía y Seguridad Alimentaria y Nutricional será designado por el Poder Ejecutivo de una terna presentada por el Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN).
