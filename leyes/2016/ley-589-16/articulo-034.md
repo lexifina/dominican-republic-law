@@ -1,0 +1,1 @@
+Artículo 34. Niveles de incidencia de la Red. La Red se constituirá en los niveles municipales provinciales y regionales, vinculándose a los correspondientes Consejos de Desarrollo, y en éstos se establecerán las instancias específicas de coordinación y participación para el desarrollo del Plan Nacional para la Soberanía y Seguridad Alimentaria y Nutricional.
