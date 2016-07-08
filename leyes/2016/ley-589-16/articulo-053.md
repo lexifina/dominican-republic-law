@@ -1,0 +1,1 @@
+Artículo 53. Malnutrición. El Ministerio de Salud Pública,  conjuntamente con el Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN), deberá fomentar las acciones necesarias para el diagnóstico, tratamiento y recuperación de las personas que padezcan de malnutrición.
