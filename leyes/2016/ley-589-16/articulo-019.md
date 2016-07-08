@@ -1,0 +1,1 @@
+Artículo 19. Convocatorias. Las convocatorias a las reuniones del Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN), serán hechas por el presidente del Consejo y lo hará por cualquier medio que se considere pertinente, dejando constancia de ello.

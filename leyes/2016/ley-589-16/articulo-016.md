@@ -1,0 +1,1 @@
+Artículo 16. Invitados. El Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN)  puede invitar a participar de sus sesiones de trabajo, en calidad de invitados, a cualquier  persona, institución, gremio o asociación que se considere necesaria para los fines de las discusiones llevadas a cabo en el Consejo.
