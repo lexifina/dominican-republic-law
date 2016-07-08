@@ -1,0 +1,1 @@
+Artículo 2. Alcance. Las disposiciones de esta ley son de orden público, interés social, de carácter integral e intersectorial y de alcance nacional. Regulará el ejercicio de los derechos de la población concernientes a la soberanía y seguridad alimentaria y nutricional, en sus múltiples dimensiones.
