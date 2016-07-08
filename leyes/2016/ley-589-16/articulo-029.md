@@ -1,0 +1,1 @@
+Artículo 29. Requisitos. El perfil de requisitos para ser Secretario Técnico para la Soberanía y Seguridad Alimentaria y Nutricional, será establecido en el reglamento de aplicación de la presente ley.
