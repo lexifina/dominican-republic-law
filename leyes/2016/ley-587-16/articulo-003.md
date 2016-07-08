@@ -1,0 +1,1 @@
+Artículo 3.- Ejecución. El Ayuntamiento del municipio Comendador, provincia Elías Piña, queda encargado de tomar las medidas correspondientes para la ejecución y aplicación inmediata de la presente ley, a partir de la fecha de la promulgación de la misma.
