@@ -1,0 +1,1 @@
+Artículo 44. Infracciones. Se consideran faltas las acciones u omisiones cometidas por funcionarios y servidores públicos y demás personas responsables sujetas a la presente ley y su reglamento, y se remite al Régimen Disciplinario de la Ley No.41-08, de Función Pública, sin perjuicio de la responsabilidad civil o penal que se derive de la infracción cometida.
