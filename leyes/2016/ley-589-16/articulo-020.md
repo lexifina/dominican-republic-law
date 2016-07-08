@@ -1,0 +1,1 @@
+Artículo 20. Quórum. El Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN), podrá reunirse y tomar decisiones con la presencia de seis de sus miembros. En todos los casos, sus decisiones serán válidas por el voto favorable de la mitad más uno de sus miembros.

@@ -1,0 +1,1 @@
+Artículo 41. Periodicidad del Plan Nacional. El Plan Nacional se elaborará cada cuatro años. Para facilitar su ejecución y seguimiento se elaborará un plan operativo anual con desglose por regiones, provincias y municipios, y asignaciones presupuestarias comprometidas por las diferentes instituciones para cada línea de actuación del plan.

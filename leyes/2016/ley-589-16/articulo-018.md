@@ -1,0 +1,1 @@
+Artículo 18. Sesiones del Consejo. El Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN), celebrará sesiones ordinarias y extraordinarias. Las sesiones ordinarias se celebrarán cada tres meses, y las sesiones extraordinarias cuantas veces sea necesario.

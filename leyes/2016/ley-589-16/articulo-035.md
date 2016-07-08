@@ -1,0 +1,1 @@
+Artículo 35. Secretaría Técnica Nacional. La Red Nacional para la Soberanía y Seguridad Alimentaria y Nutricional contará con una Secretaría Técnica Nacional encargada de coordinar, apoyar y preparar los procesos participativos. Párrafo. Las normas sobre el funcionamiento de la Red, la composición y su secretaría serán determinadas por el reglamento de la presente ley.
