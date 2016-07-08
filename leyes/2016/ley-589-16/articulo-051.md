@@ -1,0 +1,1 @@
+Artículo 51. Educación para el consumo de alimentos. Corresponde al Ministerio de Salud Pública y al Ministerio de Educación, promover las acciones necesarias para educar a la población respecto a hábitos de alimentación saludable y sobre la correcta preparación de los alimentos.
