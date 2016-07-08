@@ -1,0 +1,1 @@
+Artículo 31. Funcionamiento. Las normas sobre el funcionamiento de la Secretaría Técnica serán determinadas por el reglamento de la presente ley. _________________________________________________________________________ SECCIÓN IV DE LA RED NACIONAL PARA LA SOBERANÍA Y SEGURIDAD ALIMENTARIA Y NUTRICIONAL:

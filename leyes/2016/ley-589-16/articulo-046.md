@@ -1,0 +1,1 @@
+Artículo 46. Responsabilidad de entidades públicas y sus funcionarios. A los fines de aplicación de la presente ley, las entidades públicas y sus funcionarios comprometerán su responsabilidad civil por los daños y perjuicios que causaren por una actuación u omisión administrativa antijurídica. CAPÍTULO V DISPOSICIONES GENERALES
