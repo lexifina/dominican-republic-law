@@ -1,0 +1,1 @@
+Artículo 3: Las condiciones bajo las cuales se desarrollará y se operará dicha zona franca estarán contenidas en un contrato que deberá ser firmado entre el Estado dominicano y la empresa "PIL, S. R. L.”.
