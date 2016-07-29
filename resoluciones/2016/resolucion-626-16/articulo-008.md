@@ -1,0 +1,1 @@
+Artículo Octavo: El/La Representante de Agro Acción Alemana (Welthungerhife) para República Dominicana comunicará al Ministerio de Relaciones Exteriores, los nombres de los (as) funcionarios (as), y demás miembros del personal internacional que trabajarán en la República Dominicana a quienes correspondan los privilegios señalados en el presente Acuerdo.
