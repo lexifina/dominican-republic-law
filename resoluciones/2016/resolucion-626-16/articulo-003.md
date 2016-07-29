@@ -1,0 +1,1 @@
+Artículo Tercero: Queda establecido que la Oficina Nacional de Agro Acción Alemana (Welthungerhife) en la República Dominicana es una dependencia directa de Deutsche Welthungerhilfe e.v., con sede en la República Federal de Alemania.
