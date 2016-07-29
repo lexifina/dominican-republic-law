@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre Orlando Mazara el Monte Arabia, ubicado en la sección La Horma, del municipio y provincia San José de Ocoa, en honor a este ciudadano ejemplar quien se dedicó a defender los mejores intereses del pueblo dominicano.
