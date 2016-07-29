@@ -1,0 +1,1 @@
+ARTÍCULO 13. MODIFICACIONES. El presente Convenio podrá ser modificado por consentimiento mutuo de las Partes, a petición de una de ellas, formalizado por escrito. Las modificaciones entrarán en vigor treinta (30) días después, contados a partir de la última notificación escrita.
