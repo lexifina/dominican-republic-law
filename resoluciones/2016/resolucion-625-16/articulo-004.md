@@ -1,0 +1,1 @@
+ARTICULO CUARTO.- Instruir a la Secretaria Permanente para que, en el ámbito de su competencia haga efectivo el cambio de nombre de la OLADE a OLACDE, una vez que las modificaciones hayan sido ratificadas por todos los Estados Miembros.
