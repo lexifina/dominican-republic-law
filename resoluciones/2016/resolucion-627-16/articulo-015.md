@@ -1,0 +1,3 @@
+ARTÍCULO 15. VIGENCIA. El presente Convenio entrará en vigor treinta (30) dias después, contados a partir de la última notificación sobre el cumplimiento de los requisitos legales internos entre ambas Partes y permanecerá en vigor por diez (10) años, prorrogables automáticamente por períodos de igual duración, a menos que una de las Partes notifique a la otra, por la vía diplomática, su intención de darlo por terminado, con anticipación de por lo menos seis (06) meses.
+
+La denuncia del presente Convenio no afectará las acciones de restitución de los bienes objeto del presente instrumento que hubieran sido iniciados durante su vigencia, salvo que las Partes acuerden lo contrario.
