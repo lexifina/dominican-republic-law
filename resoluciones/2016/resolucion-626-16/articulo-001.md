@@ -1,0 +1,1 @@
+Artículo Primero: El Gobierno dominicano reconoce a Agro Acción Alemana (Welthungerhife) como organismo no gubernamental que gestionará todos los programas de cooperación de Deutsche Welthungerhilfe e.v. en la República Dominicana.
