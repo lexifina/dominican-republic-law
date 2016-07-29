@@ -1,0 +1,1 @@
+ARTÍCULO 5. El presente decreto declara de interés nacional el Proyecto Parque de La Puntilla y Anfiteatro de Puerto Plata, para que sea de disfrute de los habitantes de la provincia Puerto Plata, de los visitantes nacionales y extranjeros, por lo que se instruye garantizar su mantenimiento y preservación activa para beneficio de las presentes y futuras generaciones.
