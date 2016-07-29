@@ -1,0 +1,5 @@
+ARTICULO 1. Se crea el Patronato del Parque de La Puntilla y Anfiteatro de Puerto Plata, conformado por altos representantes del gobierno central, el gobierno local y el sector privado de la provincia de Puerto Plata, integrado de la siguiente manera:
+
+- El Alcalde de San Felipe de Puerto Plata, quien lo presidirá. - El Senador de Puerto Plata. - El Gobernador de Puerto Plata. - Un representante del Ministerio de Turismo. - Un representante del Ministerio de Cultura. - El Obispo de la Diócesis de Puerto Plata. - El Presidente de la “Fundación Brugal Cree en su Gente”. - El Presidente del Clúster Turístico de Puerto Plata. - El Presidente de la Asociación de Hoteles y Turismo de Puerto Plata. - El Presidente de la Cámara de Comercio y Producción de Puerto Plata.
+
+PÁRRAFO: Las personalidades de las instituciones que conforman el Patronato del Parque de La Puntilla y Anfiteatro de Puerto Plata, podrán delegar en un alto funcionario o ejecutivo de su entidad para que le represente en el desarrollo y el cumplimiento de las funciones y compromisos asumidos ante este Patronato.
