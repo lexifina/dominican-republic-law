@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Reformar el Artículo 1 del Convenio que establece la Organización Latinoamericana de Energía, cambiando el nombre de la Organización Latinoamericana de Energía, OLADE, por Organización Latinoamericana y Caribeña de Energía, OLACDE.
