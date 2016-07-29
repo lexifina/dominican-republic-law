@@ -1,0 +1,1 @@
+Artículo Quinto: El personal local y el personal internacional será reclutado con apego irrestricto a las leyes de la República Dominicana, y siguiendo las normas y procedimientos de Agro Acción Alemana (Welthungerhife). El/La director/a de Agro Acción Alemana (Welthungerhife) en el país, es responsable directo/a ante el Gobierno dominicano.
