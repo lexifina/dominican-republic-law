@@ -1,0 +1,1 @@
+ARTÍCULO 12. SOLUCIÓN DE CONTROVERSIAS. Cualquier controversia que surja de la interpretación, implementación y/o ejecución del presente Convenio, será resuelta de mutuo acuerdo, mediante consulta, utilizando la vía diplomática.
