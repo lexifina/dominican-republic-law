@@ -1,0 +1,3 @@
+Artículo 9.- Identificación. Toda arma de fuego, munición y materiales relacionados, y sus partes o componentes fundamentales, desde el momento de su fabricación o entrada al país, deben estar debidamente identificados mediante marcaje. Se requiere el marcaje adecuado de cualquier arma confiscada o decomisada que se destinen para uso oficial.
+
+Párrafo.- Armas no marcadas o insuficientemente marcadas que se confisquen, incauten o retengan deberán ser destruidas con la mayor prontitud posible. Quedan exceptuadas de esta medida las armas destinadas para uso oficial, en cuyo caso se requerirá del marcaje adecuado según establece la presente ley.
