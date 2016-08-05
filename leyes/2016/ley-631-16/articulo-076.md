@@ -1,0 +1,3 @@
+Artículo 76.- Delito de proposición, inducción, incitación, provocación o conspiración. La proposición, inducción, incitación, provocación o conspiración para cometer cualquiera de los ilícitos establecidos por esta ley, serán sancionadas con una pena equivalente a la mitad de la pena establecida para el delito que se induzca, provoque o conspire.
+
+Párrafo.- Serán reos de este mismo delito, además de lo especificado en el presente artículo, la organización, dirección, ayuda, asesoramiento, participación, facilitación, asociación, confabulación y la tentativa de cometer cualquiera de los ilícitos establecidos por esta ley.

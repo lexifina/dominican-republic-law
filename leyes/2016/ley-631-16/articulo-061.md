@@ -1,0 +1,1 @@
+Artículo 61.- Reglamentación. El Ministerio de Interior y Policía conjuntamente con el Ministerio de Defensa definirán las características y especificaciones técnicas de los distintos tipos de blindajes permitidos, restringidos y prohibidos tanto para individuos, como para vehículos de motor y estructuras físicas.
