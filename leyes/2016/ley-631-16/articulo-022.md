@@ -1,0 +1,1 @@
+Artículo 22.- Protección de datos personales. El Ministerio de Interior y Policía (MIP) establecerá las políticas y mecanismos internos necesarios para la protección de la información personal de los titulares de licencias de armas de fuego, de manera que la misma solo pueda transmitirse a las autoridades judiciales, policiales y de inteligencia competentes.
