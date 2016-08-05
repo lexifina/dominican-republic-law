@@ -1,0 +1,5 @@
+Artículo 45.- Uso de armas de fuego para la seguridad privada. Los servicios de vigilancia y seguridad privada ofrecidos por personas jurídicas podrán ser autorizados a usar armas de fuego y municiones destinadas a uso civil, mediante una licencia expedida por el Ministerio de Interior y Policía (MIP), cumpliendo la empresa de seguridad privada, con los requisitos establecidos por la presente ley y su reglamento de aplicación.
+
+Párrafo I.- Los empleados de la compañía a los cuales se les asignará un arma deben cumplir con los requisitos señalados en la presente ley y su reglamento. Estos empleados deberán contar con el adiestramiento y conocimiento mínimo y necesario en uso de armas de fuego y municiones para poder habilitarles como agentes de vigilancia, protección y seguridad privada.
+
+Párrafo II.- El reglamento para la aplicación de la presente ley establecerá las formalidades exigidas a las empresas de seguridad para la entrega individualizada de las armas de fuego al personal a su cargo.
