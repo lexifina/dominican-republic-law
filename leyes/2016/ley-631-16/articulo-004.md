@@ -1,0 +1,1 @@
+Artículo 4.- Órganos de ejecución. El Ministerio de Interior y Policía es el órgano encargado de la aplicación de la presente ley y su reglamento, y si es necesario, se auxiliará de otros órganos del Estado.
