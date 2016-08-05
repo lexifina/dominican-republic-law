@@ -1,0 +1,1 @@
+Artículo 50.- Armerías. Para fines de la presente ley se entiende por armerías a las personas jurídicas que se dediquen a la comercialización, reparación y servicios de armas de fuego de uso civil para que se autorice su funcionamiento, en adición a los requisitos establecidos en la presente ley y su reglamento de aplicación.
