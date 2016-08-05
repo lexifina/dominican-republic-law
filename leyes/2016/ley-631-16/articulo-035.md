@@ -1,0 +1,1 @@
+Artículo 35.- Autorización de establecimiento para importar armas. Las personas jurídicas que deseen importar armas de fuego y sus municiones, de las contempladas como de uso civil, deben hacerlo por medio de un establecimiento debidamente autorizado para vender armas de fuego, según lo dispuesto en la presente ley y su reglamento.
