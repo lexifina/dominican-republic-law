@@ -1,0 +1,1 @@
+Artículo 26.- Reacondicionamiento y requisitos para recargar municiones. Solo el poseedor de armas de fuego debidamente registradas podrá solicitar a las personas físicas o jurídicas debidamente autorizadas, recargar o reacondicionar municiones para las mismas y usarlas bajo su responsabilidad.
