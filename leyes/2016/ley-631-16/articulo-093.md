@@ -1,0 +1,5 @@
+Artículo 93- Colección de armas para referencia científica del INACIF. Con anterioridad a la destrucción de las armas deberá efectuarse la captura de las características físicas que permitan su individualización, a los fines de llevar un registro con los datos de estas armas, así como de información del o los propietarios o detentadores.
+
+Párrafo I.- De las armas destinadas a destrucción, el Ministerio de Interior y Policía (MIP) dispondrá un ejemplar de cada arma de fuego por marca, modelo y calibre, al Instituto Nacional de Ciencias Forenses (INACIF), a los fines de que el INACIF pueda crear una colección de referencia de armas de fuego que sirva de apoyo para la investigación criminal. La disposición de estos ejemplares se realizará conforme lo establecido en esta ley y su reglamento.
+
+Párrafo II.- El Instituto Nacional de Ciencias Forenses (INACIF), como órgano auxiliar de la justicia, tramitará mediante un formulario especial que para tales fines será creado por el Ministerio de Interior y Policía (MIP), las solicitudes de compras de proyectiles y accesorios para llevar a cabo las experticias balísticas.
