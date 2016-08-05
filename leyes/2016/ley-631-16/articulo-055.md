@@ -1,0 +1,1 @@
+Artículo 55.- Solicitud de autorización. Las personas jurídicas que estén interesadas en obtener autorización para la instalación y funcionamiento de nuevos polígonos de tiro para armas de fuego de uso civil, deberán cumplir con los requisitos de la presente ley y su reglamento de aplicación.
