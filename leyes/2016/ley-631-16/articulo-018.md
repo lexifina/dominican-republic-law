@@ -1,0 +1,1 @@
+Artículo 18.- Emisión. Las licencias establecidas en el Artículo 16 pueden ser emitidas a personas físicas o jurídicas, salvo la licencia de armas de fuego para protección personal, la cual es exclusiva para personas físicas.
