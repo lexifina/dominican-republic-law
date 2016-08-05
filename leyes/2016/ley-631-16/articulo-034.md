@@ -1,0 +1,1 @@
+Artículo 34.- Suspensión y moratoria a la importación de armas y municiones. El Poder Ejecutivo, cuando lo estime pertinente, podrá suspender o establecer moratorias para la importación de armas, sus partes y municiones.
