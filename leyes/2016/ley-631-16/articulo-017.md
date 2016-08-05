@@ -1,0 +1,1 @@
+Artículo 17.- Requisitos y obligaciones. Las personas que pretendan obtener cualquiera de las licencias descritas en el Artículo 16, estarán sujetas a cumplir con los requisitos específicos establecidos en la presente ley y su reglamento.
