@@ -1,0 +1,1 @@
+Artículo 64.- Fabricación de blindajes. La fabricación local de blindajes para personas, estructuras y vehículos de motor deberá ajustarse a las reglamentaciones establecidas en el presente capítulo y el reglamento de aplicación de la presente ley.
