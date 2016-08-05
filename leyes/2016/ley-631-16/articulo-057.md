@@ -1,0 +1,1 @@
+Artículo 57.- Comercialización de municiones en polígonos de tiro. Los polígonos de tiro que cumplan los requisitos contemplados en la presente ley podrán comercializar municiones exclusivamente para prácticas de tiro deportivo y de defensa, únicamente dentro de sus instalaciones y para armas de las contempladas como de uso civil y deportivo.
