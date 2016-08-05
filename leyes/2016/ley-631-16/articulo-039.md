@@ -1,0 +1,1 @@
+Artículo 39.- Importaciones de repuestos. Los importadores de armas de fuego, que se dediquen a la venta al público, tienen la obligación de incluir en cada pedido los repuestos necesarios para las mismas.
