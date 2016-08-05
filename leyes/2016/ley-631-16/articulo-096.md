@@ -1,0 +1,1 @@
+Artículo 96 - Elaboración del reglamento de aplicación. El Poder Ejecutivo elaborará el reglamento de aplicación de la presente ley en un plazo no mayor de noventa (90) días a partir de su publicación.
