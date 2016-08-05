@@ -1,0 +1,1 @@
+Artículo 85.- Restricciones. Se prohíbe la introducción, fabricación y comercialización sin la correspondiente licencia emitida por el ayuntamiento correspondiente, previa depuración y comprobación de no antecedentes penales, de puñales, estoques, estiletes y verduguillos que solo sean destinados al uso por particulares.
