@@ -1,0 +1,1 @@
+Artículo 63.- Comercialización de blindajes. Las personas físicas o jurídicas autorizadas para la comercialización de blindajes, además de cumplir con los requisitos establecidos en el reglamento de aplicación de la presente ley, deberán llevar un estricto registro individualizado de sus clientes.
