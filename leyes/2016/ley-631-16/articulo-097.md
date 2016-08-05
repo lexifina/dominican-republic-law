@@ -1,0 +1,3 @@
+Artículo 97.- Derogaciones. La presente ley deroga y sustituye la Ley No.36, del 17 de octubre de 1965, sobre Comercio, Porte y Tenencia de Armas, y sus modificaciones; la Ley No. 25, del 27 de septiembre de 1966, que modifica varios artículos de la Ley No. 36, del 17 de octubre de 1965; la Ley No.801, que agrega un Párrafo II al Artículo 4 de la Ley No.25, del 27 de septiembre de 1966; la Ley No.119, que modifica el Artículo 6 de la Ley No.36, del 17 de octubre de 1965; la Ley No.138, del 27 de abril de 1967, que modifica el Artículo 3 de la Ley No.36, del 17 de octubre de 1965, y toda otra disposición legal que le sea contraria.
+
+DISPOSICIÓN FINAL
