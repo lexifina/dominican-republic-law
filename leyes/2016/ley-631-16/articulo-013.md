@@ -1,0 +1,1 @@
+Artículo 13.- Licencia. La licencia faculta a una persona para desarrollar, por un tiempo limitado, alguna de las actividades con armas, municiones o materiales relacionados, autorizadas en la presente ley y su reglamento.
