@@ -1,0 +1,1 @@
+Artículo 83.- Prohibición de armas blancas. Se prohíbe a toda persona portar en cualquier forma cortaplumas, navajas, sevillanas, estoques, puñales, estiletes, verduguillos, dagas, sables, espadas o cualesquiera otra clase de instrumentos afilados o con punta, cuyas dimensiones excedan de tres pulgadas de largo por media pulgada de ancho.
