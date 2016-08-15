@@ -1,0 +1,1 @@
+ARTICULO 4. Esta Comisión tendrá un plazo máximo de 120 días, a partir de la fecha de promulgación del presente decreto, para el cumplimiento de sus objetivos, y rendirá un informe mensual al Presidente de la República sobre los avances de este proceso.
