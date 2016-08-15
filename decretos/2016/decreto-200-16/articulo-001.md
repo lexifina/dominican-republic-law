@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la Comisión para la Integración de la Red Única de Servicios Públicos de Salud, la cual tiene como objeto la conducción del proceso de integración de la Red Pública Única del Servicio Nacional de Salud, en consonancia con el marco constitucional y legal vigente, para mejor protección del derecho a la salud de la población dominicana.
