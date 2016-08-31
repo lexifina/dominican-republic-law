@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto la desafectación del dominio público de varias porciones de terrenos dentro de las parcelas Nos.305282044479, 305282059222 y 305282313373, ubicadas en la ciudad de Baní, provincia Peravia.
