@@ -1,0 +1,1 @@
+ARTÍCULO 5. Los recursos humanos que laboren hasta la fecha en la CERSS se distribuirán entre el Ministerio de Salud Pública y Asistencia Social y el Servicio Nacional de Salud, de acuerdo a su perfil profesional, en el marco de las reglamentaciones internas establecidas en dichas instituciones y con apego a lo dispuesto en la Ley Orgánica de Función Pública.
