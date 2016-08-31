@@ -1,0 +1,3 @@
+Artículo 10.-Se modifica el párrafo del Artículo 72 de la Ley No. 340-98, del 14 de agosto de 1998, modificado por la Ley No. 144-11, del 28 de junio de 2011, para que diga:
+
+“PÁRRAFO.- Los préstamos previstos en el Artículo 70 de la Ley No. 340-98, así como los intereses que devengaren, serán integrados al Instituto mediante cuotas mensuales y consecutivas, de acuerdo al porcentaje establecido por resolución de la Junta Administradora, en relación al monto del sueldo mensual del legislador o la jubilación del pensionado. En el caso de los pensionados, la Junta Administradora establecerá el límite del monto a prestar, en correspondencia con el monto de la pensión mensual recibida”.
