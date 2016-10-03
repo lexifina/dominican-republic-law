@@ -1,0 +1,1 @@
+Artículo 1. Se crea una Comisión de Alto Nivel para Evaluar el Impacto del Proceso de Desgravación Arancelaria y de Apertura Comercial que Implica el Tratado de Libre Comercio DR-CAFTA, en los Productos Sensibles del Sector Agropecuario Dominicano.
