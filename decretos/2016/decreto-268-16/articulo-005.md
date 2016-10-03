@@ -1,0 +1,1 @@
+ARTÍCULO 5.- Se establece un plazo de un (1) año, contado a partir de la publicación de este decreto, para la realización del inventario inmobiliario dispuesto, debiendo además la Comisión Evaluadora enviar a la Presidencia de la República, por conducto del Ministerio de la Presidencia, informes bimensuales acerca del avance de los trabajos.
