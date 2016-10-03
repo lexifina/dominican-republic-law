@@ -1,0 +1,1 @@
+Artículo 2. La Comisión de Alto Nivel queda conformada de la manera siguiente: el Ministro de la Presidencia, quien la coordinará, el Ministro de Industria y Comercio, el Ministro de Relaciones Exteriores, el Ministro de Agricultura y el Sr. Osmar Benítez, Presidente Ejecutivo de la Junta Agroempresarial Dominicana (JAC), miembros.
