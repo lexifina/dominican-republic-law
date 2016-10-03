@@ -1,0 +1,1 @@
+Artículo 8. Derogaciones. Quedan derogados: 1.  El Decreto No. 212-05, del 11 de abril de 2005, que crea la Comisión Nacional para la Sociedad de la Información y el Conocimiento (CNSIC). 2.  El Decreto No. 551-09, del 29 de noviembre de 2009, que creó el Gabinete de Tecnologías de la Información y Comunicación (Gabinete TIC).
