@@ -1,0 +1,1 @@
+Artículo 4. Los oficiales auxiliares quedan exceptuados del requisito de haber satisfecho el Curso de Comando y Estado Mayor y / o Avanzado de Infantería, según corresponda, pero deben haber completado, por lo menos, el nivel académico de bachillerato.
