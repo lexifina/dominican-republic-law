@@ -1,0 +1,1 @@
+ARTÍCULO 11.- Se instruye a la Dirección Ejecutiva de la Comisión Permanente de Titulación de Terrenos del Estado a adoptar todas las medidas necesarias para realizar la ejecución de las instrucciones recibidas en los artículos 9 y 10 del presente decreto.
