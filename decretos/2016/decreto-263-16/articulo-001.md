@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Comisión Presidencial para la Seguridad Vial, la cual fungirá como el organismo gubernamental de coordinación, responsable de la mejora de la seguridad vial en la República Dominicana.
