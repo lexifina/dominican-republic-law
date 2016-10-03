@@ -1,0 +1,1 @@
+ARTÍCULO 7.- La Dirección General de Ordenamiento y Desarrollo Territorial determinará la clasificación del uso del suelo de los terrenos registrados a nombre de los ingenios azucareros, en un plazo de seis (6) meses a partir de la publicación del presente decreto.
