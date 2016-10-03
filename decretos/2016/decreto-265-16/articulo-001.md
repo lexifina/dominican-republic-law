@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Mesa de Coordinación del Recurso Agua como instancia de coordinación intersectorial encargada de la elaboración y la aprobación de una estrategia integral de manejo del agua en el país, a los fines de preservar la calidad y la cantidad de los recursos hídricos que requiere el desarrollo sostenible de la nación.
