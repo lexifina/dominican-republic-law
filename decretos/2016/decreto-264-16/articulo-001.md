@@ -1,0 +1,1 @@
+Artículo 1. Se crea la Comisión Gubernamental de Seguridad Interior que tendrá como objeto aconsejar, implementar, impulsar y evaluar las políticas públicas asociadas a la seguridad interior y coordinar la actuación de las agencias de seguridad, el Ministerio Público y los cuerpos de inteligencia del Estado.
