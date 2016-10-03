@@ -1,0 +1,1 @@
+Artículo 5. El Ministro de Defensa validará las propuestas de candidatos para ostentar las posiciones a que se refiere el Artículo 1, de este Decreto, con las que previamente haya aprobado el Estado Mayor General de las Fuerzas Armadas, el cual verificará el cumplimiento de los demás requisitos establecidos y aprobará o no las mismas.
