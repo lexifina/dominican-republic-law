@@ -1,0 +1,1 @@
+Artículo 2. La Comisión Presidencial para la Seguridad Vial impulsará el diseño, implementación y evaluación de políticas públicas, así como la ejecución de un plan nacional de seguridad vial, a corto y mediano plazo, para la reducción de lesiones y muertes ocasionadas por el tránsito, especialmente en vehículos de motor.
