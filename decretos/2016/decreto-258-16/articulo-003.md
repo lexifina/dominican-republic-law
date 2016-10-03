@@ -1,0 +1,1 @@
+Artículo 3. Se crea la Comisión Presidencial de República Digital como el espacio inter - institucional designado para el diseño, la implementación y el monitoreo del Programa República Digital. PÁRRAFO: La Comisión Presidencial de República Digital dependerá del Ministerio de la Presidencia.
