@@ -1,0 +1,1 @@
+ARTÍCULO 6. La entrada en posesión por el Estado dominicano de las mencionadas porciones de terrenos será ejecutada por el Abogado del Estado, en virtud de lo dispuesto por la Ley No.486, del 10 de noviembre del 1964, que agrega el Párrafo II, al Artículo 13, de la Ley No.344, del 29 de julio del 1943.
