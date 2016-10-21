@@ -1,0 +1,3 @@
+ARTÍCULO 10. ÁMBITO SUBJETIVO. Las personas físicas, jurídicas o entidades acogidas a regímenes tributarios especiales o con contratos ratificados por el Congreso Nacional que prevean exenciones sobre combustibles, podrán solicitar el reembolso de los impuestos selectivos al consumo de los combustibles fósiles y derivados del petróleo.
+
+Párrafo I. Para que las personas físicas, jurídicas o entidades acogidas a regímenes tributarios especiales o con contratos ratificados por el Congreso Nacional que prevean exenciones sobre combustibles, puedan beneficiarse del mecanismo de reembolso de impuestos selectivos al consumo de combustibles fósiles y derivados del petróleo, deberán instalar el medidor fiscal, de conformidad con el Artículo 4 del presente Reglamento.
