@@ -1,0 +1,3 @@
+ARTÍCULO 5. ÁMBITO SUBJETIVO. Se establece un sistema de reembolso de los impuestos selectivos al consumo de los combustibles fósiles y derivados del petróleo para las personas físicas, jurídicas o entidades mencionadas en los párrafos del 1 a 3 del Artículo 19 de la Ley No. 253-12, así como cualquier otro derecho y carga que afecten el consumo y la producción de estos productos.
+
+Párrafo I. Para ser beneficiarias del mecanismo de reembolso, las empresas deben estar clasificadas por el Ministerio de Industria y Comercio dentro de la categoría correspondiente a generación eléctrica. A estos efectos, cada empresa deberá disponer de su Resolución de Clasificación.
