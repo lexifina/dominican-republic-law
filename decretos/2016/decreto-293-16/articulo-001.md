@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el Artículo 3, del Decreto No.227-14, del 11 de julio de 2014, que a su vez modificó el numeral 1, del Artículo 1, del Decreto No.168-14, del 16 de mayo de 2014, para que se lea de la manera siguiente:
+
+“1. Una porción de terreno de tres mil cuatrocientos veinte punto sesenta y ocho metros cuadrados (3,420.68 mts.2), ubicada dentro de la Parcela No.2621, del Distrito Catastral No.21, mediante Sentencia No.214, emitida por el Tribunal de Jurisdicción Original del Distrito Nacional, ubicada en el municipio de Santo Domingo Norte, provincia Santo Domingo, propiedad del señor RAÚL RUFINO MARTÍNEZ LÓPEZ”.
