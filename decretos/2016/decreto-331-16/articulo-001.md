@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede la autorización para que el Coronel Piloto Juan D. Tejada Quintana y el Capitán Piloto Amín O. Díaz Mercedes, Fuerza Aérea República Dominicana, puedan aceptar y usar la Medalla ‘’Legión al Mérito’’ de la Confraternidad Aérea Interamericana, en el Grado de Oficial, la cual les fue otorgada por el Comandante de la Fuerza Aérea Mexicana.
