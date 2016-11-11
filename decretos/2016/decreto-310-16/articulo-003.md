@@ -1,0 +1,1 @@
+Artículo 3.- Se instruye al Ministerio de Educación para que, a través del Consejo Nacional de Educación, ejecute las acciones requeridas, a nivel curricular, en aras de garantizar el efectivo cumplimiento del presente Decreto.
