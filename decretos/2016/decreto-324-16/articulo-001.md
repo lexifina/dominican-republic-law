@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la Zona Franca Industrial que se denominará "ZONA FRANCA INDUSTRIAL NIGUA II", bajo la administración técnica y operativa de la empresa "PARQUE INDUSTRIAL Y ZONA FRANCA SANTO DOMINGO, S. A.” la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley No. 8-90, del 15 de enero del 1990.
