@@ -1,0 +1,1 @@
+Artículo 1.- Se declara de alto interés nacional la promoción de los valores y principios de la Constitución en el Sistema Educativo Dominicano, con la finalidad de construir y promover una cultura constitucional acorde a los preceptos de la cláusula de Estado Social y Democrático de Derecho.
