@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Coronel Piloto Huascal Darío González Payano, FARD, para que pueda aceptar y usar la Medalla ´´Legión al Mérito Confraternidad Aérea Interamericana en el Grado de Oficial ’’, la cual le fue otorgada por el Comandante de la Duodécima Fuerza Aérea de los Estados Unidos y Presidente de la LVI CONJEFAMER.
