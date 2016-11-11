@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el numeral 2 del Artículo 1, del Decreto N.°.479-14, del 12 de diciembre de 2014, para que se lea de la manera siguiente:
+
+“2. Una porción de terreno con una extensión superficial de doscientos cincuenta y tres metros cuadrados (253.00 m2), no registrada, y su mejora, consistente en un gazebo de madera y cana, en el municipio y provincia Pedernales, con las colindancias siguientes: al norte, los señores Antonio Pimentel y Deseado Román; al sur y al oeste, el señor Bienvenido Matos Batista; y al este, la calle José Francisco Peña Gómez, propiedad de los señores RAYLIN RAFAEL PÉREZ ADAMES Y DIRCIA MARLENIS PÉREZ MEDINA.
