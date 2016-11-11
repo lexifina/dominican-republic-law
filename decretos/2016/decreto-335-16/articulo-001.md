@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Teniente Coronel Piloto Richard A. Liriano Camilo, FARD, para que pueda aceptar y usar la Medalla de ´´Honor al Mérito ’’, la cual le fue otorgada por el Ejército Bolivariano, de la República Bolivariana de Venezuela.
