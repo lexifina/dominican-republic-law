@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se le otorga Poder Especial al Ministro de Industria y Comercio, para que en nombre y representación del Estado, suscriba con la compañía "PARQUE INDUSTRIAL MADRE VIEJA, S. R. L.”, los contratos correspondientes que regulen las relaciones y el manejo de esta zona franca de exportación.
