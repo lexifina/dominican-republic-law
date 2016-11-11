@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el numeral 8 del Artículo 1 del Decreto No.8-14, del 30 de enero de 2014, para que se lea de la manera siguiente:
+
+“8. Una porción de terreno con una extensión superficial de dos mil seiscientos noventa y uno punto setenta y ocho metros cuadrados (2,691.78 mts2), dentro de un área total de cinco mil ciento noventa y uno punto setenta y ocho metros cuadrados (5,191.78 mts2), ubicada en la Parcela No.5378-I-005.9797, del Distrito Catastral No.8, del municipio de Bani, provincia Peravia, provisto de la correspondiente Carta-Constancia en el Certificado de Título No. 19852, emitido a favor de MANUEL ARTURO LAMIZ DILONE”.
