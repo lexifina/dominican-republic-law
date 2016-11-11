@@ -1,0 +1,1 @@
+ARTÍCULO 4. La extensión territorial de la referida zona franca industrial podrá ser extendida a solicitud de la operadora de dicho parque, previo cumplimiento de las disposiciones de la No. Ley 8-90, del 15 de enero de 1990, para estos fines.
