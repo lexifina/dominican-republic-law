@@ -1,0 +1,1 @@
+ARTICULO 6. Se le otorga poder especial al Ministro de Industria y Comercio, para que en nombre y representación del Estado dominicano, suscriba con la compañía ´´CORPORACION BOLTANI, S.R.L.´´, los contratos correspondientes que regulen las relaciones y manejo de esta zona franca de exportación.
