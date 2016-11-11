@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Mayor General José E. Matos de la Cruz, ERD, para que pueda aceptar y usar la Medalla Militar ´´Fe en la Causa´´, la cual le fue otorgada por el Comandante del Ejército Nacional de Colombia.
