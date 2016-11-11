@@ -1,0 +1,1 @@
+Artículo 4.- Con sujeción a lo dispuesto por la Constitución, y sin perjuicio de las competencias de los demás organismos del Estado, el Ministerio de Educación tendrá a su cargo la coordinación, formulación e implementación de las estrategias y líneas de acción indispensables para generar las adecuaciones técnicas y organizativas que exige el referido mandato constitucional.
