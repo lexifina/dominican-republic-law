@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se le otorga poder especial al Ministro de Industria y Comercio, para que en nombre y representación del Estado dominicano, suscriba con la compañía “PARQUE INDUSTRIAL Y ZONA FRANCA SANTO DOMINGO, S. A.", los contratos correspondientes que regulen las relaciones y el manejo de esta zona franca de exportación.
