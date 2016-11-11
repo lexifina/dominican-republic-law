@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Mayor General José E. Matos de la Cruz, Comandante General, E.R.D., para que pueda aceptar y usar la Medalla ´´La Orden de Bandera Resplandeciente del Tercer Nivel ’’, la cual le fue otorgada por el Presidente de la República de China (Taiwán).
