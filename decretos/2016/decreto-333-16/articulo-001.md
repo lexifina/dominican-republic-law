@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Mayor General José E. Matos de la Cruz, ERD, para que pueda aceptar y usar la Medalla ´´Gran Cruz del Ejército de Nicaragua ’’, General de Brigada del Ejército Defensor de la Soberanía Nacional Juan Pablo Umanzor, la cual le fue otorgada por el Comandante en Jefe del Ejército de Nicaragua.
