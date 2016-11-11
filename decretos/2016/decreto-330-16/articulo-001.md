@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Mayor General José E. Matos De la Cruz, para que pueda aceptar y usar la Medalla Militar “Hermandad Ejércitos Americanos”, la cual le fue otorgada por el Presidente del Ciclo XXXI de la Conferencia de Ejércitos Americanos (CEA).
