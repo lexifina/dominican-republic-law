@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede el beneficio de incorporación a la Cámara de Comercio y Producción de San José de Ocoa (CCPSJO), que tiene su domicilio en la ciudad de San José de Ocoa, República Dominicana, cuyos estatutos fueron aprobados por la Asamblea General Constitutiva el 5 de diciembre de 2015.
