@@ -1,0 +1,3 @@
+Artículo 6.- Red Nacional de Emprendimiento -RD-EMPRENDE.- Se crea la Red Nacional de Emprendimiento, RD-EMPRENDE, adscrita al Ministerio de Industria y Comercio, organismo abierto a todas las instituciones gubernamentales, no gubernamentales, sin fines de lucro o empresas que se consideren necesarias y que tengan vocación de apoyo a la generación de empleo y riqueza vía el emprendimiento, para desarrollar las actividades de la Red.
+
+Párrafo.- Las funciones o cargos que genere la puesta en funcionamiento y su permanencia en la Red Nacional de Emprendimiento, RD-EMPRENDE, serán de carácter honorífico y no recibirán remuneraciones económicas por sus funciones.
