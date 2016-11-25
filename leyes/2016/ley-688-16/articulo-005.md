@@ -1,0 +1,5 @@
+Artículo 5.- Fomento de una mentalidad y cultura emprendedora. El Ministerio de Industria y Comercio, conjuntamente con el Ministerio de Educación, Instituto Nacional de Formación Técnico Profesional (INFOTEP) y el Ministerio de Educación Superior, Ciencia y Tecnología, son responsables de promover iniciativas que contribuyan a desarrollar competencias emprendedoras en los dominicanos y las dominicanas, fomentando la búsqueda de soluciones y la creación de nuevas empresas; de desarrollar programas educativos especializados dirigidos a docentes, emprendedores, inversionistas y estudiantes, entre otros, utilizando todos los canales disponibles para garantizar la accesibilidad e inclusión de los diversos sectores a nivel nacional; y de conformar una mesa de trabajo permanente a través de la Red RD-EMPRENDE para el establecimiento del emprendimiento como una competencia transversal a ser desarrollada en los niveles de educación media, educación técnico-profesional y de adultos.
+
+SECCIÓN II
+
+RED NACIONAL DE EMPRENDIMIENTO (RD-EMPRENDE)
