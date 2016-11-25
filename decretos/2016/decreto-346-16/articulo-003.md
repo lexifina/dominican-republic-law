@@ -1,0 +1,1 @@
+ARTICULO 3. Para asegurar que todo lo que sea adquirido, producto de la declaratoria de emergencia, responda a las necesidades de las comunidades afectadas, también se sujeta al Ministerio de Agricultura a lo dispuesto en los artículos 3, 4 y 5 del Decreto núm. 340-16, del 11 de noviembre de 2016.
