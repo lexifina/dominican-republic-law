@@ -1,0 +1,1 @@
+Artículo7.- Modificación Presupuestaria. Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a realizar las modificaciones presupuestarias necesarias para la instrumentación de esta ley.
