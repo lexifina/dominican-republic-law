@@ -1,0 +1,3 @@
+Artículo 12.- Mesas de trabajo. RD-EMPRENDE podrá disponer la conformación de mesas de trabajo, de carácter transitorio o permanente para el desarrollo de los objetos señalados por la sesión ordinaria o extraordinaria de RD-EMPRENDE que apruebe su conformación.
+
+Párrafo.- La conformación de cada mesa de Trabajo se discutirá y aprobará en sesiones ordinarias o extraordinarias de RD-EMPRENDE; para su aprobación se requerirá de la mayoría simple señalada en el reglamento interno. La decisión sobre la creación de cada mesa de trabajo deberá determinar al menos, los miembros que la conforman, la entidad a cargo de su coordinación, su carácter permanente o transitorio y su objeto.
