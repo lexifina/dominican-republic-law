@@ -1,0 +1,1 @@
+Artículo 23. Se deroga el Decreto No. 168-16, del 8 de junio de 2016, que prorroga hasta el 30 de octubre del 2016, el plazo para que las edificaciones y estructuras existentes sean provistas de las instalaciones y requerimientos mínimos de seguridad y protección contra incendios.
