@@ -1,0 +1,3 @@
+ARTÍCULO 62. El Ministerio de Cultura y las autoridades locales, en coordinación con el CONADIS, desarrollarán acciones para promover la participación de las personas con discapacidad en actividades culturales, en condiciones de igualdad, asegurando la accesibilidad universal de los centros culturales e históricos, en un plazo de dieciocho (18) meses contado a partir de la aprobación de la Norma Nacional de Accesibilidad Universal.
+
+PÁRRAFO. El Ministerio de Cultura, en coordinación con el CONADIS, desarrollará programas para la inclusión de las personas con discapacidad en las capacitaciones y actividades culturales en todo el territorio nacional.
