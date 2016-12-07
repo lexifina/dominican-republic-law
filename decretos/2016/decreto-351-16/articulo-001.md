@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el numeral 7 del Artículo 1 del Decreto No. 83-14, de 6 de marzo de 2014, para que se lea de la manera siguiente:
+
+7. Una porción de terreno con una extensión superficial de quinientos cuarenta y cuatro metros cuadrados (544.00 m2), ubicada en el municipio Vicente Noble, provincia Barahona, República Dominicana, terreno no registrado, con los linderos siguientes: al norte, calle Enriquillo; al este, la Escuela; al sur, propiedad de la señora Lucrecia, y al oeste, propiedad del señor Anulfo, propiedad de los señores GLORIA MARRERO, MARÍA IRENE MARRERO, JOSÉ MÉNDEZ MARRERO, ALNIDO MARRERO y NENA MARRERO.
