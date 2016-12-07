@@ -1,0 +1,3 @@
+ARTÍCULO 41. Las instituciones públicas de acceso a crédito, como Banca Solidaria, Banco de Reservas (Banreservas), el Fondo Especial para el Desarrollo Agropecuario (FEDA), en coordinación con el CONADIS, asegurarán el financiamiento de proyectos de emprendimiento de personas con discapacidad mediante un protocolo de acceso al crédito de las personas con discapacidad, en el cual se incluirán las modalidades de acompañamiento que éstas recibirán en materia de manejo financiero, en un plazo no mayor de seis (6) meses contado a partir de la entrada en vigencia del presente Reglamento.
+
+SECCIÓN IV POLÍTICAS DE ACCESIBILIDAD UNIVERSAL
