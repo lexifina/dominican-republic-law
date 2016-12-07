@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El objeto del presente Reglamento consiste en establecer los procedimientos y poner en práctica las normas adecuadas para el fiel cumplimiento de la aplicación de la Ley núm. 5-13, sobre Discapacidad en la República Dominicana, en lo adelante “la Ley”.
