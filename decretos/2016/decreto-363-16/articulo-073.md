@@ -1,0 +1,1 @@
+ARTÍCULO 73. El Consejo del Poder Judicial y la Escuela Nacional de la Judicatura, en colaboración con el CONADIS y con la participación de las organizaciones de y para personas con discapacidad, diseñarán un protocolo para la acreditación de los intérpretes judiciales de lengua de señas, en un plazo de nueve (9) meses contado a partir de la aprobación del presente Reglamento.
