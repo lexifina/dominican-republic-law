@@ -1,0 +1,1 @@
+ARTÍCULO 43. Monitoreo. Las instituciones públicas involucradas en la creación de la Norma Nacional de Accesibilidad Universal constituirán un comité de seguimiento a la aplicación de la Norma, conjuntamente con las asociaciones sin fines de lucro, ayuntamientos y comités provinciales.

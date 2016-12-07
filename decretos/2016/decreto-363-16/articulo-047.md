@@ -1,0 +1,1 @@
+ARTÍCULO 47. Este espacio de articulación procurará, entre otras cosas, que toda adquisición de vehículo para el transporte colectivo cumpla con los parámetros de accesibilidad dispuestos en la Norma.

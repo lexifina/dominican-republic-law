@@ -1,0 +1,1 @@
+ARTÍCULO 9. Dispositivos de apoyo. El MISPAS, en coordinación con el CONADIS, implementará un mecanismo de provisión de dispositivos técnicos de apoyo a las personas con discapacidad, basado en la información del Sistema Nacional de Valoración, Certificación y Registro Continuo de la Discapacidad, establecido en el Artículo 8 de la Ley núm. 5-13.
