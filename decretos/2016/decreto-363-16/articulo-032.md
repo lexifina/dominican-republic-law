@@ -1,0 +1,1 @@
+ARTÍCULO 32. El Banco Central de la República Dominicana deberá incorporar en la Encuesta de Fuerza de Trabajo las variables necesarias, para proporcionar información continua sobre la situación laboral de las personas con discapacidad.

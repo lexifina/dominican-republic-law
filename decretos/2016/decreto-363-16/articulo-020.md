@@ -1,0 +1,1 @@
+ARTÍCULO 20. El MINERD, en coordinación con el CONADIS, articulará el proceso de evaluación pedagógica de los estudiantes con discapacidad con el Sistema de Valoración y Certificación de la Discapacidad en un plazo no mayor de dos (2) años, contado a partir de la entrada en vigencia del presente Reglamento.
