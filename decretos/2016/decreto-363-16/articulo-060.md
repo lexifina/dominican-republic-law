@@ -1,0 +1,1 @@
+ARTÍCULO 60. El Ministerio de Medio Ambiente y Recursos Naturales y las autoridades locales, en coordinación con el CONADIS, desarrollarán un programa de adecuación de los parques nacionales y reservas naturales bajo los parámetros de la accesibilidad universal, para garantizar el derecho al ocio y a la recreación de las personas con discapacidad.
