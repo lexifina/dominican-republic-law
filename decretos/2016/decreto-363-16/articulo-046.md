@@ -1,0 +1,3 @@
+ARTÍCULO 46. Transporte. El CONADIS creará un espacio de articulación con las instituciones públicas y privadas que regulen y/u ofrecen servicios de transporte para garantizar la elaboración de estrategias para la adecuación del transporte. Integrarán este espacio:
+
+a) Oficina para el Reordenamiento del Transporte (OPRET). b) Oficina Técnica de Transporte Terrestre (OTTT). c) Oficina Metropolitana de Servicios de Autobuses (OMSA). d) Autoridad Metropolitana de Transporte (AMET). e) Fondo de Desarrollo del Transporte Terrestre (FONDET). f) Instituto Dominicano de Aviación Civil (IDAC). g) Autoridad Portuaria Dominicana. h) Cualquier otra institución vinculada al sector transporte.
