@@ -1,0 +1,1 @@
+ARTÍCULO 12. El MISPAS y el SNS, en coordinación con el CONADIS y el COE, implementarán los protocolos necesarios de prevención y de riesgos, incluyendo, pero no limitándose, al Plan Nacional de Emergencias, que sean definidos de manera consensuada en el espacio de coordinación interinstitucional, en los distintos niveles de atención del SNS.

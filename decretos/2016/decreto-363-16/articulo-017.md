@@ -1,0 +1,1 @@
+ARTÍCULO 17. El MISPAS y el SNS mantendrán en los servicios de rehabilitación formatos de registro de atención en rehabilitación y espacios donde se mida el nivel de satisfacción con el servicio por parte de los usuarios. Estos datos enriquecerán la base de datos del nivel de atención de usuarios. El CONADIS los conocerá, evaluará y dará a conocer anualmente.

@@ -1,0 +1,1 @@
+ARTÍCULO 88. El régimen de sanciones y penalizaciones iniciará una vez concluidos los plazos establecidos en la Ley núm. 5-13 y el presente Reglamento, según corresponda; sin embargo, serán de aplicación inmediata aquellas sanciones y penalizaciones relativas a los plazos ejecutorios a la aprobación del presente Reglamento.
