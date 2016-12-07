@@ -1,0 +1,13 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Frank Mercedes, alias Jabao, alias Frank Robinson Mercedes
+
+Minaya, por motivo de los cargos que se le imputan en el Acta de Acusación Formal núm. 183-2000, emitida el 28 de enero de 2000 por el Tribunal Supremo del Estado de Nueva York, Condado de Nueva York y el Acta de Acusación de Reemplazo núm. S1 10 Cr. 0074, emitida el 28 de octubre de 2014 por el Tribunal de Distrito de los Estados Unidos, Distrito Sur de Nueva York, los cuales son los siguientes:
+
+Cargo uno: Matar intencionalmente y a sabiendas, así como aconsejar, dirigir, inducir, procurar y causar la muerte intencional de una persona, mientras participaba en una confabulación para distribuir y poseer con la intención de distribuir un kilógramo y más de mezclas y sustancias conteniendo una detectable cantidad de heroína, y de ayudar e incitar dicha ofensa, en violación de las secciones 848(e)(1)(A) y 841 (b)(1)(A) del Título 21 del Código de los Estados Unidos, así como de la Sección 2 del Título 18 del Código de los Estados Unidos.
+
+Cargo dos: Confabulación para utilizar facilidades comerciales interestatales para cometer un homicidio por contrato, resultando en la muerte a tiros de una persona, en violación de la Sección 1958 del Título 18 del Código de los Estados Unidos.
+
+Cargo tres: Utilización de facilidades comerciales interestatales para cometer un homicidio por contrato, resultando en la muerte a tiros de una persona, y de ayudar e incitar a dicha ofensa, en violación de la Sección 1958 y 2, del Título 18 del Código de los Estados Unidos.
+
+Cargo cuatro: Posesión de un arma de fuego, y de ayudar e incitar al uso, porte y posesión de un arma de fuego, durante y en relación a un delito de violencia, específicamente, la muerte de una persona, durante la confabulación de muerte por contrato, acusación en el Cargo dos del acta de acusación en sobreseimiento, y la muerte por contrato del Cargo tres del acta de acusación en sobreseimiento, en violación de las secciones 924(j) y 2 del Título 18 del Código de los Estados Unidos.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Frank Mercedes alias Jabao alias Frank Robinson Mercedes Minaya, bajo ninguna circunstancia, se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
