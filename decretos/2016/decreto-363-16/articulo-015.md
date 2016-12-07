@@ -1,0 +1,1 @@
+ARTÍCULO 15. Diagnóstico. El MISPAS y el SNS, en coordinación con el CONADIS, implementarán las estrategias necesarias para asegurar el diagnóstico oportuno y preciso de las condiciones de salud que pudieran desencadenar algún tipo de discapacidad, incluyendo la implementación del tamizaje neonatal.
