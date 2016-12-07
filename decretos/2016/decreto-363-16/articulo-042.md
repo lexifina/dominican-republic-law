@@ -1,0 +1,7 @@
+ARTÍCULO 42. Norma Nacional de Accesibilidad Universal. El CONADIS, conjuntamente con el Instituto Dominicano para la Calidad (INDOCAL), coordinará las mesas técnicas y convocará las instituciones relacionadas con los diferentes ejes de accesibilidad universal para la creación de la Norma Nacional de Accesibilidad Universal en un plazo de seis (6) meses, contado a partir de la entrada en vigencia del presente Reglamento.
+
+PÁRRAFO I. La Norma Nacional de Accesibilidad Universal reglamentará la accesibilidad arquitectónica, urbana, del transporte y de la tecnología de la información y la comunicación, la cual será de cumplimiento obligatorio para los sectores público y privado.
+
+PÁRRAFO II. El CONADIS, como organismo rector en materia de discapacidad, creará el Sistema de Certificación de Accesibilidad Universal en un plazo no mayor de seis (6) meses, contado a partir de la aprobación de la Norma Nacional de Accesibilidad Universal. Dicho sistema otorgará la certificación correspondiente a las instituciones públicas y privadas que cumplan con lo establecido en la indicada normativa.
+
+PÁRRAFO III. Transitorio. Hasta tanto se apruebe la Norma Nacional de Accesibilidad Universal, todo nuevo diseño y construcción de entorno, producto y servicio cumplirá con el Reglamento M-007 para Proyectar sin Barreras Arquitectónicas, del Ministerio de Obras Públicas y Comunicaciones (MOPC), aprobado mediante Decreto núm. 284-91, del 31 de julio de 1991, y los estándares internacionalmente reconocidos y aceptados.
