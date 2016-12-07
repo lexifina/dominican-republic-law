@@ -1,0 +1,1 @@
+ARTÍCULO 84. En un plazo de doce (12) meses, contados a partir de la aprobación del presente Reglamento, el CONADIS elaborará el Reglamento para el funcionamiento del FONADIS, que será aprobado mediante resolución del Directorio Nacional.
