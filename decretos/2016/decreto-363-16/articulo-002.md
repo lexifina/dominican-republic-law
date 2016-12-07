@@ -1,0 +1,1 @@
+ARTÍCULO 2. Fines. Este Reglamento busca la aplicación concreta de las garantías fundamentales y derechos humanos previstos en la Constitución, en los convenios internacionales debidamente ratificados por el Estado dominicano, la ley y cualquier otra norma jurídica vinculada a las personas con discapacidad.
