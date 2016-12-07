@@ -1,0 +1,1 @@
+ARTÍCULO 55. El Ministerio de la Juventud (en lo adelante MJ) el eje de juventud con discapacidad, estando a cargo del diseño, ejecución y evaluación de las Políticas Públicas específicas para la inclusión de este segmento de la población, así como la adecuación de los servicios, estructura y equipamiento de las instalaciones, y la capacitación del personal necesario.
