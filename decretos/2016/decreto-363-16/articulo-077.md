@@ -1,0 +1,1 @@
+ARTÍCULO 77. Para ser elegibles para formar parte del Directorio Nacional, las asociaciones sin fines de lucro de y para personas con discapacidad deberán estar habilitadas ante el CONADIS, de acuerdo con los procedimientos y requisitos para tales fines, establecidos en la Ley núm. 122-05 y su Reglamento de Aplicación, núm. 40-08.
