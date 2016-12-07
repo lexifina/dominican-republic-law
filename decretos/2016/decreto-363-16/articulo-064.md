@@ -1,0 +1,1 @@
+ARTÍCULO 64. El CONADIS promoverá la creación de un espacio de articulación comunitaria, en colaboración con el MINERD y el MISPAS, las autoridades locales y las organizaciones comunitarias, para crear programas de capacitación y apoyo a las personas con discapacidad y sus familias, en el proceso de inclusión plena de las mismas.

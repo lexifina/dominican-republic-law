@@ -1,0 +1,1 @@
+ARTÍCULO 48. El CONADIS impulsará la creación de un espacio de coordinación interinstitucional para la formulación de políticas y planes integrales de accesibilidad universal en las áreas que considere pertinentes, con la participación de entidades públicas, privadas y de las organizaciones de personas con discapacidad.
