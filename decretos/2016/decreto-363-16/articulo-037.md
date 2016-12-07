@@ -1,0 +1,5 @@
+ARTÍCULO 37. La cuota laboral del 5%, consignada en la Ley núm. 5-13, será obligatoria para todas las instituciones del Estado. El cálculo del cumplimiento de dicha cuota se realizará por exceso, redondeando los decimales al número entero inmediatamente superior.
+
+PÁRRAFO I. Las instituciones del Estado deberán cumplir de manera gradual con la cuota laboral, en base a las vacantes disponibles, en un plazo máximo de dos (2) años contado a partir de la entrada en vigencia del presente Reglamento.
+
+PÁRRAFO II. Transitorio. Para los fines de la cuota laboral privada, y hasta tanto se haya diseñado el Sistema Nacional de Valoración, Certificación y Registro Continuo de la Discapacidad, el CONADIS emitirá provisionalmente las certificaciones de discapacidad a las personas que reúnan los requisitos definidos mediante un procedimiento interno establecido mediante resolución del CONADIS. Dichas certificaciones mantendrán su validez y efectos jurídicos, después de establecido formalmente el Sistema Nacional de Valoración, Certificación y Registro Continuo de la Discapacidad.
