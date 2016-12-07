@@ -1,0 +1,1 @@
+ARTÍCULO 59. El Ministerio de Turismo (MITUR), en coordinación con el CONADIS, desarrollará un Programa de Turismo Accesible, cuyo propósito es la adecuación de las estructuras y espacios turísticos bajo los parámetros de la accesibilidad universal, para garantizar el derecho al ocio y la recreación de las personas con discapacidad.

@@ -1,0 +1,1 @@
+ARTÍCULO 57. Investigación. El MESCyT, en coordinación con el CONADIS, desarrollará programas para promover la investigación universitaria y técnica y el desarrollo de programas y proyectos en temas relacionados con la discapacidad.
