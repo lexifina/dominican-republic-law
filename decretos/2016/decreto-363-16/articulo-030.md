@@ -1,0 +1,1 @@
+ARTÍCULO 30. Registros administrativos. La ONE, en coordinación con el CONADIS, velará por que las operaciones estadísticas relacionadas con el empleo incluyan las variables necesarias para conocer la realidad laboral de la población con discapacidad.
