@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano Robin Calzado, alias Carlos Alcántara, alias Robin Rivera, alias Lee, por motivo del cargo que se le imputa en el Acta de Acusación núm 04-02308, registrada el 16 de diciembre de 2004 en la Corte Superior de Worcester para la Mancomunidad de Massachussetts, el cual es el siguiente:
+
+• Homicidio en violación del Capítulo 265 de la Sección 1 de las Leyes Generales de Massachussetts.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Robin Calzado, alias Carlos Alcántara, alias Robin Rivera, alias Lee, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto a la infracción por la cual se dispone su extradición y deberá ser juzgado.
