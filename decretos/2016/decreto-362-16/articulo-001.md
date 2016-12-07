@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al General de Brigada, José E. Taveras Arias, E.R.D., para que pueda aceptar y usar la “Medalla de Honor”, que fue otorgada por la Rectoría de la Universidad de Defensa Nacional de la República de China.
