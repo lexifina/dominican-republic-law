@@ -1,0 +1,3 @@
+ARTÍCULO 80. De la habilitación de las Asociaciones sin Fines de Lucro (ASFL), de Servicio y Representación de Personas con Discapacidad. La Dirección Ejecutiva del
+
+CONADIS será la encargada de efectuar la habilitación de las ASFL de servicio y representación de las personas con discapacidad, de acuerdo a las disposiciones especiales sobre la materia, establecidas en los artículos 35 y siguientes de la Ley No.122-05, y los artículos 137 y siguientes de su Reglamento de Aplicación No.40-08. Asimismo, el CONADIS convocará y organizará, conjuntamente con la ASFL de que se trate, la asamblea en la que se elija al o los representantes, o sus sustitutos, que les correspondan según la Ley No.5-13, ante los organismos del CONADIS.
