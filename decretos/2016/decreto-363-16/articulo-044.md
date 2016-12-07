@@ -1,0 +1,3 @@
+ARTÍCULO 44. Plazo. Dentro de un plazo de cuatro (4) años, contado a partir de la aprobación de la Norma Nacional de Accesibilidad Universal, todos los entornos y servicios existentes y toda disposición, criterio o práctica, incluyendo los sistemas de gestión de riesgos, cumplirán con las exigencias de accesibilidad universal contempladas en la referida Norma.
+
+PÁRRAFO. El CONADIS velará por la capacitación en materia de accesibilidad universal del personal encargado de la revisión y aprobación de los planos del MOPC, así como de las áreas de planeamiento urbano de los ayuntamientos municipales y del Distrito Nacional, en un plazo de dieciocho (18) meses, contados a partir de la aprobación de la Norma Nacional de Accesibilidad Universal.
