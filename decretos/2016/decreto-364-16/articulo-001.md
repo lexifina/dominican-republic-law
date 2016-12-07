@@ -1,0 +1,1 @@
+Artículo 1. Se modifican los artículos 5, 7, 12 y 15 del Decreto No. 85-11 del 24 de febrero de 2011, que establece el Reglamento para la Seguridad y Protección contra Incendios, para que en lo adelante se lean de la manera siguiente:
