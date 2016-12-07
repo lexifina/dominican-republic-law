@@ -1,0 +1,1 @@
+ARTÍCULO 29. El CONADIS, conjuntamente con el MAP, el Ministerio de la Presidencia (MIPRE) y el Ministerio de Economía, Planificación y Desarrollo (MEPyD), elaborará el reglamento para la creación y funcionamiento del Centro de Empleos Protegidos por iniciativa del Estado, en un plazo no mayor de dieciocho (18) meses contado a partir de la entrada en vigencia presente Reglamento.

@@ -1,0 +1,3 @@
+ARTÍCULO 51. Las instituciones responsables de las políticas sociales del Estado, como el Gabinete de Políticas Sociales, el Plan Social de la Presidencia, la Dirección de Programas Especiales de la Presidencia (DIGEPEP), así como las instituciones del Sistema Dominicano de Seguridad Social (SDSS) y el Despacho de la Primera Dama, entre otras, en coordinación con el CONADIS, incluirán en sus programas y planes a las personas con discapacidad y a sus familias, tomando en cuenta que tener una condición de discapacidad es un factor de vulnerabilidad.
+
+PÁRRAFO. En los referidos planes y programas se deberán introducir indicadores que midan su impacto en las personas con discapacidad y sus familias, de acuerdo con la normativa vigente.
