@@ -1,0 +1,1 @@
+ARTÍCULO 76. El Directorio Nacional podrá invitar a sus sesiones, a solicitud del director ejecutivo y/o del presidente, otras instituciones públicas que tengan responsabilidad en la ejecución de políticas públicas destinadas a la inclusión plena de las personas con discapacidad.

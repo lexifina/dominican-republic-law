@@ -1,0 +1,1 @@
+ARTÍCULO 63. Las organizaciones religiosas, en coordinación con el CONADIS, procurarán la adecuación de los lugares de culto y el acceso a la comunicación, de acuerdo con la Norma Nacional de Accesibilidad Universal.
