@@ -1,0 +1,3 @@
+Artículo 5. Colocaciones dentro del ejercicio presupuestario. El monto aprobado por esta ley deberá ser colocado dentro del ejercicio presupuestario 2017, de acuerdo con la programación que al respecto disponga el Ministro de Hacienda, a propuesta de la Dirección General de Crédito Público.
+
+Párrafo: En caso de que al cierre del ejercicio presupuestario 2017 exista un remanente de deuda pública por colocar, previo a su utilización, se deberá solicitar la autorización de colocación al Poder Legislativo, en el Presupuesto General del Estado del ejercicio presupuestario que corresponda.
