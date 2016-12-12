@@ -1,0 +1,3 @@
+Artículo 42.- Los Ayuntamientos de los Municipios y el Ayuntamiento del Distrito Nacional, deberán remitir a la Dirección General de Presupuesto, a la Cámara de Cuentas, la Contraloría General de la República, la Dirección General de Contabilidad Gubernamental y al Ministerio de Economía, Planificación y Desarrollo, las informaciones mensuales relativas a la ejecución y evaluación de sus respectivos presupuestos, a más tardar 15 días después del cierre de cada trimestre.
+
+Párrafo: El incumplimiento a la disposición del presente artículo determinará la suspensión de la transferencia de recursos hasta tanto remitan las referidas informaciones.
