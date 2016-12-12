@@ -1,0 +1,1 @@
+Artículo 4. Modalidad de colocación. El monto de la emisión y colocación de los valores, que se aprueba mediante la presente ley, estarán determinados por la modalidad de colocación que establezca el Ministro de Hacienda.
