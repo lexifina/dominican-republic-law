@@ -1,0 +1,3 @@
+Artículo 18.- Se autoriza al Poder Ejecutivo ajustar en un monto inferior, en el Presupuesto General del Estado 2017, los porcentajes que las leyes especializan para distintos fines.
+
+Párrafo : La medida adoptada en el artículo precedente se aplicará a las siguientes instituciones: Presidencia de la República (artículos 32 y 33 de la Ley No. 423-06), Junta Central Electoral, Congreso Nacional, Poder Judicial, Procuraduría General de la República, Cámara de Cuentas, Universidad Autónoma de Santo Domingo (UASD), Ayuntamientos del país, Ministerio de la Juventud, Consejo Nacional para la Niñez y la Adolescencia (CONANI), Dirección General de Aduanas y a la Dirección General de Impuestos Internos.
