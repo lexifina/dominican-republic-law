@@ -1,0 +1,19 @@
+Ley No. 690-16 que aprueba el Presupuesto General del Estado para el año 2017. G. O. No. 10865 del 12 de diciembre de 2016.
+
+EL CONGRESO NACIONAL En Nombre de la República
+
+Ley No. 690-16
+
+VISTO: El Artículo 93, Numeral I, Literal i), de la Constitución de la República.
+
+HA DADO LA SIGUIENTE LEY:
+
+DE PRESUPUESTO GENERAL DEL ESTADO PARA EL AÑO 2017 CONSTITUIDO POR LOS TÍTULOS I, II, III Y IV:
+
+TÍTULO I DISPOSICIONES GENERALES PARA EL PRESUPUESTO
+
+DEL GOBIERNO CENTRAL
+
+CAPÍTULO I
+
+INGRESOS, GASTOS Y FINANCIAMIENTO DEL GOBIERNO CENTRAL
