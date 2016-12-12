@@ -1,0 +1,1 @@
+Artículo 46. - Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a colocar el remanente de los bonos de Deuda Administrativa aprobados mediante la Ley No. 193-11 y sus modificaciones, por un monto de Quinientos Ochenta y Nueve Millones, Doscientos Cinco Mil Pesos (RD$589,205,000), en el ejercicio fiscal 2017.
