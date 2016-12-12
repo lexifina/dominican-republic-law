@@ -1,0 +1,5 @@
+Artículo 14.- Durante el ejercicio fiscal 2017 el Ministerio de Hacienda queda facultado para ordenar pagos con cargo a los presupuestos de las instituciones del Gobierno Central, con la finalidad de cancelar el pago de la prestación de servicios de energía eléctrica, agua y teléfono. Para estos propósitos se aplicará lo dispuesto en el Reglamento de Aplicación de la Ley No. 423-06, Decreto No. 492-07, del 30 de agosto de 2007.
+
+Párrafo I: En el caso de las Instituciones Descentralizadas Autónomas no Financieras que reciban transferencias del Gobierno Central, el Ministerio de Hacienda queda facultado para realizar el pago de la prestación de servicios de energía eléctrica, agua y teléfono, afectando el monto de la transferencia otorgada según el Presupuesto General del Estado.
+
+Párrafo II: El Ministerio de Hacienda realizará las gestiones con los proveedores de los servicios de energía eléctrica, agua y teléfono para establecer los consumos de dichos servicios de acuerdo con las características de funcionamiento de cada institución, se incluye en esta medida los servicios de energía eléctrica que se califican como “energía no cortable”.
