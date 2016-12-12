@@ -1,0 +1,1 @@
+Artículo 51.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incorporar en el Presupuesto General del Estado 2017, las operaciones de crédito público detalladas en los artículos 45, 46, 48, 49 y 50 con sus numerales, de la presente ley.
