@@ -1,0 +1,1 @@
+Artículo 22.- Los ingresos de captación directa que realicen los Ministerios y sus dependencias, en cumplimiento de leyes, decretos y disposiciones administrativas, serán depositados en “sub cuentas de disponibilidad” de la Cuenta Única del Tesoro, tal como se establece en la Ley No. 567-05, de la Tesorería Nacional.
