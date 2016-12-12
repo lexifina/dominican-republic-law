@@ -1,0 +1,3 @@
+Artículo 8.- El detalle de las apropiaciones presupuestarias consignadas en el Cuadro Número 4, del Artículo 7, se realizará mediante la Distribución Administrativa del Presupuesto, de acuerdo a lo establecido en el Artículo 43 de la Ley No. 423-06.
+
+Párrafo: La Dirección General de Presupuesto efectuará la Distribución Administrativa de las apropiaciones presupuestarias aprobadas en la presente ley para el Gobierno Central, en consulta con los respectivos organismos y sugerirá las apropiaciones detalladas de acuerdo a la siguiente estructura presupuestaria: Estructura Programática, Función, Objeto, Cuenta, Subcuenta, Auxiliar, Fuente de Financiamiento, Organismo Financiador y Ubicación Geográfica.
