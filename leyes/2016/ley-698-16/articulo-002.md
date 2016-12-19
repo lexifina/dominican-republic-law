@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre “Carretera Los Restauradores” el tramo vial que inicia en el cruce de Jaibón, municipio de Mao, provincia Valverde, hasta el cruce Los Tomines, del municipio de San Ignacio de Sabaneta, provincia Santiago Rodríguez.
