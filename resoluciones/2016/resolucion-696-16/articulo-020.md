@@ -1,0 +1,13 @@
+ARTÍCULO 20: PERÍODO DE GRACIA PARA LA APLICACIÓN DEL ENTENDIMIENTO RELATIVO A LAS NORMAS Y PROCEDIMIENTOS POR
+
+LOS QUE SE RIGE LA SOLUCIÓN DE DIFERENCIAS
+
+1. Durante un período de dos años después de la entrada en vigor del presente Acuerdo, las disposiciones de los artículos XXII y XXIII del GATT de 1994, desarrolladas y aplicadas por el Entendimiento relativo a las normas y procedimientos por los que se rige la solución de diferencias, no se aplicarán a la solución de diferencias contra un país en desarrollo Miembro en relación con ninguna de las disposiciones que ese Miembro haya designado para su inclusión en la categoría A.
+
+2. Durante un período de seis años después de la entrada en vigor del presente Acuerdo, las disposiciones de los artículos XXII y XXIII del GATT de 1994, desarrolladas y aplicadas por el Entendimiento relativo a las normas y procedimientos por los que se rige la solución de diferencias, no se aplicarán a la solución de diferencias contra un país menos adelantado Miembro en relación con ninguna de las disposiciones que ese Miembro haya designado para su inclusión en la categoría A.
+
+3. Durante un período de ocho años después de que un país menos adelantado Miembro aplique una disposición de la categoría B o C, las disposiciones de los artículos XXII y XXIII del GATT de 1994, desarrolladas y aplicadas por el Entendimiento relativo a las normas y procedimientos por los que se rige la solución de diferencias, no se aplicarán a la solución de diferencias contra ese país menos adelantado Miembro en relación con esa disposición.
+
+4. No obstante el período de gracia para la aplicación del Entendimiento relativo a las normas y procedimientos por los que se rige la solución de diferencias, antes de presentar una solicitud de celebración de consultas de conformidad con el Artículo XXII ó XXIII del GATT de 1994, y en todas las etapas de los procedimientos de solución de diferencias con respecto a una medida de un país menos adelantado Miembro, todo Miembro dará una consideración particular a la situación especial de los países menos adelantados Miembros. En este sentido, los Miembros ejercerán la debida moderación al plantear cuestiones en el marco del Entendimiento relativo a las normas y procedimientos por los que se rige la solución de diferencias concernientes a países menos adelantados Miembros.
+
+5. Durante el período de gracia concedido en virtud del presente artículo, cada Miembro dará, previa solicitud, a los demás Miembros oportunidades adecuadas para celebrar debates con respecto a cualquier cuestión relativa a la aplicación del presente Acuerdo.
