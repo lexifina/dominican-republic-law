@@ -1,0 +1,5 @@
+ARTÍCULO 52. REGISTRO DE ACTOS DELICTIVOS CONTRA LA SEGURIDAD DE LA AVIACIÓN CIVIL. Toda información sobre actos que atenten contra la seguridad de la aviación civil, recibida por el CESAC, debe constar en un registro destinado a tales fines.
+
+PÁRRAFO I. En dicho registro debe constar el día, la hora, el medio por el cual se obtuvo la información, el nombre y las generales de la persona que ofrece la información y del funcionario que la recibe, así como cualquier otra información necesaria para individualizar el registro.
+
+PÁRRAFO II. En caso de que la información sea recibida de manera presencial, el informante firmará el acta que levante el miembro o funcionario del CESAC con la denuncia correspondiente. Es obligación de todos los miembros o funcionarios del CESAC, y de todas las personas físicas que obtengan conocimiento de actos que atenten contra la seguridad aeroportuaria y de la aviación civil, de informar dicha situación a la autoridad competente. En el caso de las personas que laboren en el CESAC dicha información debe ser comunicada a la máxima autoridad de la institución presente, conforme la cadena de mando del CESAC.

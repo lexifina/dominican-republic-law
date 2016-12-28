@@ -1,0 +1,5 @@
+ARTÍCULO 28. La comprobación de los hechos o conductas que constituyan una falta de acuerdo a las disposiciones de la Ley núm. 188-11, sus programas y reglamentos, estará a cargo del miembro o funcionario del CESAC en servicio o que en el ejercicio de sus funciones se percate de la falta, el cual seguirá los procedimientos establecidos a fines de documentar la falta, observando el debido proceso de ley para garantizar un procedimiento imparcial y el ejercicio del derecho a la defensa que posee toda persona que está siendo investigada, conforme lo establece la Constitución de la República.
+
+PÁRRAFO I. Los funcionarios o miembros del CESAC, que en el ejercicio de sus funciones detecten conductas o hechos que constituyan una falta administrativa de acuerdo a la Ley núm.188-11, podrán requerir una o más medidas correctivas, cuyo incumplimiento constituirá una nueva falta.
+
+PÁRRAFO II. La Dirección General del CESAC, a través de la Dirección Jurídica, determinará y aplicará las sanciones administrativas resultantes de la comisión de faltas previstas en la Ley núm. 188-11, sus programas y reglamentos.
