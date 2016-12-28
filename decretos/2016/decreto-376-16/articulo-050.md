@@ -1,0 +1,3 @@
+ARTÍCULO 50. INTERVENCIÓN DE LAS AUTORIDADES DEL ESTADO. Para los casos de persecución de crímenes y delitos que atenten contra la seguridad aeroportuaria y de la aviación civil, el Director General del CESAC puede requerir el auxilio de otros organismos del Estado o dependencias gubernamentales que velan por la seguridad nacional.
+
+PÁRRAFO. El Director General del CESAC debe acudir al Ministerio Público, o a las autoridades judiciales correspondientes, para que se tomen las medidas que no estén dentro de la competencia del CESAC, a fin de impedir la comisión de actos que puedan poner en peligro la seguridad aeroportuaria y de la aviación civil, salvo el caso de flagrancia.
