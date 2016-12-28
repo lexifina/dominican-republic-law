@@ -1,0 +1,1 @@
+Artículo 1.- Se reconoce la disminución de los ingresos probables aprobados en la Ley de Presupuesto General del Estado para el Ejercicio Fiscal 2016, por un monto de Siete Mil Ciento Cincuenta y Dos Millones, Seiscientos Cuarenta Mil Pesos (RD$7,152,640,000.00).
