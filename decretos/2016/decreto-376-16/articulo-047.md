@@ -1,0 +1,5 @@
+ARTÍCULO 47. INFORMACIÓN DE INVESTIGACIÓN AL MINISTERIO PÚBLICO. Los funcionarios o miembros competentes del CESAC deben, a través de la Dirección General del CESAC, informar al Ministerio Público sobre las diligencias preliminares de la investigación, dentro de las setenta y dos (72) horas. En el caso de que se haya procedido a un arresto o detención, el plazo se reduce a veinticuatro (24) horas, en virtud de lo establecido en el Artículo 61 de la Ley núm. 188-11.
+
+PÁRRAFO I. A los fines de documentar las diligencias, es suficiente con asentar en un acta única, en la cual se asentará, con la mayor exactitud posible, las informaciones relevantes para la investigación, y se dejará constancia de las instrucciones recibidas del Ministerio Público y, en su caso, autorizaciones de los jueces.
+
+PÁRRAFO II. El informe debe ser firmado por quien dirige la investigación y, en lo posible, por las personas que intervienen en los actos o que proporcionen alguna información. Si el defensor participa en alguna diligencia, se hace constar y se le solicita que firme; si no accede a firmar se hace mención de esta circunstancia, lo que no invalida el acta.
