@@ -1,0 +1,1 @@
+ARTÍCULO 20. Quienes cometan una de las faltas calificadas y tipificadas por el Artículo 45 de la Ley núm. 188-11, como graves, serán sancionados con una multa impuesta por el CESAC de veintiuno (21) a cincuenta (50) salarios mínimos del sector público nacional, cuantificada de conformidad con los criterios definidos anteriormente.

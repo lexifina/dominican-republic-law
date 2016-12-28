@@ -1,0 +1,3 @@
+ARTICULO 59. Los miembros o funcionarios del CESAC que procedan al arresto deberán levantar un acta del mismo la cual se remitirá a la autoridad judicial competente. Dicha acta deberá dar constancia del lugar, día y hora del arresto, la orden o circunstancia en que ocurre, los funcionarios o miembros responsables de la ejecución y del cumplimiento de los principios básicos de actuación establecidos en el Artículo 58 de la Ley núm. 188-11. La Dirección General del CESAC podrá mediante Directiva de Seguridad, establecer los modelos de formularios pertinentes a estos fines, así como los de cualquier acta que deba prepararse al amparo de las disposiciones de la Ley núm. 188-11.
+
+CAPÍTULO III DE LA INCAUTACIÓN DE OBJETOS
