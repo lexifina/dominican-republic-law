@@ -1,0 +1,1 @@
+ARTICULO 74. Todos los miembros del Comité de Seguridad y Defensa del Espacio Aéreo deben proporcionar los recursos materiales y humanos necesarios para mantener una buena comunicación e intercambio de información, a fin de garantizar una efectiva vigilancia y control del espacio aéreo en caso de emergencia.
