@@ -1,0 +1,1 @@
+ARTÍCULO 10. DE LA COMUNICACIÓN CON LA OACI. El CESAC, a través de su Dirección General, mantendrá una comunicación constante y directa con la OACI respecto de las necesidades del sistema de seguridad de la aviación civil de la República Dominicana, incluyendo lo relativo a la instrucción y otros aspectos de asistencia técnica.
