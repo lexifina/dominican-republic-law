@@ -1,0 +1,1 @@
+ARTÍCULO 1. OBJETO. El objeto de este Reglamento es implementar y facilitar la aplicación del marco normativo establecido mediante la Ley núm. 188-11, sobre Seguridad Aeroportuaria y de la Aviación Civil, promulgada el 16 de julio de 2011 y publicada en la Gaceta Oficial núm. 10628, del 22 de julio de 2011.
