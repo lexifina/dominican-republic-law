@@ -1,0 +1,1 @@
+ARTÍCULO 80. DISPOSICIÓN DEROGATORIA. El presente Reglamento deroga todas las disposiciones reglamentarias anteriores al mismo en todos aquellos aspectos en los cuales le sean contrarias. Todas las disposiciones que se refieran al CESAC, y que no hayan sido expresa o implícitamente derogadas, en lo adelante se entenderá que se refieren al CESAC.
