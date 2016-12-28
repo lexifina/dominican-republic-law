@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se extienden hasta el 11 de febrero de 2017 las declaratorias de emergencia nacional dispuestas mediante los decretos núm. 340-16, del 11 de noviembre de 2016, núm. 341-16, del 14 de noviembre de 2016, núm. 342-16, del 14 de noviembre de 2016, núm. 344-16, del 18 de noviembre de 2016 y núm. 346-16, del 24 de noviembre de 2016.
