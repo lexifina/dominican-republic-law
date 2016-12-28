@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto dotar a la provincia Dajabón de un Tribunal de Tierras de Jurisdicción Original, que supla las necesidades de los habitantes de los diferentes municipios de la provincia en materia inmobiliaria.
