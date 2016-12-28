@@ -1,0 +1,1 @@
+Artículo 2.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incrementar las apropiaciones presupuestarias establecidas en la Ley de Presupuesto General del Estado del presente año 2016, por un monto de Cuatro Mil Seiscientos Cincuenta Millones de Pesos (RD$4,650,000,000.00), para ser transferidos al sector eléctrico.
