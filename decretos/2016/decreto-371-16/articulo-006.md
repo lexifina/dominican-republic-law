@@ -1,0 +1,3 @@
+Artículo 6. El Ministerio de Hacienda registrará los pensionados y jubilados beneficiarios del Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Sector Salud ante la Tesorería de la Seguridad Social (TSS), la cual emitirá mensualmente las facturas correspondientes a la cotización de dichos afiliados en función del per capita establecido por la Superintendencia de Salud y Riesgos Laborales (SISALR1L).
+
+Párrafo: La Tesorería de la Seguridad Social (TSS) informará mensualmente a la Superintendencia de Salud y Riesgos Laborales (SISALR1L) sobre el recaudo y la dispersión correspondiente al Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Sector Salud.
