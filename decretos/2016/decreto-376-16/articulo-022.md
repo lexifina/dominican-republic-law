@@ -1,0 +1,1 @@
+ARTÍCULO 22. Quienes cometan una de las faltas calificadas y tipificadas por el Artículo 44 de la ley como moderadas, serán sancionadas por el CESAC con el pago de una multa de once (11) a veinte (20) salarios mínimos del sector público nacional, cuantificada de conformidad con los criterios definidos anteriormente.

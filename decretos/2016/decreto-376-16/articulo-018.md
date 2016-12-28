@@ -1,0 +1,1 @@
+ARTÍCULO 18. De acuerdo a lo dispuesto en el Artículo 42 de La Ley núm.188-11, las faltas se clasifican en leves, moderadas y graves, y sus sanciones se establecen de conformidad con lo establecido en los artículos 43, 44 y 45 de la referida ley, respectivamente.
