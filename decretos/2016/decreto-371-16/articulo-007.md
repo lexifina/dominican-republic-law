@@ -1,0 +1,3 @@
+Artículo 7. La Superintendencia de Salud y Riesgos Laborales (SISALRIL) tendrá a su cargo supervisar la entrega oportuna de la cobertura de salud a los beneficiarios del presente Plan Especial de Servicios de Salud Transitorio para Pensionados y Jubilados del Sector Salud, así como el pago puntual de la Tesorería de la Seguridad Social (TSS) a la Administradora de Riesgos de Salud (ARS) que corresponda y de éstas a las Prestadoras de Servicios de Salud (PSS) contratadas.
+
+Párrafo. La SISALRIL emitirá las resoluciones correspondientes para establecer los mecanismos que regulen y permitan el adecuado funcionamiento del Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Sector Salud.
