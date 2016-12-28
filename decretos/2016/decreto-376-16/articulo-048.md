@@ -1,0 +1,1 @@
+ARTÍCULO 48. OBTENCIÓN Y PROTECCIÓN DE LAS PRUEBAS. Los funcionarios o miembros del CESAC deben practicar las diligencias preliminares dirigidas a obtener y asegurar los elementos de prueba, evitar la fuga u ocultamiento de los sospechosos, recibir las declaraciones de las personas presentes e impedir que el hecho produzca consecuencias ulteriores.
