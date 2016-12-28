@@ -1,0 +1,3 @@
+ARTÍCULO 54. En el caso de que producto de la comisión de un acto de interferencia ilícita sea necesaria la detención de uno o más miembros de la tripulación de una aeronave, la autoridad que efectúe el procedimiento debe tomar de inmediato las medidas necesarias para determinar a la brevedad posible si procede o no la continuación del vuelo, previa autorización del Director General del CESAC y en coordinación con las autoridades competentes del IDAC.
+
+PÁRRAFO. En este sentido, el miembro o funcionario que realice la detención deberá levantar un acta o informe, con una relación circunstanciada de los hechos, autores, presuntas víctimas y demás elementos probatorios.
