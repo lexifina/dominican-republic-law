@@ -1,0 +1,1 @@
+Artículo 1: El Premio Nacional de Literatura creado mediante el Decreto número 423-89 del 27 de octubre de 1989, consistirá en lo adelante en un premio de un millón de pesos dominicanos (RD$1,000,000.00) y un diploma que concederán anualmente el Ministerio de Cultura y la Fundación Corripio, Inc.
