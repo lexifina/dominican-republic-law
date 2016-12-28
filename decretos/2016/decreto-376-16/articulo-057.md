@@ -1,0 +1,1 @@
+ARTICULO 57. Arresto con Orden Judicial. Los funcionarios o miembros del CESAC deben proceder al arresto de una persona cuando una orden judicial así lo ordene, de conformidad a lo establecido en el Código Procesal Penal, y cuando ésta se encontrare dentro del perímetro de un aeropuerto bajo el control del CESAC.
