@@ -1,0 +1,1 @@
+ARTÍCULO 45. SIMPLICIDAD Y GRATUIDAD. Los actos, actuaciones y trámites para la interposición del recurso de reconsideración y del recurso jerárquico dentro de las respectivas instituciones, estarán libres de costos.
