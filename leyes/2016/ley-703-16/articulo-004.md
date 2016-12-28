@@ -1,0 +1,1 @@
+Artículo 4.- Asiento del Tribunal de Tierras de Jurisdicción Original. El asiento del Tribunal de Tierras de Jurisdicción Original de la provincia Dajabón está ubicado en la Ciudad Dajabón, cabecera de la provincia Dajabón.
