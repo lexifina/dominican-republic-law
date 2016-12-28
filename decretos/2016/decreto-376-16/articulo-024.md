@@ -1,0 +1,1 @@
+ARTÍCULO 24. Quienes cometan una de las faltas calificadas y tipificadas por el Artículo 43 de la ley como Leves, serán sancionadas por el CESAC con una multa de uno (1) a diez (10) salarios mínimos del sector público nacional, cuantificada de conformidad con los criterios definidos anteriormente.
