@@ -1,0 +1,3 @@
+ARTÍCULO 35. Las personas físicas o jurídicas a las cuales se les hayan aplicado sanciones pecuniarias de acuerdo a lo establecido en la Ley núm. 188-11, y en el presente Reglamento, deberán efectuar el pago de la misma mediante cheque certificado dirigido al Tesorero Nacional para ser depositado en la Cuenta del Tesoro Nacional en el Banco de Reservas de la República Dominicana, destinada al fomento y desarrollo de la seguridad de la aviación civil. Dicho pago debe ser ejecutado en un plazo no mayor de treinta (30) días hábiles contado a partir de la notificación de la sanción, y la constancia del pago deberá ser depositada en la Dirección Jurídica del CESAC, para sus registros.
+
+CAPÍTULO V PRESCRIPCIÓN DE LA FALTA ADMINISTRATIVA
