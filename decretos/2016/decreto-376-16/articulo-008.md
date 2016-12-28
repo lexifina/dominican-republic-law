@@ -1,0 +1,1 @@
+ARTÍCULO 8. DE LA COOPERACIÓN CON OTROS ESTADOS. La República Dominicana, a través del CESAC, cooperará con otros Estados, cuando sea necesario, en la preparación e intercambio de información relativa al PNSAC, PNISAC y PNCCSAC.
