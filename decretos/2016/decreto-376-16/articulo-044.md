@@ -1,0 +1,1 @@
+ARTÍCULO 44. Vencido el plazo de quince (15) días hábiles y el CESAC y la JAC no se hayan pronunciado sobre los recursos de reconsideración y jerárquico, respectivamente, el agraviado podrá incoar un amparo de cumplimiento ante el Tribunal Superior Administrativo.
