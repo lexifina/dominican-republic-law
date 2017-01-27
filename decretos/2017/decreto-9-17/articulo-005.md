@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se instruye al Programa de Medicamentos Esenciales y Apoyo Logístico (PROMESE CAL) a realizar la coordinación necesaria con el Servicio Nacional de Salud para el suministro de los medicamentos y productos sanitarios requeridos por las dependencias del Instituto Dominicano de Seguros Sociales (IDSS).
