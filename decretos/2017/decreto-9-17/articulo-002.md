@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Dirección General del Servicio Nacional de Salud, en coordinación con la Dirección General del Instituto Dominicano de Seguros Sociales (IDSS), adoptará las medidas correspondientes a fin de que el proceso de integración funcional garantice la continuidad de la prestación de servicios de salud a la población.
