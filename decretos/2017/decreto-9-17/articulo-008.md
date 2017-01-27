@@ -1,0 +1,1 @@
+ARTÍCULO 8. Envíese, para fines de cumplimiento, al Instituto Dominicano de Seguros Sociales (IDSS), Servicio Nacional de Salud, Seguro Nacional de Salud (SENASA), Ministerio de Hacienda, Ministerio de Administración Pública, Dirección General de Presupuesto, Contraloría General de la República y Tesorería Nacional.
