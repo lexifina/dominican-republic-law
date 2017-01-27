@@ -1,0 +1,1 @@
+ARTÍCULO 3.- La Comisión deberá rendir un informe al país a la mayor brevedad posible sobre los resultados de su investigación y poner a disposición del Ministerio Público cualquier información relevante que pudiese obtener que comprometa la responsabilidad penal de cualquier funcionario o persona particular.
