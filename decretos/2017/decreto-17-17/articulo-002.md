@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para conmemorar esta importante efeméride nacional con el mayor esplendor posible, la Comisión Nacional para la Conmemoración del Natalicio de Francisco del Rosario Sánchez preparará, organizará y coordinará los actos y festejos apropiados, así como las publicaciones necesarias que versen sobre la vida y obra política del insigne patricio.
