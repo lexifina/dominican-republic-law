@@ -1,0 +1,1 @@
+Artículo 15. Coordinación de la aplicación. El Ministerio de Hacienda, en su calidad de órgano rector de las finanzas públicas, coordinará la aplicación de las instrucciones contenidas en este decreto y dictará las directivas complementarias que estime pertinentes para su eficaz cumplimiento.
