@@ -1,0 +1,1 @@
+Artículo 9. Competencia en materia de financiamiento. El Ministerio de Hacienda es el único órgano responsable de regular y conducir los procesos de autorización, negociación y contratación de préstamos o emisión y colocación de títulos y valores, por lo que ningún órgano o ente sujeto a este decreto podrá gestionar o realizar operaciones de financiamiento.
