@@ -1,0 +1,3 @@
+Artículo 2. Ámbito. Las instrucciones contenidas en este decreto son de aplicación obligatoria a todos los entes y órganos que conforman la Administración Pública Central, desconcentrada y organismos autónomos y descentralizados, incluyendo las entidades que conforman el Sistema Dominicano de la Seguridad Social.
+
+Párrafo. No estarán sujetos a este decreto los entes que en la Ley núm. 423-06, Orgánica de Presupuesto para el Sector Público, se denominan empresas públicas financieras y no financieras, así como a los entes que, según lo establece el Artículo 199 de la Constitución, integran la administración local, conformada por el Distrito Nacional, los municipios y los distritos municipales.
