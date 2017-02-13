@@ -1,0 +1,5 @@
+Artículo 3. Disponibilidad de apropiación presupuestaria. Los órganos y entes públicos sujetos a las instrucciones contenidas en este decreto no iniciarán procesos de compras o contrataciones de bienes, servicios, obras y concesiones, ni de transferencias al sector privado, sin contar con el “Certificado de apropiación presupuestaria” donde conste la existencia de balance suficiente en la cuenta presupuestaria que corresponda, por el monto total del egreso previsto.
+
+Párrafo I: En los casos en que las compras o contrataciones impliquen compromisos con una duración superior a un ejercicio presupuestario se registrará el monto total a comprometer en el Portal Transaccional. La Dirección General de Presupuesto tomará en cuenta la proyección de gastos a devengar en los ejercicios subsiguientes para la formulación de los presupuestos correspondientes.
+
+Párrafo II: En el caso de proyectos de inversión a ser financiados mediante operaciones de crédito público, no podrá expedirse el “Certificado de apropiación presupuestaria” referido en el presente artículo, sin la previa coordinación de disponibilidad de financiamiento con la Dirección General de Crédito Público.
