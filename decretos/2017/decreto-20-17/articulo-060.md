@@ -1,0 +1,1 @@
+ARTÍCULO 60. Notificación al Deudor. Cuando se trate de una solicitud de Reestructuración iniciada por uno o más Acreedores, él o los peticionantes deberán notificar al Deudor por acto de alguacil la decisión de admisión de la solicitud por el Tribunal, dentro de un plazo máximo de tres (3) días hábiles.
