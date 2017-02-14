@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. La presente ley tiene por objeto designar con el nombre de “Carlos Morales Troncoso” el puente sobre el río Chavón, que forma parte de las obras que componen la Autopista del Coral y que enlaza la provincia La Romana con la provincia La Altagracia.
