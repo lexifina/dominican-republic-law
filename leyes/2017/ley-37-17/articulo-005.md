@@ -1,0 +1,1 @@
+Artículo 5.- Organización Interna del Ministerio de Industria, Comercio y Mipymes. La organización interna del Ministerio de Industria, Comercio y Mipymes será establecida conforme a los principios y disposiciones que rigen la Administración Pública.
