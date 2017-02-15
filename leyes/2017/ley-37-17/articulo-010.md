@@ -1,0 +1,1 @@
+Artículo 10.- Potestad sancionadora. El Ministerio de Industria, Comercio y Mipymes (MICM) tiene la facultad para la imposición de sanciones administrativas previamente cuantificadas y tipificadas basadas en la ley y en los reglamentos emitidos por el MICM, observando las garantías procesales establecidas en las leyes y en la Constitución de la República Dominicana.
