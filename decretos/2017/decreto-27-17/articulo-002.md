@@ -1,0 +1,1 @@
+ARTÍCULO 2. La ZONA FRANCA INDUSTRIAL LUPERÓN VERDE estará ubicada en una porción de terreno con un área de 27,097.25 metros cuadrados, dentro del ámbito de la Parcela núm. 30-H, del D.C. núm. 07, municipio Luperón, provincia Puerto Plata, Rep. Dom.
