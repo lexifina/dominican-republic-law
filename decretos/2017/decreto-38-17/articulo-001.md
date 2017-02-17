@@ -1,0 +1,3 @@
+Artículo 1. Se aprueba el “Plan para la Puesta en Valor y Gestión Sostenible del Parque Histórico La Isabela”, realizado con los auspicios y bajo la dirección del Ministerio de Cultura, la Dirección Nacional de Patrimonio Monumental y la Agencia Española de Cooperación Internacional (AECI), el cual será implementado tomando en cuenta los siguientes ejes estratégicos:
+
+1. Rehabilitación y puesta en valor del Parque Histórico La Isabela. 2. Gestión del sitio arqueológico. 3. Gestión del ambiente natural. 4. Gestión administrativa del Parque Histórico La Isabela. 5. Implicación de la comunidad hacia el desarrollo sostenible.
