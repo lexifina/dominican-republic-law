@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Poder Ejecutivo rendirá informes periódicos al Congreso Nacional sobre las medidas adoptadas para la realización de las labores de reparación, construcción y reconstrucción señaladas en el artículo precedente, así como del progreso de dichos trabajos, conforme a lo dispuesto en el numeral 2 del Artículo 266 de la Constitución.
