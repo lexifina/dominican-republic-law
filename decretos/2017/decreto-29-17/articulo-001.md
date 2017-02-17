@@ -1,0 +1,5 @@
+Artículo 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano José Pérez, por motivo de los cargos que se le imputan en la Acusación Formal núm. 12:11-CR-00221-JCJ, del 12 de abril de 2011, emitida por el Tribunal de Distrito de los Estados Unidos Distrito Este de Pensilvania, el cual es el siguiente:
+
+Cargo uno: confabulación para hacerle fraude a los Estados Unidos con respecto a reclamaciones, en violación de la Sección 286 del Título 18 del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano José Pérez, bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
