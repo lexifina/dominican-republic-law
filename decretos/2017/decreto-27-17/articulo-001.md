@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la Zona Franca Industrial que se denominará ECOGREEN FREE ZONE PARK, S. R. L. bajo la administración técnica y operativa de la empresa ECOGREEN FREE ZONE PARK, S. R. L., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90 del 15 de enero de 1990.
