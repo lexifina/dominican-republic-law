@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Parque Industrial que se denominará ZONA FRANCA INDUSTRIAL RIOSUR, bajo la administración técnica y operativa de la compañía COMERCIAL RIOSUR, S. R. L., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, sobre Zonas Francas de Exportación, del 15 de enero de 1990.
