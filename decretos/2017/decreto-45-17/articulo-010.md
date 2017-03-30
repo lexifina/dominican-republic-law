@@ -1,0 +1,1 @@
+ARTÍCULO 10. Envíese al Ministerio de Interior y Policía, al Consejo Superior Policial, al Ministerio de Hacienda, a la Dirección General de Bienes Nacionales, al Ministerio de la Presidencia, al Instituto de Desarrollo y Crédito Cooperativo y al Ministerio de Educación, para los fines correspondientes.
