@@ -1,0 +1,1 @@
+ARTÍCULO 3. La extensión territorial del referido Parque Industrial podrá ser extendida a solicitud de la operadora de dicho parque, previo cumplimiento de las disposiciones establecidas en la referida Ley núm. 8-90, para estos fines.
