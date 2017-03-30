@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el Decreto núm. 324-16 del 8 de noviembre de 2016, para que en lo adelante donde aparezca el nombre PARQUE INDUSTRIAL Y ZONA FRANCA SANTO DOMINGO, S. A., sea y se lea PARQUE INDUSTRIAL Y ZONA FRANCA COSTA AZUL, S. R. L.
