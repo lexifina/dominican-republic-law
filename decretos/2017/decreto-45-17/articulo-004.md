@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Instituto de Seguridad Social de la Policía se convierte en una Cooperativa de Ahorros y Servicios Múltiples de los Integrantes de la Policía Nacional en función a los lineamientos del Instituto de Desarrollo y Crédito Cooperativo (IDECOOP).
