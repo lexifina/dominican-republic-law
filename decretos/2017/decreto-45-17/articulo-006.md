@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se suprime la Comisión de Reforma de la Policía Nacional y sus funciones son asumidas por la Dirección de Planificación, Desarrollo y Cooperación existente en la estructura interna de la Policía Nacional.
