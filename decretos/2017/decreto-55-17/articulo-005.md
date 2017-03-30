@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se le otorga Poder Especial al Ministro de Industria y Comercio para que, en nombre y representación del Estado, suscriba con la compañía COMERCIAL RIOSUR, S. R. L., el contrato correspondiente que establezca las condiciones bajo las cuales se desarrollarán, operarán y regularán las relaciones y el manejo del Parque Industrial de Zonas Francas de Exportación.
