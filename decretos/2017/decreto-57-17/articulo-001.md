@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Parque Industrial ZONA FRANCA INDUSTRIAL TOBACCO LAND PARK, bajo la administración técnica y operativa de la empresa TOBACCO LAND PARK, S.R.L., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, sobre Zonas Francas de Exportación, del 15 de enero de 1990.
