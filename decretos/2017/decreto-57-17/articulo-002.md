@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Parque Industrial ZONA FRANCA INDUSTRIAL TOBACCO LAND PARK estará ubicado en una extensión territorial de ciento setenta y cinco mil novecientos dos punto cincuenta y un metros cuadrados (175,902.51 m²), dentro del ámbito de la parcela con Designación Catastral núm. 312538857839, Matrícula núm. 0200126872, del municipio y provincia Santiago, República Dominicana.
