@@ -1,0 +1,1 @@
+ARTÍCULO 3. La extensión territorial del referido parque ZONA FRANCA INDUSTRIAL TOBACCO LAND PARK, podrá ser extendida a solicitud de la operadora de dicho parque, previo cumplimiento de las disposiciones establecidas en la Ley núm. 8-90 del 15 de enero de 1990, para estos fines.
