@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las empresas que se establezcan en el Parque ZONA FRANCA INDUSTRIAL TOBACCO LAND PARK, una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de los incentivos y las exenciones contenidas en las leyes, los decretos y los reglamentos vigentes y en aquellos que pudiesen establecerse en el futuro.
