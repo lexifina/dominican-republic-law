@@ -1,0 +1,1 @@
+ARTÍCULO 5. Las empresas que se establezcan en “PUNTA CANA FREE ZONE”, una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de los incentivos y las exenciones contenidas en las leyes, los decretos y los reglamentos vigentes, y de aquellos que pudiesen establecerse en el futuro.
