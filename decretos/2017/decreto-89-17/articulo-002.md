@@ -1,0 +1,5 @@
+ARTÍCULO 2. Envíese al Ministerio de Defensa, para los fines correspondientes.
+
+DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los veinticuatro (24) días del mes de marzo del año dos mil diecisiete (2017), años 174 de la Independencia y 154 de la Restauración.
+
+DANILO MEDINA
