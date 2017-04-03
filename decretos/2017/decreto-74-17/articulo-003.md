@@ -1,0 +1,1 @@
+ARTÍCULO 3. La extensión territorial de la ZONA FRANCA INDUSTRIAL SAN JOSÉ DE OCOA podrá ser extendida a solicitud de la operadora de dicho parque, previo cumplimiento de las disposiciones establecidas para estos fines en la Ley núm. 8-90 del 15 de enero de 1990.
