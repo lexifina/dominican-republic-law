@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Mayor Piloto Ramón Israel Rodríguez Cruz, FARD, para que pueda aceptar y usar la Medalla “Honor al Mérito”, la cual fue otorgada por la Escuela Superior de Guerra de la FANB “Libertador Simón Bolívar”, de la República Bolivariana de Venezuela.
