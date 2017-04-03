@@ -1,0 +1,1 @@
+ARTÍCULO 5. Las condiciones bajo las cuales se desarrollará y operará dicha zona franca estarán contenidas en un contrato que deberá ser firmado entre el Estado dominicano y la empresa GLOBAL LOGISTICS SERVICES COMPANY CORP.
