@@ -1,0 +1,1 @@
+ARTÍCULO 2. La zona franca industrial DACAMI ZONA FRANCA INDUSTRIAL Y DE SERVICIOS estará ubicada en una porción de terreno con un área de treinta y tres mil doscientos veinte y dos metros cuadrados (33,222.00 m²) dentro del ámbito de la parcela núm. 002-7251 del Distrito Catastral núm. 15, municipio Moca, provincia Espaillat, República Dominicana.
