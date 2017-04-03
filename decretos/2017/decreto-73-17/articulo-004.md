@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las empresas que se establezcan en la ZONA FRANCA DE SERVICIOS LOGÍSTICOS DEL CARIBE, una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de los incentivos y exenciones contenidos en las leyes, decretos y reglamentos vigentes y en aquellos que pudiesen establecerse en el futuro.
