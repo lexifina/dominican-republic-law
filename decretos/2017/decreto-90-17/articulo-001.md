@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Segundo Teniente Alexander Figuereo Bello, P.N., para que pueda aceptar y usar la Medalla “Honor al Mérito Guardia Nacional Bolivariana”, en su Única Clase, la cual fue otorgada en la Escuela para Cadetes “Mayor General José Félix Hermida González” por la República Bolivariana de Venezuela.
