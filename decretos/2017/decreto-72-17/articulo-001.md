@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la zona franca industrial que se denominará DACAMI ZONA FRANCA INDUSTRIAL Y DE SERVICIOS, bajo la administración técnica y operativa de la empresa DACAMI LABELS INTERNATIONAL, S. R. L., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, sobre Zonas Francas de Exportación, del 15 de enero de 1990.
