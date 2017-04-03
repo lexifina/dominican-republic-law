@@ -1,0 +1,1 @@
+ARTÍCULO 2. La ZONA FRANCA INDUSTRIAL SAN JOSÉ DE OCOA estará ubicada en una porción de terreno con un área de trescientos catorce mil cuatrocientos treinta metros cuadrados (314,430.00 m²) dentro del ámbito de la parcela núm. 190 del Distrito Catastral núm. 2, municipio y provincia San José de Ocoa, República Dominicana.
