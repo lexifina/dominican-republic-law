@@ -1,0 +1,1 @@
+Artículo 1. Se concede por el término de dos (2) años una franquicia postal al Instituto para el Desarrollo del Noroeste (INDENOR), para el trámite exclusivo de las correspondencias concernientes a las actividades que desarrolla.
