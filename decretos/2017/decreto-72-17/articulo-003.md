@@ -1,0 +1,1 @@
+ARTÍCULO 3. La extensión territorial de DACAMI ZONA FRANCA INDUSTRIAL Y DE SERVICIOS podrá ser extendida a solicitud de la operadora de dicho parque, previo cumplimiento de las disposiciones establecidas para estos fines en la Ley núm. 8-90 del 15 de enero de 1990.
