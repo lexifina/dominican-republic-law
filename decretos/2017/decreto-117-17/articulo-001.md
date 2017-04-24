@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el numeral 27 del Artículo 1 del Decreto núm. 320-13, del 8 de noviembre de 2013, para que se lea de la manera siguiente:
+
+27. El inmueble identificado como parcela núm. 31548242726, con una extensión superficial de tres mil setecientos dieciocho punto diez metros cuadrados (3,718.10 m2), ubicado en el municipio Tenares, provincia Hermanas Mirabal, provisto del Certificado de Título Matricula núm. 1600004377, expedido a favor de PEDRO MATEO, FENELA ELIZABET SOTO, BIRGILIO CABRAL, ALTAGRACIA ÁLVAREZ, JOSÉ MARÍA CABRAL ANTIGUA y YOSELÍN DEL CARMEN MATEO por el Registrador de Títulos de Salcedo.
