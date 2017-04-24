@@ -1,0 +1,1 @@
+ARTÍCULO 2. Queda derogado el Artículo 10 del Decreto núm. 98-05 del 10 de febrero de 2005, mediante el cual fue designado el señor Jesús Rafael Mata Mercedes, como Tercer Secretario adscrito al Ministerio de Relaciones Exteriores (fallecido).
