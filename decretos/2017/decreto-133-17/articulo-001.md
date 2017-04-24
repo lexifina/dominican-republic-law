@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano Alex Carrasco (a) Alex Pérez, por motivo del cargo que se le imputa en el Acta de Acusación Formal núm. S4 05 Cr. 1085, emitida el 24 de enero de 2012 en el Tribunal de Distrito de los Estados Unidos, Distrito Sur de Nueva York, el cual es el siguiente:
+
+Cargo 1: Confabulación para distribuir y poseer con la intención de distribuir, una sustancia controlada (cocaína), en violación de las secciones 846, 841 (a)(1), y 841 (b)(1)(A), del Título 21 del Código de los Estados Unidos.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Alex Carrasco (a) Alex Pérez, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto a la infracción por la cual se dispone su extradición y deberá ser juzgado.
