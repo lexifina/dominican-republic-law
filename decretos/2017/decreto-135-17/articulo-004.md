@@ -1,0 +1,1 @@
+Artículo 4. Se instruye a la Alcaldía Municipal de Salcedo a operativizar la gestión del Parque Lineal Juana Núñez, estructurando y constituyendo los miembros representantes del patronato definido en el Artículo 3, con la asistencia técnica del Ministerio de Medio Ambiente y Recursos Naturales.
