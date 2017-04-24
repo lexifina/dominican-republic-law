@@ -1,0 +1,1 @@
+Artículo 4. Se deroga el numeral 10 del Artículo 1 del Decreto núm. 366-15, del 30 de octubre de 2015, que declaraba de utilidad pública la parcela núm. 311522720070, ubicada en el municipio y provincia Santiago, propiedad del señor Rafael Amado Sánchez Brea.
