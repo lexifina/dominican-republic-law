@@ -1,0 +1,1 @@
+ARTÍCULO 3. Queda derogado el Artículo 1 del Decreto núm. 564-05 del 11 de octubre de 2005, mediante el cual fue designado el señor Domingo De la Mota, como Consejero de la Embajada de la República Dominicana en Japón (fallecido).
