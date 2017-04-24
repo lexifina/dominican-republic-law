@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el Artículo 14 del Decreto núm. 1122-04 del 7 de septiembre de 2004, mediante el cual fue designada la señora Lourdes Félix Pérez, como Secretaria de Segunda Clase adscrita al Ministerio de Relaciones Exteriores (fallecida).
