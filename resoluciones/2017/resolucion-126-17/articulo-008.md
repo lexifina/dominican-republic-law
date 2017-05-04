@@ -1,0 +1,3 @@
+Artículo 8. Para el fortalecimiento de la democracia, las Partes reafirman su obligación de abstenerse de prestar apoyo político, militar, financiero o de cualquier otra índole, a individuos, agrupaciones, fuerzas irregulares o bandas armadas, que atenten contra la unidad y el orden del Estado o propugnen el derrocamiento o la desestabilización del Gobierno democráticamente electo de otra de las Partes.
+
+Asimismo, reiteran su obligación de impedir el uso de su territorio para organizar o realizar acciones armadas, actos de sabotaje, secuestros o actividades delictivas en el territorio de otro Estado.
