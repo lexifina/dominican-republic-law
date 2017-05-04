@@ -1,0 +1,1 @@
+Artículo 65. El Consejo de Ministros de Relaciones Exteriores informará a las Naciones Unidas y a la Organización de los Estados Americanos, todos los arreglos o decisiones que tengan que ver con la paz y la seguridad regional y cuyo conocimiento consideren de relevancia para los órganos encargados de la seguridad a nivel hemisférico y mundial.
