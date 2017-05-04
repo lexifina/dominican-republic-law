@@ -1,0 +1,1 @@
+Artículo 77. Las Partes fortalecerán sus esfuerzos para la obtención de la cooperación técnica y financiera que contribuya a la eliminación de la existencia de campos minados en la región, de conformidad con los acuerdos internacionales, regionales y subregionales de que sean Parte o aquellos que se suscriban en la materia.
