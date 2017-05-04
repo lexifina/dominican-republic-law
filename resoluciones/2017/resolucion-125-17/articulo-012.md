@@ -1,0 +1,3 @@
+Artículo 12. Sede
+
+La sede del Centro será determinada por el Consejo de Representantes, de acuerdo con los ofrecimientos de los Estados Partes y en consideración a las facilidades que se ofrezcan para su funcionamiento, mediante el consenso o de ser necesario el voto favorable de las dos terceras partes de sus miembros. Los compromisos, contribuciones, regalías, privilegios e inmunidades otorgadas por el país sede al Centro y a los funcionarios de la Secretaría Ejecutiva, estarán regulados en un Acuerdo de Sede, mediante la aprobación de las dos terceras partes del Consejo de Representantes y acuerdo del Estado Receptor.
