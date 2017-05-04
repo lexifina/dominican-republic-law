@@ -1,0 +1,1 @@
+Artículo 20. Las Partes se comprometen a tomar medidas para combatir la acción de bandas organizadas que se dedican al tráfico de personas con trascendencia internacional en la región, a fin de encontrar soluciones integrales a este problema.
