@@ -1,0 +1,1 @@
+Artículo 66. Ninguna disposición del presente Tratado podrá ser interpretada de manera contraria a lo establecido en la Carta de las Naciones Unidas, en la Carta de la Organización de los Estados Americanos y en el Protocolo de Tegucigalpa.
