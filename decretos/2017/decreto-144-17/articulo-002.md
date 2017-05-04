@@ -1,0 +1,1 @@
+ARTÍCULO 2. El programa preparado cada año por la Comisión Permanente será ejecutado con un presupuesto a cargo de la Dirección General de Ética e Integridad Gubernamental, que contará con el apoyo técnico y financiero de las instituciones públicas que integran dicha comisión para la celebración de las actividades.
