@@ -1,0 +1,7 @@
+ARTÍCULO 22 SERVICIOS MULTIMODALES
+
+1. Cada línea aérea designada puede emplear servicios de transporte multimodal si lo aprueban las autoridades aeronáuticas de ambas Partes.
+
+2. No obstante las demás disposiciones del presente Acuerdo, se permitirá a las líneas aéreas y a los proveedores indirectos de transporte de carga de ambas Partes emplear sin restricciones, en relación con el transporte aéreo internacional, cualquier transporte de superficie para carga hacia cualquier punto en los territorios de las Partes o de terceros países o desde los mismos, incluyendo el transporte hacia todos los aeropuertos o desde los mismos con instalaciones y servicios de aduana, e incluyendo, cuando corresponda, el derecho de transportar carga bajo control aduanero en virtud de las leyes y reglamentos aplicables. Se otorgará a dicha carga transportada en la superficie o por vía aérea, acceso a las instalaciones y servicios aduaneros de aeropuerto. Las líneas aéreas pueden decidir llevar a cabo su propio transporte de superficie o hacerlo mediante arreglos con otros transportistas de superficie, incluyendo el transporte llevado a cabo por otras líneas aéreas y proveedores indirectos de transporte de carga.
+
+Dichos servicios multimodales de carga pueden ofrecerse con una tarifa directa única para el transporte aéreo y de superficie combinado, de acuerdo con la legislación interna de cada país. Asimismo, tales servicios, no implican el ejercicio de derechos de séptima libertad del aire.
