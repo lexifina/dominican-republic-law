@@ -1,0 +1,1 @@
+Artículo 64. El Modelo Centroamericano de Seguridad Democrática es parte del Sistema de la Integración Centroamericana y su contenido complementa las disposiciones del Protocolo de Tegucigalpa, a las cuales está subordinado el presente Tratado.
