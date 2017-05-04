@@ -1,0 +1,1 @@
+ARTÍCULO 9. El proceso de votación estará regulado por este decreto y las normativas que a tales fines emita la DIGEIG, órgano rector del funcionamiento de las CEP que tendrá poder de veto en los procesos de elección y la autoridad para validar los mismos.
