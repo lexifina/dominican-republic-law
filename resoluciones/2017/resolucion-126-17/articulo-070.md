@@ -1,0 +1,1 @@
+Artículo 70. El presente Tratado tendrá una duración indefinida y entrará en vigencia una semana después de ser depositado el tercer instrumento de ratificación, para los tres primeros, Estados depositantes, y a la fecha de depósito de sus respectivos instrumentos de ratificación para los demás Estados.
