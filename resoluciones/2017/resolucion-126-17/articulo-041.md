@@ -1,0 +1,1 @@
+Artículo 41. La Reunión de Presidentes, el Consejo de Ministros de Relaciones Exteriores y la Comisión de Seguridad, tomarán sus decisiones por consenso, en todos los asuntos relativos a la paz y la seguridad de la región.
