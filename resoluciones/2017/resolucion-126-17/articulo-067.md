@@ -1,0 +1,1 @@
+Artículo 67. Toda controversia sobre la aplicación o interpretación del presente Tratado será elevada al conocimiento de la Reunión de Presidentes y, en caso de no resolverse, se utilizarán los medios de solución pacífica de las controversias estipulados en el Artículo 45, y en su caso, serán sometidas al conocimiento de la Corte Centroamericana de Justicia.
