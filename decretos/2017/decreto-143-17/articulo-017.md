@@ -1,0 +1,1 @@
+ARTÍCULO 17. Las CEP mantendrán vínculo y comunicación directa con la DIGEIG para la ejecución de planes y actividades que contribuyan a lograr estrategias de prevención de la corrupción y desarrollo de una cultura ética en la Administración Pública.
