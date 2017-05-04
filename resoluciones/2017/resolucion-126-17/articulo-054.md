@@ -1,0 +1,1 @@
+Artículo 54. La Secretaría General del Sistema de la Integración Centroamericana brindará los servicios de secretaría técnica administrativa, en las reuniones de la Comisión de Seguridad y de las subcomisiones.

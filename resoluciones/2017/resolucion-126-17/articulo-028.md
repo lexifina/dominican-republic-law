@@ -1,0 +1,5 @@
+Artículo 28. Sin perjuicio del Programa Anual de Actividades de Fomento de la Confianza, que deberá preparar y ejecutar la Comisión de Seguridad, las Partes, de conformidad con los tratados de que sean Partes, se comprometen a:
+
+a) Notificar por escrito a las demás Partes, por la vía diplomática, con no menos de treinta días de antelación, cualquier maniobra, desplazamiento o ejercicio militar, terrestre, aéreo o naval planificado, que se realice bajo las condiciones que determine la Comisión de Seguridad en cuanto a: número de efectivos, ubicación respecto a la frontera, naturaleza y cantidad de equipo que se utilizará, entre otros, y
+
+b) Invitar a las otras Partes para que presencien el desarrollo de las actividades antes mencionadas. Las Partes reconocerán a dichos observadores las inmunidades de jurisdicción civil y penal acordadas para los agentes diplomáticos en la Convención de Viena sobre Relaciones Diplomáticas, durante el tiempo que dure su misión y para aquellos actos realizados en el ejercicio de sus funciones.
