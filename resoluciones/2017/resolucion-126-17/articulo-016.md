@@ -1,0 +1,1 @@
+Artículo 16. La adecuación de los presupuestos nacionales, de acuerdo a la realidad de cada país, estará orientada al beneficio del sector social en salud, educación y en aquellos otros ámbitos que contribuyan a mejorar la calidad de vida del ser humano, así como de las clases más desprotegidas de la sociedad.
