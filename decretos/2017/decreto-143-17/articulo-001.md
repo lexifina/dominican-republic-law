@@ -1,0 +1,3 @@
+ARTÍCULO 1. Las Comisiones de Ética Pública (CEP) tienen como objeto fomentar el correcto proceder de los servidores públicos de la institución a la que pertenezcan, promover su apego a la ética, asesorar en la toma de decisiones y medidas institucionales apegadas a la ética pública y normas de integridad, asesorar en la disposición de procedimientos y normativas que contribuyan a crear un ambiente de integridad, transparencia y rendición de cuentas oportuna a la ciudadanía.
+
+PÁRRAFO: Las instituciones públicas autónomas, descentralizadas y con rango constitucional podrán recibir de la DIGEIG asistencia técnica para la conformación, adiestramiento y asistencia de sus Comisiones de Ética.
