@@ -1,0 +1,1 @@
+Artículo 22. Las Partes reconocen que para una efectiva cooperación en estas áreas, es imprescindible, en caso de que no lo hubiesen hecho, iniciar los trámites necesarios para aprobar, ratificar o adherirse a los convenios internacionales y regionales sobre la protección del medio ambiente y el patrimonio cultural.
