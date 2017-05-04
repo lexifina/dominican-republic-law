@@ -1,0 +1,1 @@
+ARTÍCULO 13. Se prohíbe la desvinculación de la institución gubernamental a la que pertenezca el miembro de la CEP durante su gestión o hasta dos (2) años después de completada la misma, sin antes ser notificada y obtenida la opinión de la DIGEIG y del Ministerio de Administración Pública (MAP).
