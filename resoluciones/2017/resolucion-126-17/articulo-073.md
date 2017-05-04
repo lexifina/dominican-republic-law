@@ -1,0 +1,1 @@
+Artículo 73. Las disposiciones del presente Tratado se interpretarán y aplicarán de conformidad con su letra, su espíritu y a la luz del Protocolo de Tegucigalpa y las normas del Derecho Internacional.

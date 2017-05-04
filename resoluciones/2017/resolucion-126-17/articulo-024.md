@@ -1,0 +1,1 @@
+Artículo 24. Las Partes se comprometen a adoptar posiciones y estrategias conjuntas para la defensa legítima de sus respectivos connacionales en el exterior, frente a medidas tendientes a la repatriación o expulsión de sus connacionales emigrantes.
