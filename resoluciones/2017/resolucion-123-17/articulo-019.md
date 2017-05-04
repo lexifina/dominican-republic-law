@@ -1,0 +1,3 @@
+ARTÍCULO 19 ACUERDOS DE COOPERACIÓN Y COLABORACIÓN
+
+Los servicios de transporte aéreo podrán desarrollarse bajo acuerdos de colaboración y cooperación comercial, celebrados por las aerolíneas designadas de ambas Partes, entre ellas o con aerolíneas de terceros países tales, como código compartido, bloqueo de espacio, utilización de equipo (intercambio de aeronaves, arrendamiento, fletamento, entre otros), siempre y cuando tales acuerdos se sometan a los requisitos y procedimientos de aprobación de cada Parte. Las autoridades aeronáuticas de cada Parte, decidirán en un plazo máximo de un mes las solicitudes sometidas a su consideración.
