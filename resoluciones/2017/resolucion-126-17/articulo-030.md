@@ -1,0 +1,1 @@
+Artículo 30. Las Partes se obligan a combatir el tráfico ilegal de armas, material y equipos militares, así como de armas ligeras de protección personal. Con este propósito se comprometen asimismo, a establecer en el ámbito de sus ordenamientos jurídicos nacionales, regulaciones específicas, modernas y armonizadas.
