@@ -1,0 +1,1 @@
+Artículo 37. La Comisión de Seguridad organizará un registro uniforme para el armamento, explosivos y equipo que es de uso exclusivo de las fuerzas armadas o de seguridad pública; este registro deberá estar actualizado con información que las Partes se comprometen a proveer constantemente.
