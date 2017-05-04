@@ -1,0 +1,1 @@
+Artículo 76. Mientras entre en vigencia el presente Tratado, la Comisión de Seguridad continuará funcionando de conformidad con los mandatos recibidos de la Reunión de Presidentes y los que se deriven del Consejo de Ministros de Relaciones Exteriores y respetará la finalidad del presente Tratado.
