@@ -1,0 +1,1 @@
+Artículo 6. Las Partes realizarán todos los esfuerzos para erradicar la impunidad. La Comisión de Seguridad establecerá contactos con las instituciones y autoridades relacionadas con la materia, a fin de contribuir a la elaboración de los programas conducentes a la armonización y modernización de los sistemas de justicia penal centroamericanos.
