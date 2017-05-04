@@ -1,0 +1,1 @@
+Artículo 53. Para el mejor cumplimiento de sus funciones, la Comisión de Seguridad podrá organizar sus trabajos en subcomisiones sectoriales, las cuales podrán ser de defensa, de seguridad pública, jurídica o intersectoriales.
