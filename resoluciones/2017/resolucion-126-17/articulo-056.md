@@ -1,0 +1,1 @@
+Artículo 56. La falta de consenso en la adopción de una decisión, facultará a la Presidencia de la Comisión de Seguridad, a elevar el tema al conocimiento del Consejo de Ministros de Relaciones Exteriores para su resolución.

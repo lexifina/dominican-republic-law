@@ -1,0 +1,1 @@
+Artículo 50. La Comisión de Seguridad es una instancia subsidiaria de ejecución coordinación, evaluación y seguimiento, de elaboración de propuestas, así como de recomendaciones de alerta temprana, y cuando proceda, de pronta acción, subordinada a la Reunión de Presidentes y al Consejo de Ministros de Relaciones Exteriores.
