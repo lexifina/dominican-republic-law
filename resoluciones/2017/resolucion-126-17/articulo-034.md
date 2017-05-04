@@ -1,0 +1,3 @@
+Artículo 34. Las Partes se comprometen a abstenerse de adquirir, mantener o permitir el estacionamiento o tránsito en sus territorios de armas de destrucción masiva e indiscriminada, incluyendo las armas químicas, radiológicas y bacteriológicas. Las Partes se obligan, igualmente, a no construir o permitir la edificación en sus respectivos territorios, instalaciones que sirvan para fabricar o almacenar este tipo de armas.
+
+Las Partes reconocen la vigencia del Tratado concerniente a la Neutralidad Permanente del Canal y al funcionamiento del Canal de Panamá, como Estados adherentes al Protocolo del Tratado, el cual garantiza en todo tiempo el tránsito pacífico e ininterrumpido de las naves de todas las naciones por el Canal de Panamá.
