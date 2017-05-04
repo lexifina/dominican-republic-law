@@ -1,0 +1,1 @@
+Artículo 3. Para garantizar la seguridad del individuo, las Partes se comprometen a que toda acción realizada por las autoridades públicas, se enmarque en su respectivo ordenamiento jurídico y el pleno respeto a los instrumentos internacionales sobre derechos humanos.
