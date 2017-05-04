@@ -1,0 +1,1 @@
+Artículo 48. La Reunión de Presidentes es la instancia suprema de este modelo y a ella corresponde conocer los asuntos de seguridad, regional e internacional, que requieran de sus decisiones de acuerdo con lo establecido en el Protocolo de Tegucigalpa.
