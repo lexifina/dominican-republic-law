@@ -1,0 +1,3 @@
+ARTÍCULO 26 SUMINISTRO DE ESTADÍSTICAS
+
+Las autoridades aeronáuticas de cada Parte proporcionarán a las autoridades aeronáuticas de la otra Parte, a solicitud de ésta, estadísticas periódicas u otra información que razonablemente pudieran requerir para revisar la capacidad ofrecida en la operación de los servicios acordados por las líneas aéreas designadas de la primera Parte contratante. Dichos informes incluirán información requerida para determinar la cantidad del tráfico transportado por dichas líneas aéreas en los servicios acordados y los puntos de embarque y desembarque de dicho tráfico.
