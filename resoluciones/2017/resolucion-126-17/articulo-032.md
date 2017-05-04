@@ -1,0 +1,1 @@
+Artículo 32. Las Partes se comprometen a continuar los esfuerzos para la limitación y control de armamentos, por medio de un balance razonable de fuerzas, de acuerdo a la situación interna y externa de cada Estado.
