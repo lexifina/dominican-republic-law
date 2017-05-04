@@ -1,0 +1,1 @@
+Artículo 51. La Comisión de Seguridad está compuesta por las delegaciones de los Estados Centroamericanos integradas por los Viceministros de Relaciones Exteriores y Viceministros o autoridades competentes en los ramos de defensa y seguridad pública. Los Viceministros de Relaciones Exteriores presidirán las delegaciones de cada Estado.
