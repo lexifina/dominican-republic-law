@@ -1,0 +1,3 @@
+ARTÍCULO 12. La Comisión de Ética podrá ser empoderada o apoderarse para conocer de todos los casos y situaciones que impliquen una posible falta ética en la institución, sus servidores públicos y autoridades o que afecte a algún grupo de interés de la institución. Para estos casos específicos, dos (2) miembros cualquiera podrán convocarla para conocer de los casos correspondientes.
+
+PÁRRAFO: Las CEP, en coordinación con la DIGEIG, podrán solicitar peritos o técnicos especializados para conocer y analizar los casos del que sean apoderadas y que requieran la asistencia de este tipo de profesionales.
