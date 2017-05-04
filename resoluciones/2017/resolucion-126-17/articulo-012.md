@@ -1,0 +1,1 @@
+Artículo 12. La Secretaría General del Sistema de la Integración Centroamericana tendrá a su cargo la organización y la administración de un índice Centroamericano de Seguridad e informará periódicamente sobre su estado a los respectivos gobiernos, por medio de la Comisión de Seguridad de Centroamérica.
