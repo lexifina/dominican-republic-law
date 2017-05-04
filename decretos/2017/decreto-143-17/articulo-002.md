@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se instruye a los directivos titulares de las instituciones públicas del Gobierno central a crear y a mantener vigente una Comisión de Ética Pública en la sede de la institución bajo su dirección. Asimismo, en los casos aplicables, deberá ser creada una CEP por cada dependencia, oficina regional y/o provincial que posea la institución, cada
+
+una de las cuales deberá actuar en coordinación con la Comisión de Ética Pública principal, radicada en la sede. La máxima autoridad de la institución deberá instruir a las unidades de gestión a fin de brindar colaboración y apoyo en el desempeño de las funciones de las CEP.
