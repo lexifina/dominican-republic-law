@@ -1,0 +1,1 @@
+ARTÍCULO 20. Derogaciones. Queda derogado el Decreto núm. 149-98, del 29 de abril de 1998, que crea las Comisiones de Ética Pública, así como cualquier otro decreto o norma de igual o inferior jerarquía que le sea contraria.
