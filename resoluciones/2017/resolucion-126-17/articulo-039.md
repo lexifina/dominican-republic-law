@@ -1,0 +1,1 @@
+Artículo 39. Si se produjese un incidente de índole militar entre dos o más de las Partes, los ministros de Relaciones Exteriores deberán ponerse en contacto de inmediato para analizar la situación, evitar el aumento de la tensión, cesar cualquier actividad militar y prevenir nuevos incidentes.
