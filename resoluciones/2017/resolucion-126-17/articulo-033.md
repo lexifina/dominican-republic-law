@@ -1,0 +1,1 @@
+Artículo 33. El balance razonable y la correspondiente adecuación de las fuerzas militares y presupuestos, tomarán en cuenta lo establecido en la Constitución de cada una de las Partes, y sus necesidades de defensa, teniendo como base factores tales como condiciones geográficas y fronterizas relevantes, y la presencia de fuerza o asesores militares extranjeros, entre otros.

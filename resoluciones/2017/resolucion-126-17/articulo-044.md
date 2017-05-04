@@ -1,0 +1,1 @@
+Artículo 44. En la eventualidad de algún conflicto armado externo y para preservar las garantías y los derechos de la población, las Partes se comprometen a cumplir plenamente con las normas y principios del Derecho Internacional Humanitario.
