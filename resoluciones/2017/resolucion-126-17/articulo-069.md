@@ -1,0 +1,1 @@
+Artículo 69. El presente Tratado será ratificado por cada Estado signatario, de acuerdo con sus respectivas normas constitucionales. El presente Tratado y los instrumentos de ratificación serán depositados en la Secretaría General del Sistema de la Integración Centroamericana.

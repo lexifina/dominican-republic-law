@@ -1,0 +1,1 @@
+Artículo 31. Cuando una situación de tráfico ilegal de armas no pueda ser resuelta en el marco de los procedimientos jurídicos nacionales, él o los Estados involucrados procurarán resolver el problema por medio de la comunicación y la cooperación entre sus autoridades competentes.
