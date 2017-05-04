@@ -1,0 +1,1 @@
+Artículo 15. Las Partes reconocen que la pobreza y la extrema pobreza lesionan la dignidad humana y constituyen una amenaza a la seguridad de los habitantes y a la estabilidad democrática de las sociedades centroamericanas y, en este sentido, se comprometen a dar prioridad a los esfuerzos por superar sus causas estructurales y a mejorar la calidad de vida de las poblaciones.
