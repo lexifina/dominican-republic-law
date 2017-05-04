@@ -1,0 +1,1 @@
+Artículo 29. Si se tratare de operaciones militares imprevistas frente a amenazas inmediatas a la seguridad, el Estado que las lleve a cabo deberá informar de tales actividades tan pronto como le sea posible, dentro de las condiciones previstas en el artículo anterior.
