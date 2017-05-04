@@ -1,0 +1,1 @@
+ARTÍCULO 19. Disposiciones transitorias: Se dispone un plazo hasta el 31 de agosto del 2017 para que las instituciones públicas desarrollen los procesos de votación y se adecuen las CEP a las disposiciones del presente decreto.
