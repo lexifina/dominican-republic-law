@@ -1,0 +1,1 @@
+ARTÍCULO 1. La Dirección General de Ética e Integridad Gubernamental queda integrada a la Comisión Permanente para la celebración de las actividades en el Día Nacional de la Ética Ciudadana, la cual presidirá.
