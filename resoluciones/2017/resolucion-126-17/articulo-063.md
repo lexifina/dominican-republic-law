@@ -1,0 +1,3 @@
+Artículo 63. El Consejo de Ministros de Relaciones Exteriores será el órgano encargado de coordinar los esfuerzos de la región en su conjunto, con las iniciativas en la lucha contra las amenazas a la seguridad democrática en el continente y otras partes del mundo, y en este sentido, será el órgano responsable de preparar posiciones y suscribir los acuerdos o convenios de cooperación con las instituciones y cuerpos encargados de mantener la paz y la seguridad internacionales, dejando a salvo los compromisos preestablecidos de cada Estado Parte con la comunidad internacional.
+
+TITULO V DISPOSICIONES FINALES

@@ -1,0 +1,1 @@
+Artículo 49. El Consejo de Ministros de Relaciones Exteriores es la instancia competente, en todo lo relativo a la seguridad regional e internacional, en su condición de órgano principal de coordinación del Sistema de la Integración Centroamericana.

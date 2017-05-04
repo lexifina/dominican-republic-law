@@ -1,0 +1,1 @@
+Artículo 23. Las Partes reafirman su voluntad de reinsertar apropiadamente a su población refugiada, desplazada y desarraigada que retorne voluntaria y pacíficamente a sus respectivos territorios, para que pueda disfrutar todos sus derechos y mejorar su calidad de vida en igualdad de oportunidades, tomando en cuenta la situación interna de cada Estado.
