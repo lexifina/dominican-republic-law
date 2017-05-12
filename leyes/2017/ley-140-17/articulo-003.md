@@ -1,0 +1,1 @@
+Artículo 3.- Rotulación. Se ordena al Ayuntamiento del Distrito Nacional la rotulación de la calle “Para Ver”, de la Urbanización Corimar, situada en el km 9½ de la carretera Sánchez, entre la Avenida Independencia y la Autopista 30 de Mayo, Santo Domingo, Distrito Nacional, con el nombre “Maestro Tavito Vásquez”.
