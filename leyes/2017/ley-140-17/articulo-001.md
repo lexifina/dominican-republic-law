@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre “Maestro Tavito Vásquez” la calle “Para Ver”, en la Urbanización Corimar, situada en el km 9½ de la carretera Sánchez, entre la Avenida Independencia y la Autopista 30 de Mayo, Santo Domingo, Distrito Nacional.
