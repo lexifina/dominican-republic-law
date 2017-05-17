@@ -1,0 +1,1 @@
+ARTÍCULO 12. La Superintendencia de Salud y Riesgos Laborales (SISALRIL) tendrá a su cargo supervisar la entrega oportuna de la cobertura de salud a los beneficiarios del presente Plan Especial de Servicios de Salud, así como también el pago puntual de la Tesorería de la Seguridad Social (TSS) a la ARS SENASA y de esta última a los Prestadores de Servicios de Salud contratados.
