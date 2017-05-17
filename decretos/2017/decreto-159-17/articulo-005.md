@@ -1,0 +1,1 @@
+ARTÍCULO 5. Los pensionados y jubilados de las Fuerzas Armadas y sus dependientes beneficiarios de este plan estarán exentos del copago y cuotas moderadas variables establecidas para el PBS/PDSS cuando reciban los servicios a través de los establecimientos públicos de salud centralizados y de autogestión, los hospitales de las Fuerzas Armadas y los de la Policía Nacional.
