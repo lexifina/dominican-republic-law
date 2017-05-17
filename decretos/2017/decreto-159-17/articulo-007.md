@@ -1,0 +1,5 @@
+ARTÍCULO 7. Exclusiones. Este plan de servicios de salud no aplica para:
+
+a) Aquellos pensionados y jubilados de las Fuerzas Armadas afiliados al Seguro Familiar de Salud del Régimen Contributivo del Sistema Dominicano de Seguridad Social, en calidad de titular o dependiente, mientras permanezcan afiliados a dicho régimen. Cuando uno de estos pensionados cese su afiliación al Seguro Familiar de Salud del Régimen Contributivo será afiliado al presente Plan Especial Transitorio.
+
+b) Los miembros de las Fuerzas Armadas que sean pensionados luego de haber cotizado para el Régimen Contributivo de la Seguridad Social serán incorporados al presente plan en forma temporal, hasta tanto el Consejo Nacional de Seguridad Social (CNSS), de conformidad con las disposiciones combinadas del Párrafo II del Artículo 54, el Artículo 123 y el Párrafo II del Artículo 140 de la Ley núm. 87-01 establezca los aportes requeridos para ser incorporados al Seguro Familiar de Salud del Régimen Contributivo, siempre que estos pensionados cumplan con los requisitos que establezca el Consejo Nacional de Seguridad Social (CNSS) a estos fines.
