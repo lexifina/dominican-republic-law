@@ -1,0 +1,1 @@
+ARTÍCULO 6. Todos los pensionados o jubilados de las Fuerzas Armadas que se encuentren actualmente afiliados al Régimen Subsidiado y sus dependientes, serán transferidos para ser beneficiarios del Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados de las Fuerzas Armadas.
