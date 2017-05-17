@@ -1,0 +1,1 @@
+ARTÍCULO 4. Los pensionados y jubilados de las Fuerzas Armadas y sus dependientes beneficiarios del presente plan tendrán derecho a la cobertura del Plan de Servicios de Salud (PDSS) o Plan Básico de Salud vigente, así como la Cobertura de Atención Médica por Accidentes de Tránsito (CAMAT).
