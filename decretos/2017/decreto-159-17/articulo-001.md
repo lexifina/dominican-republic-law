@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea un Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados de las Fuerzas Armadas y sus dependientes directos, que se encuentren oficialmente inscritos en la base de datos de la Dirección General de Jubilaciones y Pensiones del Ministerio de Hacienda o la Junta de Retiro y Fondo de Pensiones de las Fuerzas Armadas.
