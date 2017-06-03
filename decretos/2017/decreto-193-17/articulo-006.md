@@ -1,0 +1,1 @@
+ARTÍCULO 6. Los jubilados que se señalan en el presente decreto, así como el personal reactivado en el Artículo 3 de este decreto, podrán beneficiarse de los aumentos de salarios que disponga el Ministerio de Educación.
