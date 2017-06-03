@@ -1,0 +1,1 @@
+ARTÍCULO 4. En virtud de su reincorporación al personal docente activo, el salario de las personas señaladas en el Artículo 3 podrá ser modificado por el Ministerio de Educación en base a las políticas de recursos humanos que dicte dicho órgano.
