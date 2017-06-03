@@ -1,0 +1,1 @@
+ARTÍCULO 7. Se instruye al Instituto Nacional de Bienestar Magisterial (INABIMA) a realizar todas las coordinaciones y tomar todas las disposiciones administrativas correspondientes a los fines de aplicar las pensiones y las jubilaciones del personal que figura en el presente decreto.
