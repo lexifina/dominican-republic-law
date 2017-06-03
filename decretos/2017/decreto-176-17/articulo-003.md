@@ -1,0 +1,1 @@
+ARTÍCULO 3. El presente decreto deroga el Artículo 1 del Decreto núm. 1838, del 24 de febrero de 1984, el Decreto núm. 764-03, del 12 de agosto de 2003, así como cualquier disposición de igual o menor jerarquía que le sea contraria.
