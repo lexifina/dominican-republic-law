@@ -1,0 +1,1 @@
+Artículo 1. Se deroga el Decreto núm. 145-03, que establece el Sistema de Control de los Componentes de la Corteza Terrestre y Procedimiento para el Cobro de la Tarifa Ambiental, del 13 de febrero de 2003.
