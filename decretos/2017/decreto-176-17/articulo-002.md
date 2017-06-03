@@ -1,0 +1,1 @@
+ARTÍCULO 2. Los equipos, bienes muebles e inmuebles, derechos, registros y datos electrónicos, el personal y el presupuesto de la Oficina Nacional de Meteorología (ONAMET) serán transferidos al Ministerio de Obras Públicas y Comunicaciones (MOPC) en un plazo de treinta (30) días contado a partir de la fecha de emisión del presente decreto.
