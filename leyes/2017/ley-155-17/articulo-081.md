@@ -1,0 +1,9 @@
+Artículo 81.- Reglas sobre concurrencia de infracciones penales y administrativas. Antes del inicio de un procedimiento administrativo sancionador la autoridad competente deberá constatar si los hechos o infracciones administrativas constituyen a la vez infracciones penales de las contenidas en esta u otras leyes penales. De comprobarse la existencia de alguna infracción penal, la autoridad competente tiene la obligación de denunciarlo al Ministerio Público, para que este último inicie las investigaciones, absteniéndose de iniciar el procedimiento administrativo sancionador. En estos casos, el procedimiento administrativo únicamente podrá iniciarse si se comprueba la no existencia de una infracción penal mediante sentencia definitiva.
+
+Párrafo I.- Cuando se haya iniciado el procedimiento administrativo sancionador y se estime que los hechos pudieran ser constitutivos de una infracción penal, la autoridad competente debe suspender inmediatamente dicho procedimiento y tiene la obligación de denunciar los hechos al Ministerio Público. El procedimiento administrativo sancionador podrá reiniciarse si se comprueba la no existencia de infracciones penales mediante sentencia definitiva.
+
+Párrafo II.- Si el Ministerio Público considera que los hechos denunciados no configuran una infracción penal, o si aplica un criterio de oportunidad, archivo definitivo o suspensión condicional del procedimiento, la autoridad competente podrá iniciar o reiniciar, según sea el caso, el procedimiento administrativo sancionador. En caso de que el Ministerio Público solo impute penalmente al Sujeto Obligado, directivo o empleado, la autoridad competente podrá iniciar o reiniciar el procedimiento administrativo sancionador respecto de aquellos que no fueren penalmente procesados.
+
+CAPÍTULO VII
+
+CONGELAMIENTO PREVENTIVO DE BIENES EN VIRTUD DE RESOLUCIONES DEL CONSEJO DE SEGURIDAD DE LAS NACIONES UNIDAS
