@@ -1,0 +1,1 @@
+Artículo 25.- Circunstancias objetivas. Cuando por las circunstancias objetivas del caso la autoridad judicial competente infiera razonablemente el origen o el destino ilícito de bienes e instrumentos, ordenará su decomiso en la sentencia de condena, salvo que el condenado haya demostrado la procedencia lícita de los mismos.
