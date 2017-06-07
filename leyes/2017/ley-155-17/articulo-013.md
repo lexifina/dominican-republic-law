@@ -1,0 +1,1 @@
+Artículo 13.- Técnicas especiales de investigación. Procede el uso de técnicas especiales para la investigación y juzgamiento de toda infracción prevista en esta ley, el lavado de activos y el financiamiento del terrorismo. Constituyen técnicas especiales de investigación, además de las previstas en el Código Procesal Penal, el informante y la entrega vigilada.
