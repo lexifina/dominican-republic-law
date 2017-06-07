@@ -1,0 +1,3 @@
+Artículo 45.- Monitoreo de productos y servicios. Los Sujetos Obligados deben identificar y evaluar los riesgos de lavado de activos y financiamiento del terrorismo relacionados con los productos, servicios y canales, tanto nuevos como existentes, incluyendo aquellos que utilizan nuevas tecnologías, que se pongan a disposición de los clientes y usuarios, adoptando para ello medidas apropiadas para administrar y mitigar estos riesgos.
+
+Párrafo.- Los Sujetos Obligados Financieros cuando introduzcan nuevos productos y servicios deberán presentar una evaluación de riesgos en materia de lavado de activos y financiamiento del terrorismo, junto a un plan de mitigación de los mismos conforme arroje la evaluación.
