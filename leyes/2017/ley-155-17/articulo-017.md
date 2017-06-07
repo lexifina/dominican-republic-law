@@ -1,0 +1,1 @@
+Artículo 17.- Reciprocidad. Cuando no exista un convenio bilateral o multilateral ratificado por la Republica Dominicana, las autoridades competentes podrán prestar la más amplia colaboración sustentada en el principio de reciprocidad entre naciones.

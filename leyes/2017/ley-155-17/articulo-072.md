@@ -1,0 +1,1 @@
+Artículo 72.- Responsabilidad administrativa de los directivos. Las personas que ejerzan cargos de administración o dirección en los Sujetos Obligados, sean unipersonales o colegiados, serán responsables de las infracciones imputables a las personas jurídicas donde ejerzan sus funciones, en adición a la responsabilidad que corresponda al Sujeto Obligado.
