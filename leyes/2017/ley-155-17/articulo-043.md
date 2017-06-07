@@ -1,0 +1,3 @@
+Artículo 43.- Mantenimiento de registros. Los Sujetos Obligados deben conservar todos los registros necesarios sobre transacciones, medidas de debida diligencia, archivos de cuentas, correspondencia comercial, y los resultados de los análisis realizados, durante al menos 10 años después de finalizada la relación comercial o después de la fecha de la transacción ocasional.
+
+Párrafo.- Los registros a los que se refiere el presente artículo pueden conservarse en copia magnética, fotostática, fotográfica, micro fílmico, grabaciones o cualquier otro medio de reproducción de los mismos, los que servirán como medios de pruebas en las investigaciones de infracciones penales y administrativas previstas en esta ley.
