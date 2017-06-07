@@ -1,0 +1,1 @@
+Artículo 27.- Derechos de terceros. La incautación de bienes, productos, instrumentos e inmovilización de fondos relacionados con las infracciones previstas en esta ley se aplicará sin perjuicio de los derechos de los terceros de buena fe.
