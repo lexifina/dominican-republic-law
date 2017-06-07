@@ -1,0 +1,1 @@
+Artículo 44.- Designación de oficial de cumplimiento. Los Sujetos Obligados deben designar un ejecutivo de alto nivel, con capacidad técnica, encargado de vigilar la estricta observancia del programa de cumplimiento. Dicho funcionario servirá de enlace del Sujeto Obligado con la Unidad de Análisis Financiero (UAF) y el ente supervisor.
