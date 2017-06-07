@@ -1,0 +1,1 @@
+Artículo 55.- Reporte de operación sospechosa. Los Sujetos Obligados deben comunicar las operaciones sospechosas a la Unidad de Análisis Financiero (UAF) dentro de los cinco (5) días hábiles después de realizada o intentada la operación.
