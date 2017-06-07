@@ -1,0 +1,1 @@
+Artículo 76.- Sanción de suspensión o revocación. En los casos en los cuales se apliquen sanciones por la comisión de faltas muy graves o en los de reincidencia, cuando la entidad sancionada sea una persona jurídica sujeta a autorización administrativa o licenciamiento, el regulador podrá ordenar su suspensión o revocación.
