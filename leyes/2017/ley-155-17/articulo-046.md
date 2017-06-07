@@ -1,0 +1,3 @@
+Artículo 46.- Factores de alto riesgo. Los sujetos obligados deben considerar, como mínimo, a las Personas Expuestas Políticamente y a las transacciones u operaciones que involucren a las jurisdicciones definidas por el Grupo de Acción Financiera (GAFI), como factores de alto riesgo.
+
+Párrafo.- Los Sujetos Obligados deben aplicar un enfoque basado en riesgos para la debida diligencia y monitoreo del cónyuge, unión libre o concubinato, y las personas con las que mantenga parentesco por consanguinidad o afinidad hasta el segundo grado, de las Personas Expuestas Políticamente, así como los asociados cercanos a ellas, y de quien realice operaciones en su nombre.
