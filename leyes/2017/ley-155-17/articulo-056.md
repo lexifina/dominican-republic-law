@@ -1,0 +1,3 @@
+Artículo 56.- Disponibilidad de los registros. Los registros y documentaciones que establecen esta ley y su reglamentación, deben estar a disposición del Ministerio Público, órgano jurisdiccional competente, y de la Unidad de Análisis Financiero (UAF), para su uso en investigaciones y procesos penales y administrativos relacionados con el lavado de activos, delitos determinantes y la financiación del terrorismo.
+
+Párrafo.- Los entes de supervisión tendrán acceso a todos los registros y documentación relativa a las operaciones realizadas por los Sujetos Obligados, exceptuando los detalles de inteligencia contenidos en el reporte de operaciones sospechosas.
