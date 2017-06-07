@@ -1,0 +1,7 @@
+Artículo 23.- Procedencia. Al investigarse una infracción prevista en esta ley, el juez de la instrucción competente, a solicitud del Ministerio Publico, ordenará, en cualquier momento y sin necesidad de notificación ni audiencia previa, una orden de secuestro, incautación o inmovilización provisional de bienes muebles o productos bancarios, u oposición a transferencia de bienes inmuebles, con el fin de preservar la disponibilidad de bienes muebles e inmuebles, productos o instrumentos relacionados con la infracción, hasta tanto intervenga una sentencia judicial con autoridad de la cosa irrevocablemente juzgada. Esta disposición incluye la incautación o inmovilización de fondos bajo investigación en las instituciones que figuran como Sujetos Obligados en esta ley, así como la administración provisional de empresas o negocios.
+
+Párrafo.- El Ministerio Público podrá adoptar excepcionalmente, mediante resolución motivada, las medidas cautelares contempladas en el presente artículo cuando la demora pueda poner en peligro la investigación o producirse la distracción de los bienes. En esta circunstancia, el Ministerio Público deberá presentar el caso ante la jurisdicción competente, sin necesidad de notificación ni audiencia previa, con la debida justificación, para que conozca de su confirmación o no dentro de las 72 horas siguientes a su adopción.
+
+SECCIÓN IV
+
+DECOMISO DE BIENES Y SU DESTINO

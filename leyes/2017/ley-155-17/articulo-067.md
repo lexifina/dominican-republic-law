@@ -1,0 +1,1 @@
+Artículo 67.- Órgano competente. El órgano competente para aplicar las sanciones administrativas previstas en esta ley, será el órgano o ente al que corresponda la supervisión y fiscalización del Sujeto Obligado, según lo establecido en el numeral 17 del Artículo 2 de esta ley.
