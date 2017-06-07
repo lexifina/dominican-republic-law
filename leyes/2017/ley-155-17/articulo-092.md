@@ -1,0 +1,1 @@
+Artículo 92.- Independencia. La Unidad de Análisis Financiero (UAF) estará provista de personalidad jurídica de derecho público, contará con recursos financieros, humanos y técnicos que garanticen su independencia y autonomía en el desempeño de sus funciones de análisis y manejo de información.
