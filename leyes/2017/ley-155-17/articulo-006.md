@@ -1,0 +1,1 @@
+Artículo 6.- Autonomía. Las infracciones de lavado de activos previstas en esta ley serán investigadas, enjuiciadas y falladas como hechos autónomos de la infracción de que preceda e independientemente de que hayan sido cometidos en otra jurisdicción territorial.

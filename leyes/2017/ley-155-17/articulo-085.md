@@ -1,0 +1,3 @@
+Artículo 85.- Acceso a fondos. El órgano jurisdiccional competente podrá autorizar el acceso a bienes o activos congelados preventivamente, con previa notificación de los comités respectivos del Consejo de Seguridad de las Naciones Unidas, vía el Ministerio de Relaciones Exteriores, cuando éstos sean necesarios para sufragar gastos básicos que
+
+pueden incluir, pero sin limitarse a, costos o gastos por servicios u gastos extraordinarios, intereses, pagos vencidos por contratos, acuerdos u obligaciones y otros, en virtud de las Resoluciones del Consejo de Seguridad 1452, 1963, 1718, y sucesoras relativas a la materia.
