@@ -1,0 +1,1 @@
+Artículo 61.- Prohibición apertura de cuentas. Ningún Sujeto Obligado podrá abrir cuentas u ofrecer servicios a clientes con nombres falsos, ni cifrados, anónimos o por cualquier otra modalidad, que encubra la identidad del titular y del beneficiario final.
