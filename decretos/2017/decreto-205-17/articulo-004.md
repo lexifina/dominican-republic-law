@@ -1,0 +1,1 @@
+ARTÍCULO 4. Los señores Nelly Manuel Doñé, Neftaly Ventura, Femando Teruel, Nelson Ramírez, Juan Ortiz y Carlos Cepeda, quedan designados como asesores del Comité Organizador de los XV Juegos Deportivos Nacionales Hermanas Mirabal 2018.
