@@ -1,0 +1,5 @@
+ARTÍCULO 8. Envíese al Ministerio de Deportes y Recreación, así como al Ministerio de Obras Públicas y Comunicaciones, Ministerio de Defensa, Ministerio de Interior y Policía, Ministerio de Educación, Ministerio de Salud Pública y Asistencia Social, Ministerio de Relaciones Exteriores, Dirección General de Aduanas, Corporación Dominicana de Empresas Eléctricas Estatales, Instituto Agrario Dominicano, Instituto Nacional de Recursos Hidráulicos, Liga Municipal Dominicana, Corporación Dominicana de Empresas Estatales, Instituto de Desarrollo y Crédito Cooperativo, Corporación de Fomento de la Industria Hotelera, Oficina de Ingenieros Supervisores de Obras del Estado, adscrita al Poder Ejecutivo, Instituto Nacional de Aguas Potables y Alcantarillados, Plan Social de Comedores Económicos y el Banco Agrícola de la República Dominicana, para los fines correspondientes.
+
+DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, al prirner (1er.) día del mes de junio del año dos mil diecisiete (2017), años 174 de la Independencia y 154 de la Restauración.
+
+DANILO MEDINA
