@@ -1,0 +1,1 @@
+ARTÍCULO 5. Los señores Jorge Minaya, Juan Alberto Díaz, Isidro Bautista, Ramón Abreu, José Isidro Rosario, Evelio Gonzáles, Bienvenido Tejada, Herminio Padrón, Modesta Rosado, César Hernández y Santiago Disla, quedan designados como miembros del referido Comité Organizador.
