@@ -1,0 +1,1 @@
+ARTÍCULO 3. Los señores Danilo Díaz Vizcaíno, Jaime David Fernández Mirabal, Luis Mejia Oviedo, Bautista Rojas Gómez y Luis René Canaán, quedan designados miembros del Comité de Honor de los XV Juegos Deportivos Nacionales Hermanas Mirabal 2018.
