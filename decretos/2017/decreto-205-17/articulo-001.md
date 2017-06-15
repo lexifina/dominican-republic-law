@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone la celebración de los XV Juegos Deportivos Nacionales en la provincia Hermanas Mirabal, del 1 al 15 de marzo del año 2018. Se establecen como subsedes las provincias Espaillat y Duarte.
