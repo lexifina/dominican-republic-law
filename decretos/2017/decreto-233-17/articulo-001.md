@@ -1,0 +1,1 @@
+Artículo 1. Se declara el tercer (3.er) sábado del mes de septiembre de cada año, como “El Día Nacional de Limpieza” en el marco del Día Interamericano de la Limpieza y Ciudadanía (DIADESOL), para lo cual se usará el logo de DIADESOL.
