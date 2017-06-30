@@ -1,0 +1,1 @@
+Artículo 6. Se declaran vías panorámicas las vías perimetrales del Jardín Botánico de Santiago Prof. Eugenio de Jesús Marcano y, en consecuencia, todo proyecto, obra de infraestructura y cualquier otra actividad se deberá enmarcar de acuerdo al plan de manejo del área protegida y previa autorización del Ministerio de Medio Ambiente y Recursos Naturales.
