@@ -1,0 +1,5 @@
+Artículo 1. Se modifican los literales b y c del Artículo 1 del Decreto núm. 284-16, del 17 de octubre de 2016, que declara de utilidad pública varias porciones de terrenos para la construcción del Mercado Municipal de La Vega, para que en lo adelante se lean de la manera siguiente:
+
+b) Un inmueble con una superficie de cuatrocientos cincuenta y cinco punto noventa y cinco metros cuadrados (455.95 m2) y sus mejoras, ubicado en el municipio La Vega, provincia La Vega, con la designación catastral núm. 313296368362, amparado en el Certificado de Título identificado con la Matrícula núm. 3000225134, emitido a favor de la Sra. MARGARITA ALTAGRACIA CRUZ VÁSQUEZ por el Registrador de Títulos de la provincia La Vega.
+
+c) Un inmueble con una superficie de doscientos cuarenta y seis punto setenta y cinco metros cuadrados (246.75 m2) y sus mejoras, ubicado en el municipio La Vega, provincia La Vega, con la designación catastral núm. 313296366388, amparado en el Certificado de Título identificado con la Matrícula núm. 0300027659, emitido a favor del Sr. FABIO HÉCTOR GÓMEZ CRUZ por el Registrador de Títulos de la provincia La Vega.
