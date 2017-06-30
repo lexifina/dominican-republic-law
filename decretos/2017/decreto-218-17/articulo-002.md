@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 66-15 del 6 de marzo de 2015, que no hayan sido modificadas por medio del presente decreto
