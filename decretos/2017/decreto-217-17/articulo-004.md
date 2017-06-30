@@ -1,0 +1,1 @@
+Artículo 4. Se designa con el nombre don Manuel Arsenio Ureña el nuevo Parque Comunitario construido en el complejo de instalaciones del Jardín Botánico de Santiago, entre la isleta de su entrada principal y la avenida Reina Isabel, de la Urbanización Real.
