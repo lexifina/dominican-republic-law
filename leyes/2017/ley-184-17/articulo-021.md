@@ -1,0 +1,1 @@
+Artículo 21.- Confidencialidad de las informaciones. El personal del Sistema 9-1-1, así como el de las instituciones de respuesta, deberá firmar un código de normas éticas en el que garanticen la confidencialidad de las informaciones obtenidas en ocasión de sus actuaciones como oficiales públicos autorizados para prestar atención en situaciones de emergencias.
