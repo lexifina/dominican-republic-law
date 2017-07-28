@@ -1,0 +1,1 @@
+Artículo 30.- Definición. Se crea un sistema de vigilancia y control del tráfico internacional de telecomunicaciones y de lucha contra el fraude de las telecomunicaciones (Sistema Antifraude) por el Instituto Dominicano de las Telecomunicaciones (INDOTEL).
