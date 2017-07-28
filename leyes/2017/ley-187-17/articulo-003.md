@@ -1,0 +1,3 @@
+Artículo 3.- Modificación del Párrafo I del Artículo 1 de la Ley 488-08. Se modifica el Párrafo I del Artículo 1 de la Ley 488-08, del 19 de diciembre de 2008, que establece un Régimen Regulatorio para el Desarrollo y Competitividad de las Micros, Pequeñas y Medianas Empresas (MIPYMES), para que diga de la siguiente manera:
+
+“Párrafo I. No serán consideradas como MIPYMES, a los efectos de la presente ley, las empresas que cumplan con los requerimientos cuantitativos dispuestos en el Artículo 2 de la misma, si ambas están asociadas, vinculadas o controladas por otra empresa, o por otras empresas, o por grupos económicos nacionales o extranjeros, que no cumplen con tales requerimientos”.
