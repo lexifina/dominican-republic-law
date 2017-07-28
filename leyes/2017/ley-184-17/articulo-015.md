@@ -1,0 +1,1 @@
+Artículo 15.- Dirección Ejecutiva del Sistema 9-1-1. La Dirección Ejecutiva del Sistema de Atención a Emergencias y Seguridad 9-1-1 es la máxima autoridad administrativa del Sistema 9-1-1; estará a cargo de un Director Ejecutivo designado por el Presidente de la República, de conformidad con lo establecido en la Ley No.41-08, del 16 de enero de 2008, de Función Pública.
