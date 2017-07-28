@@ -1,0 +1,1 @@
+Artículo 45.- Entorpecer u obstaculizar el Sistema 9-1-1. Las personas que por negligencia o imprudencia entorpezcan, obstruyan u obstaculicen el paso o acceso de las unidades y personal de las instituciones de respuesta del Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1, serán sancionadas con multa de uno a tres salarios mínimos del sector público.
