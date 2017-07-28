@@ -1,0 +1,1 @@
+Artículo 55.- Remisión del acta al Ministerio Público. El personal de respuesta del Sistema 9-1-1, en caso de la comisión de una infracción remitirá el acta instrumentada de conformidad con el Artículo 20, al Ministerio Público para el ejercicio de las atribuciones que le competen.
