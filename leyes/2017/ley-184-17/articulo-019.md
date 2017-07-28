@@ -1,0 +1,1 @@
+Artículo 19.- Actuaciones del personal de respuesta del Sistema 9-1-1. El personal de las instituciones de respuesta que acuda a atender una emergencia evaluará la situación, determinará y dispondrá las medidas necesarias para salvaguardar la vida y los bienes de las personas envueltas en la situación de emergencia.
