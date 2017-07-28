@@ -1,0 +1,1 @@
+Artículo 61.- Servicios de geolocalización. El acceso por parte de cualquier persona a la plataforma del Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1 implica consentimiento para que el personal competente del Centro de Despacho pueda tener acceso a los datos de geolocalización u otras informaciones relevantes relacionadas con su número telefónico (ALI y ANI).
