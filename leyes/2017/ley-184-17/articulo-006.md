@@ -1,0 +1,1 @@
+Artículo 6.- Número único. El 9-1-1 es el número único de contacto del Sistema Nacional de Atención a Emergencias y Seguridad en todo el territorio nacional, para atender de manera centralizada los reportes de emergencia recibidos de las personas, las veinticuatro horas del día, los siete días de la semana.
