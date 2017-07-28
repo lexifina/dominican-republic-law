@@ -1,0 +1,5 @@
+Artículo 7: Artículo 8: Artículo 9: Artículo 10: Artículo 11: Artículo 12: Artículo 13: Artículo 14: Artículo 15: Artículo 16: Artículo 17: Artículo 18: Artículo 19: Artículo 20: Artículo 21: Artículo 22:
+
+Relación con otros convenios, convenciones y tratados. Definiciones. Beneficiarios de la protección. Trato nacional. Derechos morales. Derechos patrimoniales de los artistas intérpretes o ejecutantes por sus interpretaciones o ejecuciones no fijadas. Derecho de reproducción. Derecho de distribución. Derecho de alquiler. Derecho de poner a disposición interpretaciones y ejecuciones fijadas. Derecho de radiodifusión y comunicación al público. Cesión de derechos. Limitaciones y excepciones. Duración de la protección. Obligaciones relativas a las medidas tecnológicas. Obligaciones relativas a la información sobre la gestión de derechos. Formalidades. Reservas y notificaciones. Aplicación en el tiempo. Disposiciones sobre la observancia de los derechos. Asamblea. Oficina Internacional.
+
+ El presente Tratado fue adoptado por la Conferencia Diplomática sobre la Protección de las Interpretaciones y Ejecuciones Audiovisuales, en Beijing el 24 de junio de 2012.
