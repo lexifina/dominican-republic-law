@@ -1,0 +1,1 @@
+Artículo 56.- Acciones de las personas afectadas. Las personas que resultaren afectadas como consecuencia directa de las infracciones a la presente ley, podrán interponer las acciones correspondientes e incluso incoar querella y constituirse en actores civiles contra los autores o cómplices de dichas infracciones.
