@@ -1,0 +1,1 @@
+Artículo 53.- Circunstancias agravantes. Las infracciones establecidas en los artículos 51 y 52 de la presente ley, cuando sean cometidas por una autoridad pública llamada a investigar la comisión de los hechos, se sancionarán con prisión de cinco a diez años y multa de ocho a diez salarios mínimos del sector público.
