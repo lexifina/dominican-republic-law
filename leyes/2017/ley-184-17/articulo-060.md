@@ -1,0 +1,1 @@
+Artículo 60.- Direccionamiento de llamadas. El Instituto Dominicano de las Telecomunicaciones establecerá, mediante reglamento dictado al efecto, los procedimientos que observarán las prestadoras de servicios de telecomunicaciones, a los fines de direccionar todas las llamadas marcadas por sus usuarios al Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1.
