@@ -1,0 +1,5 @@
+Artículo 31.- Prestadoras de Servicios de Telecomunicaciones. Los servicios de tráfico internacional de telecomunicaciones son servicios al por mayor que las prestadoras de servicios de telecomunicaciones con licencia otorgada por las autoridades de la República Dominicana proveen de manera que el tráfico de telecomunicaciones procedente o con origen en otro país puedan ser transportadas y conectadas a o desde un número de teléfono en la República Dominicana. El precitado servicio comprende la terminación u origen del tráfico tanto de voz como de datos, tanto en redes fijas como en redes móviles.
+
+Párrafo I.- Los servicios de tráfico internacional de telecomunicaciones solo podrán ser prestados por aquellas prestadoras de servicios de telecomunicaciones que ostenten la oportuna licencia concedida a estos efectos por el Instituto Dominicano de las Telecomunicaciones (INDOTEL).
+
+Párrafo II.- A los efectos de la presente ley, el Protocolo de Voz sobre Internet (VoIP, por sus siglas en inglés) se considera tráfico internacional entrante siempre que se conecte a un número de teléfono de la República Dominicana.

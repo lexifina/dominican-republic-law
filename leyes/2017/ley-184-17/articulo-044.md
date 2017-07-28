@@ -1,0 +1,3 @@
+Artículo 44.- Llamadas que perturban el funcionamiento del Sistema 9-1-1. Las personas que realicen llamadas molestosas, obscenas, silenciosas, interfieran o intercepten las comunicaciones o afecten en cualquier forma el funcionamiento del Sistema 9-1-1 serán sancionadas con multa de uno a cinco salarios mínimos del sector público y la obligación de recibir orientaciones educativas acerca del Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1. Esta sanción se aplicará sin perjuicio de las penalidades previstas en otras leyes.
+
+Párrafo.- La reincidencia en algunas de las infracciones señaladas en el presente artículo será castigada con el doble de la sanción impuesta originalmente.
