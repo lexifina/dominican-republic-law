@@ -1,0 +1,1 @@
+Artículo 42.- Reserva y confidencialidad. El acceso a las grabaciones o imágenes captadas por el Sistema 9-1-1 será permitido únicamente al personal autorizado, en atención al ejercicio de sus funciones. Este personal observará la debida reserva y confidencialidad en relación a las grabaciones o imágenes.

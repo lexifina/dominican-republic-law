@@ -1,0 +1,3 @@
+Artículo 50.- Obstrucción al desplazamiento de las unidades del Sistema 9-1-1. Las personas que intencionalmente obstruyan de cualquier forma el trayecto de las unidades del Sistema 9-1-1 al momento de desplazarse y presentarse al lugar de una emergencia, y como resultado de ello no se pueda salvar una vida, o pierda la vida un miembro del personal del Sistema 9-1-1 o un tercero, serán sancionadas con prisión de diez a veinte años.
+
+Párrafo.- Si se comprueba que en la obstrucción intervino el abuso de sustancias prohibidas o alcohol, será considerado como una circunstancia agravante, y deberá ser sancionado el responsable con el doble de las penas previstas sin exceder el máximo establecido en el derecho común, según sea el caso.
