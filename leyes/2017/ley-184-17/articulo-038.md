@@ -1,0 +1,1 @@
+Artículo 38.- Cámaras de Seguridad en Espacios Públicos. La presente ley regula la instalación y la utilización de cámaras de video y sonidos para seguridad en espacios públicos, con la finalidad de proteger y garantizar los derechos humanos, la seguridad ciudadana, los bienes públicos, así como prevenir los actos delictivos.
