@@ -1,0 +1,3 @@
+Artículo 5.- Adición del Artículo 2-Bis a la Ley 488-08. Se adiciona el Artículo 2-Bis de la Ley 488-08, del 19 de diciembre de 2008, que establece un Régimen Regulatorio para el Desarrollo y Competitividad de las Micros, Pequeñas y Medianas Empresas (MIPYMES), que dirá de la siguiente manera:
+
+“Artículo 2- Bis. Utilización de la clasificación de las MIPYMES. Las instituciones que diseñan e implementan políticas, programas, servicios, iniciativas o proyectos de promoción, apoyo o regulación dirigidos a las MIPYMES, incluyendo las actividades relativas a la generación y difusión de información sobre las mismas, deberán utilizar la clasificación por tamaño de las MIPYMES establecida en el Artículo 2 de la presente ley”.
