@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se levanta el Estado de Emergencia declarado mediante el Decreto núm. 39-17 del 14 de lebrero de 2017, con base en la Ley núm. 692-16 que autorizó al Presidente de la República a declararlo, de acuerdo con lo dispuesto en el Artículo 266, numeral 7, de la Constitución por haber cesado las causas que dieron lugar a esta declaratoria.
