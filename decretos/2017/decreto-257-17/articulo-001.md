@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano William Morales Mulero, alias Para, alias Parábola, alias Widel, alias Marino Galván Concepción, por motivo del cargo que se le imputa en el acta de acusación núm. 1:13CR308, emitida el 18 de julio de 2013, por el Tribunal de Distrito de los Estados Unidos para el Distrito Este de Virginia, el cual es el siguiente:
+
+Cargo uno: Confabulación para distribuir 5 kilogramos o más de cocaína, en violación de las secciones 841 (a)(1) y 846 del Título 21 del Código de los Estados Unidos.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano William Morales Mulero, alias Para, alias Parábola, alias Widel, alias Marino Galván Concepción, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto a la infracción por la cual se dispone su extradición y deberá ser juzgado.
