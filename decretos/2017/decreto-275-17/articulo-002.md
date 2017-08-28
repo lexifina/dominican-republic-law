@@ -1,0 +1,1 @@
+ARTÍCULO 2. PRODOMINICANA estará a cargo del Centro de Exportación e Inversión de la República Dominicana (CEI-RD), entidad pública responsable de la elaboración e implementación de la Estrategia Nacional de Promoción de las Exportaciones y Atracción de Inversiones.
