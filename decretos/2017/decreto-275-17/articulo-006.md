@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se exhorta a las asociaciones y gremios empresariales vinculados a las actividades de exportación e inversión, a prestar todo el apoyo y la colaboración que les sean solicitados en el marco de los objetivos de PRODOMINICANA.
