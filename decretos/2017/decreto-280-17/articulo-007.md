@@ -1,0 +1,1 @@
+ARTÍCULO 7. El Patronato, con el fin de dar cumplimiento a las funciones establecidas anteriormente, sostendrá reuniones con los distintos órganos o entidades públicas presentes en el proyecto, a fin de lograr, cuando sea necesario, la correspondiente delegación de competencias.
