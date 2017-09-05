@@ -1,0 +1,1 @@
+ARTICULO 1. El Mayor General, P. N., Nelson Peguero Paredes, queda puesto en retiro de conformidad a lo dispuesto en el Artículo 25 de la Ley núm. 590-16, Orgánica de la Policía Nacional, del 15 de julio de 2016, con disfrute de la pensión correspondiente.
