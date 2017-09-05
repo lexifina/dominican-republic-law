@@ -1,0 +1,1 @@
+ARTICULO 2. Se mantienen vigentes, en todos sus efectos, aquellas disposiciones del Decreto núm. 167-13, del 21 de junio de 2013, modificado por el Decreto núm. 197-13, del 11 de julio de 2013, así como aquellas disposiciones del Decreto núm. 307-14, del 28 de agosto de 2014, que no hayan sido modificadas por medio del presente decreto.
