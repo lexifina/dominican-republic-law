@@ -1,0 +1,1 @@
+Artículo 2. Se concede el beneficio de la incorporación a la Cooperativa de Ahorros, Créditos y Servicios Múltiples Ruamar (COOP-RUAMAR), con su asiento principal en la Avenida 27 de Febrero núm. 73, San Francisco de Macorís, República Dominicana, y cuyos estatutos fueron aprobados en asamblea general constitutiva celebrada el siete (7) de mayo de dos mil diecisiete (2017).
