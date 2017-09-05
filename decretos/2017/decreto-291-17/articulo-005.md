@@ -1,0 +1,1 @@
+Artículo 5. Se concede el beneficio de la incorporación a la Cooperativa de Ahorro, Crédito y Servicios Múltiples Puerto Plata (COOPPLATA), con su asiento principal en la calle Dr. Zafra, núm. 83, provincia Puerto Plata, República Dominicana, y cuyos estatutos fueron aprobados en asamblea general constitutiva celebrada el treinta (30) de noviembre de dos mil catorce (2014).
