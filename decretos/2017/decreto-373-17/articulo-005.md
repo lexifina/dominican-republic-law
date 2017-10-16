@@ -1,0 +1,1 @@
+Artículo 5. Este Comité tendrá como responsabilidad fundamental seleccionar anualmente al merecedor del Premio Nacional de Artes Visuales, previo análisis de sus aportes y trayectoria como creador artístico durante toda su vida.
