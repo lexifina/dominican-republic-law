@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifican los artículos 1, 3 y 6 del Decreto núm. 106-16, del 29 de febrero de 2016, exclusivamente en lo relativo a la denominación social de la empresa autorizada, para que donde figure Parque Industrial Nuscacao, S.R.L. sea y se lea: Operadora de Parques Nuscacao, S.R.L.
