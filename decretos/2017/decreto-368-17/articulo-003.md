@@ -1,0 +1,1 @@
+ARTICULO 3. Se mantienen invariables los demás aspectos contenidos en los decretos núms. 385-97, del 4 de septiembre de 1997, 717-02, del 4 de septiembre de 2002 y 805-02, del 14 de octubre de 2002, respectivamente.
