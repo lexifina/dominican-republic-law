@@ -1,0 +1,1 @@
+ARTICULO 10. Se instruye a la Dirección General de Contrataciones Públicas y a la Contraloría General de la República a realizar las coordinaciones de lugar para disponer de los accesos necesarios para la consulta de estas informaciones, las cuales deberán entrar en funcionamiento a más tardar el 1 de noviembre de 2017.
