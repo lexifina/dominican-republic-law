@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se establece, con carácter permanente, el Portal Transaccional del Sistema Informático para la Gestión de las Compras y Contrataciones del Estado dominicano, como herramienta tecnológica para la gestión de las contrataciones públicas de bienes, obras, servicios y concesiones.
