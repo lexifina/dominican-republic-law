@@ -1,0 +1,1 @@
+ARTÍCULO 12. La Dirección General de Contrataciones Públicas, como órgano rector del Sistema Nacional de Compras y Contrataciones Públicas, emitirá los instructivos y resoluciones necesarios para la correcta implementación y uso del Portal Transaccional.

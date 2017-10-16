@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Portal Transaccional mantendrá la reserva de la información de las ofertas entregadas vía electrónica, garantizando su confidencialidad e integridad en la forma y plazo que dispone el Artículo 13 de la Ley núm. 340-06, y su modificación contenida en la Ley núm. 449-06.
