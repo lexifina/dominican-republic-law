@@ -1,0 +1,1 @@
+ARTICULO 3. El Portal Transaccional es el único portal oficial sobre procesos de contrataciones públicas de bienes, obras, servicios y concesiones, y su gestión se encuentra a cargo de la Dirección General de Contrataciones Públicas.
