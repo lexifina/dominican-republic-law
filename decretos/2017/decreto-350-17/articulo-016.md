@@ -1,0 +1,1 @@
+ARTÍCULO 16. Envíese al Ministerio de Hacienda, a la Contraloría General de la República, a la Dirección General de Contrataciones Públicas, a la Cámara de Cuentas y a todas las instituciones incluidas en el ámbito de la Ley núm. 340-06, y su modificación, para su conocimiento y fines de lugar.
