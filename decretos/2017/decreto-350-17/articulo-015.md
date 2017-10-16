@@ -1,0 +1,1 @@
+ARTÍCULO 15. La Dirección General de Contrataciones Públicas y la Contraloría General de la República, dentro de sus respectivos ámbitos de competencia, quedan a cargo de verificar el cumplimiento de las disposiciones contenidas en el presente decreto por parte de las instituciones de la Administración.
