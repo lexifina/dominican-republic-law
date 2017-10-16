@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se otorga Poder Especial al Ministro de Industria, Comercio y Mipymes para que, en nombre y representación del Estado dominicano, suscriba con la Operadora del Parque Industrial Tamboril, S.R.L. el contrato que regule las condiciones de operación que apliquen con las modificaciones establecidas en el presente decreto.
