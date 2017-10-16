@@ -1,0 +1,1 @@
+Artículo 1. Se establece el Premio Nacional de Artes Visuales para ser conferido a la obra de toda una vida de una figura cimera de cualquiera de los géneros de las artes visuales en la República Dominicana.
