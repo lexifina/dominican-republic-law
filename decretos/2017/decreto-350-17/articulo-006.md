@@ -1,0 +1,1 @@
+ARTÍCULO 6. La gestión completa de los procesos de compras y contrataciones, desde la planificación hasta la ejecución y cierre del contrato, así como la documentación de todas sus fases, deberá estar disponible en línea en cada momento del proceso y ser de acceso público en el Portal Transaccional.
