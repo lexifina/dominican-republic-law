@@ -1,0 +1,1 @@
+ARTICULO 2. El Portal Transaccional será de uso obligatorio para todos los órganos y entes sujetos al ámbito de aplicación de la Ley núm. 340-06, y su modificación contenida en la Ley núm. 449-06, según corresponda.
