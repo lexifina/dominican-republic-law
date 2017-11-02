@@ -1,0 +1,1 @@
+Artículo 5.- Presupuesto. Los fondos para la ejecución de esta ley provendrán de los recursos económicos asignados al Ayuntamiento de Santo Domingo Este, provincia Santo Domingo, República Dominicana.

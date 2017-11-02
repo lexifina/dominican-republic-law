@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre “Bulevar Johnny Pacheco” al tramo de la avenida España comprendido entre el puente Juan Carlos I y la calle 4ta., del ensanche Isabelita, del municipio Santo Domingo Este, provincia Santo Domingo.
