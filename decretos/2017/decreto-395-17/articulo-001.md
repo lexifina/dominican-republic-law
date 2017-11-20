@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se dispone la entrega en extradición al Gobierno de la República Francesa, del ciudadano dominicano Jonathan Lachapel López, alias Pirin, por motivo de los cargos de asesinato y tentativa de asesinato, crímenes punibles de reclusión mayor a perpetuidad por varios artículos del Código Penal francés.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Jonathan Lachapel López, alias Pirin, bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
