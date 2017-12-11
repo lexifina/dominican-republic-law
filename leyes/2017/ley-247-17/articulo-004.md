@@ -1,0 +1,1 @@
+Artículo 4: Se autoriza al Poder Ejecutivo redistribuir las apropiaciones presupuestarias por concepto de pago de intereses por la Recapitalización del Banco Central, previstas en el artículo 19 de la Ley No. 690-16, de Presupuesto General del Estado 2017, de fecha 2 de diciembre de 2016.

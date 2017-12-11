@@ -1,0 +1,13 @@
+Artículo 2: Se autoriza el incremento del total de apropiaciones de gastos del Presupuesto General del Estado para el ejercicio presupuestario 2017, por un monto de Un Mil Ochocientos Setenta y Nueve Millones Quinientos Setenta y Cinco Mil Seiscientos Cincuenta y Cinco Pesos Dominicanos(RD$1,879,575,655.00), que se financiarán con los ingresos adicionales descritos en el artículo anterior y que se destinarán según el siguiente detalle:
+
+Cuadro No.2 Aumento de Apropiaciones 2017
+
+Clasificación Institucional (Valores en RD$)
+
+CAPITULO 2 GASTOS
+
+0201 PRESIDENCIA DE LA REPUBLICA 0202 MINISTERIO DE INTERIOR Y POLICIA 0203 MINISTERIO DE DEFENSA 0207 MINISTERIO DE SALUD PÚBLICA Y ASISTENCIA SOCIAL 0208 MINISTERIO DE DEPORTES, EDUCACION FISICA Y RECREACION 0209 MINISTERIO DE TRABAJO 0211 MINISTERIO DE OBRAS PUBLICAS Y COMUNICACIONES 0212 MINISTERIO DE INDUSTRIA Y COMERCIO 0214 PROCURADURÍA GENERAL DE LA REPUBLICA 0219 MINISTERIO DE EDUCACION SUPERIOR CIENCIA Y TECNOLOGIA 0401 JUNTA CENTRAL ELECTORAL TOTAL GENERAL
+
+MONTO 1,879,575,655.00
+
+693,058,870.00 80,000,000.00 36,000,000.00 616,741,785.00 20,000,000.00 20,475,000.00 278,300,000.00 35,000,000.00 30,000,000.00 40,000,000.00 30,000,000.00 1,879,575,655.00
