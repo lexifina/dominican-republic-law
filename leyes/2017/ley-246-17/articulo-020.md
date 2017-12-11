@@ -1,0 +1,1 @@
+Artículo 20.- Exención. El Instituto Dominicano del Café (INDOCAFE) está exonerado del pago de todo impuesto, gravamen, tasa o arbitrios que recaigan sobre sus operaciones y negocios jurídicos que realice, así como los documentos relativos a los mismos.
