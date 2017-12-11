@@ -1,0 +1,1 @@
+ARTÍCULO 3. Designación de agente de percepción. Las empresas dedicadas al transporte internacional de pasajeros por vía aérea y marítima quedan designadas como agentes de percepción para el cobro de los diez dólares de los Estados Unidos de América con 00/100 (US$10.00) al momento de la venta del boleto a visitantes a la República Dominicana.
