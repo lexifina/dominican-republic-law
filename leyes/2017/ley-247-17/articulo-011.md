@@ -1,0 +1,1 @@
+Artículo 11: Se autoriza al Poder Ejecutivo a través del Ministerio de Hacienda, a utilizar el saldo neto de las disponibilidades financieras determinados al cierre de la ejecución del ejercicio fiscal 2016 del Gobierno Central, para cubrir compromisos institucionales.
