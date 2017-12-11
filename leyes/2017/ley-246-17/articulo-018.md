@@ -1,0 +1,1 @@
+Artículo 18.- Distribución de recursos financieros. El Instituto Dominicano del Café (INDOCAFE) dispondrá de un treinta por ciento como máximo de sus ingresos para gastos corrientes y un setenta por ciento para las inversiones.
