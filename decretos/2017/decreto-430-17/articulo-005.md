@@ -1,0 +1,1 @@
+ARTÍCULO 5. Transitorio. Las embajadas, consulados, compañías turoperadoras y turistas que a la fecha de este decreto hayan adquirido tarjetas de turismo y que no hayan sido vendidas, dispondrán de noventa días (90) para realizar la devolución y solicitar el reembolso de los montos pagados por ante la Dirección General de Impuestos Internos (DGII).
