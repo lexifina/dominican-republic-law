@@ -1,0 +1,3 @@
+ARTÍCULO 4. Coordinación para la implementación. El Ministerio de Turismo, el Ministerio de Relaciones Exteriores, el Ministerio de Hacienda, la Dirección General de Migración, la Dirección General de Impuestos Internos (DGII) y otras entidades estatales vinculadas deberán llevar a cabo las coordinaciones necesarias entre ellas, así como con aquellos organismos internacionales que incidan sobre la materia, para la implementación de lo dispuesto en el presente decreto.
+
+PÁRRAFO. Las empresas de transporte internacional de pasajeros deberán realizar las adecuaciones necesarias en sus sistemas informáticos para el cumplimiento de esta obligación.
