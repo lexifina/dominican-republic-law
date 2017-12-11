@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer políticas tendentes a regular, eficientizar y desarrollar la producción cafetalera en la República Dominicana, mediante la creación del Instituto Dominicano del Café (INDOCAFE).
