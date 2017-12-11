@@ -1,0 +1,1 @@
+Artículo 4.- Creación. Se crea el Instituto Dominicano del Café (INDOCAFE) como un ente público descentralizado, con autonomía administrativa, técnica, económica y financiera, con personalidad jurídica propia y con plena capacidad para cumplir sus obligaciones, adscrito al Ministerio de Agricultura.
