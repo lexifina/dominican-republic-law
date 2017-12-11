@@ -1,0 +1,1 @@
+Artículo 12.- Creación de la Dirección Ejecutiva. Se crea la Dirección Ejecutiva como instancia técnica, administrativa y de representación legal del Instituto Dominicano del Café (INDOCAFE), responsable del funcionamiento de la institución y de todo su personal técnico, administrativo y de apoyo.
