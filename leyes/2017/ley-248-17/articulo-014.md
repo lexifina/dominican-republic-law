@@ -1,0 +1,5 @@
+Artículo 14. La condición de miembros del Consejo Nacional de Competitividad y del Consejo Consultivo, así como de Asesor Industrial del Poder Ejecutivo, no implicará designación como Persona Expuesta Políticamente (PEP) para los miembros del sector privado, de acuerdo con lo establecido en el Párrafo 1 del artículo 19 del Decreto núm. 40817, que establece el Reglamento de Aplicación de la Ley núm. 155-17, del 16 de noviembre de 2017, y las disposiciones del artículo 2 de la Ley núm. 311-14, que instituye el Sistema Nacional Autorizado y Uniforme de Declaraciones Juradas de Patrimonio de los Funcionarios y Servidores Públicos, del 15 de julio de 2014, salvo que por otra condición queden designados como PEPs y se les requiera realizar la indicada declaración jurada según lo establecido en la Ley núm. 155-17.
+
+DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los cuatro (4) días del mes de diciembre del año dos mil diecisiete (2017), año 174 de la Independencia y 155 de la Restauración.
+
+DANILO MEDINA
