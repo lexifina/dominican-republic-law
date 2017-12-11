@@ -1,0 +1,5 @@
+Artículo 8: Se reconoce la operación de crédito de corto plazo realizada entre el Banco de Reservas de la República Dominicana y el Ministerio de Hacienda, para financiar obras ejecutadas por el Ministerio de Turismo, por un monto de hasta Treinta y Cinco Millones Trescientos Sesenta y Un Mil Doscientos Cincuenta Dólares Estadounidenses con 01/100 (US$35,361,250.01).
+
+Párrafo I: Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a convertir la operación de crédito descrita en el presente artículo de corto a largo plazo. Las condiciones financieras para la conversión serán las siguientes: plazo mínimo de gracia de doce (12) meses para el pago del capital, tasa de interés y plazo de amortización compatibles con las condiciones vigentes en el mercado.
+
+Párrafo II: Los intereses a pagar por este financiamiento adicional durante el ejercicio fiscal 2017, se incluyen en el artículo 5 de la presente ley de modificación presupuestaria, por la suma de Cuatrocientos Diecisiete Mil Cuatrocientos Trece Dólares Estadounidenses con 60/100 (US$417,413.60).
