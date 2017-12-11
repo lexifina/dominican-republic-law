@@ -1,0 +1,1 @@
+Artículo 25.- Reasignación del personal. El personal técnico y administrativo del CODOCAFÉ, a la entrada en vigencia de esta ley, será reasignado por el Director Ejecutivo, atendiendo a los criterios establecidos por la Ley de Administración Pública.
