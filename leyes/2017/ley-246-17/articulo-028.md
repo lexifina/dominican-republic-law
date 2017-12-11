@@ -1,0 +1,1 @@
+Artículo 28. Abrogación. La presente ley abroga la Ley No.79-00, del 25 de septiembre de 2000, que crea el Consejo Dominicano del Café, de duración indefinida, patrimonio propio, autónomo, mixto y descentralizado.
