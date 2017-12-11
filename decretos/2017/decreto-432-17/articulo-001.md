@@ -1,0 +1,3 @@
+ARTÍCULO 1. La delegación oficial de la República Dominicana que asistirá a la Cumbre del Clima organizada por la República Francesa, a celebrarse en la ciudad de París, Francia, el martes 12 de diciembre de 2017, estará conformada por:
+
+Lic. Francisco Domínguez Brito, Ministro de Medio Ambiente y Recursos Naturales, quien actuará como Jefe de la Delegación. Ing. Rubén Jiménez Bichara, Vicepresidente Ejecutivo de la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE). Lic. Omar Ramírez, Asesor en Temas Ambientales del Vicepresidente Ejecutivo de la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE). Lic. Nelson Bautista, Asesor en Temas Ambientales del Ministro de Medio Ambiente y Recursos Naturales.
