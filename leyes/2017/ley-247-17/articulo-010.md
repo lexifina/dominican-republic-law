@@ -1,0 +1,3 @@
+Artículo 10: Se aprueba que el saldo neto de las disponibilidades financieras en sub cuentas de la Cuenta Única del Tesoro (CUT) y en cuentas bancarias del sistema financiero de las Instituciones Públicas Descentralizadas y Autónomas no Financieras y las Instituciones Públicas de la Seguridad Social que se determinaron al cierre del ejercicio presupuestario de la gestión 2016, se incorporen como fuente de financiamiento del presupuesto de la gestión 2017.
+
+Párrafo I: El saldo neto de las disponibilidades financieras se incorporará en el presupuesto de la gestión 2017 mediante una modificación presupuestaria, aprobada por la Dirección General de Presupuesto, en la cuenta “saldo de ejercicios anteriores”, y en gastos de acuerdo con la estructura presupuestaria respectiva.
