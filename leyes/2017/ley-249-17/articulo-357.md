@@ -1,0 +1,1 @@
+Artículo 357.- Las relaciones laborales establecidas por la Superintendencia previo a la entrada en vigencia de esta ley, deberán ejecutarse de acuerdo a las condiciones acordadas entre dicha institución y su personal.
