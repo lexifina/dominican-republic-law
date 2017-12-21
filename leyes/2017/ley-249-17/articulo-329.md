@@ -1,0 +1,1 @@
+Artículo 329.- Sujeción régimen ordinario. Los rendimientos y las transacciones realizadas en el mercado de valores se encuentran sujetas al régimen ordinario de tributación establecido en el Código Tributario, salvo las excepciones contenidas en esta ley.
