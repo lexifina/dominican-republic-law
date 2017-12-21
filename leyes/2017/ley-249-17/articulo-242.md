@@ -1,0 +1,1 @@
+Artículo 242.- Información reservada. La información reservada se mantendrá como tal, hasta el momento que sea informada como hecho relevante, en cumplimiento con lo que establecen esta ley y sus reglamentos.
