@@ -1,0 +1,7 @@
+Artículo 150.- Responsabilidades. Las sociedades titularizadoras y las fiduciarias de fideicomisos de oferta pública, serán responsables de velar por el cumplimiento de la normativa vigente, los contratos, el acto constitutivo o reglamento de emisión, según corresponda, el prospecto de emisión y, en particular, el cumplimiento integral de sus funciones como administrador del patrimonio separado o del fideicomiso de oferta pública correspondiente y del proceso de titularización que se pretende desarrollar a partir de dicho patrimonio.
+
+Párrafo I: La responsabilidad de las sociedades titularizadoras y las fiduciarias de fideicomisos de oferta pública es indelegable. No obstante, las mismas están facultadas para celebrar contratos de servicios con terceros para la ejecución de determinados actos o negocios según se determine reglamentariamente.
+
+Párrafo II: En ningún caso las sociedades titularizadoras y las fiduciarias de fideicomisos de oferta pública, estarán obligadas a responder con su propio patrimonio por el pago de los valores emitidos, por los derechos de las partes intervinientes ni de aquellos que tengan derechos exigibles contra el patrimonio separado o en su caso, el fideicomiso de oferta pública.
+
+Párrafo III: Tanto las sociedades titularizadoras como las fiduciarias de fideicomisos de oferta pública asumirán una responsabilidad de medios y no de resultado, sin perjuicio de la responsabilidad profesional que le corresponda por el ejercicio propio de sus funciones y actividades.

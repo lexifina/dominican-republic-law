@@ -1,0 +1,1 @@
+Artículo 82.- Acto auténtico. La representación de valores de oferta pública por medio de anotaciones en cuenta, requerirá siempre un acto auténtico cuyo contenido deberá cumplir con los requisitos mínimos establecidos reglamentariamente. La representación de valores por medio de anotaciones en cuenta será irreversible.

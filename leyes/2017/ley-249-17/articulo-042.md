@@ -1,0 +1,1 @@
+Artículo 42.- Verificación previa a la exclusión del Registro. La Superintendencia deberá comprobar, previo a la exclusión voluntaria del valor en el Registro, que los derechos de los valores emitidos por el emisor se hayan extinguido, ya sea por amortización, rescate o por cualquiera otra causa.
