@@ -1,0 +1,1 @@
+Artículo 292.- Objeto. Los sistemas de registro de operaciones sobre valores tienen por objeto recibir y registrar información de transacciones bilaterales sobre valores celebradas en el Mercado OTC, divulgando información al mercado de valores sobre dichas transacciones u operaciones bajo las reglas y condiciones establecidas en esta ley y sus reglamentos.
