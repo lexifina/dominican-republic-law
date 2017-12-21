@@ -1,0 +1,1 @@
+Artículo 228.- Comités de apoyo. El consejo de administración de las sociedades administradoras de mecanismos centralizados de negociación, deberá designar comités permanentes de apoyo, como mínimo, de ética, de auditoría y riesgos, y de gobierno corporativo.
