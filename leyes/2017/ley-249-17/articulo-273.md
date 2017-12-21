@@ -1,0 +1,1 @@
+Artículo 273.- Autorización de funcionamiento. Las sociedades administradoras de los mecanismos centralizados de negociación, deberán contar con la autorización del Consejo para operar como tal y obtener la inscripción correspondiente en el Registro.

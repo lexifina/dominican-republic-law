@@ -1,0 +1,1 @@
+Artículo 137.- Acto constitutivo. El patrimonio separado quedará constituido de pleno derecho con la expedición del reglamento de emisión por parte de la sociedad titularizadora. El fideicomiso de oferta pública quedará constituido de pleno derecho con el acto constitutivo del fideicomiso suscrito entre el fiduciario y el fideicomitente.
