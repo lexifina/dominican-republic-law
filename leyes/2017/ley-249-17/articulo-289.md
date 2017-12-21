@@ -1,0 +1,1 @@
+Artículo 289.- Objeto. Los sistemas electrónicos de negociación directa, son mecanismos centralizados de negociación, integrados por sistemas informáticos que tienen por objeto permitir la negociación multilateral de valores directamente entre sus afiliados, sin intermediación.

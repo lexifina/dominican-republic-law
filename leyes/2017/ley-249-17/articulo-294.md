@@ -1,0 +1,1 @@
+Artículo 294.- Usuarios. Serán usuarios de los sistemas de registro de operaciones sobre valores, los intermediarios de valores actuando por cuenta propia y de clientes, y los demás inversionistas institucionales, actuando únicamente por cuenta propia.
