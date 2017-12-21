@@ -1,0 +1,1 @@
+Artículo 217.- Miembros del consejo de administración. El consejo de administración de los participantes del mercado de valores, estará integrado por un número impar de miembros, que no podrá ser menor de cinco (5).
