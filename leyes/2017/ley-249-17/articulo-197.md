@@ -1,0 +1,1 @@
+Artículo 197.- Requisitos para la autorización. Previo a su funcionamiento, las sociedades proveedoras de precio deberán solicitar su inscripción en el Registro y cumplir los requisitos que se establezcan reglamentariamente.
