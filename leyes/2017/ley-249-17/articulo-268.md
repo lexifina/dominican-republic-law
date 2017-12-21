@@ -1,0 +1,1 @@
+Artículo 268.- Planes de contingencia y continuidad. Los administradores de mecanismos centralizados de negociación y de sistemas de registro de operaciones sobre valores, deberán implementar planes de contingencia y continuidad para las operaciones bajo su administración.
