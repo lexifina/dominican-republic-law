@@ -1,0 +1,5 @@
+Artículo 272.- Sociedades administradoras de mecanismos centralizados de negociación. Las sociedades administradoras de mecanismos centralizados de negociación, están a cargo de instrumentar y administrar la operatividad del mercado de valores, y tienen como objeto exclusivo facilitar la negociación de valores inscritos en el Registro mediante la provisión de infraestructura, servicios, medios informáticos, mecanismos, normas y procedimientos adecuados para realizar las transacciones u operaciones.
+
+Párrafo I: Una sociedad administradora de mecanismos centralizados de negociación, podrá crear y administrar uno o más mecanismos centralizados de negociación conforme a lo establecido en esta ley.
+
+Párrafo II: Los sistemas electrónicos de negociación directa podrán ser también administrados por entidades del Estado autorizadas para ello por las autoridades competentes. La Superintendencia podrá administrar sistemas electrónicos de negociación directa, mientras dicha actividad no sea ejercida por un tercero.

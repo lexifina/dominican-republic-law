@@ -1,0 +1,1 @@
+Artículo 132.- Principales participantes. Todo proceso de titularización se realizará con la participación obligatoria de uno o varios originadores o fideicomitentes y una sociedad titularizadora o una fiduciaria, según corresponda.
