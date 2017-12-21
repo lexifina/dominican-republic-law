@@ -1,0 +1,1 @@
+Artículo 239.- Información financiera. El registro, la elaboración y presentación de los estados financieros de los participantes del mercado de valores, deberá llevarse con apego a los principios contables de alta calidad que reconozca la Superintendencia.
