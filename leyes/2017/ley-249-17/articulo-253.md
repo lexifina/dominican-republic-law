@@ -1,0 +1,1 @@
+Artículo 253.- Participación significativa. Se considera participación significativa, al control de manera directa o a través de terceros, del diez por ciento (10%) o más del capital suscrito y pagado de una sociedad mediante la adquisición de acciones o instrumentos derivados sobre las acciones de dicha sociedad.
