@@ -1,0 +1,5 @@
+Artículo 353.- Delitos de acción pública a instancia privada. Serán sancionados con prisión de dos (2) a cinco (5) años y multa de cincuenta (50) a cien (100) salarios mínimos del sector financiero, las personas que con motivo de una oferta pública de adquisición forzosa de acciones de una sociedad anónima o títulos de crédito que representen dichas acciones, inscritos en el Registro, paguen, entreguen o proporcionen cualquier contraprestación, por sí o a través de otra persona, por encima del precio que en el mercado tiene el valor, en favor de una persona o grupo de personas determinado que acepten su oferta o de quien éstos designen, con la finalidad de adquirir el control o dominio de la sociedad cotizada.
+
+Párrafo I: Se impondrán las mismas penas a las personas que acepten la oferta en los términos señalados en este artículo, reciban el premio o sobreprecio.
+
+Párrafo II: Las conductas tipificadas en este artículo, se considerarán delitos de acción pública a instancia privada y serán de la competencia de jueces unipersonales de primera instancia.
