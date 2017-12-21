@@ -1,0 +1,1 @@
+Artículo 346.- Publicidad de sanciones. Las sanciones administrativas impuestas por la Superintendencia serán inscritas en el Registro una vez sean definitivas en sede administrativa, tendrán carácter público y serán publicadas por ésta en su página web y en cualquier otro medio que estime pertinente.

@@ -1,0 +1,1 @@
+Artículo 240.- Archivos y registros. Los participantes del mercado de valores deben conservar adecuadamente su documentación y sus registros contables. La información, el tiempo y la forma de conservación de estos archivos y sus registros, serán establecidos reglamentariamente.
