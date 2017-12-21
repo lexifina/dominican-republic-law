@@ -1,0 +1,1 @@
+Artículo 261.- Compensación y liquidación. Las operaciones realizadas mediante mecanismos centralizados de negociación y registradas en los sistemas de registro de operaciones sobre valores, serán compensadas y liquidadas en los sistemas de compensación y liquidación de valores autorizados de acuerdo a esta ley, demás leyes y normas aplicables.
