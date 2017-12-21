@@ -1,0 +1,1 @@
+Artículo 267.- Archivo y custodia de rastros de auditoría. Los administradores de mecanismos centralizados de negociación y de sistemas de registro de operaciones sobre valores, deberán contar con procesos de archivo y custodia de rastros de auditoría para asegurar la trazabilidad de todas las órdenes y operaciones que se realicen o registren a través de ellos.
