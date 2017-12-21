@@ -1,0 +1,1 @@
+Artículo 113.- Gravámenes. Los bienes y derechos que integren los activos de los fondos de inversión no podrán estar afectados por gravámenes, medidas cautelares o prohibiciones de cualquier naturaleza, salvo que se trate de garantías otorgadas que surjan de las operaciones propias de los fondos.
