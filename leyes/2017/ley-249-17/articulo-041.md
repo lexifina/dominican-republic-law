@@ -1,0 +1,1 @@
+Artículo 41.- Suspensión y exclusión voluntaria de participantes del Registro. La suspensión y la exclusión de un participante del Registro podrá ser voluntaria si la solicitare el participante, de conformidad con las disposiciones establecidas reglamentariamente.
