@@ -1,0 +1,1 @@
+Artículo 331.- Transacciones con valores. Las transacciones electrónicas realizadas con valores inscritos en el Registro, no están sujetas al impuesto sobre emisión de cheques y transferencias bancarias.
