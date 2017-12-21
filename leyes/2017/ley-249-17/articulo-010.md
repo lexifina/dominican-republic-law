@@ -1,0 +1,1 @@
+Artículo 10.- Organización Administrativa. La Superintendencia está integrada por un órgano colegiado que se denominará Consejo Nacional del Mercado de Valores y un funcionario ejecutivo que se denominará Superintendente del Mercado de Valores, quien tendrá a su cargo la dirección, control y representación de la Superintendencia.

@@ -1,0 +1,1 @@
+Artículo 55.- Actos de manipulación del mercado. La persona física o jurídica que actúe o se relacione con el mercado de valores, debe abstenerse de preparar o realizar actos de manipulación del mercado. Reglamentariamente se establecerán los actos que conllevan la manipulación del mercado.
