@@ -1,0 +1,1 @@
+Artículo 250.- Conflicto de interés. Los participantes del mercado de valores inscritos en el Registro, están obligados en todo momento a respetar y hacer prevalecer los intereses de los inversionistas y de sus clientes, respectivamente, sobre los propios y de sus partes vinculadas.
