@@ -1,0 +1,1 @@
+Artículo 92.- Pacto comisorio. La prohibición de pacto comisorio prevista en el Código Civil de la República Dominicana, no es aplicable a las garantías prendarias constituidas de conformidad con esta ley.

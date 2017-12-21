@@ -1,0 +1,1 @@
+Artículo 119.- Emisión de cuotas de participación. Las sociedades administradoras de fondos de inversión en cumplimiento de su objeto, gestionarán la emisión de cuotas de participación con cargo a cada fondo de inversión que administren, en el marco de una oferta pública de valores.

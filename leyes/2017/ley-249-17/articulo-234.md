@@ -1,0 +1,1 @@
+Artículo 234.- Remuneración. La función de representante de la masa de tenedores de valores será remunerada con cargo exclusivo al emisor o al patrimonio autónomo, según corresponda, aspecto que deberá constar en los respectivos contratos.

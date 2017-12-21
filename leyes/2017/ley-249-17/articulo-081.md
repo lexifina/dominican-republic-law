@@ -1,0 +1,1 @@
+Artículo 81.- Inmovilización de los valores. Los valores físicos que documentan y conforman una emisión de valores de oferta pública serán inmovilizados en un depósito centralizado de valores para que puedan ser representados y transferidos mediante anotaciones en cuenta.
