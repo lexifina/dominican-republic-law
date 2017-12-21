@@ -1,0 +1,1 @@
+Artículo 168.- Cuenta mercantil de valores. Es una cuenta que tiene por objeto la liquidación por compensación de cuentas deudoras y acreedoras como resultante de un saldo neto, en una fecha determinada de los créditos recíprocos producto de las operaciones de los intermediarios de valores con sus clientes en el mercado de valores.
