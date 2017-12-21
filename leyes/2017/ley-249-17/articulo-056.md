@@ -1,0 +1,1 @@
+Artículo 56.- Prescripción. La acción para exigir la responsabilidad, prescribirá a los cinco (5) años, desde que el reclamante ha tenido conocimiento del contenido de la información producida para la oferta pública.
