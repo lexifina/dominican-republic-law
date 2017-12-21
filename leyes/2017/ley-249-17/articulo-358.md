@@ -1,0 +1,1 @@
+Artículo 358.- Esta ley deroga y sustituye la Ley No.19-00, del Mercado de Valores, de fecha 8 de mayo de 2000 y todas las disposiciones legales, reglamentarias y toda norma en cuanto se opongan a lo aquí dispuesto.
