@@ -1,0 +1,1 @@
+Artículo 80.- Reserva de denominación. Las expresiones “valores representados por medio de anotaciones en cuenta”, u otras que puedan inducir a confusión con ellas, sólo podrán utilizarse con referencia a valores desmaterializados con arreglo a lo establecido en esta ley y sus reglamentos.
