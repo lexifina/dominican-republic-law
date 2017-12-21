@@ -1,0 +1,1 @@
+Artículo 7.- Objeto. La Superintendencia tendrá por objeto promover un mercado de valores ordenado, eficiente y transparente, proteger a los inversionistas, velar por el cumplimiento de esta ley y mitigar el riesgo sistémico, mediante la regulación y la fiscalización de las personas físicas y jurídicas que operan en el mercado de valores.
