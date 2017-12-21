@@ -1,0 +1,1 @@
+Artículo 315.- Normativa interna. El depósito centralizado de valores tendrá un reglamento interno, que será de obligado cumplimiento, oponible y vinculante a sus participantes, el cual requerirá de la aprobación de la Superintendencia.
