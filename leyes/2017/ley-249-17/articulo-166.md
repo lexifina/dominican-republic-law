@@ -1,0 +1,1 @@
+Artículo 166.- Venta en Corto. Se considera venta en corto, la operación en la cual un inversionista vende valores de oferta pública, que anteriormente ha tomado en préstamo, al amparo del artículo 165 de esta ley, con la obligación posterior de devolver valores del mismo emisor y clase, en un plazo previamente convenido.

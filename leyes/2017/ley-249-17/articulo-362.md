@@ -1,0 +1,15 @@
+Artículo 362.-Se modifica el literal b) del artículo 56 de la Ley Monetaria y Financiera No.183-02, del 21 de noviembre de 2002, para que donde se indique Secreto Bancario se sustituya por Obligación de Confidencialidad y en lo adelante establezca lo siguiente:
+
+“b) Obligación de Confidencialidad. Las entidades de intermediación financiera y los participantes del mercado de valores, en atención a las buenas prácticas y usos bancarios o financieros, tienen la obligación legal de mantener la confidencialidad sobre las captaciones, inversiones, y demás operaciones financieras que realicen con el público, que revelen la identidad de sus clientes o los detalles de las transacciones. Sólo podrán proporcionar informaciones personalizadas o desagregadas sobre dichas operaciones a su titular o a la persona que éste autorice expresamente, por cualquiera de los medios fehacientes admitidos en Derecho.
+
+Lo dispuesto anteriormente, se entiende sin perjuicio de la información que deba suministrarse a la Administración Tributaria, la Unidad de Análisis Financiero, el Banco Central, la Superintendencia de Bancos y la Superintendencia de Valores, en el ámbito de sus respectivas competencias o en virtud de normas legales, tratados internacionales o en cumplimiento de acuerdos de intercambio de información.
+
+Dichas instituciones podrán solicitar informaciones de manera directa, caso por caso, en forma agregada o desagregada, sin autorización judicial previa, o a través de la Superintendencia de Bancos o de Valores, debiendo ser respondidas en un plazo no mayor de diez (10) días laborables, por la entidad regulada a la que les fueren requeridas o en el plazo dispuesto por la autoridad requirente en función de la urgencia, especificidad, antigüedad y volumen de la información requerida.
+
+Los tribunales podrán ordenar la entrega, de manera directa, de la información bancaria o financiera que resulte necesaria en el conocimiento de los casos de cualquier naturaleza que ventilen.
+
+El Ministerio Público, previa autorización judicial, podrá requerir información de manera directa a las entidades de intermediación financiera o a los participantes del mercado de valores, a través de la Superintendencia de Bancos o de Valores, según corresponda.
+
+La obligación de confidencialidad no impedirá la remisión de la información que precisen el Banco Central y las Superintendencias de Bancos o de Valores, en el ámbito de sus respectivas competencias, en la forma que reglamentariamente se determine. La violación al deber de confidencialidad en los términos de este artículo, así como la negativa a entregar la información legalmente requerida, será castigada conforme a las disposiciones del Código Penal sobre secreto profesional y las leyes especiales sobre la materia de que se trate. El retardo en la entrega de la información requerida será sancionado conforme a las disposiciones de las leyes sectoriales que rijan la materia.
+
+Lo dispuesto en el presente artículo, aplica también para las demás entidades del mercado financiero que realicen o registren operaciones con el público.
