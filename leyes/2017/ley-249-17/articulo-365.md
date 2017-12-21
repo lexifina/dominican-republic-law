@@ -1,0 +1,1 @@
+Artículo 365.- Se deroga el párrafo del artículo 211 de la Ley No.479-08, General de las Sociedades Comerciales y Empresas Individuales de Responsabilidad Limitada, de fecha 11 de diciembre del 2008, modificada por la Ley No.31-11, del 8 de febrero del 2011.
