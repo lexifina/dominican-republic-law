@@ -1,0 +1,3 @@
+Artículo 171.- Acuerdos de compensación. Los intermediarios de valores en la estructuración de préstamos de margen, podrán celebrar con sus clientes o contrapartes acuerdos marco de compensación, en virtud del cual las partes acuerdan remitirse
+
+acreencias recíprocas en dinero o valores de oferta pública, con el cargo de acreditar al remitente por las remesas, y en caso de vencimiento anticipado o el cumplimiento de condiciones previstas contractualmente, a exigirse el saldo neto del producto de la liquidación de las operaciones remitidas. Este acuerdo de compensación debe constar por escrito.

@@ -1,0 +1,1 @@
+Artículo 339.- Tipos de sanciones administrativas. Las sanciones a aplicar por la comisión de las infracciones establecidas por esta ley, podrán ser multas, suspensión de actividades o de la negociación, revocación de la autorización para operar y exclusión del Registro e inhabilitación.
