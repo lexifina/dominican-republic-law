@@ -1,0 +1,3 @@
+Artículo 276.- Participación significativa. Ninguna persona física o jurídica, excepto otra sociedad administradora de mecanismos centralizados de negociación, puede ser propietaria, directa o indirecta, de una sociedad administradora de mecanismos centralizados de negociación que representen más del diez por ciento (10%) del capital suscrito y pagado, y más de treinta (30%) como grupo financiero.
+
+Párrafo: Las sociedades administradoras de mecanismos centralizados de negociación constituidas previo a la entrada en vigencia de esta ley, deberán realizar los aumentos a su capital necesarios para ajustar las participaciones accionarias que superen los límites establecidos por este artículo.

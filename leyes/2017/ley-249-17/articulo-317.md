@@ -1,0 +1,1 @@
+Artículo 317.- Organización. Las entidades de contrapartida central, además de regirse por las normas previstas en esta ley y sus reglamentos, se regirán por su reglamento interno, que tendrá el carácter de norma de ordenación y disciplina del mercado de valores.
