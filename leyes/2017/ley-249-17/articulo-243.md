@@ -1,0 +1,1 @@
+Artículo 243.- Presunción de información privilegiada. Se presume que tienen acceso a información privilegiada, excepto prueba en contrario, los miembros del consejo de administración, principales ejecutivos de los participantes del mercado y sus empleados, así como aquellas personas vinculadas por el hecho o razón de su cargo, empleo y posición.
