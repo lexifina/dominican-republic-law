@@ -1,0 +1,1 @@
+Artículo 300.- Acceso. Los participantes del mercado de valores autorizados por la Superintendencia, podrán acceder a los sistemas de compensación y liquidación de valores previa firma del contrato de servicios entre el solicitante y el administrador del sistema.

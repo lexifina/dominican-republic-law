@@ -1,0 +1,1 @@
+Artículo 104.- Conformación. Los fondos de inversión se constituyen mediante acto auténtico. Una vez constituidos, todos los aspectos relacionados con su funcionamiento estarán establecidos y regulados por su reglamento interno, al que quedarán sujetos todos sus aportantes.
