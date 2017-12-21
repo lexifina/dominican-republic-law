@@ -1,0 +1,1 @@
+Artículo 79.- Representación de los valores de oferta pública. Los valores objeto de oferta pública susceptibles de ser negociados en el territorio nacional, deberán representarse por medio de anotaciones en cuenta.
