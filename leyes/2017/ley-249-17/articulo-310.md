@@ -1,0 +1,1 @@
+Artículo 310.- Valores admisibles en depósito. Los valores inscritos en el Registro son admisibles para ser depositados en un depósito centralizado de valores mediante el sistema de anotaciones en cuenta.
