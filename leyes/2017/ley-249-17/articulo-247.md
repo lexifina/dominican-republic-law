@@ -1,0 +1,1 @@
+Artículo 247.- Disposición general. Se entiende por publicidad el acto realizado por cualquier medio de comunicación para promover el mercado de valores, a sus participantes o a las actividades reguladas por esta ley. La publicidad realizada por los participantes del mercado de valores no debe inducir a confusión, equívoco ni error.
