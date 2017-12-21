@@ -1,0 +1,1 @@
+Artículo 162.- Reglas generales de contratación. Se requiere la suscripción de un contrato previo a cualquier operación con clientes, que precise el tipo y naturaleza de la prestación del servicio. La Superintendencia establecerá el contenido mínimo obligatorio de estos contratos.
