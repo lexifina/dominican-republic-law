@@ -1,0 +1,1 @@
+Artículo 2. Los integrantes de la Comisión designados en virtud del presente decreto entrarán en funciones una vez hayan sido ratificados por el Congreso Nacional y durarán en funciones cuatro (4) años, de conformidad con lo dispuesto en el artículo 85 de la referida Ley núm. 1-02.
