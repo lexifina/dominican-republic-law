@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. La presente ley tiene por objeto la desafectación del dominio público de una porción de terreno perteneciente al Ayuntamiento de Santo Domingo Este, provincia Santo Domingo.
