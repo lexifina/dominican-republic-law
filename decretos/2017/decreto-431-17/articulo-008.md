@@ -1,0 +1,1 @@
+Artículo 8. Envíese a la Dirección General de Aduanas (DGA), así como a todas  las demás instituciones indicadas en el artículo 1 del presente decreto, para su conocimiento y fines correspondientes. _________________________________________________________________________
