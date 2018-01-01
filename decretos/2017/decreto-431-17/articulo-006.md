@@ -1,0 +1,1 @@
+Artículo 6. En un plazo de sesenta (60) días, a partir del dictado de este decreto, la Dirección General de Aduanas (DGA) dictará los manuales de procedimientos y términos de referencia del funcionamiento del Comité Nacional de Facilitación del Comercio (CNFC).
