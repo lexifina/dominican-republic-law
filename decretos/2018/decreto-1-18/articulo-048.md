@@ -1,0 +1,1 @@
+ARTÍCULO 48. Control en la importación. Todo importador de productos del tabaco deberá indicar en su Declaración Única Aduanera (DUA) el tipo, marca, variante y presentación del producto. Además, deberá incluir los números de lotes que correspondan a cada partida arancelaria importada.

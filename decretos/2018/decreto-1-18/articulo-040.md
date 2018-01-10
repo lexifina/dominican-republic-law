@@ -1,0 +1,3 @@
+ARTÍCULO 40. Colocación o remoción de mecanismos de seguridad oficiales. Los mecanismos de seguridad solamente serán colocados o removidos en presencia de oficiales autorizados por el área competente de la Administración Tributaria para tales fines, en presencia del propietario de la fábrica o de un representante, debidamente autorizado.
+
+PÁRRAFO. Solo dichos oficiales tendrán autoridad para manejar los candados, llaves, troqueles, plomos, tenazas u otras herramientas tecnológicas o mecánicas determinadas por el área competente de la Administración Tributaria empleadas para la colocación de los mecanismos de seguridad.
