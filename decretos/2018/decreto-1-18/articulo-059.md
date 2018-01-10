@@ -1,0 +1,1 @@
+ARTÍCULO 59. Procedimientos. La Administración Tributaria establecerá normativamente el procedimiento para la implementación, adquisición, registro y gestión de los mecanismos de control y seguridad establecidos en el presente Reglamento.

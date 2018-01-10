@@ -1,0 +1,1 @@
+ARTÍCULO 39. Control en la importación. Todo importador de productos del alcohol y sus derivados, deberá indicar en su Declaración Única Aduanera (DUA) el grado de alcohol sobre volumen, tipo, marca, variante y presentación del producto. Además, deberá incluir los números de lotes que correspondan a cada partida arancelaria importada.
