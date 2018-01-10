@@ -1,0 +1,1 @@
+ARTÍCULO 7. Las violaciones al presente decreto serán castigadas con las penas previstas en los artículos 77, 80 y 81 de la Ley de Pesca y Acuicultura, núm. 307-04, del 15 de diciembre de dos mil cuatro (2004).
