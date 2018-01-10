@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se prohíbe la comercialización, exportación y tenencia de carne o masa de cangrejos de estas especies durante el período de veda a contar del día en que entre en vigencia el presente decreto.
