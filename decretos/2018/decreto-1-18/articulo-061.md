@@ -1,0 +1,1 @@
+ARTÍCULO 61. Entrada en vigencia. El presente Reglamento entrará en vigencia después de su publicación, cuando hayan transcurridos los plazos establecidos en la Constitución de la República y el Código Civil.
