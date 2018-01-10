@@ -1,0 +1,3 @@
+ARTÍCULO 47. Control de almacén. Todo almacén o centro de distribución de productores o importadores de productos del tabaco deberá estar debidamente autorizado por el área competente de la Administración Tributaria. Dichos almacenes o centros de distribución serán debidamente identificados y deberán cumplir con los controles fiscales que a tal efecto se disponga.
+
+PÁRRAFO. Cualquier cantidad de materiales de filtración, papeles de boquilla y de cigarrillo, picadura de tabaco u otra materia prima, propia para la producción de productos de tabaco, adquirida por el productor, no podrá ser almacenada en otros depósitos que no sean los registrados por el área competente de la Administración Tributaria.
