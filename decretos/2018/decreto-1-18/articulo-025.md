@@ -1,0 +1,5 @@
+ARTÍCULO 25. Merma en el proceso de envejecimiento. En el caso de mermas en el proceso de envejecimiento, el área competente de la Administración Tributaria certificará su veracidad para darle entrada en su contabilidad oficial a la cantidad de alcohol absoluto que se enviará a la cámara de proceso y embotellado.
+
+PÁRRAFO I. La base para el cálculo de la merma del alcohol en el proceso de envejecimiento será el valor total de litros de alcohol absoluto que se le ha dado entrada a los depósitos de envejecimiento, menos la cantidad de alcohol absoluto que se le da salida o se ha liquidado en cada serie, para ser llevado a la cámara de proceso o elaboración.
+
+PÁRRAFO II. Serán admitidas como mermas los porcentajes siguientes: para el primer año, un doce por ciento (12%) máximo. A partir del segundo año y hasta el quinto año, se aceptará un seis por ciento (6%) adicional, máximo por año, equivalente al medio por ciento (0.5%) mensual. A partir del quinto año se aceptará un dos por ciento (2%) adicional por año.
