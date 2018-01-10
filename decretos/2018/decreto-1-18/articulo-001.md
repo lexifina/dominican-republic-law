@@ -1,0 +1,1 @@
+ARTÍCULO 1. Alcance. Serán regulados por el presente Reglamento las transferencias de bienes de producción nacional y su importación, descritos en el artículo 375 del Código Tributario, a nivel de fabricación o producción e importación de los mismos; y los servicios gravados con este impuesto de acuerdo al Código Tributario y leyes especiales.
