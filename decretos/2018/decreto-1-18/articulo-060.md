@@ -1,0 +1,1 @@
+ARTÍCULO 60. Derogación. El presente Reglamento deroga y sustituye las disposiciones relativas a la fabricación de los productos del alcohol y del tabaco contenidas en el Reglamento núm. 79-03, así como toda disposición de igual o menor rango que le sean contraria.
