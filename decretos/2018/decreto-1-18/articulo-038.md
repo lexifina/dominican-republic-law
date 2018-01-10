@@ -1,0 +1,3 @@
+ARTÍCULO 38. Control en almacén. Todo almacén o centro de distribución de los productores o importadores de productos del alcohol y sus derivados deberá estar debidamente autorizado por el área competente de la Administración Tributaria. Dichos almacenes o centros de distribución serán debidamente identificados, y deberán cumplir con los controles fiscales que a tal efecto se disponga.
+
+PÁRRAFO. Cualquier cantidad de cebada, malta, mieles, melazas, azúcares, vinos, mostos, maíz, flemas, alcohol natural, alcohol envejecido u otra materia prima, propia para la producción de alcoholes o sus derivados, adquirida por el productor, no podrá ser almacenada en otros depósitos que no sean los registrados por el área competente de la Administración Tributaria.
