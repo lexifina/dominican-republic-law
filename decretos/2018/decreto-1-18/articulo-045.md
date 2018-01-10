@@ -1,0 +1,1 @@
+ARTÍCULO 45. Adquisición de los mecanismos de control. La adquisición de los mecanismos de control deberá realizarse a través de una solicitud al área competente de la Administración Tributaria, indicando la cantidad requerida, previo al pago de las tasas correspondientes.
