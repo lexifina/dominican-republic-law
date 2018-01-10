@@ -1,0 +1,1 @@
+ARTÍCULO 6. El Ministerio de Medio Ambiente y Recursos Naturales y el Consejo Dominicano de Pesca y Acuicultura (CODOPESCA) deberán coordinar y establecer los controles respecto de los inventarios de almacenamiento para la comercialización de las mencionadas especies de cangrejos y así garantizar el cumplimiento de la veda.
