@@ -1,0 +1,1 @@
+Artículo 9. Se deroga el numeral 19 artículo 1 del Decreto núm. 385-13, del 24 de diciembre de 2013, que declaraba de utilidad pública una porción de terreno ubicada en el municipio Nagua, provincia María Trinidad Sánchez, propiedad de la señora Milagros Castro de Reyes.
