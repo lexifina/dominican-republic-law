@@ -1,0 +1,1 @@
+Artículo 10. Se deroga el numeral 3 del artículo 1 del Decreto núm. 170-14, del 19 de mayo de 2014, que declaraba de utilidad pública una porción de terreno, ubicada en el distrito municipal de Veragua, municipio Gaspar Hernández, provincia Espaillat, propiedad del señor Benito Martínez Polanco.
