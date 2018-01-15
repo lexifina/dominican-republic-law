@@ -1,0 +1,1 @@
+Artículo 11. Se derogan los numerales 5 y 6 del artículo 1 del Decreto núm. 302-16, del 17 de octubre de 2016, que declaraba de utilidad pública dos porciones de terrenos ubicadas en el municipio Santo Domingo Este, provincia Santo Domingo, propiedad de los señores Juan Maldonado Castro y Faustina Guerrero Cabrera.
