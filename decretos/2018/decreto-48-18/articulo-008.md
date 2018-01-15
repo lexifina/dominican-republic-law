@@ -1,0 +1,1 @@
+Artículo 8. Se deroga el numeral 9 del artículo 1 del Decreto núm. 261-14, del 23 de julio de 2014, que declaraba de utilidad pública una porción de terreno ubicada en el municipio Gaspar Hernández, provincia Espaillat, propiedad del señor Yorki Jiménez Rodríguez.
