@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen invariables los demás aspectos contenidos en los decretos núm. 898, del 19 de marzo de 1983; núm. 3192, del 2 de agosto de 1985; núm. 588-88, del 23 de diciembre de 1988; núm. 24-06, del 24 de enero de 2006; núm. 425-07, del 18 de agosto de 2007; y el núm. 64-13, del 28 de febrero de 2013, y sus respectivas modificaciones.
