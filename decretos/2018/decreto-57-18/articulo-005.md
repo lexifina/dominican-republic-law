@@ -1,0 +1,1 @@
+Artículo 5. La Comisión Presidencial para el Manejo de la Cuenca del Río Yaque del Norte presentará, en un plazo no mayor de tres (3) meses a partir de la promulgación del presente decreto, un plan para el ordenamiento y manejo integral de la CRYN y el plan operativo para su aplicación, respondiendo al mandato que se le otorga.
