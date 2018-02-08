@@ -1,0 +1,1 @@
+Artículo 1. Se declara de alta prioridad nacional la rehabilitación, saneamiento, preservación y uso sostenible de la cuenca del río Yaque del Norte (CRYN), desde la subcuenca del río Jimenoa hasta la subcuenca del río Maguaca, y desde el Parque J. Armando Bermúdez hasta la porción centro occidental de la ladera sur de la Cordillera Septentrional.
