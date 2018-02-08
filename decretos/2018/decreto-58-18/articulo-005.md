@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se instruye al Ministerio de Salud Pública y Asistencia Social a realizar las coordinaciones y disposiciones administrativas correspondientes, a los fines de aplicar los aumentos y la pensión del personal que figura en el presente decreto.
