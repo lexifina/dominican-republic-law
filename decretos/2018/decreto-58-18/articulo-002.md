@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se concede el beneficio de la jubilación y se asigna una pensión del Estado dominicano a la servidora pública del Ministerio de Salud Pública y Asistencia Social, Damaris Altagracia Bautista Almonte, cédula de identidad y electoral núm. 001-0122321-2, por un monto de treinta mil pesos dominicanos con 00/100 (RD$30,000.00).
