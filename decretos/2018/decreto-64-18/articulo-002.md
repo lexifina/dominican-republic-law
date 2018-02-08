@@ -1,0 +1,3 @@
+Artículo 2. Se modifica el artículo 2 del Decreto núm. 190-15, del 8 de junio de 2015, para que se lea de la manera siguiente:
+
+Una porción de terreno con una extensión superficial de mil seiscientos noventa punto cuarenta y dos metros cuadrados (1,690.42 m2), dentro del ámbito de la parcela núm. 95 del Distrito Catastral núm. 16, ubicada en el municipio Santo Domingo Este, provincia Santo Domingo, provisto del Certificado de Título Matricula núm. 0100178120, expedido a favor de los señores CARLOS ENRIQUE TERC MENDOZA, CARMEN LOURDES TERC MENDOZA, CARLOS MIGUEL TERC RODRÍGUEZ, JUAN STALIN TERC RODRÍGUEZ, RENEYRO ANTONIO TERC RODRÍGUEZ y JUAN LUIS GABRIEL TERC DELGADO, por el Registrador de Títulos del Distrito Nacional.
