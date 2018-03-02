@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se le otorga Poder Especial al Ministro de Industria, Comercio y Mipymes para que, en nombre y en representación del Estado, suscriba con la compañía Operadora Perozo, S. R. L., el contrato correspondiente que establezca las condiciones bajo las cuales se desarrollará, operará y regulará las relaciones y manejo de este Parque Industrial de Zona Franca de Exportación.
