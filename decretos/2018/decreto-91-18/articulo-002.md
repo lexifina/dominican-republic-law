@@ -1,0 +1,3 @@
+ARTÍCULO 2. El parque de zona franca HISPANIOLA INDUSTRIAL FREE ZONE PARK, estará ubicado en un área de doscientos noventa y ocho mil quinientos cincuenta y cuatro metros cuadrados (298,554.00 m2), dentro del ámbito de la parcela núm. 88REFUND, Matrícula núm. 0100153276, Distrito Catastral núm. 30, del Distrito Nacional (actualmente municipio Santo Domingo Este, provincia Santo Domingo), República Dominicana, correspondiéndole los siguientes linderos:
+
+Al Norte: Parcelas números 87, 88-REFUND (Resto) y 140. Al Sur: Carretera de Guerra. Al Este: Parcelas números 402530639157 y 402439586182. Al Oeste: Parcelas números 87, 402520904946, 137 y 196.
