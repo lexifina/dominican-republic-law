@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque industrial Zona Franca Industrial San Miguel, bajo la administración técnica y operativa de la compañía Operadora Perozo, S. R. L., la cual se acogerá al régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, del 15 de enero de 1990, sobre Fomento de Zonas Francas.
