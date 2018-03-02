@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque de zona franca industrial que se denominará HISPANIOLA INDUSTRIAL FREE ZONE PARK, bajo la administración técnica y operativa de la empresa HISPANIOLA INDUSTRIAL FREE ZONE PARK, INC., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 890 del 15 de enero de 1990, sobre el Fomento de Zonas Francas.
