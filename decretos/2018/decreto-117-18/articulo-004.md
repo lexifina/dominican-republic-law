@@ -1,0 +1,1 @@
+ARTÍCULO 4. El usuario deberá someter la solicitud de renovación del registro sanitario dentro de los 3 meses anteriores del vencimiento del mismo. Llegada la fecha de su vencimiento sin que se haya sometido la solicitud de renovación, se procederá a la cancelación del registro sanitario, sin derecho a prórroga.
