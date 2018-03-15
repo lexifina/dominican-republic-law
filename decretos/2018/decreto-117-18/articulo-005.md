@@ -1,0 +1,1 @@
+ARTÍCULO 5. En aquellos casos en que se someta una modificación dentro de los 6 meses anteriores al vencimiento del registro sanitario, la emisión del mismo conllevará la renovación automática. Al momento de someter la solicitud, el usuario deberá pagar la tasa por concepto de renovación, de conformidad con la normativa que rija la materia.
