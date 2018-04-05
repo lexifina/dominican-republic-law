@@ -1,0 +1,1 @@
+Artículo 3. Se deroga el numeral 6 del artículo 1 del Decreto núm. 290-16, del 17 de octubre de 2016, que declaraba de utilidad pública una porción de terreno en el municipio Sánchez, provincia Samaná, propiedad de la señora CARMEN DELIA FLORES DE POLANCO.
