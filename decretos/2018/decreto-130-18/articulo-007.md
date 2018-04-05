@@ -1,0 +1,1 @@
+Artículo 7. Se concede el beneficio de la incorporación a la Cooperativa Agropecuaria y Servicios Múltiples Rancho Nuevo (COOPRANCHONUEVO), con su asiento principal en La Luisa Blanca, provincia Monte Plata, República Dominicana, y cuyos estatutos fueron aprobados en asamblea general constitutiva celebrada el trece (13) de junio de dos mil quince (2015).
