@@ -1,0 +1,1 @@
+Artículo 1- Objeto. Esta ley tiene por objeto exaltar a Jesús Isidro Santana, al designar con su nombre al estadio de baseball dentro del complejo deportivo Juegos Nacionales Monte Plata 2006, del municipio Monte Plata.
