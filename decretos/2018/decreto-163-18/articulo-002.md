@@ -1,0 +1,1 @@
+ARTÍCULO 2. El presente beneficio no será válido para las personas que se encuentren disfrutando de pensión otorgada por el Estado, y de ser así, el/la beneficiario/beneficiaria podrá optar por la pensión que más le favorezca.
