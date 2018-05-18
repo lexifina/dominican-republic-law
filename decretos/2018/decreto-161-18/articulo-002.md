@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se autoriza a la Tesorería de la Seguridad Social (TSS) a actualizar el per cápita a favor de la ARS SEMMA al monto indicado en el artículo 1, respecto de los afiliados pensionados y jubilados que reciben su pensión a través del Ministerio de Hacienda.
