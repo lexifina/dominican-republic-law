@@ -1,0 +1,1 @@
+ARTÍCULO 10. Administración del Fondo CONFIE. Al tenor de lo dispuesto en el artículo 18 de la Ley 688-16, el Banco de Reservas de la República Dominicana (BANRESERVAS) es el administrador del Fondo CONFIE bajo la figura del fideicomiso público.
