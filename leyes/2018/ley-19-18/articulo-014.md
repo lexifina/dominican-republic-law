@@ -1,0 +1,1 @@
+ARTÍCULO 14. Comité Evaluador del Fondo CONFIE. Organismo encargado de evaluar y aprobar los préstamos a proyectos postulantes. Dicho organismo estará coordinado por la Dirección de Emprendimiento del MICM.
