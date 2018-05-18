@@ -1,0 +1,1 @@
+ARTÍCULO 41. Consulta pública previa. Previo a la aprobación por el Consejo de Dirección para posterior sometimiento al Poder Ejecutivo de los reglamentos que establece la Ley núm. 63-17, el INTRANT deberá llevarlos a consulta pública, conforme la ley que rige la materia.
