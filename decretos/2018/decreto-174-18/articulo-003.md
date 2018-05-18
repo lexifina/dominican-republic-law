@@ -1,0 +1,1 @@
+Artículo 3. Se deroga el numeral 11 del artículo 1 del Decreto núm. 302-16, del 17 de octubre de 2016, que declaraba de utilidad pública una porción de terreno ubicada en el municipio Yamasá, provincia Monte Plata, provisto de la Constancia Anotada del Certificado de Título núm. 1991, expedida a favor del señor JULIO MEJÍA ZORRILLA.
