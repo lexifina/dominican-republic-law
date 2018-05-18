@@ -1,0 +1,9 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano Francisco Oscar Grullón, (a) Francisco Oscar Grullón García, (a) Francisco Oscar, (a) Frank Grullón, por motivo de los cargos que se le imputan en el Acta de acusación en sobreseimiento del caso núm. 1:15-cr-10008-LTS, del 5 de mayo de 2015, también llamada 1:15-cr-10008-LTS-2, 14-MJ-6126-MPK y 1:14-mj-06126-MPK-3, de la Corte Distrital de los Estados Unidos para Massachusetts, los cuales son los siguientes:
+
+ Cargo 1: Confabulación para cometer fraude contra los Estados Unidos, es decir, para convertir y recibir con la intención de convertir a sabiendas y obstinadamente, propiedad de los Estados Unidos por encima de los US$1,000, particularmente, cheques del Tesoro de los Estados Unidos que fueron obtenidos mediante el registro de Declaraciones Individuales de Impuestos falsas, en violación de las secciones 371 y 641 del Título 18 de Código de los Estados Unidos.
+
+ Cargos 2-18: Conversión de propiedad gubernamental, y ayudar e incitar, en violación de las secciones 641 y 2 del Título 18 del Código de los Estados Unidos.
+
+ Cargo 19: Confabulación para cometer lavado de dinero, en violación de las secciones 1956(h) y 1956(a)(1)(B)(i) del Título 18 del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Francisco Oscar Grullón, (a) Francisco Oscar Grullón García, (a) Francisco Oscar, (a) Frank Grullón, bajo ninguna circunstancia, se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
