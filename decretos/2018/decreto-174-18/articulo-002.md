@@ -1,0 +1,1 @@
+Artículo 2. Se deroga el numeral 17 del artículo 1 del Decreto núm. 387-15, del 24 de diciembre de 2015, que declaraba de utilidad pública dos parcelas ubicadas en el municipio San Francisco de Macorís, provincia Duarte, propiedad del señor LUIS RAMÍREZ.
