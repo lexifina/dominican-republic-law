@@ -1,0 +1,1 @@
+ARTÍCULO 10. Orden del día de las reuniones. Los miembros titulares del Consejo de Dirección del INTRANT, o sus representantes permanentes o delegados, así como el Director Ejecutivo, podrán solicitar al Presidente del Consejo de Dirección la inclusión de temas en el orden del día de las reuniones del Consejo de Dirección del INTRANT.
