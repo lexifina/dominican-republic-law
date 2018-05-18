@@ -1,0 +1,1 @@
+ARTÍCULO 28. Representante legal. El Director Ejecutivo es el representante legal del INTRANT frente a la Administración Pública, los usuarios del sistema y los terceros. El Director Ejecutivo tiene la responsabilidad de dirigir el instituto y funge, además, como Secretario del Consejo de Dirección con voz, pero sin voto.
