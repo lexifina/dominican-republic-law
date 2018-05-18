@@ -1,0 +1,1 @@
+ARTÍCULO 25. Tasas. La tasa de interés a aplicar para el monto de inversión solicitado al Fondo CONFIE será equivalente a tres (3) veces la tasa de política monetaria establecida por el Banco Central de la República Dominicana al momento de la aprobación del préstamo.
