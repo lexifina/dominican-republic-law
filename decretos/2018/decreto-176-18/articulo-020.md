@@ -1,0 +1,1 @@
+ARTÍCULO 20. Calendario anual de reuniones. Al inicio de cada año calendario, el Consejo de Dirección fijará un calendario de reuniones ordinarias. Además de las reuniones establecidas en dicho calendario, conforme a las disposiciones del presente Reglamento, se podrán convocar cuantas reuniones sean necesarias.
