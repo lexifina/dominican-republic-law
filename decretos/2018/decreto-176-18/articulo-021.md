@@ -1,0 +1,1 @@
+ARTÍCULO 21. Lugar y hora de las reuniones. Las reuniones del Consejo de Dirección se realizarán en el salón de reuniones de dicho Consejo, salvo que en la convocatoria se especifique otro lugar. Las reuniones del Consejo de Dirección se realizarán a la hora establecida en el calendario de reuniones, salvo que la convocatoria especifique una hora diferente.
