@@ -1,0 +1,1 @@
+ARTÍCULO 26. Notificación de las decisiones. Las decisiones del Consejo de Dirección que conlleven el otorgamiento de plazos a favor de particulares, deberán ser notificadas a estos a más tardar cinco (5) días laborables posteriores a la fecha de la sesión donde se tomó la decisión.
