@@ -1,0 +1,1 @@
+ARTÍCULO 25. Publicidad de las decisiones. Las decisiones del Consejo de Dirección del INTRANT, de carácter general y normativo o las que tienen efectos vinculantes para terceros, son públicas y deberán ser publicadas in extenso conforme las normas legales aplicables.
