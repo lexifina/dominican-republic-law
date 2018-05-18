@@ -1,0 +1,1 @@
+ARTÍCULO 47. La Normativa de Términos y Conceptos sobre Movilidad, Transporte Terrestre, Tránsito y Seguridad Vial recogerá, para cada término y concepto, el historial de todas sus revisiones y modificaciones. A cada nuevo reglamento aprobado se aplicará la acepción de cada término y de cada concepto vigente al momento de su aprobación.
