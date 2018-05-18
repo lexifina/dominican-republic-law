@@ -1,0 +1,3 @@
+ARTÍCULO 45. El INTRANT elaborará un compendio único de los términos y conceptos aplicables a todos los reglamentos, normativas y actos administrativos que regulen en materia de movilidad, transporte terrestre, tránsito y seguridad vial. Asimismo, el INTRANT podrá desarrollar los términos y conceptos establecidos en el artículo 5 de la Ley núm. 63-17, sin contravenirlos en ningún caso.
+
+PÁRRAFO. Este compendio de términos y conceptos será público y será accesible a través del portal institucional del INTRANT, a todos los ciudadanos e instituciones de forma gratuita, de acuerdo con el procedimiento establecido en la Ley núm. 200-04 y su Reglamento de Aplicación.
