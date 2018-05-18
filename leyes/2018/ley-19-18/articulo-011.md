@@ -1,0 +1,1 @@
+ARTÍCULO 11. Consejo Directivo del Fondo CONFIE. El Consejo Directivo del Fondo CONFIE tiene como objetivo principal definir las líneas estratégicas de las convocatorias del Fondo CONFIE para cada período electivo, el cual tendrá una duración de dos (2) años.
