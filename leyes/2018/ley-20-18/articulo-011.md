@@ -1,0 +1,1 @@
+Artículo 11.- Provisión de fondos. Los fondos para la ejecución de esta ley serán consignados en los presupuestos correspondientes a los ministerios de Turismo, de Cultura y de Relaciones Exteriores, establecidos en el presupuesto general del Estado.
