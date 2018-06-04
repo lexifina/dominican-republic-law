@@ -1,0 +1,1 @@
+Artículo 21.- Decisión del Congreso. La autorización de la solicitud de declaratoria de estado de excepción que realice el Congreso Nacional será emitida mediante resolución aprobatoria, en la que se especifique las razones que fundamentan su decisión y el plazo máximo que durará el estado de excepción autorizado.
