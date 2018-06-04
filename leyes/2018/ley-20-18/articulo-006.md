@@ -1,0 +1,1 @@
+Artículo 6.- Creación. Se crea el Comité Gastronómico Nacional, el cual tendrá a su cargo coordinar las acciones y actividades necesarias para asegurar la plena implementación de las disposiciones contenidas en la presente ley.
