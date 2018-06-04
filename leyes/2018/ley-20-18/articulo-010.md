@@ -1,0 +1,1 @@
+Artículo 10.- Ejecución de la Ley. Los ministerios de Turismo, de Cultura y de Relaciones Exteriores quedan encargados del cumplimiento de esta ley, garantizando que el legado gastronómico heredado sea preservado.
