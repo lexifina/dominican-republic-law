@@ -1,0 +1,1 @@
+Artículo 5.- Insuficiencia de facultades. Los estados de excepción solo pueden declararse en situaciones frente a las cuales resultan insuficientes las facultades y medios ordinarios de que dispone el Estado para afrontarlas.
