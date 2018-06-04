@@ -1,0 +1,1 @@
+Artículo 23.- Decreto de declaratoria. Una vez emitida la autorización del Congreso Nacional, el Presidente de la República extenderá un decreto en un plazo no mayor de cinco días, en el que declare el estado de excepción, de no hacerlo dentro de este plazo, se requerirá de nuevo la autorización del Congreso Nacional, previamente motivada.
