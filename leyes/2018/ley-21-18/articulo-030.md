@@ -1,0 +1,1 @@
+Artículo 30.- Informe final. Una vez finalizado el estado de excepción el Presidente de la República, en el plazo de diez días, rendirá un informe final al Congreso Nacional sobre todos los acontecimientos y decisiones tomadas durante el estado de excepción. Este informe será colocado en el orden del día próximo sin más trámites.
