@@ -1,0 +1,1 @@
+Artículo 24.- Finalidad. La finalidad del decreto en el que se declare el estado de excepción será única, directa y específicamente la de solucionar las situaciones extraordinarias que afecten gravemente la seguridad del Estado, de las instituciones públicas y de las personas bajo su jurisdicción.
