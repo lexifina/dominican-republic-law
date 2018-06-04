@@ -1,0 +1,1 @@
+Artículo 16.- Cooperación. Los poderes constitucionales del Estado y sus instituciones, así como las personas físicas y jurídicas de derecho privado cooperarán para la ejecución de las medidas que sean necesarias adoptar durante los estados de excepción.
