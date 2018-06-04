@@ -1,0 +1,1 @@
+Artículo 15.- Cumplimiento de la ley. Los estados de excepción no eximen del cumplimiento de la ley y de sus responsabilidades a las autoridades y demás servidores del Estado, quienes podrán comprometer su responsabilidad política, civil, administrativa y penal, de acuerdo con la falta cometida.
