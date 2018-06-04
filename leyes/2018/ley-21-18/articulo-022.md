@@ -1,0 +1,1 @@
+Artículo 22.- Comisión bicameral. En caso de que el Congreso Nacional autorice la declaratoria de estado de excepción integrará una comisión bicameral, de conformidad con sus reglamentos internos, que se encargará del seguimiento de las actuaciones y medidas tomadas durante el período de duración de dicho estado de excepción.
