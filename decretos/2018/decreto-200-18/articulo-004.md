@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Ministerio de Relaciones Exteriores podrá robustecer la política de difusión cultural “El Merengue, música y bailes” en las misiones diplomáticas, consulares y oficinas en el exterior con la presentación de grupos de música y bailarines que interpreten y simbolicen el baile y la música del merengue.
