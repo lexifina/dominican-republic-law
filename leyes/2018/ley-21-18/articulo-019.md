@@ -1,0 +1,1 @@
+Artículo 19.- Solicitud. El Presidente de la República enviará al Congreso Nacional una solicitud motivada de la declaratoria del estado de excepción correspondiente, en donde explique las razones por las que debe declararse, así como los derechos que se verán suspendidos.

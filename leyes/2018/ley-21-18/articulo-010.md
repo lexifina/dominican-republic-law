@@ -1,0 +1,3 @@
+Artículo 10.- Estado de emergencia. El estado de emergencia podrá declararse cuando ocurran hechos distintos de los especificados en los estados de defensa y conmoción interior, que perturben o amenacen perturbar en forma grave e inminente el orden económico, social, medioambiental del país, o que constituyan calamidad pública.
+
+Párrafo.- Durante el estado de emergencia podrán adoptarse todas las medidas necesarias para combatir enfermedades infecciosas, la protección del medioambiente, limitando o racionando el uso de servicios públicos o el consumo de artículos de primera necesidad y acordando la intervención de entidades tanto públicas como privadas.
