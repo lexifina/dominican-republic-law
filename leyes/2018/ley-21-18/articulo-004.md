@@ -1,0 +1,1 @@
+Artículo 4.- Estados de excepción. Se consideran estados de excepción aquellas situaciones que afectan gravemente la seguridad de la Nación, de las instituciones públicas y de las personas bajo su jurisdicción.
