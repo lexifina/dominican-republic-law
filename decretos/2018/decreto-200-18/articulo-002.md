@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Ministerio de Relaciones Exteriores diseñará e implementará las políticas de difusión cultural teniendo como tema central “El Merengue, música y bailes, Herencia como Patrimonio Cultural Intangible de la Humanidad”.
