@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se instruye al Ministerio de Relaciones Exteriores procurar el apoyo, cuando proceda, del Ministerio de Cultura en la implementación de las políticas de difusión cultural del “Merengue, música y bailes” y en la ejecución de sus objetivos citados en el artículo 3 de este decreto.
