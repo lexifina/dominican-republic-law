@@ -1,0 +1,11 @@
+Artículo 4. Marco operativo del Programa de Simplificación de Trámites (PST). Los entes y órganos diseñarán planes de simplificación y mejora continua, basada en una metodología de simplificación, previamente definida por el Ministerio de Administración Pública y el Ministerio de Industria, Comercio y Mipymes, según aplique. A partir de estos planes ambos ministerios definirán un Plan General de Implementación del Programa de Simplificación de Trámites (PST), priorizando los trámites o servicios de alto impacto, basado en la demanda ciudadana, el impacto en el sector al que pertenece, prioridades a nivel de las estrategias de Gobierno, de competitividad, imagen país, entre otras. El Plan General de Implementación del Programa de Simplificación de Trámites (PST) contará con la definición de acciones de simplificación, cronograma, estimación presupuestaria y fuente de financiamiento, si fueren necesarios. Serán parte del Programa de Simplificación de Trámites (PST) las siguientes herramientas:
+
+a) Metodología de Simplificación de Trámites: Modelo estandarizado de simplificación de trámites que bajo un enfoque integral brinda pautas a los entes y órganos para la eliminación y simplificación de procedimientos administrativos. Representa un documento orientador para todas las entidades de la Administración Pública que se proponen desarrollar procesos de simplificación.
+
+b) Registro de Trámites y Servicios: Repositorio que concentra en un solo lugar la información de la totalidad de trámites y servicios de la Administración Pública con el objetivo de brindar seguridad jurídica a los particulares sobre los actos de la autoridad. Será parte integral de la plataforma de servicios públicos en línea.
+
+Párrafo. Transitorio. La implementación del Programa de Simplificación de Trámites (PST) se iniciará en los siguientes plazos:
+
+a) El Ministerio de Administración Pública publicará la Metodología de Simplificación de Trámites en un plazo no mayor a sesenta (60) días laborables, a partir de la publicación de este decreto.
+
+b) El Registro de Trámites y Servicios deberá quedar conformado en un plazo no mayor a ciento veinte (120) días laborables a partir de la publicación de este decreto.
