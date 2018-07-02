@@ -1,0 +1,1 @@
+Artículo 2. Misión de la Estrategia Nacional de Ciberseguridad 2018-2021.La Estrategia Nacional de Ciberseguridad 2018-2021 tiene como misión establecer los mecanismos de ciberseguridad adecuados para la protección del Estado, sus habitantes y, en general, del desarrollo y la seguridad nacional.
