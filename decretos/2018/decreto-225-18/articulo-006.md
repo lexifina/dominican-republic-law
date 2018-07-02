@@ -1,0 +1,3 @@
+Artículo 6. Se modifica el numeral 14 del artículo 1 del Decreto núm. 148-18, del 16 de abril de 2018, para que se lea de la manera siguiente:
+
+14.Una (1) casa construida de blocks, techada de zinc, para uso residencial ubicada en la calle El Túnel, núm. 3, sector Capotillo, con todas sus dependencias y anexidades, con las colindancias siguientes: Al Norte, una mejora propiedad del Sr. Paúl Vargas Tejada; al Sur, una mejora propiedad del Sr. Ciriaco Paredes Fernández; al Este, una mejora propiedad del Sr. Camilo Alcántara; y al Oeste, una mejora propiedad de Virgilio Moreta, propiedad de la señora YSABEL BAUTISTA HERNÁNDEZ.
