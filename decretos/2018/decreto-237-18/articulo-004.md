@@ -1,0 +1,1 @@
+Artículo 4. La Comisión Nacional de Delimitación de Fronteras Marítimas deberá rendir al Presidente de la República informes periódicos sobre los avances de las negociaciones y los acuerdos arribados.
