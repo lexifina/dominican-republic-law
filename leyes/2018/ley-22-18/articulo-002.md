@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre “Licenciada Patria Pelagia Méndez Germán” la Escuela Primaria Nuestra Señora de la Altagracia, en el municipio Santo Domingo Oeste, provincia Santo Domingo.
