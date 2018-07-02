@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano Geraldo de la Cruz Cabral Peña, alias Geraldo Delacruz Cabral Peña, alias Gerardo, alias Geraldo Cabral Báez, alias David J. Rodríguez, alias José
+
+Rivera-Márquez, alias José Márquez Rivera, alias Mijo, alias El Loco, por motivo del cargo que se le imputa en el Acta de Acusación núm. 17-10-01-JL, del 25 de enero de 2017, también llamada 1:17-cr-10-01-JL y 1:17-cr-00010-JL, de la Corte Distrital de los Estados Unidos para el Distrito de New Hampshire, el cual es el siguiente:
+
+Cargo 1: Confabulación para distribuir, y poseer con la intención de distribuir, un kilogramo o más de una sustancia conteniendo una cantidad detectable de heroína, en violación de las secciones 846, 841 (a), 841 (b) (1) (A) del Título 21 del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Geraldo de la Cruz Cabral Peña, alias Geraldo Delacruz Cabral Peña, alias Gerardo, alias Geraldo Cabral Báez, alias David J. Rodríguez, alias José RiveraMárquez, alias José Márquez Rivera, alias Mijo, alias El Loco, bajo ninguna circunstancia, se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
