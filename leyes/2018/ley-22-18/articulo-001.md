@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre “Licenciada Patria Pelagia Méndez Germán” la Escuela Primaria Nuestra Señora de la Altagracia, en el municipio Santo Domingo Oeste, provincia Santo Domingo.
