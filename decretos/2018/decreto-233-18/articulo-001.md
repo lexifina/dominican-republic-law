@@ -1,0 +1,1 @@
+ARTÍCULO 1.Se autoriza al Capitán de Navío, A.R.D., Juan Carlos Holguín Terrero, Agregado de Defensa Militar, Naval y Aéreo de la Embajada de la República Dominicana en la República de Colombia, para que pueda aceptar y usar la medalla “Fe en la Causa”, otorgada por el Comandante del Ejército Nacional de Colombia.
