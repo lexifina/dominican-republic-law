@@ -1,0 +1,9 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano Braulio de la Cruz Vásquez, por motivo de los cargos que se le imputan en el Acta de Acusación en el Caso núm. 16cr60190-Hurley/Hopkins, del 14 de julio de 2016, también conocida como 16-cr-60190, de la Corte de los Estados Unidos para el Distrito Sur de Florida, los cuales son los siguientes:
+
+Cargo 1: Confabulación para cometer una estafa electrónica; usar, producir o poseer hardware configurado para obtener servicios de telecomunicaciones sin autorización, todo en violación de las secciones 371, 1343, 1029(a)(2), 1029(a)(7), y 1029(a)(9) del Título 18 del Código de los Estados Unidos; confabulación para cometer estafa electrónica; para acceder a un dispositivo de estafa; usar, producir o poseer instrumentos modificados de telecomunicaciones; y usar o poseer hardware o software configurado para obtener servicios de telecomunicaciones sin autorización, todo en violación de las secciones 371, 1343, 1029(a)(2), y 1029(a)(9) del Título 18 del Código de los Estados Unidos;
+
+Cargos 6-8: Estafa electrónica en violación de las secciones 1343 y 2 de Título 18 del Código de los Estados Unidos; y
+
+Cargos 12 y 13: Robo agravado de identidad, en violación de las secciones 1028ª(a)(1) y 2 del Título 18 del Código de los Estados Unidos.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Braulio de la Cruz Vásquez, bajo ninguna circunstancia, se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto a las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
