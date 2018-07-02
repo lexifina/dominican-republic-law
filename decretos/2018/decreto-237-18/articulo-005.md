@@ -1,0 +1,1 @@
+Artículo 5. La Comisión, previa aprobación del Presidente de la República, podrá contratar los asesores nacionales e internacionales de más altas credenciales para realizar los estudios técnicos y legales necesarios para asegurar el adecuado cumplimiento de sus objetivos.
