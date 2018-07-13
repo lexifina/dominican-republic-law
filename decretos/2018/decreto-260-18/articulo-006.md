@@ -1,0 +1,1 @@
+Artículo 6. Las solicitudes de registro de signos distintivos que se encuentren en trámite antes de la fecha de entrada en vigor del presente decreto continuarán siendo conocidas de acuerdo con el procedimiento anterior a la vigencia de este.
