@@ -1,0 +1,1 @@
+Artículo 5. Se instruye a la Oficina Nacional de Propiedad Industrial (ONAPI) a implementar las medidas administrativas y normativas correspondientes para el desarrollo de la administración electrónica en los procesos que regula la Ley núm. 20-00.
