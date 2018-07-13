@@ -1,0 +1,1 @@
+Artículo 4.- Ejecución de la ley. El ayuntamiento municipal de Neyba, provincia Bahoruco, colocará a la entrada del proyecto habitacional un rótulo con el nombre “Ramón Emilio Herasme Peña” y una tarja en la que figuren datos biográficos del fenecido periodista.
