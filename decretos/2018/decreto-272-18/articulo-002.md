@@ -1,0 +1,1 @@
+Artículo 2. Se modifica el artículo 6 del Decreto núm. 226-14, del 11 de julio de 2014, que a su vez modificaba el numeral 20 del artículo 1 del Decreto núm. 369-13, del 18 de diciembre de 2013, para que se lea de la manera siguiente:
