@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano Freidy Alberto Báez Guerrero, alias Freidy Báez, alias Freidy Báez Guerrero, alias Tío, por motivo del cargo que se le imputa en acta de acusación del caso núm. SUCR2014-11151, del 16 de diciembre de 2014, también conocido como SUCR1411151, del Tribunal Superior de la Mancomunidad de Massachusetts, condado de Suffolk, el cual es el siguiente:
+
+Cargo 1: Asesinato en segundo grado, en violación de las leyes generales de Massachusetts, Capítulo 265, Sección 1.
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Freidy Alberto Báez Guerrero, alias Freidy Báez, alias Freidy Báez Guerrero, alias Tío, bajo ninguna circunstancia, se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad, respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
