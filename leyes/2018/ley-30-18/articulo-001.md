@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre “Licenciado Rafael Danilo Thomas” el Liceo Secundario Sabaneta de Yásica, distrito municipal Sabaneta de Yásica, municipio Sosúa, provincia Puerto Plata.
