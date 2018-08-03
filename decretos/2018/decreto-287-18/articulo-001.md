@@ -1,0 +1,1 @@
+Artículo 1. Se concede el beneficio de la incorporación a la Cooperativa de Ahorros y Créditos, Semilla y Siembra (COOPSYS) con su asiento principal en la calle Duarte número 70, Quisqueya, provincia San Pedro de Macorís, República Dominicana y cuyos estatutos fueron aprobados en asamblea general constitutiva celebrada el dieciocho (18) de septiembre de dos mil diecisiete (2017).
