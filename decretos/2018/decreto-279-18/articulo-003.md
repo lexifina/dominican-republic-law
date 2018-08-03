@@ -1,0 +1,1 @@
+Artículo 3. Las solicitudes individuales de licencias de construcción para los proyectos habitacionales estatales que se acogerán a este decreto serán remitidas al Ministerio de Obras Públicas y Comunicaciones (MOPC) por la Dirección Ejecutiva de la Comisión Permanente de Titulación de Terrenos del Estado (CPTTE), único órgano responsable para tales fines.
