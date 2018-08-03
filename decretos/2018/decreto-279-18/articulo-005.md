@@ -1,0 +1,1 @@
+Artículo 5. La Dirección Ejecutiva de la Comisión Permanente de Titulación de Terrenos del Estado (CPTTE) tendrá la responsabilidad de coordinar con los órganos de la jurisdicción inmobiliaria del Poder Judicial los esfuerzos necesarios para una adecuada implementación de lo establecido en el presente decreto.

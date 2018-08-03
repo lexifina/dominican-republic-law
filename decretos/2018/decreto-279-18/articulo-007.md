@@ -1,0 +1,1 @@
+Artículo 7. El presente decreto mantendrá su vigencia hasta concluir el proceso de titulación definitiva de las unidades familiares de los proyectos habitacionales estatales que constituyen su objeto.
