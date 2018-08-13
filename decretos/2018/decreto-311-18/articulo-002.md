@@ -1,0 +1,1 @@
+ARTÍCULO 2. Los terrenos en que la Zona Franca Industrial Santiago-Navarrete realizará sus actividades productivas ascenderán a un área superficial global de trescientos cuarenta y dos mil trescientos veintitrés punto treinta y seis metros cuadrados (342,323.36 m2).
