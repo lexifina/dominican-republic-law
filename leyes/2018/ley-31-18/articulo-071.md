@@ -1,0 +1,3 @@
+Artículo 71.- Adopción de medidas. Finalizada la audiencia, el Ministerio Público podrá disponer que la persona continúe bajo detención preventiva o adoptar otras medidas sustitutivas, de todo lo cual serán notificados la Corte Penal Internacional, el Estado en cuyo territorio se sospecha que la persona ha cometido los crímenes o delitos y el Estado de su nacionalidad y, si fuese apátrida, el Estado en que habitualmente resida.
+
+Párrafo.- La persona detenida tendrá facilidades para comunicarse inmediatamente con el representante del Estado de su nacionalidad que se encuentre más próximo o, si se trata de un apátrida, con el representante del Estado en que habitualmente resida.
