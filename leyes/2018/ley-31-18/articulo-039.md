@@ -1,0 +1,9 @@
+Artículo 39.- Actuación ante determinación de afectación del Estado. Si la Suprema Corte de Justicia resuelve que la divulgación de información o de ciertos documentos pudiera afectar los intereses de la seguridad nacional, determinará, consultando previamente a el/la Fiscal de la Corte, la Defensa, la representación de las Víctimas, la Sala de Cuestiones Preliminares o la Sala de Primera Instancia, según sea el caso, todas las medidas razonables y pertinentes que el órgano encargado de llevar a cabo la solicitud de cooperación deberá adoptar para hacer posible la cooperación con la Corte Penal Internacional, salvaguardando los intereses que podían verse afectados.
+
+Párrafo I.- La Suprema Corte de Justicia comunicará de inmediato a la Corte Penal Internacional la oposición del Estado a la divulgación de la información o de los documentos, procurando acordar con la Corte Penal Internacional o sus órganos, las medidas razonables sugeridas para el caso.
+
+Párrafo II.- Si la Corte Penal Internacional adoptara dichas medidas, se aceptarán y cumplirán las mismas cesando la oposición deducida. Si, por el contrario, la Corte Penal Internacional no dispone las medidas sugeridas, el Estado podrá mantener la oposición, comunicándolo de inmediato a la Corte Penal Internacional y a la Suprema Corte de Justicia, vía el Ministerio de Relaciones Exteriores.
+
+Párrafo III.- Cuando todas las medidas razonables conducentes a encontrar una solución a través del diálogo hayan sido tomadas, de conformidad con lo establecido por el artículo 72 del Estatuto de Roma, y que el Poder Ejecutivo considere que no existen otros medios u
+
+otras condiciones bajo los cuales podría comunicar o revelar la información o los documentos sin afectar los intereses de la seguridad nacional, notificará al/a la Fiscal de la Corte y a la Secretaría de la Corte las razones concretas que lo condujeron a tomar esta decisión.

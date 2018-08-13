@@ -1,0 +1,9 @@
+Artículo 80.- Información del proceso de trámite. La Suprema Corte de Justicia, con comunicación al Ministerio Público, del/de la defensor/a de la persona requerida, del/de la Juez/a y del/de la Fiscal del proceso que se tramita en territorio de la República Dominicana decidirá sobre la entrega temporal a la Corte Penal Internacional mediante resolución motivada en un plazo de diez (10) días, con las modalidades de la restitución a nombre del Estado dominicano que se determinen y computándose en todo caso el período cumplido a disposición de la Corte Penal Internacional de acuerdo a los siguientes criterios:
+
+1) Si el proceso interno se encuentra en la fase inicial o intermedia, el juez podrá solicitar al órgano que conoce la causa interna que suspenda la persecución penal y permita la entrega temporal a la Corte Penal Internacional para su procesamiento en ella bajo la condición previamente establecida y, finalizado el proceso internacional, la persona sea devuelta a la competencia judicial interna para la finalización de su proceso en el ámbito nacional.
+
+2) Si el proceso interno se encuentra en la fase del debate o juicio se deberá finalizar esta etapa y, aun estando pendiente de resolver las impugnaciones correspondientes de la sentencia, la persona podrá ser entregada a la Corte Penal Internacional bajo la promesa de ser devuelta a la competencia judicial interna.
+
+Párrafo I.- Se le transmitirá a los órganos judiciales competentes, a través del Ministerio de Relaciones Exteriores, la información necesaria para efectuar el desplazamiento y, en su momento, el retorno de la persona requerida.
+
+Párrafo II.- El Ministerio Público comunicará y acordará en consulta con la Corte Penal Internacional las condiciones para el traslado temporal que hubiese resuelto la Suprema Corte de Justicia.
