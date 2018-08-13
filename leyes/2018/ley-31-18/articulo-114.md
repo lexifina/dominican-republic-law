@@ -1,0 +1,1 @@
+Artículo 114.- Recepción de las notificaciones. Las notificaciones o citaciones deberán ser recibidas en forma personal por su destinatario, hecho del que se dejará constancia en el acto de notificación, hubiera o no el destinatario procedido a acusar recibo de la misma.
