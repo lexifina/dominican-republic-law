@@ -1,0 +1,1 @@
+Artículo 139.- Costos relacionados con el otorgamiento de libertad provisional. La Corte Penal Internacional se responsabilizará de todos los costos y gastos incurridos en relación con el traslado de la persona a República Dominicana.
