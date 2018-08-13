@@ -1,0 +1,3 @@
+Artículo 79.- Solicitud de entrega temporal. Cuando la persona requerida por la Corte Penal Internacional esté detenida en territorio dominicano, esté siendo enjuiciada o esté cumpliendo condena por un delito distinto al que motivó el requerimiento de entrega formulado por la CPI, la Corte podrá solicitar el traslado provisional o temporal a su sede.
+
+Párrafo.- Si se recibiera de la Corte Penal Internacional una solicitud según lo establecido en este artículo, la Suprema Corte de Justicia deberá informar al órgano judicial competente para que éste solicite el estado actual del proceso interno o el estado actual de ejecución de pena.

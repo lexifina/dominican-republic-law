@@ -1,0 +1,1 @@
+Artículo 41.- Imposibilidad del Poder Ejecutivo. El Poder Ejecutivo podrá oponerse a la divulgación de información o documentos, invocando intereses de seguridad nacional y en correspondencia con los supuestos previstos en el artículo 73 del Estatuto de Roma.

@@ -1,0 +1,1 @@
+Artículo 94.- Congelamiento de fondos. En los casos de personas que ya han sido condenadas por haber cometido alguno de los delitos contemplados en el Estatuto de Roma, el Ministerio Público podrá solicitar, previamente y sin demora, a la Suprema Corte de Justicia, el congelamiento de fondos y otros activos de estas personas.

@@ -1,0 +1,1 @@
+Artículo 52.- Imposibilidad de revisión. El Ministerio Público no examinará si la orden fue emitida correctamente por la Corte Penal Internacional, en virtud del párrafo 1, literales a) y b) del artículo 58, del Estatuto de Roma.
