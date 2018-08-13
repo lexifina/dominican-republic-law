@@ -1,0 +1,3 @@
+Artículo 89.- Solicitudes concurrentes. En el caso de solicitudes concurrentes entre una solicitud de entrega de la Corte y una solicitud de extradición por un Estado Parte o no del Estatuto de Roma, por la misma persona y por la misma o distinta conducta que constituya la base del crimen por el cual la Corte ha pedido la entrega de la persona, el Ministerio de Relaciones Exteriores, previo informe del Ministerio Público, notificará a la Corte Penal Internacional y al Estado requirente.
+
+Párrafo.- La solicitud de la Corte se considerará prioritaria de acuerdo a lo establecido por el artículo 90 del Estatuto de Roma.

@@ -1,0 +1,3 @@
+Artículo 26.- Resolución de la Suprema Corte de Justicia. La Suprema Corte de Justicia, dentro de los quince (15) días siguientes a la audiencia y previa notificación al Ministerio Público, resolverá, si se considera suficientemente acreditada, conforme a las disposiciones del Estatuto de Roma, la causal invocada por el Poder Ejecutivo o cualquier otra de las causales contenidas en el artículo 22 de esta ley respecto de las cuales estuviese habilitada para resolver de oficio.
+
+Párrafo.- La resolución de la Suprema Corte de Justicia se comunicará in extenso en audiencia especialmente convocada al efecto y se dará por notificada en la misma.

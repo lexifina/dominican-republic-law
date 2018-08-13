@@ -1,0 +1,1 @@
+Artículo 95.- Incautación. Las autoridades judiciales podrán incautar los bienes relacionados con el delito objeto de la investigación, en especial los fondos utilizados o que se haya tenido la intención de utilizar para cometer los delitos contemplados en el Estatuto de Roma, así como al producto de esos delitos y a cualesquier elementos que puedan facilitar su identificación.
