@@ -1,0 +1,1 @@
+Artículo 162.- Requisitos para ser candidato. El candidato a la elección de magistrados de la Corte Penal Internacional o de la Fiscalía deberá reunir las condiciones previstas en las leyes y en el párrafo 3 del artículo 36 del Estatuto de Roma.
