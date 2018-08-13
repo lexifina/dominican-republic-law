@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre “Maura Cecilia Pereyra Martínez” la escuela Cruz de María Francisca, ubicada en la calle Juan Goico Alix, municipio Licey al Medio, provincia Santiago.
