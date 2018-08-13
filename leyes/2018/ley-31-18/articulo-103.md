@@ -1,0 +1,1 @@
+Artículo 103.- Impedimento de devolución de bienes. Los bienes podrán no ser devueltos cuando, habiendo sido absuelto por la Corte Penal Internacional, el Ministerio Público considere que los bienes provienen de actividades ilícitas, para lo cual deberá actuar conforme la legislación nacional.
