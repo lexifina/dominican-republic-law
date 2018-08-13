@@ -1,0 +1,3 @@
+Artículo 124.- Participación de la víctima en el proceso. Cuando la víctima desee participar en el proceso ante la Corte Penal Internacional por sí misma o mediante sus representantes, podrá solicitar al Ministerio Público o al Ministerio de Relaciones Exteriores que transmita su solicitud a la Corte Penal Internacional, los cuales deberán facilitar la comunicación y hacer llegar la solicitud de la víctima de forma pronta y sin dilación alguna.
+
+Párrafo.- La calificación de la solicitud y sus requisitos es una decisión exclusiva de la Corte Penal Internacional, la cual, conforme las reglas de procedimiento determina el cumplimiento de los requisitos.
