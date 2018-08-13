@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifican los decretos números 66-15 del 6 de marzo de 2015 y 218-17 del 26 de junio de 2017, para que en lo adelante donde aparezcan los nombres de la Zona Franca Industrial Guazumal y la empresa operadora del mismo, Parque Industrial Guazumal G.L.H., S.R.L., sea y se lea Parque Industrial Eduardo León Jimenes y Parque Industrial Eduardo León Jimenes. S.R.L.
