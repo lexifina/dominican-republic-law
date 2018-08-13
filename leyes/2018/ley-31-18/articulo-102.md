@@ -1,0 +1,1 @@
+Artículo 102.- Devolución de bienes. Establecida la legalidad y legitimidad del tercero de buena fe u obtenida una sentencia absolutoria, en donde los bienes y otros activos puedan ser devueltos a la persona que fue procesada, el juez ordenará la devolución de los bienes conforme el acta de inventario inicial.
