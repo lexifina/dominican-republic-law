@@ -1,0 +1,1 @@
+Artículo 66.- Plazo de pronunciamiento. La Sala Penal de la Suprema Corte de Justicia se pronunciará en un plazo no mayor de cinco (5) días a partir de la comparecencia ante ella de la persona reclamada y su sentencia es definitiva y no podrá ser objeto de recurso de apelación.

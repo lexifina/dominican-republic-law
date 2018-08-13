@@ -1,0 +1,1 @@
+Artículo 47.- Respuesta a las solicitudes de detención y entrega. De conformidad con el parte IX del Estatuto de Roma y los procedimientos establecidos por las leyes nacionales, el Ministerio Público responderá a las solicitudes de detención y entrega dentro de un plazo máximo de cinco (5) días a partir de su recepción.
