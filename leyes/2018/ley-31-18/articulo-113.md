@@ -1,0 +1,1 @@
+Artículo 113.- Obligaciones de los comparecientes. Las personas citadas como peritos, víctimas o testigos para comparecer ante los tribunales de República Dominicana en cumplimiento de una solicitud expedida por la Corte Penal Internacional tendrán las mismas obligaciones y responsabilidades que si hubieren sido citadas en una causa que se siguiere en República Dominicana.
