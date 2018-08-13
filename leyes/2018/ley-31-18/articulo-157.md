@@ -1,0 +1,1 @@
+Artículo 157.- Apoyo. Los Jueces de Ejecución de Penas y Medidas de Seguridad y el Ministerio Público prestarán el máximo apoyo a magistrados, los jueces y funcionarios de la Corte Penal Internacional que se apersonaren en República Dominicana para supervisar la ejecución de las penas.
