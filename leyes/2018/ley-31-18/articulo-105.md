@@ -1,0 +1,1 @@
+Artículo 105.- Solicitud para interrogar a persona sospechosa. Cuando se recibiera un pedido de tomar declaración a una persona que se sospecha cometió un crimen bajo la competencia de la Corte Penal Internacional, sin que hubiese mediado orden de comparecencia, detención o entrega, el Ministerio Público solicitará audiencia.

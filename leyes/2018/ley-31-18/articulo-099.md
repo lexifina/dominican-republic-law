@@ -1,0 +1,1 @@
+Artículo 99.- Información relevante. La información relevante sobre la dirección registrada y otros datos generales es reservada y será puesta en conocimiento del Ministerio Público sin necesidad de orden judicial.

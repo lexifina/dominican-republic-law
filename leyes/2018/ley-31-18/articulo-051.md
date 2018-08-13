@@ -1,0 +1,1 @@
+Artículo 51.- Incautación. Los objetos y los valores que podrán servir de prueba en los procedimientos iniciados ante la Corte Penal Internacional o que están relacionados con el delito o el producto del mismo deberán ser incautados.
