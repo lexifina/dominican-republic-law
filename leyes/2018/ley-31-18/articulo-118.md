@@ -1,0 +1,11 @@
+Artículo 118.- Presentación de testigo voluntario. Cualquier persona tendrá derecho a presentarse ante el Ministerio Público y solicitar audiencia confidencial invocando la presente norma, cuando fuese su interés comparecer voluntariamente ante la Corte Penal Internacional ofreciéndose en calidad de testigo en relación con hechos que estén siendo enjuiciados por dicha Corte o investigados por la Fiscalía de la Corte Penal Internacional.
+
+Párrafo I.- El Ministerio Público dispondrá lo pertinente para que la persona sea atendida por funcionario idóneo y de que se garantice una reserva sobre sus declaraciones, identidad y domicilio, sin perjuicio de estar facultado a adoptar las medidas de salvaguarda que estime pertinentes.
+
+Párrafo II.- Se le informará a la persona de la existencia de la Dependencia de Víctimas y Testigos de la Corte Penal Internacional y de los derechos que le asisten de conformidad con lo dispuesto en el Estatuto de Roma y a las Reglas de Procedimiento y Prueba de la Corte Penal Internacional. Se garantizará y procurará la comunicación directa y confidencial de la persona con la Dependencia de Víctimas y Testigos de la Corte Penal Internacional.
+
+Párrafo III.- Se interrogará a la persona si está dispuesta a comparecer voluntariamente ante la Sede de la Corte Penal Internacional y si tiene medios para hacerlo por su propia cuenta.
+
+Párrafo IV.- Si por las circunstancias que la persona invoca, ésta quisiera adelantar su declaración y formularla en forma urgente ante el Ministerio Público, se le informará que no se garantiza que sus declaraciones vayan a tener valor probatorio conforme al Estatuto de Roma, sin perjuicio de asegurarle que serán puestos en conocimiento de la Corte Penal Internacional o de sus órganos. El Ministerio Público recibirá la declaración de conformidad con lo dispuesto en esta ley.
+
+Párrafo V.- El Ministerio Público informará sobre la comparecencia voluntaria de la persona a la Corte Penal Internacional y si la persona hubiese manifestado querer brindar testimonio o comparecer ante la Sede de la Corte Penal Internacional y no tuviese medios para trasladarse, se informará esta circunstancia a la Corte Penal Internacional y se procurará, en consulta con ésta, que se le tome declaración en territorio del Estado o se faciliten los medios para su traslado.
