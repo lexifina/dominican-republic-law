@@ -1,0 +1,1 @@
+Artículo 9.- Conocimiento judicial. Recibida la solicitud de la Corte Penal Internacional, el Ministerio Público deberá, en el plazo de veinticuatro (24) horas, poner en conocimiento a la Suprema Corte de Justicia de la existencia de la solicitud y comunicar su contenido y los alcances de la misma.
