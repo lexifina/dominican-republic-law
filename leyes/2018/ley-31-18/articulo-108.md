@@ -1,0 +1,1 @@
+Artículo 108.- Información de cumplimiento de interrogatorio. El Ministerio Público informará al Ministerio de Relaciones Exteriores y a la Corte Penal Internacional sobre el cumplimiento del interrogatorio y las medidas adoptadas si las hubiere.
