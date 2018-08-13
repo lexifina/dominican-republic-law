@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre “Maura Cecilia Pereyra Martínez”, la escuela Cruz de María Francisca, ubicada en la calle Juan Goico Alix, municipio Licey al Medio, provincia Santiago.
