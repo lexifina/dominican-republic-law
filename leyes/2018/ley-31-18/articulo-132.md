@@ -1,0 +1,1 @@
+Artículo 132.- Obligaciones de traslado de la República Dominicana. Cuando la República Dominicana acepte una solicitud, la Secretaría de la Corte, en consulta con las autoridades nacionales competentes de la República Dominicana, se encargará del traslado de la persona al territorio de la República Dominicana.
