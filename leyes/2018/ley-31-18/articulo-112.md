@@ -1,0 +1,1 @@
+Artículo 112.- Pedido de citación. Cuando se recibiera un pedido de citación para que una persona comparezca ante la Corte Penal Internacional en carácter de testigo, víctima o perito, se dispondrán todas las medidas de protección y salvaguarda al amparo de lo previsto en la legislación nacional incluyendo esta ley.

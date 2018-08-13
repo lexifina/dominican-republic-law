@@ -1,0 +1,1 @@
+Artículo 156-. Acceso de la corte al lugar de cumplimiento de condena. La Corte Penal Internacional tendrá acceso al lugar donde la persona condenada estará cumpliendo su condena. Toda comunicación entre ésta y la Corte será libre y confidencial en todas las circunstancias.
