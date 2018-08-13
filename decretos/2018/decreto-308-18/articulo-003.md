@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se mantienen vigentes, en todos sus efectos, aquellas disposiciones contenidas en los decretos números 66-15, del 6 de marzo de 2015 y 218-17, del 26 de julio de 2017, que no hayan sido modificadas por medio del presente decreto.
