@@ -1,0 +1,1 @@
+Artículo 8.- Actuación de la Suprema Corte de Justicia. La Suprema Corte de Justicia determinará el juzgado con competencia para el conocimiento de solicitudes de asistencia judicial de la Corte Penal Internacional cuando correspondiese.
