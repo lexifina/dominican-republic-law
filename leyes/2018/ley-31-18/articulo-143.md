@@ -1,0 +1,1 @@
+Artículo 143.- Traslado. La Secretaría, en consulta con el Ministerio Público, hará los arreglos apropiados para la adecuada realización del traslado de la persona puesta en libertad de la Corte al territorio de República Dominicana.
