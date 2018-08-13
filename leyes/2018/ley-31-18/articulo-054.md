@@ -1,0 +1,1 @@
+Artículo 54.- Solicitud de detención provisional. Si se recibiera de la Corte Penal Internacional o los órganos habilitados a tal efecto una solicitud de detención provisional formulada de conformidad con el artículo 92 del Estatuto de Roma, el Ministerio Público emitirá la orden de arresto solicitada.

@@ -1,0 +1,1 @@
+Artículo 145.- Condiciones de la puesta en libertad. Las condiciones de la puesta en libertad impuestas por la Corte de conformidad con la regla 119 de las Reglas de Procedimiento y Prueba son obligatorias.
