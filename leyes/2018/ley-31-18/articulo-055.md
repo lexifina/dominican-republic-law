@@ -1,0 +1,1 @@
+Artículo 55.- Actuación ante solicitud de policía internacional.- Si la solicitud de detención preventiva se realiza por vía de la Organización Internacional de Policía Criminal (INTERPOL) u otra organización regional competente, la misma deberá ser puesta en conocimiento del Ministerio Público para que se proceda de acuerdo con el artículo 53.
