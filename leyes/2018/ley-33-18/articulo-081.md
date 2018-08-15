@@ -1,0 +1,3 @@
+Artículo 81.- Competencia del Tribunal Superior Electoral. El Tribunal Superior Electoral, sin perjuicio de los asuntos o infracciones que sean de competencia de los tribunales penales del Poder Judicial, el Tribunal Superior Electoral será el responsable de juzgar las infracciones cometidas a la presente ley, sea por sometimiento de la Junta Central Electoral o por apoderamiento de la parte interesada. En los casos que se formulen sometimientos judiciales, la Junta Central Electoral dará seguimiento a esos casos, haciéndose representar legalmente como parte querellante.
+
+CAPÍTULO X DISPOSICIÓN GENERAL, DEROGATORIA Y FINAL
