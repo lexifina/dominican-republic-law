@@ -1,0 +1,1 @@
+Artículo 48.- Precandidaturas. Las y los precandidatos que se presenten en las primarias que hayan decidido celebrar los partidos políticos en las que se elegirán las y los candidatos a cargo de elección popular, serán propuestos por el partido político al cual pertenezcan, atendiendo a las disposiciones de la presente ley, a sus estatutos y reglamentos internos.
