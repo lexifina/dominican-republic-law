@@ -1,0 +1,3 @@
+Artículo 68.- Presentación de informes. Los partidos, movimientos y agrupaciones políticas, presentarán sin perjuicio de lo que establece la Ley Electoral vigente, cada año, ante la Junta Central Electoral, una relación pormenorizada de los ingresos y gastos, hasta seis meses después del cierre del ejercicio presupuestario del año correspondiente.
+
+Párrafo.- La Junta Central Electoral no podrá entregar ninguna partida que corresponda a un partido, agrupación o movimiento político determinado, si este no le ha presentado en el plazo establecido el informe anual al que se refiere el presente artículo. Los fondos que eventualmente dejen de ser entregados por incumplimiento del presente artículo serán reintegrados a la Cuenta Única del Tesoro.
