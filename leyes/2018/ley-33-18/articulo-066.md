@@ -1,0 +1,1 @@
+Artículo 66.- Supervisión. La supervisión de los recursos indicados en el artículo 61, estará a cargo de una unidad especializada de control financiero de los partidos, agrupaciones y movimientos políticos, dependiente de la Junta Central Electoral.
