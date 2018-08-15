@@ -1,0 +1,3 @@
+Artículo 76.- Disolución por acto voluntario. Todo acto voluntario por virtud del cual quede disuelto un partido, agrupación o movimiento político será comunicado sin demora a la Junta Central Electoral por la dirección nacional o por representantes designados al efecto por la asamblea que lo hubiese acordado, remitiendo un ejemplar o copia certificada por funcionario competente, del acta correspondiente.
+
+Párrafo.- La Junta Central Electoral previa verificación de la regularidad de la documentación presentada, dictará una resolución por medio de la cual declarará disuelto el partido, agrupación o movimiento político y ordenará que su expediente sea clausurado y archivado después de incorporar en él la referida documentación.
