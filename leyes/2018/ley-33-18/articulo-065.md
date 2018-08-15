@@ -1,0 +1,1 @@
+Artículo 65.- Composición. Los recursos lícitos para el financiamiento de los partidos, agrupaciones y movimientos políticos estarán compuestos por los recursos públicos destinados por el Estado para los partidos, agrupaciones y movimientos políticos y los recursos privados que estas entidades capten de conformidad con lo establecido en la presente ley y la Ley Electoral vigente.
