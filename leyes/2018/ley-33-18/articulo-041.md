@@ -1,0 +1,1 @@
+Artículo 41.- Período de la campaña interna. Es el período en el cual los partidos, agrupaciones y movimientos políticos deberán celebrar sus procesos internos para la escogencia de los precandidatos a puestos de elección popular, y será iniciado el primer domingo del mes de julio y concluirá con la escogencia de los candidatos.
