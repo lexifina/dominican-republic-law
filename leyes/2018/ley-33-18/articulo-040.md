@@ -1,0 +1,1 @@
+Artículo 40.- Definición. La precampaña es un período durante el cual los partidos, agrupaciones y movimientos políticos, realizan las actividades y el proselitismo interno de los precandidatos, con el propósito de definir las candidaturas a cargos de elección popular.
