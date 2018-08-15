@@ -1,0 +1,1 @@
+Artículo 37.- Reglamentación. Corresponderá a los organismos internos de los partidos, movimientos y agrupaciones políticas la reglamentación del funcionamiento de sus sistemas de educación política y electoral.
