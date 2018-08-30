@@ -1,0 +1,1 @@
+Artículo 19.- Zonificación de las áreas de producción. El INTABACO es la entidad reguladora y ejecutora de la zonificación del cultivo de tabaco en la República Dominicana, conforme los criterios que se establecen en el reglamento y normas técnicas de aplicación.

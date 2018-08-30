@@ -1,0 +1,1 @@
+Artículo 24.- Homogenización de las pesas y medidas. El INTABACO coordinará actividades con el Instituto Dominicano para la Calidad (INDOCAL) y el Ministerio de Industria y Comercio, para la homogenización y modernización del sistema de pesas y medidas a usarse en el proceso de comercialización del tabaco.
