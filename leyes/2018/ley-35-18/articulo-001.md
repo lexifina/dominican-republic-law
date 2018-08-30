@@ -1,0 +1,1 @@
+Artículo 1.- Objeto.- Esta ley tiene por objeto declarar el 23 de septiembre de cada año como “Día Nacional del Atleta con Discapacidad” y reconocer su potencial. Igualmente, procurar el respeto a su dignidad, su integración social, sus derechos y el apoyo a su bienestar.
