@@ -1,0 +1,1 @@
+Artículo 23.- Registro cadena de producción. El INTABACO establecerá y mantendrá actualizado el registro para la cadena de producción de tabaco: andulleros, procesadores y manufactureros, para facilitar el seguimiento de cada uno de los procesos que se verifican en el sector.
