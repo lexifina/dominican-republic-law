@@ -1,0 +1,1 @@
+Artículo 25.- Certificación del procesamiento. A solicitud del fabricante y/o procesador de tabaco, el INTABACO certificará el curado, fermentado y envejecimiento del tabaco mediante el sellado de los envases de envejecimiento, de acuerdo a lo especificado en el reglamento y normas técnicas de aplicación.
