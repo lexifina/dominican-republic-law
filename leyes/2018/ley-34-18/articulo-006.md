@@ -1,0 +1,1 @@
+Artículo 6.- Exención de impuestos. El INTABACO estará exento del pago de impuestos, contribuciones o derechos fiscales y municipales; del pago de impuestos aduaneros y de todo tipo de gravamen en la importación de equipos, materiales agrícolas y medios de transporte para uso exclusivo de las labores propias de la institución.
