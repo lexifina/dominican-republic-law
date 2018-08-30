@@ -1,0 +1,1 @@
+Artículo 22.- Programas de mejoramientos. El INTABACO mantendrá un programa de asistencia para la construcción y mejoramiento de casas de curado y ranchos, bajo la dependencia y supervisión de la Dirección Agrícola.
