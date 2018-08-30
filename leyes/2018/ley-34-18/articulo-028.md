@@ -1,0 +1,1 @@
+Artículo 28.- Financiamiento. El financiamiento de las actividades del INTABACO se cubrirá con la especialización de no menos de un once por ciento (11%) del impuesto selectivo al consumo del tabaco y a los cigarrillos.
