@@ -1,0 +1,1 @@
+Artículo 34.- Reglamento de aplicación. El Consejo Directivo del INTABACO remitirá al Poder Ejecutivo, en un plazo de noventa (90) días a contar desde la entrada en vigencia de esta ley, la propuesta relativa a su reglamento de aplicación.
