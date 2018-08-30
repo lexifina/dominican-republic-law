@@ -1,0 +1,1 @@
+Artículo 31.- Prohibición traspaso de bienes. Queda prohibido el traspaso o cesión de propiedades del INTABACO a entidades privadas, excepto en los casos de subasta prescritos por las leyes de la República Dominicana.
