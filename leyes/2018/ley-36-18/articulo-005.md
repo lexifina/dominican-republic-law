@@ -1,0 +1,1 @@
+Artículo 5.- Identificación de fondos. Los fondos para la ejecución de esta ley provendrán de los recursos económicos asignados en el Presupuesto General del Estado al Ayuntamiento del municipio Monción, provincia Santiago Rodríguez.
