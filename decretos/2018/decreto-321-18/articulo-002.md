@@ -1,0 +1,3 @@
+Artículo 2. Se modifica el artículo1 del decreto núm. 425-17, del 16 de noviembre de 2017, que modificó el numeral 16 del artículo 1 del decreto núm. 118-16, del 29 de febrero de 2016, para que se lea de la manera siguiente:
+
+Una porción de terreno con una extensión superficial de 8,750.65 m2 dentro de la parcela núm. 193-K del Distrito Catastral núm. 28, ubicada en el municipio Santo Domingo de Guzmán, provincia Santo Domingo, amparada por el certificado de título matrícula núm. 3000199288, emitido a favor de la señora Paula de Castro Santana por el registrador de títulos de la provincia Santo Domingo.
