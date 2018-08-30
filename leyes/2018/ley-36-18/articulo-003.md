@@ -1,0 +1,1 @@
+Artículo 3.- Colocación de nombre y tarja. Se ordena la colocación del nombre en bronce en la parte frontal del hospital del municipio Monción, provincia Santiago Rodríguez, y una tarja identificativa con los datos biográficos del doctor Manuel de Jesús Madera Perozo.
