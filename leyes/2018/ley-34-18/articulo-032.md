@@ -1,0 +1,1 @@
+Artículo 32.- Estatuto de los empleados. Los empleados del INTABACO estarán sujetos a las estipulaciones de la Ley No.41-08, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública, que rige en sentido general el servicio civil y la Carrera Administrativa del Gobierno Central.
