@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto reformar el Instituto del Tabaco, con la finalidad de establecer políticas tendentes a regular, eficientizar y desarrollar la producción tabacalera en la República Dominicana.
