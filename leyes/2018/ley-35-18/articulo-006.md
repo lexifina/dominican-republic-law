@@ -1,0 +1,1 @@
+Artículo 6.- Fondos. Para la ejecución e implementación de la presente ley, se consignará en el Presupuesto General del Estado, una partida en el capítulo correspondiente al Ministerio de Deportes y Recreación (MIDEREC).
