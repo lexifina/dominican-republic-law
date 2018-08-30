@@ -1,0 +1,1 @@
+Artículo 9.- Creación del Consejo Directivo. Se crea el Consejo Directivo del INTABACO con carácter de organismo deliberativo, normativo y de coordinación del sector tabacalero, cuyas decisiones son ejecutadas por la Dirección Ejecutiva.
