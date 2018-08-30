@@ -1,0 +1,1 @@
+Artículo 33.- Manual de procedimiento administrativo. Esta ley faculta al Director Ejecutivo a elaborar un manual de procedimientos administrativos, para ser presentado a la aprobación del Consejo Directivo.

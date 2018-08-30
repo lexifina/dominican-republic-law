@@ -1,0 +1,3 @@
+Artículo 4.- Creación del Instituto. Se crea el Instituto del Tabaco (INTABACO), como un organismo autónomo y descentralizado del Estado, investido de personalidad jurídica, con patrimonio propio, el cual gozará de facultades para contratar, demandar y ser demandado a su nombre y derecho, con capacidad para adoptar y ejecutar todas aquellas medidas que fueren necesarias para mantener y fomentar la producción del tabaco dominicano y proteger los intereses de todos los integrantes del subsector tabacalero.
+
+Párrafo.- El Instituto del Tabaco (INTABACO) estará adscrito al Ministerio de Agricultura.
