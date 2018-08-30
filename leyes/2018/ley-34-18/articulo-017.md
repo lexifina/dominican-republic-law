@@ -1,0 +1,1 @@
+Artículo 17.- Creación del Comité Técnico Consultivo. Se crea el Comité Técnico Consultivo con el objetivo de acordar los aspectos técnicos que conlleva la aplicación de las políticas, estrategias, acciones y actividades a realizar en cada año fiscal, principalmente aquellas aprobadas por el Consejo Directivo.
