@@ -1,0 +1,1 @@
+Artículo 56.- Mediación para cargos. El Colegio velará para que el ingreso a los puestos sea mediante concurso de oposición, tomando en cuenta la Ley de Función Pública y las disposiciones del Ministerio de Salud Pública y Asistencia Social en lo referente a los puestos.
