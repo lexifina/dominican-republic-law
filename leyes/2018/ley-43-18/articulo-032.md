@@ -1,0 +1,1 @@
+Artículo 32.- Criterios de aplicación de funciones. Las funciones asistenciales de docencia, investigación, administración y gestión son aplicadas según la descripción de los cargos establecidos en las Normas Generales de la Administración de los Servicios de Enfermería del Ministerio de Salud Pública y Asistencia Social, manual de cargos y perfiles.
