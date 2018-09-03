@@ -1,0 +1,1 @@
+Artículo 59.- Cuentas e inversiones bancarias. La apertura y manejo de cuentas e inversiones bancarias y financieras del CODOPENF serán realizadas en instituciones bancarias avaladas por las leyes dominicanas.

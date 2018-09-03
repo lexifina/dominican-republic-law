@@ -1,0 +1,1 @@
+Artículo 63.- Elaboración de estatutos. Los estatutos de la Asociación Dominicana de Enfermeras Graduadas (ADEG), rigen provisionalmente el funcionamiento del Colegio hasta tanto la Asamblea apruebe sus estatutos y reglamentos internos, en un período no mayor de noventa (90) días.

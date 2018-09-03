@@ -1,0 +1,1 @@
+Artículo 34.- Facultad sancionatoria. El Colegio, salvo lo previsto en la Constitución y las demás leyes y convenios ratificados por el Estado, puede imponer sanciones disciplinarias acorde con la gravedad de la falta cometida por los colegiados.
