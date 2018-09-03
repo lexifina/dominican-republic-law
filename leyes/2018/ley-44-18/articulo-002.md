@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de Aplicación. La presente ley es de orden público y de alcance nacional y se aplicará a todas las personas físicas y jurídicas, tanto públicas como privadas, que ofrecen y se benefician de los servicios ambientales objeto de reconocimiento y a aquellas actividades expresamente señaladas en la presente ley.
