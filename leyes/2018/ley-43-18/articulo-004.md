@@ -1,0 +1,1 @@
+Artículo 4.- Normas de funcionamiento. El Colegio Dominicano de Profesionales de Enfermería funciona de acuerdo a los fines establecidos en la presente ley, los estatutos, el código de ética, bioética, disciplina, y sus reglamentaciones.
