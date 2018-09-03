@@ -1,0 +1,1 @@
+Artículo 64.- Cesión de patrimonio. Los bienes muebles e inmuebles de la Asociación Dominicana de Enfermeras Graduadas, Inc. (ADEG), pasan a ser patrimonio del Colegio Dominicano de Profesionales de Enfermería.

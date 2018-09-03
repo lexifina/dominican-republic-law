@@ -1,0 +1,1 @@
+Artículo 2.- Personalidad jurídica. El Colegio Dominicano de Profesionales de Enfermería queda investido con personería jurídica, patrimonio propio y duración indefinida. Tiene su logo y sello propio, aprobados por la Asamblea, que lo identifican.
