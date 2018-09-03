@@ -1,0 +1,1 @@
+Artículo 24.- Incumplimiento. Toda persona física o jurídica que incumpla con los pagos de las tasas, tarifas y contribuciones y las disposiciones de esta ley, se castigará por las vías administrativas conforme lo establecido en el artículo No. 167 de la Ley No.64-00.
