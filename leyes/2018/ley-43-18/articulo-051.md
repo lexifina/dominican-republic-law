@@ -1,0 +1,1 @@
+Artículo 51.- Reglamentos. La Junta Directiva del Colegio y las comisiones permanentes procederán a elaborar los reglamentos correspondientes en un período no mayor de seis (6) meses, luego de la promulgación de la presente ley.
