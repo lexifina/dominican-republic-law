@@ -1,0 +1,1 @@
+Artículo 31.- Profesionales de la enfermería. Excepcionalmente, serán miembros del Colegio, en las mismas condiciones y derechos, para efecto de la presente ley, las personas que hayan obtenido su título en la antigua Escuela de Enfermeras del Hospital Internacional, antigua Escuela de la Cruz Roja Dominicana, y la Escuela Nacional de Enfermeras, estén o no en ejercicio.
