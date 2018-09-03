@@ -1,0 +1,3 @@
+Artículo 21.- Montos Invertidos. Cuando se trate de compensación, el Ministerio de Medio Ambiente y Recursos Naturales, a propuesta del Consejo Consultivo de Pago y Compensación de Servicios Ambientales, determinará los montos a ser invertidos y dejará a los Comités de Acompañamiento de Cuencas para el Pago y Compensación de Servicios Ambientales identificar las acciones o actividades que se financiarán en su ámbito territorial.
+
+Párrafo En los casos de compensación, los recursos económicos podrán destinarse a actividades como el fortalecimiento de derechos de propiedad, el desarrollo y equipamiento de infraestructuras públicas que mejoren las condiciones materiales de vida de la población local y contribuyan al desarrollo humano.
