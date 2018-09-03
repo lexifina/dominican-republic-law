@@ -1,0 +1,1 @@
+Artículo 53.- Requisitos para renovación de ejercicio. Para la recertificación de la licencia para ejercer, el colegiado presentará al Colegio la certificación actualizada de asistencia a programas de educación permanente y continuada, según lo establece el reglamento.

@@ -1,0 +1,1 @@
+Artículo 1.- Creación. Se crea el Colegio Dominicano de Profesionales de Enfermería (CODOPENF), organismo que agrupa a los profesionales de enfermería en todo el territorio nacional, con sede en Santo Domingo de Guzmán, capital de la República Dominicana.
