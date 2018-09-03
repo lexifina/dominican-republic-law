@@ -1,0 +1,7 @@
+Artículo 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano Bernardo Vargas Adames, alias Bernardo del Carmen Vargas Adames, alias Bernardo, alias “B”, por motivo de los cargos que se le imputan en el acta de acusación núm. 08-20548, del 3 de abril de 2014, también conocida como 08-CR-20548 y 2:08-cr-20548-NGE-RSW, de la Corte de los Estados Unidos para el Distrito Este de Michigan, los cuales son los siguientes:
+
+ Cargo 1: Asociación delictuosa para poseer, con intención de distribuir, un kilogramo o más de una mezcla o sustancia conteniendo una cantidad detectable de heroína, en violación del Título 21 del Código de los Estados Unidos, secciones 841 (a) (1) y 846.
+
+ Cargo 2: Posesión, con intención de distribuir un kilogramo o más de una mezcla o sustancia conteniendo una cantidad detectable de heroína, en violación del Título 21 del Código de los Estados Unidos, secciones 841 (a) (1).
+
+Párrafo: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Bernardo Vargas Adames, alias Bernardo del Carmen Vargas Adames, alias Bernardo, alias “B”, bajo ninguna circunstancia, se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto a las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
