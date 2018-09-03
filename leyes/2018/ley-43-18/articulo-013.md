@@ -1,0 +1,1 @@
+Artículo 13.- Comisiones permanentes. Los organismos del Colegio Dominicano de Enfermería (CODOPENF) crearán las comisiones permanentes de asuntos electorales, de educación e investigación, de deontología, de lámpara dorada y cualquier otra comisión especial que se requiera para el buen funcionamiento del Colegio.
