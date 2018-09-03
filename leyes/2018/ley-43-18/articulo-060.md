@@ -1,0 +1,1 @@
+Artículo 60.- Ejercicio profesional. Para el ejercicio profesional de ciencias de la salud y profesiones afines, será necesario haber obtenido el título o grado correspondiente, otorgado por una universidad reconocida por el Estado y obtener el exequátur del Poder Ejecutivo.
