@@ -1,0 +1,1 @@
+Artículo 49.- Técnico y auxiliar de enfermería. La supervisión, monitoreo y evaluación de desempeño de las(os) técnicas(os) y auxiliares de enfermería es función de las(os) profesionales de enfermería debidamente registradas(os) en el Colegio.
