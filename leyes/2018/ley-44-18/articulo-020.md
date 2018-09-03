@@ -1,0 +1,1 @@
+Artículo 20.- Creación del Certificado de Conservación. Se crea el Certificado de Conservación de Servicios Ambientales como instrumento para el pago de los servicios ambientales o ecosistémicos. El mismo será expedido por el Ministerio de Medio Ambiente y Recursos Naturales.
