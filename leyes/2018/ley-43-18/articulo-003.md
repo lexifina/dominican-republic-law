@@ -1,0 +1,1 @@
+Artículo 3.- Autoridad representativa. El Colegio Dominicano de Profesionales de Enfermería es la máxima entidad representativa de los y las profesionales de enfermería ante los organismos de salud y otras entidades nacionales e internacionales.
