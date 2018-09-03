@@ -1,0 +1,1 @@
+Artículo 50.- Premiación del Colegio. La premiación Lámpara Dorada constituye el máximo galardón que se concede al profesional de enfermería colegiado, por méritos en su desempeño y aportes al desarrollo de la enfermería nacional. La premiación se entregará en el mes de mayo de cada año, conforme al reglamento que se dicte.
