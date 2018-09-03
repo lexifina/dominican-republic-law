@@ -1,0 +1,1 @@
+Artículo 43.- Excepción. Los profesionales de enfermería integrantes de las Fuerzas Armadas y de la Policía Nacional se rigen por lo dispuesto en la presente ley y las normas de la institución a la que pertenecen.
