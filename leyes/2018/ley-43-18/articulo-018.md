@@ -1,0 +1,1 @@
+Artículo 18.- Votación. Las resoluciones de las asambleas se adoptarán por mayoría simple de votos. El reglamento establecerá las formas de votación, quedando prohibidas las decisiones por aclamación.
