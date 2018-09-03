@@ -1,0 +1,3 @@
+Artículo 19.- Traslado de Recursos. Los organismos estatales que controlan, administran o regulan el uso de los servicios ambientales considerados en la presente ley, que cobren directamente tasas vinculadas a estos servicios ambientales, deberán transferir mes por mes, sin ninguna reserva y sin descuentos, los recursos captados a la cuenta del Fondo Nacional para el Medio Ambiente y Recursos Naturales (Fondo MARENA).
+
+Párrafo En el caso de los recursos recibidos por los servicios ambientales que producen las diferentes unidades de conservación del Sistema Nacional de Áreas Protegidas se aplicará lo dispuesto en el artículo No. 29 de la Ley No.202-04.
