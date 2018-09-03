@@ -1,0 +1,1 @@
+Artículo 22.- Inversión Directa. Se establece un mínimo del ochenta por ciento (80%) de los recursos económicos a inversión directa en la conservación, restauración de cobertura forestal o agroforestal, conservación de suelo y actividades e infraestructuras que mejoren las condiciones materiales de existencia de la población local, cuando se trate de compensación.
