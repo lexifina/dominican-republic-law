@@ -1,0 +1,1 @@
+Artículo 10.- Creación del Consejo. Se crea el Consejo Consultivo de Pago y Compensación por Servicios Ambientales como órgano asesor del Ministerio de Medio Ambiente y Recursos Naturales, para todo lo relacionado con la aplicación de la presente ley.
