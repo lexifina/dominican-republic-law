@@ -1,0 +1,1 @@
+Artículo 65.- Junta Directiva. Una vez entre en vigencia esta ley, el Comité Ejecutivo de la Asociación Dominicana de Enfermeras Graduadas, Inc. (ADEG), se constituirá en la Junta Directiva del Colegio y procederá a conformar las comisiones permanentes para su operación.
