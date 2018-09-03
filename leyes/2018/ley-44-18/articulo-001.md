@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto la conservación, preservación y restauración y el uso sostenible de los ecosistemas, a fin de garantizar los servicios ambientales o ecosistémicos que estos prestan, a través de un marco general para la compensación y retribución de los servicios ambientales.
