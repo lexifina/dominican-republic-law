@@ -1,0 +1,1 @@
+Artículo 37.- Disposición del título. Las(os) profesionales que vendan, presten, alquilen o fotocopien, cambiando el nombre, un título, serán sancionados por el Colegio, según el reglamento disciplinario.
