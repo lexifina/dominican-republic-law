@@ -1,0 +1,1 @@
+Artículo 57.- Formación y capacitación. Es responsabilidad de las(os) colegiadas(os) organizar y desarrollar programas de formación y capacitación para todas las categorías del personal de enfermería.
