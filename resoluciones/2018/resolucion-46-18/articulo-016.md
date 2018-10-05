@@ -1,0 +1,23 @@
+Artículo 16 Consultas y Solución de Controversias
+
+1. En un espíritu de estrecha cooperación las autoridades aeronáuticas de las Partes podrán en cualquier momento, solicitar consultas relacionadas a la implementación, interpretación, aplicación y cumplimiento satisfactorio de las disposiciones de este Acuerdo o conformes a este Acuerdo. Dichas consultas deberán iniciar dentro de un plazo de sesenta (60) días a partir de la fecha de recibida dicha solicitud, a menos que las Partes hayan convenido otra cosa.
+
+2. Cualquier controversia que pueda surgir entre las Partes en relación con la interpretación o aplicación del presente Acuerdo que no pueda ser resuelta mediante consultas, excepto aquellas referentes a los artículos 12 (Seguridad Operacional) y 13
+
+(Seguridad de la Aviación) podrán, a solicitud de cualquiera de las Partes, ser sometidas a un mediador o a un panel de solución de controversias. Dicho mediador o panel podrán ser utilizados para una mediación, determinación del fondo de la controversia o para recomendar medidas correctivas o una resolución de la controversia.
+
+3. Las partes convendrán de antemano los términos de referencia del mediador o del panel, los principios o criterios guías y las condiciones de acceso al mediador o al panel. Las Partes también preverán, de ser necesario, establecer medidas provisionales y la posibilidad de la participación de cualquiera de las Partes que pueda estar afectada directamente por la controversia, teniendo en consideración el objetivo y la necesidad de un proceso simple, adecuado y rápido.
+
+4. El mediador o los miembros del panel podrán ser designados de una lista de expertos en aviación debidamente calificados, mantenida por la Organización de Aviación Civil Internacional (OACI). La selección del experto o expertos deberá ser completada dentro de los quince (15) días de haber sido recibida la solicitud de un mediador o panel. Si las Partes no se ponen de acuerdo sobre la selección del experto o expertos, dicha selección podrá ser remitida al presidente del Consejo de la OACI. Todo experto utilizado para este mecanismo, deberá ser adecuadamente competente en el asunto general de la controversia.
+
+5. La mediación deberá ser completada dentro de los sesenta (60) días a partir de la contratación del mediador o del panel, y si corresponde, toda determinación y recomendación deberá pronunciarse dentro de los sesenta (60) días de la contratación del experto o los expertos. Las Partes pueden convenir de antemano, en que el mediador o el panel podrían otorgar medidas provisionales a la Parte demandante, si así se solícita, en cuyo caso se pronunciaría una determinación inicial.
+
+6. Las Partes cooperarán de buena fe en fomentar la mediación y aplicación de la decisión o determinación del mediador o del panel, a menos que convengan de antemano en quedar obligadas por dicha decisión o determinación. Si las Partes convienen de antemano, en solicitar únicamente una determinación de los hechos, utilizarán esos hechos para la resolución de la controversia.
+
+7. Los costos de este mecanismo serán estimados al inicio y distribuidos en proporciones iguales, pero con la posibilidad de su re-distribución conforme a la decisión final.
+
+8. El presente mecanismo se aplica sin perjuicio de la continuación del procedimiento de consulta, del uso ulterior del arbitraje, o de la terminación del Acuerdo en virtud de lo establecido en el artículo 19.
+
+9. Cuando se elige el método de arbitraje, dicho arbitraje será llevado a cabo por un Tribunal de tres árbitros, Cada Parte Contratante nombrará uno de ellos y el tercero será nombrado por acuerdo entre los dos árbitros seleccionados. Cada Parte Contratante designará un árbitro en un plazo de sesenta (60) días a partir de la fecha en que cualquiera de las Partes reciba una nota diplomática de la otra Parte Contratante
+
+solicitando el arbitraje de la controversia por ese Tribunal, y llegarán a un acuerdo sobre el tercer árbitro en un plazo adicional de sesenta (60).días. Si una de las Partes Contratante no designa a su propio árbitro .dentro del periodo de sesenta (60) días, o si no hay acuerdo respecto al tercer árbitro dentro del plazo indicado, cualquiera de las Partes podrá solicitar al presidente del Consejo de la OACI que nombre al o los árbitros, según sea requerido por el caso. Si el presidente tiene la nacionalidad de una de las Partes, se le podrá solicitar al vicepresidente del Consejo de la OACI, nacional de un tercer Estado, hacer los nombramientos necesarios. En dicho caso, el tercer árbitro será nacional de un tercer Estado y actuará como presidente del Tribunal de Arbitraje, Los párrafos 5 al 7 anteriores de este artículo, también serán, aplicados para el arbitraje.
