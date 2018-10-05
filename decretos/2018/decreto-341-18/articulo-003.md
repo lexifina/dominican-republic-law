@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se otorga poder especial al ministro de Turismo para que, a nombre y en representación del Estado dominicano, lleve a cabo las acciones necesarias para dejar sin efecto cualquier acto, acuerdo o actuación que se haya derivado del Decreto núm. 356-17, del 9 de octubre de 2017.
