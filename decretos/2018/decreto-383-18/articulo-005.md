@@ -1,0 +1,1 @@
+ARTÍCULO 5. La prestación de los servicios portadores de telecomunicaciones por fibra óptica a terceros en ningún caso podrá afectar o poner en riesgo las instalaciones eléctricas o la prestación del servicio de transmisión de energía de manera segura, continua, confiable y de calidad, observando siempre el principio de continuidad de servicio establecido en la Ley núm. 153-98.
