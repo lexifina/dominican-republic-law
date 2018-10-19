@@ -1,0 +1,5 @@
+Artículo 1. Se dispone la entrega en extradición a los Estados Unidos de América, de la ciudadana dominicana Ninorka Gisela Sención, por motivo del cargo que se le imputan en el acta de acusación núm. 3:97CR329, del 17 de noviembre de 1997, también conocida como 3:97-cr-329, del Tribunal de Distrito de los Estados Unidos para el Distrito Este de Virginia, el cual es el siguiente:
+
+Cargo 1: Posesión con la intención de distribuir más de 100 gramos de heroína, en contravención de la Sección 841(a)(1) del Título 21 del Código de los Estados Unidos y la Sección 2 del Título 18 del Código de los Estados Unidos.
+
+Párrafo. Dicha entrega en extradición se dispone bajo la condición de que a la ciudadana dominicana Ninorka Gisela Sención, bajo ninguna circunstancia se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
