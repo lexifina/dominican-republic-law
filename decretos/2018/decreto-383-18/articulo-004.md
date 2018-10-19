@@ -1,0 +1,1 @@
+ARTÍCULO 4. La gestión de la Unidad de Negocios de Telecomunicaciones por Fibra Óptica (UNTFO) estará regida por los principios de objetividad, igualdad, no discriminación, transparencia y libre y leal competencia.
