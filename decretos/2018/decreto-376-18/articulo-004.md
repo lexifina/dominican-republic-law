@@ -1,0 +1,3 @@
+Artículo 4. Se modifica el numeral 5 del artículo 1 del Decreto núm. 348-17, del 12 de septiembre de 2017, para que se lea de la manera siguiente:
+
+5. La parcela núm. 311584987300, con una extensión superficial de 9,844.84 m2, ubicada en el municipio y provincia Santiago, provista del certificado de título matrícula núm. 0200194170, expedido a favor de los señores Elsa María Vargas Valdez, Rosa Josefina de la Cruz Gómez, Juan Antonio de la Cruz Gómez, Elsa Sabrina de Lourdes de la Cruz Vargas, Rosa Julia de la Cruz Vargas de Sahad, Manuel Alberto de la Cruz Vargas, Rosina Altagracia de la Cruz Cabrera, Lourdes Carolina De la Cruz Vargas e Yngrid Altagracia De la Cruz Vargas, por el registrador de títulos de Santiago.
