@@ -1,0 +1,1 @@
+ARTICULO 3. Circunscribiéndose las operaciones y actividades especificadas en este decreto, el puerto marítimo privado de combustibles denominado “Puerto La Cana” deberá ser considerado como zona primaria aduanera bajo el régimen de supervisión y fiscalización correspondiente que determine la Dirección General de Aduanas.
