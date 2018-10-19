@@ -1,0 +1,1 @@
+ARTÍCULO 7. La Unidad de Negocios de Telecomunicaciones por Fibra Óptica (UNTFO) será dirigida por el administrador general de la Empresa de Transmisión Eléctrica Dominicana (ETED), quien deberá nombrar y poner en posesión de sus cargos a todo el personal administrativo, profesional, técnico u obrero de la Unidad.
