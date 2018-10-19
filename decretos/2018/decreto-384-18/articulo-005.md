@@ -1,0 +1,3 @@
+ARTÍCULO 5. Las instituciones públicas con responsabilidad de supervisión, de control o de incidencia en las actividades indicadas en el presente decreto, destinarán dentro de su presupuesto, las partidas correspondientes para la contratación de personal y demás herramientas que fueran necesarias para la implementación del servicio de horario extendido al comercio exterior.
+
+Párrafo. Para lograr la sostenibilidad financiera del servicio de horario extendido de atención al comercio exterior se establecerá un cobro adicional que será determinado de conformidad con un estudio sobre el costo aproximado del servicio extendido. Este estudio será realizado bajo la coordinación del Comité Nacional de Facilitación del Comercio.
