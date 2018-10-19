@@ -1,0 +1,3 @@
+Artículo 6. El FIMOVIT contará con un Comité de Administración y Control, que tendrá la función de órgano de gestión administrativa y supervisión, el cual estará integrado por los siguientes miembros: el ministro de Hacienda, quien lo presidirá; el ministro de Obras Públicas y Comunicaciones, vicepresidente; el ministro de Economía, Planificación y
+
+Desarrollo; el director ejecutivo del INTRANT, quien actuará como secretario de dicho comité. En caso de empate en la toma de decisiones, el voto del presidente tendrá carácter decisivo. La fiduciaria podrá participar en dicho comité en calidad de invitada, con voz y sin derecho a voto.
