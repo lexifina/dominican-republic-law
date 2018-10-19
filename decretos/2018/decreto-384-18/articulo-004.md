@@ -1,0 +1,3 @@
+ARTÍCULO 4. La Dirección General de Aduanas (DGA) tendrá la facultad para convocar a otras instituciones públicas o privadas con responsabilidad de supervisión, de control o de incidencia en las actividades indicadas en el presente decreto en función de la vinculación y las responsabilidades que impacten su correcta aplicación.
+
+Párrafo. Para los pasos fronterizos terrestres se creará una comisión que presente un estudio de factibilidad para la implementación del horario extendido en el despacho de mercancías, que incluya las infraestructuras necesarias y los procedimientos aduaneros coordinados con las demás instituciones reguladoras del comercio exterior dominicanas y las autoridades aduaneras haitianas.
