@@ -1,0 +1,3 @@
+Artículo 2. Se modifica el numeral 11 del artículo 1 del Decreto núm. 209-18, del 29 de mayo de 2018, para que se lea de la manera siguiente:
+
+11. Dos mejoras construidas en muros de madera, techo de zinc, piso de cemento pulido, un baño de uso común, una habitación y una sala, con todas sus dependencias y anexidades, ubicada en la calle El Tren, sector Las Quinientas, municipio Nagua, provincia María Trinidad Sánchez, con las colindancias siguientes: Al Norte, propiedad del señor Demetrio Sánchez Duarte, Isabel Willians y Luis Demetrio Sánchez de la Cruz; al Sur, propiedad de Juan Ramón Alcántara Cortorreal; al Este, calle y estancia infantil; y al Oeste, calle, propiedad de la señora María Taveras Almonte.
