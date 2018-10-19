@@ -1,0 +1,1 @@
+Artículo 5. La duración de este fideicomiso público será de 20 años, contados a partir de la suscripción del contrato constitutivo del fideicomiso. Transcurrido ese plazo, salvo prórroga expresa por decisión del fideicomitente, se extinguirá el FIMOVIT y se revertirá el patrimonio fideicomitido al Estado dominicano en su calidad de fideicomisario.
