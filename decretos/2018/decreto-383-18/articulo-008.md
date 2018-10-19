@@ -1,0 +1,1 @@
+ARTÍCULO 8. Respecto a la Unidad de Negocios de Telecomunicaciones por Fibra Óptica (UNTFO), el administrador de la Empresa de Transmisión Eléctrica Dominicana (ETED) tendrá las funciones que le atribuye el artículo 10 del Decreto núm. 629-07 del 2 de noviembre de 2007.
