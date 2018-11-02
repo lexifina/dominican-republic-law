@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al coronel Edgar Manuel Tiburcio Peralta, FARD, para que pueda aceptar y usar el distintivo “Alas Honorarias” y el botón “Habilidad Profesional”, otorgados por el comandante de la Fuerza Aérea Colombiana.
