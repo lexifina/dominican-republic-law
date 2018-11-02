@@ -1,0 +1,1 @@
+Artículo 1. Objeto. Esta ley tiene por objeto declarar el día 19 de noviembre de cada año “Día Nacional de la Concientización y Lucha Contra el Cáncer de Próstata”, con la finalidad de crear conciencia en toda la población masculina sobre la necesidad de la realización de chequeos periódicos para la prevención del cáncer de próstata.
