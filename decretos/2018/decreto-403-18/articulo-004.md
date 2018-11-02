@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se autoriza al primer teniente Antonio Tomás Merejo Méndez, FARD, para que pueda aceptar y usar el distintivo “Alas Honorarias” y el botón “Habilidad”, en su categoría “OVA”, otorgados por el comandante de la Fuerza Aérea Colombiana.
