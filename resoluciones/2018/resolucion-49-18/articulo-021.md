@@ -1,0 +1,5 @@
+ARTÍCULO 21
+
+Idiomas de la Fundación
+
+Los idiomas de trabajo de la Fundación serán los mismos que los utilizados por la asociación estratégica entre América Latina y el Caribe y la Unión Europea, desde su creación en junio de 1999.
