@@ -1,0 +1,1 @@
+Artículo 4. Colocación de distintivos. Se ordena que durante todo el mes de noviembre la colocación de un lazo azul, como símbolo distintivo de la lucha contra el cáncer de próstata, en el frente de todas las oficinas o dependencias de los órganos de la administración pública.
