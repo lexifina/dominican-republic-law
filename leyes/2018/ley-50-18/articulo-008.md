@@ -1,0 +1,1 @@
+Artículo 8.- Actos de traslado. En un plazo de noventa días a partir de la entrada en vigencia de esta ley, la comisión creada organizará los actos de traslado de los restos y exaltación de Silvio Augusto Domínguez López y otros actos de reconocimiento público de lugar.
