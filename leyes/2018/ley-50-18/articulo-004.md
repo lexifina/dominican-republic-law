@@ -1,0 +1,1 @@
+Artículo 4.- Traslado de restos. Se ordena el traslado de los restos de Silvio Augusto Domínguez López, que reposan en el cementerio del municipio Gaspar Hernández, al Monumento Nacional Plaza de los Hermanos Silvio y Hugo Domínguez López, ubicado en la ciudad del municipio Gaspar Hernández.
