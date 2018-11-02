@@ -1,0 +1,3 @@
+Artículo 7. Celebración de actos. Se establece durante todo el mes de noviembre la celebración de actos alusivos al “Día Nacional de la Concientización y Lucha Contra el Cáncer de Próstata”, en todas las oficinas o dependencias de los órganos y entes de la Administración Pública, con la finalidad de dar a conocer la importancia de la realización de chequeos médicos oportunos para la prevención del cáncer de próstata.
+
+Párrafo. Lo establecido en el presente artículo no es limitativo para que las empresas privadas puedan realizar eventos o charlas alusivos al “Día Nacional de la Concientización y Lucha Contra el Cáncer de Próstata”
