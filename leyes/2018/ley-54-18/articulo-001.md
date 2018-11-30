@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. Esta ley tiene por objeto desafectar del dominio público y declarar como bien del dominio privado del Ayuntamiento del municipio Santiago, cuatro porciones de terrenos dentro del ámbito de ese municipio, provincia Santiago.
