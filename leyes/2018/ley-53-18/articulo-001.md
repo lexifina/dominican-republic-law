@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto exaltar a Norge Botello Fernández por su trayectoria social y política, designando con su nombre las actuales calles Caracas y Monte Cristi, comprendidas entre la calle Rafael Atoa y la Avenida 27 de Febrero.
