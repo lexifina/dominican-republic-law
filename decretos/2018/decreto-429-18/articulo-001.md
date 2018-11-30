@@ -1,0 +1,5 @@
+Artículo 1. Se dispone la entrega en extradición a los Estados Unidos de América, del ciudadano dominicano Mardonio Peguero, alias Mardonio Peguero Batista, alias Cuñado, por motivo de la sentencia condenatoria de 37 meses de prisión, por el cargo que se le imputa en el caso penal núm. 06-20744-CR-COOKE, del 2 de abril de 2008, del Tribunal de Distrito de los Estados Unidos, Distrito Sur, de Florida, División de Miami, el cual es el siguiente:
+
+ Cargo: Asociación delictuosa para poseer, con la intención de distribuir, 100 kilogramos o más de marihuana.
+
+Párrafo: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Mardonio Peguero, alias Mardonio Peguero Batista, alias Cuñado, bajo ninguna circunstancia se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
