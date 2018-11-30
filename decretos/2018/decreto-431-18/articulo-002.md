@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se deroga la disposición contenida en el artículo 5 del Decreto núm. 13-87, del 7 de enero de 1987, en el que se establece la prohibición de la exportación de ámbar, larimar y minerales análogos de uso artesanal que no estén debidamente procesados.
