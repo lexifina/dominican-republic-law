@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se ordena al Ministerio de Energía y Minas a regular, supervisar, autorizar y disponer todo lo relativo a la explotación, extracción, permisología y procesamiento del ámbar y larimar en la República Dominicana, así como su exportación en estado natural o semiprocesado.
