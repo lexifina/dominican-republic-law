@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se autoriza al Ministerio de Energía y Minas a coordinar la realización de los catastros mineros, labores de exploración y evaluación de yacimientos de sustancias minerales existentes a través de la Dirección General de Minería y el Servicio Geológico Nacional.
