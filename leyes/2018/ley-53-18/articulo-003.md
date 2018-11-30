@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre Norge Botello Fernández, las calles Caracas y Monte Cristi, comprendidas entre la calle Rafael Atoa y la Avenida 27 de Febrero de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
