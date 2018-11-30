@@ -1,0 +1,1 @@
+Artículo 4.– Rotulación y tarja. Se ordena al Ayuntamiento del Distrito Nacional la rotulación de las calles Caracas y Monte Cristi, con el nombre de Norge Botello Fernández y la colocación de una tarja con sus datos biográficos.
