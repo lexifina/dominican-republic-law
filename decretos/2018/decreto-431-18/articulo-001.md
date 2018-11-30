@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga la disposición contenida en el artículo 4 del Decreto núm. 13-87, del 7 de enero de 1987, la cual establece que las concesiones de ámbar y larimar sólo podrán favorecer a cooperativas y asociaciones de campesinos de los lugares de depósitos.
