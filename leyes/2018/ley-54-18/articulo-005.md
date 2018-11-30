@@ -1,0 +1,1 @@
+ARTÍCULO 5. Entrada en vigencia. Esta ley entra en vigencia después de su promulgación y publicación según lo establecido en la Constitución de la República y trascurridos los plazos fijados en el Código Civil Dominicano.
