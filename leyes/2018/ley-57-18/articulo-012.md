@@ -1,0 +1,1 @@
+ARTÍCULO 12.- Funciones de la administración forestal. El Ministerio de Medio Ambiente y Recursos Naturales realizará las funciones de la administración forestal del Estado, de conformidad con esta ley, su reglamento y las normas técnicas.

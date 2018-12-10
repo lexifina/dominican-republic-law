@@ -1,0 +1,1 @@
+ARTÍCULO 8.- Programa Nacional de Ordenamiento Forestal. El Programa Nacional de Ordenamiento Forestal constituye el instrumento base de planificación pública y en él se establecen las directrices, líneas estratégicas, programas y acciones relativas a la conservación y el ordenamiento forestal.
