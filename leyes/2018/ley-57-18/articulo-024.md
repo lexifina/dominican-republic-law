@@ -1,0 +1,1 @@
+ARTÍCULO 24.- Autorización para el aprovechamiento de plantaciones forestales. El establecimiento, manejo y aprovechamiento de plantaciones forestales, cualquiera sea su fin, queda sujeto al cumplimiento de los requisitos previstos en esta ley, su reglamento y demás normas sobre la materia, así como al control y supervisión por parte de las autoridades competentes.
