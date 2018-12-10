@@ -1,0 +1,1 @@
+ARTÍCULO 71.- Confiscación y subasta. Todo producto forestal que por sentencia de un tribunal competente se declare que ha sido obtenido ilegalmente, será confiscado y subastado públicamente en favor del Ministerio de Medio Ambiente y Recursos Naturales.
