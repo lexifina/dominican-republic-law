@@ -1,0 +1,1 @@
+ARTÍCULO 6.- Política forestal nacional. La política forestal es el conjunto de elementos legitimados en el sistema de gobierno que orientan las actuaciones de la administración pública en la gestión forestal y donde se establecen las prioridades, objetivos, estrategias y metas de alcance nacional, dirigidos al manejo forestal sostenible.
