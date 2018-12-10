@@ -1,0 +1,1 @@
+ARTÍCULO 1.- Objeto. El objeto de la presente ley es regular y fomentar el manejo forestal sostenible de los bosques, procurando su conservación, aprovechamiento, producción, industrialización y comercialización, así como la protección de otros recursos naturales que formen parte de sus ecosistemas, manteniendo su biodiversidad y capacidad de regeneración.
