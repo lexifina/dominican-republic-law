@@ -1,0 +1,1 @@
+ARTÍCULO 10.- Normas técnicas forestales. Las normas técnicas forestales se dictarán mediante resolución para regular aspectos específicos de la gestión forestal, incluida la adopción de medidas orientadas a la conservación, uso y aprovechamiento sostenible del patrimonio forestal.
