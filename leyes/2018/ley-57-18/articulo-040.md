@@ -1,0 +1,1 @@
+ARTÍCULO 40.- Servicio Nacional de Guardabosques. El Ministerio de Medio Ambiente y Recursos Naturales, de conformidad con las funciones establecidas en la presente ley, atinentes a la protección, control y vigilancia del patrimonio forestal nacional, conformará un Servicio Nacional de Guardabosques Especializado.
