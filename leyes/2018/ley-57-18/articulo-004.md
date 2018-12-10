@@ -1,0 +1,22 @@
+ARTÍCULO 4.- Definiciones. Para los fines de la presente ley y su reglamento, se entenderá por:
+1) Aprovechamiento forestal: Extracción de productos o subproductos del bosque, realizado en forma ordenada, aplicando técnicas silviculturales que garanticen su sostenibilidad.
+2) Bosques: Es un ecosistema natural o intervenido, con una superficie mínima de cero punto cinco hectáreas, equivalente a ocho tareas, con cobertura arbórea que supera el cuarenta por ciento de dicha superficie y árboles y arbustos con potencial para alcanzar una altura mínima de cinco metros en su madurez.
+3) Carta de ruta: Documento expedido por la autoridad competente, que ampara los productos forestales que se transportan desde una finca forestal a un centro de industrialización o comercialización, también puede ir destinado a un usuario final o almacén.
+4) Conduce: Documento expedido por el propietario del bosque o de la plantación, que ampara los productos forestales que se transportan desde una finca forestal a un centro de industrialización o comercialización del titular del aprovechamiento o bien a la oficina del Ministerio de Medio Ambiente y Recursos Naturales más cercana, para la obtención de la carta de ruta.
+5) Desbroce: Eliminación de la vegetación existente en un predio.
+6) Desmonte: Eliminación de los árboles y arbustos presente en un predio.
+7) Ecosistema forestal: Es el conjunto funcional de recursos forestales (fauna, flora, suelos, recursos hídricos) y su interacción entre sí y con el ambiente, en un espacio y tiempo determinados.
+
+8) Incendio forestal: Es un fuego que se produce en bosques naturales o plantados, ocasionado por la acción del ser humano o por la naturaleza y que avanza sin ningún control, causando daños ecológicos y climáticos en el ámbito forestal y económico y social en el hábitat de las personas.
+9) Incentivos forestales: Son todos aquellos estímulos que se auxilia el Estado para promover la reforestación, el manejo sostenible del bosque natural y el procesamiento e industrialización de los bienes forestales.
+10) Industria forestal: Es toda actividad de procesamiento que utiliza como materia prima principal, productos y subproductos que tienen su origen en el bosque, para incorporarle valor agregado, mediante su transformación.
+11) Manejo forestal sostenible: Sistema de ordenamiento forestal cuya finalidad es obtener sosteniblemente de los bosques un conjunto específico de funciones en una cierta área.
+12) Plantación forestal: Área cubierta de especies forestales plantadas que han superado la etapa de establecimiento y pueden convertirse en bosques plantados, bosques mixtos, o simplemente en hileras, bloques o cualquier dimensión superficial con árboles plantados.
+13) Plan de manejo forestal: Es el documento técnico que cumple con los requisitos de la presente ley, el cual contiene el conjunto de acciones y procedimientos que tiene por objeto el ordenamiento de un predio para el logro del manejo forestal sostenible, y que incluye las actividades de cultivo, protección, conservación, restauración y aprovechamiento de los recursos, de tal manera que se respete la integridad funcional y las capacidades de carga de los ecosistemas de los que forma parte.
+14) Regente forestal: Profesional forestal o afín acreditado por el Ministerio de Medio Ambiente y Recursos Naturales para que, de conformidad con esta ley y su reglamento, asuma la responsabilidad de elaborar, supervisar y garantizar la correcta ejecución de los proyectos forestales aprobados por la autoridad competente.
+15) Servicios ambientales: Los que brinda el bosque natural, las plantaciones forestales y otros ecosistemas que inciden directamente en la protección y mejoramiento del ambiente y calidad de vida de la sociedad en general. Son los siguientes: Protección del suelo, regulación del régimen hídrico, protección de la biodiversidad, mantenimiento del paisaje y mitigación de emisiones de gases de efecto invernadero.
+16) Terrenos de aptitud forestal: Aquellos que no estando cubiertos por vegetación forestal, por sus condiciones de clima, suelo y topografía, puedan
+
+incorporarse al uso forestal, excluyendo los situados en áreas urbanas y los que, sin sufrir degradación permanente, puedan ser utilizados en agricultura y ganadería.
+17) La lista roja de plantas vasculares: Instrumento básico para planificar y ejecutar acciones específicas.
+CAPÍTULO II DE LOS INSTRUMENTOS

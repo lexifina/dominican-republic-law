@@ -1,0 +1,1 @@
+ARTÍCULO 32.- Uso y aprovechamiento de los productos forestales. Para el uso y aprovechamiento forestal se requiere autorización del Ministerio de Medio Ambiente y Recursos Naturales; en el reglamento de esta ley se establecen las categorías y los procedimientos de dichas autorizaciones.
