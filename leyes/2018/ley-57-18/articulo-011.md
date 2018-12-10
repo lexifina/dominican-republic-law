@@ -1,0 +1,2 @@
+ARTÍCULO 11.- Planes de manejo forestal. Los planes de manejo forestal son instrumentos que orientan el desarrollo de actividades que impliquen el uso del bosque y el acceso a los bienes y servicios que de él se derivan, bajo criterios de sostenibilidad ambiental, social y económica. La formulación e implementación de los planes de manejo está sujeta a lo previsto en esta ley, su reglamento y las normas técnicas.
+CAPÍTULO III DE LA ADMINISTRACIÓN FORESTAL DEL ESTADO
