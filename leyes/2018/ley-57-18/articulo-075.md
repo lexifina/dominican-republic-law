@@ -1,0 +1,1 @@
+ARTÍCULO 75.- Disposiciones aplicables. La presente ley se aplicará sin perjuicio de las disposiciones establecidas en la Ley No.64-00, que crea la Secretaría de Estado de Medio Ambiente y Recursos Naturales relativas a la materia; la Ley No.202-04; y la Ley No.251-12, que crea el Sistema Nacional de Investigaciones Agropecuarias y Forestales (SINIAF).
