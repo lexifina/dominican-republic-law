@@ -1,0 +1,1 @@
+ARTÍCULO 9.- Inventario forestal nacional. El inventario forestal nacional es el instrumento que permite identificar y registrar las características, condiciones, potencialidades y localización espacial de los ecosistemas forestales. El reglamento de esta ley dispondrá lo referente a su levantamiento y actualización.
