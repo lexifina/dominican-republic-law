@@ -1,0 +1,1 @@
+ARTÍCULO 68.- Complicidad. Se reputa como cómplice toda persona titular de aprovechamiento, propietario, usufructuario, poseedor, contratista, remitente, consignatario, portador, transportador, vendedor y comprador de productos forestales y de sus afines que dé cobijo, ampare o asista a los infractores de la presente ley.
