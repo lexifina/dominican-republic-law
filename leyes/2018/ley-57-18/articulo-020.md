@@ -1,0 +1,1 @@
+ARTÍCULO 20.- Protección especial. Son objeto de protección especial los árboles fuera del bosque que por sus características sean calificados como árboles o rodales semilleros y, en consecuencia, su aprovechamiento queda sujeto a las medidas que al respecto establezca el reglamento de esta ley.

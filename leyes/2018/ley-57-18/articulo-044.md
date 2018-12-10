@@ -1,0 +1,1 @@
+ARTÍCULO 44.- Obligación de reportar incendios. Las empresas e instituciones dedicadas a los servicios de transporte aéreo, marítimo y terrestre y el público en general reportarán al Ministerio de Medio Ambiente y Recursos Naturales, y a las autoridades de puertos o aeropuertos, cualquier conato o incendio detectado.
