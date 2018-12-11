@@ -1,0 +1,3 @@
+ARTÍCULO 46.- Adopción de medidas para prevención de incendios. Las instituciones públicas o privadas que transporten o almacenen combustibles fósiles en terrenos forestales, así como las que instalen y administren redes de transmisión eléctrica a través de los bosques dominicanos, están obligadas a tomar las precauciones adecuadas para prevenir los incendios en dichas zonas, de acuerdo con lo establecido en el reglamento de esta ley.
+
+PÁRRAFO.- En caso de que estas empresas provoquen un incendio forestal, deberán asumir los costos de extinción, así como resarcir los daños provocados, de acuerdo con lo establecido en el reglamento de esta ley.
