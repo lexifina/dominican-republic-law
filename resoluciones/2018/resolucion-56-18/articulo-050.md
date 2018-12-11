@@ -1,0 +1,1 @@
+ARTÍCULO 50.- Importación de material genético. La importación de material genético de especies forestales deberá contar con la aprobación del Ministerio de Medio Ambiente y Recursos Naturales, además de cumplir con los requerimientos del Departamento de Sanidad Vegetal del Ministerio de Agricultura.
