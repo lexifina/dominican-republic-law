@@ -1,0 +1,1 @@
+ARTÍCULO 51.- Control del uso del transporte. El Ministerio de Medio Ambiente y Recursos Naturales regulará el uso y transporte de material vegetal y de sustratos, a fin de evitar la propagación de plagas y enfermedades.
