@@ -1,0 +1,1 @@
+ARTÍCULO 36.- Incautación de los productos forestales. Todos los productos y subproductos forestales transportados, que de acuerdo a esta ley no estén provistos de la documentación correspondiente, en el momento de su inspección y cuya procedencia legal no pueda ser demostrada, serán incautados por la autoridad correspondiente, quien iniciará el procedimiento sancionador.
