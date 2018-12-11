@@ -1,0 +1,1 @@
+ARTÍCULO 29.- Uso de los recursos forestales de carácter público o privado. El uso de los recursos forestales públicos o privados se hará con apego a lo establecido en esta ley, su reglamento y las normas técnicas forestales.
