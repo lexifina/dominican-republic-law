@@ -1,0 +1,3 @@
+ARTÍCULO 49.- Trabajos de sanidad forestal. Los trabajos de sanidad forestal, incluidos los cortes de saneamiento, serán ejecutados por los propietarios o usufructuarios de terrenos forestales, bajo la supervisión del Ministerio de Medio Ambiente y Recursos Naturales. En caso de no efectuarlos, este último los ejecutará y deducirá de los ingresos de dichos cortes los costos incurridos.
+
+PÁRRAFO.- El Ministerio de Medio Ambiente y Recursos Naturales determinará qué productos de las cortas de saneamiento deberán destruirse o aprovecharse, quedando a beneficio del propietario los excedentes si los hubiere.
