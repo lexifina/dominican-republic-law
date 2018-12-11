@@ -1,0 +1,1 @@
+ARTÍCULO 33.- Autorización para aprovechamiento de productos forestales no madereros. Las autorizaciones para el aprovechamiento de los productos forestales no madereros deberán ajustarse a los principios del manejo forestal sostenible, de forma tal que no se afecte la supervivencia de las especies manejadas.
