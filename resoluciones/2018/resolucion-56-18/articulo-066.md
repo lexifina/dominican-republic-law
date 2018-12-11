@@ -1,0 +1,1 @@
+ARTÍCULO 66.- Incautación y decomiso. La autoridad judicial y administrativa competente, además de las sanciones establecidas en la presente ley, podrá disponer la incautación y decomiso de los productos forestales, maquinarías, equipos y vehículos de transporte que provengan de la violación cometida o fueran utilizados en la perpetración del hecho delictuoso.
