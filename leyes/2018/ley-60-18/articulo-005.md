@@ -1,0 +1,1 @@
+Artículo 5.- Celebración de actos. Los ayuntamientos de los distintos municipios y del Distrito Nacional celebrarán actos alusivos al Día Nacional de las Juntas de Vecinos y Organizaciones Comunitarias.
