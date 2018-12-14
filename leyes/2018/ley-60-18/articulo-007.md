@@ -1,0 +1,1 @@
+Artículo 7.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en el Presupuesto General del Estado, en el capítulo correspondiente a los ayuntamientos, a partir del año fiscal siguiente a la entrada en vigencia de esta ley.
