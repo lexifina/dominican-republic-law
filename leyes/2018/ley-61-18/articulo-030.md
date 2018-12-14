@@ -1,0 +1,3 @@
+Artículo 30.- Los Ingresos de Captación Directa de los ministerios y sus dependencias, referidos en el Cuadro No. 5 del artículo anterior, así como los gastos que se realicen con los mismos, serán individualizados en el Presupuesto del Gobierno Central de 2019, mediante fuentes específicas creadas para dicho propósito y de acuerdo a la estructura presupuestaria aprobada para las respectivas instituciones.
+
+Párrafo: Los Ingresos de Captación Directa establecidos en el artículo 29 de la presente ley, así como los gastos que se ejecuten con los mismos, se regirán por el marco legal establecido en la Ley Orgánica de Presupuesto para el Sector Público, No. 423-06, de fecha 17 de noviembre 2006.
