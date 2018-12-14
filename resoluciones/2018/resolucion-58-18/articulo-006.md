@@ -1,0 +1,5 @@
+Artículo 6 De los Documentos Provisionales
+
+1. Los nacionales del Estado de una Parte en caso de expiración, extravío, robo o deterioro de sus pasaportes durante su permanencia en el territorio del Estado de la otra Parte, pueden abandonar el territorio de ese Estado con los pasaportes nuevos o con los documentos provisionales que certifican la identidad y aseguran el derecho de regresar al Estado de su nacionalidad, otorgados por la representación diplomática u oficina consular del Estado de su nacionalidad, sin necesidad de obtener el permiso por parte de los órganos competentes del Estado de permanencia.
+
+2. Los nacionales del Estado de una Parte que no puedan salir del territorio del listado de la otra Parte durante el plazo indicado en el Artículo 1 del presente Acuerdo por causa de circunstancias de fuerza mayor, desastre, enfermedad, etc., tendrán que acudir a los órganos competentes del Estado de permanencia, en concordancia con su respectiva legislación, a solicitar la prolongación de la permanencia en su territorio durante el tiempo necesario para abandonar el territorio de este Estado.
