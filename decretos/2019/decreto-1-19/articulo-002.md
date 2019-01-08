@@ -1,0 +1,1 @@
+Artículo 2. Ámbito de aplicación. Las disposiciones del presente Reglamento aplican sobre todas las personas naturales o jurídicas que tengan como finalidad primordial la enseñanza de los programas académicos que deben completar los aspirantes a obtener una licencia provisional o definitiva para la conducción de las distintas categorías de vehículos y para la circulación vial.
