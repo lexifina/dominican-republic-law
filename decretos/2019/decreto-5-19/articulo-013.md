@@ -1,0 +1,3 @@
+Artículo 13. ITV extraordinarias. Además de las inspecciones ordinarias periódicas obligatorias, podrán ser requeridas tantas inspecciones técnicas extraordinarias como se considere necesario, siempre que se tenga fundada sospecha de que el vehículo pueda comprometer la seguridad vial como consecuencia de no reunir las condiciones técnicas exigibles para permitir su circulación en condiciones de seguridad.
+
+Párrafo. Cuando se exija la práctica de una ITV extraordinaria, esta se limitará a los sistemas del vehículo sobre los que se tenga fundada sospecha de que no operan correctamente y estarán exentas de pago de tarifa si finalmente no se apreciaran deficiencias en el vehículo.
