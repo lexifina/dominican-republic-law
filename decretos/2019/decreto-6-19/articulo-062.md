@@ -1,0 +1,1 @@
+Artículo 62. La pérdida de vigencia de la licencia o autorización de conducir por las causas indicadas en la Ley núm. 63-17 y en ese Reglamento, llevará consigo la de cualquier otro certificado, autorización administrativa o documento cuyo otorgamiento dependa de la vigencia de la categoría o las categorías de la licencia o autorización de conducir.

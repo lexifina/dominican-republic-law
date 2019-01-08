@@ -1,0 +1,1 @@
+Artículo 23. La vigencia de las licencias y autorizaciones estará condicionada a que su titular no haya perdido totalmente la asignación inicial de puntos a partir de la aplicación del Sistema de Licencia por Puntos que se recogerán en el Reglamento sobre el Sistema de Puntos de la Licencia de Conducir y a que este mantenga los requisitos exigidos para su otorgamiento.
