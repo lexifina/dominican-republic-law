@@ -1,0 +1,7 @@
+Artículo 27. Información, campañas de comunicación y publicidad orientadas a la concientización. El INTRANT, en coordinación con la ENEVIAL, diseñará campañas de concienciación y sensibilización masiva de la ciudadanía, sobre los principales factores de riesgo que conducen a los accidentes de tránsito, así como sus consecuencias. Complementariamente, se desarrollarán campañas para la promoción del transporte público y el fomento de la movilidad saludable.
+
+Párrafo I. Serán utilizados recursos como comunicados en los medios de comunicación social, paneles de información en ciudad o en autopistas, folletos informativos, cartelería, vídeos y spots, programas televisivos, debates, concursos, obras de teatro, entre otros, siempre de acuerdo con los principios del marketing social y, consecuentemente, teniendo en cuenta el público adoptante, es decir, considerando las características de los destinatarios específicos a quienes van dirigidas estas campañas informativas.
+
+Párrafo II. En concordancia con los soportes y tecnologías aludidas en los principios del presente Reglamento y de algunos de sus artículos, se promoverá especialmente el uso de las redes sociales y la promoción del marketing viral.
+
+Párrafo III. Para algunos efectos se considerarán a las “campañas de control” realizadas por los agentes de tránsito como campañas de comunicación a la población, y, por lo tanto, se regirán por algunos de los principios establecidos en este Reglamento y normativas técnicas derivadas.
