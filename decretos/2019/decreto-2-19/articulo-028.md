@@ -1,0 +1,3 @@
+Artículo 28. Competencias para el diseño e implementación de campañas de concientización. Las competencias para el diseño e implementación de campañas serán exclusivas del INTRANT. Cualquier campaña de iniciativa privada que quiera tener el aval o respaldo del INTRANT, deberá someterse previamente a la evaluación de los técnicos del INTRANT, o de las personas e instituciones en las este delegue, quienes informarán sobre su conveniencia y adecuación, y en su caso, sugerirán los cambios que se deberían realizar sobre la misma.
+
+Párrafo. Los requisitos y el procedimiento para solicitar el consentimiento del INTRANT serán desarrollados por la Normativa Técnica sobre la Información, las Campañas Comunicación y Publicidad derivada de este Reglamento.
