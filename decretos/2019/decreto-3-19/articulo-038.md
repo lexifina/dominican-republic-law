@@ -1,0 +1,3 @@
+Artículo 38. Exploración oftalmológica. Tras la anamnesis se procederá a la exploración oftalmológica en la que se determinará la capacidad visual y el riesgo vial en diferentes situaciones deficitarias del conductor a través de la medición y valoración de una serie de variables, tales como la agudeza visual a distancia, la agudeza visual cercana, dioptrías, campo visual, sensibilidad al contraste, capacidad de visión tras deslumbramiento y
+
+capacidad de recuperación al mismo, visión mesópica, motilidad ocular extrínseca, estereoscopia, visión del color, exploración del segmento anterior del ojo, oftalmoscopia directa, presión intraocular y potencia de cristales correctores.

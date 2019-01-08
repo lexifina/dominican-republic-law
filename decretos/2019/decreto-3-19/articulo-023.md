@@ -1,0 +1,3 @@
+Artículo 23. En caso de haber recibido notificación de un facultativo externo de atención primaria o secundaria que acredite la presencia de alguna patología que interfiriese en la conducción, el CEMECO podrá requerir para expedir el certificado de aptitud psicofísica con resultado favorable, un informe que indique que la patología está siendo controlada y que la situación funcional del paciente-conductor en el momento de efectuar la revisión es adecuada para conducir.
+
+Párrafo. El facultativo que habitualmente trate al paciente del CEMECO hará referencia en el informe médico al tratamiento prescrito, para confirmar la posible interferencia del mismo en las capacidades para la conducción.
