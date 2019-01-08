@@ -1,0 +1,1 @@
+Artículo 14. ITV previa a la matriculación. La expedición de placas de matriculación requerirá una ITV previa que consistirá en la comprobación de las características reglamentarias y legales del vehículo que le hacen apto para circular en las vías públicas del territorio de la República Dominicana.
