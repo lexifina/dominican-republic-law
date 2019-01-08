@@ -1,0 +1,1 @@
+Artículo 33. Cursos de recuperación de puntos. Los cursos de recuperación de puntos tienen por objeto la sensibilización, reeducación vial y cambio de actitudes cuyo fin es modificar la actitud en la circulación vial de los conductores sancionados por la comisión de infracciones que conlleven la pérdida de puntos.

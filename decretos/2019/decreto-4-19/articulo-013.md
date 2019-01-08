@@ -1,0 +1,3 @@
+Artículo 13. Sistema de puntos para los conductores profesionales. El Sistema de Puntos de la Licencia de Conducir contará con requerimientos específicos para los conductores profesionales en reconocimiento de sus especiales circunstancias, únicamente a los efectos de su recuperación, no en cuanto a la comisión de infracciones.
+
+Párrafo. Los plazos para poder obtener de nuevo los puntos perdidos o para poder realizar un curso de sensibilización y reeducación vial que les permita recuperar parcialmente puntos, se recogen en el Reglamento de Licencias y la Normativa Técnica sobre las Pruebas a realizar para obtener las Licencias y Autorizaciones para Conducir derivada del mismo.
