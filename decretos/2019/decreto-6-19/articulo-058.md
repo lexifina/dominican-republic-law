@@ -1,0 +1,3 @@
+Artículo 58. La declaración de suspensión y recuperación de vigencia de la licencia de conducir por la pérdida total de los puntos asignados. El INTRANT podrá suspender la licencia de conducir cuando su titular haya agotado los puntos acreditados por el Reglamento sobre el sistema de puntos de la licencia de conducir. La suspensión será por un período de hasta un (1) año, salvo en caso de reincidencia, por lo cual la suspensión operará por un plazo de dos (2) años.
+
+Párrafo. El INTRANT, a través de su Dirección Ejecutiva, es la institución competente para declarar la pérdida de vigencia de la licencia de conducir por la pérdida total de los puntos, o su reincidencia.

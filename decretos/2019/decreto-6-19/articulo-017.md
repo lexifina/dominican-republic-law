@@ -1,0 +1,1 @@
+Artículo 17. Variación de datos. Cualquier variación de los datos que figuran en la licencia o autorización de conducir, como la del domicilio de su titular entre otros, deberá ser comunicada al INTRANT dentro del plazo de quince (15) días, contados desde la fecha en que se produzca el cambio. Dará lugar a la emisión de una licencia con los datos correctos.
