@@ -1,0 +1,1 @@
+Artículo 2. Ámbito de aplicación. Las disposiciones del presente Reglamento aplican a todos los vehículos de motor que circulen en las vías públicas de la República Dominicana, a las estaciones privadas autorizadas a su inspección técnica y al Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT).
