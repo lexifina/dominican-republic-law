@@ -1,0 +1,1 @@
+Artículo 38. ITV favorable. Todos los vehículos que hayan superado favorablemente la ITV, de acuerdo a los criterios recogidos en la Normativa Técnica sobre las condiciones vehiculares requeridas para la circulación, deberán en un lugar visible del parabrisas delantero el marbete de inspección técnica-vehicular, tal como se determina en el artículo 7 de este Reglamento.
