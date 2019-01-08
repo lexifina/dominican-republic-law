@@ -1,0 +1,1 @@
+Artículo 17. Infracciones fijadas para el sistema por puntos. El Sistema de Puntos de la Licencia de Conducir tendrá en cuenta, entre otras, las infracciones fijadas en la Ley núm. 63-17 y sus normativas técnicas derivadas, especialmente la Normativa Técnica sobre Infracciones que Reducen Puntos.
