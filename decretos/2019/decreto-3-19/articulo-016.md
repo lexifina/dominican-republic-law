@@ -1,0 +1,1 @@
+Artículo 16. Los facultativos que intervienen en el procedimiento exploratorio se contemplan en tres áreas: medicina general, medicina oftalmológica y psicología. Del dictamen final sobre las evaluaciones realizadas, que firmará el director del CEMECO, dependerá el dictamen parcial favorable por parte de cada uno de estos tres profesionales.
