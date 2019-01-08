@@ -1,0 +1,1 @@
+Artículo 44. Aptitudes psicomotoras. Las aptitudes psicomotoras requeridas varían en función de la categoría de la licencia a la que se aspire, como se establece en la Normativa Técnica sobre las aptitudes psicofísicas para la conducción.
