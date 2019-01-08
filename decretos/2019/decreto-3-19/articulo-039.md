@@ -1,0 +1,1 @@
+Artículo 39. Anamnesis médica general. Se realizará una anamnesis médica general de forma estructurada, sencilla y básica por parte del facultativo correspondiente para conocer el estado de salud general del conductor. Si está siendo tratado por un especialista, se determinará la patología que padece o si se debe a un control rutinario y preventivo.
