@@ -1,0 +1,1 @@
+Artículo 11. Para obtener un permiso de aprendizaje, además de aprobar el examen teórico, el aspirante tendrá que certificar que ha asistido a los cursos de formación preceptiva, que se recogerá en la Normativa técnica sobre las pruebas a realizar para obtener las Licencias y autorizaciones para conducir y en la Normativa técnica sobre la enseñanza de la conducción.
