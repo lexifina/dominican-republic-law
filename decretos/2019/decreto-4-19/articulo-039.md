@@ -1,0 +1,1 @@
+Artículo 39. El INTRANT junto a la Procuraduría General de la República informará de manera progresiva la implementación de esta medida, recurriendo si fuera necesario a los medios de comunicación masivos para llegar a toda la población, desde el momento de entrada en vigor de este Reglamento.
