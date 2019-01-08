@@ -1,0 +1,1 @@
+Artículo 33. En la licencia de conducir dominicana, expedida como consecuencia del canje, así como en las sucesivas prórrogas, duplicados o cualquier otro trámite que se realice con ésta, se hará constar la circunstancia de que procede del canje de otra licencia de conducir expedida en otro Estado.
