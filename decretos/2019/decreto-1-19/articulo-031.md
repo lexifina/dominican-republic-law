@@ -1,0 +1,3 @@
+Artículo 31. Circuitos o pistas de práctica. Las escuelas de conductores podrán realizar las prácticas de maniobras o destrezas en circuito cerrado en un terreno de su propiedad o arrendado, o de forma compartida con otra escuela o agrupación de escuelas, de acuerdo con el artículo 16 del presente Reglamento.
+
+Párrafo I. Sin menosprecio de lo que establezca la normativa general vigente, las referidas instalaciones deberán estar debidamente acondicionadas para la realización de las maniobras y reunir las características necesarias para que no haya peligro al realizar la práctica simultáneamente por varios alumnos.
