@@ -1,0 +1,1 @@
+Artículo 30. Evaluación de conductores para recuperación de puntos. El objeto de la evaluación de conductores para la recuperación de puntos se lleva a cabo fundamentalmente para valorar las circunstancias y motivos de su reincidencia, diagnosticando si el conductor sufre alguna patología y si posee un conjunto de capacidades que le habilitan para conducir.

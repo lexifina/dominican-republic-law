@@ -1,0 +1,1 @@
+Artículo 8. Se contempla así la suspensión de la vigencia o la revocación de la licencia o autorización de conducir como consecuencia de la reducción total de los puntos asignados, como consecuencia de las sanciones impuestas al conductor recogidas en la Normativa Técnica sobre infracciones que reducen puntos.
