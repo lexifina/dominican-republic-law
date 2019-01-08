@@ -1,0 +1,1 @@
+Artículo 21. Cuando la ITV se realice en una fecha anterior al vencimiento del año en que se produzca un cambio de frecuencia, el nuevo plazo o frecuencia se computará a partir de la fecha en que se produjo la última ITV.
