@@ -1,0 +1,1 @@
+Artículo 9. Regulación de los CEMECO. Las licencias para la operación de los CEMECO podrán ser concedidas por el INTRANT a personas físicas o jurídicas que tengan la capacidad de realizar las actividades que se les atribuye de conformidad con las normas exigibles y que serán reguladas en la Normativa Técnica de Centros Médicos de Evaluación Psicofísica de Conductores.
