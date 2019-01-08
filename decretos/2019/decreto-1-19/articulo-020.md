@@ -1,0 +1,3 @@
+Artículo 20. Director. El director de una escuela de conductores debe de cumplir con los requisitos establecidos en el artículo 19 del presente Reglamento, así como su derivada Normativa técnica para el desarrollo de las escuelas de conductores. Su nombre debe figurar en la petición inicial de autorización de apertura de la escuela o en la petición de modificación y como figure inscrito en el Registro de Escuelas de Conductores existente en el INTRANT.
+
+Párrafo. El personal directivo es el encargado de planificar, programar, ordenar, dirigir y controlar de forma asidua y continuada la enseñanza y el desarrollo de la actividad docente de la escuela de conductores.
