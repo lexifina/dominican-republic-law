@@ -1,0 +1,5 @@
+Artículo 25. Informe con resultado apto. Este informe debe indicar que el interesado no padece alguna enfermedad o deficiencia que le impida obtener o renovar una de las categorías de licencia o autorización de conducir, motivando que la persona interesada es considerada física y psicológicamente apta para conducir un vehículo de motor en las vías públicas de circulación.
+
+Párrafo I. Si existiese informe de un facultativo de atención primaria o secundaria contrario al informe del CEMECO, este, en calidad de órgano habilitado por el INTRANT, podrá ordenar cualquier medida complementaria que considere oportuna.
+
+Párrafo II. Cualquier enfermedad o deficiencia que, a juicio de cualquier facultativo de atención primaria o secundaria, pudiera afectar a la conducción de forma temporal o permanente deberá ser comunicada al CEMECO de inmediato, el cual, a pesar de que pudiera tener un informe favorable, podrá no emitir el certificado de aptitud psicofísica requerido para la obtención, renovación o recuperación de la licencia o autorización de conducir, o emitir las condiciones restrictivas pertinentes.
