@@ -1,0 +1,1 @@
+Artículo 40. El INTRANT determinará las escuelas y organismos militares y policiales que podrán otorgar una autorización especial para conducir vehículos que transporten mercancías peligrosas, sin perjuicio de la licencia de conducir expedida por el INTRANT, correspondiente a la categoría del vehículo en que se transportará la carga peligrosa.
