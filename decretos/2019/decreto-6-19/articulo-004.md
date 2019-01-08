@@ -1,0 +1,1 @@
+Artículo 4. Autoridad competente. El Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) es el organismo encargado de expedir las licencias y autorizaciones de conducir, en virtud del numeral 13 del artículo 9 de la Ley núm. 63-17, de Movilidad, Transporte Terrestre, Tránsito y Seguridad Vial de la República Dominicana.
