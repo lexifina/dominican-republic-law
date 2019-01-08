@@ -1,0 +1,5 @@
+Artículo 38. La duración, distribución temporal y contenidos de los cursos de sensibilización, reeducación vial y cambio de actitudes para la recuperación parcial o total de puntos, se recogerá en la Normativa Técnica sobre los Cursos de Sensibilización, Reeducación Vial y Cambio de Actitudes para los Titulares de una Licencia o Autorización de Conducir derivada de este Reglamento, y serán específicos para atender a variables tales como el tipo de infracciones que han conllevado la pérdida de puntos, así como el correspondiente informe de evaluación realizado por el centro médico autorizado.
+
+Párrafo. El costo de los cursos de sensibilización, reeducación vial y cambio de actitudes, con independencia de su tipología, correrá a cargo del interesado. La tarifa de los cursos será fija para todos los participantes y establecida por parte del INTRANT. En todo caso, la tarifa de los cursos no será menor del doble del importe de la licencia o autorización de conducir de mayor monto, en el caso de la recuperación parcial de puntos, y del triple en el caso de la recuperación total de puntos.
+
+TÍTULO VII DISPOSICIONES TRANSITORIAS
