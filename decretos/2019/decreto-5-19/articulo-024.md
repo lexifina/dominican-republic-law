@@ -1,0 +1,1 @@
+Artículo 24. Los conjuntos formados por vehículos que pertenezcan a grupos distintos podrán ser inspeccionados conjunta o separadamente, como por ejemplo, cabezas tractoras y semirremolques o automóviles y caravanas remolcadas.
