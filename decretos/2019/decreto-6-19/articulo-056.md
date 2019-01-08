@@ -1,0 +1,1 @@
+Artículo 56. Cuando la carencia del requisito exigido permita al titular de la licencia conducir con adaptaciones, restricciones u otras limitaciones de vehículos o de circulación, le podrá otorgar otra licencia o autorización de carácter extraordinario sujeta a las condiciones restrictivas que, en cada caso, procedan.
