@@ -1,0 +1,3 @@
+Artículo 14. Crédito inicial de puntos. El Sistema de Puntos de la Licencia de Conducir parte de asignar un crédito inicial general de veinte (20) puntos a la licencia o autorización de conducir definitiva, que se pueden ir perdiendo por la comisión de las infracciones que restan puntos, que será establecido en la Normativa Técnica sobre Infracciones que Reducen Puntos derivada de este Reglamento.
+
+Párrafo. En el caso de los conductores noveles, se partirá de un saldo inicial de diez (10) puntos, a modo de licencia condicional. Si se mantienen sin recibir ningún tipo de infracción que reste puntos durante un período de dos (2) años, el crédito ascenderá a quince (15) puntos.
