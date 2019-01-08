@@ -1,0 +1,1 @@
+Artículo 40. Los vehículos tendrán consigo el último informe de inspección al que se refiere el artículo 37, que el conductor deberá mostrar ante los agentes de la autoridad encargados de la vigilancia del tráfico que se lo soliciten.
