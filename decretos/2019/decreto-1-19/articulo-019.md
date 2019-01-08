@@ -1,0 +1,5 @@
+Artículo 19. Requisitos del personal directivo y profesores/instructores. El director y los profesores/instructores de formación vial de una escuela de conductores deberán contar con el certificado de aptitud correspondiente emitido por el INTRANT, de acuerdo con los requisitos que se establezcan en la Normativa Técnicas para la Capacitación, Formación y Educación Vial.
+
+Párrafo I. Un instructor puede ser habilitado para impartir clases teóricas o prácticas. Este deberá ser titular de la licencia o autorización de conducir de la categoría que va a enseñar, con al menos un (1) año de experiencia luego de emitida la licencia, de acuerdo a lo que establezca la Normativa técnica para el desarrollo de las escuelas de conductores.
+
+Párrafo II. Los directores y docentes de las escuelas de conductores serán formados, para fines de habilitación, a través de cursos de formación vial impartidos por el INTRANT a través de la ENEVIAL. El contenido de estos cursos estará establecido en el Reglamento para la capacitación, formación y educación vial y su normativa técnica derivada.
