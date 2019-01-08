@@ -1,0 +1,1 @@
+Artículo 1. Objeto. El presente Reglamento tiene por objeto establecer los criterios, clasificaciones, tipos y restricciones de las licencias de conducir, para implementar y facilitar la aplicación del marco normativo establecido mediante la Ley núm. 63-17, de Movilidad, Transporte Terrestre, Tránsito y Seguridad Vial de la República Dominicana, del 21 de febrero de 2017.
