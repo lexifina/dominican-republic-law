@@ -1,0 +1,3 @@
+Artículo 18. Emisión de duplicados. El INTRANT, previa solicitud en el formulario oficial suscrito por el interesado, podrá expedir un duplicado de la licencia o autorización por las siguientes causas: sustracción, extravío o deterioro de la licencia o autorización de conducir, así como por la variación de los datos a que se refiere el artículo anterior.
+
+Párrafo. El titular de una licencia o autorización de conducir al que se le hubiera expedido duplicado por sustracción o extravío tiene la obligación de devolver el original de este al INTRANT, en caso de encontrarlo. Cuando la expedición del duplicado sea por variación de los datos, el titular está en la obligación de devolver la licencia de conducir que deba ser modificado su contenido.
