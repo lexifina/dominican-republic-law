@@ -1,0 +1,3 @@
+Artículo 5. Objetivo general de la formación vial. La formación vial pretende instaurar las capacidades, conocimientos teóricos y prácticos, habilidades, destrezas y comportamientos requeridos para manejar adecuadamente cualquier tipo de vehículo, lograr establecer en los usuarios conductas y valores viales que favorezcan la convivencia y permitan el tránsito seguro, eficiente y sostenible de todos los ciudadanos, como estrategia preventiva para evitar siniestros y promocionar la salud y la vida.
+
+Párrafo. El objetivo general de la formación integral de los conductores es que estén bien formados y educados, de manera que conozcan las normas y señales, que sepan convivir, comportarse adecuadamente y conducir de forma eficiente, sostenible y segura.
