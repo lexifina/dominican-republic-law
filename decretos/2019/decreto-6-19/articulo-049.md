@@ -1,0 +1,1 @@
+Artículo 49. Declaración de suspensión. La suspensión de la licencia será declarada mediante resolución administrativa dictada por el INTRANT, a través de su Dirección Ejecutiva, de acuerdo con el Reglamento del sistema de puntos de la licencia de conducir vigente. La misma deberá ser notificada a su titular en el plazo máximo de seis (6) meses.
