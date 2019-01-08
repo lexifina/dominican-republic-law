@@ -1,0 +1,1 @@
+Artículo 36. De acuerdo con lo dispuesto en el Convenio Internacional de Ginebras sobre circulación por carretera, del 19 de septiembre de 1949, la licencia internacional autoriza para conducir temporalmente por el territorio de todos los Estados contratantes, con excepción del Estado que la ha expedido.
