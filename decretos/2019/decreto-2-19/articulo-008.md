@@ -1,0 +1,1 @@
+Artículo 8. Alcance y fortalecimiento de la educación vial. La educación vial se extenderá a lo largo de toda la vida y será de especial incidencia al colectivo de niños y jóvenes que estén en la edad escolar, extendiéndose de forma gradual a los niveles de formación de adultos, universidades y colectivos sociales y a la sociedad en su conjunto.
