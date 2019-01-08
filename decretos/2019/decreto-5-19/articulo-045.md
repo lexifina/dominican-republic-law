@@ -1,0 +1,1 @@
+Artículo 45. En todos los casos las razones del informe desfavorable serán informadas al propietario del vehículo en forma de obligación de reparación, razonando cómo la aludida circunstancia podría afectar la seguridad vial, con el objeto de motivar su reparación.
