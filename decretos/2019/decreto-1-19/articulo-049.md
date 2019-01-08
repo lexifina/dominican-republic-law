@@ -1,0 +1,5 @@
+Artículo 49. Procedimiento para la declaración de la pérdida de vigencia. El INTRANT, luego de la verificación de la ausencia o pérdida de alguno de los requisitos exigidos para su otorgamiento y sobre la base de los informes técnicos correspondientes, iniciará el procedimiento de pérdida de la autorización otorgada.
+
+Párrafo I. El INTRANT, mediante resolución debidamente motivada, detallará la relación de los hechos, derechos y circunstancias que fundamenten que la escuela o el titular de la autorización carece o ha perdido algunos de los requisitos que se indican en el apartado anterior, adoptando en los casos procedentes, las medidas precautorias a que se refiere el artículo 50.
+
+Párrafo II. El interesado, dentro del plazo de un (1) mes, contado a partir de la fecha de la notificación de la resolución, deberá demostrar con los documentos justificativos haber corregido los requisitos exigidos. Vencido dicho plazo, el INTRANT emitirá la pérdida de vigencia de la autorización, a no ser que el titular haya solicitado la suspensión, de acuerdo con las disposiciones de este Reglamento.
