@@ -1,0 +1,3 @@
+Artículo 27. Cambios de uso y destino. Cuando el cambio de uso, servicio, dedicación o destino de un vehículo implique que este se vea sometido a una frecuencia de ITV más exigente o implicara alguna modificación técnica del vehículo, deberá realizarse una ITV extraordinaria, anotándose en la tarjeta de ITV el nuevo destino y la nueva fecha de inspección correspondiente a la nueva periodicidad.
+
+Párrafo. Si el cambio de uso, servicio, dedicación o destino del vehículo tiene lugar antes del vencimiento del primer plazo de inspección, y no implica ninguna modificación técnica del vehículo, sólo anotará en la tarjeta ITV el plazo de la primera inspección que le correspondería a la situación más exigente de las dos.
