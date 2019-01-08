@@ -1,0 +1,1 @@
+Artículo 48. Servicio de transporte público. Todos los vehículos destinados a la prestación de servicios de transporte públicos de personas o mercancías verán condicionada la expedición y renovación de sus licencias de actividad a la obtención del marbete de ITV.
