@@ -1,0 +1,1 @@
+Artículo 34. Será permitida y valorada la utilización de herramientas y plataformas digitales que permitan incrementar el tiempo de estudio para la parte teórica de la formación para la obtención de la licencia.
