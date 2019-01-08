@@ -1,0 +1,1 @@
+Artículo 9. La colocación de este distintivo será de carácter obligatorio a efectos de control por parte de los agentes de tránsito y tendrá la misma relevancia que cualquier documento relacionado con el vehículo.

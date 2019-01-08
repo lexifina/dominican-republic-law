@@ -1,0 +1,1 @@
+Artículo 47. Notificación del resultado de la ITV. Cada estación de ITV comunicará al INTRANT el resultado de todas las inspecciones que efectúe. Igualmente, la estación ITV lo comunicará por medios informáticos o tecnológicos, en el día de la inspección, al Registro Nacional de Vehículos de Motor de la República Dominicana.
