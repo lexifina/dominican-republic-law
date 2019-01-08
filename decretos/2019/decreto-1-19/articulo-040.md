@@ -1,0 +1,1 @@
+Artículo 40. Identificación, rotulación y distintivos de las instalaciones. La copia de la autorización de apertura expedida por el INTRANT será colocada en un lugar visible al público. Cuando se produzca alguna modificación que afecte los datos que constan en la misma, será sustituida, luego de entregar el original al INTRANT.
