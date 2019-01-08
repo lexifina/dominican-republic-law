@@ -1,0 +1,1 @@
+Artículo 22. La licencia de conducir expedida vencerá el día del cumpleaños del titular, y su renovación no implicará costos adicionales a los establecidos por el INTRANT, durante el plazo constitutivo de los tres (3) meses precedentes a la fecha de vencimiento.

@@ -1,0 +1,1 @@
+Artículo 19. Para solicitar un duplicado deberán presentarse los documentos que se recogerán en la Normativa técnica sobre las pruebas a realizar para obtener las licencias y autorizaciones para conducir y sus anexos.
