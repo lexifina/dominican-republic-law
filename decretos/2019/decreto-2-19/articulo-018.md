@@ -1,0 +1,13 @@
+Artículo 18. Formación académica de docentes y otros agentes educadores especializados en educación vial. Se establece la obligatoriedad de capacitación de los docentes del sistema educativo y de otros agentes educadores no relacionados con los anteriores que deseen especializarse en materia de educación vial. Dicha formación tendrá un nivel inicial y otro de continuidad. La certificación se otorgará a los interesados mediante la realización y superación de los oportunos cursos de especialización y actualización que se establezcan, pudiendo ser de forma presencial, on line o semipresencial (blendedlearning).
+
+Párrafo I. El objetivo prioritario de esta formación en educación vial, es instruir adecuadamente a los profesionales del ámbito de la educación formal y no formal con el fin de poder aunar criterios y esfuerzos para multiplicar los efectos de una buena educación vial de los escolares en particular y de todos los ciudadanos en general mediante programas debidamente diseñados, implementados y evaluados.
+
+Párrafo II. Dicha capacitación será específica para cada una de las etapas del sistema educativo, teniendo en cuenta las características psicológicas de los destinatarios; los objetivos generales y específicos de educación vial establecidos por la ley, los contenidos o factores de riesgo de mayor incidencia en la siniestralidad conforme a la edad, las capacidades básicas a desarrollar, las emociones, actitudes y valores viales a interiorizar; la metodología, los recursos didácticos y tecnológicos que se precisen; los estándares de evaluación y la propia evaluación procesual, formativa y sumativa.
+
+Párrafo III. La formación para docentes incluirá además apartados concretos de metodologías activas y participativas, dinámica y proyectos de grupo, metodología de talleres, debates, juegos, etcétera.
+
+Párrafo IV. Los docentes también contarán con una formación específica en la aplicación y la utilización de las guías didácticas y recursos educativos mencionados en el artículo 12 del presente Reglamento.
+
+Párrafo V. Se contempla que los docentes que participen en la formación específica de educación vial, en el nivel que sea programado, puedan, además de ser certificados, acogerse a los beneficios que se determinen.
+
+Párrafo VI. Los contenidos, metodología, duración, planificación, procedimiento de evaluación, además de la manera de certificar estos cursos y la acreditación que se haga de los mismos, que dependerá entre otras variables de las horas teóricas, prácticas, presenciales y semipresenciales (blendedlearning) recibidas se recogerán en la Normativa Técnica de Capacitación de Agentes y Profesionales derivada de este Reglamento.
