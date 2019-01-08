@@ -1,0 +1,3 @@
+Artículo 2. Ámbito de aplicación. Las disposiciones del presente Reglamento aplican sobre toda la información, capacitación, formación y educación vial de cualquier ciudadano para la movilidad segura y sostenible. Asimismo, aplica a profesionales que por el desarrollo de su propia actividad y/o su pertenencia a determinadas organizaciones,
+
+instituciones o colectivos sociales, puedan ser entrenados para diseñar, desarrollar y evaluar proyectos, programas y actividades que incrementen el nivel de percepción de riesgos viales y su control, incluida la capacidad para formar a individuos y a otros formadores.
