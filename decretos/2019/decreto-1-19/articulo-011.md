@@ -1,0 +1,1 @@
+Artículo 11. Titularidad. Podrá ser titular de una escuela de conductores cualquier persona natural o jurídica, para cuya apertura y operación se requiere la autorización del INTRANT y su registro en el Registro de Escuelas de Conductores.
