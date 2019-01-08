@@ -1,0 +1,1 @@
+Artículo 2. Ámbito de aplicación. Las disposiciones del presente Reglamento se aplican a los conductores o aspirantes a conductores y a los centros médicos y a los facultativos que realizarán la evaluación para la revisión, examen, comprobación y confirmación del estado de salud de la persona que aspire a conductor o sea conductor, que apoyará al sistema general de salud.
