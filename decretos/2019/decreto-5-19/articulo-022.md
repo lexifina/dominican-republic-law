@@ -1,0 +1,1 @@
+Artículo 22. Una ITV que por cualesquier circunstancia se realice de forma extraordinaria, podrá ser considerada como ITV periódica ordinaria, siempre que la ITV extraordinaria se realice incluyendo todos los procedimientos y comprobaciones exigidos para las inspecciones periódicas obligatorias.
