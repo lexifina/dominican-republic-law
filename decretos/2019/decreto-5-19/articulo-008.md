@@ -1,0 +1,1 @@
+Artículo 8. El marbete se colocará en el ángulo superior derecho del parabrisas frontal por su cara interior. La cara impresa del distintivo será autoadhesiva. Si por cualquier motivo no pudiese colocarse en el ángulo superior derecho del parabrisas, el distintivo se colocará en sitio bien visible del parabrisas frontal.

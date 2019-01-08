@@ -1,0 +1,1 @@
+Artículo 11. En caso de los conductores que hayan perdido por cualquier causa el marbete distintivo, o se haya deteriorado, tendrán que someter nuevamente el vehículo a una ITV para verificar que sus condiciones siguen siendo las mismas que cuando fue emitido. A raíz de esta inspección, podrá ser emitido un duplicado del marbete.

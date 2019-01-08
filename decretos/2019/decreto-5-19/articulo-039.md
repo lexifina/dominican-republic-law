@@ -1,0 +1,1 @@
+Artículo 39. Los conductores que manejen vehículos de motor sin cumplir esta obligación serán sancionados de acuerdo a las disposiciones de la Ley núm. 63-17 y sus reglamentos de aplicación, la cual establece una multa de un (1) salario mínimo del sector público centralizado y la pérdida de los puntos en la licencia determinados por el Reglamento correspondiente.

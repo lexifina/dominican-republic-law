@@ -1,0 +1,1 @@
+Artículo 23. En todos los casos, el plazo de validez de las ITV comenzará a computarse a partir de la fecha en que la inspección haya sido considerada favorable, consignada en el marbete y en la tarjeta de ITV.
