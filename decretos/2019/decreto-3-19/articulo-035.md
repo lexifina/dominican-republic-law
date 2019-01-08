@@ -1,0 +1,1 @@
+Artículo 35. Como punto de partida de la exploración se recogerán los datos sobre el estado psicofísico anterior y actual del conductor, las medicaciones prescritas o las situaciones que puedan afectar a la conducción de acuerdo con la Normativa Técnica sobre las aptitudes psicofísicas para la conducción.
