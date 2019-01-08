@@ -1,0 +1,1 @@
+Artículo 15. El titular de una licencia o autorización de conducir que, tras perder su asignación total de puntos y con ello la vigencia de la misma para conducir, haya obtenido nuevamente la licencia o autorización de conducir, tendrá un nuevo crédito de diez (10) puntos que se irá incrementando en el tiempo y forma que se establece en los numerales anteriores.
