@@ -1,0 +1,1 @@
+Artículo 52. La resolución de suspensión contendrá una relación detallada y debidamente motivada de los hechos y circunstancias que atestigüen que carece de alguno de los requisitos que se indican en el apartado anterior y, si procede, se adoptará la medida de suspensión de la licencia o autorización de conducir.
