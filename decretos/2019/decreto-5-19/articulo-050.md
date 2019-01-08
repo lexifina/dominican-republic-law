@@ -1,0 +1,1 @@
+Artículo 50. Sobre el procedimiento. La inspección técnica-vehicular se desarrollará conforme a un protocolo básico de exploración estructurado que establecido en la Normativa Técnica sobre el protocolo y los instrumentos para realizar la inspección técnica-vehicular.
