@@ -1,0 +1,3 @@
+Artículo 36. Anamnesis o historia clínica. La anamnesis es una de las herramientas básicas de la historia clínica que recoge los antecedentes familiares y patológicos, y los hábitos fisiológicos y tóxicos del paciente. Estará estructurada de forma tal que facilite su correcta interpretación.
+
+Párrafo. Se realizará una anamnesis por cada área de exploración médica general, oftalmológica y psicológica, de forma previa a la exploración. La forma y contenido de las anamnesis se establecen en la Normativa Técnica sobre el protocolo y los instrumentos para realizar la exploración/evaluación de las aptitudes psicofísicas de los conductores.
