@@ -1,0 +1,1 @@
+Artículo 52. Sanciones. Las infracciones a las normas contenidas en este Reglamento o cualquiera disposición establecida por el INTRANT para las escuelas de conductores, serán sancionadas de acuerdo a Ley núm. 63-17.
