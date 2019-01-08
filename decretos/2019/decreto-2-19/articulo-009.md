@@ -1,0 +1,7 @@
+Artículo 9. Integración a la educación vial en el currículo del sistema educativo. La educación vial formará parte del currículo de todos los centros educativos del país en las etapas educativas de preescolar, educación primaria y educación secundaria, además de en la formación profesional. De igual modo, y para cada una de las etapas educativas, mediante la Normativa Técnica para la Capacitación, Formación y Educación Vial derivada de este Reglamento, se determinará el tratamiento pedagógico y didáctico más adecuado y se establecerá, de forma específica los objetivos, contenidos, competencias, actitudes, valores, comportamientos, metodología, recursos didácticos, estándares y criterios de evaluación y el calendario de ejecución correspondiente.
+
+Párrafo I. Asimismo, mediante dicha normativa técnica se determinarán las estrategias para el diseño e implementación gradual de los programas de la educación vial en el proyecto educativo del centro.
+
+Párrafo II. El tratamiento no será dentro de una asignatura específica con carácter propio, sino que se realizará atendiendo a varias posibilidades interactivas, incluyendo la educación vial dentro del área de sociales o de ética y valores, y en el resto de las áreas de forma transversal, interdisciplinar, complementaria y extraescolar.
+
+Párrafo III. De esta forma, la educación vial podrá tener cabida en las programaciones de la acción tutorial, en las programaciones que desarrollen las asociaciones de padres, madres, tutores y amigos de la escuela o bien en talleres, concursos o actividades varias.
