@@ -1,0 +1,1 @@
+Artículo 24. Personal administrativo y de apoyo. Las escuelas podrán contar con el personal administrativo o de otra categoría que consideren apropiados, el cual estará obligado a estar presente en las inspecciones a la escuela en la que trabaje y colaborar en la realización de las mismas.
