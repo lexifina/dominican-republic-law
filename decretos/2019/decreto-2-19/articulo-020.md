@@ -1,0 +1,7 @@
+Artículo 20. Competencia para diseñar, convocar, formar y certificar los cursos para docentes, otros agentes y profesionales. La competencia para formar docentes y otros agentes educadores, de acuerdo con la Ley núm. 63-17, será el INTRANT a través de ENEVIAL, pero en aras de la eficacia del sistema, esta podrá ser facilitada a terceros bajo su supervisión, mediante los oportunos convenios o concesiones, preferentemente en colaboración con determinadas universidades que tengan la cualificación y especialización en la materia, del ámbito nacional o internacional.
+
+Párrafo I. En el caso particular de la formación de los docentes en el ámbito académico, además de lo referido, tendrán necesaria implicación los ministerios de Educación y de Educación Superior, Ciencia y Tecnología (MESCyT).
+
+Párrafo II. Para todos los colectivos citados en el artículo 29 de este Reglamento, se intentará contar con todas las administraciones, instituciones o empresas que tengan alguna competencia y responsabilidad, como pudiera ser el caso de los colegios profesionales.
+
+Párrafo III. Con el fin de unificar criterios y líneas de acción adecuadas a los objetivos, cualquier institución, organismo, empresa o colectivo que desee llevar a cabo proyectos o programas de formación y educación vial, deberán contar con la autorización del INTRANT o de la ENEVIAL. Estos aspectos serán regulados en la Normativa Técnica de Capacitación de Agentes y Profesionales.
