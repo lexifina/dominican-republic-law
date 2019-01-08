@@ -1,0 +1,7 @@
+Artículo 16. Reducción de puntos. El crédito de puntos que tenga un conductor se puede ver reducido progresivamente por cada sanción definitiva en vía administrativa que se le imponga al titular de la licencia o autorización de conducir por la comisión de infracciones de tránsito, de la forma que está establecida en la Normativa Técnica sobre Infracciones que Reducen Puntos.
+
+Párrafo I. Cuando se dé la circunstancia anterior, los puntos que corresponda descontar, de acuerdo con la Normativa Técnica sobre Infracciones que Reducen Puntos, quedarán anotados en el Registro Nacional de Antecedentes de Tránsito y Transporte, quedando constancia en dicho registro del saldo crédito de puntos de que disponga el titular de la licencia o autorización de conducir.
+
+Párrafo II. La autoridad competente que impone la sanción no podrá notificar la pérdida de puntos al Registro Nacional de Antecedentes de Tránsito y Transporte, ni reducirlo de su saldo de puntos, hasta que la sanción sea definitiva, tal y como determina la Ley núm. 6317, aunque podrá reflejarse a título informativo, de manera provisional, sin carácter consolidado, en el Sistema de Consulta del Crédito de Puntos, establecido en el artículo 10 del presente Reglamento, únicamente accesible al titular. Esta información solo será accesible a terceros con el expreso consentimiento del titular, en cumplimiento de la Ley núm. 172-13, sobre Protección de Datos Personales y otras disposiciones legales sobre la materia.
+
+TÍTULO IV DE LAS INFRACCIONES QUE RESTAN PUNTOS
