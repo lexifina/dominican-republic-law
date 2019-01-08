@@ -1,0 +1,5 @@
+Artículo 46. A efectos de la obtención de la licencia de conducir de la categoría 01, las escuelas oficiales a las que se refiere el apartado anterior podrán impartir para sus efectivos militares y policiales y para los colectivos profesionales que en el artículo anterior se detallan, un curso específico teórico y práctico.
+
+Párrafo I. Finalizado el curso, cuando se trate de la obtención de una licencia de conducir de la categoría 01b, las escuelas someterán a quienes lo hubieran superado a la prueba específica de control de aptitudes y comportamientos en circulación en vías abiertas al tráfico general establecidas en la Normativa técnica sobre las pruebas a realizar para obtener las licencias y autorizaciones para conducir, realizada con una motocicleta sin sidecar de las características que se indican en dicha normativa técnica.
+
+Párrafo II. El certificado acreditativo de la superación de esta prueba servirá para la expedición de la correspondiente licencia de conducir por parte del INTRANT. Además, para obtenerla, los aspirantes deberán tener, en todo caso, la edad mínima exigible para la categoría de licencia de que se trate.
