@@ -1,0 +1,1 @@
+Artículo 25. Situaciones especiales. Los vehículos catalogados como históricos y de colección, así como otros tipos de vehículos que, por sus características, no se puedan enmarcar en los grupos definidos en los artículos anteriores, se someterán a inspecciones periódicas en las condiciones específicas que señale el INTRANT.
