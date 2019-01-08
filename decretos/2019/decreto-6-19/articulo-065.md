@@ -1,0 +1,3 @@
+Artículo 65. Entrega de las licencias y autorización de conducir al INTRANT. La suspensión o cancelación de la licencia de conducir y autorización de conducir implica la entrega obligatoria del documento al INTRANT, por el período de la suspensión o a partir de su cancelación.
+
+Párrafo. Cuando la suspensión o cancelación de la licencia sea ordenada por un tribunal, el juez dispondrá su incautación al conductor afectado y la remitirá al INTRANT, conjuntamente con una copia de la sentencia, a fin de no expedir o renovar la licencia por período de tiempo indicado en la sentencia, durante el cual se ordenó la suspensión o cancelación.
