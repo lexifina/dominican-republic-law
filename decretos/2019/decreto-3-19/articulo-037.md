@@ -1,0 +1,3 @@
+Artículo 37. Anamnesis oftalmológica. Se realizará una anamnesis oftalmológica de forma estructurada, sencilla y básica por parte del facultativo correspondiente para conocer el estado general del conductor. Si está siendo controlado por un especialista, se determinará si se debe a una vigilancia por causas patológicas o si tan solo se debe a un control rutinario y preventivo. Esta información dirigirá la exploración oftalmológica hacia aspectos concretos de la visión.
+
+Párrafo. En este documento hará referencia a los tratamientos que debe seguir el conductor debido a un problema ocular, a alguna cirugía a que haya sido sometido o al uso de algún tipo de corrección, tales como gafas o lentillas.
