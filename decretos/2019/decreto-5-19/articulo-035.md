@@ -1,0 +1,1 @@
+Artículo 35. Infraestructura de las estaciones de ITV. Todas las estaciones de ITV autorizadas deberán disponer de los sistemas e instrumentos que se indican en la Normativa Técnica de estaciones de inspección técnica-vehicular para la realización de la inspección/evaluación técnica-vehicular.
