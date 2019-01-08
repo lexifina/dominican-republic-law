@@ -1,0 +1,1 @@
+Artículo 22. Consideraciones complementarias. El CEMECO certificará la aptitud psicofísica del conductor, si el resultado del informe es favorable y no tuviese notificación alguna por parte de otro facultativo médico o psicológico externo, de atención primaria o secundaria, que pudiera variar el resultado del informe.
