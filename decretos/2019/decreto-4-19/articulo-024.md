@@ -1,0 +1,3 @@
+Artículo 24. El conductor que haya perdido puntos y quiera o deba recuperarlos preceptivamente a través de un centro médico autorizado, deberá someterse a una evaluación previa acerca de las circunstancias y motivos de su reincidencia, diagnosticando, entre otras cosas, si padece alguna patología y que está en posesión de un conjunto de capacidades que le habilitan para conducir.
+
+Párrafo. En el caso de padecer una patología, esta deberá ser tratada previamente antes de continuar con el resto del procedimiento pertinente en los cursos de recuperación. Asimismo, el resultado de la evaluación será notificado y utilizado para la particularización de los cursos que vaya a realizar.
