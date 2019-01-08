@@ -1,0 +1,3 @@
+Artículo 25. Unidad de experimentación de capacitación, formación y educación vial de INTRANT/ENEVIAL. El INTRANT, con la coordinación de la ENEVIAL y con el concurso del Observatorio Permanente de Seguridad Vial (OPSV), creará una Unidad de Experimentación en materia de capacitación, formación y educación en la que se incluirán algunos de los elementos de su Centro de Capacitación, incluido un PIT experimental.
+
+Párrafo. El objeto del mencionado Centro será experimentar la aplicación de programas, recursos y herramientas, con el objeto de evaluar el potencial de la eficacia de las mismas, mediante distintas metodologías, antes de que sean extendidas al conjunto de la población de referencia, con los ajustes derivados que se estimen necesarios.
