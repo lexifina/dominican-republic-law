@@ -1,0 +1,1 @@
+Artículo 29. Cuando el interesado haya realizado las oportunas reparaciones solicitará una ITV extraordinaria que le permita recuperar el marbete de la ITV y el resto de la documentación. Esta ITV extraordinaria, si se realiza dentro de la vigencia del período de revisión, no tendrá coste económico alguno.
