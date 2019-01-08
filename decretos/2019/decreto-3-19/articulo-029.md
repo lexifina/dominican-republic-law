@@ -1,0 +1,3 @@
+Artículo 29. Desacuerdo con informes de aptitud psicofísica. Los informes emitidos con resultado no apto podrán ser verificados, en todo caso, a petición de la persona interesada, bien a su costa, a través de una segunda evaluación en el mismo u otro CEMECO autorizado para verificar las aptitudes psicofísicas de los aspirantes a conductores, o bien directamente ante la autoridad sanitaria territorial correspondiente.
+
+Párrafo. El interesado podrá aportar cuantos informes o certificados médicos o psicológicos estime conveniente, a fin de acreditar la aptitud y que no carece del requisito que presuntamente no posee. El INTRANT podrá recabar, si lo estima necesario, la colaboración de los colegios profesionales que agrupan a los facultativos.
