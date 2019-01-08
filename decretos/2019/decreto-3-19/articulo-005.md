@@ -1,0 +1,1 @@
+Artículo 5. Capacidades psicofísicas. Las capacidades psicofísicas que deben reunir los conductores para obtener, renovar o recuperar la vigencia de la licencia o autorización para conducir serán establecidas en la Normativa Técnica sobre las Aptitudes Psicofísicas para la Conducción.
