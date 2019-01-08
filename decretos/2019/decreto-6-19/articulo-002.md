@@ -1,0 +1,1 @@
+Artículo 2. Ámbito de aplicación. Las disposiciones del presente Reglamento aplican sobre a todas las personas que aspiren a conducir o conduzcan vehículos de motor en las vías públicas, para ser titular y portador de la autorización de conducir la categoría correspondiente al tipo de vehículo que conduciría.
