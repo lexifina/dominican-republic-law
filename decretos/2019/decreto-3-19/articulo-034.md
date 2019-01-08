@@ -1,0 +1,3 @@
+Artículo 34. Datos personales y antecedentes. Se recogerán los datos personales del conductor de acuerdo con el modelo del formulario previsto en la Normativa Técnica sobre el protocolo y los instrumentos para realizar la exploración/evaluación de las aptitudes psicofísicas de los conductores.
+
+Párrafo. Asimismo, se registrarán todos los antecedentes relacionados a la condición de conducción, accidentes, pérdida de puntos, etc., y los aspectos laborales vinculados a la conducción del aspirante a obtener o renovar su licencia, de acuerdo con la Normativa Técnica sobre el protocolo y los instrumentos para realizar la exploración/evaluación de las aptitudes psicofísicas de los conductores.
