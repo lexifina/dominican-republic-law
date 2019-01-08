@@ -1,0 +1,3 @@
+Artículo 46. Inmovilización de vehículos. Si en una ITV desfavorable se apreciara que el vehículo presenta deficiencias de tal importancia que su uso pudiera traducirse en un peligro para sus ocupantes o para otros usuarios de la vía pública, la estación de ITV calificará la inspección como negativa y procederá a la inmovilización del vehículo.
+
+Párrafo. El eventual traslado del vehículo desde la estación hasta su destino se realizará por medios ajenos al propio vehículo, manteniéndose las actuaciones que para las inspecciones técnicas desfavorables se establecen en el artículo 43 y en los siguientes.
