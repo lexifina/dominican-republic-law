@@ -1,0 +1,5 @@
+ARTÍCULO 7. El Seguro Nacional de Salud (ARS SeNaSa) garantizará la cobertura del Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Estado mediante la contratación de una red de prestadores de servicios de salud, públicos y privados, en todo el territorio nacional, que garantice a los pensionados y sus dependientes,
+
+una protección de calidad, oportuna y satisfactoria. Esta red deberá ser registrada y autorizada por la Superintendencia de Salud y Riesgos Laborales (SISALRIL).
+
+Párrafo. Se exime a los beneficiarios de este plan de servicios de salud de copagos y cuotas moderadoras variables cuando utilicen los servicios de la red pública del Servicio Nacional de Salud. El Seguro Nacional de Salud (ARS SeNaSa) será la entidad responsable de garantizar que a los beneficiarios del Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Estado no les sea aplicado el cobro de diferencias por las prestaciones previstas en la Red Pública Nacional.
