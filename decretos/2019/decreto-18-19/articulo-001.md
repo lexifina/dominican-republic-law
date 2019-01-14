@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se crea un Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Estado, y sus dependientes directos, que se encuentren oficialmente inscritos en la base de datos de la Dirección General de Jubilaciones y Pensiones del Ministerio de Hacienda.
+
+Párrafo. Este Plan Especial Transitorio de Servicios de Salud tendrá vigencia hasta tanto el Consejo Nacional de Seguridad Social (CNSS) disponga la incorporación de los pensionados por vejez y sobrevivencia al Seguro Familiar de Salud del Régimen Contributivo, de conformidad con las disposiciones combinadas de los artículos 54, (párrafo II), 123 y 140 (párrafos II), de la Ley núm. 87-01, del 9 de mayo de 2001, que creó el Sistema Dominicano de Seguridad Social (SDSS).
