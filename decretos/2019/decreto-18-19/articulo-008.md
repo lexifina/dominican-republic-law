@@ -1,0 +1,5 @@
+ARTÍCULO 8. La Superintendencia de Salud y Riesgos Laborales (SISALRIL) establecerá el costo per cápita para financiar el Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Estado. Los recursos para financiar el pago del costo per cápita provendrán del 6.3% del monto total de la pensión, hasta el tope o límite de diez (10) salarios mínimos nacional de la seguridad social.
+
+Párrafo I. El salario mínimo nacional de la seguridad social que se tomará en cuenta para fijar el tope o límite de cotización es el que se encontraba vigente al 30 de septiembre de 2017, ascendente a la suma de once mil ciento treinta y siete pesos con 00/100 (RD$11,137.00), deducible por el Ministerio de Hacienda, para ser transferido a la Tesorería de la Seguridad Social (TSS).
+
+Párrafo II. La Superintendencia de Salud y Riesgos Laborales (SISALRIL) establecerá y actualizará periódicamente, con base en estudios técnicos, el per cápita que debe ser dispensado por la Tesorería de la Seguridad Social, a favor de la ARS SeNaSa, para financiar la cobertura del presente Plan de Servicios de Salud.
