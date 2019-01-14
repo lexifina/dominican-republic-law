@@ -1,0 +1,1 @@
+ARTÍCULO 4. Los pensionados y jubilados del Ministerio de Hacienda y sus dependientes, beneficiarios de este plan, tendrán derecho a la cobertura del Plan de Servicios de Salud (PDSS) o Plan Básico de Salud vigente, así como la cobertura de atención médica por accidentes de tránsito (CAMAT).
