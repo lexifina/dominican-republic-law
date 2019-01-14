@@ -1,0 +1,3 @@
+ARTÍCULO 9. La afiliación y cotización al presente plan es obligatoria para los pensionados y jubilados inscritos en la base de datos de la Dirección General de Jubilaciones y Pensiones del Ministerio de Hacienda, con las excepciones establecidas en el artículo 6 del presente decreto.
+
+Párrafo. La Tesorería de la Seguridad Social (TSS) y la Empresa Procesadora de la Base de Datos (EPBD-UNIPAGO) habilitarán, en un plazo no mayor de treinta (30) días, contados a partir de la entrada en vigencia de este decreto, los mecanismos para el registro, cotización y afiliación de los pensionados y sus dependientes, beneficiarios del presente Plan Especial Transitorio de Servicios de Salud para Pensionados y Jubilados del Estado.
