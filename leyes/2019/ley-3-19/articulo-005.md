@@ -1,0 +1,1 @@
+Artículo 5.- Sede. El Colegio de Abogados de la República Dominicana tiene su sede principal en la ciudad de Santo Domingo de Guzmán y contará con una seccional en el Distrito Nacional y una en cada distrito judicial.

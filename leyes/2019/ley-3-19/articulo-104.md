@@ -1,0 +1,1 @@
+Artículo 104.- Suspensión de membresía. Los miembros del Colegio que resultaren condenados por sentencia firme a penas privativas de libertad, les será suspendida su membresía, no pudiendo ejercer la abogacía, hasta tanto hayan cumplido con la pena impuesta.
