@@ -1,0 +1,1 @@
+Artículo 100.- Desempeño de funciones públicas o privadas. Las funciones públicas o privadas para las cuales la ley exige la calidad de abogado, solo podrán ser desempeñadas por quienes ostenten la condición de miembro activo del Colegio.
