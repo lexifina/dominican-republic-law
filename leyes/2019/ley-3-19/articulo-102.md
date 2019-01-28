@@ -1,0 +1,1 @@
+Artículo 102.- Pago de cuotas. Las cuotas por concepto de membresía serán pagadas anualmente. Es de cumplimiento imperativo para los profesionales del Derecho pagar la contribución establecida en tiempo fijado en esta ley y en la fecha que disponga el Estatuto Orgánico.
