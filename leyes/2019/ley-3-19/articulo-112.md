@@ -1,0 +1,1 @@
+Artículo 112.- Información previamente publicada. En caso de que la información solicitada ya esté disponible al público en medios impresos, en formatos electrónicos disponibles en Internet o en otro medio, se le hará saber por medio fehaciente, la fuente, el lugar y la forma en que puede tener acceso a dicha información previamente publicada.
