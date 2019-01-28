@@ -1,0 +1,1 @@
+Artículo 126.- Salarios. El presidente, el tesorero del Colegio y los tesoreros de las seccionales provinciales, devengarán un salario mensual que será aprobado por el Consejo Nacional, el cual tomará en consideración la responsabilidad y naturaleza de sus funciones, sin que ello exceda el nivel de razonabilidad que implica el desempeño de funciones similares o equivalentes.
