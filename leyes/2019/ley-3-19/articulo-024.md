@@ -1,0 +1,1 @@
+Artículo 24.- Sede del Tribunal. El Tribunal Disciplinario de Honor tendrá su sede en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, no obstante podrá celebrar audiencias en toda la geografía nacional.
