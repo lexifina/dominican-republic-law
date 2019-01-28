@@ -1,0 +1,1 @@
+Artículo 80.- Convocatoria del Fiscal de Cuentas. El Fiscal de Cuentas será convocado a la reunión del Consejo Nacional que decida sobre el informe de gestión anual, así como a las asambleas que esta ley exija expresamente su asistencia, sin perjuicio de la facultad que tiene la Asamblea General para convocarlo siempre que lo considere necesario.

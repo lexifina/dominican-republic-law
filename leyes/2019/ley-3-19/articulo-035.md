@@ -1,0 +1,1 @@
+Artículo 35.- Fecha de elección de la Comisión Nacional Electoral. La Comisión Nacional Electoral será elegida nominalmente en Asamblea General celebrada en el segundo sábado de febrero previo a las elecciones.
