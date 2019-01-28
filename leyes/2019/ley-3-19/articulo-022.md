@@ -1,0 +1,5 @@
+Artículo 22.- Integración. El Tribunal Disciplinario de Honor estará integrado por cinco (5) miembros titulares, sus respectivos suplentes, un fiscal nacional y sus adjuntos, este último velará por el cumplimiento de las sanciones impuestas. Actuará según los criterios de imparcialidad, objetividad y transparencia. Los cargos de miembro del Tribunal Disciplinario de Honor y de fiscal, son ad honorem. No obstante, recibirán dietas y viáticos para el ejercicio de sus funciones.
+
+Párrafo I.- Los miembros del Tribunal Disciplinario de Honor serán elegidos conjuntamente con la Junta Directiva. Durarán en sus cargos tres (3) años, pudiendo ser reelectos. Presentarán ante el Consejo Nacional un informe anual o rendición de cuentas en forma escrita. Los fiscales adjuntos serán nombrados por el presidente del Colegio de Abogados.
+
+Párrafo II.- Para ser miembro del Tribunal Disciplinario de Honor se requiere tener una antigüedad de afiliación no menos de cinco (5) años y estar en pleno ejercicio de la profesión del Derecho; no haber sido objeto de sanción por parte del Colegio, ni de condena por delito común. Todos ellos de la más alta autoridad moral.

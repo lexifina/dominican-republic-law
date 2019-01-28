@@ -1,0 +1,3 @@
+Artículo 74.- Fiscalización y control de los fondos. Los fondos provenientes de las contribuciones reguladas por esta ley estarán sujetos a la fiscalización de la Cámara de Cuentas de la República Dominicana.
+
+Párrafo.- La Cámara de Cuentas de la República Dominicana publicará cada año, en la forma en que ésta determine, los resultados de las auditorías anuales realizadas al Colegio y a las seccionales en cuanto a la eficacia y eficiencia presupuestaria de acuerdo con lo establecido en la presente ley. En los casos de que como resultado de dichas auditorías se determine que se ha violado lo establecido en la misma, procederá conforme a la ley que la rige a solicitar la puesta en movimiento de la acción pública.
