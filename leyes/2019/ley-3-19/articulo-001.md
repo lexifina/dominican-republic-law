@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. La presente ley tiene por objeto instituir el Colegio de Abogados de la República Dominicana y regular el ejercicio de la abogacía en concordancia con el Estatuto Orgánico y el Código de Ética Profesional.
