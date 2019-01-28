@@ -1,0 +1,3 @@
+Artículo 75.- Declaración jurada. El presidente y el tesorero del Colegio que resultaren electos, así como los salientes, presentarán una declaración jurada de los bienes que constituyen su patrimonio en un plazo de treinta (30) días, a partir de la toma de posesión de los primeros; y en un plazo de quince (15) días, a contar desde su salida del cargo los últimos, independientemente de que hayan sido reelegidos.
+
+Párrafo.- La declaración jurada de los funcionarios antes señalados, se publicará en la página web del Colegio, a más tardar, tres días después de haber sido depositada ante la Junta Directiva Nacional.

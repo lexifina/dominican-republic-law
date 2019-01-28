@@ -1,0 +1,1 @@
+Artículo 111.- Forma de entrega de la información solicitada. La información solicitada podrá ser entregada en forma personal, por medio de facsímil, correo ordinario, correo electrónico, o por medio de formatos disponibles en la página de Internet que al efecto haya preparado el Colegio para tales fines.

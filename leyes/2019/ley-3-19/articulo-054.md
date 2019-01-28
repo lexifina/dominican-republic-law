@@ -1,0 +1,1 @@
+Artículo 54.- Rendición anual de cuentas. La Junta Directiva por cada distrito judicial rendirá cuentas conjuntamente con la Junta Directiva Nacional ante el Consejo Nacional de su gestión del año anterior en el mes de enero de cada año.
