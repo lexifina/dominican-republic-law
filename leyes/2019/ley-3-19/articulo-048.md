@@ -1,0 +1,1 @@
+Artículo 48.- Reglamento de las seccionales por cada distrito judicial. Las seccionales por cada distrito judicial se regirán por un reglamento interno que deberá ser aprobado por el Consejo Nacional del Colegio.

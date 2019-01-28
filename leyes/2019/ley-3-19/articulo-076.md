@@ -1,0 +1,1 @@
+Artículo 76.- Rendición de cuentas. El presidente del Colegio, los presidentes y tesoreros de las seccionales por cada distrito judicial rendirán cuenta ante el Consejo Nacional, el primer lunes del mes de febrero de cada año, de la administración presupuestaria, financiera y de gestión ocurrida en el año anterior.
