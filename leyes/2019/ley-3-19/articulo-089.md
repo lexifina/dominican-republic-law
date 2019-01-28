@@ -1,0 +1,3 @@
+Artículo 89.- Ejercicio de la Abogacía. A los efectos de la presente ley, se entiende por actividad profesional del abogado, el desempeño de una función a título oneroso o gratuito, propia de la abogacía o de una labor atribuida en razón de una ley especial a un egresado de la carrera de Derecho, de una universidad reconocida, o aquellas ocupaciones que exijan necesariamente conocimientos jurídicos en cualquier procedimiento.
+
+Párrafo.- La habilitación, supervisión y fiscalización del ejercicio de la abogacía, corresponden exclusivamente al Colegio de Abogados de la República Dominicana (CARD).
