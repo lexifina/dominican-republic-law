@@ -1,0 +1,1 @@
+Artículo 118.- Libro de registro de sanciones. Todas las sanciones serán anotadas en un libro registro especial del Colegio, y las certificaciones solicitadas sobre estas sanciones solo podrán ser expedidas durante su vigencia.

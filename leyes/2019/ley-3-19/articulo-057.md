@@ -1,0 +1,3 @@
+Artículo 57.- Facultad. El Tribunal Disciplinario por cada distrito judicial podrá suspender temporalmente en el ejercicio de la profesión a un miembro del Colegio, sometido por la Junta Directiva Nacional, previa audiencia, por hallarse sometido a un proceso judicial por
+
+la comisión de infracciones penales, siempre que se hayan dictado medidas de coerción en su contra. No obstante, el miembro sometido a un proceso disciplinario tendrá el derecho a ser escuchado y podrá disponer de todos los medios probatorios que le permitan hacer una defensa eficaz de su causa, en atención a la garantía del debido proceso.
