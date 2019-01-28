@@ -1,0 +1,1 @@
+Artículo 103.- Pérdida de calidad de miembro activo. La calidad de miembro activo se pierde por tres años de retraso en el pago de la cuota anual dispuesta en el artículo 102, lo que conlleva a la suspensión de los derechos de membresía, para participar en las actividades del Colegio de Abogados, hasta tanto se ponga al día en el pago de las cuotas correspondientes.
