@@ -1,0 +1,1 @@
+Artículo 95.- Los abogados, antes de iniciar su ejercicio profesional, prestarán juramento de respeto a la Constitución y las leyes, al ordenamiento jurídico y del cumplimiento de las obligaciones y normas deontológicas que rigen la profesión.
