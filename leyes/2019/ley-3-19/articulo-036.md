@@ -1,0 +1,1 @@
+Artículo 36.- Proclamación. La Comisión Nacional Electoral proclamará a los miembros electos, a más tardar, el tercer sábado del mes de diciembre del año de la celebración de las elecciones, y procederá a juramentarlos el último viernes del mismo mes y año.

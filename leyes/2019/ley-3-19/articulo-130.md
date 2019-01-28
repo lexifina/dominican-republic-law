@@ -1,0 +1,1 @@
+Artículo 130.- Resoluciones. Todas las resoluciones de los órganos del Colegio se tomarán por mayoría absoluta de los miembros presentes, para cuya validez requiere la firma del presidente y el secretario; salvo las excepciones que estén expresamente previstas en esta ley.
