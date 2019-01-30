@@ -1,0 +1,1 @@
+Artículo 1. Se concede el beneficio de la incorporación a la Cooperativa de Ahorros, Créditos y Servicios Múltiples de Paraíso (COOPACSEMP), con su asiento principal en la calle Mella, número 22, Paraíso provincia Barahona, República Dominicana, y cuyos estatutos fueron aprobados en asamblea general constitutiva celebrada el veintiséis (26) de mayo de dos mil dieciocho (2018).

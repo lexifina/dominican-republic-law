@@ -1,0 +1,1 @@
+Artículo 4. Se concede el beneficio de la incorporación a la Cooperativa Agropecuaria de Cítricos del Valle (COOPCIVA), con su asiento principal en la calle Duarte esquina Diego Velásquez provincia San Juan de la Maguana, República Dominicana y cuyos estatutos fueron aprobados en asamblea general constitutiva celebrada el veintidós (22) de noviembre de dos mil diecisiete (2017).
