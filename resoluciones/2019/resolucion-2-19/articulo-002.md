@@ -1,0 +1,9 @@
+Articulo 2
+
+1. Son Miembros de la Conferencia de La Haya de Derecho Internacional Privado los Estados que hayan participado ya en una o varias Sesiones de la Conferencia y que acepten el presente Estatuto.
+
+2. Podrán llegar a ser Miembros cualesquiera otros Estados cuya participación tenga un interés de naturaleza jurídica para los trabajos de la Conferencia. La admisión de nuevos Estados miembros se decidirá por los Gobiernos de los Estados participantes, a propuesta de uno o varios de ellos, por mayoría de los votos emitidos, en un plazo de seis meses a partir de la fecha en que se hubiera sometido dicha propuesta a los Gobiernos.
+
+ El Estatuto fue adoptado el 31 de octubre de 1951 en la Séptima Sesión de la Conferencia de La Haya de Derecho Internacional Privado y entró en vigor el 15 de julio de 1955. Se han adoptado modificaciones el 30 de junio de 2005 en la Vigésima Sesión (Acta final, C), aprobadas por los miembros el 30 de septiembre de 2006 y entradas en vigor el 1o de enero de 2007. 1 A 30 de junio de 2005, además de los Estados fundadores mencionados en el Preámbulo, habían aceptado el Estatuto los Estados siguientes: Albania, Argentina, Australia, Belarús, Bosnia y Herzegovina, Brasil, Bulgaria, Canadá, Chile, República Popular de China, Chipre, Croacia, Egipto, Eslovenia, Estonia, Estados Unidos de América, ex República Yugoslova de Macedonia, Federación de Rusia, Georgia, Grecia, Hungría, Irlanda, Islandia, Israel, Jordania, Letonia, Lituania, Malasia, Malta, Marruecos, México, Mónaco, Nueva Zelanda, Panamá, Paraguay, Perú, Polonia, República Checa, República de Corea, República Eslovaca, Rumania, Serbia y Montenegro, Sri Lanka, Sudáfrica, Suriname, Turquía, Ucrania, Uruguay y Venezuela.
+
+3. La admisión será efectiva por el hecho de la aceptación del presente Estatuto por el Estado interesado.
