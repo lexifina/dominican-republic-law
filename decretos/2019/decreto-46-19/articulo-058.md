@@ -1,0 +1,5 @@
+ARTÍCULO 58. De la rotación. Es la acción mediante la cual el funcionario de la carrera diplomática designado en una misión en el exterior o en la Cancillería pasa a prestar servicios en otra misión diplomática o consular o en otra de las áreas en el servicio interno de la Cancillería. El lapso acumulado producto de esta acción de personal será computado para determinar el tiempo de la alternancia, previsto en el artículo anterior.
+
+PÁRRAFO I. Una vez cumplido el período que un funcionario deba prestar en el servicio exterior se dispondrá su regreso al servicio interno y se le asignarán sus nuevas funciones. El funcionario deberá ocupar la nueva posición en el tiempo previsto en el presente reglamento, salvo causa justificada.
+
+PÁRRAFO II. También se producirá la rotación de un funcionario de la carrera diplomática cuando el Gobierno dominicano disponga la reducción de personal diplomático o consular o finalicen las relaciones diplomáticas o consulares de la República Dominicana con un Estado y se disponga el cierre de la misión diplomática o consular.
