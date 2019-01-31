@@ -1,0 +1,1 @@
+ARTÍCULO 39. Del desempeño insatisfactorio en el período de prueba. Es insatisfactorio el desempeño de un candidato durante el período de prueba, cuando obtuviere una calificación inferior a setenta y cinco (75) puntos, este resultado será comunicado al interesado, dejando sin efecto el nombramiento provisional.
