@@ -1,0 +1,1 @@
+ARTÍCULO 4. De la carrera diplomática. La carrera diplomática es una carrera administrativa especial regida por los términos de la Ley núm. 630-16, Orgánica del Ministerio de Relaciones Exteriores y del Servicio Exterior, y el presente reglamento.
