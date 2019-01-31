@@ -1,0 +1,1 @@
+ARTÍCULO 60. Del relevo de funciones por alternancia y rotación. Cuando los funcionarios pertenecientes a la carrera diplomática sean relevados en sus funciones permanecerán en nómina con el salario que les corresponde y se les asignarán nuevas funciones de acuerdo a su categoría.
