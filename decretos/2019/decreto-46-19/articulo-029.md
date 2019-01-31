@@ -1,0 +1,1 @@
+ARTÍCULO 29. De la determinación de los rangos. Los rangos de los funcionarios se determinarán en función de las necesidades de cargos que se presenten cada año, tanto en el servicio interno como en el servicio exterior del Ministerio, de conformidad con su planificación y teniendo en cuenta el escalafón diplomático.
