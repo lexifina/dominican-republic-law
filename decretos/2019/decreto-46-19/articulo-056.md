@@ -1,0 +1,1 @@
+ARTÍCULO 56. La alternancia, su concepto y finalidad. Es la figura mediante la cual un funcionario de la carrera diplomática permanece un tiempo en el servicio interno y otro en el servicio exterior. Tiene por finalidad la renovación continua de la plantilla de funcionarios en cada una de las misiones diplomáticas y consulares y en la Cancillería.
