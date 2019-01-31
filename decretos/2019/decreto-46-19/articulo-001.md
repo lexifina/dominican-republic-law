@@ -1,0 +1,5 @@
+ARTÍCULO 1. De los objetivos. El presente reglamento tiene por objeto establecer el régimen jurídico de aplicación para la carrera diplomática y carrera administrativa especial establecida en la Ley núm. 630-16, Orgánica del Ministerio de Relaciones Exteriores y del Servicio Exterior, reconocida por la Ley núm. 41-08, sobre Función Pública. En tal sentido, el presente reglamento tiene por objetivos especiales los siguientes:
+
+a) Establecer que las normas que garanticen el ingreso por concurso público, evaluación del desempeño, ascenso, alternancia, rotación, permanencia y retiro de los funcionarios en la carrera diplomática se realicen con el más estricto respeto a la igualdad de oportunidades y con base a una selección objetiva, que tome en cuenta el buen desempeño, la experiencia y la aceptación de las pruebas, conforme a las disposiciones de este reglamento.
+
+b) Disponer el régimen operativo de gestión de la carrera diplomática que oriente la actuación de los funcionarios del Ministerio de Relaciones Exteriores hacia una conducta ética, con alto sentido de responsabilidad, dedicación y compromiso con el servicio, eficiencia, efectividad y calidad.
