@@ -1,0 +1,3 @@
+ARTÍCULO 70. Del sistema retributivo de la carrera diplomática. El sistema retributivo de la carrera diplomática se regirá por las disposiciones establecidas en la Ley núm. 105-13, sobre Regulación Salarial del Estado dominicano, del 6 de agosto de 2013 y la Ley núm. 630-16, Orgánica del Ministerio de Relaciones Exteriores y del Servicio Exterior y su Reglamento de Aplicación núm. 142-17 del 21 de abril de 2017.
+
+PÁRRAFO. El ministro de Relaciones Exteriores establecerá por resolución la escala salarial y la política de compensaciones fijas y variables de los funcionarios de carrera diplomática, previa aprobación del Ministerio de Administración Pública.
