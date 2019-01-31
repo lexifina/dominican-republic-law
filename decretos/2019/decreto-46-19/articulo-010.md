@@ -1,0 +1,1 @@
+ARTÍCULO 10. De los garantes de la carrera diplomática. El presidente de la República, el ministro de Relaciones Exteriores y el ministro de Administración Pública serán los garantes del desarrollo de la carrera diplomática a través de los mecanismos establecidos en las leyes que rigen la materia, sus reglamentos de aplicación y en el presente reglamento.
