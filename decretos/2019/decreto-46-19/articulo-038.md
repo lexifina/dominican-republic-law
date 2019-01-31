@@ -1,0 +1,1 @@
+ARTÍCULO 38. Del desempeño satisfactorio en el período de prueba. Se considera un desempeño satisfactorio y superado el período de prueba cuando la calificación obtenida sea de setenta y cinco (75) o más puntos. La aprobación del período de prueba le otorga al candidato el derecho a ser nombrado definitivamente como funcionario de la carrera diplomática.
