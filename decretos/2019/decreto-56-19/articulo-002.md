@@ -1,0 +1,3 @@
+ARTÍCULO 2. El parque de zona franca industrial PARQUE ZONA FRANCA INDUSTRIAL AVOCADO ACRES funcionará en dos porciones de terrenos con un área total de veinticinco mil novecientos treinta y cuatro punto noventa y ocho metros cuadrados (25,934.98 m2), dentro del ámbito de las parcelas números 61-Subd-50 (20,880.00 m2) y 61-Subd-51 (5,054.98 m2), Distrito Catastral núm. 31, del Distrito Nacional (actualmente municipio Santo Domingo Oeste), provincia Santo Domingo, República Dominicana, correspondiéndole en conjunto los siguientes linderos:
+
+Al norte: Parcela núm. 61 (resto). Al sur: Parcela núm. 61 (resto). Al este: Parcela núm. 61-subd-51 (resto) y avenida Circunvalación de Santo Domingo. Al oeste: Carretera Lechería-Hato Nuevo y parcela núm. 61 (resto).
