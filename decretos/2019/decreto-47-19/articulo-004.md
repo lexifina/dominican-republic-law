@@ -1,0 +1,1 @@
+ARTÍCULO 4. La Estrategia y el Plan Nacional de Seguridad Turística establecerán los mecanismos y las políticas de seguridad a ser implementados, así como los roles institucionales y las acciones específicas a ser efectuadas.
