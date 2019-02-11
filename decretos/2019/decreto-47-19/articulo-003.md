@@ -1,0 +1,1 @@
+ARTÍCULO 3. El informe deberá ser entregado al presidente de la República en un plazo no mayor de tres meses a partir de la fecha de este decreto para la elaboración de una estrategia y un plan de seguridad turística.
