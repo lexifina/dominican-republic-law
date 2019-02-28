@@ -1,0 +1,5 @@
+Artículo 48.- Parte interesada. Son titulares de la acción judicial establecida por la presente ley, las personas físicas y jurídicas que resulten afectadas por la comisión o tentativa de comisión de los delitos tipificados, el Estado dominicano, por intermedio del órgano regulador correspondiente o de la Procuraduría Especializada y cualquier otra entidad con un interés legítimo en promover la acción judicial con la finalidad de detener el ilícito.
+
+Párrafo I.-Toda persona física o jurídica, grupo o asociación tiene legitimidad procesal activa para denunciar y querellarse por todo hecho, acción, factor, proceso, o la omisión u obstaculización de ellos, que causare o pudiera tipificar los delitos establecidos por la presente ley y podrá intervenir, en cualquier momento, aportando pruebas que sean pertinentes al caso en cuestión.
+
+Párrafo II.- El ejercicio de la acción judicial por la parte interesada, la Procuraduría Especializada o el órgano regulador no implicará renuncia a posibles acciones por daños y perjuicios, las cuales podrán ser solicitadas paralelamente a la acción pública.
