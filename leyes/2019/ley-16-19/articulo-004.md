@@ -1,0 +1,1 @@
+Artículo 4.- Sanción a propietarios. Se sancionará con la pena de cinco a diez salarios mínimos del sector público, a los propietarios de lugares públicos y privados que permitan o toleren el uso de hookah en sus establecimientos.
