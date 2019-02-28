@@ -1,0 +1,3 @@
+Artículo 31.- Sanciones Pecuniarias al Comercio Ilícito. Sin perjuicio del decomiso de las mercancías, productos, vehículos y demás efectos utilizados en la comisión del delito, así como la clausura del local o establecimiento; se impondrá a los infractores sanciones pecuniarias de multas de cien a doscientos salarios mínimos del sector público y prisión de tres a cinco años o ambas penas a la vez, cuando a juicio del juez la gravedad del caso lo requiera.
+
+Párrafo.- En el caso de los medicamentos, las penas alcanzarán un máximo de diez años en virtud de lo establecido por la Ley General de Salud y sus modificaciones.

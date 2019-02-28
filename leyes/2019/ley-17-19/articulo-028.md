@@ -1,0 +1,3 @@
+Artículo 28.- Delitos Tributarios. La violación a los controles fiscales y el incumplimiento de los requerimientos de la Administración Tributaria, se considera delito tributario y se rige según lo dispuesto en el Código Tributario.
+
+Párrafo.- La fiscalización, inspección, investigación y control del cumplimiento de las correspondientes obligaciones tributarias, así como la liquidación y recaudación de impuestos y derechos fiscales será competencia del Ministerio de Hacienda por medio de las direcciones generales de Impuestos Internos, y de Aduanas, conforme a las atribuciones, facultades y competencias legales que correspondan a cada una de ellas.
