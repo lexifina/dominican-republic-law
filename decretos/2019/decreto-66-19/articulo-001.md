@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a la República de Chile del ciudadano colombiano Juan Carlos Briceño Luque, por motivo de la sentencia del 24 de septiembre de 2010, dictada por la Sexta Sala de la Corte de Apelaciones de Santiago de Chile, en la que se le condena a 541 días de prisión menor y al pago de las costas del proceso, por motivo de los delitos de asociación ilícita y uso malicioso de instrumento privado mercantil equivalente a clonación de tarjetas de crédito.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano colombiano Juan Carlos Briceño Luque, bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición.
