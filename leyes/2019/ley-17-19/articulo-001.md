@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto erradicar el comercio ilícito de mercancías, tipificando los delitos de comercio ilícito, el contrabando y la falsificación de productos regulados y estableciendo sus sanciones administrativas y penales.
