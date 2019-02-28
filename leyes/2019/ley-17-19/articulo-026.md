@@ -1,0 +1,1 @@
+Artículo 26.- Reincidencia. La reincidencia da lugar a la suspensión temporal o permanente del permiso o licencia de operación o a la no renovación temporal o permanente del mismo según la gravedad de la infracción cometida.
