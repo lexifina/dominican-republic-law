@@ -1,0 +1,3 @@
+Artículo 37.- Contrabando fraccionado. Incurre igualmente en los delitos contemplados en los tipos penales previstos en los dos artículos anteriores y será sancionado con idénticas penas, el que, actuando con una misma finalidad realice actividades de contrabando de forma fraccionada, en un solo acto o en diferentes actos, respecto de mercancías con un valor aduanero que aisladamente fueren considerados infracciones administrativas.
+
+Párrafo.- Para determinar la modalidad de contrabando fraccionado, la autoridad judicial podrá considerar los actos realizados por el infractor en los doce meses anteriores al último acto denunciado.
