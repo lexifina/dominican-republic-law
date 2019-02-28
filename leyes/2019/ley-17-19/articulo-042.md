@@ -1,0 +1,3 @@
+Artículo 42.- Delitos Conexos. Los esquemas de comercio ilícito dan origen a delitos conexos como sobornos, corrupción, tráfico de influencias, enriquecimiento ilícito, lavado de activos y estafa. Las autoridades administrativas y judiciales deberán extender la investigación de las conductas y aplicar las sanciones previstas en el Código Penal y demás leyes especiales.
+
+Párrafo.- El contrabando y comercio ilícito constituyen infracciones graves al tenor de lo dispuesto por la Ley sobre Lavado de Activos, y como tales les son aplicables todas las disposiciones referentes a la investigación y sanción de la infracción de lavado de activos o de incremento patrimonial derivado de actividades delictivas.
