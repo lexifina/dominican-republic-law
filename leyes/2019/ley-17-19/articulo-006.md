@@ -1,0 +1,1 @@
+Artículo 6.- Órgano responsable. El Ministerio Público, mediante la procuraduría especializada correspondiente, será el encargado de ejercer la representación, defensa y persecución de los intereses del Estado y la sociedad en los asuntos que trata esta ley, conforme los términos establecidos en la Ley Orgánica del Ministerio Público.
