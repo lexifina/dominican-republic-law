@@ -1,0 +1,1 @@
+Artículo 9.- Consejo Interinstitucional Público-Privado de Prevención. Se crea el Consejo Interinstitucional Público-Privado de Prevención, como órgano del Estado, dependiente del Ministerio Público, con las atribuciones que le concede esta ley.
