@@ -1,0 +1,1 @@
+Artículo 21.- Responsabilidad Civil o Penal. Las resoluciones administrativas sancionadoras dictadas por los órganos reguladores serán independientes de la responsabilidad civil o penal que pudiera derivarse de la violación a las disposiciones de la presente ley.
