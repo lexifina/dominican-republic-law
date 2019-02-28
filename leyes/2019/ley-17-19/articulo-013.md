@@ -1,0 +1,1 @@
+Artículo 13.- Fiscalización. Corresponde a los órganos reguladores de los productos sujetos a impuestos, licencias o permisos de importación, fabricación, transporte, almacenaje, distribución y/o comercialización ejercer la fiscalización para asegurar el cumplimiento de las leyes, reglamentos y normas bajo su administración.
