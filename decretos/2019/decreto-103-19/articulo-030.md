@@ -1,0 +1,1 @@
+Artículo 30. Agenda de la Asamblea de Miembros. La agenda para las asambleas ordinarias, así como los documentos de soporte pertinentes, deberá ser remitida a los miembros con tres (3) días de antelación. Para el caso de las reuniones extraordinarias, consideradas de urgencia, deben ser remitidos al menos con dos (2) días de antelación.
