@@ -1,0 +1,1 @@
+Artículo 27. Convocatoria para las reuniones de las Mesas de Trabajo de la Red. Las reuniones de las Mesas de Trabajo de la Red podrán celebrarse en cualquier momento y serán convocadas de acuerdo a como lo decidan los miembros de la mesa de trabajo y el ente designado como coordinador.
