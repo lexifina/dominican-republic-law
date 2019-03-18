@@ -1,0 +1,1 @@
+Artículo 1. Objeto. El presente reglamento tiene como objeto establecer las disposiciones para aplicar, complementar y hacer operativo el marco regulatorio e institucional establecido por la Ley núm. 688-16, de Emprendimiento (Régimen Especial para el Fomento a la Creación y Formalización de Empresas), del 10 de noviembre de 2016.
