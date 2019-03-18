@@ -1,0 +1,3 @@
+Artículo 3. Se modifica el numeral 9 del artículo 1 del decreto núm. 297-16, del 17 de octubre de 2016, para que se lea de la manera siguiente:
+
+La parcela núm. 301450906952, con una extensión superficial de 22,000.91 m2, ubicada en el municipio Azua de Compostela, provincia Azua, provista del certificado de título matrícula núm. 0500028135, emitida a favor de los señores HILDA ESTELA CALDERÓN DE RAMÍREZ, EDWARD ANTONIO RAMÍREZ PÉREZ, YCILDA SUSANA RAMÍREZ PÉREZ, MARCOS ANTONIO RAMÍREZ PÉREZ, MANUEL ANTONIO RAMÍREZ RODRÍGUEZ Y ALTAGRACIA MIGUELINA RAMÍREZ SUAZO, por el registrador de títulos de Baní.
