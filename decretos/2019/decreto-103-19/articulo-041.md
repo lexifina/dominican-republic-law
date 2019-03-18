@@ -1,0 +1,1 @@
+Artículo 41. Creación de la Mesa de Trabajo de Simplificación de Trámites Administrativos. Para institucionalizar y ejecutar el proceso de simplificación de trámites consagrado en la Ley núm. 688-16, se crea la “Mesa de Trabajo de Simplificación de Trámites Administrativos”.
