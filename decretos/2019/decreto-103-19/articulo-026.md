@@ -1,0 +1,1 @@
+Artículo 26. Convocatoria para las reuniones de gestión y administración de la Red. Las reuniones de gestión y administración de la Red podrán celebrarse en cualquier momento y serán convocadas de acuerdo a como lo dispongan para cada caso el presidente o el secretario técnico de la Red.
