@@ -1,0 +1,1 @@
+Artículo 37. Mesa Permanente de Mentalidad y Cultura. Conforme al artículo 5 de la Ley núm. 688-16, la Mesa Permanente de Mentalidad y Cultura desarrollará iniciativas para fomentar la cultura emprendedora a través de la educación y la comunicación.
