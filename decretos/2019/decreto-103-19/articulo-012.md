@@ -1,0 +1,1 @@
+Artículo 12. La Presidencia de la Red RD-Emprende. La máxima autoridad de la red estará representada en la persona de su presidente, quien es el representante legal de la misma, su coordinador general y su principal ejecutivo.
