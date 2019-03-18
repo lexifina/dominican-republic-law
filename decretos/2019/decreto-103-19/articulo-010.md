@@ -1,0 +1,3 @@
+Artículo 10. Creación de redes de inversionistas y de inversionistas ángeles. La Red RD-Emprende y la Dirección de Emprendimiento del Viceministerio de Fomento a las MIPYMES del MICM promoverán la creación de redes de inversionistas y de inversionistas ángeles, mediante el aporte del apoyo logístico y técnico para su estructuración, integración, capacitación y funcionamiento inicial.
+
+Párrafo: Para estos fines las potenciales redes de inversionistas ángeles deberán presentar una propuesta de solicitud de apoyo logístico o técnico que incluya un plan de trabajo con una proyección no menor a tres (3) años.
