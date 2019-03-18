@@ -1,0 +1,1 @@
+Artículo 2. Ámbito. El presente reglamento aplica a todas las actividades económicas de lícito comercio, ejercidas por empresas clasificadas como micros o pequeñas empresas, dentro del territorio de la República Dominicana, sujeto a las condiciones, excepciones y limitaciones previstas en el presente reglamento y en la Ley núm. 688-16.
