@@ -1,0 +1,1 @@
+Artículo 6.- Plazo de ejecución. La colocación del nombre en la parte frontal del edificio que aloja el palacio de justicia de la ciudad de Moca, se hará dentro de los seis meses siguientes a la promulgación y publicación de la presente ley.
