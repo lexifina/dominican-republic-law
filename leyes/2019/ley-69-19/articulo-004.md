@@ -1,0 +1,1 @@
+Artículo 4.- Ejecución. El Consejo del Poder Judicial queda encargado de tomar las medidas correspondientes para que en la parte frontal de dicha edificación, en un lugar visible, se grabe y consigne el nombre designado y para que realice la ceremonia correspondiente el día del desvelamiento del nombre.
