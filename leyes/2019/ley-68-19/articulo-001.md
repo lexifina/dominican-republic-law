@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto modificar el párrafo I y la parte numeral del párrafo IV, y derogar los párrafos II y III del artículo 91 de la Ley General de las Sociedades Comerciales y Empresas Individuales de Responsabilidad Limitada, No.479-08, del 11 de diciembre de 2008, modificada por la Ley No.31-11, del 8 de febrero de 2011.
