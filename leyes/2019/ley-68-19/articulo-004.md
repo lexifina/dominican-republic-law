@@ -1,0 +1,1 @@
+Artículo 4.- Derogación. Se derogan los párrafos II y III del artículo 91 de la Ley No.479- 08, del 11 de diciembre de 2008, sobre Sociedades Comerciales y Empresas Individuales de Responsabilidad Limitada, modificada por la Ley No.31-11, del 8 de febrero de 2011. _________________________________________________________________________ DISPOSICIÓN FINAL
