@@ -1,0 +1,3 @@
+ARTÍCULO 2. El parque de zona franca industrial PARQUE ZONA FRANCA LAS CAROLINAS, funcionará en una porción de terreno con un área total de ciento sesenta y tres mil quinientos cuatro metros cuadrados (163,504.m2), dentro del ámbito de la parcela con designación catastral número 400860042170, municipio y provincia Monte Plata, República Dominicana, correspondiéndole en conjunto los siguientes linderos:
+
+Al norte: Carretera Don Juan-Monte Plata. Al sur: Parcela con designación catastral núm. 42018066551_1_3. Al este: Parcela con designación catastral núm. 42018066551_1_1 y carretera Santo Domingo-Monte Plata. Al oeste: Parcela con designación catastral núm. 42018066551_1_3.
