@@ -1,0 +1,3 @@
+ARTÍCULO 2. El parque de zona franca industrial ZONA FRANCA INDUSTRIAL LA HABANERA, funcionará en una porción de terreno con un área total de veinte y ocho mil punto cuarenta y uno metros cuadrados (28,000.41m2), dentro del ámbito de la parcela núm. 374, del distrito catastral núm. 04, sección Las Lavas, municipio Villa González, provincia Santiago República Dominicana, correspondiéndole en conjunto los siguientes linderos:
+
+Al norte: Parcela núm. 374 (resto). Al sur: Parcela núm. 374 (resto), y Carretera Las Lavas. Al este: Parcela núm. 374 (resto). Al oeste: Parcela núm. 374 (resto) y Parcela núm. 382.
