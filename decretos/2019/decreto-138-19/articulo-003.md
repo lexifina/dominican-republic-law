@@ -1,0 +1,1 @@
+ARTÍCULO 3. PROINDUSTRIA dispondrá, a través de sus órganos competentes, en virtud de Ley núm. 392-07, sobre Competitividad e Innovación Industrial, del 4 de diciembre de 2007, la administración técnica y operativa de la Zona Franca Industrial de Barahona, así como de los demás parques industriales desarrollados por PROINDUSTRIA.
