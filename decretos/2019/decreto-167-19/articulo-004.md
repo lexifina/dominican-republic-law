@@ -1,0 +1,1 @@
+ARTÍCULO 4. Los proyectos que sean financiados con los fondos provenientes de los beneficios de las referidas acciones serán sometidos a las normas técnicas del Sistema Nacional de Inversión Pública (SNIP). Los respectivos consejos provinciales y de desarrollo coordinarán con el Ministerio de Economía, Planificación y Desarrollo la implementación de dicho sistema.
