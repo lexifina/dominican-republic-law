@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone transferir al Estado dominicano las doscientas ochenta y cinco mil novecientas ochenta y dos (285,982) acciones propiedad de la Corporación Dominicana de Empresas Estatales (CORDE) en la empresa minera Falconbridge Dominicana, S. A.(FALCONDO).
