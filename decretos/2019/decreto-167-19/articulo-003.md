@@ -1,0 +1,7 @@
+ARTÍCULO 3. El Fondo Patrimonial de las Empresas Reformadas (FONPER) tendrá la representación del Estado dominicano ante la Falconbridge Dominicana, S. A., su consejo de administración y su asamblea de accionistas.
+
+PÁRRAFO I. Se otorga poder especial al FONPER para que represente al Estado dominicano ante la empresa minera FALCONDO, su consejo de administración y su asamblea de accionistas, y realice todos los actos propios de un accionista, de acuerdo a sus estatutos y las leyes vigentes sobre la materia. Asimismo, tendrá la administración, conservación y custodia de dichas acciones, y será el receptor de los dividendos que generen, los cuales serán distribuidos según lo que se dispone en el artículo 2 de este decreto, en virtud de la Ley núm. 507-05.
+
+PÁRRAFO II. El FONPER ejercerá los derechos otorgados a CORDE en el Convenio Suplementario suscrito por el Estado dominicano y Falconbridge Dominicana, C. por A., el 26 de septiembre de 1969, para ser miembro del Consejo de Administración y participar en la designación de un comisario que cuente con su voto favorable.
+
+PÁRRAFO III. Se autoriza a FALCONDO a que entregue al FONPER los dividendos que generen las acciones de CORDE, las cuales son transferidas a favor del Estado dominicano, así como le otorgue a FONPER los derechos correspondientes a CORDE ante su consejo de administración y de participación en la designación de un comisario, así como cualquier derecho que le haya sido otorgado a CORDE en el Convenio Suplementario antes citado.
