@@ -1,0 +1,1 @@
+ARTÍCULO 5. Las operaciones de compras y contrataciones efectuadas con los fondos provenientes de los dividendos de las acciones serán sometidas a las normas vigentes sobre compras y contrataciones en el ámbito del Estado, y a las de transparencia.
