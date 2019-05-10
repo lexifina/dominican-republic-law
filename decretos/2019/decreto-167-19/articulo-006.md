@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se ordena a CORDE, a través de la comisión creada mediante el decreto núm. 16-17, realizar las operaciones correspondientes y elaborar los actos necesarios para materializar la transferencia al Estado dominicano de las 285,982 acciones de la que es titular en FALCONDO, en el menor tiempo posible y de acuerdo a la ley.
