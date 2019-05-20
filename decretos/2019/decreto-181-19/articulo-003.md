@@ -1,0 +1,1 @@
+ARTÍCULO 3: PARTES DEL FIDEICOMISO. Serán partes del Fideicomiso Parquéat_RD el Estado dominicano, que actuará a través del Ministerio de Obras Públicas y Comunicaciones (MOPC) en calidad de Fideicomitente y Fideicomisario, y Fiduciaria Reservas, S.A., que actuará como La Fiduciaria.
