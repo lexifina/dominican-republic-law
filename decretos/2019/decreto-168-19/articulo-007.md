@@ -1,0 +1,3 @@
+ARTÍCULO 7. Convocatorias abiertas en caso de declaratoria de proceso desierto. Luego de un llamado a manifestación de interés declarado desierto para aquellos productos que no puedan ser ofrecidos por productores nacionales, no tengan un sustituto y sean indispensables para la nutrición las instituciones podrán convocar procedimientos de contratación abiertos a todos los interesados.
+
+Párrafo. En estos casos, la convocatoria abierta deberá estar precedida de un acto administrativo motivado y sustentado en el que se compruebe técnicamente la necesidad nutricional que justifique que el producto que será importado no tiene sustituto que pueda ser suplido por la producción nacional.
