@@ -1,0 +1,1 @@
+Artículo 5.- Órganos de ejecución. El Ministerio de Deportes y Recreación y el ayuntamiento municipal de Mao tomarán todas las medidas administrativas y presupuestarias necesarias para la ejecución de la presente ley.
