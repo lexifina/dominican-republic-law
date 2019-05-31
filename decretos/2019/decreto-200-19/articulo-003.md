@@ -1,0 +1,1 @@
+Artículo 3. Se modifica el decreto núm. 140-19, del 11 de abril de 2019, en lo que respecta a LAURA GONZÁLEZ ALONZO, portadora de la cédula de identidad y electoral núm. 402-3499337-2, Licenciada en Derecho, para que en lo adelante se lea y sea lo correcto: LAURA GONZÁLEZ ALONSO, portadora de la cédula de identidad y electoral núm. 402-3499337-2, Licenciada en Derecho.
