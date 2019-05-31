@@ -1,0 +1,1 @@
+Artículo 6.- Ejecución de la ley. El Ministerio de Cultura y la Comisión Nacional de Efemérides Patrias serán los responsables para la ejecución de esta ley y organizar las actividades correspondientes.
