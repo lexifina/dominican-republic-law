@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto declarar a Gregorio Urbano Gilbert héroe nacional, designar el día 10 de enero de cada año para la conmemoración del “Día de Gregorio Urbano Gilbert” y asignarle el nombre de “Puerto Gregorio Urbano Gilbert” al puerto de San Pedro de Macorís.
