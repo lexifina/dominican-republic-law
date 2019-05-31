@@ -1,0 +1,1 @@
+Artículo 3.- Colocación de tarja. Se dispone la colocación de una tarja en las instalaciones del “Complejo Deportivo Luis Julio Muñoz” en reconocimiento a la trayectoria como deportista, dirigente clubístico y promotor de los juegos deportivos Mao ‘97.
