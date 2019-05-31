@@ -1,0 +1,1 @@
+Artículo 4.- Fondos. Los fondos económicos para la aplicación de esta ley provendrán de los asignados al Ministerio de Deportes y Recreación, y al Ayuntamiento de Mao en la Ley de Presupuesto General del Estado correspondiente.
