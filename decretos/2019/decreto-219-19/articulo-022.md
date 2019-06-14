@@ -1,0 +1,3 @@
+ARTÍCULO 22. Colaboración y responsabilidad de la tramitación. En virtud del principio de coordinación y colaboración de la Administración Pública, los entes y órganos de la Administración Pública facilitarán al Ministerio de Industria, Comercio y Mipymes (MICM) los antecedentes e informes que le fueren requeridos, así como los medios personales y materiales necesarios para el desarrollo de sus actuaciones.
+
+Párrafo. El Funcionario Instructor o, en su caso, el titular de la Dependencia Orgánica Competente que tenga atribuida tal función, será directamente responsable de la tramitación del procedimiento y, en especial, del cumplimiento de los plazos establecidos.
