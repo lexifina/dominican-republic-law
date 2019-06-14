@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se delega en el Ministro de Hacienda la atribución que le confiere al Presidente de la República los artículos 65 y 66 de la Ley núm. 423-06, Orgánica de Presupuesto para el Sector Público, del 17 de noviembre de 2006, de aprobar los presupuestos de las Empresas Públicas no Financieras y sus modificaciones.
