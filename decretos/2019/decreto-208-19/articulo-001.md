@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se delega en el Ministro de Hacienda las atribuciones que le confieren al Poder Ejecutivo los artículos 43 y 49 de la Ley núm. 423-06, Orgánica de Presupuesto para el Sector Público, del 17 de noviembre de 2006, de aprobar la “distribución administrativa” de los gastos de los órganos de la Administración Central del Poder Ejecutivo y el “régimen de modificaciones presupuestarias” aplicable en la totalidad del ámbito del Poder Ejecutivo para cada ejercicio presupuestario.
+
+PÁRRAFO. En el caso del Poder Legislativo, del Poder Judicial y de los demás órganos constitucionales, la “distribución administrativa” de los gastos será aprobada anualmente por sus máximas autoridades institucionales.
