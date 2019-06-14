@@ -1,0 +1,3 @@
+ARTÍCULO 8. Infracciones. Constituye una Infracción toda acción u omisión proveniente de un infractor, la cual supone: (i) incumplimiento de las disposiciones contenidas en la base normativa aplicable al Ministerio de Industria, Comercio y Mipymes (MICM) o (ii) incumplimiento material de los títulos habilitantes, permisos o autorizaciones administrativas, o de los contratos de concesión suscritos por los sujetos de regulación de dicha institución.
+
+Párrafo. El Ministerio de Industria, Comercio y Mipymes (MICM) se encuentra facultado para aprobar la escala de multas y sanciones correspondientes a las infracciones tipificadas, de conformidad con el régimen dispuesto por la ley núm. 37-17 y cualquier otra ley aplicable.
