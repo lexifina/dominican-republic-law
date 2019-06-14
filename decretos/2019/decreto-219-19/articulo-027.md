@@ -1,0 +1,5 @@
+ARTÍCULO 27. Acta de Finalización de la Instrucción y remisión al Funcionario Sancionador. Dentro de los tres (3) días subsiguientes a la conclusión de la fase de instrucción del procedimiento, es decir, a la celebración de la audiencia, el Funcionario Instructor formulará Acta de Finalización de la Instrucción y la notificará a la Persona Procesada y, en caso aplicable, a los Interesados. El Acta de Finalización de la Instrucción podrá hacer mención de las Medidas Provisionales y Medidas de Seguridad que se hubieran adoptado.
+
+Párrafo I. El Acta de Finalización de la Instrucción es un acto de mero trámite que no pone fin al procedimiento sancionador y que, por tanto, no es susceptible de recurso alguno.
+
+Párrafo II. Con la finalidad de resolver el procedimiento, en un plazo de tres (3) días luego de emitida el Acta de Finalización de la Instrucción, el Funcionario Instructor cursará esta al Funcionario Sancionador, así como todos los documentos, alegaciones e informaciones que obren en el expediente, sin perjuicio de lo establecido en el párrafo VIII del artículo 26 de este reglamento.
