@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre “Autopista del Coral Oscar de la Renta” al tramo vial comprendido entre el distribuidor Cruce Cacata-La Romana, hasta el distribuidor Aeropuerto Punta Cana-Bávaro-Verón y Uvero Alto, perteneciente a la Autopista del Coral, provincia La Altagracia.
