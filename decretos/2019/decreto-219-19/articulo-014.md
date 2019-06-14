@@ -1,0 +1,3 @@
+ARTÍCULO 14. Organización del procedimiento. Cada procedimiento sancionador que se tramite se formalizará y organizará de manera sistemática, incorporando sucesiva y ordenadamente al expediente correspondiente los testimonios, actuaciones, actos administrativos, notificaciones y demás documentos que sean preparados por el Ministerio de Industria, Comercio y Mipymes (MICM) o aportados por cualquiera de las partes del procedimiento. El procedimiento así formalizado quedará bajo la responsabilidad del Funcionario Instructor hasta el momento de la remisión del expediente al Funcionario Sancionador, quien se hará cargo de este y de su continuación hasta la Resolución o el archivo definitivo de las actuaciones.
+
+Capítulo II Sanciones
