@@ -1,0 +1,1 @@
+ARTÍCULO 18. Forma de iniciación. El procedimiento sancionador se iniciará producto de la verificación realizada por el Ministerio de Industria, Comercio y Mipymes (MICM) de la ocurrencia de hechos que puedan constituir Infracción. Esta verificación podrá hacerse de oficio o a propósito de Denuncias que puedan ser presentadas por terceros.
