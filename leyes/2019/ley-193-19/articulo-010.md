@@ -1,0 +1,1 @@
+Artículo 10.- Obligación de la CPEP. La Comisión Permanente de Efemérides Patrias queda encargada de la divulgación de las imágenes de los patricios Juan Pablo Duarte, Ramón Matías Mella y Francisco del Rosario Sánchez y de vigilar el cumplimiento de esta ley.
