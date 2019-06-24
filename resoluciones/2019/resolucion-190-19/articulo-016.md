@@ -1,0 +1,7 @@
+Artículo 16. Régimen de prestaciones.
+
+1. Cuando se trate de regímenes de capitalización individual, los afiliados a la Entidad Administradora de Fondos de Pensiones o institución similar financiarán sus pensiones con el saldo acumulado en su cuenta de capitalización individual, en los términos establecidos en la legislación del Estado Parte de que se trate.
+
+Si, de acuerdo a la legislación de un Estado Parte en el que se liquide la pensión se garantiza una pensión mínima, cuando la pensión generada con el saldo acumulado en la cuenta de capitalización individual fuera insuficiente para financiar pensiones de una cuantía al menos igual al de la citada pensión mínima, la institución competente del Estado Parte en el que se liquide la pensión procederá a la totalización de los períodos cumplidos en otros Estados Parte, de acuerdo al artículo 5, para acceder al beneficio de pensión mínima de vejez o invalidez en la proporción que corresponda, calculada de conformidad a lo dispuesto por el artículo 13. Igual derecho tendrán los beneficiarios de pensión de supervivencia.
+
+2. Los trabajadores que se encuentren afiliados a un sistema de pensiones de capitalización individual correspondiente a un Estado Parte, podrán aportar voluntariamente en dicho sistema cotizaciones previsionales, siempre que la legislación nacional de aquél lo permita y durante el tiempo que residan en otro Estado Parte, sin perjuicio de cumplir, además, con la legislación de este último Estado relativa a la obligación de cotizar.
