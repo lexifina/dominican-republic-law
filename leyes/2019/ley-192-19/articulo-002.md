@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación personal. Esta ley es de aplicación a todas las personas, físicas o jurídicas, públicas o privadas, que utilizando cualquier medio violenten el derecho al honor, a la intimidad familiar, a la propia imagen de las personas fallecidas y sus familiares y personas accidentadas.
