@@ -1,0 +1,1 @@
+Artículo 5. El gobierno de la República Federativa del Brasil y el Gobierno de la República Dominicana se comprometen a informar, con la mayor brevedad posible, por vía diplomática, sobre eventuales modificaciones en sus leyes y reglamentos en lo que se refiere a la entrada, tránsito y permanencia de extranjeros en sus respectivos territorios.
