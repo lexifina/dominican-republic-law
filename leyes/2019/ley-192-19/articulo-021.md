@@ -1,0 +1,1 @@
+Artículo 21.- Procedimiento. El procedimiento de la demanda civil en daños y perjuicios por daños causados por intromisiones ilegítimas es el establecido en el Código de Procedimiento Civil de la República Dominicana para los casos comunes.
