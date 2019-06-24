@@ -1,0 +1,1 @@
+Artículo 8.- Colocación por instituciones privadas. Las universidades e instituciones privadas podrán colocar en sus oficinas y dependencias, las imágenes de los patricios Juan Pablo Duarte, Ramón Matías Mella y Francisco del Rosario Sánchez, observando los parámetros oficiales establecidos por la Academia Dominicana de la Historia y el Instituto Duartiano.
