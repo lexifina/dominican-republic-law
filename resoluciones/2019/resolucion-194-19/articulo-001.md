@@ -1,0 +1,3 @@
+Artículo 1. Los nacionales de ambas Partes, portadores de pasaportes comunes u ordinarios validos estarán exentos de visados para entrar, salir, transitar y permanecer en el territorio de la otra Parte, para fines de turismo o de negocios, por un periodo de hasta (60) días, renovable por igual periodo, de forma que el periodo total de la permanencia no exceda de los ciento veinte (120) días en cada periodo de 12 meses a partir de la primera entrada en territorio de ambos países.
+
+Los nacionales de ambos países portadores de documentos de viaje válidos estarán exentos del cobro de tasas de ingreso, referente a la tarjeta de turista, por concepto de la entrada al territorio de una de las dos partes.
