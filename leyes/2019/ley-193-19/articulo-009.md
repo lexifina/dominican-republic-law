@@ -1,0 +1,1 @@
+Artículo 9.- Fondos. Los fondos para la ejecución de esta ley serán consignados por las instituciones obligadas en sus respectivos presupuestos internos, a partir de los recursos establecidos en el Presupuesto General del Estado.
