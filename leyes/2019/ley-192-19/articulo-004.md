@@ -1,0 +1,1 @@
+Artículo 4.- Protección. Las personas accidentadas podrán reclamar la protección de sus derechos a la intimidad y la propia imagen, cuando sin su autorización, estas han sido divulgadas por cualquier medio de comunicación.
