@@ -1,0 +1,1 @@
+Artículo 6.- Asesoría en la colocación de las imágenes. La Comisión Permanente de Efemérides Patrias queda encargada de asesorar y asistir a las instituciones del Estado establecidas en esta ley, en la reproducción y colocación de las imágenes de Juan Pablo Duarte, Ramón Matías Mella y Francisco del Rosario Sánchez en cada una de las dependencias.
