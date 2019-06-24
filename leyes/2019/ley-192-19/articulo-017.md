@@ -1,0 +1,1 @@
+Artículo 17.- Demanda civil. Los familiares vinculados a personas fallecidas sujeto de intromisiones ilegitimas según lo establecido en esta ley, podrán incoar una demanda civil en daños y perjuicios por ante el Tribunal de Primera Instancia correspondiente, para lograr una indemnización por el daño causado.
