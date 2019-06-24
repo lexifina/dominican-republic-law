@@ -1,0 +1,1 @@
+Artículo 5.- Acción de amparo. La protección de los derechos a la intimidad y a la propia imagen de las personas accidentadas, podrá ser reclamada por la vía del amparo establecido en la Constitución y en la Ley No. 137-11, del 13 de junio de 2011, del Tribunal Constitucional y los Procedimientos Constitucionales.
