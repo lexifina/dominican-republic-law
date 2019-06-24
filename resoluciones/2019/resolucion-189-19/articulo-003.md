@@ -1,0 +1,3 @@
+Articulo 3 Respeto por las leyes internas
+
+Las disposiciones del presente Acuerdo no eximirán a los nacionales de las Partes del presente Acuerdo de observar las legislaciones nacionales de las Partes, sin perjuicio de los privilegios e inmunidades garantizados por la Convención de Viena sobre las Relaciones Diplomáticas del 18 de abril de 1961 y la Convención de Viena sobre Relaciones Consulares del 24 de abril de 1963, así como por otras normas de Derecho Internacional aplicables. Asimismo, los titulares de pasaporte diplomático no están exentos de la obligación de solicitar un visado para las estancias superiores a tres meses (90) días.
