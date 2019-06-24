@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto disponer la colocación obligatoria de las imágenes de los padres de la patria Juan Pablo Duarte, Ramón Matías Mella y Francisco del Rosario Sánchez en todas las instituciones públicas del país.
