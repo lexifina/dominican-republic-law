@@ -1,0 +1,1 @@
+Artículo 15.- Exención de intromisión ilegítima. No se consideran intromisiones ilegítimas las actuaciones autorizadas o acordadas por la autoridad competente de acuerdo con la ley, ni cuando predomine un interés histórico, científico o cultural relevante.
