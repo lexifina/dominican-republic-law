@@ -1,0 +1,1 @@
+Artículo 2.- Finalidad. Esta ley tiene por finalidad concienciar a toda la población nacional sobre los problemas de salud mental, la importancia de la atención temprana y la erradicación de los mitos y estigmas en tormo a las mismas.
