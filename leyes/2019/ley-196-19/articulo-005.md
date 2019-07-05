@@ -1,0 +1,1 @@
+Artículo 5.- Fondos. Los fondos para la ejecución de esta ley provendrán de la asignación correspondiente al Ministerio de Salud Pública y Asistencia Social en la Ley de Presupuesto General del Estado.
