@@ -1,0 +1,1 @@
+ARTÍCULO 2. Queda derogado el artículo 9 del Decreto núm. 484-10, del 25 de agosto de 2010, mediante el cual fue designado el señor Francisco Vargas Ramírez, como ministro consejero en la Embajada de la República Dominicana en Ecuador.
