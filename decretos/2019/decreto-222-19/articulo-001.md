@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el artículo 2 del Decreto núm. 260-11, del 25 de abril de 2011, mediante el cual fue designada la señora Natividad Concepción Disla, como embajadora adscrita al Ministerio de Relaciones Exteriores, renunciante.
