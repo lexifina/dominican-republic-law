@@ -1,0 +1,1 @@
+ARTÍCULO 4. Queda derogado el artículo 8 del Decreto núm. 269-07, del 22 de mayo de 2007, mediante el cual fue designado el señor Rafael Emilio Aquino Mariñez, como primer secretario en la Embajada de la República Dominicana en Cuba.
