@@ -1,0 +1,1 @@
+ARTÍCULO 3. Queda derogado el artículo 10 del Decreto núm. 394-10, del 3 de agosto de 2010, mediante el cual fue designado el señor José de Jesús Alvarez, como consejero en la Embajada de la República Dominicana en Madrid, España, renunciante.
