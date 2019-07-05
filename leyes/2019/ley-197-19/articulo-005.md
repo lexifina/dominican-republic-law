@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de distintivo. Durante todo el mes de octubre se colocará un símbolo distintivo alusivo al “Día Nacional de la Atención a la Salud Mental”, en todas las oficinas o dependencias de los órganos y entes de la administración pública.
