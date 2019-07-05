@@ -1,0 +1,1 @@
+Artículo 9.- Autoridad competente. Para la ejecución de todo lo previsto en esta ley, el Ministerio de Salud Pública y Asistencia Social (MISPAS), contará con la colaboración del Colegio Médico Dominicano (CMD), la Sociedad Dominicana de Psiquiatría, el Colegio Dominicano de Psicólogos, y la Asociación Nacional de Clínicas Privadas (ANDECLIP).
