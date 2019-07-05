@@ -1,0 +1,1 @@
+Artículo 10.- Fondos. Para la ejecución de lo propuesto en la presente ley, el Poder Ejecutivo, a partir del año fiscal siguiente a la entrada en vigencia de esta ley, consignará en el Presupuesto General del Estado, en el capítulo correspondiente al Ministerio de Salud Pública y Asistencia Social (MISPAS), la partida presupuestaria para tales fines.
