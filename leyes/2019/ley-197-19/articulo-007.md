@@ -1,0 +1,1 @@
+Artículo 7.- Difusión. Se difundirá a través de campañas informativas y de concientización sobre la salud mental en los diferentes medios de comunicación radial, televisiva, digital y prensa escrita del país.
