@@ -1,0 +1,1 @@
+Artículo 4.- Competencia. Queda a cargo del Ministerio de Salud Pública y Asistencia Social, en coordinación con el Colegio Dominicano de Cirujanos, la celebración de los actos conmemorativos del “Día Nacional del Cirujano” y de ejecutar las medidas correspondientes para la aplicación de esta ley.
