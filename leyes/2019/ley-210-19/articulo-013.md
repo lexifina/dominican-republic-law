@@ -1,0 +1,1 @@
+Artículo 13.- Colocación de bandera en una calle este-oeste. La Bandera Nacional colocada sobre una calle orientada este-oeste, se hará de manera que el azul superior esté orientado en dirección al norte.
