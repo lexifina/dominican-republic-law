@@ -1,0 +1,1 @@
+Artículo 52.- Entrada en vigencia. Esta ley entrará en vigencia a partir de su promulgación y publicación, según la Constitución de la República y transcurridos los plazos fijados en el Código Civil de la República Dominicana.
