@@ -1,0 +1,1 @@
+Artículo 16.- Colocación de bandera junto a la de otros estados. Cuando la Bandera Nacional deba ser enarbolada junto a la de otros estados, en ocasión de actividades internacionales, se tomarán en cuenta las normas y los usos internacionalmente establecidos.
