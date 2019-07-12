@@ -1,0 +1,1 @@
+Artículo 17.- Prominencia de la Bandera Nacional. La Bandera Nacional siempre figurará en un punto de mayor prominencia que los correspondientes a las banderas institucionales, las cuales no podrán enarbolarse sin estar acompañadas por esta.
