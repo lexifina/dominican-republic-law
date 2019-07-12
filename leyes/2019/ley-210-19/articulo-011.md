@@ -1,0 +1,1 @@
+Artículo 11.- Colocación de bandera en forma horizontal. Cuando la Bandera Nacional sea colocada de manera horizontal, se pondrá de modo que el cuartel superior azul quede a la derecha, o sea, arriba a la izquierda de quien observa.

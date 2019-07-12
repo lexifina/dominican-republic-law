@@ -1,0 +1,1 @@
+Artículo 27.- Uso del Escudo Nacional por notarios públicos. Los notarios públicos usarán en el centro de sus sellos gomígrafos o sellos secos el Escudo Nacional. También lo usarán en la parte superior de las hojas que sirven para redactar sus actos públicos o auténticos. SECCIÓN II DE LA IRREVERENCIA CONTRA EL ESCUDO NACIONAL

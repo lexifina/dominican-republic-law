@@ -1,0 +1,1 @@
+Artículo 39.- Penas por ultraje contra los símbolos patrios. Las personas que cometan ultraje contra el uso correcto de cualquiera de los símbolos patrios serán castigadas con la pena de uno a tres meses de prisión y multa de cinco a veinte salarios mínimos del sector público.

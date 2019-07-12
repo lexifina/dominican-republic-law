@@ -1,0 +1,1 @@
+Artículo 42.- Tribunal competente. El juzgado de paz es el tribunal competente para conocer las violaciones a esta ley y, en consecuencia, para aplicar las sanciones establecidas. CAPÍTULO VI DE LAS DISPOSICIONES GENERALES

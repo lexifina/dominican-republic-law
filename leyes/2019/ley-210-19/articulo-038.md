@@ -1,0 +1,1 @@
+Artículo 38.- Penas por irreverencia contra los símbolos patrios. Se castiga con la pena de quince a treinta días de prisión y multa de uno a cinco salarios mínimos del sector público a toda persona que cometa actos que constituyan irreverencia contra la Bandera Nacional, el Escudo Nacional o el Himno Nacional.
