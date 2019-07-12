@@ -1,0 +1,1 @@
+Artículo 15. - Colocación de la Bandera Nacional junto a otras banderas. Cuando la Bandera Nacional figure junto a otras banderas y el número total resulte par, esta se colocará a la derecha del lugar, a la izquierda de quien la observe; si el número total resulta impar, irá en el centro.
