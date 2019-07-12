@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Esta ley es de aplicación en todo el territorio de la República Dominicana y en las embajadas, consulados y legaciones dominicanas en el extranjero. CAPÍTULO II DE LA BANDERA NACIONAL
