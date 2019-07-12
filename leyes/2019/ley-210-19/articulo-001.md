@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto regular el uso de la Bandera Nacional, el Escudo Nacional y el Himno Nacional, símbolos patrios de la República Dominicana. _________________________________________________________________________
