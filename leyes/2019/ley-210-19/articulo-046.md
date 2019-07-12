@@ -1,0 +1,1 @@
+Artículo 46.- Obligación de cantar el Himno Nacional en los centros educativos. Es obligatorio cantar o hacer escuchar el Himno Nacional antes del inicio de las clases en las tandas matutinas, vespertinas y nocturnas, en escuelas públicas y colegios privados.
