@@ -1,0 +1,1 @@
+Artículo 41.- Reglamentos de los cuerpos castrenses y policiales. Las Fuerzas Armadas y la Policía Nacional mantendrán la aplicación de las disposiciones reglamentarias relativas a sus organismos y a los homenajes a los símbolos patrios.
