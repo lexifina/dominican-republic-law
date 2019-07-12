@@ -1,0 +1,1 @@
+Artículo 12.- Colocación de la bandera en la pared. Cuando la Bandera Nacional sea colocada en la pared de forma vertical, el cuartel superior azul quedará a la derecha, o sea, arriba a la izquierda de quien observa.
