@@ -1,0 +1,1 @@
+Artículo 44.- Prohibición de usos de colores de símbolos patrios. Queda prohibido el uso de los colores de los símbolos patrios para identificar agrupaciones, partidos o movimientos políticos de forma tal que combinados dichos colores se asemejen a la forma de la Bandera Nacional.
