@@ -1,0 +1,1 @@
+Artículo 29.- Ultraje contra el Escudo Nacional. Se considera ultraje contra el Escudo de Armas de la República las siguientes acciones: 1) Destruirlo de cualquier forma en público. 2) Arrojarlo al suelo en señal de menosprecio. 3) Sustraerlo dolosamente de monumentos y edificaciones públicas. 4) Profanarlo en cualquier circunstancia. CAPÍTULO IV DEL HIMNO NACIONAL

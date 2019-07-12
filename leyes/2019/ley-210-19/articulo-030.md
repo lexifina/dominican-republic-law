@@ -1,0 +1,1 @@
+Artículo 30.- Himno Nacional. El Himno Nacional de la República Dominicana constituye el símbolo sonoro de la patria y está consagrado en el artículo 33 de la Constitución de la República. SECCIÓN I DEL USO Y DIFUSIÓN DEL HIMNO NACIONAL

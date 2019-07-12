@@ -1,0 +1,1 @@
+Artículo 9.- Uso de banderas por representantes de otros estados. Las embajadas, consulados o legaciones diplomáticas establecidas en la República Dominicana podrán enarbolar libremente sus banderas en sus locales, establecimientos y residencias, sin necesidad de hacerlas acompañar por la Bandera Nacional.
