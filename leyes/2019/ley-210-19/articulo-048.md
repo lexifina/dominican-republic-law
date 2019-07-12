@@ -1,0 +1,1 @@
+Artículo 48.- Denuncia de faltas contra los símbolos patrios. La Comisión Permanente de Efemérides Patrias, la Academia Dominicana de la Historia, el Instituto Duartiano o cualquier persona puede denunciar ante el Ministerio Público competente la comisión de faltas contra los símbolos patrios.

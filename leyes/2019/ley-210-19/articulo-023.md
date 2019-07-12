@@ -1,0 +1,1 @@
+Artículo 23.- Eliminación de bandera. Cuando la Bandera Nacional se encuentre en mal estado será eliminada con la dignidad debida, adoptando las medidas que no dejen evidencia pública alguna. SECCIÓN III DE LAS PROHIBICIONES EN EL USO DE LA BANDERA NACIONAL

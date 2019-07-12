@@ -1,0 +1,1 @@
+Artículo 40.- Reincidencia. La reincidencia en el caso de irreverencia o ultraje contra los símbolos patrios se castiga con el doble de las penas establecidas en los artículos 38 y 39 de la presente ley.
