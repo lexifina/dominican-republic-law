@@ -1,0 +1,1 @@
+Artículo 33.- Interpretación del Himno Nacional en actos oficiales. Los actos oficiales del Estado y los conciertos de bandas de músicas institucionales o municipales, sea en público o transmitidos por radio, televisión o internet serán iniciados con la interpretación del Himno Nacional.
