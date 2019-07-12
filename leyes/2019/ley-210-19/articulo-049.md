@@ -1,0 +1,1 @@
+Artículo 49.- Acción del Ministerio Público. El Ministerio Público, aun de oficio, puede poner en marcha la acción pública por la comisión de faltas contra los símbolos patrios. CAPÍTULO VII DE LAS DISPOSICIONES FINALES
