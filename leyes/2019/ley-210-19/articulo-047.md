@@ -1,0 +1,1 @@
+Artículo 47.- Campañas educativas sobre símbolos patrios. Las dependencias oficiales del Estado, así como la Academia Dominicana de la Historia, el Instituto Duartiano y la Comisión Permanente de Efemérides Patrias (CPEP), organizarán y ejecutarán campañas educativas orientadas al buen uso de los símbolos patrios.
