@@ -1,0 +1,1 @@
+Artículo 7.- Uso de banderines y pequeñas banderas. Está permitido el uso de banderines y pequeñas banderas para ser exhibidas en desfiles y actos cívicos, en vehículos de motor, actividades escolares y deportivas, bajo la condición de que guarden la proporción de las dimensiones de la Bandera Nacional, los colores establecidos y figure en el centro el Escudo Nacional.
