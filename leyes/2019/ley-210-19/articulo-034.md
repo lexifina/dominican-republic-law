@@ -1,0 +1,1 @@
+Artículo 34.- Interpretación del Himno Nacional en actos deportivos y culturales. Los eventos deportivos y culturales auspiciados por el Estado o por el sector privado serán iniciados con la interpretación del Himno Nacional. Párrafo.- En los actos a los que se refiere el artículo 33 y este artículo, el Himno Nacional no será aplaudido.

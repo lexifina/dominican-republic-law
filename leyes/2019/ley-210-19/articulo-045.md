@@ -1,0 +1,1 @@
+Artículo 45.- Inclusión de símbolos patrios en programas de estudio. Se establece la obligatoriedad de incluir el Himno Nacional y los demás símbolos patrios en los programas de estudio de los niveles primarios y secundarios de las escuelas públicas y colegios privados del país. _________________________________________________________________________
