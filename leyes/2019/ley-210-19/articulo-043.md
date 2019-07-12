@@ -1,0 +1,1 @@
+Artículo 43.- Colocación de símbolos patrios en cuadernos. Las portadas o contraportadas de cuadernos, mascotas o cualquier objeto escolar similar, editados con fondos públicos o promovidos por entes públicos estatales, tendrá impreso un símbolo patrio, y su inserción tendrá la dignidad y relevancia correspondiente.
