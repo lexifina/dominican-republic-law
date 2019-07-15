@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Fondo de Cohesión Territorial con el propósito de promover entre el Gobierno Central y los gobiernos locales el cofinanciamiento de proyectos de inversión pública de interés común, con énfasis en los municipios más deprimidos.
