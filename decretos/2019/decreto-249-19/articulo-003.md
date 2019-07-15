@@ -1,0 +1,1 @@
+ARTÍCULO 3. Los recursos consignados en el presupuesto nacional al Fondo de Cohesión Territorial están dirigidos a cofinanciar las inversiones de alto impacto en el desarrollo sostenible local y la prestación de servicios municipales básicos que realicen los ayuntamientos y las juntas de distritos municipales, para que su alcance llegue a aquellos más carenciados.
