@@ -1,0 +1,1 @@
+ARTÍCULO 8. Una vez establecido el Comité Interinstitucional, este aprobará la normativa correspondiente a la operación del Fondo de Cohesión Territorial, la cual será puesta en vigencia mediante resolución administrativa del Ministerio de Economía, Planificación y Desarrollo (MEPyD).
