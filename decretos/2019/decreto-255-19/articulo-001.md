@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano José Ortega, alias Francisco Manuel Brito, alias Francisco Nina, alias Francisco Antonio Nina Brito, alias Francisco Antonio Nina, alias Frank Antonio Nina, por motivo de los cargos que se le imputan en el acta de acusación formal núm. SUCR1410096, del 10 de febrero de 2014, conocido como 2014-10096, del Tribunal Superior de Massachusetts, condado de Suffolk, conocido como el Departamento del Tribunal Superior del Tribunal para Asuntos Penales, los cuales son los siguientes:
+
+Cargos 1, 2 y 3: Violación a un niño menor de 16 años, en contravención de la Sección 23 del Capítulo 265 de las leyes generales de Massachusetts.
+
+Cargo 4: Maltrato físico y agresión indecente a un niño menor de 14 años, en contravención de la Sección 13B del Capítulo 265 de las leyes generales de Massachusetts.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano José Ortega, alias Francisco Manuel Brito, alias Francisco Nina, alias Francisco Antonio Nina Brito, alias Francisco Antonio Nina, alias Frank Antonio Nina, bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
