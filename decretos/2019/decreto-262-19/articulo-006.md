@@ -1,0 +1,1 @@
+ARTÍCULO 6.- El Sistema de Monitoreo de la Administración Pública Municipal (SISMAP Municipal), creado mediante Decreto núm. 85-15, se constituye en la plataforma tecnológica responsable para dar seguimiento al avance del fortalecimiento de la gestión pública municipal.
