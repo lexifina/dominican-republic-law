@@ -1,0 +1,3 @@
+ARTÍCULO 7.- Se instruye para que el SISMAP Municipal incorpore progresivamente a todos los gobiernos locales del país tanto en la dimensión de gestión interna y procedimental como en la dimensión de servicios municipales, todo ello administrado y conducido por el Ministerio de Administración Pública (MAP) en su calidad de rector del fortalecimiento institucional, en coordinación con los demás órganos y entidades concurrentes.
+
+PÁRRAFO: Al término de cada trimestre, se elaborará y hará de conocimiento público el estado de situación del SISMAP Municipal y anualmente se realizará una actividad oficial de reconocimiento a los mejores gobiernos locales del SISMAP Municipal en base a la puntuación obtenida en dicho sistema.
