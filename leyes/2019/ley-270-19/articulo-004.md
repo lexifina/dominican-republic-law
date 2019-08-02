@@ -1,0 +1,1 @@
+Artículo 4.- Creación. Se crea una Comisión Especial compuesta por el ministro de Cultura o un representante, el ministro de Educación o un representante, el presidente de la Fundación Juan Bosch, Inc., el director de la Biblioteca Nacional, y el director del Archivo General de la Nación, a fin de garantizar la aplicación y cumplimiento de la presente ley.
