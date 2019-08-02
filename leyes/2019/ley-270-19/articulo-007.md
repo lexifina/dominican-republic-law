@@ -1,0 +1,1 @@
+Artículo 7.- Eventos culturales. El Ministerio de Cultura organizará periódicamente conferencias, paneles, tertulias y eventos culturales en todo el país, en donde se analice y promueva la obra literaria de Juan Emilio Bosch Gaviño.
