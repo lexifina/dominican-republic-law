@@ -1,0 +1,1 @@
+Artículo 6.- Conmemoración. Se declara el 30 de junio de cada año “Día del Profesor Juan Bosch Gaviño”, para rememorar su vida, sus aportes éticos y cívicos, como figura emblemática de la proceridad que simboliza y enarbola.
