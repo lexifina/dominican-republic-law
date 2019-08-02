@@ -1,0 +1,3 @@
+Artículo 5.- Publicaciones y preservación. Las entidades estatales que integran la Comisión Especial producirán y difundirán publicaciones de la obra de Juan Emilio Bosch Gaviño, a fin de que todos los dominicanos y dominicanas tengan acceso permanente a la misma, en acuerdo con la Fundación Juan Bosch como entidad custodio y conforme a lo establecido en la legislación vigente sobre derecho de autor.
+
+Párrafo.- Las entidades estatales que integran la Comisión Especial proveerán la colaboración material, técnica e institucional para preservar el acervo documental, archivístico y la obra del profesor Juan Bosch.
