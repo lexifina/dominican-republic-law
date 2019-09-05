@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano dominicano José Jesús Tapia Pérez, alias Bola Negra, alias Bola, alias Boludo, alias Juan Carlos López (Tapia Pérez), por motivo del cargo que se le imputa en la Segunda Acusación de Reemplazo en el caso núm. 17-20412-CR Middlebrooks (s)(s), del 11 de
+
+abril de 2019, también conocido como 17-CR-20412-MIDDLEBROOKS, 17-20412-CRDMM(s)(s), y 1:17-cr-20412-DMM), del Tribunal de Distrito de los Estados Unidos, Distrito Sur de Florida, el cual es el siguiente:
+
+Primer cargo: Asociación delictuosa para con conocimiento distribuir cinco o más kilogramos de cocaína, con la intención, el conocimiento o teniendo causa razonable para creer que dicha sustancia controlada se importaría a los Estados Unidos, en violación a las secciones 963, 959(a)(2), y 960(b)(1)(B), del Título 21 del Código de los Estados Unidos.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano José Jesús Tapia Pérez, alias Bola Negra, alias Bola, alias Boludo, alias Juan Carlos López (Tapia Pérez), bajo ninguna circunstancia se le juzgará por una infracción diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de la infracción por el cual se dispone su extradición y deberá ser juzgado.
