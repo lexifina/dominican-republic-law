@@ -1,0 +1,1 @@
+Artículo 36.- Asesorías al microcrédito. El Consejo de Mecenazgo (CONME) brindará, a través del director general de Mecenazgo, información y asesoría técnica para el acceso al microcrédito ante la banca pública y privada nacional, a aquellas personas titulares de derechos de los proyectos y propuestas declarados de interés cultural.
