@@ -1,0 +1,1 @@
+Artículo 25. Solicitud de ampliación de plazo. El beneficiario podrá solicitar al Consejo de Mecenazgo (CONME), vía la dirección ejecutiva, una ampliación del plazo establecido para la ejecución del proyecto.

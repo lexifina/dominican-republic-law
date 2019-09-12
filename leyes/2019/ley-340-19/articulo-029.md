@@ -1,0 +1,1 @@
+Artículo 29.- Registro Nacional de Beneficiarios. Se crea el Registro Nacional de Beneficiarios (RENABE) como parte de la Dirección General de Mecenazgo, encargada de realizar la inscripción de los beneficiarios para recibir donaciones o patrocinios.
