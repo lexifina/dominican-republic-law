@@ -1,0 +1,3 @@
+Artículo 26.- Revisión u otorgamiento de nuevo plazo. El Consejo de Mecenazgo (CONME) dispondrá de las medidas administrativas y técnicas que fueren necesarias para la comprobación y evaluación de cualquier situación, que impida al beneficiario cumplir con los plazos contenidos en el proyecto presentado, previa revisión de su solicitud.
+
+Párrafo.- El Consejo de Mecenazgo (CONME) puede, mediante autorización motivada, otorgar una ampliación del plazo o de lo contrario recomendar la sanción correspondiente, conforme a los procedimientos técnicos y legales establecidos en esta ley y su reglamento de aplicación.
