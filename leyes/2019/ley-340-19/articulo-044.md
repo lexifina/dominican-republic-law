@@ -1,0 +1,1 @@
+Artículo 44.- Forma de depósito de aporte. Los aportes directos para el tipo de mecenazgo ascendentes al uno por ciento (1%) neto del patrocinio descrito en el artículo 39 numeral 3, serán depositados por el beneficiario mediante cheque de administración, girado a favor del Fondo Solidario de Apoyo a la Cultura.

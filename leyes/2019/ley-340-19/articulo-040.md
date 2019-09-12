@@ -1,0 +1,1 @@
+Artículo 40.- Restricciones al uso de bienes. Los bienes muebles e inmuebles recibidos a título de donación o patrocinio no podrán destinarse para fines distintos al objeto de esta ley ni darles un uso lucrativo, salvo que así se establezca con carácter previo, siempre que dicho uso cumpla con los objetivos de esta ley y los reglamentos que sean dictados para tales fines.
