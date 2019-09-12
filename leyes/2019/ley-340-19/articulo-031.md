@@ -1,0 +1,1 @@
+Artículo 31.- Operaciones del RENABE. El Registro Nacional de Beneficiarios (RENABE) operará con el propósito de permitir acceso público y servir de consulta a las personas o instituciones que lo requieran, en procura de establecer un marco de transparencia en la ejecución de los presupuestos y cronogramas de trabajo de los mismos.
