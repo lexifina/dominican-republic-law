@@ -1,0 +1,1 @@
+Artículo 7.- Consejo de Mecenazgo. Se crea el Consejo de Mecenazgo (CONME), como órgano rector de la Dirección General de Mecenazgo, con las obligaciones de establecer las políticas públicas para el incentivo del mecenazgo cultural.
