@@ -1,0 +1,1 @@
+Artículo 45.- Transferencia de excedentes. Los excedentes derivados de las donaciones a favor de proyectos específicos, que superen la financiación prevista en los mismos, serán transferidos a la cuenta del Fondo Solidario de Apoyo a la Cultura (FOSAC).
