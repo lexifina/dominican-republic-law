@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto fomentar la paternidad y maternidad responsables, mediante la declaratoria del día 9 de abril de cada año como “Día Nacional de la Maternidad y la Paternidad Responsables” y la entrega de reconocimientos a los padres y madres responsables, a partir de sus actividades desarrolladas en las escuelas del país.
