@@ -1,0 +1,1 @@
+Artículo 50.- Incentivo para donantes de bienes. Las personas físicas o jurídicas que donen bienes para que formen parte del patrimonio histórico, artístico y cultural de la nación podrán beneficiarse del incentivo fiscal establecido en el artículo 33.
