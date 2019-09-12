@@ -1,0 +1,1 @@
+Artículo 35.- Emisión de certificado. La Dirección General de Impuestos Internos (DGII) emitirá un certificado contentivo de la deducción correspondiente, solo a las personas o instituciones que estén al día con sus obligaciones fiscales.
