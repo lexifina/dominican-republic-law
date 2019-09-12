@@ -1,0 +1,1 @@
+Artículo 42.- Publicación de condición de donante. Los donantes podrán publicar en medios de comunicación su condición de donante al Fondo Solidario de Apoyo a la Cultura, previa acreditación en el Registro Nacional de Mecenazgo el consentimiento por escrito del beneficiario del proyecto, debiendo notificarlo al Consejo de Mecenazgo (CONME).
