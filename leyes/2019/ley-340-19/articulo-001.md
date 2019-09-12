@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer un régimen de fomento e incentivo a las iniciativas y aportes económicos y de otra índole de mecenazgo del sector privado, sea de personas físicas o jurídicas, nacionales o extranjeras, para que contribuyan al financiamiento, total o parcial, de programas y proyectos para el desarrollo cultural de la nación.
