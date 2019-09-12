@@ -1,0 +1,1 @@
+Artículo 5.- Promoción. El Estado dominicano debe promover la paternidad y la maternidad responsables y el Ministerio de Educación velará porque cada 9 de abril, las escuelas realicen los reconocimientos de lugar.
