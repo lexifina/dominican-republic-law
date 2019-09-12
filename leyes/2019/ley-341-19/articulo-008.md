@@ -1,0 +1,1 @@
+Artículo 8.- Parámetros para los reconocimientos. El Ministerio de Educación dictará las resoluciones correspondientes, estableciendo los parámetros que deben observar las escuelas para otorgar los reconocimientos establecidos por esta ley.
