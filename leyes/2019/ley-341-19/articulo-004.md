@@ -1,0 +1,1 @@
+Artículo 4.- Entrega de reconocimientos. El 9 de abril de cada año, en todos los centros educativos donde se imparta educación primaria y secundaria, se reconocerá uno o más padres y madres responsables que se destaquen por su participación activa en la educación, la protección integral y el bienestar de sus hijos e hijas.
