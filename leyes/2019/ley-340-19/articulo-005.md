@@ -1,0 +1,1 @@
+Artículo 5.- Creación. Se crea la Dirección General de Mecenazgo (DGM), como órgano autónomo y descentralizado del Estado, con personalidad jurídica, con autonomía administrativa, financiera y técnica, adscrita al Ministerio de Cultura.
