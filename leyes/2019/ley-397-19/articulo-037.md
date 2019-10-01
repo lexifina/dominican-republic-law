@@ -1,0 +1,1 @@
+Artículo 37.- Condición de las pensiones de las y los afiliados. Las pensiones por discapacidad y sobrevivencia correspondientes a las y los afiliados que estuvieron amparados por las leyes 1896 y 379 y cualquier otra ley de reparto que haya sido administrada por el Autoseguro serán vitalicias.
