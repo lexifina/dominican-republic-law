@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto, crear el Instituto Dominicano de Prevención y Protección de Riesgos Laborales (IDOPPRIL), establecer el proceso de disolución del Instituto Dominicano de Seguros Sociales (IDSS) y modificar la Ley 87-01, del 9 de mayo de 2001, que crea el Sistema Dominicano de Seguridad Social.
