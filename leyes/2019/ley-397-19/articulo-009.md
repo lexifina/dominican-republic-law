@@ -1,0 +1,1 @@
+Artículo 9.- Asistencia. La asistencia de la representación del Ministerio de Trabajo será obligatoria para el quórum, a menos que se delegue encabezar la reunión en el representante del Ministerio de Salud Pública y Asistencia Social.
