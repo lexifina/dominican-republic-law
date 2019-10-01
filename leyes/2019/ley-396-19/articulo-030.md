@@ -1,0 +1,1 @@
+Artículo 30.- Venta irregular. La venta irregular, o distracción de bienes embargados será sancionada con pena de tres a diez años de prisión y multa de diez a cincuenta salarios mínimos del sector público.

@@ -1,0 +1,1 @@
+Artículo 33.- Derogación. Esta ley deroga los numerales 2 y 3 del artículo 51 de la Ley No.140-15 del 7 de agosto del 2015, del Notariado e instituye el Colegio Dominicano de Notarios. Deroga las leyes Nos. 301 y 89-05, de 1964 y 2005, respectivamente, y modifica el Art. 9, parte capital, de la Ley No. 716 del año 1944, sobre funciones públicas de los cónsules dominicanos.
