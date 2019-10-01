@@ -1,0 +1,1 @@
+Artículo 9.- Instancia de solicitud. La instancia de solicitud de fuerza pública para trabar medidas conservatorias será hecha a requerimiento y con la firma del ministerial actuante designado por el acreedor y cualquier otra persona física o jurídica titular de derechos para la ejecución.
