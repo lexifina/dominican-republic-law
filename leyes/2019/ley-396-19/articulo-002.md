@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Esta ley tiene aplicación para la ejecución de las medidas conservatorias y ejecutorias sobre muebles e inmuebles; así como a los actos comprobatorios propios de los embargos y apropiaciones inmobiliarias y desalojos de inmuebles; y demás medidas para las cuales se requiera la presencia de la fuerza pública.
