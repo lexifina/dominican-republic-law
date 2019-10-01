@@ -1,0 +1,1 @@
+Artículo 17.- Medidas de instrucción. El Ministerio Público, antes de dictar el auto de otorgamiento de la fuerza pública, podrá solicitar cualquier otra documentación que entienda útil, así como realizar las investigaciones o inspecciones que entienda prudente para asegurar que no haya errores ni excesos en la ejecución.
