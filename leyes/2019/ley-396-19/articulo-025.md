@@ -1,0 +1,1 @@
+Artículo 25.- Participación del Abogado o el ejecutante. El abogado o el ejecutante que requiera o participe en la ejecución de un embargo o medida conservatoria sin título ejecutorio, se castigarán con una pena de uno a tres años de prisión y multa de veinte a cincuenta salarios mínimos del sector público.
