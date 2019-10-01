@@ -1,0 +1,1 @@
+Artículo 11.- Convocatoria. El Consejo del Instituto Dominicano de Prevención y Protección de Riesgos Laborales (IDOPPRIL) sesionará ordinariamente una vez cada trimestre y en forma extraordinaria, cada vez que sea convocado por su Presidencia o por la mayoría de sus miembros.
