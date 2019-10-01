@@ -1,0 +1,1 @@
+Artículo 35.- Supervisión, fiscalización, control y monitoreo. De conformidad con lo establecido en la Ley No. 87-01 del 9 de mayo de 2001, que crea el Sistema Dominicano de Seguridad Social y sus normas complementarias, la supervisión, fiscalización, control y monitoreo del Seguro de Riesgos Laborales estará a cargo de la Superintendencia de Salud y Riesgos Laborales (SISALRIL).
