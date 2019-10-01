@@ -1,0 +1,1 @@
+Artículo 24.- Intervenciones de promoción y prevención. Las intervenciones de promoción y prevención de la salud de las y los trabajadores y de los riesgos laborales, serán realizadas de acuerdo con las normativas del Ministerio de Trabajo.
