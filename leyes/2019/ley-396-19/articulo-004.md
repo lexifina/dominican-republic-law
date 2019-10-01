@@ -1,0 +1,1 @@
+Artículo 4.- Competencia de ejecución. Las ejecuciones de las sentencias o de los títulos ejecutorios serán realizadas por un ministerial requerido, quien tendrá que hacerse acompañar de la fuerza pública.
