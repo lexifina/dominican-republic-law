@@ -1,0 +1,1 @@
+Artículo 2. Se deroga el numeral 6 del artículo 1 del decreto núm. 348-17, del 12 de septiembre de 2017, que declaró de utilidad pública e interés social varias porciones de terrenos ubicadas en el municipio y provincia La Romana, propiedad de NEGOCIOS & REPRESENTACIONES RABIESA, S. A., por el registrador de títulos de San Pedro de Macorís.
