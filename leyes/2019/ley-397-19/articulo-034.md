@@ -1,0 +1,3 @@
+Artículo 34.- Transferencia de patrimonio. El Instituto Dominicano de Prevención y Protección de Riesgos Laborales (IDOPPRIL) asume en nombre y representación de la Administradora de Riesgos Laborales Salud Segura (ARL SS) la responsabilidad y la gestión de todos los procesos administrativos, financieros y jurídicos en curso, incluyendo su patrimonio, los activos y pasivos, cuentas bancarias, registro de contribuyente (RNC),
+
+acuerdos, convenios, contratos y otros compromisos vigentes, así como cualquier otro proceso actualmente gestionado a nombre de la ARL SS, mientras se completa la transición, en apego a lo descrito en esta ley.
