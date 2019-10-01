@@ -1,0 +1,1 @@
+Artículo 4. Creación. Se crea el Instituto Dominicano de Prevención y Protección de Riesgos Laborales (IDOPPRIL), adscrito al Ministerio de Trabajo, como entidad pública, autónoma, con personería jurídica y patrimonio propio.
