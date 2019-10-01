@@ -1,0 +1,1 @@
+Artículo 5.- Órgano competente otorgamiento de fuerza pública. El Ministerio Público es el órgano responsable del otorgamiento de la fuerza pública, para las ejecuciones de las sentencias o de los títulos ejecutorios, a requerimiento de sus beneficiarios o de los titulares de los derechos.

@@ -1,0 +1,1 @@
+Artículo 24.- Sanciones por Inobservancia del procedimiento. La ejecución de medidas ejecutorias y conservatorias inobservando el procedimiento establecido en esta ley, se sancionará con la pena de tres a cinco años de prisión y multa de diez a veinte salarios mínimos del sector público.
