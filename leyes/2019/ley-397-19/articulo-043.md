@@ -1,0 +1,1 @@
+Artículo 43.– Adopción de medida por el Poder Ejecutivo. El Poder Ejecutivo adoptará las medidas correspondientes para asegurar la continuidad de los derechos de las y los afiliados, así como para garantizar que los derechos de los trabajadores sean adecuadamente protegidos y conservados, a partir de la entrada en vigencia de esta ley.
