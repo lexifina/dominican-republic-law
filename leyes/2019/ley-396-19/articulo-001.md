@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto asegurar la legalidad y la razonabilidad de las actuaciones de los ministeriales actuantes y agentes que lo asistieren en el otorgamiento de la fuerza pública para llevar a cabo las medidas conservatorias y ejecutorias.
