@@ -1,0 +1,1 @@
+Artículo 26.- Falsedad. El que comete falsedad en la instrumentación de las actas que se levantaran en la ejecución de un embargo o medida conservatoria, será sancionado con una pena de tres a diez años de prisión y multa de diez a cincuenta salarios mínimos del sector público.
