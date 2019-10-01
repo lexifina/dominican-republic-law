@@ -1,0 +1,1 @@
+Artículo 10.- Decisiones. Las decisiones se tomarán por mayoría de votos de los asistentes a la reunión, siempre que cuenten con el voto favorable de la o el ministro de Trabajo, en su calidad de presidente del Consejo, salvo que delegue la presidencia en la o el ministro de Salud Pública y Asistencia Social.
