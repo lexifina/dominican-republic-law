@@ -1,0 +1,1 @@
+Artículo 23.- Ejecución de embargo sin título. La ejecución de un embargo o medidas conservatorias sin un título ejecutorio, se sancionará con prisión de tres a cinco años y multa de diez a cincuenta salarios mínimos del sector público.
