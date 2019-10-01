@@ -1,0 +1,1 @@
+Artículo 28.- Embargo a bienes de terceros. El embargo o medida conservatoria realizada a bienes de un tercero, por inobservancia del procedimiento establecido en la presente ley, será sancionado con una pena de tres a cinco años de prisión y multa de diez a veinte salarios mínimos del sector público.
