@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se dispone que las instituciones de la Administración Pública pongan al servicio de la Junta Central Electoral los días sábado 5 y domingo 6 de octubre los vehículos que esta requiera para la celebración de las elecciones primarias.
