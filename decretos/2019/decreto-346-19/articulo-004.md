@@ -1,0 +1,5 @@
+ARTÍCULO 4. Inspecciones de productos que requieren controles de temperatura y humedad. Para evitar romper la cadena de frío, las inspecciones de las distintas entidades que intervienen en los procesos de verificación de mercancía –en los puertos, aeropuertos y en la frontera terrestre–, deberán realizarse en un recinto o espacio que se adecue a la temperatura y humedad del producto a inspeccionarse, así como contar con los equipos a utilizar por las distintas entidades.
+
+PÁRRAFO I. El Ministerio de Agricultura desarrollará un procedimiento expedito para medir la temperatura y humedad del producto –antes y después de la inspección–, y garantizar que cumpla con los estándares establecidos para estos.
+
+PÁRRAFO II. Se instruye al Ministerio de Agricultura, al Departamento Aeroportuario, a la Autoridad Portuaria Dominicana y a la Dirección General de Aduanas a realizar las acciones necesarias para que en un plazo de un (1) año, a partir de la promulgación de este decreto, los puertos, aeropuertos y puntos de frontera cuenten con el espacio o recinto y los equipos a utilizar por las distintas entidades, requeridos en este artículo.
