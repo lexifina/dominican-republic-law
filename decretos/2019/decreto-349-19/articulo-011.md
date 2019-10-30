@@ -1,0 +1,1 @@
+ARTÍCULO 11. Dependencia administrativa y financiera. La Secretaría Técnica Nacional de la Red Nacional SSAN es una dependencia adscrita, administrativa y financieramente, al Ministerio de la Presidencia (MINPRE) en su calidad de presidente del CONASSAN.
