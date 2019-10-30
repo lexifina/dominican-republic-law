@@ -1,0 +1,1 @@
+ARTÍCULO 31. Quórum y deliberaciones de la Red Municipal SSAN. Para que las sesiones de la red municipal sean válidas, deberán contar por lo menos con la presencia de la mitad más uno de los miembros. Igualmente, para la adopción de acuerdos deberá contarse con el voto de la mayoría simple de los miembros.
