@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objetivo. Establecer las normas y disposiciones necesarias para mantener la cadena de frío de los productos perecederos, refrigerados, congelados y ultra congelados en sus procesos de producción y exportación.
