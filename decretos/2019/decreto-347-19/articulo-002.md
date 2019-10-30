@@ -1,0 +1,1 @@
+ARTÍCULO 2. El presente decreto deroga parcialmente el artículo 1 del Decreto núm. 36416, del 2 de diciembre de 2016, únicamente en lo relativo a la modificación del artículo 5 del Reglamento para la Seguridad y Protección contra Incendios, así como cualquier otra disposición legal de igual o menor jerarquía que le sea contraria.
