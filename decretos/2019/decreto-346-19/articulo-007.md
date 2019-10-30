@@ -1,0 +1,5 @@
+ARTÍCULO 7. Envíese al Ministerio de Agricultura, al Ministerio de Salud Pública y Asistencia Social (MISPAS), al Instituto Nacional de Transporte Terrestre (INTRANT), a la Dirección General de Medicamentos, Alimentos y Productos Sanitarios (DIGEMAPS), a la Dirección General de Aduanas (DGA), a la Comisión Aeroportuaria, a la Autoridad Portuaria Dominicana (APORDOM), al Instituto Nacional de Protección de los Derechos del Consumidor (PROCONSUMIDOR), a la Dirección General de Seguridad de Tránsito y Transporte Terrestre (DIGESETT), a la Dirección Nacional de Control de Drogas (DNCD), al Cuerpo Especializado en Seguridad Aeroportuaria y de la Aviación Civil (CESAC), al Cuerpo Especializado de Seguridad Portuaria (CESEP), al Cuerpo Especializado de Seguridad Fronteriza (CESFRONT) y al Ministerio de Defensa (MIDE) para su conocimiento y ejecución.
+
+DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana a los dieciocho (18) días del mes de octubre del año dos mil diecinueve (2019); año 176 de la Independencia y 157 de la Restauración.
+
+DANILO MEDINA
