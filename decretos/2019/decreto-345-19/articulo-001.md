@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de alta prioridad el fomento y desarrollo de la formación y capacitación técnico profesional, para potenciar la industria dominicana y las exportaciones de bienes de manufactura local.
