@@ -1,0 +1,3 @@
+ARTÍCULO 6. SANCIONES. El incumplimiento de las disposiciones establecidas en este decreto, que generen que los productos no sean aptos para el consumo humano o que incumplan con las reglamentaciones sanitarias, implicarán multas que irán desde quince (15) salarios mínimos hasta veinte y cinco (25) salarios mínimos, y de tres (3) meses a dos (2) años de prisión correccional.
+
+PÁRRAFO. Cada institución, conforme al ordenamiento jurídico de la función pública, establecerá las sanciones administrativas o disciplinarias correspondientes, aplicables al personal de inspección que incumpla con esta norma, así como con los manuales y procedimientos de aplicación de esta.
