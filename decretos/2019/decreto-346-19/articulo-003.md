@@ -1,0 +1,7 @@
+ARTÍCULO 3. Se instruye al Comité Nacional de Facilitación del Comercio (CNFC) la elaboración en un plazo de 180 días de un protocolo para inspecciones conjuntas de mercancías perecederas, congeladas y ultracongeladas en puertos, aeropuertos y frontera terrestre; así como la creación de los manuales y procedimientos generales necesarios para la aplicación de este decreto, en coordinación con el Ministerio de Agricultura y el Ministerio de Salud Pública, a través de la Dirección General de Medicamentos, Alimentos y Productos Sanitarios (DIGEMAPS), en consulta con las siguientes instituciones:
+
+a) Organismos dependientes del Ministerio de Agricultura. b) Instituto Nacional de Transporte Terrestre (INTRANT). c) Comisión Aeroportuaria. d) Autoridad Portuaria Dominicana (APORDOM). e) Instituto Nacional de Protección de los Derechos del Consumidor
+
+(PROCONSUMIDOR). f) Dirección General de Seguridad de Tránsito y Transporte Terrestre (DIGESETT). g) Dirección Nacional de Control de Drogas (DNCD). h) Cuerpo Especializado de Seguridad Aeroportuaria y de la Aviación Civil (CESAC). i) Cuerpo Especializado de Seguridad Portuaria (CESEP). j) Cuerpo Especializado de Seguridad Fronteriza (CESFRONT). k) Ministerio de Defensa (MIDE).
+
+PÁRRAFO. El Comité Nacional de Facilitación del Comercio trabajará junto a las instituciones correspondientes en la elaboración de un sistema integrado de gestión de riesgo que facilite la inspección de los productos que requieran de la cadena de frío.
