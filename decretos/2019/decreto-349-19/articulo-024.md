@@ -1,0 +1,5 @@
+ARTÍCULO 24. Sesiones de la Red Provincial SSAN. La Red Provincial SSAN se reunirá de manera ordinaria por lo menos una vez cada trimestre, estando la convocatoria a cargo del Comité Coordinador. La convocatoria ordinaria se realizará con al menos diez (10) días de anticipación.
+
+PÁRRAFO I. La Red Provincial SSAN podrá reunirse con carácter extraordinario a iniciativa del CONASSAN, la Coordinación de la Red Nacional SSAN, la Secretaría Técnica para la Soberanía y Seguridad Alimentaria y Nutricional (SETESSAN), la Secretaría Técnica Nacional de la Red, el Comité Coordinador Provincial o el Consejo de Desarrollo Provincial. En cualquiera de los casos, la convocatoria se tramitará a través de la Secretaría Técnica Nacional de la Red.
+
+PÁRRAFO II. El Comité de Coordinación de la Red Provincial SSAN, con el apoyo de la Gobernación de la provincia o Alcaldía del municipio cabecera, y de la Secretaría Técnica Nacional de la Red, gestionará las facilidades y logísticas operativas necesarias para que la Red Provincial SSAN pueda realizar reuniones ordinarias y extraordinarias y cumplir con sus funciones.
