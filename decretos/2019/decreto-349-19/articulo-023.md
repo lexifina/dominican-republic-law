@@ -1,0 +1,1 @@
+ARTÍCULO 23. Quórum y deliberaciones de la Red Provincial SSAN. Para que las sesiones de la red provincial sean válidas, deberán contar con la presencia de la mitad más uno de los miembros. Igualmente, para la adopción de acuerdos deberá contarse con el voto de la mayoría simple de los miembros.
