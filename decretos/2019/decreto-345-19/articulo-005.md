@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Comité de Acción Sectorial para la Estrategia Nacional de Formación Técnico-Profesional tendrá un plazo de seis (6) meses para ejecutar las disposiciones de este decreto y presentar las propuestas al INFOTEP y a las instituciones públicas de prestación de servicios de formación técnico profesional.
