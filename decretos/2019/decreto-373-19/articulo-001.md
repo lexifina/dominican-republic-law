@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se designa con el nombre de “Juan Pablo Duarte” al edificio que actualmente ocupa el Tribunal Constitucional, construido en la Avenida 27 de Febrero esquina Avenida Luperón, Plaza de la Bandera y del Soldado Desconocido, municipio Santo Domingo Oeste, provincia Santo Domingo.
