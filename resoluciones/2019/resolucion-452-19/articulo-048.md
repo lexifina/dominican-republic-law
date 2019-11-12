@@ -1,0 +1,3 @@
+Artículo 48. Coordinación con los anteriores Convenios de La Haya en materia de obligaciones alimenticias.
+
+En las relaciones entre los Estados Contratantes y con sujeción al artículo 56(2), el presente Convenio sustituye, al Convenio de La Haya del 2 octubre 1973 sobre Reconocimiento y Ejecución de Resoluciones relativas a las Obligaciones Alimenticias y al Convenio de La Haya del 15 de abril de 1958 sobre el Reconocimiento y Ejecución de Decisiones en Materia de Obligaciones Alimenticias, en la medida en que su ámbito de aplicación entre dichos Estados coincida con el ámbito de aplicación del presente Convenio.

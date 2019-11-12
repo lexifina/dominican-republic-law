@@ -1,0 +1,9 @@
+Artículo 51. Coordinación de instrumentos y acuerdos complementarios
+
+l. El presente Convenio no deroga a los instrumentos internacionales celebrados antes del presente Convenio en los que sean Partes los Estados Contratantes y que contengan disposiciones sobre las materias reguladas por el presente Convenio.
+
+2. Cualquier Estado Contratante podrá celebrar con uno o más Estados Contratantes acuerdos que contengan disposiciones sobre las materias reguladas por el Convenio, a fin de mejorar la aplicación del Convenio entre ellos, siempre que dichos acuerdos sean compatibles con el objeto y la finalidad del Convenio y no afecten, en las relaciones entre esos Estados y otros Estados Contratantes, la aplicación de las disposiciones del Convenio. Los Estados que hayan celebrado tales acuerdos transmitirán una copia del mismo al depositario del Convenio.
+
+3. Los apartados 1 y 2 serán también de aplicación a los acuerdos de reciprocidad y a las leyes uniformes basadas en la existencia de vínculos especiales entre los Estados concernidos.
+
+4. El presente Convenio no afectará la aplicación de los instrumentos de una Organización Regional de Integración Económica que sea Parte del Convenio, adoptados después de la celebración del Convenio en materias reguladas por el Convenio, siempre que dichos instrumentos no afecten la aplicación de las disposiciones del Convenio en las relaciones entre los Estados miembros de la Organización Regional de Integración Económica con otros Estados Contratantes. Por lo que respecta al reconocimiento o ejecución de decisiones entre los Estados miembros de la Organización Regional de Integración Económica, el Convenio no afectará a las normas de la Organización Regional de Integración Económica adoptadas antes o después de la celebración del Convenio.
