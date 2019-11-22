@@ -1,0 +1,3 @@
+ARTÍCULO 19. Supervisión de las oficinas consulares honorarias. El Viceministerio para Asuntos Consulares y Migratorios y las embajadas dominicanas supervisaran de manera permanente el servicio brindado por las oficinas consulares honorarias pertenecientes a sus jurisdicciones, para que cumplan correctamente sus funciones y presten la debida asistencia en los términos contemplados en este reglamento.
+
+PÁRRAFO. La Inspectoría General del Servicio Exterior realizará labores de inspección técnica y administrativa, de acuerdo a lo establecido en el Decreto núm. 142-17, que aprueba el reglamento de aplicación de la Ley núm. 630-16.
