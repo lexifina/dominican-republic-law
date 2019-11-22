@@ -1,0 +1,1 @@
+ARTÍCULO 23. Del idioma. El idioma oficial de la República Dominicana es el español. Por tanto, los funcionarios consulares honorarios deberán conocer este idioma. Excepcionalmente, en caso de no conocerlo, deberán contar con el apoyo de personal que domine o hable dicho idioma para las labores diarias de la oficina consular honoraria.
