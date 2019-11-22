@@ -1,0 +1,1 @@
+ARTÍCULO 37. De los géneros gramaticales. Los géneros gramaticales utilizados en la redacción del presente reglamento no constituyen ni significan en modo alguno restricción al principio de igualdad de los derechos de la mujer y el hombre, según lo dispuesto por la Constitución de la República.
