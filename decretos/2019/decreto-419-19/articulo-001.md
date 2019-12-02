@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se modifica el artículo 2 del Decreto núm. 55-17, del 15 de marzo de 2017, modificado por el Decreto núm. 363-18, del 5 de octubre de 2018, en lo relativo al área superficial donde realiza sus operaciones productivas la Zona Franca Industrial Riosur, para que en lo adelante se lea de la siguiente manera:
+
+“ARTÍCULO 2. El Parque Industrial Zona Franca Industrial Riosur estará ubicado en una extensión territorial de noventa y ocho mil doscientos treinta y nueve punto noventa y nueve metros cuadrados (98,239.99 m²), distribuidos de la siguiente manera:
+
+ Sesenta y siete mil doscientos siete punto ochenta y dos metros cuadrados (67,207.82 m²), dentro del ámbito de la parcela núm. 543 del distrito catastral núm. 17.4; veinticuatro mil trescientos setenta y siete punto cuarenta y siete metros cuadrados (24,377.47 m²), dentro del ámbito de la parcela con la designación catastral núm. 403427162945, y seis mil seiscientos cincuenta y cuatro punto setenta metros cuadrados (6,654.70 m²), dentro del ámbito de la parcela con la designación catastral núm. 403427197550, municipio San Antonio de Guerra, provincia Santo Domingo, República Dominicana, cuyos linderos se describen a continuación:
+
+Al Norte: Parcela núm. 544 y parcela con la designación catastral núm. 403427197550 (Resto). Al Sur: Carretera Mella. Al Este: Parcela núm. 545. Al Oeste: Parcelas con la designación catastral número 403427197550 (Resto) y 403427162945(Resto), respectivamente”.
