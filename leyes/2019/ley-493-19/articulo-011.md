@@ -1,0 +1,15 @@
+ARTÍCULO 11. Se modifica el artículo 57 de la Ley No. 61-18 del Presupuesto General del Estado para el año 2019, a los fines de que se adicionen los siguientes numerales sobre la contratación de las operaciones de crédito público para proyectos de inversión específicos:
+
+14. Gestión de la Parte Alta y Media de la Cuenca del Río Yaque del Norte en la Vertiente Norte de la Cordillera Central - Plan Sierra III (Ejecutor: Ministerio de Agricultura a través del Plan Sierra), cuyo monto máximo de contratación
+
+asciende a Veinticinco Millones de Dólares Estadounidenses (US$25,000,000.00), o su equivalente en euros, a ser concertado con la Agencia Francesa de Desarrollo (AFD), a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de siete (7) años.
+
+15. Gestión Integrada de los Recursos Naturales y Agricultura Resiliente en Cuencas Hidrográficas Yaque del Norte y Ozama - Isabela en R. D. (Ejecutor: Ministerio de Economía, Planificación y Desarrollo (MEPyD) e Instituto Nacional de Recursos Hidráulicos (INDRHI), cuyo monto máximo de contratación asciende a Ochenta Millones de Dólares Estadounidenses (US$80,000,000.00), a ser concertado con el Banco Internacional de Reconstrucción y Fomento (BIRF), a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de siete (7) años.
+
+16. Proyecto de Catastro Nacional de la República Dominicana (Ejecutor: Dirección General de Catastro Nacional), cuyo monto máximo de contratación asciende a Treinta y Dos Millones Seiscientos Sesenta Mil Dólares Estadounidenses (US$32,660,000.00), o su equivalente en euros, más el monto de la prima de seguro a la exportación, en caso de que aplique, a ser concertado con la banca internacional, a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de siete (7) años.
+
+17. Proyecto de Educación y Formación Técnico Profesional (Ejecutor: Ministerio de Educación (MINERD) e Instituto de Formación Técnico Profesional (INFOTEP), cuyo monto máximo de contratación asciende a Setenta Millones de Dólares Estadounidenses (US$70,000,000.00), a ser concertado con el Banco Interamericano de Desarrollo (BID), a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de siete (7) años.
+
+18. Programa de Apoyo a la Mejora de las Redes de Distribución Eléctrica (Ejecutor: Corporación Dominicana de Empresas Eléctricas (CDEEE), cuyo monto máximo de contratación asciende a Setenta y Cinco Millones de Dólares Estadounidenses (US$75,000,000.00), a ser concertado con la Corporación Andina de Fomento (CAF), a una tasa de interés y comisiones compatibles con las vigentes en el mercado para la República Dominicana y con un plazo mínimo de siete (7) años.
+
+PÁRRAFO. El Poder Ejecutivo, luego de firmado los contratos que surjan de las citadas operaciones de crédito público, los remitirá al Congreso Nacional para su aprobación.
