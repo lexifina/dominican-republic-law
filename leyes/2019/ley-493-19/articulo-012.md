@@ -1,0 +1,1 @@
+ARTÍCULO 12. Las modificaciones a la concertación de operaciones de crédito público indicadas en los artículos 9, 10 y 11 en ningún caso implicarán un aumento en el monto especificado en el artículo 8 de la presente ley sobre las necesidades de financiamiento.
