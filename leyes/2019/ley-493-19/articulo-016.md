@@ -1,0 +1,1 @@
+ARTÍCULO 16. Se autoriza al Ministerio de Hacienda a consolidar y agregar, en acuerdo con la banca local, todas o algunas de las operaciones descritas anteriormente, en la medida en que ello favorezca la administración de estas.
