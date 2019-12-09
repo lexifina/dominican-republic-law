@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se aprueba una nueva estimación de los Ingresos Corrientes del Gobierno Central para el ejercicio presupuestario 2019 por un monto de seiscientos setenta y cuatro mil ochocientos setenta y un millones ochocientos veinticinco mil treinta y siete pesos dominicanos (RD$674,871,825,037.00).
