@@ -1,0 +1,3 @@
+ARTÍCULO 2. La ZONA FRANCA INDUSTRIAL BOCA DE MAO funcionará en dos (2) porciones de terrenos con un área total de cincuenta y siete mil trescientos veintiuno punto treinta y cuatro metros cuadrados (57,321.34 m²), dentro del ámbito de los inmuebles con las designaciones catastrales siguientes: 218696064064 (44,525.79 m²) y 218696158394 (12,795.55 m²), municipio de Esperanza, provincia Valverde, República Dominicana. Correspondiéndoles los siguientes linderos:
+
+Al norte: Parcela núm. 7 (resto). Al sur: Parcela núm. 7 (resto) y carretera Mao-Esperanza. Al este: Parcela núm. 7 (resto). Al oeste: Parcela núm. 7 (resto).
