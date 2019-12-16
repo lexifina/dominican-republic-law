@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se otorga poder especial al ministro de la Presidencia para que, en nombre y representación del Estado dominicano, en su calidad de fideicomitente del Fideicomiso VBC RD, en cumplimiento de las disposiciones constitucionales y legales correspondientes, suscriba los documentos necesarios para hacer efectivo el aporte del inmueble al Fideicomiso VBC RD.
