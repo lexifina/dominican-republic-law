@@ -1,0 +1,1 @@
+ARTÍCULO 4. Pago de las pensiones. Estas pensiones serán pagadas con cargo al fondo destinado para esos fines, denominado “Pensiones Solidarias” y ejecutadas por la Dirección General de Jubilaciones y Pensiones a Cargo del Estado del Ministerio de Hacienda.
