@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre “Profesora Antonia Ureña de Ureña (doña Toña)”, en bronce, en la parte frontal del edificio escolar y una tarja identificativa con datos biográficos.
