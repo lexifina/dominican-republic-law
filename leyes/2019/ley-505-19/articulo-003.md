@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se asigna el nombre de “Profesora Antonia Ureña de Ureña (doña Toña)” a la Escuela Básica Limonal Arriba, perteneciente al distrito municipal Las Palomas, municipio Licey al Medio, provincia Santiago.
