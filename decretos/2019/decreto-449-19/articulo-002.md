@@ -1,0 +1,3 @@
+ARTÍCULO 2. El parque de zona franca industrial ZONA FRANCA CUCAMA DE CAUCEDO funcionará en dos (2) porciones de terrenos con un área total de cincuenta y un mil ciento sesenta y dos punto cuarenta y seis metros cuadrados (51,162.46 m²), dentro del ámbito de las parcelas núm. 621 (34,128.46 m²) del distrito catastral núm. 17.4 y 518-F (17,064 m²), del distrito catastral núm. 32, sección Andrés, municipio Boca Chica, provincia Santo Domingo, República Dominicana. Correspondiéndoles los siguientes linderos:
+
+Al norte: Parcela núm. 518 (resto). Al sur: Parcela núm. 518 (resto). Al este: Mar Caribe. Al oeste: Carretera AES.
