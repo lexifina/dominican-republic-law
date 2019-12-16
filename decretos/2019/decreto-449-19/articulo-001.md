@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque de zona franca industrial que se denominará ZONA FRANCA CUCAMA DE CAUCEDO, bajo la administración técnica y operativa de la compañía PICC PARQUE INDUSTRIAL CUCAMA DE CAUCEDO, S.R.L. la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, del 15 de enero de 1990, sobre zonas francas de exportación.
