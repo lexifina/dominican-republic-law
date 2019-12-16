@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto designar con el nombre “Profesora Antonia Ureña de Ureña (doña Toña)” la Escuela Básica Limonal Arriba, ubicada en el distrito municipal Las Palomas, municipio Licey al Medio, provincia Santiago.
