@@ -1,0 +1,1 @@
+Artículo 19.- Durante el ejercicio presupuestario del 2020, quedará sin efecto el ajuste por inflación previsto en el párrafo I del artículo 296, del Código Tributario de la República Dominicana, Ley No. 11-92, de fecha 16 de mayo 1992 y sus modificaciones.
