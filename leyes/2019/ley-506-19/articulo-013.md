@@ -1,0 +1,1 @@
+Artículo 13.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a realizar las modificaciones del presupuesto de la Presidencia de la República, normadas por el artículo 32 de la Ley Orgánica de Presupuesto para el Sector Público, No. 423-06, de fecha 17 de noviembre 2006, que sean asignadas para ser ejecutadas por otras instituciones públicas.
