@@ -1,0 +1,3 @@
+Artículo 20.- Durante el ejercicio presupuestario del 2020, se suspende la exoneración prevista en el artículo 2 de la Ley que autoriza a los casinos de juegos a operar máquinas tragamonedas, No. 96-88, de fecha 31 de diciembre de 1988, para la importación de máquinas tragamonedas, las partes, piezas, repuestos y equipos accesorios, así como cualesquiera otros artefactos mecánicos, eléctricos o electrónicos empleados en estos juegos de azar.
+
+Párrafo: No obstante lo anterior, quedan vigentes los controles, autorizaciones y registros previstos en la Ley que autoriza a los casinos de juegos a operar máquinas tragamonedas, No. 96-88, de fecha 31 de diciembre de 1988, sus modificaciones y los establecidos a través de cualquier otro instrumento jurídico vigente.
