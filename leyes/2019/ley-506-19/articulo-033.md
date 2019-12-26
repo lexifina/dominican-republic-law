@@ -1,0 +1,3 @@
+Artículo 33.- Los Ingresos de Captación Directa de los Ministerios y sus dependencias, referidos en el Cuadro No. 5, así como los gastos que se realicen con los mismos, serán individualizados en el Presupuesto General del Estado del año 2020, mediante fuentes específicas creadas para dicho propósito y de acuerdo a la estructura presupuestaria aprobada para las respectivas instituciones.
+
+Párrafo: Los Ingresos de Captación Directa establecidos en el artículo 30 de la presente ley, así como los Gastos que se ejecuten con los mismos, se regirán por el marco legal establecido en la Ley Orgánica de Presupuesto para el Sector Público, No. 423-06, de fecha 17 de noviembre 2006.
