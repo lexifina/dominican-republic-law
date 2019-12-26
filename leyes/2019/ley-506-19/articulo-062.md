@@ -1,0 +1,1 @@
+Artículo 62: Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incorporar en el Presupuesto General del Estado 2020, las operaciones de crédito público detalladas en los artículos 56, 57, 59, 60 y 61, de la presente ley, así como otras operaciones aprobadas por el Congreso Nacional, sin exceder el tope de financiamiento autorizado en la presente ley.
