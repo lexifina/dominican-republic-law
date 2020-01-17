@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el artículo 1 del Decreto núm. 471-09, del 24 de junio de 2009, mediante el cual fue designado el señor Juan de Dios Ventura Soriano como embajador especial para la Promoción de la Inversión Extranjera, renunciante.
