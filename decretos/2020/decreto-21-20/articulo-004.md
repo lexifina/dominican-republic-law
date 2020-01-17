@@ -1,0 +1,3 @@
+ARTÍCULO 4. La Comisión Presidencial para la Reestructuración del Vertedero a Cielo Abierto de Duquesa formará un equipo técnico integrado por funcionarios y expertos procedentes de las entidades que la conforman, así como por un equipo de asesores honoríficos expertos en el manejo de residuos sólidos.
+
+PÁRRAFO. El Ministerio de la Presidencia designará a una persona para que funja como director ejecutivo de la Comisión Presidencial para la Reestructuración del Vertedero a Cielo Abierto de Duquesa, quien coordinará el conjunto de políticas e iniciativas a ser implementadas, hará las veces de secretario técnico de dicha Comisión Presidencial y coordinará la relación e interlocución con el equipo técnico definido en este artículo.

@@ -1,0 +1,1 @@
+ARTÍCULO 5. La Comisión Presidencial para la Reestructuración del Vertedero a Cielo Abierto de Duquesa se reunirá una vez al mes de forma ordinaria. El equipo técnico se reunirá una vez a la semana bajo la coordinación del director ejecutivo.
