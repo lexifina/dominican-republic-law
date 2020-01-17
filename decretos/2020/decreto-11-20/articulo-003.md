@@ -1,0 +1,3 @@
+Artículo 3. Se modifica el numeral 7 del artículo 1 del decreto núm. 334-13, del 10 de diciembre de 2013, para que se lea de la manera siguiente:
+
+Una porción de terreno con una extensión superficial de 8,633.16 m2, ubicada en la sección Las Tres Cruces, municipio y provincia Santiago, con las siguientes colindancias: Al Norte, un terreno no registrado; al Este, parcela núm. 1083-Subd-1 y 1083-Subd-120 al 126, terreno no registrado y entrada; al Sur, calle Callejón de Los Ventura; y al Oeste, terreno no registrado con las coordenadas Este:320544.52 y Norte: 2157748.03, propiedad de los señores Antonio Manuel Frasio Cabrera, Alfonso Antonio Cabrera, Miguelina Altagracia Peña Cabrera, Carmen Minerva Cabrera, Bernardo Cabrera y Julio Antonio Cabrera.
