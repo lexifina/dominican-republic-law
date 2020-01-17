@@ -1,0 +1,7 @@
+ARTÍCULO 2. La Comisión Presidencial para la Reestructuración del Vertedero a Cielo Abierto de Duquesa será integrada por:
+
+1. El Ministerio de la Presidencia, que lo presidirá. 2. El Ministerio de Medio Ambiente y Recursos Naturales. 3. El Ministerio de Obras Públicas y Comunicaciones. 4. El Ministerio de Economía, Planificación y Desarrollo. 5. El Ministerio de Salud Pública. 6. La Corporación del Acueducto y Alcantarillado de Santo Domingo. 7. La Liga Municipal Dominicana. 8. Ayuntamiento del Distrito Nacional. 9. Ayuntamiento de Santo Domingo Norte. 10. Ayuntamiento de Santo Domingo Este. 11. Ayuntamiento de Santo Domingo Oeste. 12. Ayuntamiento de Los Alcarrizos. 13. Distrito Municipal de Pantoja. 14. Ayuntamiento de Pedro Brand. 15. Junta Municipal de La Guáyiga.
+
+PÁRRAFO I. Los entes y órganos participantes en la Comisión Presidencial para la Reestructuración del Vertedero a Cielo Abierto de Duquesa estarán representados por sus máximas autoridades o por los funcionarios que estén habilitados para la toma de decisiones. Cada entidad designará un miembro titular y un suplente.
+
+PÁRRAFO II. La Comisión Presidencial para la Reestructuración del Vertedero a Cielo Abierto de Duquesa podrá invitar a sus reuniones a otras instituciones, funcionarios, expertos y representantes de organizaciones de la sociedad civil y la cooperación internacional cuya intervención se considere oportuna, a fin de disponer del acompañamiento y el asesoramiento técnico necesarios para el logro de los objetivos planteados en este decreto.
