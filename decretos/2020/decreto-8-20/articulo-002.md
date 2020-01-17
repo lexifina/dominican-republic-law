@@ -1,0 +1,1 @@
+ARTÍCULO 2. Queda derogado el artículo 1 del Decreto núm. 261-12, del 22 de mayo de 2012, mediante el cual fue designado el señor Carlos Martín Montes de Oca Vásquez como embajador adscrito al Ministerio de Relaciones Exteriores, honorífico.
