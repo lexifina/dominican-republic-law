@@ -1,0 +1,1 @@
+Artículo 3.- Colocación del nombre y tarja. Se ordena al Ministerio de Educación (MINERD) colocar una tarja en bronce en la parte frontal del edificio escolar con los datos biográficos del señor “Ramón Grullón Martínez”.
