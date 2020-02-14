@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se dispone que el Ministerio de Educación ponga al servicio de la Junta Central Electoral los planteles escolares que esta requiera para la instalación de los recintos electorales a partir de las 2:00 p.m. del viernes 14 al domingo 16 de febrero.
