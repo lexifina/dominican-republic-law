@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se dispone que los días sábado 15 y domingo 16 de febrero las instituciones de la Administración pública pongan al servicio de la Junta Central Electoral los vehículos que esta requiera para la celebración de las elecciones ordinarias municipales.
