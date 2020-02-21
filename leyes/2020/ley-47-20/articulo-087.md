@@ -1,0 +1,1 @@
+Artículo 87.- Recurso jerárquico. El recurso jerárquico se interpondrá por ante el Consejo Nacional de Alianzas Público-Privadas, en los casos de las sanciones impuestas por el Director Ejecutivo, según lo establecido en la Ley No.107-13, del 6 de agosto de 2013, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.

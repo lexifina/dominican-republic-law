@@ -1,0 +1,1 @@
+Artículo 95.- Manejo de proyectos en ejecución. Los proyectos en ejecución al momento de la entrada en vigencia de esta ley, se regirán por las condiciones contractuales pactadas y en los términos de la ley que les dio origen.
