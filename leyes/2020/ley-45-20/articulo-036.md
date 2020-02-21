@@ -1,0 +1,3 @@
+Artículo 36.- Garantía sobre cartas de crédito o sobre créditos documentarios. La publicidad de una garantía mobiliaria que se constituya sobre una carta de crédito o sobre un crédito documentario, cuyos términos requieran su presentación para el pago y no prohíban su entrega a un tercero, se logra mediante su entrega por parte del beneficiario deudor garante, al acreedor garantizado.
+
+Párrafo.- La entrega no habilita al acreedor garantizado a girar contra el banco emisor o confirmante ni a cobrar el crédito, sino que impide la presentación por parte del beneficiario o deudor garante; salvo que el crédito documentario haya sido modificado para permitir su transferencia al acreedor garantizado habilitando su giro o demanda contra el banco emisor.
