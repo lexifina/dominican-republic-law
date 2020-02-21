@@ -1,0 +1,1 @@
+Artículo 57.- Clasificación de riesgos a regularse. Para los efectos de esta ley, se deben tener en cuenta, como mínimo, los riesgos económicos, sociales, políticos, institucionales y jurídicos, operacionales, financieros, sobre la naturaleza, ambientales, tecnológicos y específicos a cada alianza, según lo dispuesto en el o los reglamentos.

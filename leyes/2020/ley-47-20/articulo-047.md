@@ -1,0 +1,1 @@
+Artículo 47.- Participantes. En las alianzas público-privadas sin fines de lucro solo podrán participar organizaciones internacionales de cooperación y desarrollo u organizaciones sin fines de lucro locales que se encuentren inscritas en el Registro Nacional de Organizaciones Sin Fines de Lucro.
