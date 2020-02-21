@@ -1,0 +1,1 @@
+Artículo 80.- Clasificación de las infracciones administrativas. Las infracciones administrativas previstas en esta ley se clasifican, según su gravedad, en leves, graves y muy graves, las cuales serán sancionadas según lo establecido en esta ley.

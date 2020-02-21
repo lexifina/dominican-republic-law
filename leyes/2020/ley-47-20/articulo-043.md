@@ -1,0 +1,1 @@
+Artículo 43.- Libertad de participación. En los procesos competitivos podrá participar aquel agente privado, nacional o extranjero, que cumpla los requisitos establecidos en la convocatoria y los pliegos de condiciones.

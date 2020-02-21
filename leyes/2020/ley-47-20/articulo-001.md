@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer un marco normativo que regule el inicio, la selección, la adjudicación, la contratación, la ejecución, el seguimiento y la extinción de alianzas público-privadas.
