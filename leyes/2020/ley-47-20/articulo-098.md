@@ -1,0 +1,1 @@
+Artículo 98.- Supresión de término. Queda suprimido de la Ley No.340-06, del 18 de agosto de 2006, sobre Compras y Contrataciones de Bienes, Servicios, Concesiones y Obras, toda referencia a los términos concesión o concesiones contenida en los artículos que no han sido derogados.
