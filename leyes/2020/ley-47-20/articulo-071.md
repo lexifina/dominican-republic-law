@@ -1,0 +1,1 @@
+Artículo 71.- Variación del esquema de distribución de riesgos. Queda prohibido modificar el esquema de distribución de riesgos establecido en el contrato original firmado por la autoridad contratante y el adjudicatario.
