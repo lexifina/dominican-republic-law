@@ -1,0 +1,1 @@
+Artículo 6.- Forma de constitución y objeto de la garantía. Las garantías mobiliarias a que se refiere esta ley pueden constituirse por contrato de garantía mobiliaria, por pacto contenido en un contrato, por disposición de la ley o por disposición judicial y deberá cumplir con lo que establece esta ley.
