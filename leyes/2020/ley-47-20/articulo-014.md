@@ -1,0 +1,1 @@
+Artículo 14.- Consejo Nacional de Alianzas Público-Privadas. Se crea el Consejo Nacional de Alianzas Público-Privadas, como órgano superior de la Dirección General de Alianzas Público-Privada, responsable de las funciones de evaluación y determinación de la pertinencia de las alianzas público-privadas presentadas de conformidad con esta ley.
