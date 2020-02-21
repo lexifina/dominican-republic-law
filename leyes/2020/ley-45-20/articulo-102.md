@@ -1,0 +1,1 @@
+Artículo 102.- Efecto de la asistencia de los postores o licitadores. De presentarse postores o licitadores, se le adjudicará al mejor postor, siempre que se cubra el monto adeudado en su totalidad por cheque certificado o de administración emitido por una entidad financiera con presencia en República Dominicana.
