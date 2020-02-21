@@ -1,0 +1,1 @@
+Artículo 50.- Normativa para la operación del Sistema Electrónico de Garantías Mobiliarias (SEGM). El Sistema operará de acuerdo con las características establecidas en la presente ley y en el reglamento que para el efecto se emita. Podrán además emitirse manuales o guías para informar y facilitar su uso.
