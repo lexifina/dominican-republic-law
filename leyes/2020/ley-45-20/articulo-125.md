@@ -1,0 +1,1 @@
+Artículo 125.- Acciones del deudor garante. Queda a salvo el derecho del deudor garante a ejercer las acciones legales que le corresponda y que resulten por el abuso por parte del acreedor garantizado en el ejercicio de los derechos que le otorga esta ley.

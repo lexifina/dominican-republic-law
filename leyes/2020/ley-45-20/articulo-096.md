@@ -1,0 +1,1 @@
+Artículo 96.- Requerimiento de pago al deudor. Recibida la solicitud de ejecución, el ejecutor requerirá al deudor, por ministerio de alguacil, el pago de las sumas adeudadas, otorgando un plazo de tres días francos para que demuestre únicamente pago liberatorio o prescripción, mediante documentación fehaciente e idónea.
