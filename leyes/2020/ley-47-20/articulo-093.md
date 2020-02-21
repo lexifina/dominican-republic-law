@@ -1,0 +1,1 @@
+Artículo 93.- Reglamentación de la ley. El Poder Ejecutivo dictará el o los reglamentos de ejecución y aplicación previstos en esta ley en un período no mayor a seis meses contados a partir de su entrada en vigencia.
