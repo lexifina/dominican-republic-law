@@ -1,0 +1,1 @@
+Artículo 122.- Adjudicación de los bienes en pago. Las partes podrán pactar que se adjudiquen los bienes en pago al acreedor garantizado, en este caso se procederá como lo hubieren pactado las partes.
