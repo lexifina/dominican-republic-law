@@ -1,0 +1,1 @@
+Artículo 60.- Formulario electrónico de inscripción. Las inscripciones en el Sistema Electrónico de Garantías Mobiliarias se realizan por medio de formularios electrónicos que generan inscripciones de avisos en la base de datos, formularios que serán generados por dicho Sistema.
