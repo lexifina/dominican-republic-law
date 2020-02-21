@@ -1,0 +1,9 @@
+Artículo 67.- Designación del administrador del Sistema Electrónico de Garantías Mobiliarias. Se nombrará una persona para que sea el administrador del Sistema Electrónico de Garantías Mobiliarias, el cual fungirá como encargado del Sistema. Este administrador será nombrado de común acuerdo entre el ente administrador del SEGM y el viceministro de Fomento a la Micro, Pequeña y Mediana Empresa, del Ministerio de Industria, Comercio y MiPymes. Se elegirá de una terna de profesionales propuesta por el Ministerio, por un período de tres años.
+
+Párrafo I.- El administrador es la máxima autoridad del Sistema Electrónico de Garantías Mobiliarias y podrá nombrar el personal de soporte técnico y administrativo necesario para lograr la operatividad segura del Sistema.
+
+Párrafo II.- El administrador podrá emitir manuales de uso que faciliten y permitan a los usuarios familiarizarse con el SEGM. Asimismo, el administrador será quien suscriba los contratos con los usuarios, y para operar el Sistema Electrónico de Garantías Mobiliarias cobrará tasas que se cancelan en forma previa a cada operación, por medio de un sistema de pagos electrónicos. El Sistema Electrónico de Garantías Mobiliarias y el administrador no son responsables de que una inscripción no se pueda realizar si el usuario no tiene fondos suficientes acreditados en su cuenta de usuario.
+
+Párrafo III.- Para poder verificar la autenticidad de la información que proporciona un aspirante a usuario, el administrador podrá suscribir acuerdos con otros registros u otras oficinas públicas. Esta actividad es parte de la administración del sistema.
+
+Párrafo IV.- Por ser un sistema electrónico informativo, que funciona exclusivamente por medio de acceso de usuarios, el administrador y el personal contratado por esa oficina no podrán llevar a cabo funciones de asesoría a las partes que desean realizar inscripciones.
