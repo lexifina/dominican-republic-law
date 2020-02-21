@@ -1,0 +1,1 @@
+Artículo 91.- Régimen de los plazos. Todos los plazos contemplados en esta ley se consideran plazos francos. En consecuencia, en su cálculo no se computará el día en que el plazo se inicia ni el día en que el plazo concluye.
