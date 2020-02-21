@@ -1,0 +1,1 @@
+Artículo 52.- Facultad de recaudo. El adjudicatario o el fideicomiso de alianzas públicoprivadas, según corresponda, contará con la facultad de percibir y reclamar directamente a los usuarios de los servicios prestados, las tarifas o cargos correspondientes, conforme los términos y condiciones previstos en el contrato.
