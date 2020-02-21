@@ -1,0 +1,7 @@
+Artículo 51.- Fideicomiso de alianzas público-privadas. Cuando se trate de alianzas público-privadas que conlleven, de forma firme o contingente, la transferencia de recursos del Estado, el contrato de alianza público-privada preferiblemente dispondrá la constitución de un fideicomiso de alianzas público-privadas, que administre los bienes y derechos aportados o que gestione cualquier otro aspecto del proyecto, según lo convenido entre las partes.
+
+Párrafo I.- Cuando las alianzas público-privadas se realicen bajo la modalidad del fideicomiso, tendrá capacidad legal plena y suficiente para contraer deudas y otorgar garantías sobre los bienes que formen parte de su patrimonio y sus accesorios, incluyendo la facultad de otorgar derechos de subrogación administrativa, derechos de intervención en favor de sus acreedores o del Estado, así como de emitir y respaldar emisiones de oferta pública de valores realizadas por el fiduciario, con cargo al patrimonio fideicomitido, conforme a la ley y regulación vigente en la materia.
+
+Párrafo II.- En virtud de su naturaleza privada, el fideicomiso no tendrá por facultad ni efecto la constitución de deuda pública, ni le resultarán aplicables las normas y procedimientos legales que rigen la contratación, contabilidad y registro de los créditos públicos.
+
+Párrafo III.- El contrato de alianzas público-privadas establecerá las condiciones mínimas que deberá requerir el fideicomiso.
