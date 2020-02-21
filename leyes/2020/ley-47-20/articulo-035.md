@@ -1,0 +1,1 @@
+Artículo 35.- Plazos de los procedimientos. Los plazos de las distintas fases y actuaciones comprendidas dentro del proceso de adjudicación, desde la presentación de iniciativas hasta la firma del contrato de alianzas público-privadas, serán definidos en el pliego de condiciones de cada proceso competitivo, según lo estipulado en esta ley y en el o los reglamentos de la misma.
