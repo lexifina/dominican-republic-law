@@ -1,0 +1,1 @@
+Artículo 97.- Derogación. Quedan derogados los artículos 46, 47, 48, 49, 50, 57, 58, 59, 60, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63 y 64 de la Ley No. 340-06, del 18 de agosto de 2006, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones y sus reglamentos.
