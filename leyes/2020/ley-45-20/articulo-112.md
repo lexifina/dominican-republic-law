@@ -1,0 +1,3 @@
+Artículo 112.- Notificación de resolución al deudor garante. Dictada la resolución a que se alude en el artículo anterior, el acreedor garantizado la notificará al deudor garante y a cualquier persona que aparezca relacionada con el bien objeto de garantía de conformidad con la certificación que para llevar a cabo la ejecución emitió el Sistema Electrónico de Garantías Mobiliarias. Esta notificación se hará por ministerio de alguacil, con copia de la instancia y sus documentos anexos.
+
+Párrafo.- En caso de que no fuera posible notificar al deudor garante, la notificación se hará por medio de edicto publicado una sola vez en un diario de circulación nacional.
