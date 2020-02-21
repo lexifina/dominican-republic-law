@@ -1,0 +1,1 @@
+Artículo 30.- Instrumento de constitución de las alianzas público-privadas. Toda alianza público-privada será formada mediante la suscripción de un contrato de alianza públicoprivada entre el agente público y el agente privado adjudicatario del proyecto, en el cual se hagan constar los derechos y obligaciones de cada una de las partes.
