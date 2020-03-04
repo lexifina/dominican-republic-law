@@ -1,0 +1,3 @@
+ARTÍCULO 2. Los productos incluidos en este decreto deberán cumplir, como mínimo, con los estándares de calidad establecidos en las normas técnicas o reglamentos técnicos nacionales aplicables. En los casos en que no exista una norma técnica de calidad para un producto específico, el Instituto Dominicano para la Calidad (INDOCAL) priorizará su elaboración.
+
+PÁRRAFO. Las instituciones contratantes deberán establecer en, y anexar a, los pliegos de condiciones o términos de referencia, de manera clara y objetiva, cuáles normas o reglamentos técnicos nacionales deben cumplir los bienes a ser adquiridos.
