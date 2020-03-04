@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Viceministerio de Mipymes del Ministerio de Industria, Comercio y Mipymes (MICM) y la Dirección General de Contrataciones Públicas deberán, en el ámbito de sus respectivas competencias, elaborar y difundir guías y capacitar a las instituciones, proveedores y demás interesados en la implementación de este decreto.
