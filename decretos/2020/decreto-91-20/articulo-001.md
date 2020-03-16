@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se aprueba el Plan Nacional de Atribución de Frecuencias (PNAF) en los términos sometidos al Poder Ejecutivo por el Instituto Dominicano de las Telecomunicaciones (INDOTEL), mediante la Resolución de su Consejo Directivo núm. 011-20, del 29 de enero de 2020.
