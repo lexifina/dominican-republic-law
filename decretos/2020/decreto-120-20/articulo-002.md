@@ -1,0 +1,3 @@
+ARTÍCULO 2. El parque de zona franca industrial, ZONA FRANCA INDUSTRIAL HATILLO funcionará en dos (2) porciones de terrenos con un área en total de veinte y nueve mil doscientos treinta y cuatro punto diecisiete metros cuadrados (29,234.17 m²), dentro del ámbito de las parcelas números 58-REF.370-A (15,056.48 m²) y 58-REF.370-B (14,177.69 m²), del distrito catastral núm. 4, provincia San Cristóbal, República Dominicana, correspondiéndoles en conjunto los siguientes linderos:
+
+Al norte: Parcela núm. 58-REF (resto). Al sur: Autopista 6 de Noviembre. Al este: Parcela núm. 58-REF (resto). Al oeste: Parcela núm. 58-REF (resto).
