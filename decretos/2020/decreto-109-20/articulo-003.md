@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se dispone que los días sábado 14 y domingo 15 de marzo las instituciones de la Administración pública pongan al servicio de la Junta Central Electoral los vehículos que esta requiera para la celebración de las elecciones extraordinarias municipales.
