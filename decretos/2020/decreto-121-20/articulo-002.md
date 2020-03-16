@@ -1,0 +1,1 @@
+ARTÍCULO 2. Los terrenos en que la Zona Franca Industrial Perlav, realizará sus actividades productivas ascenderán a un área superficial global de treinta y nueve mil trescientos catorce punto ochentiún metros cuadrados (39,314.81 m²).
