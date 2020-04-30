@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se mantienen vigentes hasta el jueves 30 de abril del año en curso las medidas de distanciamiento social adoptadas por el Poder Ejecutivo el 17 de marzo de este año, así como las medidas adicionales que ha implementado la Comisión de Alto Nivel para la Prevención y Control del Coronavirus, en respuesta a la situación de emergencia creada por la pandemia COVID-19.
