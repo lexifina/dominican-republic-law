@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las instituciones consignadas en este decreto deberán cumplir con el procedimiento establecido en los numerales 8, 9 y 10 del artículo 4 del Reglamento de la Ley sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones.
