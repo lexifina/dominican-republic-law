@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se extiende por quince (15) días, a partir del viernes 3 de abril del año en curso, el toque de queda establecido mediante el Decreto núm. 135-20, del 20 de marzo de 2020, y sus modificaciones, de 5:00 p.m. a 6:00 a.m. en todo el territorio nacional.
