@@ -1,0 +1,1 @@
+ARTÍCULO 4. Reanudación del cómputo de plazos y términos. El cómputo de los plazos y términos indicados en el presente artículo se reanudará tres (3) días hábiles luego de declarado el levantamiento del estado de emergencia.
