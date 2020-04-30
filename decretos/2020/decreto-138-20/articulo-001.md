@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone la extensión del horario del toque de queda, establecido para todo el territorio nacional en el Decreto núm. 135-20, del 20 de marzo de 2020, de 5:00 p.m. a 6:00 a.m. a partir del viernes 27 de marzo hasta el viernes 3 de abril del año en curso.
