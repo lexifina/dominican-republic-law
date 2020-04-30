@@ -1,0 +1,1 @@
+ARTÍCULO 6. Coordinación e implementación. Los titulares de las instituciones sujetas al ámbito de aplicación del presente decreto quedan encargados de la coordinación de las medidas necesarias para su adecuada implementación.
