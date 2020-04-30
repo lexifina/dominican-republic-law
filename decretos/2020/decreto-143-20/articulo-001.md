@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. Se crea el Fondo de Asistencia Solidaria al Empleado (FASE) para apoyar de manera transitoria a los trabajadores formales del sector privado con una transferencia monetaria, con el objetivo de contrarrestar los efectos económicos de las medidas adoptadas para frenar la propagación del coronavirus (COVID-19).
