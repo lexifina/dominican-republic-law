@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se establece un toque de queda en todo el territorio nacional y, en consecuencia, queda prohibido el tránsito y circulación de personas desde las 8:00 p.m. hasta las 6:00 a.m., a partir de esta fecha, viernes 20 de marzo del año en curso, por un plazo de quince (15) días, hasta el viernes 3 de abril del año en curso.
