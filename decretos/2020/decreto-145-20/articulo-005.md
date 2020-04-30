@@ -1,0 +1,3 @@
+ARTÍCULO 5. El Ministerio de la Presidencia (MINPRE) y la Dirección General de Compras y Contrataciones (DGCP) estarán disponibles de manera continua para atender cualquier requerimiento, responder preguntas, aclarar dudas y recibir quejas por parte de la Comisión de Veeduría Ciudadana COVID-19
+
+PÁRRAFO. Si durante el monitoreo de los procedimientos de compras y contrataciones la Comisión de Veeduría Ciudadana COVID-19 detecta alguna situación irregular, esta deberá actuar conforme a lo dispuesto en el artículo 25 del Reglamento que regula el funcionamiento de las Comisiones de Veeduría Ciudadana aprobado mediante el Decreto núm. 183-15 del 2 de junio de 2015.
