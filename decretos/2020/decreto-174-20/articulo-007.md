@@ -1,0 +1,1 @@
+ARTÍCULO 7. El presente decreto mantendrá su vigencia hasta concluir el proceso de titulación definitiva de los parques industriales y de zonas francas que se encuentren bajo las condiciones establecidas en el artículo 1 de este decreto.
