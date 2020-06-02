@@ -1,0 +1,1 @@
+ARTÍCULO 6. Acceso al Fondo de Asistencia Solidaria al Empleado (FASE) por parte de empresas que estén cerradas sin suspender trabajadores. El Ministerio de Trabajo podrá autorizar la participación en el FASE de aquellas empresas que hayan cerrado sus operaciones pero que mantengan en nómina y cotizando en la Tesorería de la Seguridad Social a la totalidad de sus trabajadores.
