@@ -1,0 +1,1 @@
+ARTÍCULO 6. Las disposiciones contenidas en el Decreto núm. 576-06, del 21 de noviembre de 2006, y en el Decreto núm. 232-17, del 26 de junio de 2017, se mantienen vigentes en todo su contenido para los parques industriales y de zonas francas que no se encuentren bajo las condiciones establecidas en el artículo 1 de este decreto.
