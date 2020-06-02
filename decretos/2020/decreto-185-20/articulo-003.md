@@ -1,0 +1,1 @@
+ARTÍCULO 3. Beneficios. El aporte mensual efectuado por el Gobierno dominicano por medio del programa que se establece en el presente decreto será de cinco mil pesos dominicanos con 00/100 centavos (RD$5,000.00) y no estará sujeto a retenciones de ningún tipo.
