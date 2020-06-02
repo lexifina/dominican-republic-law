@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se exhorta a la población a observar las medidas de distanciamiento social recomendadas por las autoridades y por los organismos especializados, y, en tal virtud, limitar las salidas del hogar a diligencias estrictamente necesarias.
