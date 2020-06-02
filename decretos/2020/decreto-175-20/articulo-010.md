@@ -1,0 +1,1 @@
+ARTÍCULO 10. El presente decreto deroga y sustituye el Decreto núm. 190-07, que crea el Sistema Nacional de Innovación (SNIDT), así como cualquier otra disposición igual o de menor jerarquía que le sea contraria.
