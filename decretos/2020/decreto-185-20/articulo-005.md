@@ -1,0 +1,3 @@
+ARTÍCULO 5. Operatividad del programa PA’TI. El Ministerio de Hacienda se encargará de implementar y gestionar el Programa PA’TI. Para tales fines, el Ministerio de Hacienda recibirá las informaciones de los elegibles de parte de la Superintendencia de Bancos (SIB) y de las instituciones gubernamentales que administren programas de financiamiento y procederá a realizar los cruces de información necesarios con otras bases de datos relevantes.
+
+PÁRRAFO. El Ministerio de Hacienda procederá a efectuar el pago correspondiente, comunicando dicho pago tanto a la institución de intermediación financiera como al beneficiario.
