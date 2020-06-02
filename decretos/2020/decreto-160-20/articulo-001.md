@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se prorroga el estado de emergencia en todo el territorio nacional por quince (15) días contados a partir del 18 de mayo de 2020, en virtud de la autorización otorgada por el Congreso Nacional mediante la Resolución núm. 65-20 del 15 de mayo de 2020.
