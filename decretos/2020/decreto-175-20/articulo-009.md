@@ -1,0 +1,1 @@
+ARTÍCULO 9. Plazo para presentación de la Estrategia Nacional de Innovación 2020-2030, Los miembros de la Comisión Presidencial de Fomento a la Innovación dispondrán de un plazo de noventa días calendarios para la presentación al Poder Ejecutivo de la mencionada Estrategia Nacional de Innovación 2020-2030.
