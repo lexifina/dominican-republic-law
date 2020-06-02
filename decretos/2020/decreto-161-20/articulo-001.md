@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se mantienen vigentes las medidas de distanciamiento social adoptadas por el Poder Ejecutivo desde el 17 de marzo de este año, incluyendo las que ha implementado la Comisión de Alto Nivel para la Prevención y Control del Coronavirus, con sus modificaciones, para combatir la pandemia COVID-19.
