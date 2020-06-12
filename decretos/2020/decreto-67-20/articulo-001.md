@@ -1,0 +1,1 @@
+Primero: Autorizar al presidente de la República a que prorrogue el estado de emergencia en todo el territorio nacional, por un plazo máximo de diecisiete (17) dias, contados a partir del dia catorce (14) del mes de junio de 2020.
