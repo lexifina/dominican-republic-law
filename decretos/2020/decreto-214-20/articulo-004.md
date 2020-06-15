@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se modifica el artículo 2 del Decreto núm. 135-20, del 20 de marzo de 2020, para que durante el horario del toque de queda se permita también la circulación de los funcionarios de la Junta Central Electoral y las juntas electorales municipales, debidamente identificados, que laboran en el montaje de las próximas elecciones.
