@@ -1,0 +1,1 @@
+ARTÍCULO 1. Quedan a cargo del Ministerio de Agricultura y sus dependencias todas las medidas relacionadas con los tratamientos cuarentenarios y los controles fitosanitarios y zoosanitarios, incluyendo los programas de tratamiento en puertos, aeropuertos y fronteras terrestres a nivel nacional.
