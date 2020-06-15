@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se prorroga el estado de emergencia en todo el territorio nacional por diecisiete (17) días contados a partir del 14 de junio de 2020, en virtud de la autorización otorgada por el Congreso Nacional mediante la Resolución núm. 67-20 del 12 de junio de 2020.
