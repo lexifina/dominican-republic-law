@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se extiende el toque de queda en todo el territorio nacional por catorce (14) días a partir del domingo 14 de junio hasta el sábado 27 de junio del año en curso, inclusive, en horario de 8:00 p.m. a 5:00 a.m. todos los días.
