@@ -1,0 +1,3 @@
+ARTÍCULO 2. El Ministerio de Salud Pública y Asistencia Social (MISPAS) traspasará a la Dirección Central del Servicio Nacional de Salud (SNS) el personal. las partidas presupuestarias y los bienes que correspondían a la Dirección General de Emergencias Médicas, los cuales ahora corresponden a la Dirección de Emergencias Médicas. para lo cual deberá coordinar con el Ministerio de Administración Pública (MAP), la Dirección General de Presupuesto (DIGEPRES) y la Dirección General de Bienes Nacionales, respectivamente.
+
+PÁRRAFO. Se instruye a estas instituciones prestar su cooperación para que lo que dispone este artículo se lleve a cabo en un plazo no mayor de dos meses a partir de la publicación del presente decreto.
