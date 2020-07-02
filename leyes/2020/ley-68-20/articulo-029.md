@@ -1,0 +1,3 @@
+Artículo 29. Se autoriza al Poder Ejecutivo a incluir las apropiaciones presupuestarias por concepto de pago de intereses para la recapitalización del Banco Central de la República Dominicana, ascendente a Doce Mil Ciento Diez Millones Setecientos Trece Mil Trescientos Setenta Pesos Dominicanos (RD$12,110,713,371), modificándose el párrafo del artículo 6 de la Ley núm. 167-07 para la Recapitalización del Banco Central de la República Dominicana, de fecha 13 de julio de 2007.
+
+Artículo 17. Se modifica el artículo 57 de la Ley núm. 506-19, que aprueba el Presupuesto General del Estado para el año 2020, para que se lea de la siguiente manera:
