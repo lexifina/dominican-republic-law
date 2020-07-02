@@ -1,0 +1,1 @@
+ARTÍCULO 1. La Dirección General de Emergencias Médicas, órgano desconcentrado del Ministerio de Salud Pública y Asistencia Social (MISPAS), queda transformada en la Dirección de Emergencias Médicas, dirección de área dependiente de la Dirección Central del Servicio Nacional de Salud (SNS).
