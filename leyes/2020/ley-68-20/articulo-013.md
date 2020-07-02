@@ -1,0 +1,3 @@
+Artículo 13. Se aprueba el préstamo bajo la facilidad de Instrumento de Financiamiento Rápido (“RFI” por sus siglas en inglés) del FMI para proporcionar apoyo presupuestario directo al Gobierno dominicano a través del Ministerio de Hacienda, para enfrentar los efectos causados por la pandemia del COVID-19 por un monto de Seiscientos Cincuenta Millones de Dólares Estadounidenses (US$650,000,000).
+
+Párrafo. Los intereses se pagarán de manera trimestral, calculados sobre la Tasa de Cargo Básica compuesta por la tasa de interés de Derechos Especiales de Giro (DEG) que determina el mercado, más un margen que establece cada 2 años la Junta Ejecutiva del FMI.
