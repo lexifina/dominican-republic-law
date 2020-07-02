@@ -1,0 +1,1 @@
+Artículo 13. En caso de riesgo en el acceso a sangre de calidad en una demarcación en particular, el Ministerio de Salud Pública y Asistencia Social (MISPAS) apoyará al Servicio Nacional de Salud (SNS) para la gestión del servicio de sangre que no cuente con las condiciones mínimas requeridas hasta tanto se regularice la situación.
