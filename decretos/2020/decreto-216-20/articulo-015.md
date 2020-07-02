@@ -1,0 +1,1 @@
+Artículo 15. Se dispone que al término de los dos primeros años de operación del Hemocentro Nacional, los recursos humanos que prestan servicio en los bancos de sangre y servicios de transfusión de la red pública sean traspasados al Ministerio de Salud Pública y Asistencia Social (MISPAS).
