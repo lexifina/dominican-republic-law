@@ -1,0 +1,3 @@
+Artículo 5. Se crea el Hemocentro Nacional. órgano desconcentrado del Ministerio de Salud Pública y Asistencia Social (MISPAS), el cual será el eje central de la Red Nacional de Servicios de Sangre y, por ende, fungirá como referencia nacional para la provisión de sangre y sus derivados en la República Dominicana.
+
+Párrafo. El titular del Hemocentro Nacional será un director designado mediante resolución ministerial. quien estará bajo el control jerárquico directo del Ministro de Salud Pública y Asistencia Social, de acuerdo con la normativa y documentos técnicos que regulen su estructura organizativa y funcional.
