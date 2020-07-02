@@ -1,0 +1,1 @@
+Artículo 18. El Ministerio de Salud Pública y Asistencia Social (MISPAS) tendrá un plazo de seis (6) meses a partir de la publicación del presente decreto para presentar al Poder Ejecutivo un anteproyecto de ley que declare la sangre con fines terapéuticos como bien público de alta prioridad y regule la hemoterapia y hemovígilancia en el territorio nacional.
