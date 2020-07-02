@@ -1,0 +1,1 @@
+Artículo 17. El Ministerio de Salud Pública y Asistencia Social (MISPAS) tendrá un plazo de seis (6) meses a partir de la publicación del presente decreto para revisar y actualizar la reglamentación, normativa y política nacional de sangre relativa al funcionamiento y operatividad de los bancos de sangre y servicios de transfusión de sangre en la República Dominicana.
