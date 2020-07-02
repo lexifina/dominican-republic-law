@@ -1,0 +1,1 @@
+Artículo 7. Se autorizan las transacciones financieras llevadas a cabo por la Tesorería Nacional, para cubrir gastos devengados pendientes de pago de años anteriores y que afectaron la disponibilidad de caja para el año corriente, así como a utilizar el saldo neto de las disponibilidades financieras determinado al cierre de la ejecución del ejercicio fiscal del presente año.
