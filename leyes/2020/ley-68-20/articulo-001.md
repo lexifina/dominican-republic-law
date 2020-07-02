@@ -1,0 +1,1 @@
+Artículo 1. Se aprueba una nueva estimación de los ingresos del Gobierno central para el ejercicio presupuestario del año 2020, por un monto de Seiscientos Setenta y Tres Mil Ciento Siete Millones Setecientos Ochenta y Cinco Mil Noventa y Un Pesos Dominicanos (RD$673,107,785,091).
