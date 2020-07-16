@@ -1,0 +1,1 @@
+Artículo 60. Disposiciones transitorias. Para la prestación del servicio de transporte turístico, el presente Reglamento contempla la modalidad del Estado. Sin embargo, y dado que en la actualidad no existen servicios de estas características, su aplicación no podrá tener mientras no se planteen nuevas licitaciones en la materia.
