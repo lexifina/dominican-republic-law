@@ -1,0 +1,1 @@
+ARTÍCULO 37. Prescripción. El plazo de prescripción para las acciones administrativas y judiciales a que hace referencia el artículo 56 de la Ley se interrumpirá con el inicio de una investigación preliminar de oficio o por cualquier otra actuación de las partes que se oriente a la investigación de la violación que corresponda.
