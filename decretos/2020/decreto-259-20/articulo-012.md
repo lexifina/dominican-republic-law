@@ -1,0 +1,3 @@
+ARTÍCULO 12. Principio de colaboración y competencias de los planes locales. De acuerdo con la Ley núm. 63-17, y otras normativas, el INTRANT y el MOPC, los ayuntamientos y las instituciones que las conforman, la Liga Municipal Dominicana (LMD), tienen distintas competencias relacionadas con el presente Reglamento, por lo que el conjunto de las competencias referidas deberá ser llevado a cabo bajo el principio de la colaboración administrativa con el objeto de cumplir con las obligaciones definidas en este Reglamento y sus fines.
+
+PÁRRAFO. El anterior principio fundamental de colaboración se extenderá a otras instituciones, como la Federación Dominicana de Municipios (FEDOMU), que puedan realizar contribuciones sustanciales a los citados fines.
