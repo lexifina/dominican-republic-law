@@ -1,0 +1,1 @@
+Artículo 25. Motocicletas compuestas por partes. Las motocicletas compuestas por partes deberán ser retiradas de circulación de forma gradual, en los términos y condiciones establecidos por el INTRANT.
