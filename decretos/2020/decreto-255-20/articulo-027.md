@@ -1,0 +1,5 @@
+Artículo 27. Transferencia de las licencias de operación. De conformidad con lo establecido por el artículo 51 de la Ley núm. 63-17, el INTRANT y los ayuntamientos en su jurisdicción, podrán autorizar la transferencia o cesión de las licencias de operación siempre que se acredite que el cesionario reúne las condiciones exigidas por la Ley, el presente Reglamento y los contratos o permisos que son objeto de transferencia o cesión.
+
+Párrafo I. Acreditados por el cesionario el cumplimiento de cada uno de los requisitos exigidos para la licencia de operación, deberá solicitarse concepto al INTRANT o a los ayuntamientos en su jurisdicción, sobre los potenciales efectos de la transferencia o cesión en la libre competencia. Si a juicio de la autoridad rectora, la transferencia o cesión da lugar a la conformación de monopolios o constituyen acciones oligopólicas, concertadas, o acuerdos entre operadores y usuarios del transporte, que puedan afectar el libre
+
+funcionamiento del sector o consolidar posiciones dominantes que arriesguen la regularidad o continuidad de la prestación del servicio, la transferencia o cesión solicitada no podrá ser autorizada.
