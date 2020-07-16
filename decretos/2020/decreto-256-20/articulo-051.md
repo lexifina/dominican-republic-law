@@ -1,0 +1,1 @@
+Artículo 51. Autorización previa. Los prestadores deberán obtener, previo al inicio de la prestación, la licencia de operación y la resolución de parámetros operativos siguiendo las disposiciones establecidas en la Normativa Técnica para el Servicio de Transporte Público en Motocicleta.
