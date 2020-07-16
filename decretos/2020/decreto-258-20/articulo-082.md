@@ -1,0 +1,3 @@
+Artículo 82. Investigación y sanción de conductas contrarias a la libre competencia y actos de competencia desleal. Los acuerdos, decisiones y prácticas contrarias a la libre competencia, el abuso de la posición dominante, así como los actos de competencia desleal, que llegaren a existir en la contratación del transporte terrestre o en la determinación de su precio o flete, serán investigados y sancionados por la Comisión Nacional de Defensa de la Competencia, PRO-COMPETENCIA, de oficio o a petición de parte, o por solicitud o denuncia que haga el INTRANT, de acuerdo con lo establecido en la Ley núm. 42-08, sobre la Defensa de la Competencia.
+
+CAPÍTULO XVI CORREDORES LOGÍSTICOS
