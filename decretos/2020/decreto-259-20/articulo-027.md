@@ -1,0 +1,1 @@
+ARTÍCULO 27. Principio de participación. Asiste a los ciudadanos el derecho a conocer y participar en la planificación y regulación en materia de seguridad vial, movilidad y transporte, de acuerdo con los instrumentos previstos en el presente Reglamento y sus normativas derivadas.
