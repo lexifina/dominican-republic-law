@@ -1,0 +1,7 @@
+ARTÍCULO 10. Procedimiento para el manejo de solicitudes relativas al ejercicio de la facultad de abogacía de la competencia. Las solicitudes a PROCOMPETENCIA para el ejercicio de la facultad de abogacía de la competencia respecto de un acto jurídico estatal, ayuda estatal o trámite administrativo en particular, se gestionarán según el procedimiento que se describe a continuación:
+
+1. Las solicitudes de ejercicio de la facultad de abogacía de la competencia se tramitarán ante la Dirección Ejecutiva, las cuales deberán contener los fundamentos y la documentación en las que se sustentan. Recibida la solicitud, la Dirección Ejecutiva procederá a informar al Consejo Directivo.
+
+2. La Dirección Ejecutiva, a través de la Subdirección de Promoción y Abogacía de la Competencia, evaluará la solicitud realizada, para lo cual podrá requerir al solicitante cualquier información y documentación necesaria para la debida ponderación del asunto planteado. El solicitante deberá depositar la información o documentación requerida por la Dirección Ejecutiva dentro del plazo que se otorgue, el cual no podrá ser mayor a quince (15) días hábiles.
+
+3. Luego de analizada la solicitud y ponderados los elementos que la avalen, la Dirección Ejecutiva remitirá al Consejo Directivo sus observaciones y recomendaciones respecto de la solicitud, para que ese órgano, si lo estima pertinente, ejerza la facultad de abogacía según lo que dispone el literal n) del artículo 31 de la Ley y emita los informes de recomendación establecidos en los artículos 13, 14 y 15 del mismo texto legal.
