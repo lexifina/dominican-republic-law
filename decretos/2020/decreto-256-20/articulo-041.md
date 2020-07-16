@@ -1,0 +1,1 @@
+Artículo 41. Autorizaciones provisionales. El otorgamiento de autorizaciones provisionales para la prestación del servicio de transporte público en motocicleta se realizará en los casos indicados en los artículos 33 y 37 de la Ley núm. 63-17.
