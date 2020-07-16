@@ -1,0 +1,3 @@
+ARTÍCULO 46. Obligaciones de la empresa organizadora del servicio. Las empresas o entidades que contraten la prestación del servicio de transporte de sus trabajadores, en la modalidad mediante terceros, deberán requerir al transportista estar en posesión de la licencia de operación de trasporte de trabajadores vigente durante el período de prestación del servicio.
+
+PÁRRAFO. El INTRANT, a través del Ministerio de Trabajo, instruirá a las empresas o entidades para que requieran la licencia de operación a los operadores de transporte privado de trabajadores. A tales efectos, se establecerá un procedimiento específico mediante resolución del INTRANT o Normativa Técnica del Transporte Privado de Trabajadores derivada del presente Reglamento.
