@@ -1,0 +1,1 @@
+Artículo 86. Adecuación. Para la adecuación progresiva de los vehículos de transporte de carga existentes al momento de promulgación del presente Reglamento a las disposiciones y a los criterios aquí establecidos, se establece un plazo de doce (12) meses contados a partir de la fecha de su publicación en Gaceta Oficial.
