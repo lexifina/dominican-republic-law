@@ -1,0 +1,3 @@
+Artículo 14. Señalización de obstáculos y peligros. Siempre que sea necesario detener la movilidad del vehículo por motivos mecánicos, personales o de emergencia, tanto en vías urbanas como interurbanas, quedando el vehículo parado en la vía de circulación, el conductor tendrá que utilizar elementos de señalización reflectantes que avisen del peligro a los demás usuarios de la vía.
+
+Párrafo. Las características de los elementos de señalización quedarán establecidas en la Normativa Técnica para el Uso y Transporte de Motocicletas, Bicicletas y otros Vehículos de Movilidad Personal derivada de este Reglamento.
