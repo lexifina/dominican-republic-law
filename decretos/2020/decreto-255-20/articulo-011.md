@@ -1,0 +1,1 @@
+Artículo 11. Prestadores del servicio de transporte turístico. El transporte turístico, en cualquiera de sus modalidades, solo podrá ser realizado por aquellas personas físicas o jurídicas, en adelante prestadores, que cuenten con la licencia de operación correspondiente en vigor.
