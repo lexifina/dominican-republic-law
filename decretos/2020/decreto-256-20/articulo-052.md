@@ -1,0 +1,7 @@
+Artículo 52. Sustitución de vehículos de dos ruedas. Las autorizaciones de transporte en motocicleta que, en virtud de los artículos 75 y siguientes de la Ley núm. 63-17, se otorguen o renueven, no podrán en ningún caso implicar el incremento del número de vehículos vinculados a la prestación de este servicio al momento de la expedición de la referida ley.
+
+Párrafo I. En cumplimiento de lo establecido en el artículo 347 de la Ley núm. 63-17, los vehículos de transporte de pasajeros en dos (2) ruedas que se retiren del servicio por haber superado la vida útil máxima establecida por el artículo 41 de la citada ley, deberán ser eliminados del Registro Nacional de Vehículos de Motor y desmantelados de inmediato por el INTRANT, y, siempre que sea necesario en virtud de la oferta del transporte masivo y colectivo y de las necesidades de los usuarios, serán sustituidos por vehículos nuevos de mayor capacidad, garantizando la equivalencia en número de sillas ofertadas.
+
+Párrafo II. El INTRANT o los ayuntamientos en su jurisdicción, dispondrán de programas de transformación de los servicios de transporte en motocicleta, introduciendo el transporte colectivo mediante la sustitución de las unidades vehiculares de dos (2) ruedas, por otros de mayor capacidad y seguridad, en cumplimiento de lo establecido en los párrafos I y II del artículo 347 de la citada ley.
+
+SECCIÓN II VEHÍCULOS PARA LA PRESTACIÓN DEL SERVICIO

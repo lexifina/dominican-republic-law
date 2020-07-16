@@ -1,0 +1,3 @@
+Artículo 53. Asignación de vehículos. Atendiendo los resultados de la planificación estratégica desarrollada de conformidad con lo establecido en el artículo 35 de la Ley núm. 63-17, a la empresa operadora del servicio de transporte público en motocicleta se le asignará el número de vehículos necesarios para la prestación del servicio autorizado, incluyendo una flota de reserva mínima para garantizar su prestación ininterrumpida.
+
+Párrafo. En todo caso, es responsabilidad del operador definir la cantidad de flota de reserva requerida para mantener durante toda la vigencia de la autorización la flota operativa que demanda la debida atención del servicio.
