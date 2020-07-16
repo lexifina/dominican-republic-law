@@ -1,0 +1,1 @@
+Artículo 76. Disposiciones derogatorias. Queda derogada cualquier disposición que sea contraria, en parte o en todo, al presente Reglamento, así como de manera expresa la Normativa para la Operación del Transporte de Motoconcho, N-003, segunda edición, abril de 2011.
