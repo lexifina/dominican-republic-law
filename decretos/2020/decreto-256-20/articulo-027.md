@@ -1,0 +1,1 @@
+Artículo 27. Organización del servicio. El servicio de transporte en motocicletas se organizará para la satisfacción de las necesidades de movilización de la población de forma segura, universal y sostenible, y garantizando el acceso por libre concurrencia de todas aquellas empresas y operadores de transporte interesados en ofrecer o prestar el servicio.
