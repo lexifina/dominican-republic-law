@@ -1,0 +1,3 @@
+Artículo 36. Las partes del contrato de transporte de cargas son el operador de transporte y el remitente de las mercancías. El destinatario sólo será parte del contrato de transporte terrestre de cargas si ha participado en su celebración, o si lo acepta posteriormente, mediante la manifestación al operador de transporte de la aceptación de la remesa terrestre de carga, mediante el reclamo de las mercancías en el sitio de destino, o mediante cualquier otra manifestación o cualquier otro acto del que pueda deducirse su aceptación del contrato de transporte.
+
+Párrafo. El Contrato de Transporte de Cargas deberá de celebrarse con operadores de transporte de cargas debidamente inscritos en el Registro Nacional de Operadores.
