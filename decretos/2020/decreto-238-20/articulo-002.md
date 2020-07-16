@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye a los ministros, directores generales de organismos centralizados y descentralizados del Estado y a los titulares de las demás instituciones de la Administración Pública tener disponibles los informes de sus respectivas instituciones que previamente les fueron requeridos.
