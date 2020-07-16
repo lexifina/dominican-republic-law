@@ -1,0 +1,1 @@
+Artículo 75. Sanción relativa a la vigencia de la Inscripción. El incumplimiento a los requisitos de los registros conllevará una sanción al propietario con la suspensión de su inscripción como operador hasta que se acredite su cumplimiento, sin perjuicio de la aplicación de las sanciones previstas en la Ley núm. 63-17 y sus normativas técnicas derivadas
