@@ -1,0 +1,1 @@
+Artículo 80. Libertad tarifaria. De conformidad con lo establecido en el artículo 104 de la Ley núm. 63-17, el servicio de transporte terrestre de cargas será de libre contratación. El flete o tarifa del servicio de transporte de cargas será acordado libremente por las partes del contrato de transporte.
