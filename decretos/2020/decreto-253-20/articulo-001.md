@@ -1,0 +1,3 @@
+ARTÍCULO 1. Objeto. El presente Reglamento tiene por objeto regular las condiciones de acceso, permanencia y operación para la prestación del servicio de transporte privado de trabajadores en cualquiera de sus modalidades, así como garantizar la calidad del servicio y seguridad de los trabajadores durante su traslado.
+
+PÁRRAFO. Para llevar a cabo esta propuesta, el presente Reglamento ofrece una filosofía integradora que consigue aunar las disposiciones que afectan a los pasajeros, al conductor profesional, al vehículo o los vehículos, a la entidad pública o privada que requiere la prestación del servicio y a la empresa que provee el servicio.
