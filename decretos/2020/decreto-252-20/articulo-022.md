@@ -1,0 +1,1 @@
+ARTÍCULO 22. Fusión o desglose de expedientes. La Dirección Ejecutiva podrá, de oficio o a instancia de parte, disponer la fusión de expedientes cuando entre ellos exista una conexión directa, así como su desglose cuando la naturaleza de los hechos denunciados haga necesaria la tramitación de procedimientos independientes.
