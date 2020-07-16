@@ -1,0 +1,1 @@
+Artículo 74. Adaptaciones. A los prestadores del servicio de transporte público en motocicleta que estén ejerciendo este servicio en el momento de la publicación del presente Reglamento, se les otorga un plazo de ciento ochenta (180) días calendarios para cumplir con las disposiciones establecidas en el mismo, a partir de su fecha de publicación.
