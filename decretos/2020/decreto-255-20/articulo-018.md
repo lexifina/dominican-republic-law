@@ -1,0 +1,1 @@
+Artículo 18. Permisos. El otorgamiento de permisos para el servicio de transporte turístico procederá en los casos de modificación de los contratos vigentes con anterioridad a la promulgación de la Ley núm. 63-17 o del presente Reglamento.
