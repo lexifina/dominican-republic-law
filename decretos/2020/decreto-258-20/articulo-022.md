@@ -1,0 +1,1 @@
+Artículo 22. Tolerancias aceptadas en la verificación por pesaje dinámico del peso bruto vehicular. Cuando se realice una verificación del peso con que transita un vehículo de carga, usando el medio de pesaje dinámico, se permitirá una tolerancia que no puede exceder al 3% del peso bruto total de ese vehículo, calculado según lo que se consiga en la Tabla 1.
