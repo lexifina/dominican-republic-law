@@ -1,0 +1,5 @@
+Artículo 20. Formalización de las licencias de operación. El otorgamiento de autorizaciones derivará en la formalización de la licencia de operación y la expedición de la resolución administrativa que establezca los parámetros operativos del servicio y las condiciones del parque vehicular, según los términos y condiciones establecidos en la Normativa Técnica del Transporte Escolar derivada de este Reglamento.
+
+Párrafo I. Las licencias y resoluciones reproducirán las exigencias necesarias para la prestación de los servicios y asegurarán la satisfacción de los intereses de los usuarios y la protección del medio ambiente.
+
+Párrafo II. A efectos de garantizar los estándares de calidad y seguridad del servicio, el beneficiario de la licencia de operación deberá notificar al INTRANT cualquier alteración que afecte a uno (1) o más de los aspectos recogidos en la Normativa Técnica del Transporte Escolar. En vista de la información aportada, el INTRANT podrá solicitar una revisión de la licencia, cuyo trámite podrá derivar en una suspensión de la misma hasta que el prestador acredite el cumplimiento de los requisitos establecidos en la citada normativa.
