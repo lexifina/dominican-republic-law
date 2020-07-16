@@ -1,0 +1,5 @@
+Artículo 37. Licencia de operación. La prestación del servicio de transporte público en motocicleta será autorizada por medio de la emisión de licencias de operación, expedidas por la autoridad rectora del servicio a favor de titulares de permisos, contratos de concesión o autorizaciones, en virtud de los requisitos establecidos en el artículo 38 del presente Reglamento.
+
+Párrafo I. De este modo, las concesiones, permisos o autorizaciones hacen referencia a la naturaleza de la actuación, es decir, al hecho de que la autoridad rectora encuentra reunidos los requisitos y configuradas las circunstancias que le permiten conceder un derecho para la operación del servicio de transporte público en motocicleta en determinadas condiciones. Por su parte, la licencia de operación ejerce como documento que da fe o contiene dicho derecho.
+
+Párrafo II. El INTRANT y los ayuntamientos tienen la potestad de regular y limitar el número de licencias de operación otorgadas en el territorio nacional, con los fines de garantizar un servicio seguro, de calidad y dimensionado a las necesidades de cada ciudad.

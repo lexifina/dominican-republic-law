@@ -1,0 +1,1 @@
+Artículo 42. Garantía de cumplimiento. La garantía de cumplimiento deberá ser depositada de forma previa a la emisión de la licencia de operación, en los términos y condiciones establecidos en el artículo 48 de la Ley núm. 63-17.
