@@ -1,0 +1,1 @@
+Artículo 31. En todo caso, es responsabilidad del operador definir la cantidad de flota de reserva requerida para mantener durante toda la vigencia de la autorización la flota operativa que demanda la debida atención del servicio.
