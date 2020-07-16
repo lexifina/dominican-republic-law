@@ -1,0 +1,1 @@
+Artículo 60. Horario de circulación. Las unidades de carga de doble cola, así como las que superen la longitud de trece puntos setenta y cinco metros (13.75 m), no podrán circular en las vías públicas urbanas del territorio nacional en las horas pico, de acuerdo a la normativa técnica derivada del presente Reglamento.
