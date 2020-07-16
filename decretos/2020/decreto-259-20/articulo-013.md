@@ -1,0 +1,5 @@
+ARTÍCULO 13. En el presente Reglamento se determina la necesidad de contar con ciertos puestos profesionales y servicios que posibiliten desarrollar con profesionalidad sus requerimientos, entre los que se encuentran el gestor local de seguridad vial y movilidad, y los técnicos de seguridad vial y movilidad municipales.
+
+PÁRRAFO I. Los municipios promoverán la habilitación de profesionales y servicios de capacitación a personas físicas o jurídicas, de corte público o privado, de acuerdo con los requerimientos que se establecerán en la Normativa para el Desarrollo de los Planes Locales de Seguridad Vial y Movilidad.
+
+PÁRRAFO II. De forma específica, se regulará la formación de todos los profesionales involucrados en el diseño e implementación del Plan Local de Seguridad Vial y Movilidad, y de forma particular, a aquellos que sean reconocidos para impartir formación de acuerdo con lo que se establezca en el Reglamento para la Capacitación, Formación y Educación Vial y sus normativas derivadas.
