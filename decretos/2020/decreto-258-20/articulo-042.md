@@ -1,0 +1,1 @@
+Artículo 42. Consecuencias de la no expedición de la remesa terrestre de carga. Si el operador de transporte de cargas omite expedir la remesa terrestre de carga y entregarla al remitente en los términos señalados en el presente Reglamento, se presumirá que ha recibido las mercancías conforme a la descripción que suministre el remitente y que se ha declarado su valor.

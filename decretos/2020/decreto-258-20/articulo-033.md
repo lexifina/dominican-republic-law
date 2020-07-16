@@ -1,0 +1,1 @@
+Artículo 33. Procedimiento Administrativo de permisos especiales y temporales. El solicitante realizará la solicitud de forma presencial o electrónica, mediante el procedimiento y trámites administrativos establecidos en la Normativa Técnica de los Permisos para el Transporte de Cargas Especiales derivada de este Reglamento.
