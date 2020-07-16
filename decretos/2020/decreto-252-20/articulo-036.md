@@ -1,0 +1,1 @@
+ARTÍCULO 36. Procedimiento para la adopción de medidas cautelares. El Consejo Directivo de PROCOMPETENCIA, en el ejercicio de su facultad reglamentaria, establecerá el procedimiento administrativo para la adopción de las medidas cautelares que consagra el artículo 64 de la Ley.
