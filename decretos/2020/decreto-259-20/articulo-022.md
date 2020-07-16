@@ -1,0 +1,1 @@
+ARTÍCULO 22. Aspectos conceptuales particulares de los Planes Locales de Movilidad. De acuerdo con lo expuesto en el artículo 3 del presente Reglamento, un Plan Local de Movilidad es un conjunto de actuaciones que tienen como objetivo la mejora de la movilidad, facilitando la misma a la vez que reduce los tiempos de desplazamiento en un municipio.
