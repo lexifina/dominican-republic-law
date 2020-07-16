@@ -1,0 +1,1 @@
+Artículo 7. Autoridad rectora del servicio. En virtud del artículo 70 de la Ley núm. 63-17, el servicio de transporte escolar será regulado por el INTRANT, quien autorizará su prestación mediante licencia de operación y de acuerdo con los preceptos establecidos en el presente Reglamento y sus normativas técnicas derivadas.
