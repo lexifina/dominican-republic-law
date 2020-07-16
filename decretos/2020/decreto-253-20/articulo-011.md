@@ -1,0 +1,5 @@
+ARTÍCULO 11. Beneficios sociales para las empresas que ofrezcan el servicio. El INTRANT trabajará conjuntamente con la Dirección General de Impuestos Internos (DGII) para que, en virtud de lo establecido en el artículo 6, numeral 24, de la Ley núm. 63-17, aquellas empresas que ofrezcan servicios bonificados o gratuitos de transporte privado de trabajadores, en cualquiera de sus modalidades, puedan beneficiarse de deducciones fiscales.
+
+PÁRRAFO I. El valor de estas ayudas en ningún caso podrá superar el costo del servicio. A tales efectos, se considerará como “costo del servicio” al valor resultante de la suma de todos los gastos vinculados a la prestación del servicio, pero descontando los ingresos derivados de pagos efectuados por parte de los trabajadores como contraprestación por el servicio recibido.
+
+PÁRRAFO II. Para poder beneficiarse de estas deducciones, las empresas deberán disponer de los sistemas tecnológicos definidos en el artículo 39 y, al mismo tiempo, facilitar a la autoridad rectora del servicio toda la información que esta precise, incluyendo una relación de las contraprestaciones económicas recibidas por parte de los trabajadores.
