@@ -1,0 +1,1 @@
+Artículo 1. Objeto. El presente Reglamento tiene por objeto regular la operación del servicio de transporte turístico en cualquiera de sus modalidades, así como garantizar la calidad del servicio y seguridad de los turistas tanto nacionales como extranjeros durante su traslado.
