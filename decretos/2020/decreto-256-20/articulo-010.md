@@ -1,0 +1,1 @@
+Artículo 10. Normas de tránsito. Los vehículos que circulen por el territorio nacional deben regirse por las normas de tránsito terrestre contenidas en la Ley núm. 63-17, sin perjuicio de aquellas establecidas en el presente Reglamento y sus normativas técnicas derivadas.
