@@ -1,0 +1,1 @@
+ARTÍCULO 53. Adaptaciones. Para el cumplimiento progresivo de los prestadores del servicio de transporte privado de trabajadores existentes al momento de promulgación del presente Reglamento, se establece un plazo de seis (6) meses contados a partir de su publicación en la Gaceta Oficial, para la adecuación a las disposiciones y a los criterios establecidos.
