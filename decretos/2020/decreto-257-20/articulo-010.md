@@ -1,0 +1,3 @@
+Artículo 10. De las tarifas. Los centros educativos que deseen prestar el servicio de transporte escolar a sus menores escolarizados bajo la modalidad de prestación en propio, y que no dispongan de capacidad económica para ofrecerlo de forma gratuita, podrán solicitar una contraprestación económica a los padres o tutores de los menores escolarizados, para sufragar una parte o la totalidad del costo del mismo que, en ningún caso, podrá superar el costo real del servicio prestado.
+
+Párrafo. En el caso de la modalidad del Estado, las tarifas deberán acogerse a las condiciones establecidas en el contrato de concesión, conforme las disposiciones de la Ley núm. 63-17.
