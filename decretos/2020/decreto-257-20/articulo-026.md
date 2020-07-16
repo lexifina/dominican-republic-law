@@ -1,0 +1,1 @@
+Artículo 26. Autorización previa. Los prestadores deberán obtener, previamente al inicio de la prestación, la licencia de operación y la resolución de parámetros operativos siguiendo las disposiciones establecidas en la Normativa Técnica del Transporte Escolar.
