@@ -1,0 +1,3 @@
+ARTÍCULO 6. Ámbito territorial. El ámbito territorial de los Planes Locales de Seguridad Vial y Movilidad será el del municipio, incluyendo los distritos municipales y sus secciones, o, con el acuerdo correspondiente de los ayuntamientos afectados, el de varios municipios con un esquema de movilidad interdependiente, tanto si integran un área urbana continua como si no integran ninguna.
+
+PÁRRAFO. En caso de que el ámbito territorial se corresponda con el municipio, las medidas y propuestas que contenga el plan deberán estar en consonancia con las correspondientes al ámbito territorial superior donde se integren. Por ejemplo, el área metropolitana. Del mismo modo deberán coordinarse con las correspondientes en los municipios colindantes.
