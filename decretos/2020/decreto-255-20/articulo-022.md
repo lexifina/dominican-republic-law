@@ -1,0 +1,5 @@
+Artículo 22. Formalización de las licencias de operación. El otorgamiento de concesiones, permisos o autorizaciones derivará en la formalización de la licencia de operación mediante su emisión y la expedición de la resolución administrativa que establezca los parámetros operativos del servicio y las condiciones del parque vehicular, según los términos y condiciones establecidos en el artículo 30 del presente Reglamento.
+
+Párrafo I. Las licencias y resoluciones reproducirán las exigencias necesarias para la prestación de los servicios y asegurarán la satisfacción de los intereses de los usuarios y la protección del medio ambiente.
+
+Párrafo II. A efectos de garantizar los estándares de calidad y seguridad del servicio, el beneficiario de la licencia de operación deberá notificar al INTRANT cualquier alteración que afecte a uno (1) o más de los aspectos recogidos en la Normativa Técnica de Transporte Turístico. En vista de la información aportada, el INTRANT podrá solicitar una revisión de la licencia, cuyo trámite podrá derivar en una suspensión de la misma hasta que el prestador acredite el cumplimiento de los requisitos establecidos en la citada normativa.
