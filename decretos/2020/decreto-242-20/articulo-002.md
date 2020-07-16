@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Dirección General de Presupuesto llevará un registro separado de los gastos en que se incurran para los programas contemplados en el artículo 1 de este decreto a fin de que posteriormente puedan regularizarse conforme a normativa vigente.
