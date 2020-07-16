@@ -1,0 +1,1 @@
+Artículo 40. Permisos. El otorgamiento de permisos para el servicio de transporte público en motocicleta procederá en los casos de modificación de los contratos vigentes con anterioridad a la promulgación de la Ley núm. 63-17.
