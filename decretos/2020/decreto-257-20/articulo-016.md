@@ -1,0 +1,3 @@
+Artículo 16. Licencia de operación. La prestación del servicio de transporte escolar será autorizada por medio de la emisión de licencias de operación, expedidas por la autoridad rectora del servicio a favor de titulares de autorizaciones en virtud de las disposiciones del artículo 348 de la Ley núm. 63-17 y los requisitos establecidos en el artículo 17 del presente Reglamento.
+
+Párrafo. De este modo, las licencias de operación hacen referencia a la naturaleza de la actuación, es decir al hecho de que la autoridad rectora encuentra reunidos los requisitos y configuradas las circunstancias que le permiten conceder un derecho para la operación del servicio de transporte escolar en determinadas condiciones y ejerce como documento que da fe o contiene dicho derecho.
