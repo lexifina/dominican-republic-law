@@ -1,0 +1,1 @@
+ARTÍCULO 7. Autoridad rectora del servicio. El servicio de transporte privado de trabajadores será regulado por el INTRANT y los ayuntamientos, quienes autorizarán su prestación mediante licencia de operación y de acuerdo a los preceptos establecidos en la Ley núm. 63-17 y en el presente Reglamento.
