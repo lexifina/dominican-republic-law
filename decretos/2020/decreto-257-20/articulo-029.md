@@ -1,0 +1,3 @@
+Artículo 29. Vinculación de vehículos. Para el inicio de la prestación del servicio autorizado con los vehículos asignados, independientemente de la modalidad de la prestación, su información relevante deberá ser previamente consignada y registrada en la licencia de operación y resolución de parámetros operativos, previa comprobación del cumplimiento de cada uno de los requisitos contenidos tanto en los artículos 39, 70 y siguientes de la Ley núm. 63-17 como en el artículo 30 del presente Reglamento.
+
+Párrafo. Verificado el cumplimiento de las condiciones legales, técnicas, reglamentarias y contractuales, la vinculación se formalizará con la entrega del rótulo que será adherido al cristal delantero del vehículo en la parte inferior izquierda.
