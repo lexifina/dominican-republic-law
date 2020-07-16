@@ -1,0 +1,1 @@
+Artículo 7. Autoridad rectora del servicio. El servicio de transporte turístico terrestre de pasajeros será regulado por el INTRANT y los ayuntamientos, quienes autorizarán su prestación mediante licencia de operación y de acuerdo a los requisitos establecidos en la Ley núm. 63-17 y en el presente Reglamento.
