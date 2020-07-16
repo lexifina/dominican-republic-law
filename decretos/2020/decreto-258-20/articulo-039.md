@@ -1,0 +1,9 @@
+Artículo 39. Documentos de Transporte. El operador de transporte está obligado a expedir y entregar al remitente un documento de transporte que cumpla lo establecido en este artículo antes de iniciar la ejecución del transporte contratado.
+
+Párrafo I. El documento de transporte servirá de recibo de las cosas transportadas y de su estado aparente, servirá de prueba de la existencia del contrato de transporte y de sus condiciones y será un título representativo de los productos transportados, que otorga a su tenedor legítimo el derecho a reclamar su entrega de parte del operador de transporte y a ejercer los derechos derivados del contrato de transporte contenido en dicho documento.
+
+Párrafo II. Mediante acuerdo entre las partes, los documentos de transporte podrán ser expedidos en forma electrónica, de conformidad con las normas vigentes sobre comercio
+
+electrónico, tales como la Ley núm. 126-02, sobre Comercio Electrónico, Documentos y Firmas Digitales.
+
+Párrafo III. Cuando un documento de transporte ampare mercancías pertenecientes a varios remitentes, o con destino a varios destinatarios, que se encuentren agrupados en un contenedor, paleta, guacal u otra unidad de transporte, será denominado documento de transporte máster o matriz. En este caso, los documentos de transporte que se expidan para amparar los despachos individuales pertenecientes a cada remitente, o con destino a cada destinatario, serán denominados documentos hijos. Los documentos de transporte master o matrices deben describir los documentos de transporte hijos que amparan las mercancías amparadas en el documento de transporte master o matriz. Los documentos de transporte hijos deben identificar el documento de transporte master o matriz que ampara el contenedor, paleta, guacal u otra unidad de transporte en el que están agrupadas las mercancías que amparan los documentos de transporte hijos.
