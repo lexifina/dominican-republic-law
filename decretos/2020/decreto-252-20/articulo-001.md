@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente reglamento tiene por objeto establecer los procedimientos y mecanismos para la ejecución y correcta aplicación de las disposiciones contenidas en la Ley núm. 42-08, General de Defensa de la Competencia del 16 de enero de 2008 (en lo adelante “la Ley”).
