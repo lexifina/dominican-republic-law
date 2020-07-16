@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se invita al presidente electo, Lic. Luís Rodolfo Abinader Corona, designar una comisión que sirva de contraparte y trabaje de manera conjunta con la Comisión de Transición Gubernamental designada mediante este decreto.
