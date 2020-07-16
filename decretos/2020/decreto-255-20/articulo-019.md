@@ -1,0 +1,3 @@
+Artículo 19. Autorizaciones. Las autorizaciones se otorgarán a todo solicitante que, sin estar en disposición de un contrato de concesión o permiso para la prestación del servicio de transporte turístico, cumpla, a juicio de la autoridad rectora del servicio, con las condiciones establecidas en el artículo 16.
+
+Párrafo. Si a juicio de la autoridad rectora, la autorización da lugar a la conformación de monopolios o constituyen acciones oligopólicas, concertadas, o acuerdos entre operadores y usuarios del transporte, que puedan afectar el libre funcionamiento del sector o consolidar posiciones dominantes que arriesguen la regularidad o continuidad de la prestación del servicio, dicha autorización deberá ser desestimada.
