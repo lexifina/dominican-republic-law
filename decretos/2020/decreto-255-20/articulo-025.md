@@ -1,0 +1,5 @@
+Artículo 25. Modificación, revocación o cancelación de las licencias de operación. Las licencias de operación podrán ser modificadas, suspendidas y revocadas cuando la satisfacción del interés público lo exija, en cualquier momento y sin derecho a indemnización alguna. Serán causas de modificación, revocación o cancelación de las licencias de operación observadas las reglas del debido proceso administrativo, las siguientes: el interés público, la voluntad del operador y el incumplimiento de las obligaciones por parte del mismo, de acuerdo a la Normativa Técnica del Transporte Turístico derivada de este Reglamento.
+
+Párrafo I. El INTRANT dará por caducada la licencia de operación al producirse el fallecimiento del titular o la disolución de la empresa prestadora del servicio, o si no se realiza la pertinente renovación en los términos establecidos en el artículo 24 del presente Reglamento.
+
+Párrafo II. Los operadores de transporte que reduzcan o interrumpan su servicio sin haber obtenido la cancelación o revocación solicitada, incurrirán en las sanciones por abandono del servicio dispuestas en el literal a) del numeral 1 del artículo 324 de la Ley núm. 63-17.
