@@ -1,0 +1,1 @@
+ARTÍCULO 54. Disposiciones transitorias. Para la prestación del servicio de transporte privado de trabajadores, el presente Reglamento contempla la modalidad del Estado. Sin embargo, y dado que en la actualidad no existen servicios de estas características, su aplicación no podrá tener cabida mientras no se planteen nuevas licitaciones en la materia.
