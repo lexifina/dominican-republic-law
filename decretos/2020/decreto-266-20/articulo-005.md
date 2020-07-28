@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se ratifica el uso obligatorio de mascarillas en los lugares públicos y en los lugares privados de uso público como medida esencial para controlar la propagación del COVID-19, cuyo incumplimiento será sancionado con las disposiciones que establece la Ley núm. 42-01, General de Salud, del 8 de marzo de 2001.
