@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara el territorio nacional en estado de emergencia por un período de cuarenta y cinco (45) días a partir de la fecha de este decreto debido a la reciente evolución epidemiológica del COVID-19.
