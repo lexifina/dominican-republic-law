@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las disposiciones de los artículos 1 y 2 de este decreto entrarán en vigencia a partir del 21 de julio del año en curso por un período de veinte (20) días, a cuyo término se revisará la medida en función de la evolución epidemiológica del COVID-19 en el país.
