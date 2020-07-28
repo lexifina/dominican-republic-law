@@ -1,0 +1,3 @@
+ARTÍCULO 5. Se instruye al Ministro de Obras Públicas y Comunicaciones y presidente ex officio de la Comisión Aeroportuaria a suscribir, en nombre y representación del Estado dominicano, el contrato que resulte como consecuencia de la ejecución del presente decreto con la empresa Aeropuerto Internacional de Bávaro AIB, S.A.S., para el desarrollo, construcción, operación, administración y explotación económica del Aeropuerto
+
+Internacional de Bávaro, en las mismas condiciones y términos que los establecidos en los contratos formalizados con las empresas operadoras de los aeropuertos internacionales de propiedad privada de La Romana, Santiago y Punta Cana.
