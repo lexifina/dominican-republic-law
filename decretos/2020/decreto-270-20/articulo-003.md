@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Instituto Dominicano de Aviación Civil (IDAC) fiscalizará, de acuerdo con lo dispuesto en la letra s) del artículo 26 de la Ley núm. 491-06, de Aviación Civil, del 28 de diciembre de 2006, y sus modificaciones, la construcción, puesta en funcionamiento y operación aeronáutica del Aeropuerto Internacional de Bávaro.
