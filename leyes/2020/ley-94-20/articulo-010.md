@@ -1,0 +1,1 @@
+Artículo 10.- Obligatoriedad. Las asignaturas, programas y proyectos tienen carácter obligatorio y deben ser impartidas, implementadas, ejecutadas, monitoreadas y evaluadas en todas las escuelas públicas y privadas, universidades, institutos de formación técnico vocacional y profesional y otras entidades dentro del sistema educativo nacional.
