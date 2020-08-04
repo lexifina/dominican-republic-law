@@ -1,0 +1,1 @@
+Artículo 17.- Distribución de material. Queda bajo la responsabilidad del Ministerio de Medio Ambiente y Recursos Naturales la distribución, a nivel nacional, de los materiales, manuales, guías y documentos sobre el medio ambiente, su importancia, efectos y mecanismos para su protección y sostenimiento.
