@@ -1,0 +1,1 @@
+Artículo 22.- Creación. Se crea la Veeduría Ciudadana para la Implementación de la Educación Ambiental (VECIEA) como un mecanismo de vigilancia y de participación directa de los representantes de diversos sectores de la vida nacional, en procura de garantizar la implementación de la educación ambiental en la gestión pública y en el sistema educativo dominicano.
