@@ -1,0 +1,3 @@
+Artículo 18.- Obligaciones del Ministerio de Agricultura. Sin menoscabo de las funciones asignadas por las leyes, corresponde al Ministerio de Agricultura integrarse a la gestión de orientar sobre el uso racional de los recursos naturales, adoptando las prácticas tecnológicas agrícolas y ganaderas sostenibles para el aprovechamiento de los recursos naturales, la conservación de los suelos y la preservación de los bosques, reduciendo el uso del agua para irrigación, procurando el equilibrio de los ecosistemas.
+
+Párrafo.- En este proceso educativo ambiental se deben desarrollar lazos permanentes de comunicación y acciones estratégicas con las instituciones agropecuarias relacionadas.
