@@ -1,0 +1,1 @@
+Artículo 23.- Objetivos de la veeduría. La VECIEA tiene como objetivo promover mecanismos de vigilancia y control social, para contribuir con la implementación de las disposiciones establecidas por esta ley.

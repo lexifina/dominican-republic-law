@@ -1,0 +1,1 @@
+Artículo 31.- Promoción de recursos. Las instituciones que integran la Veeduría Ciudadana para la Implementación de la Educación Ambiental (VECIEA) podrán promover la obtención de recursos externos, que no comprometan los recursos del Estado, destinados a programas dirigidos a la educación ambiental no formal e informal.
