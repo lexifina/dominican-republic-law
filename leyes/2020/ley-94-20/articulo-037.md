@@ -1,0 +1,1 @@
+Artículo 37.- Derogaciones. La presente ley deroga la Ley No.295, del 28 de agosto de 1985, que declara de alto interés nacional incluir en los programas de educación nacional, la necesidad de conservar los recursos naturales del país.
