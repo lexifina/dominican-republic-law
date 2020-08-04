@@ -1,0 +1,1 @@
+Artículo 14.- Nivel superior. El Ministerio de Educación Superior, Ciencia y Tecnología establecerá los criterios para la implementación de la educación ambiental en la educación superior y determinará los niveles en que se impartirá, así como los contenidos de los programas educativos.
