@@ -1,0 +1,1 @@
+Artículo 36.- Coordinación VECIEA. La Coordinación de la Veeduría Ciudadana para la Implementación de la Educación Ambiental (VECIEA), será elegida por mayoría de votos de entre los miembros que la conforman, por un período de dos años, contados a partir de la entrada en vigencia de esta ley.
