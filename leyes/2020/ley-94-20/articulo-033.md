@@ -1,0 +1,1 @@
+Artículo 33.- Ejecución de fondos. La Veeduría Ciudadana para la Implementación de la Educación Ambiental (VECIEA) vigilará el manejo de los fondos que sean traspasados al Fondo MARENA, bajo un plan de monitoreo y seguimiento previamente consensuado.
