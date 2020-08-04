@@ -1,0 +1,3 @@
+Artículo 7.- Implementación. La educación ambiental será implementada de manera transversal dentro del sistema educativo, desde la perspectiva de una educación basada en el desarrollo de competencias, teniendo como objetivo brindar las herramientas y conocimientos necesarios para la construcción de nuevos valores y actitudes que propicien acciones y compromisos en la participación activa de la gestión ambiental, la conservación del ambiente y el uso sostenible de los recursos.
+
+Párrafo.- La implementación se hará a través de una perspectiva ecológica global e interdisciplinaria, relacionando el ambiente desde el punto de vista: natural, social, económico y cultural, de alcance mundial, nacional y local.
