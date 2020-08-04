@@ -1,0 +1,1 @@
+Artículo 11.- Nivel escolar. El Consejo Nacional de Educación establecerá en cuales niveles de la educación escolar, pública o privada, serán impartidos los proyectos, programas y en las asignaturas correspondientes sobre educación ambiental.
