@@ -1,0 +1,1 @@
+Artículo 8.- Ámbito de la educación ambiental. La educación ambiental deberá extenderse desde la educación inicial hasta la educación superior y académica de grado y la educación técnico profesional, incidiendo en la formación de los egresados de cualquier nivel de la educación formal y no formal.
