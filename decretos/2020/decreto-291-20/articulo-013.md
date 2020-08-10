@@ -1,0 +1,1 @@
+Artículo 13. Los representantes de los sectores laborales de educación, turismo y alimentación, salud, construcción, industria y transporte serán designados en asambleas realizadas con las organizaciones sindicales existentes en cada sector.
