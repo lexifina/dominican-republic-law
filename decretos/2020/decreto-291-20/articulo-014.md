@@ -1,0 +1,1 @@
+Artículo 14. Las convocatorias a las asambleas de los sectores laborales la realizarán las confederaciones Nacional de Unidad Sindical (CNUS), Autónoma Sindical Clasista (CASC) y Nacional de Trabajadores Dominicanos (CNTD) en los mismos plazos estipulados en el presente reglamento.
