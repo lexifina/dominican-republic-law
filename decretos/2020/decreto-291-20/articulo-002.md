@@ -1,0 +1,1 @@
+Artículo 2. La democracia, representatividad, territorialidad, transparencia, pluralidad, equilibrio de género y afinidad con los objetivos del Consejo Económico y Social deberán guiar la elección de los consejeros o representantes en el Pleno y la Comisión Ejecutiva del Consejo Económico y Social por los distintos sectores.
