@@ -1,0 +1,1 @@
+Artículo 26. En las asambleas eleccionarias de cada sector participarán los miembros de la Comisión Ejecutiva que los representan de cara a ofrecer cualquier orientación o aclaración que requieran los asambleístas.
