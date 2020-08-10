@@ -1,0 +1,5 @@
+Artículo 35. Una vez publicado oficialmente y en un plazo máximo de 15 días calendarios, la Dirección Ejecutiva del Consejo Económico y Social publicará este reglamento en un periódico de circulación nacional, así como en su página web, para que las organizaciones interesadas depositen en la Dirección Ejecutiva, en un plazo de 20 días calendarios, la documentación que las acredita como elegibles en virtud del artículo 4 de este reglamento.
+
+Párrafo I. Conjuntamente con esta publicación, el Consejo Económico y Social podrá invitar a organizaciones interesadas para que depositen en la Dirección Ejecutiva la documentación que las acredita como elegibles en virtud del artículo 4 de este reglamento.
+
+Párrafo II. Diez días calendarios luego de haberse publicado el presente reglamento, la Dirección Ejecutiva del Consejo Económico y Social repetirá la publicación en un periódico de circulación nacional, especificando que se trata de una reiteración y que solo quedan 10 días calendarios para cerrarse el plazo.
