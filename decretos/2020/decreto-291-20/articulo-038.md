@@ -1,0 +1,1 @@
+Artículo 38. La organización que haya sido electa para formar parte del Pleno o la Comisión Ejecutiva del Consejo Económico y Social designará como su representante a uno de sus principales directivos.
