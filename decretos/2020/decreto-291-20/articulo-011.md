@@ -1,0 +1,1 @@
+Artículo 11. Los tres representantes de los gremios profesionales serán electos en una asamblea que convocará el Consejo Económico y Social. Para la convocatoria y realización de dicha asamblea deberá cumplirse con todo lo estipulado en el presente reglamento.
