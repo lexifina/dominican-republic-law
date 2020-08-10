@@ -1,0 +1,1 @@
+Artículo 39. Los consejeros designados ante el Pleno y la Comisión Ejecutiva del Consejo Económico y Social son representantes de sus organizaciones y sectores y, por ende, pueden ser sustituidos por la organización que los designó en cualquier momento.
