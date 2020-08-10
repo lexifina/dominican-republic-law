@@ -1,0 +1,1 @@
+Artículo 23. Para la designación de una organización consejera ante el Consejo Económico y Social se deberá contar con el 50% más uno de los votos de las organizaciones de ese sector presentes en la asamblea.
