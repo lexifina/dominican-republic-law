@@ -1,0 +1,1 @@
+Artículo 12. Los tres representantes de las confederaciones Nacional de Unidad Sindical (CNUS), Autónoma Sindical Clasista (CASC) y Nacional de Trabajadores Dominicanos (CNTD) serán designados en una asamblea de sus comités ejecutivos nacionales.
