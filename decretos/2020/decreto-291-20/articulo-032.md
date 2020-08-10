@@ -1,0 +1,3 @@
+Artículo 32. Si uno de los consejeros denuncia la violación a la regla de la pluralidad, proporcionalidad y equilibrio de género durante la elección de sus candidatos para la conformación de la Comisión Ejecutiva, el Pleno estudiará la situación denunciada y presentará sus recomendaciones al presidente del Consejo Económico Social para procurar el debido equilibrio en la representación del sector sujeto a denuncia.
+
+Párrafo. Si la intervención del presidente del Consejo Económico y Social no logra resolver la situación, su solución se someterá a votación en la siguiente sesión del Pleno, el cual deberá sesionar con la presencia de representantes de los tres sectores y decidir por mayoría simple.
