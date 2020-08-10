@@ -1,0 +1,1 @@
+Artículo 31. Cada sector representado en el Consejo Económico y Social garantizará la pluralidad, proporcionalidad y equilibrio de género al interior de su sector al momento de proponer al Pleno sus candidatos para la conformación de la Comisión Ejecutiva.
