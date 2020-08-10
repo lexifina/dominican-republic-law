@@ -1,0 +1,1 @@
+Artículo 43. El Pleno del Consejo Económico y Social es el organismo facultado para dirimir cualquier aspecto no contemplado en el presente reglamento, así como para dirimir cualquier controversia derivada de la aplicación de este.
