@@ -1,0 +1,1 @@
+Artículo 42. Cuando la Secretaría General del Consejo Económico y Social entre en funciones de acuerdo con la Ley núm. 142-15, que instituye el Consejo Económico y Social, asumirá las responsabilidades delegadas a la Dirección Ejecutiva en este reglamento.
