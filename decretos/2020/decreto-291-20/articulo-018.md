@@ -1,0 +1,1 @@
+Artículo 18. En todos los casos de vacantes estipulados en el artículo 17 de este reglamento la organización consejera designará un nuevo representante, quien completará el período para el cual fue elegido el representante sustituido.
