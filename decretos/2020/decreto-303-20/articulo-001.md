@@ -1,0 +1,9 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del José Francisco Guzmán Cabrera, por motivo de los cargos que se le imputan en la acusación de reemplazo del caso núm. S2 18 Cr. 868 (SHS), del 9 enero de 2019, también conocido como 1:18-cr- 868-SHS y S2 18 Cr. 868, presentada en el Tribunal del Distrito de los Estados Unidos, Distrito Sur de Nueva York, los cuales son los siguientes delitos:
+
+ Primer cargo: asociación ilícita para distribuir sustancias controladas y posesión de sustancias controladas con el propósito de distribuirlas, a saber: mezclas y sustancias que contienen p-fluoro-isobutirilfentanilo, una sustancia análoga al fentanilo, U47700, oxicodona e hidrocodona, en contravención con las secciones 841(a)(1), 841(b)(1)(C), 846.
+
+ Segundo cargo: distribución de sustancias controladas a través de la internet, a saber: mezclas y sustancias que contienen p-fluoro-isobutirilfentanilo, una sustancia análoga al fentanilo, U-47700, oxicodona e hidrocodona, y ayudar e instigar a la realización de dicha actividad, en contravención de las secciones 841(h)(1)(A), (B) y 841(b)(1)(C) del Título 21 del Código de los Estado Unidos.
+
+ Tercer cargo: asociación ilícita de lavado de activos, en contravención de las secciones 1956(a)(1)(B)(i), 1956(a)(2)(A), y 1956(h).
+
+PÁRRAFO: Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano José Francisco Guzmán Cabrera, bajo ninguna circunstancia, se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
