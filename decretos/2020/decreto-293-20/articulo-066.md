@@ -1,0 +1,5 @@
+Artículo 66. Uso no autorizado de logotipos, insignias, centellas, sirenas o elementos similares. Los logotipos, insignias, centellas, sirenas o elementos similares del Sistema 9-11 solo pueden ser utilizados por el personal, vehículos, instituciones y equipos del Sistema 9-1-1. Las personas que hicieren uso de éstos con la intención de suplantar al personal del Sistema 9-1-1 serán sancionadas de acuerdo con el artículo 54 de la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1
+
+Párrafo I. Cuando la infracción sea cometida por algún personal del Sistema 9-1-1, o con la complicidad de éstos, también serán aplicables las sanciones administrativas previstas en la Ley núm. 41-08 de Función Pública y su reglamento de aplicación, debiendo remitirse el expediente al departamento de personal de la institución correspondiente para que inicie el procedimiento administrativo pertinente.
+
+Párrafo II. Cuando la infracción sea cometida con la intención de facilitar la comisión de otra infracción, también serán aplicables las agravantes que correspondan.
