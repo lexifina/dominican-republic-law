@@ -1,0 +1,1 @@
+Artículo 36. Registro de cámaras. Las instituciones de seguridad privada que hagan instalaciones de cámaras de seguridad con captación de imágenes o sonidos en los espacios públicos deberán notificar su ubicación al Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1 y al Ministerio Público, para fines de registro.
