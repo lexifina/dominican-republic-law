@@ -1,0 +1,1 @@
+Artículo 24. Implementación de los manuales y procesos documentados. Todo manual y procesos documentados de política y procedimiento deberá ser implementado desde su difusión y distribución entre los responsables. Será responsabilidad de la Dirección de Planificación y Desarrollo su implementación y monitoreo a través del sistema de calidad interna.
