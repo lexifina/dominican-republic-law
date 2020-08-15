@@ -1,0 +1,1 @@
+Artículo 54. Transferencia de los montos recaudados. La transferencia o depósito por el Instituto Dominicano de las Telecomunicaciones (INDOTEL) establecidos en el artículo 29 de la Ley núm. 184-17 se realizará en los cinco (5) días calendarios siguientes a la recepción de los fondos por las prestadoras de servicios de telecomunicaciones.
