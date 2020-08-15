@@ -1,0 +1,7 @@
+Artículo 64. Levantamiento del acta ante obstaculización o entorpecimiento del paso a la unidad de respuesta. El personal de las instituciones de respuesta del Sistema 9-1-1 al que se le obstaculice o entorpezca el paso o acceso deberá levantar un acta de acuerdo con el artículo 20 de la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1, y el artículo 62 del presente reglamento.
+
+Párrafo I. Si la obstaculización o entorpecimiento lo produjere un vehículo de motor, además de la información relacionada a su conductor, deberán levantarse los datos que puedan servir a identificar el vehículo, tales como marca, modelo, color y placa, en complemento con las imágenes, audios y vídeos correspondientes.
+
+Párrafo II. Para poder determinar la sanción correspondiente, en el acta deberá establecerse si a juicio del personal obstaculizado dicha obstrucción se produjo de forma intencional, negligente o por imprudencia de la persona señalada como infractor, sin perjuicio de la interpretación que puedan hacer al respecto los órganos de investigación o del Ministerio Público durante el proceso de investigación.
+
+Párrafo III. Identificada la persona responsable de la obstrucción, obstaculización o entorpecimiento del desplazamiento de las unidades de respuesta del Sistema 9-1-1, deberá continuarse con el procedimiento establecido en la legislación penal y la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1.
