@@ -1,0 +1,1 @@
+Artículo 52. Donaciones. Las donaciones mencionadas en el numeral 3 del artículo 27 de la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1, se ejecutarán de conformidad con los acuerdos de donación suscritos con el donante y atendiendo a la normativa de los órganos rectores que intervienen en la ejecución de la donación.
