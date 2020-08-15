@@ -1,0 +1,3 @@
+Artículo 14. Actas del Consejo Nacional. Se levantará acta cronológica de toda sesión del Consejo Nacional de Atención a Emergencias y Seguridad. Dicha acta deberá incluir los datos generales de la sesión, los temas tratados, las decisiones tomadas y la lista de asistencia firmada por los miembros que hayan asistido a la reunión. Tanto el acta como la lista de asistencia deberán estar selladas por el Consejo Nacional de Atención a Emergencias y Seguridad.
+
+Párrafo. El secretario del Consejo Nacional conservará los expedientes de cada una de estas actas, los cuales además contendrán los documentos sometidos a la deliberación o aprobación del Consejo Nacional.
