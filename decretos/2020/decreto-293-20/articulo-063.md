@@ -1,0 +1,11 @@
+Artículo 63. Instrumentación del acta ante llamadas que perturban el funcionamiento del Sistema 9-1-1. El procedimiento para la sanción a las infracciones relativas a llamadas que perturban el funcionamiento del Sistema 9-1-1 previsto en el artículo 44 de la Ley núm. 184-17, que establece el Sistema Nacional a Emergencias y Seguridad 9-1-1, se iniciará con el levantamiento de las actas de comprobación de llamada y despacho, así como el acta de comprobación en el lugar del hecho y las imágenes, vídeos y audios correspondientes.
+
+Párrafo I. Recibida el acta correspondiente, el Ministerio Público procederá a la identificación del origen de la llamada por las vías legales establecidas en la Ley núm. 5307, sobre Crímenes y Delitos de Alta Tecnología, así como en el artículo 61 de la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1.
+
+Párrafo II. Una vez identificado el origen de la llamada, se procederá de conformidad con lo establecido en la legislación penal y la Ley núm. 53-07, sobre Crímenes y Delitos de Alta Tecnología, para identificar al usuario infractor y dar inicio al procedimiento penal correspondiente de acuerdo con el artículo 57 de la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1.
+
+Párrafo III. Si la persona identificada como la autora de la infracción prevista y sancionada por el artículo 44 de la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1, es un menor de edad, el expediente será remitido a la
+
+jurisdicción de Niños, Niñas y Adolescentes para que el Ministerio Público proceda ante dicha jurisdicción de acuerdo con el procedimiento establecido en la Ley núm. 136-03, que instituye el Código para el Sistema de Protección y los Derechos Fundamentales de Niños, Niñas y Adolescentes, incluyendo el relativo a la responsabilidad parental.
+
+Párrafo IV. Independientemente de la identificación de los infractores, la persona titular de la línea telefónica a través de la cual se realizaron las llamadas perturbadoras del funcionamiento del Sistema 9-1-1 se considerará responsable por el uso inadecuado de la línea telefónica de acuerdo con el artículo 44 de la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1.
