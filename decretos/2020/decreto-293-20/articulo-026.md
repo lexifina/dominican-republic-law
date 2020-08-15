@@ -1,0 +1,1 @@
+Artículo 26. Elaboración del Plan Operativo Nacional. La Dirección Ejecutiva del Sistema 9-1-1, en coordinación con las instituciones de respuesta, elaborará el Plan Operativo Nacional para la Atención a Emergencias y Seguridad dentro de los nueve (9) meses de publicado este reglamento.
