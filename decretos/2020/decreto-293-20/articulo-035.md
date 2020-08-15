@@ -1,0 +1,1 @@
+Artículo 35. Inventario de cámaras. El Sistema de Atención a Emergencias y Seguridad 91-1 establecerá un mecanismo permanente para el registro de las cámaras de seguridad instaladas en espacios públicos, sea en instituciones públicas o privadas.
