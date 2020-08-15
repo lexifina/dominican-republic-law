@@ -1,0 +1,1 @@
+Artículo 19. Oficiales públicos. El personal de las instituciones de respuesta que actúe en ocasión de una emergencia autorizada por el Centro de Contacto del Sistema 9-1-1 será considerado como oficial público y estará provisto de un número único de identificación.
