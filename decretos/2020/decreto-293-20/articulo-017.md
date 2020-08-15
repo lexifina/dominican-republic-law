@@ -1,0 +1,1 @@
+Artículo 17. Director Ejecutivo del Sistema 9-1-1. La Dirección Ejecutiva del Sistema de Atención a Emergencias y Seguridad 9-1-1 está a cargo del director ejecutivo, el cual es designado por el presidente de la República de acuerdo con lo establecido en la Ley núm. 4108, de Función Pública, del 16 de enero de 2008.
