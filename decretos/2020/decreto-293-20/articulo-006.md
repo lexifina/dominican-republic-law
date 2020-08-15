@@ -1,0 +1,1 @@
+Artículo 6. Servicio gratuito. El Instituto Dominicano de las Telecomunicaciones (INDOTEL) es el órgano encargado de garantizar la gratuidad del servicio para los usuarios y consumidores, sin que pueda haber transferencia de costo de ningún tipo de los prestadores de servicios de telecomunicaciones a los consumidores y usuarios.
