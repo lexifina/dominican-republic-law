@@ -1,0 +1,5 @@
+Artículo 58. Comisión mixta de lucha contra el fraude. El Instituto Dominicano de Telecomunicaciones (INDOTEL) conjuntamente con el Ministerio Público serán las autoridades encargadas de constituir una comisión mixta de lucha contra el fraude, la cual presidirá el director del Instituto Dominicano de Telecomunicaciones (INDOTEL) o un delegado.
+
+Párrafo I. La comisión estará compuesta por un representante de cada una de las prestadoras de servicios de telecomunicaciones, el presidente del Consejo Nacional de Atención a Emergencias y Seguridad, el director ejecutivo del Sistema 9-1-1, un representante de la Procuraduría General de la República, un representante de la Oficina Presidencial de Tecnologías de la Información y Comunicación (OPTIC) y un representante del Instituto Dominicano de las Telecomunicaciones (INDOTEL) experto en materia de lucha contra el fraude.
+
+Párrafo II. La comisión aprobará un plan anual de lucha contra el fraude, así como un informe anual analizando los resultados de vigilancia en materia de lucha contra el fraude.
