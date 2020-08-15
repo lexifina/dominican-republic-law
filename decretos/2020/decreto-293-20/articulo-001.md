@@ -1,0 +1,1 @@
+Artículo 1. Objeto del reglamento. El presente reglamento tiene como objeto desarrollar las normas establecidas en la Ley núm. 184-17, que establece el Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1, para su efectiva aplicación.
