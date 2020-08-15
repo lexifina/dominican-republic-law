@@ -1,0 +1,3 @@
+Artículo 31. Autoridad coordinadora. La Dirección Ejecutiva del Sistema Nacional de Atención a Emergencias y Seguridad 9-1-1 será responsable de gestionar la red de videovigilancia pública a través de la Dirección de Videovigilancia, para lo que coordinará con el Ministerio Público los criterios para su instalación y los lugares de operación.
+
+Párrafo. El Ministerio Público aportará a la Dirección Ejecutiva las estadísticas de la criminalidad y su georreferenciación, así como las sugerencias de áreas específicas a ser atendidas mediante videovigilancia según su análisis de los sucesos de mayor ocurrencia e impacto.
