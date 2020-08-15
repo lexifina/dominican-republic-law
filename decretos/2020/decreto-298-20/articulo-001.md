@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se extiende el toque de queda en el territorio nacional por veinticinco (25) días a partir del domingo 9 de agosto de 2020, revisable por las nuevas autoridades que tomarán posesión el 16 de agosto de 2020.
