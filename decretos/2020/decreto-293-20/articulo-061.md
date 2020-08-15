@@ -1,0 +1,1 @@
+Artículo 61. Infracciones y sanciones. Las infracciones establecidas en la Ley núm. 18417, que establece el Sistema de Atención a Emergencias y Seguridad 9-1-1, serán perseguidas y sancionadas de acuerdo con el procedimiento establecido en dicha ley, el presente reglamento y las demás normas relevantes.
