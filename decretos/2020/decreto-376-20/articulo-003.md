@@ -1,0 +1,1 @@
+Artículo 3.- Se deroga el artículo único del Decreto núm. 389-18 del 30 de octubre de 2018, que designó a Susana Gautreau de Wint como viceministra de Energía y Minas del Ministerio de Energía y Minas.
