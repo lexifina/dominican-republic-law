@@ -1,0 +1,1 @@
+ARTICULO 9. Derogaciones. Quedan derogados todos los decretos de designación de los consejeros y ejecutivos de los entes y empresas eléctricas estatales. Asimismo, quedan derogadas todas las normas de igual o menor jerarquía que sean contrarias al presente decreto.
