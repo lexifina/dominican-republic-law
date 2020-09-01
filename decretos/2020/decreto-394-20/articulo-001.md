@@ -1,0 +1,1 @@
+Artículo 1. Se deroga el artículo 4 del Decreto núm. 519-12, del 30 de agosto de 2012, que designó a Jesús Féliz, viceministro de Monitoreo de Instituciones Descentralizadas del Sistema Financiero del Ministerio de Hacienda.
