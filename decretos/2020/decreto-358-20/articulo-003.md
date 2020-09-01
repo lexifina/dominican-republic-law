@@ -1,0 +1,1 @@
+Artículo 3. Se instruye a la Dirección General de Presupuesto llevar un registro separado de los gastos en que se incurran para los programas contemplados en el artículo 1 de este decreto a fin de que posteriormente puedan regularizarse en el presupuesto conforme a la normativa vigente.
