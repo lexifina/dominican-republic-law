@@ -1,0 +1,3 @@
+Artículo 1.- El Consejo Unificado de las Empresas Distribuidoras de Electricidad, creado mediante el Decreto núm. 342-20, del 16 de agosto de 2020, queda integrado de la manera siguiente:
+
+1. El ministro de Energía y Minas, quien lo preside. 2. El señor Andrés Enmanuel Astacio Polanco, vicepresidente. 3. George Ángel Reinoso Núñez. 4. Ángel Enmanuel Raposo Flores. 5. Ricardo José Gómez Canaán. 6. Bienvenido Antonio Mejía García. 7. Rubén Darío de Jesús Reynoso Fernández. 8. Tulio Antonio Rodríguez Tejada. 9. Luis Joaquín Miura Ramírez. 10. José Manuel Santelises Haché. 11. Jorge Ramón Rodríguez Dabas.
