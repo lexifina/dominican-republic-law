@@ -1,0 +1,1 @@
+Artículo 22.- Se deroga el artículo 1 del Decreto núm. 169-17, del 12 de mayo de 2017, que designó a Iván Peña, miembro del Consejo de Directores del Consejo Estatal del Azúcar (CEA), en representación del sector privado.
