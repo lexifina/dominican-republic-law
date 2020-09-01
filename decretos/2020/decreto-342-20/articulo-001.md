@@ -1,0 +1,1 @@
+ARTICULO 1. Declaración de alto interés nacional. Se declara de alto interés nacional la liquidación de la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE), a ser ejecutada con la mayor celeridad posible.
