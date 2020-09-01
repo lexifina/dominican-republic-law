@@ -1,0 +1,1 @@
+Artículo 2.- Se deroga el artículo 8 del Decreto núm. 76-18 del 19 de febrero de 2018, que designó a Rafael Camilo Santana como subdirector del Centro de Exportación e Inversión de la República Dominicana (CEI-RD).

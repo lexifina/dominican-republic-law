@@ -1,0 +1,1 @@
+Artículo 18.- Se deroga el artículo único del Decreto núm. 297-12, del 11 de junio de 2012, que designó a Julián Peralta Mendoza, representante de los Productores de Caña ante el Consejo Estatal del Azúcar (CEA).
