@@ -1,0 +1,1 @@
+ARTICULO 2. Transferencia de atribuciones, funciones y facultades. De conformidad con lo dispuesto por el artículo 24 de la Ley 100-13, modificado por la Ley 142-13 de fecha 25 de septiembre del 2013, se transfieren al Ministerio de Energía y Minas las funciones, atribuciones y facultades que en la actualidad desempeña la CDEEE.
