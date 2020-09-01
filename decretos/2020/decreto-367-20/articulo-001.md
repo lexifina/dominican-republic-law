@@ -1,0 +1,1 @@
+Artículo 1.- Se deroga el artículo 2 del Decreto núm. 302-14 del 18 de agosto de 2014, que designó al General de Brigada Aracenis Castillo de la Cruz, FARD, director general del Cuerpo Especializado en Seguridad Aeroportuaria y de la Aviación Civil (CESAC).
