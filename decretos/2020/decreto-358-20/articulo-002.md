@@ -1,0 +1,1 @@
+Artículo 2. Se autoriza al Ministerio de Hacienda a efectuar los pagos correspondientes a los referidos programas, una vez reciba la instrucción de pago de los beneficiarios por las instituciones correspondientes.
