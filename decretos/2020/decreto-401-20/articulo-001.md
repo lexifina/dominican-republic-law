@@ -1,0 +1,1 @@
+Artículo 1. Se declaran de emergencia las compras y contrataciones para la adquisición de insumos y medicamentos, así como otros bienes y servicios relacionados que resulten indispensables para continuar con las iniciativas de mitigación y prevención ante el COVID19, de acuerdo con el artículo 6 de la Ley Núm. 340-06 y sus modificaciones.
