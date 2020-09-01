@@ -1,0 +1,1 @@
+Artículo 8.- Se deroga el artículo 4 del Decreto núm. 157-18, del 20 de abril de 2018, que designó a Santiago Simón de León Lazala, director del Consejo Estatal del Azúcar para Asuntos de Ganadería (CEAGANA). _________________________________________________________________________

@@ -1,0 +1,1 @@
+Artículo 21.- Se deroga el artículo 4 del Decreto núm. 526-11, del 31 de agosto de 2011, que designó a Nelson Félix Ferrera, miembro del Consejo de Directores del Consejo Estatal del Azúcar (CEA), en representación de los Trabajadores de Factoría. _________________________________________________________________________
