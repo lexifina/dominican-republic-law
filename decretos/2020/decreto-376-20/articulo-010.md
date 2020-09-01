@@ -1,0 +1,1 @@
+Artículo 10.- Se deroga el artículo 5 del Decreto núm. 562-12, del 7 de septiembre de 2012, que designó a Eligio Espinosa Mercedes, subdirector del Consejo Estatal del Azúcar (CEA) para Asuntos de Ganadería.
