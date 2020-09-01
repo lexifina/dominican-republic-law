@@ -1,0 +1,1 @@
+Artículo 20.- Se deroga el artículo 4 del Decreto núm. 1327-04, del 18 de octubre de 2004, que designó a Eugenio Pérez Cepeda, miembro del Consejo de Directores del Consejo Estatal del Azúcar (CEA), en representación de los Trabajadores del Campo.
