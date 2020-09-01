@@ -1,0 +1,1 @@
+Artículo 3. Las instituciones consignadas en el presente decreto deberán cumplir con el procedimiento establecido en los numerales 8, 9 y 10 del artículo 4 del Reglamento núm. 543-12, de Aplicación a la Ley núm. 340-06 y sus modificaciones.
