@@ -1,0 +1,3 @@
+Artículo 6.- Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a concertar operaciones de crédito público mediante la colocación de bonos y/o crédito bancario en el sistema financiero, por un monto de hasta doscientos dos mil trescientos veinte millones novecientos cuarenta y siete mil trescientos treinta y nueve pesos dominicanos (RD$202,320,947,339), a fin de cubrir la necesidad de financiamiento adicional.
+
+Párrafo.- En caso de que el financiamiento consignado en el presente artículo sea contratado con el sistema bancario, este deberá concertarse en los siguientes términos: tasa de interés y plazo de amortización compatibles con las condiciones vigentes en el mercado y en conformidad a la legislación vigente aplicable.
