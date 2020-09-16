@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del ciudadano estadounidense Manuel Batista, para cumplir la sentencia dictada por la Corte Distrital de los Estados Unidos para el Distrito de Rhode Island de fecha 2 de junio de 2009, en la que se le condena a 144 meses de prisión, sentencia pronunciada en virtud del cargo que se le imputa en el Acta de Acusación del Caso Núm. CR08 142ML, (también conocido como 1:08-cr-00142-ML-LDA y 1:08CR00142-01ML), registrada el 31 de diciembre de 2008, el cual es el siguiente:
+
+Cargo 1: Posesión con la intención de distribuir 500 gramos o más de una mezcla o sustancia conteniendo una cantidad detectable de cocaína, en violación de las secciones 841 (a)(1) y 841 (b)(1)(B), del Título 21 del Código de los Estados Unidos.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano estadounidense Manuel Batista, bajo ninguna circunstancia se le juzgará por una infracción diferente a la que motiva su extradición.
