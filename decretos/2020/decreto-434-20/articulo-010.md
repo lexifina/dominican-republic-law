@@ -1,0 +1,1 @@
+Artículo 10. Subdirección de Promoción. Se crea la Subdirección de Promoción, bajo la dependencia directa del Director Ejecutivo de Alianzas Público-Privadas, la cual tendrá por misión la coordinación de los procesos y actividades de promoción de la modalidad de contratación de alianzas público-privadas y de fomento de la competencia en dicha modalidad.
