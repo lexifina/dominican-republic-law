@@ -1,0 +1,1 @@
+Artículo 34. Metodologías. Las metodologías de cada uno de los análisis que se refieren en esta sección serán elaboradas por el Director Ejecutivo de Alianzas Público-Privadas y aprobadas por el Consejo Nacional de Alianzas Público-Privadas.
