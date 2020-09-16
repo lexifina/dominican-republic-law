@@ -1,0 +1,3 @@
+Artículo 58. Ventaja del originador privado. Tratándose de proyectos de iniciativa privada, el originador privado, siempre que la oferta técnica que haya presentado supere la etapa de evaluación técnica, gozará de una ventaja en la evaluación económica de entre un 2% y un 5%. El porcentaje exacto será establecido en el pliego de condiciones de cada proceso competitivo de selección de iniciativas privadas. En ningún caso, dicha ventaja podrá suponer un incremento superior al 2% del gasto de capital previsto en la inversión.
+
+Párrafo. El Consejo Nacional de Alianzas Público-Privadas establecerá, mediante resolución, los parámetros, criterios, cálculos y análisis que puedan resultar pertinentes para la fijación del porcentaje de la ventaja del originador privado.
