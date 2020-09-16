@@ -1,0 +1,1 @@
+Artículo 1. Se crea una Comisión Multisectorial como el máximo órgano del Estado dominicano responsable de la Marca País. Esta Comisión Multisectorial será la responsable de la coordinación, la elaboración y la ejecución de la estrategia Marca País de la República Dominicana.
