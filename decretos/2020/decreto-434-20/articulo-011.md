@@ -1,0 +1,1 @@
+Artículo 11. Subdirección Técnica. Se crea la Subdirección Técnica, bajo la dependencia directa del Director Ejecutivo de Alianzas Público-Privadas, la cual tendrá por misión la coordinación de los procesos y actividades de evaluación y estructuración de proyectos de alianzas público-privadas.
