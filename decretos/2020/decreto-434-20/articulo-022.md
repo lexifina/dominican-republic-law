@@ -1,0 +1,1 @@
+Artículo 22. Estructuración de las alianzas público-privadas. La estructuración de las iniciativas, proyectos y contratos de alianzas público-privadas se realizará a través de las fases de presentación de iniciativas, de evaluación de iniciativas y de declaración de interés público.
