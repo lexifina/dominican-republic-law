@@ -1,0 +1,3 @@
+Artículo 76. Solución de controversias. Para todas las controversias que pudiesen surgir con motivo de la ejecución, aplicación, interpretación y terminación de los contratos de alianza público-privada, los pliegos de condiciones y el contrato, incluyendo sus anexos, adendas y documentos complementarios correspondientes, establecerán los mecanismos de solución de controversias, incluyendo métodos alternativos como pueden ser: la renegociación, mesas técnicas de disputas, conciliación, mediación y el arbitraje, los cuales no son limitativos.
+
+Párrafo. En caso de que un contrato de alianzas público-privadas no establezca los mecanismos alternativos de solución de controversia, se someterá a la jurisdicción contenciosa administrativa.
