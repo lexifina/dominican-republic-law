@@ -1,0 +1,3 @@
+Artículo 16. De los registros y publicaciones sobre Alianzas Público-Privadas. La Dirección General de Alianzas Público-Privadas tendrá disponible en su portal web el conjunto de registros y publicaciones de iniciativas, proyectos y contratos de alianzas público-privadas que se indican en esta sección, sin perjuicio de los archivos administrativos que le corresponda gestionar por el ejercicio de sus atribuciones.
+
+Párrafo I. Cuando la naturaleza de la información lo permita y resulte necesario para la implementación de alguna disposición de la Ley, la Dirección General de Alianzas PúblicoPrivadas podrá establecer sistemas automatizados de certificación de la información que conste en su base de datos, relativas a los registros y publicaciones referidas en esta sección.
