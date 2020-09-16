@@ -1,0 +1,1 @@
+Artículo 1. Se deroga el artículo 2 del decreto 393-10 del 3 de agosto de 2010, que designó a Juan Antonio Matías como subdirector del Programa de Apoyo a la Micro, Pequeña y Mediana Empresa (PROMIPYMES).
