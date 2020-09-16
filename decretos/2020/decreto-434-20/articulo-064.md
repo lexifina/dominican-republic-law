@@ -1,0 +1,3 @@
+Artículo 64. Documentos de la sociedad. Los documentos justificativos de la titularidad y administración de la sociedad, y sus actualizaciones, estarán siempre a disposición de la Dirección General de Alianzas Público-Privadas y de la autoridad contratante, para su efectivo control.
+
+Párrafo. El contrato de alianza público-privada establecerá los mecanismos mediante los cuales la Dirección General de Alianzas Público-Privadas o de la autoridad contratante solicitarán las informaciones y documentos que se refieren en el presente artículo y de otros adicionales que puedan ser requeridos, cuando resulte conveniente para la supervisión, monitoreo y administración del contrato.
