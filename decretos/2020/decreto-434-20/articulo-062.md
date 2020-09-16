@@ -1,0 +1,3 @@
+Artículo 62. Acta de adjudicación Concluido el proceso competitivo, en caso de haberse seleccionado un adjudicatario por cumplir con los requisitos y criterios establecidos en el pliego de condiciones, el Consejo Nacional de Alianzas Público-Privadas emitirá un acta de adjudicación en un plazo máximo de treinta (30) días luego de terminada la etapa de evaluación económica.
+
+Párrafo. El adjudicatario deberá constituir una persona jurídica, en los términos del artículo 50 de la Ley y de esta sección, previo a la firma del contrato entre la autoridad contratante y la sociedad gestora constituida por el adjudicatario.
