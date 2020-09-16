@@ -1,0 +1,5 @@
+Artículo 6
+
+Los nacionales del Estado de una Parte, cuyos pasaportes hayan expirado o hayan sido extraviados, robados o deteriorados durante su permanencia en el territorio del Estado de la otra Parte, pueden abandonar el territorio de ese Estado con los pasaportes vigentes nuevos o con los documentos provisionales que certifican la identidad y aseguran el derecho de regresar al Estado de su nacionalidad, otorgados por la representación diplomática u oficina consular del Estado de su nacionalidad, sin necesidad de obtener permiso de parte de los órganos competentes del Estado de su permanencia.
+
+Los nacionales del Estado de una Parte que no puedan salir del territorio del Estado de la otra Parte durante el plazo indicado en el artículo 1 de este Acuerdo por causas de fuerza mayor (desastre, enfermedad, etc.) que se certifique con documentos o con otra forma de confirmación auténtica, tienen que acudir a los órganos competentes a solicitar el permiso para prorrogar el plazo de permanencia en el territorio del Estado de esa Parte, según su legislación, durante el tiempo necesario para abandonar su territorio, sin necesidad de tramitar el visado.
