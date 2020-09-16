@@ -1,0 +1,7 @@
+Artículo 39. Análisis de valor por dinero. El análisis de valor por dinero será realizado por el Director Ejecutivo de Alianzas Público-Privadas, siguiendo la metodología dictada a tales fines, y sometido al Ministerio de Economía, Planificación y Desarrollo, para fines de validación y evaluación, de conformidad con el artículo 24 de la Ley. Dicho órgano tendrá potestad de requerir informaciones y documentos adicionales, así como de introducir las modificaciones pertinentes.
+
+Párrafo I. El análisis de valor por dinero de las iniciativas públicas tendrá, primero, una dimensión cuantitativa y, posteriormente, se combinará dicho resultado con una dimensión cualitativa, a través de un análisis multicriterio. Estos análisis serán realizados en un plazo máximo de sesenta (60) días calendario, contados a partir de la de la realización del análisis de riesgos.
+
+Párrafo II. En el caso de iniciativas privadas, el análisis de valor por dinero tendrá únicamente una dimensión cuantitativa. Este análisis será realizado en un plazo máximo de sesenta (60) días calendario, contados a partir de la realización del análisis de riesgos.
+
+Párrafo III. La evaluación del análisis de valor por dinero de las iniciativas públicas y privadas será realizada por el Ministerio de Economía, Planificación y Desarrollo, en un plazo máximo de treinta (30) días calendario, contados a partir de la recepción del análisis de valor por dinero por parte del Director Ejecutivo de Alianzas Público-Privadas.
