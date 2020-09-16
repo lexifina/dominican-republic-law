@@ -1,0 +1,1 @@
+Artículo 1. A partir del 3 de septiembre del año en curso se extiende por 25 días el toque de queda establecido en el territorio nacional mediante el Decreto núm. 266-20, del 20 de julio de 2020, y sus modificaciones.
