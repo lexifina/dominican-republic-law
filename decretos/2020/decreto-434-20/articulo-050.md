@@ -1,0 +1,3 @@
+Artículo 50. Participación conjunta. Dos o más agentes privados podrán presentar una iniciativa y participar en el proceso competitivo de manera conjunta, organizados en la forma de un consorcio, conforme lo establecido en la convocatoria y en los pliegos de condiciones.
+
+Párrafo. Un agente privado no podrá participar concurrentemente por sí mismo y asociado en consorcio con otros agentes privados. Asimismo, tampoco podrá participar concurrentemente en dos o más consorcios con otros agentes privados. En caso de detectarse la participación concurrente, quedará automáticamente inhabilitado para la participación en el proceso.
