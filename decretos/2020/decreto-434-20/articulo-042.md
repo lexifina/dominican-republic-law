@@ -1,0 +1,11 @@
+Artículo 42. Informe de evaluación de la iniciativa. El Director Ejecutivo de Alianzas Público-Privadas será responsable de consolidar en un informe los resultados, conclusiones y opiniones técnicas de los distintos análisis y evaluaciones referidas en esta sección, así como los de otros análisis y evaluaciones que hayan sido requeridos conforme a este Reglamento. Dicho informe será remitido al Consejo Nacional de Alianzas Público-Privadas, a los fines de deliberar sobre la declaración de interés público de la iniciativa.
+
+Párrafo I. Dicho informe debe tener anexo los reportes e informes que sustentan los resultados, conclusiones y opiniones técnicas referidas, conjuntamente a las informaciones, documentos y antecedentes técnicos en que se sustentan. Asimismo, el informe hará constar las sugerencias de modificaciones, y sus fundamentos, realizadas a los documentos e informaciones suministrados por el agente que presentó la iniciativa, con indicación de los puntos de consenso y disenso que se hayan generado respecto de dichas sugerencias.
+
+Párrafo II. El informe de evaluación deberá ser elaborado en un plazo máximo de treinta (30) días calendario, contado a partir de la recepción de los resultados de la evaluación de los análisis de valor por dinero y del análisis de impacto fiscal, por el Ministerio de Economía, Planificación y Desarrollo y el Ministerio de Hacienda o del vencimiento del plazo establecido para realizar dichas evaluaciones, cualesquiera de estos supuestos que se produzcan en último término, no obstante no hayan sido recibidas las opiniones correspondientes a los ministerios indicados, ante la falta de opinión se considerarán validados los reportes.
+
+Párrafo III. Los informes de evaluación de iniciativas privadas presentadas sobre un mismo tema serán elaborados y remitidos al Consejo Nacional de Alianzas Público-Privadas una vez que se ha dado respuesta al último requerimiento de información, de conformidad con las
+
+distintas metodologías de la fase de evaluación. Estos informes serán remitidos al Consejo de Alianzas Público-Privadas en el mismo orden en que se haya producido la referida respuesta, en los períodos que para cada año calendario dicho órgano determine.
+
+SECCIÓN IV DE LA DECLARACIÓN DE INTERÉS PÚBLICO DE LAS INICIATIVAS
