@@ -1,0 +1,9 @@
+Artículo 47. Actividades preparatorias del proceso competitivo de selección de adjudicatario. En un plazo máximo de ciento ochenta (180) días calendario siguientes a la publicación que se refiere el artículo 44 de este Reglamento, el Director Ejecutivo de Alianzas Público-Privadas será responsable, en coordinación con la autoridad contratante, de estructurar el pliego de condiciones, el borrador de contrato de alianza público-privada y los demás documentos y antecedentes necesarios para la realización del proceso competitivo de selección de adjudicatario. Dichos documentos y antecedentes deberán ser aprobados por el Consejo Nacional de Alianzas Público-Privadas dentro del plazo referido.
+
+Párrafo I. En el caso de la iniciativa privada, y en adición al contenido mínimo establecido en la Ley, los pliegos de condiciones establecerán el costo de los estudios realizados por el originador privado.
+
+Párrafo II. El pliego de condiciones deberá ser publicado por la Dirección General de Alianzas Público-Privadas, conjuntamente a la convocatoria a manifestar interés, cuando se trate de iniciativas privadas, o a participar en el proceso competitivo de selección de adjudicatario, cuando se trate de iniciativas públicas. Dicha publicación da inicio al proceso competitivo de selección de adjudicatario, con excepción prevista en el artículo 52 de este Reglamento, y la misma deberá efectuarse a más tardar el último día del plazo referido en el presente artículo, o de su prórroga cuando esta haya sido adoptada.
+
+Párrafo III. Los plazos y tiempos de respuesta de las distintas actuaciones comprendidas dentro de las fases de proceso competitivo de selección de adjudicatario y de adjudicación del contrato de alianza público-privada serán definidos en el pliego de condiciones de cada proceso competitivo, atendiendo al principio de razonabilidad.
+
+SECCIÓN I REGLAS COMUNES A LA PRESENTACIÓN DE LAS OFERTAS
