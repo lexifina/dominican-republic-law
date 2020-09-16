@@ -1,0 +1,1 @@
+Artículo 6. El presente decreto deroga y sustituye en todo cuanto sea contrario el decreto núm. 22-12, de fecha 24 de enero de 2012, mediante el cual se creó e integró una Comisión Multisectorial para la Estrategia Marca País.
