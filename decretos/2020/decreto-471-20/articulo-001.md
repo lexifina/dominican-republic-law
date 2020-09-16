@@ -1,0 +1,3 @@
+Artículo 1. Se modifica el artículo 1 del decreto núm. 16-17, del 10 de febrero de 2017, para que en lo adelante se lea de la siguiente manera:
+
+“ARTÍCULO 1. El proceso de disolución y transferencia de titularidad del patrimonio de la Corporación Dominicana de Empresas Estatales (CORDE) y de las empresas que administra, será dirigido y coordinado por la Comisión de Liquidación de Órganos del Estado, creada por el Decreto 422-20, de fecha 31 de agosto de 2020, y bajo el procedimiento general que la rige, con el acompañamiento de la Dirección General de Ética e Integridad Gubernamental (DIGEIG)”.
