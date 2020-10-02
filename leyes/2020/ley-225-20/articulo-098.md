@@ -1,0 +1,3 @@
+Artículo 98.- Recolección y transporte de residuos voluminosos. Los ayuntamientos y las juntas de distritos municipales están obligados a recoger los residuos voluminosos de origen domiciliario, para lo que implementarán un servicio especial, directamente o a través de un tercero, que será regulado mediante ordenanza.
+
+Párrafo.- La recolección y transporte de los neumáticos y otros materiales voluminosos valorizables estará a cargo de los ayuntamientos o juntas de distritos municipales, por sí mismo o a través de terceros, así como por los prestadores de servicio autorizados por el Ministerio de Medio Ambiente y Recursos Naturales.
