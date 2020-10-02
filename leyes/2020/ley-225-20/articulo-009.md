@@ -1,0 +1,1 @@
+Artículo 9.- Residuos de manejo especial. Los residuos de manejo especial son aquellos que se derivan de los productos considerados prioritarios en virtud de la presente ley, que estén sujetos al principio de responsabilidad extendida, los generados en los procesos productivos, que no son peligrosos y que tienen características de gran volumen.
