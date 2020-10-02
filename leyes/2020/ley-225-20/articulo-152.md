@@ -1,0 +1,1 @@
+Artículo 152.- Responsables de elaborar los planes de manejo. Los planes de manejo serán elaborados de manera obligatoria por los pequeños y grandes generadores de residuos de manejo especial y residuos peligrosos, para su aprobación por el Ministerio de Medio Ambiente y Recursos Naturales.
