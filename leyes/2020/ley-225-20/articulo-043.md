@@ -1,0 +1,1 @@
+Artículo 43.- Promoción de mercados verdes. Se promoverá el desarrollo de los mercados verdes relacionados con los residuos, comprendiendo en ellos las compras públicas sostenibles de productos certificados como elaborados de material reciclado, mercado de reciclado y valorización de residuos, bolsas de residuos, entre otros.
