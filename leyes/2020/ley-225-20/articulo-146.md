@@ -1,0 +1,1 @@
+Artículo 146.- Cobro compulsivo. Una vez vencidas las facturas emitidas por concepto de la tasa por servicio señalada en el artículo 140, los ayuntamientos y las juntas de distritos municipales perseguirán el cobro compulsivo siguiendo el procedimiento establecido en el Código Tributario de la República Dominicana.
