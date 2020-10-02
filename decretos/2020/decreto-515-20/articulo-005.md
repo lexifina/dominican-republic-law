@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se instruye la elaboración de un reglamento para el funcionamiento del Consejo Nacional de Gestión Presidencial dentro del plazo de tres meses a partir de la elaboración del presente decreto.
