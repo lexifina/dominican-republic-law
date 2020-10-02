@@ -1,0 +1,7 @@
+Artículo 142.- Obligatoriedad del cobro. Es obligatorio el cobro por el servicio completo de manejo de residuos que incluye recolección, transporte, transferencia y disposición final por parte del ayuntamiento o junta de distrito municipal.
+
+Párrafo I.- Los ayuntamientos y las juntas de distritos municipales serán la autoridad competente para el cobro por el servicio de recolección de residuos sólidos urbanos, cuando no se trate de residuos de un sistema integrado de gestión o cuando no sean residuos de manejo especial.
+
+Párrafo II: En cuanto a los servicios de recolección, transporte y disposición final deberán considerar la cantidad de residuos recibida, de tal manera que represente un incentivo al aprovechamiento de los residuos valorizables y a la reducción de los mismos.
+
+Párrafo III.- Los alcaldes, directores de juntas de distritos municipales y funcionarios encargados del cobro de los servicios de recolección de residuos sólidos urbanos serán responsables en aquellos casos en que, por negligencia, privilegios a favor de terceros o nepotismo, se dejare de percibir dicha tasa. En estos casos, los responsables serán susceptibles de ser demandados en responsabilidad patrimonial, por ante la jurisdicción contencioso administrativa. El tribunal apoderado podrá imponer, además de las condenaciones por el daño causado al municipio o distrito municipal, una multa ascendente a los ingresos dejados de percibir, por concepto del cobro de la tasa.
