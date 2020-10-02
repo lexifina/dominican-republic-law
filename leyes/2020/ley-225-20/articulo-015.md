@@ -1,0 +1,1 @@
+Artículo 15.- Creación del departamento para la Gestión Integral de los Residuos. Se crea el Departamento para la Gestión Integral de Residuos, como unidad administrativa del Ministerio de Medio Ambiente y Recursos Naturales encargada de cumplir y hacer cumplir las obligaciones derivadas para la aplicación de la presente ley, especialmente las que corresponden a este ministerio.

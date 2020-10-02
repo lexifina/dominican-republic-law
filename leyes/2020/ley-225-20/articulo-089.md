@@ -1,0 +1,1 @@
+Artículo 89.- Almacenamiento de residuos peligrosos. El almacenamiento de residuos peligrosos, dentro de establecimientos, se realizará en lugares especiales destinados exclusivamente para estos residuos, los cuales estarán separados de acuerdo a sus características.
