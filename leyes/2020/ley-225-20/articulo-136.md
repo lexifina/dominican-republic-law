@@ -1,0 +1,1 @@
+Artículo 136.- Criterios para procedimiento de remediación. El reglamento de este ordenamiento establecerá los criterios para la caracterización de un sitio contaminado, sus parámetros y los elementos que deben contener las acciones de remediación y rehabilitación en su caso, así como las medidas de emergencia en el supuesto de contaminación por caso fortuito y fuerza mayor.
