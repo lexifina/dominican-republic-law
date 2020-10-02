@@ -1,0 +1,3 @@
+Artículo 138.- Abandono de sitios contaminados. En el caso de abandono de sitios contaminados con residuos peligrosos, que se desconozca el propietario o poseedor del inmueble, el Ministerio de Medio Ambiente y Recursos Naturales, en coordinación con las entidades federativas y los municipios, podrá expedir la declaratoria de remediación de sitios contaminados, formular y ejecutar programas de remediación, con el propósito de que se lleven a cabo las acciones necesarias para su recuperación y restablecimiento.
+
+Párrafo.- El Ministerio de Medio Ambiente y Recursos Naturales estará facultado para hacer efectivas las garantías que hubieren sido otorgadas por los responsables que hayan abandonado el sitio.

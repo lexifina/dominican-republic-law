@@ -1,0 +1,1 @@
+Artículo 94.- Prestadores de servicios privados. Los prestadores privados del servicio de recolección y transporte de residuos sólidos urbanos están obligados a obtener su autorización ante el Ministerio de Medio Ambiente y Recursos Naturales y del ayuntamiento o junta de distrito municipal.

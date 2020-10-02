@@ -1,0 +1,1 @@
+Artículo 51.- Plan para la inclusión social. El plan tiene como objeto definir el esquema operativo de las actividades desarrolladas por los recicladores de base o empresas sociales, formalizados como prestadores de servicio, relacionadas al manejo de los residuos.
