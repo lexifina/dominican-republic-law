@@ -1,0 +1,1 @@
+Artículo 100.- Características de los vehículos para residuos de manejo especial. Los vehículos para la recolección y transporte de residuos de manejo especial serán cerrados o cubiertos para evitar que el residuo se derrame.
