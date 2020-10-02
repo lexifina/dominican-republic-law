@@ -1,0 +1,1 @@
+Artículo 118.- Coprocesamiento de residuos. El coprocesamiento de residuos sólidos urbanos, de manejo especial o peligrosos es un método de valorización energética donde el residuo es utilizado como combustible alterno y materia prima en un proceso productivo.
