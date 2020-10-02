@@ -1,0 +1,1 @@
+Artículo 151.- Objeto del plan. Los planes de manejo tienen por objeto la reducción en la generación de los residuos, propiciar su aprovechamiento, y garantizar el tratamiento o la disposición final segura de aquellos que no puedan ser valorizados.
