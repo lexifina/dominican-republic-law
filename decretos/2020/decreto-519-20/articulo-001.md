@@ -1,0 +1,1 @@
+ARTICULO 1. Se deroga el decreto núm. 95-13 del 27 de marzo de 2013 que designó a Porfiria Soriano Ozuna subdirectora ejecutiva de la Corporación del Acueducto y Alcantarillado de Boca Chica (CORAABO).
