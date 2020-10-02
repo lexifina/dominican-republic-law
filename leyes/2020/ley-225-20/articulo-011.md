@@ -1,0 +1,3 @@
+Artículo 11.- Residuos peligrosos. Se establecen como residuos peligros aquellos que poseen una o más de las características de corrosividad, reactividad, explosividad, toxicidad, inflamabilidad, o biológicos infecciosos, conocidos como residuos CRETIB, así como envases, recipientes, embalajes que hayan sido contaminados con residuos peligrosos, de conformidad con la presente ley.
+
+Párrafo.- El reglamento de la presente ley deberá especificar la forma de determinar las características de los residuos para ser considerados peligrosos, incluyendo los listados de los mismos y fijando los límites de concentración de las sustancias contenidas en ellos, con base en las evidencias acerca de la peligrosidad y riesgo que representen.

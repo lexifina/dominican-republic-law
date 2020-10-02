@@ -1,0 +1,1 @@
+Artículo 75.- Autorizaciones para manejo de residuos importados. Todos los residuos, con excepción de los residuos peligrosos, que se importen como materia prima secundaria, para tratamiento o valorización, requieren autorización emitida por el Ministerio de Medio Ambiente y Recursos Naturales.

@@ -1,0 +1,1 @@
+Artículo 157.- Autorizaciones para exportación de residuos peligrosos. Las autorizaciones para la exportación de residuos peligrosos solo se emitirán cuando quienes las solicitan cuentan con el consentimiento previo del país importador y, en su caso, de los gobiernos de los países por los que transiten los residuos.
