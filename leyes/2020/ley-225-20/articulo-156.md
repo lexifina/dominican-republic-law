@@ -1,0 +1,1 @@
+Artículo 156.- Autorizaciones para la importación de materia prima secundaria. El Ministerio de Medio Ambiente y Recursos Naturales impondrá limitaciones a la autorización de importación de materia prima secundaria cuando estos constituyan un desincentivo u obstáculo para el aprovechamiento de los generados en el territorio nacional.
