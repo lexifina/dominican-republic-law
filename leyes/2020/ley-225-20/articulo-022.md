@@ -1,0 +1,1 @@
+Artículo 22.- Objeto de los inventarios y diagnósticos de residuos. Los inventarios y el diagnóstico de los residuos son instrumentos de la política que tienen por objeto contar con información oportuna, actualizada y efectiva para la toma de decisiones de la Política Nacional para la Gestión Integral de los Residuos.

@@ -1,0 +1,1 @@
+Artículo 145.- Especialidad de las recaudaciones. Los fondos recaudados por concepto de tasas por servicio de manejo integral de los residuos sólidos urbanos se utilizarán para el mantenimiento y sostenibilidad del sistema, y no pueden ser destinados a otro uso.
