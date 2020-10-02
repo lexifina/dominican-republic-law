@@ -1,0 +1,1 @@
+Artículo 13.- La autoridad rectora. El Ministerio de Medio Ambiente y Recursos Naturales es la autoridad rectora de la política nacional y la regulación de la gestión de residuos, de acuerdo a los principios establecidos en la presente ley.
