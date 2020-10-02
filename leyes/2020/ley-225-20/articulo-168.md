@@ -1,0 +1,3 @@
+Artículo 168.- Potestad sancionadora administrativa. Las sanciones a que se refiere el presente capítulo, se adoptarán conforme al procedimiento administrativo sancionador previsto en la Ley No. 107-13, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo, mediante resolución motivada que deberá ser notificada por acto de alguacil y podrá ser recurrida mediante el procedimiento administrativo.
+
+Párrafo.- Las resoluciones administrativas dictadas por el Ministerio de Medio Ambiente y Recursos Naturales, los ayuntamientos y las juntas de distritos municipales son independientes de la responsabilidad civil y penal que pudiera derivarse por violación de la presente ley.
