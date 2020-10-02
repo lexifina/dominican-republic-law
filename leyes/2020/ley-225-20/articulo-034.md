@@ -1,0 +1,1 @@
+Artículo 34.- Formulación de instrumentos económicos. Los instrumentos económicos son formulados y aplicados para que las personas físicas o jurídicas asuman los beneficios y costos ambientales que generen sus actividades económicas, incentivándolas a realizar acciones que favorezcan la conservación de los recursos naturales y la salud.
