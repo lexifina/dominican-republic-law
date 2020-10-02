@@ -1,0 +1,1 @@
+Artículo 27.- Aprobación del Plan Nacional de Gestión Integral de Residuos. El Plan Nacional de Gestión Integral de Residuos será aprobado por el Poder Ejecutivo, a propuesta del Ministerio de Medio Ambiente y Recursos Naturales.
