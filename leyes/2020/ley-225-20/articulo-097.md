@@ -1,0 +1,1 @@
+Artículo 97.- Características de los vehículos para la recolección de residuos sólidos urbanos. Los vehículos para la recolección y transporte de residuos sólidos urbanos deberán tener los dispositivos especiales para captar los lixiviados, serán vehículos cerrados o cubiertos para evitar que los residuos se derramen.
