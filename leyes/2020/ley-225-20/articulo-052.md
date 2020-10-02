@@ -1,0 +1,1 @@
+Artículo 52.- Formalización de recicladores de base. Los ayuntamientos y las juntas de distritos municipales fomentarán e incentivarán la organización de los recicladores de base, a efecto de que participen de forma individual o colectiva y presten sus servicios en las diversas fases de manejo integral.
