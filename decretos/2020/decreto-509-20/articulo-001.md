@@ -1,0 +1,1 @@
+Artículo 1. Se deroga el Decreto núm. 128-18, del 28 de marzo de 2018, que designó a Jezabel García Ureña como subdirectora del Plan de Asistencia Social de la Presidencia en Sosúa, Cabarete, Montellano y Sabaneta de Yásica, de la provincia de Puerto Plata.
