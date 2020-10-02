@@ -1,0 +1,1 @@
+Artículo 5. En razón de la naturaleza de las funciones de estos gabinetes, consignada en el artículo 3 del presente decreto, la conformación de estos gabinetes no implicará erogación presupuestaria alguna.
