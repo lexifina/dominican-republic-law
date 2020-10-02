@@ -1,0 +1,1 @@
+Artículo 71.- Plazo de autorizaciones de manejo de residuos. Las autorizaciones se otorgarán por tiempo determinado que no excedan de cinco años y, en su caso, podrán ser prorrogadas. El reglamento de este ordenamiento establecerá los plazos de vigencia de cada autorización, respecto de cada fase de manejo de residuos.
