@@ -1,0 +1,9 @@
+Artículo 117.- Plantas de valorización energética. Se considera como planta de valorización energética aquellas instalaciones que produzcan energía a partir de residuos sólidos como fuente de energía primaria, con una capacidad de potencia instalada de hasta 100 Megawatts (MW), utilizando cualquier tipo de tecnología o aprovechamiento de generación eléctrica, previo cumplimiento del marco legal vigente del subsector eléctrico.
+
+Párrafo I.- Estas instalaciones podrán hibridar cualquier combustible fósil como fuente de energía primaria, siempre que los residuos sólidos presenten al menos el treinta por ciento como fuente de energía primaria, y el combustible fósil, como máximo el setenta por ciento.
+
+Párrafo II.- Para fines de la presente ley la biomasa se considera dentro del porcentaje de residuos sólidos. El porcentaje de residuos sólidos como fuente de energía primaria deberá estar compuesto por al menos un sesenta por ciento de residuos sólidos y un cuarenta por ciento de biomasa.
+
+Párrafo III.- Las proporciones descritas en los párrafos anteriores deberán calcularse utilizando la energía producida en un año de operación, para lo cual estas instalaciones estarán sometidas a un régimen mensual documental de declaraciones de producción y de programación de la Comisión Nacional de Energía (CNE). El incumplimiento de los límites de proporción descritos será causa de revocación de la concesión eléctrica definitiva.
+
+Párrafo IV.- Las empresas que operen plantas de valorización energética que se acojan a la presente ley podrán beneficiarse exclusivamente de los incentivos no fiscales en la Ley No. 57-07, del 27 de mayo de 2007, sobre Incentivo al Desarrollo de Fuentes Renovables de Energía y sus Regímenes Especiales, y no así de los incentivos fiscales establecidos en dicha legislación.

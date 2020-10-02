@@ -1,0 +1,5 @@
+Artículo 155- Importación y exportación de residuos. La importación y exportación de residuos de manejo especial y la exportación de residuos peligrosos, se sujetará a la autorización por parte del Ministerio de Medio Ambiente y Recursos Naturales, así como a las restricciones o condiciones establecidas en la Constitución de la República, esta ley, su reglamento, la ley de comercio exterior, los tratados internacionales de los que forme parte la República Dominicana incluida la Convención de Basilea y los demás ordenamientos aplicables.
+
+Párrafo I.- No se autorizará la importación de residuos peligrosos de ningún tipo, para su tratamiento o confinamiento en el país.
+
+Párrafo II.- Los residuos que ingresen ilegalmente al país deberán ser retornados al país de origen en un plazo no mayor a sesenta días. Los costos en los que se incurra durante el proceso de retorno al país de origen serán cubiertos por la empresa responsable de la operación que intervino en la importación de los residuos.
