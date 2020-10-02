@@ -1,0 +1,1 @@
+Artículo 49.- Materiales educativos. Para los fines que persiguen los instrumentos de gestión de esta ley, se considerará la formulación y difusión de materiales educativos que, por diversos medios de comunicación social, permitan a la sociedad participar en ellos de manera responsable.
