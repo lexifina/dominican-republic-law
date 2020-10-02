@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica la parte capital del artículo 1 del decreto núm. 490-12, que crea la Dirección General de Comunicación, del 21 de agosto de 2012, para que en lo adelante se lea de la manera siguiente:
+
+“ARTÍCULO 1. Se crea la Dirección General de Comunicación (DICOM), de la Presidencia de la República, bajo la dependencia del Ministerio Administrativo de la Presidencia, la cual tendrá a su cargo la coordinación de las políticas de comunicación y la función de portavoz del gobierno, así como la integración de los Gabinetes Sectoriales de Comunicación en una única estructura. La Dirección General de Comunicación es la entidad rectora del Sistema de Comunicación Gubernamental (SICOM)”.
