@@ -1,0 +1,1 @@
+Artículo 159.- Denegación o revocación de autorizaciones. Por el incumplimiento de las disposiciones legales aplicables, el Ministerio de Medio Ambiente y Recursos Naturales negará o revocará las autorizaciones para la exportación de residuos peligrosos, así como su tránsito y transporte por el territorio nacional.
