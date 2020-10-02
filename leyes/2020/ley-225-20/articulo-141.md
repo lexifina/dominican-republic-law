@@ -1,0 +1,1 @@
+Artículo 141.- Objeto del cobro. El sistema de cobro por servicios de manejo de residuos es un instrumento de política que tiene por objeto la sostenibilidad de la gestión de los residuos y la cobertura total de los servicios, incluyendo su disposición final.
