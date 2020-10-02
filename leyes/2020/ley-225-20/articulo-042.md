@@ -1,0 +1,1 @@
+Artículo 42.- Aportes voluntarios y presupuestarios al fideicomiso. Se podrán recibir aportes voluntarios y presupuestarios al fideicomiso, vía aportaciones directas no vía impuesto, procedente de programas empresariales de responsabilidad ambiental o similar, así como asignaciones adicionales de cualquier entidad pública del Estado dominicano.
