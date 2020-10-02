@@ -1,0 +1,1 @@
+Artículo 87.- Periodo de almacenamiento de residuos sólidos urbanos. El periodo de almacenamiento de los residuos sólidos urbanos dependerá de la frecuencia de recolección establecida por el ayuntamiento y juntas de distritos municipales.
