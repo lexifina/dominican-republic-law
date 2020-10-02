@@ -1,0 +1,1 @@
+Artículo 73.- Regularización de la infraestructura de manejo. El Ministerio de Medio Ambiente y Recursos Naturales emitirá el procedimiento para la regularización de infraestructura de manejo en las fases de recolección, transporte, transferencia, centros de acopio, tratamiento, valorización y disposición final.
