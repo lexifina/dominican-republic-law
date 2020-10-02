@@ -1,0 +1,1 @@
+Artículo 103.- Características de los vehículos para residuos peligrosos. Los vehículos para la recolección y transporte de residuos peligrosos serán cerrados, tendrán un contenedor para derrames, extintor y contarán con refrigeración de acuerdo al tipo de residuo.

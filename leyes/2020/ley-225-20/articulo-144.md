@@ -1,0 +1,1 @@
+Artículo 144.- Cobro diferenciado. El sistema de cobro respecto del manejo se aplicará de manera diferenciada a los residuos de manejo especial de micro y pequeños generadores de origen comercial y de servicios, que no son obligación de ser atendidos por el ayuntamiento o junta de distrito municipal, y en el caso que este cuente con capacidad para hacerlo.
