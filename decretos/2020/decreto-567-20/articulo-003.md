@@ -1,0 +1,1 @@
+ARTÍCULO 3. De la producción alcanzada en dicha zafra y las existencias sobrantes del año anterior, se dispondrá de los azúcares necesarios para satisfacer las necesidades de consumo nacional y se tomarán las previsiones para cumplir con los compromisos internacionales a que haya lugar.
