@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se encarga al Ministerio de Cultura, en coordinación con la Academia Dominicana de la Historia, la celebración de los actos conmemorativos del “Día Nacional del Historiador” y de ejecutar las medidas correspondientes para la aplicación de este decreto.
