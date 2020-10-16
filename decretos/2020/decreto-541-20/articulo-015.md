@@ -1,0 +1,1 @@
+ARTÍCULO 15. El Banco Central de la República Dominicana tiene las atribuciones de proporcionar información relativa a la producción y económicos de aquellos actores que hayan dado su consentimiento expreso, para fines del cálculo del INGEI de IPPU.
