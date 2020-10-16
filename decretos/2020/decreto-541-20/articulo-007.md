@@ -1,0 +1,1 @@
+ARTÍCULO 7. Se crea la Unidad de Registro de Proyectos de Acción Climática, como espacio en el que se reciben propuestas de todos los sectores y actores de acción climática, con el fin de ser registrados para su evaluación y monitoreo. Tendrá su sede en el Consejo Nacional para el Cambio Climático y Mecanismo de Desarrollo Limpio.
