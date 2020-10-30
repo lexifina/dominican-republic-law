@@ -1,0 +1,1 @@
+Artículo 15: Ninguna disposición del presente Acuerdo deberá ser interpretada como impedimento para la adopción de medidas apropiadas de seguridad para los intereses del GOBIERNO. Todas las diferencias entre las partes, relativas a la interpretación o ejecución de este Acuerdo, se decidirán por los medios pacificos reconocidos por el Derecho Internacional.
