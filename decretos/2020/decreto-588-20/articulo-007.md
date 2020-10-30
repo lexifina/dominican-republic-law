@@ -1,0 +1,1 @@
+ARTÍCULO 7. Se instruye a la Mesa Presidencial de la Industrialización el inicio inmediato de la elaboración del Plan Nacional de Industrialización, el cual deberá ser presentado en un plazo de 30 días a partir de la promulgación del presente decreto.
