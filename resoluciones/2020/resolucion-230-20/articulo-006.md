@@ -1,0 +1,1 @@
+Artículo 6: Queda establecido que la Oficina Técnica Nacional en la República Dominicana es una dependencia directa del Centro Agronómico Tropical de Investigación y Enseñanza CATIE, con sede en Turrialba, Costa Rica.
