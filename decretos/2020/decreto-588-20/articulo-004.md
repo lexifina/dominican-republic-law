@@ -1,0 +1,1 @@
+ARTÍCULO 4. La Mesa Presidencial de la Industrialización se reunirá previa convocatoria del presidente de la República, la cual también puede ser solicitada por alguno de sus miembros, a través del coordinador.
