@@ -1,0 +1,1 @@
+ARTÍCULO 12. Se deroga el artículo 3 del Decreto núm. 317-18, del 24 de agosto de 2018, que designó a Julio César Núñez Sánchez, vicecónsul en el Consulado de la República Dominicana en Montreal, Canadá.
