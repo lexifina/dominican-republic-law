@@ -1,0 +1,1 @@
+Artículo 14: Todo el personal internacional que labore para la Oficina Técnica Nacional del CATIE o que se encuentre en el país en misiones o proyectos específicos, debe poseer un pasaporte válido expedido en su país de origen, y disponer del tipo de visado que corresponda a su permanencia en el país.
