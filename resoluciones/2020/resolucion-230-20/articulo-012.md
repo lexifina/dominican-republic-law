@@ -1,0 +1,1 @@
+Artículo 12: El/La Representante legal del CATIE en la República Dominicana comunicará al Ministerio de Relaciones Exteriores, los nombres de los (as) funcionarios (as) y demás miembros del personal internacional que trabajarán en la República Dominicana a quienes correspondan los privilegios señalados en el presente Acuerdo.
