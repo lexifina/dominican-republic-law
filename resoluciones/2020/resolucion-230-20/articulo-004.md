@@ -1,0 +1,1 @@
+Artículo 4: El GOBIERNO reconoce a la Oficina Técnica Nacional del CATIE como el organismo que representará al CATIE en la República Dominicana y que gestionará todos sus programas y acciones de cooperación a favor de la República Dominicana como país miembro.
