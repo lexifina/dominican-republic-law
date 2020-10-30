@@ -1,0 +1,1 @@
+Artículo 9: El personal local de la Oficina Técnica Nacional será reclutado con apego a las leyes de la República Dominicana, y siguiendo las normas y procedimientos del CATIE. El/La Representante en el país, es responsable directo(a) ante el Gobierno Dominicano.
