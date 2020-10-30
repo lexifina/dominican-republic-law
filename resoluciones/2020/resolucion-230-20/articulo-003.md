@@ -1,0 +1,1 @@
+Artículo 3: El CATIE podrá tener fondos y valores en moneda extranjera, llevar sus cuentas en cualquier divisa autorizada, transferir sus fondos dentro y fuera del país, así como convertir a cualquier otra divisa o valor la moneda corriente que tenga en su poder, sin verse afectado por disposiciones fiscales, leyes o reglamentos de cualquier naturaleza.
