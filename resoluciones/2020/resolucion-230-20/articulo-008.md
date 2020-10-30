@@ -1,0 +1,1 @@
+Artículo 8. El/la Representante del CATIE en República Dominicana, su cónyuge e hijos menores, que no sean nacionales del país, gozarán de las inmunidades, privilegios y facilidades que el Gobierno concede a los representantes de organismos internacionales y sus familiares, conforme la Ley No. 97 y su Reglamento No. 2431, así como los previstos en el presente Acuerdo.
