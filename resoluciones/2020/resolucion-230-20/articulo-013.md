@@ -1,0 +1,1 @@
+Artículo 13: El CATIE cooperará con las autoridades competentes del país para facilitar la administración adecuada de la justicia, velar por el cumplimiento de las ordenanzas de policía y evitar que ocurran excesos en relación con los privilegios mencionados en este Acuerdo.
