@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se deroga el Decreto núm. 148-14, del 15 de mayo de 2014, que designó al Capitán de Fragata Mayobanex Montero Tapia (ARD) como agregado militar, naval, aéreo y policial ante la Embajada de la República Dominicana en la República de Taiwán, China.
