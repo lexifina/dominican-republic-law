@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el artículo 10 del decreto núm. 268-16, del 27 de septiembre de 2016, para que se lea de la manera siguiente:
+
+“ARTÍCULO 10.- A partir de la fecha de publicación del presente decreto, todos los actos de levantamientos, modificaciones y actualizaciones parcelarias de los terrenos del Consejo Estatal del Azúcar (CEA) referidos en el artículo 9 del presente decreto, serán realizados exclusivamente bajo la dirección y supervisión de la Dirección Ejecutiva de la Comisión Permanente de Titulación de Terrenos del Estado (CPTTE), en un plazo hasta el año 2024 contado a partir de la publicación del presente decreto”.
