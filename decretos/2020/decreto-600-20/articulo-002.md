@@ -1,0 +1,1 @@
+ARTÍCULO 2. El parque de zona franca industrial PARQUE INDUSTRIAL PANAMERICANO, funcionará en una (1) porción de terreno con un área total de cincuenta y tres mil cuatrocientos cuarenta y nueve metros cuadrados (53,449 m2), dentro del ámbito del inmueble con designación catastral núm. 403480782058 del municipio Boca Chica, provincia Santo Domingo, República Dominicana.
