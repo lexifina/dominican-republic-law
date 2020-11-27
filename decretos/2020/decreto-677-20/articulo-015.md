@@ -1,0 +1,3 @@
+ARTÍCULO 15. Se autoriza al Ayuntamiento del municipio y provincia Monte Plata, a vender a la Sra. Gloria María Hernández Contreras, titular de la cédula de identidad y electoral núm. 001-0646985-1, por la suma de once millones ciento sesenta y seis pesos dominicanos con 25/100 (RD$11, 000, 176.25), una porción de terreno ubicada en el paraje Ana Santana, dentro de la parcela catastral núm. 41 D. C. núm. 64B. que mide cuatrocientos sesenta y seis punto cuarenta y seis tareas (466.46), del municipio de Monte Plata, con los siguientes linderos:
+
+9. Al norte, parcela núm. 41 (Resto). 10. Al sur, Rio Congo. 11. Al este, Sres. Pura Mieses. 12. Al oeste, carretera Monte Plata-Boyá.
