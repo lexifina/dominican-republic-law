@@ -1,0 +1,1 @@
+ARTÍCULO 4. Queda derogado el numeral 6, del artículo 1, del Decreto núm. 133-18, del 28 de marzo de 2018, mediante el cual se declaró de utilidad pública e interés social, una porción de terreno de 4,166.88m2, ubicada en el Proyecto Laguna Grande, municipio Villa Isabela, provincia Puerto Plata, propiedad de Ángel María Reynoso Cruz e Ynés Gómez.
