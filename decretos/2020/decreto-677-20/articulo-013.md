@@ -1,0 +1,3 @@
+ARTÍCULO 13. Se autoriza al Ayuntamiento del municipio Sabana de la Mar, provincia Hato Mayor, a vender al señor José Eugenio Matos de la Cruz, titular de la cédula de identidad y electoral núm. 001-1202092-0, por la suma de setecientos catorce mil ciento diez pesos dominicanos con 00/100 (RD$714,110.00), el solar ubicado dentro del ámbito de la parcela catastral núm. 69 (Parte), del D. C. núm. 39/6, con un área de mil cuatrocientos veintiocho punto veintidós metros cuadrados (1,428.22 m2), del municipio Sabana de la Mar, provincia Hato Mayor, con los siguientes linderos:
+
+1. Al norte, Sra. Ana Silvia Pérez Peguero. 2. Al sur, carretera a Caño Hondo. 3. Al este, calle proyecto 5. 4. Al oeste, calle El Seibo.
