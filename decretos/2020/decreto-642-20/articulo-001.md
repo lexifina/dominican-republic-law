@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 2 del Decreto núm. 398-09 del 15 de mayo de 2009, que designó a José Dantés Díaz, ministro consejero en la Embajada de la República Dominicana en la República de Chile.
