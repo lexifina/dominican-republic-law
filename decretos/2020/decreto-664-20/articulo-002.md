@@ -1,0 +1,1 @@
+Artículo 2. El Ministerio Administrativo de la Presidencia dispondrá de los recursos humanos, tecnológicos y económicos, necesarios para la realización de los proyectos objeto de este decreto. Asimismo, garantizará estructuras internas eficientes para la correcta operación de proyectos existentes y la puesta en marcha de nuevos proyectos, según lo dispuesto en la ley.
