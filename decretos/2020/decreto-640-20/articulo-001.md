@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. Se instruye al Consejo Nacional de Competitividad (CNC) a elaborar, articular y coordinar la Estrategia Nacional de Competitividad, a partir de la identificación de las acciones, medidas y reformas necesarias para elevar los niveles de competitividad y productividad de la República Dominicana.
