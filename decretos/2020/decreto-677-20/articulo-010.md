@@ -1,0 +1,3 @@
+ARTÍCULO 10. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a la Sra. Luz Milena Acosta Ramírez, titular de la cédula de identidad y electoral núm. 001-0112638-1, por la suma de quinientos cincuenta y seis mil doscientos cincuenta pesos dominicanos con 00/100 (RD$556,250.00), el solar núm.5, ubicado dentro del ámbito de la manzana catastral núm.18 del D. C. núm. 1, con una extensión superficial de 556.25 m², y designación municipal solar núm. 5, manzana núm. 18, en el municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, S. núm. 4. 2. Al sur, S. núm. 6. 3. Al este, calle San Bartolomé. 4. Al oeste, S. núm. 11.
