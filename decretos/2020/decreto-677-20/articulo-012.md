@@ -1,0 +1,3 @@
+ARTÍCULO 12. Se autoriza al Ayuntamiento del municipio de Santa Cruz de El Seibo, provincia El Seibo, a vender a la señora Mirla Nereida Cabrera Morales de Mota, titular de la cédula de identidad y electoral núm. 025-0002477-9, por la suma de ciento ochenta y siete mil novecientos quince pesos dominicanos con 00/100 (RD$187,915.00), el solar núm. 7 (Parte), ubicado dentro del ámbito de la manzana Catastral núm. 99, del Distrito Catastral núm. 1, con una extensión superficial de doscientos catorce punto setenta y seis metros cuadrados (214.76 m2) del municipio Santa Cruz de El Seibo, provincia El Seibo, con los siguientes linderos:
+
+1. Al norte, calle Tomás Otto. 2. Al sur, Sr. Tony Ferrand. 3. Al este, Sr. Juan Reynaldo Valera Castillo. 4. Al oeste, calle Julio Dalmasí.
