@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se autoriza al Ayuntamiento del municipio Barahona, provincia Barahona, a vender al señor Juan Pablo Féliz Féliz, titular de la cédula de identidad y electoral núm. 018-0051253-3, por la suma de cuatrocientos sesenta y dos mil quinientos diez pesos dominicanos con 00/100 (RD$462,510.00), una porción de terreno que mide cuatrocientos sesenta y dos punto cincuenta y un metros cuadrados (462.51 m2) dentro de la parcela núm. 51 (Parte), D. C. núm. 2, solar núm. 2, manzana municipal núm. 6, con los siguientes linderos:
+
+1. Al norte, calle proyecto. 2. Al sur, Sra. Eline Medrano. 3. Al este, calle Primavera. 4. Al oeste, Sr. Daniel Féliz.
