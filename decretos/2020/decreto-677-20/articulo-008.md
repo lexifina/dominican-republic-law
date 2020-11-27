@@ -1,0 +1,3 @@
+ARTÍCULO 8. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a la Sra. Zaida Angelita Mazara Lorenzo, titular de la cédula de identidad y electoral núm. 027-0008140-5, por la suma de doscientos ochenta y un mil novecientos sesenta pesos dominicanos con 00/100 (RD$281,960.00), una porción de terreno que mide ciento cuarenta punto noventa y ocho metros cuadrados (140.98 m2), solar municipal núm. 22, manzana núm. 4, parcela catastral núm. 220 (Parte), D. C. núm. 6, ubicado en la calle C, próximo a la calle Rubén Cordero del sector Villa Progreso, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 23. 2. Al sur, solar municipal núm. 21. 3. Al este, solar núm. 18. 4. Al oeste, calle núm. C.
