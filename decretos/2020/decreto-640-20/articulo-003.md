@@ -1,0 +1,3 @@
+ARTÍCULO 3. Programa Gobierno Eficiente. Se crea el Programa Gobierno Eficiente como primera reforma de la Estrategia, para promover la eficiencia de la administración pública a través de marcos normativos claros, oportunos y transparentes, que permitan la simplificación de los trámites y servicios y la mejora de la calidad de las regulaciones.
+
+PÁRRAFO. La coordinación de este programa será responsabilidad del Ministerio de la Administración Pública (MAP) con el apoyo de la Oficina Presidencial de Tecnologías de la Información y Comunicación (OPTIC) para la automatización y digitalización de los trámites y servicios.
