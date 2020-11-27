@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declaran de alto interés nacional el cultivo y la exportación del cacao, con el propósito de potenciar sus trascendentes aportes sociales, económicos y ambientales para el desarrollo sostenible de la República Dominicana, así como lograr los objetivos establecidos en la Estrategia Nacional de Desarrollo 2030.
