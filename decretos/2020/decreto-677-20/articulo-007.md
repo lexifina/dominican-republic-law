@@ -1,0 +1,3 @@
+ARTÍCULO 7. Se autoriza al Ayuntamiento del municipio San Francisco de Macorís, provincia Duarte, a vender a la Sra. Luz Selene Plata Ventura, titular de la cédula de identidad y electoral núm. 056-0008607-7, por la suma de un millón seiscientos cuarenta y nueve mil trescientos cuarenta pesos dominicanos con 00/100 (RD$1,649,340.00), una porción de terreno que mide cuatrocientos setenta y uno punto veinticuatro metros cuadrados (471.24 m2), dentro del solar núm. 5, ubicado dentro de la manzana núm. 76, D. C. núm. 1, con designación del solar municipal núm. 1281, con los siguientes linderos:
+
+1. Al norte, solares núm. 9, 10, 11 y 2. 2. Al sur, solar núm. 4 y calle Papi Oliver. 3. Al este, calle Sánchez. 4. Al oeste, solar núm. 6.
