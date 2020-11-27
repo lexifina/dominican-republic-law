@@ -1,0 +1,1 @@
+ARTÍCULO 5. Queda derogado el numeral 1, del artículo 1, del Decreto núm. 112-18, del 6 de marzo de 2018, mediante el cual se declaró de utilidad pública e interés social, una porción de terreno de 6,400.00m2, dentro del ámbito de la parcela núm.313465305157, Distrito Catastral núm.12, municipio Moca, provincia Espaillat, propiedad de Francisco Javier Cruceta.
