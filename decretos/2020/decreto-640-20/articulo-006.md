@@ -1,0 +1,1 @@
+ARTÍCULO 6. Plazo para presentación del Plan Nacional de Competitividad 2020-2024. El CNC dispondrá de un plazo que no podrá exceder de 90 días calendarios para la presentación al Poder Ejecutivo del mencionado plan.
