@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se transfieren todos los activos, pasivos y proyectos en proceso de ejecución de la Unidad Coordinadora y la Unidad Técnica Ejecutora de Proyectos de Desarrollo Agro forestal al Ministerio de Medio Ambiente y Recursos Naturales.
