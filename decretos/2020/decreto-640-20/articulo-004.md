@@ -1,0 +1,3 @@
+ARTÍCULO 4. Implementación. Se ordena el trabajo conjunto de los ministerios relacionados con actividades de competitividad y el CNC en el marco del Programa Gobierno Eficiente a los fines de promover la implementación de las acciones, medidas y reformas derivadas de la Estrategia Nacional de Competitividad en los Planes Estratégicos Institucionales (PEI) de las instituciones públicas para garantizar su ejecución.
+
+PÁRRAFO: Todos los ministerios e instituciones con responsabilidad dentro de la Estrategia deberán designar un enlace institucional, a los fines de trabajar con el CNC y el Ministerio de Economía, Planificación y Desarrollo (MEPyD) la validación de las acciones y medidas, así como el seguimiento y el monitoreo para el cumplimiento de las metas.
