@@ -1,0 +1,3 @@
+ARTÍCULO 4. Se autoriza al Ayuntamiento del municipio Baní, provincia Peravia, a vender a la señora Ninón Deidamia Tejeda Castillo, titular de la cédula de identidad y electoral núm. 001-0368502-0, por la suma de ciento ochenta y siete mil noventa y dos pesos dominicanos con 50/100 (RD$187,092.50), una porción de terreno que mide doscientos trece punto ochenta y dos metros cuadrados (213.82 m2) dentro de la parcela núm. 67 (Parte), D. C. núm. 2, con los siguientes linderos:
+
+1. Al norte, Sr. Danilo Mejía. 2. Al sur, Sr. Rafael Bernabel. 3. Al este, Altagracia Félix Gómez. 4. Al oeste, calle Respaldo Pedro Henríquez Ureña.
