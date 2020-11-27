@@ -1,0 +1,1 @@
+Artículo 1. Queda modificado el artículo 17 del Decreto núm. 454-05, del 19 de agosto de 2005, que fue modificado por el artículo 24 de Decreto núm. 149-07, del 22 de marzo de 2007, para que en lo adelante diga y disponga de la siguiente manera:
