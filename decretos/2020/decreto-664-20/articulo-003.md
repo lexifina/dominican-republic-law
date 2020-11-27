@@ -1,0 +1,1 @@
+Artículo 3. La UESP garantizará que la ejecución de los proyectos se haga observando los principios, razonabilidad, inclusión social. eficiencia económica y accesibilidad, con la obligación de comunicar semestralmente al Poder Ejecutivo sus avances y resultados.
