@@ -1,0 +1,1 @@
+ARTÍCULO 6. Queda derogado el numeral 8, del artículo 1, del Decreto núm. 387-15, del 24 de diciembre de 2015, mediante el cual se declaró de utilidad pública e interés social, una porción de terreno de 4,282.00m2, dentro del ámbito de la parcela núm.5-A, Distrito Catastral núm.03, municipio de Baní, provincia Peravia, propiedad de Tomás Enrique Valdez González.
