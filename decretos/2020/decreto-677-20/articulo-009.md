@@ -1,0 +1,3 @@
+ARTÍCULO 9. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender al señor Damián Valerio Peña, por la suma de dos millones veintitrés mil setenta pesos dominicanos con 00/100 (RD$2,023,070.00), una porción de terreno que mide doscientos ochenta y nueve punto cero un metros cuadrados (289.01 m2) del solar municipal núm. 339-A-14, manzana núm. 18, dentro de la parcela núm. 6, porción E, D. C. núm. 1, ubicado en el sector Ensanche Julia, de la ciudad de Santiago de los Caballeros, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 339-A-12. 2. Al sur, Av. 27 de Febrero. 3. Al este, solar municipal núm. 339-1-13. 4. Al oeste, solar municipal núm. 339-A-15.
