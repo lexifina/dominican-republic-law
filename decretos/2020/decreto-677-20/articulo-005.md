@@ -1,0 +1,3 @@
+ARTÍCULO 5. Se autoriza al Ayuntamiento del municipio Baní, provincia Peravia, a vender al señor Gerardo Germán Morell, titular de la cédula de identidad y electoral núm. 0011452271-7, por la suma de un millón ciento seis mil quinientos ochenta pesos dominicanos con 00/100 (RD$1,106,580.00), una porción de terreno que mide trescientos sesenta y ocho punto ochenta y seis metros cuadrados (368.86 m2) dentro de la parcela catastral núm. 976 (Parte), D. C. núm. 5, con designación municipal del solar núm. 59, con los siguientes linderos:
+
+1. Al norte, calle Boulevar Miguel Morín. 2. Al sur, David Levi Raposo y Luis E. Guerrero. 3. Al este, Mireya Pichardo. 4. Al oeste, Jesús Báez.
