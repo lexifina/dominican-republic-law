@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye a la Comisión Nacional del Cacao a elaborar y presentar al Poder Ejecutivo, en un plazo de 60 días tras la emisión del presente decreto, un Plan de Acción de mediano plazo orientado a impulsar la expansión de la producción y la exportación del cacao en condiciones de competitividad y sostenibilidad.
