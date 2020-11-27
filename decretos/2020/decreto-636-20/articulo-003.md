@@ -1,0 +1,1 @@
+ARTÍCULO 3. Queda derogado el numeral 3, del artículo 1, del Decreto núm. 301-16, del 17 de octubre de 2016, mediante el cual se declaró de utilidad pública e interés social, una porción de terreno de 3,313.83m2, dentro del ámbito de la parcela núm.943, del Distrito Catastral No.02, ubicada en el municipio Constanza, provincia La Vega, propiedad de Daniel Israel Matías Abreu.
