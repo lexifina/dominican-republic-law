@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al coronel paracaidista José Alberto Hernández Rivera, FARD, a aceptar y usar la “medalla especial y el cintillo con dos estrellas doradas” otorgada por la Junta Interamericana de Defensa.
