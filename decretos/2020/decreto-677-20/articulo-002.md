@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender al señor José Félix Valerio Abreu, titular de la cédula de identidad y electoral núm. 031-0081014-6, por la suma de doscientos cuarenta y cuatro mil ochocientos treinta pesos dominicanos con 00/100 (RD$244,830.00), una porción de terreno que mide ciento sesenta y tres punto veintidós metros cuadrados (163.22 m2) dentro de la parcela núm. 56, D. C. núm. 8, con designación municipal del solar núm. 38, manzana núm. 46, con los siguientes linderos:
+
+1. Al norte, solar núm. 42. 2. Al sur, calle peatonal. 3. Al este, solar núm. 3. 4. Al oeste, solar núm. 37.

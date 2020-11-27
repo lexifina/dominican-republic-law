@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se autoriza al Ayuntamiento del municipio Baní, provincia Peravia, a vender al señor José Altagracia Torres Vargas, titular de la cédula de identidad y electoral núm. 0010074388-9, por la suma de trescientos ochenta y dos mil setecientos noventa y nueve pesos dominicanos con 25/100 (RD$382,799.25), una porción de terreno que mide quinientos sesenta y siete punto once metros cuadrados (567.11 m2), solar marcado con el núm. 45, de la parcela catastral núm. 976 (Parte), D. C. núm. 5, con los siguientes linderos:
+
+1. Al norte, solar núm. 44. 2. Al sur, solar núm. 46. 3. Al este, solar núm. 48. 4. Al oeste, calle en proyecto.
