@@ -1,0 +1,1 @@
+Tercero: Exhortar a los entes y órganos del Estado a observar el cumplimiento de las normas que integran el ordenamiento jurídico del Estado y a garantizar, con la adopción de los protocolos correspondientes, la prestación de los servicios públicos a la ciudadanía, en atención a las disposiciones del artículo 266 de la Constitución.
