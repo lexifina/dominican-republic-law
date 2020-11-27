@@ -1,0 +1,3 @@
+ARTÍCULO 6. Se autoriza al Ayuntamiento del municipio Bayaguana, provincia Monte Plata, a vender al señor Víctor Castillo Rojas, titular de la cédula de identidad y electoral núm. 008-0030725-8, por la suma de ciento veinte mil seiscientos sesenta y cinco pesos dominicanos con 00/100 (RD$120,665.00), una porción de terreno que mide doscientos cuarenta y un punto treinta y tres metros cuadrados (241.33 m2) dentro de la parcela catastral núm. 125 (Parte), D. C. núm. 2, con los siguientes linderos:
+
+1. Al norte, calle proyecto. 2. Al sur, Sra. Paula Robles. 3. Al este, calle Proyecto. 4. Al oeste, calle El Desvío.
