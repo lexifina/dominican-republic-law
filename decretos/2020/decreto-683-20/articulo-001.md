@@ -1,0 +1,1 @@
+ARTÍCULO 1. A partir del 2 de diciembre del año en curso queda prorrogado por un período de 45 días el estado de emergencia declarado en el territorio nacional mediante el Decreto núm. 265-20 para combatir la COVID-19.
