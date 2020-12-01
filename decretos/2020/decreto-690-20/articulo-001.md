@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 1 del Decreto núm. 243-18 del 26 de junio de 2018, mediante el cual se designó a José Francisco Ramos Frías como consejero en la Embajada de la República Dominicana en el Reino de España.
