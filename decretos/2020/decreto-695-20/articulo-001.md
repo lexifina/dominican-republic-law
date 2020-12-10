@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Gabinete de Transparencia, Prevención y Control del Gasto Público con el objetivo de impulsar dentro de la Administración Pública las políticas, directrices y mecanismos para atender los desafíos de ética, transparencia, eficiencia y efectividad de la inversión y el gasto público.
