@@ -1,0 +1,1 @@
+ARTÍCULO 8. Las medidas dispuestas en el presente decreto entran en vigencia desde hoy, 15 de diciembre de 2020, y hasta el levantamiento del estado de emergencia, incluyendo cualquier posible prórroga de este, o hasta que se disponga alguna variación a tales medidas.
