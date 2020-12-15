@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se prohibe en el teiTÍtorio nacional el expendio de todo tipo de bebidas alcohólicas, en cualquiera de sus presentaciones, por parte de cualquier persona o establecimiento comercial, todos los días de 6:00 p.m. a 5:00 a.m., sin detrimento de las medidas de esta naturaleza que el Ministerio de Interior y Policía pueda adoptar adicionalmente.
