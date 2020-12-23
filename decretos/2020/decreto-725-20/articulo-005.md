@@ -1,0 +1,1 @@
+Artículo 5. Las instituciones indicadas en el presente decreto deberán gestionar los procedimientos de excepción por seguridad nacional a través del Portal Transaccional administrado por la Dirección General de Contrataciones Públicas, que cuenta con un circuito diferenciado para este tipo de procesos.
