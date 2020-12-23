@@ -1,0 +1,1 @@
+Artículo 9. Se deroga el Decreto núm. 651-12 que declara de alto interés para la seguridad nacional, la adquisición e instalación de equipos de seguridad por el Ministerio de Defensa (MIDE) y sus instituciones castrenses, para ser utilizados en sus centros de mando, control y comunicaciones tecnológicas, del 23 de noviembre de 2012.
