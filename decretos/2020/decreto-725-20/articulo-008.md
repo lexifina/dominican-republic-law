@@ -1,0 +1,1 @@
+Artículo 8. Las instituciones consignadas en el presente decreto deberán remitir un informe al Poder Ejecutivo sobre las contrataciones de seguridad nacional ejecutadas en el marco del presente decreto.
