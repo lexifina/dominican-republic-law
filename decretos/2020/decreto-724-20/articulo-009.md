@@ -1,0 +1,7 @@
+ARTÍCULO 9. Queda establecido que el proyecto de desarrollo turístico de Pedernales se realizará, acorde a los términos de referencia, parcial o totalmente, sobre el siguiente inmueble:
+
+“Inmueble identificado como Parcela núm. 215-A, del Distrito Catastral núm. 3, que tiene una superficie de 361,978,762.00 metros cuadrados, matrícula núm. 0600006285, ubicado en Enriquillo, provincia Barahona. El derecho tiene su origen en subdivisión, según consta en el documento de fecha 12 de noviembre del 1953, decisión núm. 22, emitida por el Tribunal Superior de Tierras, inscrita en el libro diario el 22 de marzo de 1954.”
+
+PÁRRAFO I. En tal sentido, se autoriza al director general de Bienes Nacionales en conjunto con la Dirección General de Alianzas Público-Privadas a realizar todos los actos, procedimientos y recursos, tanto ordinarios como extraordinarios, de acuerdo con las leyes, para realizar los análisis, trabajos y gestiones de lugar que permitan la aportación efectiva de este bien al Fideicomiso, ya sea en su totalidad o parcialmente cuando le sea requerido.
+
+PARRAFO II. El Fideicomiso PRO-PEDERNALES entrará formalmente en operaciones a partir de la suscripción de su acto constitutivo, debidamente registrado por los órganos competentes, quedando supeditada la incorporación del inmueble descrito en este artículo a la aprobación congresual correspondiente, en cumplimiento de lo establecido en la Constitución de la República y leyes aplicables.
