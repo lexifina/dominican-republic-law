@@ -1,0 +1,3 @@
+ARTÍCULO 2. El objeto del Fideicomiso PRO-PEDERNALES es la planificación, diseño, promoción, implementación y ejecución, de los proyectos de desarrollo de las infraestructuras de servicios para la promoción del Polo Turístico de Pedernales e iniciar la ejecución de las obras de infraestructuras de servicios complementarias del proyecto.
+
+PÁRRAFO. Creará una estructura financiera independiente para la administración transparente y eficiente del patrimonio fideicomitido de manera que se incentiven las futuras inversiones y se asegure el correcto desarrollo del Polo Turístico de Pedernales, mediante la ejecución de acciones y obras necesarias para su construcción y habilitación, incluyendo las actividades para el financiamiento de dichas obras.
