@@ -1,0 +1,1 @@
+Artículo 7. Se califica como “reservada”, toda información referente a las contrataciones de seguridad nacional autorizadas por el presente decreto, de acuerdo con lo establecido en el literal a) del artículo 17 de la Ley núm. 200-04, sobre Libre Acceso a la Información Pública, del 28 de julio de 2004.
