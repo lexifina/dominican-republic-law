@@ -1,0 +1,1 @@
+Artículo 2. En el marco del presente decreto, se entenderá como situaciones de seguridad nacional toda amenaza de origen interno o externo a la soberanía, independencia, integridad territorial, autodeterminación y protección de la vida y la libertad de sus habitantes de la nación dominicana que implique la integración y la acción coordinada de los organismos de seguridad.
