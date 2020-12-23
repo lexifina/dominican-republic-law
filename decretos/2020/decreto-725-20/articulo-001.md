@@ -1,0 +1,1 @@
+Artículo 1. Mediante el presente decreto se autoriza al uso de los procedimientos de excepción por situaciones de seguridad nacional establecidos en el numeral 1 del párrafo del artículo 6 de la Ley núm. 340-06 y sus modificaciones.
