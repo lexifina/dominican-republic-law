@@ -1,0 +1,1 @@
+ARTÍCULO 8. Desde el día 1 de enero hasta el 10 de enero de 2021, estarán clausurados todos los espacios públicos abiertos al aire libre, tales como parques, malecones, gimnasios y los dedicados a prácticas deportivas, solo con la excepción de torneos profesionales sin asistencia de público.
