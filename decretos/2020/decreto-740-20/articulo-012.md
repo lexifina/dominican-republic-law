@@ -1,0 +1,1 @@
+ARTÍCULO 12. Las medidas dispuestas en el presente decreto entran en vigencia desde el día 31 de diciembre de 2020, y hasta el levantamiento del estado de emergencia, incluyendo cualquier posible prórroga de este, o hasta que se disponga alguna variación a tales medidas, salvo aquellos días que de manera específica se señalen en su texto para medidas específicas.
