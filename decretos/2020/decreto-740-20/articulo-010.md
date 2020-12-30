@@ -1,0 +1,1 @@
+ARTÍCULO 10. Se establece que desde el 1 al 10 de enero de 2021 cesen las actividades de las diferentes iglesias o denominaciones religiosas de todo tipo. LUIS ABINADER PRESIDENTE DE LA REPUBLICA DOMINICANA
