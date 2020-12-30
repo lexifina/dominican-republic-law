@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se establece que los empleados o contratistas de restaurantes, farmacias o colmados que brinden servicios a domicilio de alimentos cocidos, crudos o medicamentos, tendrán permiso para circular hasta las 11:00 p. m., exclusivamente durante el ejercicio de sus funciones laborales.
