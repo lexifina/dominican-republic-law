@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se establece que desde el día 1 de enero hasta el 10 de enero de 2021 el toque de queda será desde la 5:00 p. m., hasta las 5:00 a. m., de lunes a viernes, con dos horas de libre tránsito para llegar a sus casas a las 7:00 p. m.
