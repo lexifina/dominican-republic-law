@@ -1,0 +1,1 @@
+ARTÍCULO 2. Queda eliminada la gracia de libre circulación a partir del día 31 de diciembre; por consiguiente, el toque de queda y la restricción a la circulación de ese día iniciará a partir de las 7:00 p. m.
