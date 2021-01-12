@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto prohibir que las personas menores de dieciocho años contraigan matrimonio, mediante la modificación y derogación de varias disposiciones del Código Civil de la Ley No. 659, del 17 de julio de 1944, sobre Actos del Estado Civil.
