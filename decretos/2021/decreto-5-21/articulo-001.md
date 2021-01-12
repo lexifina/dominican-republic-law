@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 5 del Decreto núm. 348-11, del 2 de junio de 2011, que designó a Guarionex Luperón Cabreja subdirector del Consejo de Coordinación de la Zona Especial de Desarrollo Fronterizo.
