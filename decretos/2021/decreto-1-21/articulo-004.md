@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Gabinete deberá presentar periódicamente sus progresos al presidente de la República a través de informes trimestrales, detallando las acciones implementadas a lo interno y por parte de cada una de las instituciones, entidades y ministerios que lo componen.
