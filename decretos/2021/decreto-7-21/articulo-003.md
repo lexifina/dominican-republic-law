@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se establece que los sábados 16 y 23, así como los domingos 17 y 24 de enero de 2021, el toque de queda será desde la 12:00 del mediodía hasta las 5:00 a. m., con tres horas de libre tránsito para llegar a sus casas a las 03:00 p. m.
