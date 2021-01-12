@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el Decreto 698-20, de fecha 15 de diciembre del año 2020, modificado por el Decreto 740-20, de fecha 30 de diciembre de 2020, que estableció el régimen de toque de queda, para que, del día 11 de enero de 2021 hasta el 26 de enero de 2021, ambos inclusive, rijan los términos que se describen a continuación.
