@@ -1,0 +1,1 @@
+ARTÍCULO 11. Se instruye a las entidades públicas que prestan servicios de transporte público, tales como la OPRET y la OMSA, a ofrecer su servicio a la ciudadanía dentro del horario de circulación definido en el presente decreto.
