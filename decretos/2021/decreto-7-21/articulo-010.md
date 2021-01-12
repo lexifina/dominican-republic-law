@@ -1,0 +1,1 @@
+ARTÍCULO 10. Para garantizar el cumplimiento de lo dispuesto en los artículos 6, 8 y 9 se dispone la presencia de vigilantes sanitarios que serán coordinados por el trabajo conjunto de los ayuntamientos municipales, el Ministerio de Salud Pública y Asistencia Social, el Ministerio de Deportes y Recreación y el Ministerio de Turismo.
