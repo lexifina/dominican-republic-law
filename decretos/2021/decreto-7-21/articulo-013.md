@@ -1,0 +1,1 @@
+ARTÍCULO 13. Se establece que el horario laboral en el sector público será hasta las 3 p. m., y que se enviará al 40% de la plantilla de empleados públicos no esenciales para la actividad del Estado, a continuar sus labores desde el hogar, a través de los medios tecnológicos que permiten el teletrabajo.
