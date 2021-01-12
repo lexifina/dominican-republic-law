@@ -1,0 +1,7 @@
+ARTÍCULO 3. Funciones. El Gabinete tendrá como función la coordinación de criterios y políticas para la prevención y erradicación de la violencia contra las mujeres, debiendo diseñar y ejecutar acciones, políticas y estrategias para la implementación y cumplimiento del Plan Estratégico mencionado en el artículo 1, bajo el entendido de que el mismo comprende ejes estratégicos que buscan responder desde distintos planos de la política pública a las causas que perpetúan y otorgan apariencia de normalidad a la violencia contra las mujeres. A estos fines, el Gabinete presentará además recomendaciones al presidente de la República para la toma de decisiones.
+
+PÁRRAFO I: El Gabinete podrá reevaluar, adaptar, modificar e incluir otros ejes y aspectos en el plan en la medida en que así se requiera para lograr el objetivo plasmado en el artículo 2.
+
+PÁRRAFO II: Como parte de su rol de coordinación, el Ministerio de la Mujer promoverá, acompañará y coordinará con cada una de las demás entidades responsables de la implementación del plan, proporcionando apoyo y asesoría técnica y metodológica para su mayor comprensión y el monitoreo y evaluación de sus procesos y acciones a cargo de cada una.
+
+PÁRRAFO III: El Gabinete tendrá entre sus funciones, además, el análisis en conjunto y presentación de conclusiones sobre cualquier aspecto relacionado al tema de violencia, igualdad y equidad de género que le fuere solicitado por el presidente de la República o por iniciativa propia.
