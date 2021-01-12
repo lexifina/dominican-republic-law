@@ -1,0 +1,1 @@
+ARTÍCULO 6. Se establece que los restaurantes podrán recibir clientes que consuman en sus instalaciones hasta un 50% de su capacidad instalada, en estricto cumplimiento de los protocolos de distanciamiento vigentes, sin que excedan de 6 personas por mesa.
