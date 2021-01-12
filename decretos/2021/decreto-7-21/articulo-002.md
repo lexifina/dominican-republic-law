@@ -1,0 +1,1 @@
+ARTICULO 2. Se establece que de lunes a viernes, sin importar si se trate de días laborables o feriados, el toque de queda será desde la 5:00 p. m., hasta las 5:00 a. m., con tres horas de libre tránsito para llegar a sus casas a las 08:00 p. m.
