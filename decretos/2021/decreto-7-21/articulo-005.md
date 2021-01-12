@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se establece que en el intervalo de tiempo previsto en el artículo 1, los bares, las tiendas de expendio de bebidas alcohólicas y colmadones no podrán recibir clientes que consuman en sus instalaciones.
