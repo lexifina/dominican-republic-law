@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de alto interés nacional la articulación de una política nacional de lucha contra la violencia hacia las mujeres, adolescentes y niñas; constituida por el conjunto de acciones públicas y privadas mediante las cuales se implementará el Plan Estratégico por una Vida Libre de Violencia.
