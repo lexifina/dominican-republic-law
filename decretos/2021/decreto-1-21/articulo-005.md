@@ -1,0 +1,1 @@
+ARTÍCULO 5. Funcionamiento. Sin perjuicio de las disposiciones del Decreto núm. 49820 sobre su funcionamiento, se instruye al Gabinete a elaborar un reglamento interno de funcionamiento dentro de los ciento veinte (120) días siguientes a la publicación de este decreto.
