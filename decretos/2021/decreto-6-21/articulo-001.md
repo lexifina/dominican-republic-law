@@ -1,0 +1,1 @@
+ARTÍCULO 1. A partir del 16 de enero de 2021, se prorroga por un período de 45 días el estado de emergencia declarado en el territorio nacional mediante el Decreto núm. 265-20 para combatir la COVID-19.
