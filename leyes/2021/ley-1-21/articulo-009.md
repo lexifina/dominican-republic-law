@@ -1,0 +1,1 @@
+Artículo 9.- Derogaciones de disposiciones contenidas en el Código Civil. Quedan expresamente derogados los artículos 145, 148, 151, 152, 153, 156, 157, 160, 173, 185 y 476 del Código Civil de la República Dominicana.
