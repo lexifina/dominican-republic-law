@@ -1,0 +1,3 @@
+Artículo 29 - Limitación del ámbito de aplicación geográfico
+
+Al ratificar, aceptar, aprobar la presente Convención o adherirse a ella, un Estado o territorio podrá declarar ante el depositario que la presente Convención no se aplicará a determinadas partes de su territorio, sus aguas interiores, aguas archipelágicas o mar territorial e indicará en esa declaración las razones que la motivan. En la medida de lo posible, y tan pronto como pueda, el Estado deberá reunir las condiciones necesarias para que la presente Convención se aplique a las zonas especificadas en su declaración; a esos efectos, y en cuanto haya reunido esas condiciones, retirará también total o parcialmente su declaración.
