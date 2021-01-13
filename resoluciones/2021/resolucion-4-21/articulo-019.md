@@ -1,0 +1,9 @@
+Artículo 19 - Cooperación y utilización compartida de la información
+
+1. Los Estados Partes deberán cooperar entre sí y prestarse asistencia para velar por la protección y gestión del patrimonio cultural subacuático en virtud de la presente Convención, incluyendo cuando sea posible, la colaboración en la exploración, la excavación, la documentación, la conservación, el estudio y la presentación de ese patrimonio.
+
+2. En la medida en que sea compatible con los objetivos de esta Convención, cada Estado Parte se compromete a compartir con otros Estados Partes información en relación con el patrimonio cultural subacuático, incluida la referente al descubrimiento de ese patrimonio, su localización, el patrimonio extraído o recuperado de manera contraria a esta Convención o que viole otras disposiciones del derecho internacional, la metodología y las técnicas científicas pertinentes y la evolución del derecho aplicable al patrimonio de que se trate.
+
+3. Toda información compartida entre Estados Partes, o entre la UNESCO y Estados Partes, relativa al descubrimiento o localización de patrimonio cultural subacuático se mantendrá con carácter confidencial y se comunicará exclusivamente a las autoridades competentes de los Estados Partes, en la medida en que sus respectivas legislaciones nacionales lo permitan, y en tanto la divulgación de esa información pueda poner en peligro o amenazar de alguna manera la preservación de ese patrimonio cultural subacuático.
+
+4. Cada Estado Parte adoptará todas las medidas viables, para difundir información sobre el patrimonio cultural subacuático extraído o recuperado de manera contraria a esta Convención o en violación de otras disposiciones del derecho internacional, incluyendo, cuando sea posible, la utilización de bases de datos internacionales apropiadas.
