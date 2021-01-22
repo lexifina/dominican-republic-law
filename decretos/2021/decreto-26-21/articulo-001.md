@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto la aprobación y establecimiento a los fines estadísticos y administrativos de la Clasificación Nacional de Actividades Económicas 2019, denominada en lo sucesivo CNAE-2019, que se inserta en el presente decreto como anexo único, del cual es parte.
