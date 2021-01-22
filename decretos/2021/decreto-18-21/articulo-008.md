@@ -1,0 +1,1 @@
+ARTÍCULO 8. Vigencia. La CNO-2019 estará vigente hasta una nueva actualización y/o revisión por parte de la ONE, a ser realizada con la participación de las entidades que conforman el SEN, de manera periódica o cuando así se requiera, de acuerdo con las necesidades nacionales o por actualizaciones de la Organización Internacional del Trabajo.
