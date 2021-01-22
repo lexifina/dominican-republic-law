@@ -1,0 +1,1 @@
+Artículo 3.- Reincorporación de la ley. Se reincorpora la Ley No.46-20, del 19 de febrero de 2020, sobre Transparencia y Revalorización Patrimonial, conforme a las disposiciones que se indican en esta ley.
