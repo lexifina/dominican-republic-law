@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye a la Consultoria Jurídica del Poder Ejecutivo para que proceda a la conformación de un equipo de profesionales del derecho de reputada trayectoria, prestigio y notoriedad para que asuma la representación del Estado dominicano en las acciones resarcitorias y restitutivas de bienes, fondos y valores distraídos.
