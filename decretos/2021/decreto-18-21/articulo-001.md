@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto la aprobación y establecimiento de la Clasificación Nacional de Ocupaciones 2019, denominada en lo sucesivo CNO-2019, presentada en el documento anexo al presente decreto, del cual forma parte.
