@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de interés nacional la recuperación de los bienes, fondos y valores distraídos del patrimonio estatal, a fin de que éstos sean restituidos al erario y sean empleados en la ejecución de planes y proyectos de desarrollo nacional que redunden en la mejoría de la calidad de vida del pueblo dominicano.
