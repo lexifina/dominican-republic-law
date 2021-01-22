@@ -1,0 +1,67 @@
+Ley No. 7-21 que reincorpora las disposiciones de la Ley No.46-20, del 19 de febrero de 2020, sobre Transparencia y Revalorización Patrimonial y sus modificaciones. Permite a los contribuyentes declarar, revalorizar y efectuar el pago correspondiente de manera voluntaria y excepcional ante la Dirección General de Impuestos Internos, respecto de aquellos bienes o derechos que se especifican en el artículo 5 de la presente ley. G. O. No. 11007 del 22 de enero de 2021.
+
+Ley No. 7-21
+
+EL CONGRESO NACIONAL En Nombre de la República
+
+Considerando primero: Que la Ley No.46-20, del 19 febrero de 2020, sobre Transparencia y Revalorización Patrimonial, estableció un régimen tributario especial de carácter transitorio mediante el cual los contribuyentes, de manera voluntaria y excepcional, declaren y revaloricen ante la Dirección General de Impuestos Internos (DGII), aquellos bienes o derechos susceptibles de ser declarados o revalorizados conforme dicha ley, efectuando el pago del impuesto único y especial correspondiente.
+
+Considerando segundo: Que la referida ley, a su vez, incluyó sobre el beneficio de acogerse para optar por facilidades de pago para deudas determinadas a la fecha de la precitada ley, sin importar el tipo de impuesto o proceso que le dio origen, recurrida o no, en sede administrativa o jurisdiccional, con la finalidad de que los contribuyentes pudieran regularizar sus obligaciones tributarias.
+
+Considerando tercero: Que el artículo 11 de la Ley No.46-20 estableció que la Dirección General de Impuestos Internos (DGII), mediante norma general, dispondría sobre las formas, formularios, tratamientos contables y procedimientos que deberán seguirse para el cumplimiento correspondiente.
+
+Considerando cuarto: Que la entrada en vigencia de la Ley No.46-20, resultó afectada como consecuencia de la pandemia global del COVID-19, por lo que tuvo que ser modificada en sus artículos 9 y 12, respectivamente, en lo referente a los plazos y formas de pago para acogerse a la misma, así como a su entrada en vigencia, modificaciones que fueron introducidas por la Ley No.68-20, del 23 de junio de 2020, mediante la cual se modificó la Ley No.506-19, del 20 de diciembre de 2019, que aprueba el Presupuesto General del Estado para el año 2020, situaciones que, sin lugar a dudas, también incidieron en que la emisión de la norma general para aplicación de esta ley se demorara.
+
+Considerando quinto: Que de conformidad con la modificación del artículo 9 de la referida Ley No.46-20, a partir de la Ley No.68-20, el plazo inicial para solicitar acogerse a los beneficios de dicho régimen tributario especial fue modificado para establecerlo en un total de ciento ochenta días, contados a partir de la vigencia de la referida ley, la cual, en virtud de lo dispuesto por el artículo 10 de la Ley No.68-20, se consideró a partir de la fecha de publicación de la norma general emitida por la DGII provista en el artículo 11.
+
+Considerando sexto: Que al tenor de lo anterior, es en fecha 13 de julio de 2020 cuando la Dirección General de Impuestos Internos (DGII), haciendo uso de su facultad de dictar, actualizar y derogar las normas generales de administración de los tributos, así como para interpretar administrativamente las leyes tributarias, en virtud de los artículos 34 y 35 de la Ley No.11-92, del 16 de mayo de 1992, que aprueba el Código Tributario dominicano, emitió la norma general No.04-2020 del 13 de julio de 2020, mediante la cual se disponían las formas, formularios, tratamientos contables y procedimientos que, inicialmente, aplicaban para que los contribuyentes solicitaran acogerse a la Ley No.46-20, dentro del plazo de ciento ochenta días contados a partir de la vigencia de la ley, según el precitado artículo 10 de la Ley No.68-20.
+
+Considerando séptimo: Que de conformidad con el párrafo II del artículo 9 modificado de la Ley No.46-20, también se dispuso que el plazo para efectuar el pago, ya sea de un pago único o pagos fraccionados, sería de trescientos sesenta y cinco días calendarios contados a partir de la entrada en vigencia de la ley objeto de incorporación.
+
+Considerando octavo: Que, a su vez, el párrafo III del artículo 9 modificado de la Ley No.46-20, dispuso que los contribuyentes que optaran por la modalidad de revalorización patrimonial deberán efectuar un pago único del impuesto especial y transitorio dentro del plazo indicado en el precitado párrafo II de dicho artículo, mientras que los que se acojan a las facilidades de pago establecidas en el artículo 8 de la ley, podrían fraccionar el pago en hasta doce cuotas, siempre que las mismas se encuentren dentro del período de vigencia de la citada ley.
+
+Considerando noveno: Que posteriormente la Ley No.222-20, del 7 de septiembre de 2020, también introdujo modificaciones a la Ley No.46-20, con la finalidad de establecer lo referente a la amnistía fiscal y otras variaciones consideradas en cuanto a la modalidad de facilidades de pago previstas por el artículo 8 de la citada ley y sus modificaciones.
+
+Considerando décimo: Que en virtud de lo anterior, en fecha siete 7 de octubre de 2020, la Dirección General de Impuestos Internos DGII tuvo a bien emitir la norma general No.052020 del 7 de octubre de 2020, para la aplicación de las disposiciones de la Ley No.46-20, y sus modificaciones, mediante la cual quedaron establecidas las formas, formularios, tratamientos contables, procedimientos y condiciones que deberán ser observados por los contribuyentes para poder acogerse y aplicar el régimen tributario especial con carácter transitorio de la citada ley, disponiendo en su artículo 3 que los interesados en acogerse a la ley tendrán un de plazo ciento ochenta días calendario computados a partir del 13 de julio de 2020, fecha de publicación de la derogada Norma General No.04-20, y especificando que el vencimiento de ese plazo para acogerse vence el 11 de enero de 2021, de conformidad con las condiciones de vigencia establecidas por el artículo 12 de la Ley No.46-20, y sus modificaciones.
+
+Considerando decimoprimero: Que la situación económica general del país ha sido apaleada por efectos de la pandemia del COVID-19, obligando a varios sectores del empresariado nacional a cerrar temporalmente sus negocios, recortar sus gastos y costos, resultando todo eso en una reducción del flujo de caja ordinario, e incidiendo directamente en la imposibilidad de dichos contribuyentes poder optar por acogerse a la Ley No.46-20 y poder honrar pagos a la Dirección General de Impuestos Internos (DGII) bajo la misma, haciendo uso de los beneficios y facilidades propuestas en dicho régimen tributario especial y transitorio.
+
+Considerando decimosegundo: Que continúa siendo interés del Estado crear las condiciones para que los contribuyentes en la República Dominicana, de manera voluntaria, puedan optar por transparentar todos sus bienes muebles e inmuebles, así como derechos, no declarados ante la Dirección General de Impuestos Internos (DGII), y por revalorizarlos para efectos fiscales según los precios del mercado, motivados a tales fines por un régimen tributario especial, con carácter transitorio, tal como han procurado hacerlo otras
+
+jurisdicciones, como mecanismos para facilitar la implementación de las disposiciones y medidas contra el Lavado de Activos y el Financiamiento del Terrorismo, así como de vigilancia y control efectivo de los entes supervisores de los sujetos obligados, incorporándose elementos de transparencia tributaria que permitan a la Administración obtener expeditamente información actualizada de la identidad de todas las personas físicas y jurídicas que operan en el país, y de los bienes que le pertenecen en el territorio nacional o en el exterior.
+
+Considerando decimotercero: Que es necesario continuar estimulando el aparato productivo nacional, adoptando medidas tributarias que fomenten la formalización de los contribuyentes, y la transparencia y actualización de sus registros contables otorgándole mayor seguridad jurídica a las fiscalizaciones que ejecuta la Dirección General de Impuestos Internos (DGII) y, a la vez, que se procure lograr el descongestionamiento de recursos tanto en sede administrativa, como en sede jurisdiccional, y de la mora en el conocimiento y conclusión de los mismos, lo cual se traduce en costos significativos tanto para los contribuyentes como la Administración Tributaria.
+
+Considerando decimocuarto: Que a efectos prácticos, dada la coyuntura de la pandemia del COVID-19, y de las medidas restrictivas que ha debido adoptarse, para los contribuyentes en sentido general, pues el plazo de ciento ochenta días contados a partir de la entrada en vigencia de la Ley No.46-20 y sus modificaciones, según las disposiciones de la Ley No.6820 y la Norma General No.05-20, se especificó, tendrían un vencimiento para el 11 de enero de 2021, resulta insuficiente para alcanzar proyecciones de recaudación esperadas y convenientes en tiempos de crisis, visto los beneficios y facilidades que otorga la ley, las cuales, a su vez, apoyarían y contribuirían al financiamiento de medidas adoptadas por el país para enfrentar la presente crisis sanitaria y económica provocada el COVID-19.
+
+Considerando decimoquinto: Que de igual modo, sobre las últimas modificaciones de que fue objeto la Ley No.46-20, especialmente las referentes a la amnistía fiscal y las variaciones para las facilidades de pago para deudas determinadas, no fue hasta el 7 de octubre de 2020 cuando la Dirección General de Impuestos Internos (DGII) emitió la Norma General No.0520 y sobre las formas, formularios y demás procedimientos aplicables a dichas modalidades de la ley, por demás, en tiempos en los que también la autoridad tributaria ha tenido que administrar ajustes de personal, tanto por causas administrativas, como debido a la situación sanitaria que atraviesa el país.
+
+Considerando decimosexto: Que en el contexto actual, y por todo lo antes expuesto, es imprescindible ampliar los plazos para acogerse a los beneficios y facilidades de la ley y, en consecuencia, para efectuar el pago al tenor de la misma, con el propósito de continuar ofreciendo al contribuyente la posibilidad de optar por estas medidas y honrar los pagos que apliquen frente a la Dirección General de Impuestos Internos (DGII), colaborando así también con la recuperación del impacto sufrido por los contribuyentes en sentido general, a causa de la pandemia del COVID-19 y motivando a que regularicen su situación fiscal, según la efectiva capacidad económica y contributiva de los contribuyentes.
+
+Considerando decimoséptimo: Que la aprobación de la Ley No.46-20 fundamentó su exposición de motivos en la necesidad de establecer un mecanismo de implementación que facilite la aplicación de la Ley No.155-17, del 1.o de junio de 2017, contra el Lavado de Activos y el Financiamiento del Terrorismo, la vigilancia y control efectivo de los entes supervisores de los sujetos obligados, la incorporación de los elementos de transparencia que permiten a la Administración Tributaria obtener expeditamente información actualizada de las personas físicas y jurídicas que operan en el país, así como de los bienes que le pertenecen en el territorio nacional o en el exterior y crear las condiciones para que los contribuyentes en la República Dominicana puedan voluntariamente transparentar todos sus bienes muebles e inmuebles no declarados ante la Dirección General de Impuestos Internos (DGII), así como revalorizarlos conforme a los precios actuales de mercado, a través de un régimen tributario especial con carácter transitorio.
+
+Considerando decimoctavo: Que en vista de que la Ley No.46-20, sobre Transparencia y Revalorización Patrimonial, del 19 de febrero de 2020 arribó a su término de vigencia el 11 de enero de 2021, no obstante a las limitaciones a que se vieron expuestos los contribuyentes para beneficiarse de la referida ley, así como las autoridades de la Dirección General de Impuestos Internos para su aplicación, se hace necesario reincorporar la ley que ha perdido su vigencia, y sus modificaciones, garanticen el cumplimiento de su objeto.
+
+VISTA: La Constitución de la República.
+
+VISTA: La Ley No.11-92, del 16 de mayo de 1992, que instituye el Código Tributario de la República Dominicana, y sus modificaciones, así como sus reglamentos de aplicación.
+
+VISTA: La Ley No.107-13, del 6 de agosto de 2013, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.
+
+VISTA: La Ley No.155-17, del 1.o de junio de 2017, contra el Lavado de Activos y el Financiamiento del Terrorismo.
+
+VISTA: La Ley No.46-20, del 19 de febrero de 2020, de Transparencia y Revalorización Patrimonial.
+
+VISTA: La Ley No.68-20, del 23 de junio de 2020, que modifica la Ley No.506-19, del 20 de diciembre de 2019, que aprueba el Presupuesto General del Estado para el año 2020.
+
+VISTA: La Ley No.222-20, del 7 de septiembre de 2020, que modifica la Ley No.506-19, del 20 de diciembre de 2019, de Presupuesto General del Estado para el año fiscal 2020.
+
+VISTA: La Resolución del Congreso Nacional No.2-21, del 7 de enero de 2021, que autoriza al presidente de la República a prorrogar por 45 días el estado de emergencia.
+
+VISTO: El Decreto No.6-21, del 8 de enero de 2021, que se prorroga por un período de 45 días el estado de emergencia declarado en el territorio nacional.
+
+HA DADO LA SIGUIENTE LEY:
+
+CAPÍTULO I
+
+DEL OBJETO, ÁMBITO DE APLICACIÓN, REINCORPORACIÒN Y ALCANCE
