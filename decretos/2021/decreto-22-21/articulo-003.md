@@ -1,0 +1,9 @@
+ARTÍCULO 3. El servicio jurídico que prestará el equipo de abogados se proveerá con una estructura operativa, organizada por área de especialización, que permita dar seguimiento metódico a su desempeño; en consecuencia, se designa al señor Jorge Luis Polanco Rodríguez como coordinador general del equipo de abogados y a los señores José Luís Taveras, Claudia Álvarez Troncoso, Manuel Conde Cabrera, Rafael Rivas Solano y Fernando P. Henríquez como coordinadores de equipos.
+
+PÁRRAFO I. El Poder Ejecutivo delega poder en la Consultoria Jurídica del Poder Ejecutivo para que pueda dejar sin efecto -si lo entendiese necesario para los mejores fines del procesoa los abogados designados como coordinadores, así como para contratar a quienes les sustituyan en tales funciones, en los mismos términos expresados en el presente decreto.
+
+PÁRRAFO II. Se otorga mandato expreso al equipo de coordinadores al que se refiere el presente artículo, para que representen al Estado dominicano en los procesos judiciales y acciones legales de diversa naturaleza que sean identificadas como necesarias para recuperar bienes, fondos y valores distraídos del patrimonio público bajo cualquier modalidad operativa, ya sea por sustracción, incumplimiento, desviación, así como por la comisión de infracciones o ilícitos penales: omisión, negligencia, imprudencia o cualquier violación a las leyes.
+
+PÁRRAFO III. Los coordinadores estarán facultados para hacerse representar por cualquiera de los miembros de su equipo, en ocasión de la ejecución del mandato que establece el párrafo I del presente artículo.
+
+PÁRRAFO IV. Los coordinadores deberán ejecutar su mandato en coordinación con la Consultoria Jurídica del Poder Ejecutivo, a la cual deberán remitir un informe trimestral, o cuantos fuesen requeridos por la Consultoria Jurídica del Poder Ejecutivo, del curso de los procedimientos y acciones que interpongan.
