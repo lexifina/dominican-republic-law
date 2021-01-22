@@ -1,0 +1,3 @@
+ARTÍCULO 4. Aplicación en el ámbito estadístico. La Clasificación Nacional de Actividades Económicas 2019 (CNAE-2019) deberá ser utilizada de manera obligatoria por todas las entidades públicas y privadas que produzcan y reporten estadísticas, identificando la actividad económica principal de la unidad productiva a través de la correcta asignación del código de la CNAE-2019.
+
+PÁRRAFO ÚNICO. Las instituciones del Sistema Estadístico Nacional (SEN) no podrán hacer modificaciones en los códigos ni en las denominaciones de las categorías que componen la estructura de la CNAE 2019, las cuales comprenden los cinco dígitos. Dichas instituciones podrán abrir la clasificación a partir del sexto dígito para usos institucionales específicos de manera interna.
