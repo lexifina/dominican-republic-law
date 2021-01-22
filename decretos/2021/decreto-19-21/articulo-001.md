@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto la aprobación y establecimiento de la Clasificación Nacional de Educación y Formación 2019, denominada en lo sucesivo CNEF-2019, que se insertan al presente decreto como anexos 1, 2 y 3, del cual forman parte.
