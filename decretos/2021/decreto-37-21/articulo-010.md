@@ -1,0 +1,1 @@
+ARTÍCULO 10. Regulación de lugares destinados a la celebración de actividades religiosas. Se dispone que podrán celebrarse tres veces por semana las actividades de las diferentes iglesias y otras denominaciones religiosas, en estricto cumplimiento de los protocolos sanitarios vigentes y sin exceder el 60% de la capacidad total de sus instalaciones.
