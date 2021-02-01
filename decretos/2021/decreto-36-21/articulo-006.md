@@ -1,0 +1,1 @@
+ARTICULO 6. La Dirección General de Contrataciones Públicas creará un Comité Nacional de Oficiales de Cumplimiento Público que agrupará a los Oficiales de Cumplimiento Público de todos los órganos y entes de la Administración Pública, y cuyas atribuciones, rol y perfil serán definidos por la DGCP en su calidad de Coordinadora Nacional del Comité.
