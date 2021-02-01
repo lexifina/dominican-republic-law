@@ -1,0 +1,1 @@
+ARTICULO 4. Horario del toque de queda. Se establece el toque de queda en el territorio nacional de lunes a viernes desde las 7:00 p.m. hasta las 5:00 a.m. y los sábados y domingos desde las 5:00 p.m. hasta las 5:00 a.m.
