@@ -1,0 +1,1 @@
+ARTICULO 10. La implementación del Programa de Cumplimiento Regulatorio implicará la promoción de estándares mínimos de cumplimiento para todos los actores del Sistema Nacional de Contratación Pública, incluyendo también a los proveedores, a fin de garantizar la mayor efectividad del mismo.
