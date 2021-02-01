@@ -1,0 +1,3 @@
+ARTICULO 7. La Dirección General de Contrataciones Públicas (DGCP), como Coordinadora Nacional del Comité Nacional de Oficiales de Cumplimiento Público, tendrá la responsabilidad de designar el equipo técnico que apoyará, coordinará y medirá la implementación y ejecución del Programa de Cumplimiento Regulatorio, y supervisará la creación de la figura del Oficial de Cumplimiento Público.
+
+PARRAFO. La designación del Oficial de Cumplimiento Público será definida mediante resolución de la Dirección General de Contrataciones Públicas, que contemplará los requisitos y procedimientos a tales fines, garantizando la autonomía y profesionalización necesaria para su desempeño.
