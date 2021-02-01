@@ -1,0 +1,1 @@
+Artículo 3. Partes del fideicomiso. Serán partes del Fideicomiso PROPARQUES el Estado dominicano, que actuará a través del Centro de Desarrollo y Competitividad Industrial (PROINDUSTRIA) en calidad de Fideicomitente y Fideicomisario, y Fiduciaria Reservas, S. A., que actuará como La Fiduciaria.
