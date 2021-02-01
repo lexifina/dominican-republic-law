@@ -1,0 +1,1 @@
+ARTICULO 3. Se instruye a la Dirección General de Contrataciones Públicas (DGCP) para que proceda con el desarrollo e implementación del Programa de Cumplimiento Regulatorio en las Contrataciones Públicas de Bienes, Servicios y Obras en todas las instituciones sujetas al ámbito de aplicación de la Ley núm. 340-06 y su modificación.
