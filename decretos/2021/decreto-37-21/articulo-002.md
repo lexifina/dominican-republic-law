@@ -1,0 +1,1 @@
+ARTICULO 2. Vigencia de las medidas dispuestas en el presente decreto. Todas las medidas dispuestas en el presente decreto entrarán en vigor a partir del miércoles 27 de enero y hasta el lunes 8 de febrero del año en curso, ambos inclusive, en cuyo momento las autoridades revisarán dichas medidas.
