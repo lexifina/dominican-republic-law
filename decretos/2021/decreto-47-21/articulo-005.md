@@ -1,0 +1,3 @@
+Artículo 5. Instrucciones a instituciones gubernamentales. Se otorga Poder Especial al director del Centro de Desarrollo y Competitividad Industrial (PROINDUSTRIA) para que realice los actos necesarios, en los términos de las disposiciones legales aplicables para constituir el fideicomiso PROPARQUES objeto del presente decreto, lo cual incluye negociar, convenir y suscribir el contrato constitutivo del fideicomiso con Fiduciaria Reservas, S. A.
+
+Párrafo. Se instruye a todas las instituciones gubernamentales competentes, a través de sus dependencias, a realizar todos los trámites correspondientes para transferir los bienes y derechos afectos al fideicomiso PROPARQUES en cumplimiento de las normas legales aplicables.
