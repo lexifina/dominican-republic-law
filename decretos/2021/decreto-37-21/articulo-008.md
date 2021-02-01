@@ -1,0 +1,1 @@
+ARTÍCULO 8. Regulación de lugares dedicados a prácticas deportivas y ejercicio físico. Se dispone que los lugares dedicados a prácticas deportivas y ejercicio físico, tales como gimnasios, podrán recibir clientes en sus instalaciones hasta el 60% de su capacidad total, en estricto cumplimiento de los protocolos sanitarios vigentes.
