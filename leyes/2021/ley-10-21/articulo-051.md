@@ -1,0 +1,3 @@
+Artículo 51.- Adición del artículo 9.4.- Se agrega el artículo 9.4 a la Ley No.41-08, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública, para que en lo adelante diga lo siguiente:
+
+Artículo 9.4.- El Viceministerio de Servicios Públicos tiene la atribución de liderar los procedimientos de reforma y modernización en las instituciones del Estado, a través de la aplicación de políticas de monitoreo de la calidad de los servicios públicos y desarrollando actividades relativas al análisis y rediseño de los procesos, la simplificación de los trámites y la mejora en la prestación de servicios públicos, a fin de eficientizar la gestión pública e incrementar la satisfacción del ciudadano.
