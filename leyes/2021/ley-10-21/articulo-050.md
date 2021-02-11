@@ -1,0 +1,3 @@
+Artículo 50.- Adición del artículo 9.3.- Se agrega el artículo 9.3 a la Ley No.41-08, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública, para que en lo adelante diga lo siguiente:
+
+Artículo 9.3.- El Viceministerio de Evaluación del Desempeño Institucional tiene la atribución de coadyuvar el proceso de modernización y fortalecimiento de la Administración Pública, a través de la promoción e implantación de modelos orientados a elevar la calidad, eficacia y eficiencia de la gestión, la evaluación del desempeño institucional y el reconocimiento de las buenas prácticas de los organismos del sector público, en procura de la satisfacción de los ciudadanos.
