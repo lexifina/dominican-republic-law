@@ -1,0 +1,3 @@
+ARTICULO 2. Se modifica el artículo 2 del Decreto núm. 279-04, que crea el Cuerpo Especializado de Control de Combustibles (CECCOM), del 5 de abril de 2004, para que en lo adelante se lea de la siguiente manera:
+
+“Artículo 2. Para la consecución de sus fines, la Dirección del Cuerpo Especializado de Control de Combustibles y Comercio de Mercancías (CECCOM) desarrollará sus acciones, en los casos que corresponda, en coordinación con las instancias responsables del Ministerio de Industria, Comercio y Mipymes (MICM), del Ministerio de Defensa y del Ministerio de Salud Pública y Asistencia Social (MISPAS), y cualquier otro órgano competente que fiscalice mercancías reguladas, según aplique.”
