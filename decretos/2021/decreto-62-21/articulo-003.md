@@ -1,0 +1,1 @@
+Artículo 3. Se instruye a todos los órganos y entes de la Administración Pública para que, dentro de sus facultades y funciones, asistan a la Dirección General de Proyectos Estratégicos y Especiales de la Presidencia de la República (PROPEEP) en la ejecución del presente decreto.
