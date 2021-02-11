@@ -1,0 +1,3 @@
+Artículo 49.- Adición del artículo 9.2.- Se agrega el artículo 9.2 a la Ley No.41-08, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública, para que en lo adelante diga lo siguiente:
+
+Artículo 9.2.- El Viceministerio de Fortalecimiento Institucional tiene la atribución de liderar el desarrollo de las capacidades institucionales del gobierno central, instituciones descentralizadas y autónomas del Estado, del Distrito Nacional, municipios y distritos municipales, en lo concerniente al análisis y diseño de sus estructuras organizativas, diagnósticos institucionales, así como sobre la macroestructura del Estado, elevando los niveles de eficiencia en la gestión y el cambio de la cultura organizacional.
