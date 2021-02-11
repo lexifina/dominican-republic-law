@@ -1,0 +1,1 @@
+ARTÍCULO 4. La comisión deberá terminar la primera etapa de los trabajos que le han sido encomendados mediante el presente decreto antes del 28 de agosto de 2022, fecha en la cual culminarán los actos conmemorativos del 75 aniversario del Palacio Nacional.
