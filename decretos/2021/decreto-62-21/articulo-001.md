@@ -1,0 +1,1 @@
+Artículo 1. Se declara de interés nacional la intervención para la remediación y construcción de estaciones de transferencias de los vertederos a cielo abierto de Santo Domingo Este, Punta Cana, Puerto Plata, Haina, Las Terrenas, Nagua, Higüey y Samaná.
