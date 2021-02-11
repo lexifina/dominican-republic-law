@@ -1,0 +1,1 @@
+ARTÍCULO 2. La dirección de la OGTIC desarrollará sus funciones bajo la dependencia jerárquica del ministro de Administración Pública, de acuerdo a lo que dicta el ordenamiento jurídico de la Administración Pública.

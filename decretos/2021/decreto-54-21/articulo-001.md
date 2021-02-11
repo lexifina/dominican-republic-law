@@ -1,0 +1,1 @@
+ARTÍCULO 1. La Oficina Presidencial de Tecnología de la Información y la Comunicación (OPTIC) será una dependencia desconcentrada del Ministerio de Administración Pública (MAP) y será denominada Oficina Gubernamental de Tecnología de la Información y la Comunicación (OGTIC).
