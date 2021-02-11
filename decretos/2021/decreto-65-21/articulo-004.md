@@ -1,0 +1,1 @@
+Artículo 4. El Gabinete sesionará previa convocatoria de forma ordinaria con la finalidad de alcanzar las metas trazadas para el desarrollo del sector agropecuario y la alimentación del pueblo dominicano.
