@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se instruye al ministro de Administración Pública, al director de la OGTIC, al director general de Presupuesto y al contralor general de la República, a tomar las previsiones de lugar y desarrollar todas las acciones técnicas y administrativas pertinentes para materializar dicho traspaso dentro del plazo de seis (6) meses.
