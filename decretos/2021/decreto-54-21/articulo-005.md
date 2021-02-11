@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se instruye al ministro de Administración Pública para que se incluya a la OGTIC en el proyecto de ley de Ministerios que está elaborando, con el estatus de ente descentralizado del Estado, adscrito al Ministerio de Administración Pública, de acuerdo con lo que disponen los artículos 41, 50, 52 y 53 de la Ley Orgánica de la Administración Pública, núm. 247-12.
