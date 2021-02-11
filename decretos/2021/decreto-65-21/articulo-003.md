@@ -1,0 +1,3 @@
+Artículo 3. El Gabinete Agropecuario estará presidido por el presidente de la República e integrado por las siguientes instituciones:
+
+a) Ministerio de Agricultura, cuyo titular fungirá como director ejecutivo. b) Ministerio de Economía, Planificación y Desarrollo. c) Instituto Agrario Dominicano (IAD). d) Instituto Nacional de Recursos Hidráulicos (INDRHI). e) Banco Agrícola de la República Dominicana (BAGRICOLA). f) Instituto Nacional de Estabilización de Precios (INESPRE). g) Dirección General de Ganadería (DIGEGA). h) Centro de Exportación e Inversión de la República Dominicana (CEIRD). i) El asesor agropecuario del Poder Ejecutivo.
