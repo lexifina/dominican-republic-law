@@ -1,0 +1,1 @@
+ARTÍCULO 1. Vigencia de las medidas dispuestas en el Decreto núm. 37-21. Se mantienen vigentes todas las medidas dispuestas en el Decreto núm. 37-21, del 22 de enero de 2021, a partir del martes 9 de febrero y hasta el lunes 22 de febrero del año en curso, ambos inclusive, en cuyo momento las autoridades revisarán dichas medidas.
