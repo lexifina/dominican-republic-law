@@ -1,0 +1,1 @@
+Artículo 1. Se crea el Gabinete Agropecuario como un organismo multisectorial y participativo, con el objeto de proponer y trazar políticas agropecuarias consensuadas, para estimular el desarrollo del sector agropecuario nacional, y garantizar la seguridad alimentaria y nutricional de la población dominicana.
