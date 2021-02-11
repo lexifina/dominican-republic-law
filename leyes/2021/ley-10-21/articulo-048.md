@@ -1,0 +1,751 @@
+Artículo 48.- El Ministerio de la Juventud queda integrado por:
+
+a) Un Ministro o Ministra.
+
+b) Un Viceministerio Técnico y de Planificación.
+
+c) Un Viceministerio Administrativo y Financiero.
+
+d) Un Viceministerio de Desarrollo de Programas.
+
+e) Un Viceministerio de Extensión Regional.
+
+f) Un Viceministerio de Emprendimiento.
+
+g) Un Viceministerio de Políticas Públicas.
+
+Párrafo.- La estructura, organigrama técnico y administrativo del ministerio serán establecidos en el reglamento de esta ley, con la asesoría del Ministerio de Administración Pública.
+
+Artículo 20.- Adición del artículo 48.1. Se agrega el artículo 48.1, a la Ley No.49-00, del 26 de julio de 2000, que crea la Secretaría de Estado de la Juventud, que dice lo siguiente:
+
+Artículo 48.1.- El Viceministerio Técnico y de Planificación tiene las siguientes atribuciones:
+
+a) Formular, en base a las políticas definidas por el ministro, las normas, instructivos, procedimientos y metodologías establecidas por el Ministerio de Economía, Planificación y Desarrollo y en coordinación con las demás unidades organizativas, los planes estratégicos institucionales.
+
+b) Suministrar en tiempo y forma las informaciones que requieran otros organismos gubernamentales, tales como el Ministerio de Economía, Planificación y Desarrollo para el correcto cumplimiento de sus funciones, conforme a las normativas establecidas, así como cumplir con las resoluciones, decretos e instrucciones que emanen de los mismos.
+
+c) Establecer y mantener las relaciones interinstitucionales que pueda tener el ministerio con la intención de cumplir con la misión y por consiguiente las metas planteadas en nuestros planes.
+
+d) Formular proyectos que surjan como resultado de las relaciones de la institución, con otros organismos nacionales e internacionales.
+
+e) Supervisar y evaluar el impacto logrado en el cumplimiento de las políticas y planes institucionales a través de la ejecución de los programas y proyectos.
+
+f) Coordinar y supervisar las funciones relativas al desarrollo organizacional, estadísticas, presupuesto, planes y programas.
+
+g) Realizar cualquier otra función afín o complementaria que le sea asignada por su superior inmediato.
+
+Artículo 21.- Adición del artículo 48.2. Se agrega el artículo 48.2, a la Ley No.49-00, del 26 de julio de 2000, que crea la Secretaría de Estado de la Juventud, que dice:
+
+Artículo 48.2.- El Viceministerio Administrativo y Financiero tiene las siguientes atribuciones:
+
+a) Asesorar a la Administración General en todo lo relativo a asuntos financieros, incluyendo la formulación del presupuesto.
+
+b) Aprobar conjuntamente con la Administración General, los compromisos y libramientos correspondientes a los recursos presupuestarios, fondos reponibles y recursos extrapresupuestarios.
+
+c) Realizar cualquier otra función afín o complementaria que le sea asignada por su superior inmediato.
+
+Artículo 22.- Adición del artículo 48.3. Se agrega el artículo 48.3, a la Ley No.49-00, del 26 de julio de 2000, que crea la Secretaría de Estado de la Juventud, que dirá:
+
+Artículo 48.3.- El Viceministerio de Desarrollo de Programas tiene las siguientes atribuciones:
+
+a) Dirigir y coordinar la implementación del programa de subvención económica a las asociaciones de estudiantes universitarios registrados en cada municipio del país.
+
+b) Dirigir el programa de ayuda directa del Ministerio de la Juventud destinado a jóvenes universitarios de escasos recursos. Ser enlace con las universidades e instituciones académicas del país y del exterior.
+
+c) Practicar estudios socioeconómicos a los solicitantes de beca para determinar que realmente tienen necesidad de ella.
+
+d) Mantener información actualizada sobre convenios de becas entre las distintas universidades del país, así como extranjeras.
+
+e) Realizar cualquier otra función afín o complementaria que le sea asignada por su superior inmediato.
+
+Artículo 23.- Adición del artículo 48.4. Se agrega el artículo 48.4, a la Ley No.49-00, del 26 de julio de 2000, que crea la Secretaría de Estado de la Juventud, que dice:
+
+Artículo 48.4.- El Viceministerio de Extensión Regional tiene las siguientes atribuciones:
+
+a) Dar seguimiento al proceso de aplicación de las políticas públicas de juventud por parte de cada uno de los directores y supervisores provinciales en todo el país.
+
+b) Supervisa y coordina las labores de la Dirección de Extensión Regional.
+
+c) Coordinar el proceso de recepción de documentos para la ejecución de programas de ayuda a jóvenes meritorios y/o necesitados (becas, ayudas directas y otras) en cada una de las provincias y municipios donde el ministerio ha concertado acuerdos con las direcciones de los centros de estudios.
+
+d) Dar seguimiento a los diversos programas de formación a través de seminarios, cursos, talleres en el país y el extranjero, para aquellos jóvenes meritorios beneficiarios en sus comunidades, procurando que los conocimientos adquiridos sean puestos al servicio del desarrollo de la comunidad a la que representan.
+
+Artículo 24.- Adición del artículo 48.5. Se agrega el artículo 48.5, a la Ley No.49-00, del 26 de julio de 2000, que crea la Secretaría de Estado de la Juventud, que dice:
+
+Artículo 48.5.- El Viceministerio de Emprendimiento tiene las siguientes atribuciones.
+
+a) Contribuir al desarrollo de iniciativas en favor del emprendimiento de los y las jóvenes dominicanas dentro del ámbito económico, social, político y cultural, colaborando al desarrollo de su entorno;
+
+b) Promover el acceso de los y las jóvenes dominicanas al mercado laboral mediante mecanismos que garanticen un empleo digno y decente;
+
+c) Brindar orientación al acceso a micro financiamiento y facilitar asesorías que permitan desarrollar ideas y planes de negocios que inserten a la juventud dominicana en las actividades productivas;
+
+d) Velar por la ejecución de iniciativas desarrolladas por los jóvenes emprendedores para su desarrollo empresarial, enfocado en sostenibilidad.
+
+Artículo 25.- Adición del artículo 48.6. Se agrega el artículo 48.6, a la Ley No.49-00, del 26 de julio de 2000, que crea la Secretaría de Estado de la Juventud, que dice:
+
+Artículo 48.6.- El Viceministerio de Políticas Públicas tiene las siguientes atribuciones:
+
+a) Diseñar, formular y supervisar la ejecución de políticas públicas para el apoyo de iniciativas en favor del desarrollo integral de los y las jóvenes dominicanas dentro del ámbito económico, social y político, que permita espacios más inclusivos y equitativos con la finalidad de contribuir a la realización de los proyectos de vida de la población objetiva.
+
+b) Proponer, planificar, diseñar y coordinar políticas que sirvan de directrices para la formulación de un marco jurídico a favor de la satisfacción de las necesidades de la juventud dominicana.
+
+c) Encabezar la formulación, adopción y seguimiento de las políticas públicas desarrolladas por el ministerio dirigidas a fortalecer las relaciones interinstitucionales a nivel territorial, así como aquellas políticas dirigidas a consolidar las relaciones con el orden público interno y la convivencia ciudadana.
+
+d) Ser ente asesor del ministerio en la función de enlace, comunicación y coordinación entre las demás entidades públicas del país, entidades del Gobierno Central y descentralizado, y los entes territoriales y sus entidades descentralizadas.
+
+TÍTULO VI
+
+DE LA MODIFICACIÓN DE LA LEY 139-01, QUE CREA EL SISTEMA NACIONAL DE EDUCACIÓN SUPERIOR, CIENCIA Y TECNOLOGÍA Y LA
+
+SECRETARÍA DE ESTADO DE EDUCACIÓN SUPERIOR, CIENCIA Y TECNOLOGÍA
+
+Artículo 26.- Modificación de la Ley No.139-01. Se modifica el artículo 36 de la Ley No.139-01, del 13 de agosto de 2001, que crea el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, para que en lo adelante se lea de la manera siguiente:
+
+Art. 36.- El Ministerio de Educación Superior, Ciencia y Tecnología tendrá la estructura siguiente:
+
+a) Un órgano superior: el Consejo Nacional de Educación Superior, Ciencia y Tecnología será el máximo organismo de gobierno del sistema y podrá establecer tantas subcomisiones de trabajo como considere relevantes entre otras, se constituirán las siguientes subcomisiones:
+
+1) Una Subcomisión Nacional de Educación Superior, y
+
+2) Una Subcomisión Nacional de Ciencia y Tecnología.
+
+El Consejo Nacional de Educación Superior, Ciencia y Tecnología reglamentará todo lo concerniente al funcionamiento y objetivos de estas subcomisiones.
+
+a) Un órgano ejecutivo constituido por:
+
+1) El Ministro de Educación Superior, Ciencia y Tecnología.
+
+2) Un Viceministerio de Educación Superior.
+
+3) Un Viceministerio de Ciencia y Tecnología.
+
+4) Un Viceministerio Administrativo Financiero.
+
+5) Un Viceministerio de Relaciones Internacionales.
+
+6) Un Viceministerio de Evaluación y Acreditación de las Instituciones de Educación Superior.
+
+7) Un Viceministerio de Extensión.
+
+Artículo 27.- Adición artículo 39.1 a la Ley No.139-01. Se adiciona el artículo 39.1 a la Ley No.139-01, del 13 de agosto de 2001, que crea el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, que dice lo siguiente:
+
+Art. 39.1.- Son atribuciones del Viceministerio de Educación Superior las siguientes:
+
+a) Promover y supervisar el cumplimiento de las normas legales y procedimentales que regulan el subsistema de la educación superior dominicana.
+
+b) Ejecutar las políticas y las disposiciones del CONESCyT y del (de la) ministro (a), referentes a educación superior.
+
+c) Supervisar las funciones que aseguren el cumplimiento de los programas y el alcance de la calidad de la educación superior y la fe pública de los títulos y grados que se otorgan.
+
+d) Promover la producción, transferencia, acceso, difusión y aplicación del conocimiento científico, técnico, humanista y artístico del más alto nivel que se produzca en el subsistema de educación superior.
+
+e) Promover la equidad en la distribución de los beneficios que resulten del proceso de producción y transferencia del conocimiento, entre todos los sectores sociales, en el marco de los valores esenciales que sustenta la sociedad dominicana.
+
+f) Coordinar y ejecutar el desarrollo de las actividades del Viceministerio de Educación Superior, en particular, el desarrollo de programas y proyectos de fomento de la educación superior, el mantenimiento actualizado de los registros, la legalización de los documentos, títulos y grados académicos, la planificación y realización de estudios en el ámbito de su responsabilidad y los procesos de orientación, selección y asuntos estudiantiles.
+
+g) Participar en la Formulación de los lineamientos de políticas sobre educación superior, que orienten y faciliten la formulación de los planes de desarrollo del viceministerio, de las instituciones y de los programas de superación académica, así como el plan operativo del viceministerio en función del plan estratégico institucional, y los estándares y niveles de desempeño con sus correspondientes indicadores para su evaluación posterior, asegurando su vínculo con los planes nacionales de desarrollo económico y social.
+
+h) Formular el anteproyecto del presupuesto anual de ingresos y gastos, y elaborar la memoria anual correspondiente al viceministerio.
+
+i) Velar por el cumplimiento del Reglamento de Carrera Académica, que rige en el Subsistema de Educación Superior.
+
+j) Evaluar los proyectos de planes de estudios y programas presentados por las instituciones de educación superior reconocidas o en proceso de reconocimiento para recomendarle al CONESCyT, las medidas pertinentes y darles seguimiento.
+
+k) Supervisar la ejecución de los planes y programas de las instituciones de educación superior, encaminados a la titulación, perfeccionamiento, actualización y habilitación docente.
+
+l) Participar en el seguimiento y evaluación de las IES.
+
+m) Promover la equidad en el acceso y la permanencia en el subsistema de educación superior, basados en el mérito y en el apoyo a todos los sectores sociales sin discriminación religiosa, racial, de género o de condición económica.
+
+n) Promover, entre las instituciones de educación superior, programas de intercambios, investigación e innovación y de difusión de la cultura y el conocimiento científico, a través de la producción editorial y de otros medios de difusión.
+
+Artículo 28.- Adición artículo 39.2 a la Ley No.139-01. Se adiciona el artículo 39.2 a la Ley No.139-01, del 13 de agosto de 2001, que crea el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, que dice lo siguiente:
+
+Art. 39.2.- Son atribuciones del Viceministerio de Ciencia y Tecnología las siguientes:
+
+a) Participar en el diseño de políticas de ciencia y tecnología del Ministerio.
+
+b) Ejecutar las disposiciones del CONESCyT y del (de la) ministro (a) referentes a la ciencia, la tecnología y la innovación.
+
+c) Propiciar que la labor de creación, incorporación de conocimientos y transferencia tecnológica, sea relevante a las necesidades y objetivos del desarrollo social y económico de la sociedad dominicana.
+
+d) Asegurar la transferencia de los conocimientos y tecnologías desarrollados o adaptados por las instituciones del Sistema Nacional de Educación Superior, Ciencia y Tecnología, hacia las instituciones y empresas de la sociedad responsables de la producción de bienes y servicios, así como a las demás instituciones públicas y a la sociedad en general.
+
+e) Poner a disposición y difundir en el seno de la sociedad los conocimientos y valores acumulados y disponibles en las instituciones del Sistema de Educación Superior, Ciencia y Tecnología.
+
+f) Propiciar el cumplimiento de la función de creación, incorporación y transferencia de conocimientos del Sistema de Educación Superior, Ciencia y Tecnología asegurando los recursos necesarios para este fin.
+
+g) Participar en la supervisión del funcionamiento del Sistema de Ciencia, Tecnología e Innovación y velar por el cumplimiento de la ley, de las normas y reglamentos que la complementen.
+
+h) Promover actividades orientadas al desarrollo de programas y proyectos de fomento del sector científico tecnológico, el mantenimiento actualizado de los registros e información sobre proyectos de ciencia, tecnología e innovación.
+
+i) Diseñar las pautas y lineamientos de políticas que estimulen la producción del conocimiento, el entrenamiento científico y técnico, la diseminación de la ciencia y la tecnología, su transferencia y absorción por el sector productivo y la sociedad en general en función de sus demandas reales.
+
+j) Promover la definición de las áreas prioritarias para el ámbito científico tecnológico y de innovación de acuerdo a los planes de desarrollo del país.
+
+k) Coordinar el diseño de la propuesta del plan estratégico para la ciencia, la tecnología y la innovación, la planificación anual, y los estándares y niveles de desempeño con sus correspondientes indicadores para su evaluación posterior, de acuerdo a criterios internacionales en el campo de la ciencia y la tecnología.
+
+l) Promover la política de desarrollo científico, tecnológico y de innovación con la política de desarrollo económico y social.
+
+m) Promover la innovación, la investigación científica y el desarrollo tecnológico de organismos públicos y privados, patrocinando programas integrados en función de los grandes problemas nacionales y vigilando que estén dentro de los lineamientos de las políticas de desarrollo científico y tecnológico y las prioridades formuladas por el Consejo Nacional de Educación Superior, Ciencia y Tecnología.
+
+n) Fomentar el criterio de pertinencia de los programas de investigación promoviendo que la investigación que realizan las instituciones de educación superior, ciencia y tecnología se correspondan con las necesidades de la sociedad y del sector productivo dentro de los lineamientos de las políticas y prioridades establecidas por el Consejo y el Gobierno.
+
+o) Colaborar para que los programas de becas se orienten a la formación de investigadores o actividades de investigación, tanto en el país como en el extranjero, dando apoyo técnico a los jóvenes que deseen seguir la carrera de la investigación, a los investigadores para sus trabajos y perfeccionamiento y a las entidades de investigación y desarrollo tecnológico.
+
+p) Promover el fortalecimiento y la articulación del subsistema científico, tecnológico y de innovación en el país y la creación de redes de oferta y demanda de ciencia, tecnología e innovación con el sector social y productivo, en especial en áreas prioritarias.
+
+q) Fomentar la formación de consorcios para proyectos de innovación o transferencia tecnológica en productos y servicios.
+
+r) Promover la actualización tecnológica del país mediante la generación de redes intersectoriales y bases de información (Sistema de Alerta del Conocimiento), la intercomunicación entre grupos de investigadores, innovadores y expertos (comunidades virtuales) y el uso de nuevas tecnologías de la información y las comunicaciones (aulas tecnológicas, bibliotecas virtuales, redes de alta velocidad) para la generación, intercambio, difusión y aplicación del conocimiento y la innovación.
+
+Artículo 29.- Adición artículo 39.3 a la Ley No.139-01. Se adiciona el artículo 39.3 a la Ley No.139-01, del 13 de agosto de 2001, que crea el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, que dice lo siguiente:
+
+Art. 39.3.- Son atribuciones del Viceministerio Administrativo Financiero las siguientes:
+
+a) Apoyar la gestión institucional en los aspectos administrativos y financieros.
+
+b) Proveer los servicios de apoyo presupuestario, contable y proporcionar los servicios generales que requiere el ministerio para su funcionamiento, de acuerdo a las normas legales y reglamentarias vigentes.
+
+c) Coordinar, conjuntamente con la Dirección de Planificación y Desarrollo, la formulación del presupuesto anual, sus modificaciones, reajustes y su ejecución.
+
+d) Ejecutar la gestión de compras y contrataciones de bienes y servicios y garantizar que la misma se realice conforme a las normas, lineamientos y procedimientos establecidos.
+
+e) Coordinar la preparación del Programa Operativo Anual del área administrativa financiera y diseñar los criterios y procedimientos que guíen la administración financiera.
+
+f) Elaborar el programa anual de adquisiciones y el proceso de requisición, recepción, almacenaje y suministro de los recursos materiales.
+
+g) Aprobar en el Sistema Integrado de Gestión Financiera todas las transacciones económicas y movimientos contables, de acuerdo con las normas legales emanadas por los órganos rectores.
+
+h) Ejecutar las políticas y lineamientos que emita el ministerio para la administración de los recursos.
+
+i) Ejecutar los actos vinculados con la gestión administrativa, financiera y patrimonial requeridos para el funcionamiento del ministerio.
+
+j) Diseñar y ejecutar los sistemas de contabilidad y control presupuestario para la racionalización y control de los recursos financieros asignados al MESCyT, manteniéndolos actualizados.
+
+k) Diseñar y ejecutar programas de mantenimiento preventivo y correctivo que se realice para las instalaciones y equipos de la dependencia, vigilando su cumplimiento.
+
+l) Evaluar la eficiencia y eficacia en el uso de los recursos materiales y financieros conjuntamente con el Director de Planificación y Desarrollo y proponer las acciones procedentes para mejorarlas.
+
+m) Promover la aplicación de las resoluciones y reglamentos relacionados con la administración de recursos materiales y financieros que emita el Consejo Nacional de Educación Superior, Ciencia y Tecnología y vigilar su cumplimiento.
+
+n) Supervisar el inventario de los activos fijos del MESCyT, de acuerdo a las normativas dictadas por el Ministerio de Hacienda.
+
+o) Programar el uso de los recursos económicos asignados al ministerio y de los generados por éste.
+
+p) Formular las políticas financieras y contables útiles para el buen funcionamiento del área.
+
+q) Mantener vínculos de comunicación con los órganos rectores en materia administrativa financiera.
+
+r) Elaborar la ejecución presupuestaria anual del ministerio.
+
+Artículo 30.- Adición artículo 39.4 a la Ley No.139-01. Se adiciona el artículo 39.4 a la Ley No.139-01, del 13 de agosto de 2001, que crea el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, que dice lo siguiente:
+
+Art. 39.4.- Son atribuciones del Viceministerio de Relaciones Internacionales las siguientes:
+
+a) Propiciar el proceso de incorporación del país en los esquemas de integración regional, manteniendo en buen nivel las relaciones con los organismos de cooperación técnica y de apoyo al desarrollo en los temas de educación superior, ciencia, tecnología e innovación.
+
+b) Propiciar la participación del MESCyT y las IES en la comunidad académica y científica mundial, en los organismos internacionales, en el ámbito de la educación superior, ciencia y tecnología, a fin de lograr su integración en los programas de movilidad e intercambio estudiantil, profesoral, científico-técnico y de financiamiento.
+
+c) Fomentar la internalización del sistema de educación superior, ciencia y tecnología.
+
+d) Velar por el mantenimiento de un registro y control, virtual y físico, de los convenios internacionales firmados por el ministerio en materia de educación superior, ciencia y tecnología.
+
+e) Dar seguimiento a los convenios internacionales de índole académicos del MESCyT.
+
+f) Propiciar la realización de eventos en el país, y la participación de especialistas dominicanos en encuentros y visitas internacionales, que contribuyan al desarrollo de la educación superior, ciencia, tecnología e innovación.
+
+g) Establecer un plan para ayudar a las instituciones de educación superior, ciencia y tecnología a potenciar sus relaciones internacionales.
+
+Artículo 31.- Adición artículo 39.5 a la Ley No.139-01. Se adiciona el artículo 39.5 a la Ley No.139-01, del 13 de agosto de 2001, que crea el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, que dice lo siguiente:
+
+Art. 39.5.- Son atribuciones del Viceministerio de Evaluación y Acreditación de las Instituciones de Educación Superior las siguientes:
+
+a) Certificar, registrar, mantener actualizados y custodiar los dictámenes de evaluación y acreditación de instituciones y programas del sistema.
+
+b) Promover las actividades y las acciones de evaluación y acreditación de programas.
+
+c) Preparar la información documental y estadística pertinente para los procesos de evaluación y acreditación de instituciones, programas y estudios dentro del Sistema de Educación Superior, Ciencia y Tecnología.
+
+d) Elaborar las propuestas de políticas y las estrategias para los procesos de evaluación y aseguramiento de la calidad de las instituciones y programas de educación superior, ciencia y tecnología en todas sus etapas, en coordinación con los departamentos correspondientes de la Dirección de Planificación y Desarrollo y del Viceministerio de Educación Superior.
+
+e) Coordinar acciones con las agencias acreditadoras y los organismos nacionales e internacionales que operen en el área de la evaluación, acreditación y aseguramiento de la calidad de las IES.
+
+f) Preparar los dictámenes técnicos de los reportes de autoevaluación institucional de las instituciones de educación superior, ciencia y tecnología de acuerdo con los criterios y procedimientos establecidos para tal efecto.
+
+g) Formular las políticas, criterios, lineamientos y recomendaciones generales para implementar los procesos de evaluación, incluyendo los procedimientos para analizar los reportes de auto evaluación y someterlos a consideración del Consejo Nacional de Educación Superior, Ciencia y Tecnología.
+
+h) Elaborar el catálogo anual con todas las instituciones de educación superior, ciencia y tecnología, acreditadas o en proceso de acreditación y/o licenciamiento, así como de las carreras y programas respectivos.
+
+i) Coordinar con el/los departamentos correspondientes del Viceministerio de Educación Superior los procesos de evaluación, licenciamiento y acreditación de programas y estudios de educación superior, ciencia y tecnología de acuerdo con los dictámenes del Consejo Nacional de Educación Superior, Ciencia y Tecnología.
+
+j) Coordinar las actividades de formación de recursos humanos en materia de evaluación de la educación superior, con el propósito de fortalecer a las comisiones institucionales de evaluación, así como la visita de expertos y pares evaluadores externos;
+
+k) Supervisar los procesos de fijación de estándares de acreditación para las instituciones de educación superior, ciencia y tecnología y los estándares mínimos de desempeño para los egresados de carreras y programas que se determinen.
+
+l) Organizar y conducir los procesos y acciones de evaluación, licenciamiento y acreditación de instituciones, tanto de las instituciones de educación superior como las de ciencia y tecnología que acuerde el Consejo de Educación Superior, Ciencia y Tecnología.
+
+m) Realizar los estudios y análisis de meta evaluación del sistema que se consideren pertinentes o que encomiende el (la) ministro (a).
+
+n) Diseñar los procedimientos de acreditación de IES contempladas en las normativas referentes a la evaluación y el aseguramiento de la calidad.
+
+o) Mantener actualizada la lista de los pares evaluadores externos.
+
+p) Analizar la evaluación quinquenal del Sistema Nacional de Educación Superior Ciencia y Tecnología, la información documental y estadística concerniente a la autoevaluación institucional.
+
+q) Organizar los resultados del proceso de evaluación quinquenal, una vez haya sido aprobado por el Consejo Nacional de Educación Superior, Ciencia y Tecnología.
+
+r) Preparar y tramitar los informes relativos a los resultados de los procesos de evaluación y aseguramiento de la calidad de instituciones y programas de educación superior, ciencia y tecnología, cuando hayan sido aprobados por el Consejo de Educación Superior, Ciencia y Tecnología en los casos que corresponda, para su oficialización, resguardo y certificación.
+
+s) Propiciar la autoevaluación de las instituciones de educación superior, ciencia y tecnología y de sus programas.
+
+t) Ayudar a las IES, en materia de evaluación y acreditación, en especial en lo referente al diseño y actualización de los criterios, indicadores, parámetros y procedimientos para la evaluación institucional.
+
+u) Velar por el registro del historial de la evaluación y el seguimiento a las IES, de los planes y programas de estudios académicos a los que se les otorgue reconocimiento de validez oficial, su modificación y/o acreditación, los reportes de autoevaluación de las universidades y facilitar su consulta a instancias autorizadas.
+
+Artículo 32.- Adición artículo 39.6 a la Ley No.139-01. Se adiciona el artículo 39.6 a la Ley No.139-01, del 13 de agosto de 2001, que crea el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y la Secretaría de Estado de Educación Superior, Ciencia y Tecnología, que dice lo siguiente:
+
+Art. 39.6.- Son atribuciones del Viceministerio de Extensión las siguientes:
+
+a) Contribuir a comprender, interpretar, preservar, reforzar y difundir las culturas nacionales, regionales, internacionales e históricas, en un contexto de diversidad, colaborando así en la creación de condiciones para el entendimiento entre los pueblos, la solidaridad y el mantenimiento de la paz mundial.
+
+b) Promover el desarrollo de valores para la formación integral de ciudadanos y ciudadanas creativos, solidarios, críticos, participativos y responsables.
+
+c) Contribuir a proteger y consolidar los valores que conforman la identidad de la nación dominicana, velando por inculcar en los jóvenes los principios que sustentan una sociedad democrática, la defensa de la soberanía nacional, el respeto a los derechos humanos y la búsqueda de una sociedad más justa y equitativa.
+
+d) Promover el desarrollo de actividades interuniversitarias que contribuyan a la mejor relación entre las mismas.
+
+e) Impulsar la creación y el desarrollo de actividades artísticas en las IES del país que promuevan el avance del conocimiento y mejoramiento de la calidad de vida, actuando como conciencia crítica en la sociedad.
+
+f) Promover la formación y fortalecimiento de grupos deportivos universitarios.
+
+TÍTULO VII
+
+DE LA MODIFICACIÓN DE LA LEY 84, QUE CONVIERTE LA DIRECCIÓN NACIONAL DE TURISMO EN SECRETARÍA DE ESTADO DE TURISMO
+
+Artículo 33.- Modificación de la Ley No.84. Se modifica el artículo 1 de la Ley No.84, del 26 de diciembre de 1971, que convierte la Dirección Nacional de Turismo en Secretaría de Estado de Turismo, para que en lo adelante se lea de la manera siguiente:
+
+Art. 1.- La Dirección Nacional de Turismo e Información, queda convertida en Ministerio de Turismo. Dispondrá de seis viceministerios como se establece a continuación:
+
+a) Viceministerio Técnico.
+
+b) Viceministerio Administrativo.
+
+c) Viceministerio de Gestión de Destinos Turísticos.
+
+d) Viceministerio de Calidad en los Servicios Turísticos.
+
+e) Viceministerio de Desarrollo y Fomento Turístico, y
+
+f) Viceministerio de Cooperación Internacional.
+
+Párrafo. La Corporación de Fomento de la Industria Hotelera y Desarrollo del Turismo estará adscrita al Ministerio de Turismo.
+
+Artículo 34.- Adición del artículo 1.1. Se agrega el artículo 1.1 a la Ley No.84, del 26 de diciembre de 1971, que convierte la Dirección Nacional de Turismo en Secretaría de Estado de Turismo, que dice lo siguiente:
+
+Art. 1.1.- El Viceministerio Técnico tiene las siguientes atribuciones:
+
+a) Formular y evaluar los planes de desarrollo regionales locales, en las comunidades integrantes de las áreas con potencial turístico, de modo que se correspondan con las estrategias adoptadas.
+
+b) Evaluar el desarrollo de las áreas con potencial y productos turísticos, identificando problemáticas existentes y proponer acciones para su solución.
+
+c) Fomentar la diversificación de los servicios y productos en las áreas con potencial turístico.
+
+d) Apoyar a los gobiernos municipales en la formulación e instrumentación de programas de desarrollo y promoción del turismo.
+
+e) Evaluar la factibilidad de los proyectos de desarrollo propuestos por los municipios, así como el impacto social en las comunidades receptoras de estos proyectos.
+
+f) Promover actividades para el desarrollo, operación y fomento de los servicios turísticos entre el Ministerio y otras dependencias de la Administración Pública, entidades privadas, así como gobiernos municipales, haciendo uso dentro de las posibilidades de la cooperación internacional.
+
+g) Analizar las tendencias turísticas del mercado internacional, a fin de identificar e impulsar los servicios y productos de mayor demanda y potencial; y que contribuyan a la generación de empleos y la preservación del entorno natural, cultural e histórico de las comunidades.
+
+h) Impulsar, diseñar y supervisar, en coordinación con el viceministerio correspondiente, la ejecución de programas y proyectos de cooperación internacional.
+
+i) Fomentar la creación de centros de formación de RR-HH, como forma de promover las competencias laborales en turismo.
+
+j) Representar, supervisar y coordinar por ante los organismos internacionales y esquemas regionales, vinculados a la actividad turística, ya sea de salud, desastres naturales, turismo, seguridad; la participación del país, así como velar por que las decisiones y políticas tomadas a nivel multilateral o regional respondan a los mejores intereses de la nación, así como a los lineamientos estratégicos del país.
+
+k) Proponer al ministro, nuevas normas, mejoras regulatorias y reglamentos oficiales en materia turística, que considere necesarias, para la simplificación, facilitación del desarrollo y operación de proyectos, a fin de que sean presentadas al Poder Ejecutivo para su aprobación y posterior promulgación.
+
+l) Coordinar la inscripción de los prestadores de servicios turísticos en el Registro Nacional de Turismo.
+
+m) Coordinar visitas de inspección a los prestadores de servicios, para comprobar cumplimiento de las normas oficiales.
+
+n) Supervisar la aplicación de sanciones con motivo de violaciones a las normas oficiales.
+
+o) Definir indicadores y promover normas de calidad en la prestación de servicios turísticos.
+
+p) Impulsar, coordinar y supervisar la clasificación de los servicios turísticos.
+
+q) Diseñar estrategias para el desarrollo de una cultura de servicio de alta calidad, higiene y seguridad.
+
+r) Fomentar el desarrollo y la modernización de la pequeña y mediana empresa de servicios turísticos.
+
+s) Proponer al ministro, los acuerdos bilaterales de cooperación y asistencia técnica con otros Estados y dar seguimiento a los acuerdos firmados.
+
+t) Investigar sobre los factores que afectan e inciden en el desarrollo y afianzamiento de la actividad turística, así como elaborar, recopilar y analizar la información y estadísticas, nacional e internacional, que permita proveer soporte a la planificación.
+
+Artículo 35.- Adición del artículo 1.2. Se agrega el artículo 1.2 a la Ley No.84, del 26 de diciembre de 1971, que convierte la Dirección Nacional de Turismo en Secretaría de Estado de Turismo, que dice lo siguiente:
+
+Art. 1.2.- El Viceministerio Administrativo tiene las siguientes atribuciones:
+
+a) Gestionar en coordinación con el Área de Presupuesto, un presupuesto ajustado a las necesidades de la institución y ejecutar acorde a los objetivos y lineamientos del ministerio.
+
+b) En coordinación con la Dirección Financiera, mantener un adecuado sistema de control interno en el manejo de los recursos financieros en cuanto a los ingresos y desembolsos;
+
+c) Gestionar adecuadamente y bajo los estándares establecidos el sistema de información financiera que permita tener registros contables adecuados.
+
+d) Coordinar junto con la Dirección Administrativa, un adecuado control de los servicios de comunicación.
+
+e) Coordinar con el Departamento de Compras todas las compras de bienes y servicios que se ejecuten de acuerdo a la Ley de Compras y Contrataciones Públicas, y que cumplan con lo establecido en el Plan de Compras Institucional.
+
+f) Coordinar con la Dirección de Recursos Humanos todo lo relacionado a la contratación de personal, reajustes salariales, traslados, sanciones y despidos, movimiento de recursos financieros, control de la nómina de pagos y seguros médicos.
+
+g) Coordinar con la Dirección de Planificación y Desarrollo Institucional, la realización de los planes operativo y planes de compras, de acuerdo a los objetivos del Plan Estratégico, y vigilar que se preparen los informes semestrales de monitoreo del Plan Operativo.
+
+h) Coordinar con la Dirección de Tecnología la sistematización de todas las operaciones administrativas-financieras, para un mejor y más efectivo control de las operaciones y los sistemas de control interno.
+
+i) Recibir, aprobar y despachar todas las documentaciones e informaciones solicitadas por la Oficina de Acceso a la Información.
+
+j) Recibir, aprobar y despachar todas las documentaciones e informaciones suministradas y solicitadas por las áreas dependientes.
+
+k) Aprobar las solicitudes de servicios, compras o pagos que sean requeridas por las diferentes unidades organizativas de la institución.
+
+l) Validar en coordinación con el Área de Contabilidad y los Analistas de TIC, todos los reportes financieros electrónicos, para asegurar la veracidad de las informaciones y documentos procesados.
+
+m) Realizar el Plan Operativo y Memorias del Viceministerio, además de los informes de cumplimientos y análisis de los indicadores de gestión.
+
+n) Fijar políticas y normas secundarias y procedimientos de control, según el artículo 14 del Reglamento de aplicación de la Ley 10-07 de la Contraloría General de la República Dominicana.
+
+o) Realizar cualquier otra actividad que le sea delegada por su superior inmediato.
+
+Artículo 36.- Adición del artículo 1.3. Se agrega el artículo 1.3 a la Ley No.84, del 26 de diciembre de 1971, que convierte la Dirección Nacional de Turismo en Secretaría de Estado de Turismo, que dice lo siguiente:
+
+Art. 1.3.- El Viceministerio de Gestión de Destinos Turístico tiene las siguientes atribuciones:
+
+a) Coordinar junto a los directores regionales y los encargados provinciales todas las actividades concernientes a la dependencia.
+
+b) Recibir y revisar los informes enviados por los directores de las oficinas regionales correspondientes a todos los trabajos ordinarios y extraordinarios realizados por las oficinas, así como de los proyectos que se realicen en las mismas.
+
+c) Coordinar planes con el Departamento de Promoción Nacional para fomentar las visitas a los distintos destinos nacionales.
+
+d) Representar al Ministerio de Turismo en todas las reuniones y eventos asignados.
+
+e) Promover y garantizar las regulaciones de los establecimientos con vocación turística identificadas en las zonas en coordinación con las direcciones regionales y provinciales y las áreas correspondientes en el ministerio.
+
+f) Promover la elaboración de planes y proyectos que permitan la promoción y el desarrollo turístico en la zona.
+
+g) Revisar los informes realizados en las inspecciones programadas a los establecimientos con vocación turística establecidos en la zona.
+
+h) Promover el desarrollo de todo tipo de actividad que involucre al sector turístico.
+
+i) Participar en las promociones de todo atractivo turístico de la región.
+
+Artículo 37.- Adición del artículo 1.4. Se agrega el artículo 1.4 a la Ley No.84, del 26 de diciembre de 1971, que convierte la Dirección Nacional de Turismo en Secretaría de Estado de Turismo, que dice lo siguiente:
+
+Art. 1.4.- El Viceministerio de Calidad en los Servicios Turísticos tiene las siguientes atribuciones:
+
+a) Elaborar, coordinar y desarrollar las normas y procesos de gestión de calidad a fin de promover los diferentes servicios turísticos.
+
+b) Velar por el cumplimiento de las normas internacionales de calidad en los servicios y productos que se ofrecen a los turistas.
+
+c) Desarrollar programas de capacitación sobre normas de calidad al personal que ofrece servicios turísticos.
+
+d) Coordinar con las direcciones regionales y unidades del sector la ejecución de actividades que permitan su integración al sistema de calidad.
+
+e) Establecer la política de innovación y mejora de los productos y servicios turísticos con el objetivo de mantener la calidad.
+
+Artículo 38.- Adición del artículo 1.5. Se agrega el artículo 1.5 a la Ley No.84, del 26 de diciembre de 1971, que convierte la Dirección Nacional de Turismo en Secretaría de Estado de Turismo, que dice lo siguiente:
+
+Art. 1.5.- El Viceministerio de Desarrollo y Fomento Turístico tiene las siguientes atribuciones:
+
+a) Diseñar, coordinar e implementar el plan de mercadeo nacional e internacional para promocionar el país como destino turístico.
+
+b) Fomentar la promoción de otro tipo de turismo como el de cruceros, salud, congresos y eventos, cultural, gastronómico, entre otros.
+
+c) Dirigir, coordinar y supervisar con los directores y dependencias bajo su cargo las labores de promoción y desarrollo turístico.
+
+d) Coordinar trabajos publicitarios sobre promoción turística con entidades nacionales e internacionales ligadas al sector, para promover nuestros atractivos turísticos, a través de televisión, emisoras, internet, vallas, entre otros medios.
+
+e) Dar seguimiento a las campañas publicitaras y folletos de promoción que promuevan el turismo del país, en coordinación con las áreas a su cargo.
+
+f) Dar seguimiento a las actividades en las cuales participa el ministerio, a través de las oficinas de promoción turísticas del exterior.
+
+Artículo 39.- Adición del artículo 1.6. Se agrega el artículo 1.6 a la Ley No.84, del 26 de diciembre de 1971, que convierte la Dirección Nacional de Turismo en Secretaría de Estado de Turismo, que dice lo siguiente:
+
+Art. 1.6.- El Viceministerio de Cooperación Internacional tiene las siguientes atribuciones:
+
+a) Dar seguimiento a los tratados y convenios internacionales suscritos por el país en materia de turismo.
+
+b) Negociar, coordinar y dar seguimiento a la cooperación internacional en sus diferentes modalidades.
+
+c) Elaborar la estrategia de movilización de recursos de cooperación turística internacional que apoye el desarrollo del Plan Estratégico Institucional del Ministerio de Turismo.
+
+d) Identificar propuestas de iniciativas, programas y proyectos de cooperación internacional en materia turística.
+
+e) Coordinar con el Ministerio de Relaciones Exteriores y el Ministerio de Economía, Planificación y Desarrollo, las relaciones con las representaciones diplomáticas y consulares, los organismos de turismo de otros países, organismos internacionales y agencias de cooperación internacional.
+
+f) Representar, supervisar y coordinar por ante los organismos internacionales y esquemas regionales, la participación del país en los diversos temas relacionados al turismo en todas sus vertientes.
+
+g) Representar al ministro en los foros, reuniones o eventos de organismos internacionales, en coordinación con los demás viceministerios del Ministerio de Turismo.
+
+h) Participar con otras dependencias de la Administración Pública, en coordinación con el Ministerio de Relaciones Exteriores, en la suscripción de acuerdos en materia turística con otros países y organismos internacionales.
+
+i) Coordinar la realización de informes relativos a los resultados de la instrumentación de los acuerdos, que en materia turística se hayan firmado, en coordinación con el Ministerio de Economía Planificación y Desarrollo.
+
+j) Proponer al ministro la suscripción de acuerdos internacionales relacionados con las competencias del ministerio.
+
+TÍTULO VIII
+
+DE LA MODIFICACIÓN A LA LEY NO.8, QUE DETERMINA LAS FUNCIONES DEL MINISTERIO DE AGRICULTURA
+
+Artículo 40.- Modificación de la Ley No.8. Se modifica el artículo 4 de la Ley No.8, del 5 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura para que en lo adelante se lea de la manera siguiente:
+
+Art. 4.- En el Ministerio de Agricultura habrá seis viceministerios, que se denominarán de la siguiente manera:
+
+a) Viceministerio de Producción Agrícola y Mercadeo.
+
+b) Viceministerio de Extensión y Capacitación Agropecuaria.
+
+c) Viceministerio Administrativo Financiero.
+
+d) Viceministerio de Planificación Sectorial Agropecuaria.
+
+e) Viceministerio de Asuntos Científicos y Tecnológicos.
+
+f) Viceministerio de Desarrollo Rural.
+
+Párrafo. Los viceministerios del Ministerio de Agricultura se consideran cargos técnicos.
+
+Artículo 41.- Modificación del artículo 6 de la Ley No.8. Se modifica el artículo 6 de la Ley No.8, del 5 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura para que en lo adelante se lea de la manera siguiente:
+
+Art. 6.- Son atribuciones específicas del Viceministro de Producción Agropecuaria y Mercadeo las siguientes:
+
+a) Ofrecer asistencia y asesoría a la máxima autoridad de la institución, en materia de producción.
+
+b) Promover la producción y el mercadeo de los productos agropecuarios.
+
+c) Estudiar los aspectos económicos y sociales de la producción, distribución y consumo de productos agropecuarios.
+
+d) Supervisar los programas y proyectos a su cargo dando un seguimiento sistemático.
+
+e) Participar en los consejos directivos asignados a su área.
+
+f) Coordinar las acciones a ejecutar por sus dependencias.
+
+g) Coordinar los operativos y eventos del área agropecuaria que le son asignadas.
+
+h) Rendir informes relativos a la ejecución de los trabajos de sus dependencias y también en situaciones de catástrofes atmosféricas.
+
+i) Canalizar las solicitudes, propuestas y documentos de sus dependencias ante las unidades correspondientes.
+
+j) Dirigir las acciones a implementar en la veda de productos.
+
+k) Dirigir las acciones a implementar en el inventario nacional de arroz.
+
+l) Gestionar la adquisición de material de siembra para distribución.
+
+m) Cumplir con las responsabilidades asignadas relativas al Plan Operativo Anual (POA) del ministerio.
+
+n) Elaborar informes de las actividades realizadas basados en indicadores de gestión.
+
+o) Cumplir con los acuerdos de compromiso a fines de lograr un desempeño satisfactorio.
+
+p) Realizar cualquier otra función afín y complementaria que le sea asignada por su superior inmediato.
+
+Artículo 42.- Modificación del artículo 8 de la Ley No.8. Se modifica el artículo 8 de la Ley No.8, del 5 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura para que en lo adelante se lea de la manera siguiente:
+
+Art. 8.- Son atribuciones específicas de! Viceministerio de Extensión y Capacitación Agropecuaria:
+
+a) Elaborar la política de extensión tomando en consideración los contenidos, métodos y los procesos de implementación, utilizando tecnologías y ofreciendo asistencia técnica y capacitación a los técnicos y productores.
+
+b) Formular y desarrollar planes y programas de capacitación a técnicos y productores, que tiendan a agregar valor al proceso productivo.
+
+c) Informar a todas las dependencias del viceministerio sobre los nuevos métodos y procesos de implementación en el desarrollo agropecuario.
+
+d) Fomentar, promover y desarrollar prácticas a favor de la agricultura orgánica.
+
+e) Garantizar la equidad de género y la participación de la mujer en las actividades propias de la institución.
+
+f) Fiscalizar, evaluar, registrar y controlar todas las agencias de certificación de productos orgánicos a nivel nacional.
+
+g) Inspeccionar y auditar el cumplimiento de las normativas de producción orgánica.
+
+h) Cumplir con las responsabilidades asignadas relativas al Plan Operativo Anual (POA) del Ministerio.
+
+i) Elaborar informes de las actividades realizadas basado en indicadores de gestión.
+
+j) Cumplir con los acuerdos de compromiso a fines de lograr un desempeño satisfactorio.
+
+k) Realizar cualquier otra función afín y complementaria que le sea asignada por su superior inmediato.
+
+Artículo 43.- Adición del artículo 8.1 a la Ley No.8. Se agrega el artículo 8.1 con su epígrafe de capítulo a la Ley No.8, del 5 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura para que en lo adelante se lea de la manera siguiente:
+
+DEL VICEMINISTERIO ADMINISTRATIVO FINANCIERO
+
+Art. 8.1.- El Viceministerio Administrativo Financiero tiene las siguientes atribuciones:
+
+a) Aplicar las políticas y normas relacionadas con la administración de los recursos materiales y financieros del ministerio, tomando en consideración las directrices trazadas por los correspondientes órganos rectores del Sistema Integrado de Administración Financiera del Estado.
+
+b) Garantizar el cumplimiento de las normas y procedimientos para las operaciones de compras y contrataciones que establece la ley y la Dirección General de Contrataciones de Bienes, Obras, Servicios y Concesiones en su condición de órgano rector.
+
+c) Garantizar el mantenimiento de la planta física, mobiliarios y equipos, así como lo relativo al suministro oportuno de materiales y servicio de transportación a los empleados del ministerio.
+
+d) Coordinar junto a la Dirección de Planificación y Desarrollo, la elaboración y formulación del presupuesto anual conforme a las prioridades del ministerio señalada por el ministro.
+
+e) Realizar las actividades necesarias para gestionar la aprobación del presupuesto del ministerio por parte de los organismos competentes.
+
+f) Gestionar las modificaciones o ajustes presupuestarios necesarios (coordinaciones de fondos) y la entrega de recursos complementarios en los casos en que sean requeridos.
+
+g) Garantizar el adecuado funcionamiento del módulo de operación del Sistema Integrado de Gestión Financiera (SIGEF).
+
+h) Aprobar los compromisos de pago y libramientos correspondientes a los recursos presupuestarios, fondos reponibles y recursos extra-presupuestarios.
+
+i) Garantizar el pago de todas las obligaciones contraídas por la institución.
+
+j) Gestionar los fondos relativos a las actividades que se ejecutan en el Ministerio de Agricultura.
+
+k) Velar por un adecuado registro contable de todas las transacciones económicas y financieras del Ministerio de Agricultura, a fin de dar cumplimiento a las normas legales de contabilidad gubernamental.
+
+l) Garantizar un adecuado registro y descargo de activos fijos.
+
+m) Velar por el uso y mantenimiento de un adecuado sistema de inventario y activo fijo de la institución.
+
+n) Velar porque se lleve un adecuado sistema de trámite de correspondencia y archivo de documentos en la institución.
+
+o) Supervisar que se cumplan las normas y procedimientos establecidos para la captación de recursos que recibe el ministerio, a través de donaciones y/o aportes y mantener un adecuado control de los mismos.
+
+p) Cumplir con las responsabilidades asignadas relativas al Plan Operativo Anual (POA) del ministerio.
+
+q) Elaborar informes de las actividades realizadas basado en indicadores de gestión.
+
+r) Cumplir con los acuerdos de compromiso a fines de lograr un desempeño satisfactorio.
+
+s) Realizar cualquier otra función afín y complementaria que le sea asignada por su superior inmediato.
+
+Artículo 44.- Adición del artículo 8.2 a la Ley No.8. Se agrega el artículo 8.2 con su epígrafe de capítulo a la Ley No.8, del 5 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura para que en lo adelante se lea de la manera siguiente:
+
+DEL VICEMINISTERIO DE PLANIFICACIÓN SECTORIAL AGROPECUARIA
+
+Art. 8.2.- El Viceministerio de Planificación Sectorial Agropecuaria tiene las siguientes atribuciones:
+
+a) Formular las políticas, planes, programas y proyectos que sean necesarios para el desarrollo institucional, en coordinación de las altas autoridades de la institución.
+
+b) Coordinar la formulación de los planes estratégicos sectoriales.
+
+c) Identificar, formular y evaluar la factibilidad técnico económico de cada uno de los proyectos de inversión de acuerdo a las normas técnicas emitidas por el Ministerio de Economía, Planificación y Desarrollo.
+
+d) Preparar el proyecto de plan de inversiones públicas del área de su competencia.
+
+e) Participar en la definición de la estructura programática del presupuesto en coordinación con el área financiera de la institución.
+
+f) Monitorear la ejecución de los programas y proyectos institucionales y el de las instituciones adscritas, en el caso que las hubiere.
+
+g) Preparar informe sobre el impacto logrado en el cumplimiento de las políticas y planes institucionales a través de la ejecución de los programas y proyectos a nivel institucional y sectorial.
+
+h) Elaborar y dar seguimiento a los proyectos de modernización y adecuación de la estructura organizativa de la institución.
+
+i) Diseñar los formularios utilizados en las actividades y operaciones administrativas de la institución y evaluar las modificaciones sugeridas por las demás unidades administrativas.
+
+j) Dar seguimiento a la aplicación de las normas, procedimientos y recomendaciones establecidas en los estudios administrativos de la institución.
+
+k) Asegurar el establecimiento y desarrollo de un plan de calidad a lo interno, así como supervisar todas las actividades relacionadas con la gestión de calidad.
+
+l) Gestionar la aplicación e implementación de modelos de gestión de calidad que contribuyan a la eficientización de los servicios que ofrece la institución a los demás organismos del Estado y de la ciudadanía en general.
+
+m) Velar por la recolección y actualización de los datos estadísticos que sirven de soporte a la formulación de planes para la toma de decisiones en la institución.
+
+n) Velar porque la institución ofrezca un adecuado servicio de documentación, estadísticas e información sobre temas relacionados con los objetivos de la institución.
+
+o) Identificar y formular planes, programas y proyectos a ser presentados al Ministerio de Economía, Planificación y Desarrollo para el financiamiento de cooperación internacional.
+
+p) Dar seguimiento y evaluar los planes, programas y proyectos de cooperación internacional de la institución y los de las instituciones adscritas, en el marco de las políticas definidas por el Ministerio de Economía, Planificación y Desarrollo.
+
+q) Velar por el cumplimiento de las normas, procesos y procedimientos de solicitud, recepción, gestión, seguimiento y evaluación de la cooperación internacional.
+
+r) Participar en las reuniones de las mesas de coordinación de la cooperación internacional en representación del sector agropecuario.
+
+s) Preparar los informes basado en indicadores de gestión en todo lo relacionado a monitoreo y evaluación de los planes, programas y proyectos de cooperación no reembolsables correspondientes al sector y/o instancias que coordinen.
+
+t) Coordinar y apoyar líneas de acción del Gabinete Agropecuario y participar en las reuniones técnicas.
+
+u) Cumplir con las responsabilidades asignadas relativas al Plan Operativo Anual (POA) del ministerio.
+
+v) Elaborar informes de las actividades realizadas basados en indicadores de gestión.
+
+w) Cumplir con los acuerdos de compromiso a fines de lograr un desempeño satisfactorio.
+
+x) Realizar cualquier otra función afín y complementaria que le sea asignada por su superior inmediato.
+
+Artículo 45.- Adición del artículo 8.3 a la Ley No.8. Se agrega el artículo 8.3 con su epígrafe de capítulo a la Ley No.8, del 5 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura para que en lo adelante se lea de la manera siguiente:
+
+DEL VICEMINISTERIO DE ASUNTOS CIENTÍFICOS Y TECNOLÓGICOS
+
+Art. 8.3.- El Viceministerio de Asuntos Científicos y Tecnológicos tiene las siguientes atribuciones:
+
+a) Investigar los suelos a través de tecnología científica.
+
+b) Representar a la máxima autoridad cuando el caso lo amerite.
+
+c) Cumplir con las responsabilidades asignadas relativas al Plan Operativo Anual (POA) del ministerio.
+
+d) Elaborar informes de las actividades realizadas basado en indicadores de gestión.
+
+e) Cumplir con los acuerdos de compromiso a fines de lograr un desempeño satisfactorio.
+
+f) Realizar cualquier otra función afín y complementaria que le sea asignada por su superior inmediato.
+
+Artículo 46.- Adición del artículo 8.4 a la Ley No.8. Se agrega el artículo 8.4 con su epígrafe de capítulo a la Ley No.8, del 5 de septiembre de 1965, que determina las funciones del Ministerio de Agricultura para que en lo adelante se lea de la manera siguiente:
+
+DEL VICEMINISTERIO DE DESARROLLO RURAL
+
+Art. 8.4.- El Viceministerio de Desarrollo Rural tiene las siguientes atribuciones:
+
+a) Diseñar, ejecutar, evaluar y apoyar la política de desarrollo rural del Ministerio de Agricultura.
+
+b) Propiciar la participación de los diferentes sectores sociales en la planeación, ejecución y evaluación de proyectos para el desarrollo rural sostenible.
+
+c) Apoyar los programas de capacitación para jóvenes profesionales agropecuarios.
+
+d) Promover, apoyar y difundir programas de investigación socioeconómica.
+
+e) Apoyar la producción, innovación y comercialización para la generación de empleos con un mayor valor agregado.
+
+f) Identificar y coordinar con las comunidades rurales y otras instancias, obras de infraestructura tendientes a mejorar la calidad de vida de la población rural.
+
+g) Impulsar un modelo económico que priorice la seguridad alimentaria y nutricional, favoreciendo el mejoramiento de las condiciones de vida de la población dominicana.
+
+h) Cumplir con las responsabilidades asignadas relativas al Plan Operativo Anual (POA) del ministerio.
+
+i) Elaborar informes de las actividades realizadas basado en indicadores de gestión.
+
+j) Cumplir con los acuerdos de compromiso a fines de lograr un desempeño satisfactorio.
+
+k) Realizar cualquier otra función afín y complementaria que le sea asignada por su superior inmediato.
+
+TÍTULO IX
+
+DE LA MODIFICACIÓN A LA LEY 41-08, DE FUNCIÓN PÚBLICA Y CREA LA SECRETARÍA DE ESTADO DE ADMINISTRACIÓN PÚBLICA
+
+Artículo 47.- Modificación de la Ley No.41-08. Se modifica el artículo 9 de la Ley No.4108, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública, para que en lo adelante se lea de la manera siguiente:
+
+Artículo 9.- El Ministerio de Administración Pública se estructurará, atendiendo sus áreas de competencia y funciones, en seis viceministerios:
+
+1. Viceministerio de Función Pública.
+
+2. Viceministerio de Fortalecimiento Institucional.
+
+3. Viceministerio de Evaluación del Desempeño Institucional.
+
+4. Viceministerio de Servicios Públicos.
+
+5. Viceministerio de Reforma y Modernización.
+
+6. Viceministerio de Innovación y Tecnología.
+
+Párrafo.- El Reglamento Orgánico-Funcional de la Secretaría de Estado de Administración Pública determinará la estructura interna de los viceministerios y demás unidades orgánicas necesarias para su eficaz funcionamiento.
+
+Artículo 48.- Adición del artículo 9.1.- Se agrega el artículo 9.1 a la Ley No.41-08, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública, para que en lo adelante diga lo siguiente:
+
+Artículo 9.1.- El Viceministerio de Función Pública tiene la atribución de garantizar la profesionalización de la Función Pública, el respeto de los derechos y cumplimiento de deberes en relación a los servidores públicos, tanto en las instituciones del Gobierno Central, instituciones descentralizadas y autónomas del Estado, Distrito Nacional, municipios y distritos municipales, elevando los niveles de eficiencia de los servidores públicos.
