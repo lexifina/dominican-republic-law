@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la Comisión de Restauración y Conservación del Palacio Nacional y de su Entorno, con el fin de rescatar el patrimonio cultural, mejorar la operatividad de labores, reforzar la seguridad, al igual que asesorar en la organización de los festejos del 75 aniversario de su inauguración.
