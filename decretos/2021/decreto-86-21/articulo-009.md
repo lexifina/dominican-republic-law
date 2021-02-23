@@ -1,0 +1,1 @@
+ARTÍCULO 9. En caso de impedimento temporal del ministro de Defensa y el director general de la Policía Nacional, sea por enfermedad, ausencia del territorio u otro grave motivo, el presidente podrá escoger a su representante en el Consejo mientras dure el impedimento.
