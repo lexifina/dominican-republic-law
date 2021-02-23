@@ -1,0 +1,1 @@
+ARTÍCULO 17. Los archivos del Consejo de Seguridad y Defensa Nacional se clasifican como información reservada en atención al literal a), del artículo 17, de la Ley General de Libre Acceso a la Información Pública núm. 200-04.
