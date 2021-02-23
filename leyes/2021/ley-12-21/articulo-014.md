@@ -1,0 +1,1 @@
+Artículo 14.- Permiso de instalación y operación. El Consejo de Coordinación de la Zona Especial de Desarrollo Fronterizo (CCZEDF), una vez concluya el proceso de clasificación, emitirá el permiso o licencia de instalación y operación dentro del territorio de las provincias que constituyen la zona especial a la empresa beneficiaria por la presente ley.
