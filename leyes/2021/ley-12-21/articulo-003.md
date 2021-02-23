@@ -1,0 +1,1 @@
+Artículo 3.- Creación de la Zona Especial de Desarrollo Fronterizo. Se crea la Zona Especial de Desarrollo Fronterizo, que abarca las provincias: Pedernales, Independencia, Elías Piña, Dajabón, Montecristi, Santiago Rodríguez y Bahoruco, en las cuales se otorgarán las exenciones fiscales que se organizan en la presente ley.
