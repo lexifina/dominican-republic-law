@@ -1,0 +1,25 @@
+ARTÍCULO 2. Para los efectos de este Reglamento, se entenderá por:
+
+a) Defensa Nacional: Conjunto de previsiones y acciones que permanentemente adopta o coordina el gobierno dominicano para garantizar la supervivencia y permanencia del Estado, incluyendo su integridad territorial, unidad, soberanía, independencia y autodeterminación; posibilitando el proceso de desarrollo nacional y el Estado Social y Democrático de Derecho; que permita alcanzar y mantener los Objetivos Nacionales establecidos en la Estrategia Nacional de Desarrollo (END).
+
+b) Directivas sobre Seguridad y Defensa Nacionales: Son instrumentos que tienen como objetivo orientar y coordinar la acción de distintos organismos e instituciones nacionales, para enfrentar adecuadamente los desafíos de seguridad y defensa nacionales, en el período que se establezca su vigencia, utilizando de forma eficaz y eficiente los medios y recursos del país.
+
+c) Estrategia de Seguridad y Defensa Nacionales: Constituye el marco de referencia y articulación fundamental para la política de seguridad y defensa nacional. Contiene directrices con el fin de reasignar todos los recursos disponibles del Estado de manera eficiente para la preservación de la seguridad nacional. A partir de un diagnóstico de nuestro entorno de seguridad, concreta los riesgos y amenazas a los que se enfrenta la República Dominicana en un mundo en constante transformación, define líneas de acción estratégica y configura el Sistema de Seguridad y Defensa Nacionales; previendo la estructura institucional requerida para abordar las cuestiones estratégicas de la seguridad y la gestión de las crisis que necesiten de una respuesta rápida, coordinada e integral.
+
+d) Libro Blanco de Seguridad, Defensa y Desarrollo Nacionales: Es un documento de política clave en el que se exponen los conceptos de seguridad, defensa y desarrollo nacional del Gobierno. Se trata de un documento público en que se presenta el amplio marco de política estratégica para la planificación de seguridad, defensa y desarrollo nacional, con una perspectiva de mediano plazo.
+
+e) Política de Seguridad y Defensa Nacionales: Es el proceso por el cual se determinan los lineamientos generales para alcanzar los objetivos de seguridad y defensa nacional en base a lo establecido en la Concepción Estratégica de Seguridad y Defensa Nacionales de la República Dominicana, para garantizar la independencia, soberanía, integridad territorial y la salvaguarda de los intereses nacionales.
+
+f) Seguridad Ciudadana: Situación institucional y social en la cual las personas pueden vivir libres de las amenazas generadas por la violencia y el delito, a la vez que el Estado tiene las capacidades necesarias para garantizar y proteger los derechos humanos directamente comprometidos frente a las mismas, mediante la acción integrada que desarrolla el gobierno, con la colaboración de la ciudadanía y de otras organizaciones de interés público, para garantizar el desarrollo integral de las personas, la preservación de su integridad física y la de sus bienes y propiedades, a partir de la plena vigencia del Estado Social y Democrático de Derecho.
+
+g) Seguridad Interior: Situación de hecho basada en el derecho, en la cual el orden público está resguardado, así como la vida, la libertad y el patrimonio de las personas y entidades, sus derechos, en un marco de garantías y plena vigencia de las instituciones establecidas en la Constitución de la República Dominicana.
+
+h) Seguridad Nacional: Situación en la cual el Estado tiene garantizada su existencia, la integridad de su patrimonio, sus intereses nacionales, así como su estabilidad, permanencia, soberanía e independencia; con facultad de actuar con plena autonomía en el campo interno y libre de toda subordinación en el campo externo; implementando estrategias y políticas para el permanente desarrollo social, económico y político del pueblo dominicano, a partir de la plena vigencia del Estado Social y Democrático de Derecho.
+
+i) Seguridad Pública: Es responsabilidad esencial del Estado que se cumple mediante la implementación de estrategias y políticas que garanticen la protección efectiva de los derechos de la persona, el respeto de su dignidad y la obtención de los medios que le permitan perfeccionarse de forma igualitaria, equitativa y progresiva, dentro de un marco de libertad individual y de justicia social, compatibles con el orden público, el bienestar general y los derechos de todos y todas.
+
+j) Sistema de Seguridad y Defensa Nacionales: Es el conjunto de principios, políticas, objetivos y estrategias, conformados por diferentes instituciones de la Administración Pública, tanto civil como militar que, soportadas y fundamentadas en un procedimiento establecido y en los medios necesarios, conforme a sus facultades, roles y obligaciones, actúan de manera armoniosa y coordinada para coadyuvar en la consecución de los objetivos e intereses de la Nación.
+
+TÍTULO SEGUNDO Consejo de Seguridad y Defensa Nacional
+
+Capítulo I Conformación y Atribuciones

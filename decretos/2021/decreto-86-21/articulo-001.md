@@ -1,0 +1,1 @@
+ARTÍCULO 1. El presente decreto tiene por finalidad estructurar y reglamentar el Consejo de Seguridad y Defensa Nacional y establecer su composición y las directrices generales para garantizar su funcionamiento.
