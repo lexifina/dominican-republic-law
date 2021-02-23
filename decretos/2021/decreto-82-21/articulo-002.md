@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye el traspaso y transferencia al Ministerio de Salud Pública y Asistencia Social (MISPAS), de las obligaciones, del personal y de cualquier activo y pasivo que exista de la Comisión Presidencial de Política Farmacéutica Nacional, para su disposición, reubicación o liquidación, según corresponda en los términos de ley.
