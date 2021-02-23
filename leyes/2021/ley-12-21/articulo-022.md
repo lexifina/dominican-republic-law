@@ -1,0 +1,1 @@
+Artículo 22.- Elaboración del reglamento de aplicación. El Ministerio de Industria, Comercio y Mipymes coordinará con los ministerios representados en el Consejo de Coordinación la elaboración del reglamento de aplicación y su remisión al Poder Ejecutivo para fines de aprobación en un plazo no mayor de noventa (90) días a partir de la entrada en vigencia de la presente ley.
