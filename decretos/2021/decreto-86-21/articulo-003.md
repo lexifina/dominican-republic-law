@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Consejo de Seguridad y Defensa Nacional es el órgano consultivo que asesora al presidente de la República en la formulación de las políticas y estrategias en esta materia y en cualquier otro asunto que el Poder Ejecutivo someta a su consideración, según el mandato del artículo 258 de la Constitución de la República.
