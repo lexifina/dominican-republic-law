@@ -1,0 +1,1 @@
+ARTÍCULO 8. La presidencia de las sesiones del Consejo de Seguridad y Defensa Nacional corresponderá al presidente de la República, quien podrá hacerse representar por él o la vicepresidente de la República o, en su defecto, por el ministro de la Presidencia.
