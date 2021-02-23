@@ -1,0 +1,1 @@
+ARTÍCULO 10. El Consejo de Seguridad y Defensa Nacional sesionará con, por lo menos, 3 de sus miembros. La presencia del presidente de la República o su representante en las reuniones de Consejo es necesaria para su validez.
