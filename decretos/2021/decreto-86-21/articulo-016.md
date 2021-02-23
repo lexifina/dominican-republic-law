@@ -1,0 +1,1 @@
+ARTÍCULO 16. Los acuerdos, actas, grabaciones y transcripciones que contienen las deliberaciones sostenidas en las sesiones del Consejo de Seguridad y Defensa Nacional no serán de acceso público y, dependiendo de su naturaleza, serán sometidos a restricción total o parcial, de conformidad con la Ley General de Libre Acceso a la Información Pública núm. 200-04.
