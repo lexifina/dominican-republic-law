@@ -1,0 +1,1 @@
+ARTICULO 1. Objeto del decreto. El presente decreto tiene por objeto modificar el artículo 3 del Decreto núm. 370-11, que establece el Reglamento de Aplicación de la Ley núm. 10810, para el Fomento de la Actividad Cinematográfica en la República Dominicana, el cual establece las funciones de la Dirección General de Cine.
