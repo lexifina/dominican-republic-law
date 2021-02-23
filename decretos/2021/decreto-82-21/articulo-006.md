@@ -1,0 +1,1 @@
+ARTÍCULO 6. A los fines del presente decreto, se deroga cualquier disposición de igual o menor jerarquía que le sea contraria o relacionada, incluyendo cualquier designación realizada a tales efectos.
