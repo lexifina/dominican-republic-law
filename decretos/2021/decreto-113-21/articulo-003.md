@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye a la Dirección General de Presupuesto (DIGEPRES) transferir al PROMESE/CAL la asignación presupuestaria del Programa de Medicamentos de Alto Costo para la adquisición de estos medicamentos.
