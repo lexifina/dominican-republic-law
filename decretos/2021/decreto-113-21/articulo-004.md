@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Ministerio de Salud Pública y Asistencia Social terminará los procesos de compras de medicamentos de alto costo iniciados hasta la transferencia de la asignación presupuestaria al Programa de Medicamentos Esenciales/Centro de Apoyo Logístico (PROMESE/CAL).
