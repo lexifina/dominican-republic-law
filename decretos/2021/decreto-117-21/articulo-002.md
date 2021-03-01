@@ -1,0 +1,1 @@
+ARTÍCULO 2. Objetivo del Gabinete de Educación y Cultura. El Gabinete de Educación y Cultura tiene el objetivo de impulsar dentro de la Administración Pública las políticas, directrices y mecanismos para atender de una manera articulada los desafíos, la planificación y orientación de los sistemas de educación, formación y cultura.
