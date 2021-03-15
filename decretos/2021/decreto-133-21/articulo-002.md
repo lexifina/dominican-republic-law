@@ -1,0 +1,1 @@
+ARTÍCULO 2. Vigencia de las medidas dispuestas en el presente decreto. Todas las medidas dispuestas en el presente decreto entrarán en vigor a partir del miércoles 3 de marzo y estarán vigentes hasta el miércoles 17 de marzo del año en curso, ambos inclusive.
