@@ -1,0 +1,13 @@
+Artículo 1. Se excluyen de la expropiación efectuada mediante el decreto núm. 8-14, del 30 de enero de 2014, en su artículo 1, numeral 51, las parcelas que se detallan a continuación:
+
+Parcela 312555043217 312555047715 312555050066 312555135831 312555142435 312555143359 312555144363 312555145276
+
+Superficie m2 10,218.51 2,664.48 715.73 4,338.30 325.04 325.05 325.02 324.98
+
+Municipio/ provincia Santiago
+
+Propietaria Aida Teresa Bayer
+
+312555146290 312555148103 312555149017 312555231952 312555240031 312555253791
+
+324.98 325.10 324.90 428.85 325.05 773.27
