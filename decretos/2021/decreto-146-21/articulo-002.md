@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Comisión para la Conmemoración del Bicentenario de la Independencia Efímera preparará, organizará y coordinará los actos y festejos apropiados, así como las publicaciones sobre este acontecimiento histórico y la vida y obra política de José Núñez de Cáceres.
