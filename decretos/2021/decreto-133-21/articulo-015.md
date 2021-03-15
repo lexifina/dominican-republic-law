@@ -1,0 +1,1 @@
+ARTÍCULO 15. Medidas en el sector público. Se dispone que el horario laboral en el sector público será hasta las 3:00 p.m. y que el 40% de la plantilla de empleados públicos no esenciales para la actividad del Estado continuará sus labores a través del teletrabajo.
