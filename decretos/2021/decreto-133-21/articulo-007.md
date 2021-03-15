@@ -1,0 +1,1 @@
+ARTÍCULO 7. Regulación de espacios abiertos al aire libre. Se dispone que las personas podrán utilizar los espacios abiertos al aire libre, tales como parques y malecones, para actividades que no impliquen aglomeración y en estricto cumplimiento de los protocolos sanitarios vigentes.
