@@ -1,0 +1,1 @@
+ARTICULO 1. Se deroga el decreto núm. 379-19, del 28 de octubre de 2019, el cual designó a Angelina del Carmen Espinal Diloné directora general norte y miembro del Consejo Nacional de Drogas, en sustitución de Domingo Deprat Jiménez.
