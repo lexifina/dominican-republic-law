@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del decreto. El presente decreto tiene por objeto disponer el toque de queda y las demás medidas de distanciamiento físico necesarias para combatir la COVID19 en el marco del estado de emergencia declarado mediante el decreto núm. 265-20 y prorrogado por última vez mediante el decreto núm. 95-21.
