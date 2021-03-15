@@ -1,0 +1,3 @@
+ARTÍCULO 5. Gracia de libre circulación. Se dispone una gracia de libre circulación de 3 horas adicionales todos los días, con el único propósito de que las personas puedan dirigirse a sus respectivas residencias. En consecuencia, habrá libre tránsito de lunes a viernes hasta las 12:00 de la medianoche y los sábados y domingos hasta las 10:00 p.m.
+
+PÁRRAFO. Se instruye a las entidades públicas que prestan servicios de transporte público, tales como la Oficina para el Reordenamiento del Transporte (OPRET) y la Oficina Metropolitana de Servicios de Autobuses (OMSA), a ofrecer sus servicios durante el horario de la gracia de libre circulación.
