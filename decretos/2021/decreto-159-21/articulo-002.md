@@ -1,0 +1,1 @@
+ARTÍCULO 2. Partes del contrato del Fideicomiso. Serán partes del contrato de constitución del fideicomiso para la gestión integral de residuos sólidos el Estado dominicano, en cuya representación actuará el Ministerio de Medio Ambiente y Recursos Naturales, en calidad de Fideicomitente y Fideicomisario, y la Fiduciaria Reservas, S. A., en calidad de Fiduciaria.
