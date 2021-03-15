@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se crea la Comisión Presidencial para el Desarrollo Turístico de Pedernales, con el objeto de coordinar, diseñar, poner en ejecución y dar seguimiento a las estrategias, políticas públicas y acciones necesarias para el desarrollo turístico de la provincia de Pedernales.
+
+PÁRRAFO. En el marco de su objeto, la Comisión Presidencial para el Desarrollo Turístico de Pedernales está encargada de dirigir, coordinar, planear, organizar y ejecutar los procesos legales, financieros y administrativos relacionados a sus proyectos turísticos, con excepción de las asignadas al Fideicomiso Pro-Pedernales en virtud del Decreto núm. 724-20.
