@@ -1,0 +1,1 @@
+ARTÍCULO 9. Las solicitudes de acceso a la información que se presenten ante cualquier dependencia o entidad con relación a la Comisión Presidencial para el Desarrollo Turístico de Pedernales deberán ser atendidas y respondidas por esta a través de la Oficina de Acceso a la Información del Ministerio de Turismo.
