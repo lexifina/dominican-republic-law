@@ -1,0 +1,1 @@
+ARTÍCULO 1. Constitución del Fideicomiso. Se autoriza la constitución del fideicomiso para la gestión integral de residuos sólidos creado mediante el artículo 37 de la Ley núm. 225-20, General de Gestión Integral y Coprocesamiento de Residuos Sólidos, a través de la suscripción de un contrato de fideicomiso.
