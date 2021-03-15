@@ -1,0 +1,1 @@
+ARTÍCULO 4. La representación de los miembros titulares de la Comisión Presidencial para el Desarrollo Turístico de Pedernales, con la excepción del director ejecutivo, podrá excepcionalmente delegarse en un funcionario de nivel inmediatamente inferior.
