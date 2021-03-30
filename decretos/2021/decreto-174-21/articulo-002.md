@@ -1,0 +1,1 @@
+ARTÍCULO 2. Sin detrimento de lo dispuesto en el presente decreto, se instruye a las instituciones públicas a mantener o adoptar las medidas sanitarias pertinentes en sus respectivos espacios laborales, en coordinación con los ministerios de Administración Pública y Salud Pública y Asistencia Social.
