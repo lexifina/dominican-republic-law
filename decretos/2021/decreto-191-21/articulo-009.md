@@ -1,0 +1,1 @@
+ARTÍCULO 9. Designación del director. El director será designado por el Consejo Directivo de FONVIVIENDA y sus funciones serán representar, dirigir, coordinar y controlar la ejecución de las funciones y programas del Fondo, de conformidad con las normas y lo dispuesto en el presente decreto.
