@@ -1,0 +1,3 @@
+Artículo 10. El período de exploración del área contratada podrá ser hasta de diez (10) años, contados a partir de la fecha efectiva del contrato de otorgamiento de derechos de exploración o explotación de los hidrocarburos, yacimientos de petróleo u otras sustancias hidrocarburíferas, y podrá prorrogarse hasta por cinco (5) años adicionales, previa justificación razonable y aprobación del Ministerio de Energía y Minas.
+
+ARTICULO 3. Se modifican los párrafos I y II del artículo 11, del decreto núm. 83-16, que estableció el Reglamento de Exploración y Producción de Hidrocarburos, del 29 de febrero de 2016, para que en lo adelante se lea de la siguiente manera:
