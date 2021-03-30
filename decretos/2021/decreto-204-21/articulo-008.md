@@ -1,0 +1,1 @@
+ARTÍCULO 8. Presupuesto. Se instruye al Ministerio de Hacienda y a la Dirección General de Presupuesto (DIGEPRES) a hacer los arreglos administrativos pertinentes para que, en forma no limitativa, de la partida aprobada en el Presupuesto 2021 para el Ministerio de Agricultura, se provean los recursos necesarios para el cumplimiento de lo dispuesto en el presente decreto.
