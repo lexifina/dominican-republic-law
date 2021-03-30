@@ -1,0 +1,1 @@
+Artículo 1. El presente Decreto tiene como objeto transformar la Unidad Ejecutora para la Readecuación de La Barquita y Entornos (URBE) facultada mediante el decreto 201-14, del 16 de junio de 2014, por La Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE), con la finalidad de que esta última goce de alcance nacional.
