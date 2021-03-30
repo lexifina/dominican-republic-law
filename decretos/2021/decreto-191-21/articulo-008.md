@@ -1,0 +1,1 @@
+ARTÍCULO 8. Quorum del Consejo Directivo. Las reuniones del Consejo Directivo serán dirigidas por su presidente y se considerarán válidas si cuentan con la presencia de al menos cuatro (4) de sus miembros, siempre que el presidente esté presente.
