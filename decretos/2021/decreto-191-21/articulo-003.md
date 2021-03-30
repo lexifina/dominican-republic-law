@@ -1,0 +1,1 @@
+ARTÍCULO 3. Funcionamiento del FONVIVIENDA. El funcionamiento administrativo y financiero del FONVIVIENDA quedará bajo la responsabilidad de un Consejo Directivo, que es el órgano de máxima autoridad de coordinación y fiscalización del FONVIVIENDA, un director y una Fiduciaria.
