@@ -1,0 +1,1 @@
+ARTÍCULO 1. A partir del lunes 22 de marzo del año en curso, se deja sin efecto el artículo 15 del decreto núm. 133-21, del 1 de marzo de 2021, y sus modificaciones, el cual fijó el horario laboral en el sector público hasta las 3:00 p.m., así como la modalidad del teletrabajo para el 40% de la plantilla de empleados públicos no esenciales para la actividad del Estado.
