@@ -1,0 +1,1 @@
+ARTÍCULO 3. Serán partes del “FIDEICOMISO DE ARTE PÚBLICO” el Estado dominicano, que actuará a través del Ministerio Administrativo de la Presidencia en calidad de fideicomitente y fideicomisario, y Fiduciaria Reservas, S. A., que actuará como fiduciaria.
