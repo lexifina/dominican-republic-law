@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el numeral 80, relativo a la definición de las Instituciones Gubernamentales No Cortables (IGNC), del artículo 2 del decreto núm. 494-07, del 30 de agosto de 2007, que modifica el Reglamento núm. 555-02, de Aplicación de la Ley núm. 125-01, General de Electricidad, del 19 de julio de 2002.
