@@ -1,0 +1,1 @@
+ARTICULO 2. Se modifica la parte capital del artículo 10 del decreto núm. 83-16, que estableció el Reglamento de Exploración y Producción de Hidrocarburos, del 29 de febrero de 2016, para que en lo adelante se lea de la siguiente manera:
