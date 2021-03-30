@@ -1,0 +1,3 @@
+Artículo 2. Se crea La Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE), adscrita al Ministerio de la Presidencia, que tiene por misión, ejecutar y poner en funcionamiento las obras civiles que se requieran para la readecuación de los barrios y entornos con asentamientos irregulares de zonas de alto riesgo de inundaciones, de alta vulnerabilidad, hacinamiento, acceso inadecuado al agua potable y al saneamiento básico, que les sea encomendado por el Ministerio de la Presidencia.
+
+Párrafo. Los proyectos de readecuación llevados a cabo por La Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE) se desarrollarán tomando en consideración el impacto ambiental y garantizando la recuperación de las zonas habitadas.
