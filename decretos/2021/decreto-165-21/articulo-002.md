@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye a la Dirección General de Presupuesto (DIGEPRES) transferir al Consejo Nacional para el Cambio Climático y Mecanismo de Desarrollo Limpio la asignación presupuestaria del Gabinete de Coordinación de la Política Medioambiental y Desarrollo Físico.
