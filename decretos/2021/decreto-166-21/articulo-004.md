@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se ordena la transferencia de todos los activos y proyectos en proceso de ejecución de la Comisión Presidencial para el Ordenamiento y Manejo de la Cuenca del río Yaque del Norte al Ministerio de Medio Ambiente y Recursos Naturales.
