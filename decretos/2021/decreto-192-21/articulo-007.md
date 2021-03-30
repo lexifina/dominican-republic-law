@@ -1,0 +1,1 @@
+Artículo 7. Se instruye a todas las dependencias del gobierno dominicano a prestar la asistencia necesaria para que La Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE) pueda llevar a cabo sus tareas.
