@@ -1,0 +1,1 @@
+ARTÍCULO 5. La duración del “FIDEICOMISO DE ARTE PÚBLICO” será de treinta (30) años contados a partir de la fecha de suscripción del contrato constitutivo. Una vez terminado, el “FIDEICOMISO DE ARTE PÚBLICO” quedará sin efecto y se integrará el patrimonio fideicomitido al Estado dominicano en su calidad de fideicomisario, salvo prórroga expresa por decisión del fideicomitente.
