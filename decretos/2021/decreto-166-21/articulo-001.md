@@ -1,0 +1,1 @@
+ARTÍCULO 1. La Comisión Presidencial para el Ordenamiento y Manejo de la Cuenca del río Yaque del Norte, creada mediante el decreto núm. 57-18, del 30 de enero de 2018, se transforma en el “Gabinete para el Ordenamiento y Manejo de la Cuenca del río Yaque del Norte”. Conservará las funciones y atribuciones asignadas por el decreto núm. 57-18, del 30 de enero de 2018.
