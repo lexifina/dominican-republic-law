@@ -1,0 +1,1 @@
+ARTÍCULO 2. Queda derogado el artículo 81 del decreto núm. 494-07, del 30 de agosto de 2007, que modifica el Reglamento núm. 555-02, de Aplicación de la Ley núm. 125-01, General de Electricidad, del 19 de julio de 2002.
