@@ -1,0 +1,1 @@
+ARTÍCULO 8. Se instruye a la coordinación general del programa Arte Público Dominicano elaborar una propuesta de reglamento interno que determine las funciones operativas de dicho programa. en un plazo de 120 días a partir de la publicación del presente decreto.
