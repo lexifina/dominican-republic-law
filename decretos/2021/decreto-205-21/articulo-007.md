@@ -1,0 +1,1 @@
+ARTÍCULO 7. El programa rendirá informes trimestrales al Ministerio Administrativo de la Presidencia, en los cuales indique el desarrollo de los distintos proyectos a nivel nacional y detalle la ejecución presupuestaria.
