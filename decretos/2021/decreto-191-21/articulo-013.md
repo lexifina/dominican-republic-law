@@ -1,0 +1,1 @@
+ARTÍCULO 13. Reglamento. El Consejo Directivo deberá elaborar el reglamento interno de funcionamiento y de aplicación de las políticas que llevará a cabo el FONVIVIENDA, dentro de un plazo no mayor de 120 días a partir de la promulgación del presente decreto.
