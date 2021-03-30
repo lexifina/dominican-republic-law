@@ -1,0 +1,1 @@
+Artículo 8. Se transfieren todas las responsabilidades adquiridas de la Unidad Ejecutora para la Readecuación de La Barquita y Entornos a La Unidad Ejecutora para la Readecuación de Barrios y Entornos (URBE), tales como bienes, patrimonio, recursos, entre otros.
