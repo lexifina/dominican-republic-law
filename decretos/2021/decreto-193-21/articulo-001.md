@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda sin efecto el artículo 5 del decreto núm. 370-20, del 20 de agosto de 2020, que designó a José Altagracia Sánchez como rector del Instituto Técnico Superior Comunitario de San Luis (ITSC), renunciante.
