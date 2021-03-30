@@ -1,0 +1,1 @@
+ARTÍCULO 2. Este programa consistirá en un proyecto de política social e innovación sociocultural mediante el cual se propondrá la intervención de sectores urbanos en el territorio nacional a través del arte público, urbano y popular.
