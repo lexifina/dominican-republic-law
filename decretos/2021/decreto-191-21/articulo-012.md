@@ -1,0 +1,1 @@
+ARTÍCULO 12. Vinculación con otros sectores. Para la estructuración financiera de proyectos, el FONVIVIENDA podrá vincular a sus programas a: cooperativas, bancos múltiples, asociaciones de ahorros y préstamos, bancos de ahorro y crédito, fondos de pensiones, aseguradoras e inversionistas institucionales en general, y otras entidades de financiación.
