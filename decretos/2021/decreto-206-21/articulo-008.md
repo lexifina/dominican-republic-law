@@ -1,0 +1,1 @@
+ARTÍCULO 8. Se otorga Poder Especial al Ministerio Administrativo de la Presidencia para realizar todos los actos necesarios en términos de las disposiciones legales aplicables para constituir el “FIDEICOMISO DE ARTE PÚBLICO” objeto del presente decreto, lo cual incluye negociar, convenir y suscribir el contrato constitutivo del fideicomiso con Fiduciaria Reservas, S.A.
