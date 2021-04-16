@@ -1,0 +1,3 @@
+ARTÍCULO 2. El Grupo de trabajo para la transformación y profesionalización de la Policía Nacional es un consejo consultivo que se constituye con el objetivo de elaborar y recomendar políticas públicas enfocadas en la reforma legal, institucional, operativa y funcional de la Policía Nacional.
+
+PÁRRAFO. Asesoría Técnica. El Grupo de trabajo para la transformación y profesionalización de la Policía Nacional contará con la asesoría técnica de los expertos nacionales e internacionales que ofrecen servicios al Estado dominicano para la estrategia de seguridad ciudadana Mi País Seguro. El Grupo de trabajo puede contratar otros asesores que entienda necesarios para el cumplimiento de sus objetivos.
