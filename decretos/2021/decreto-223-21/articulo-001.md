@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a la suma de setenta y cinco mil pesos dominicanos con 00/100 (RD$75,000.00) mensuales, la pensión asignada por el Estado dominicano a Mirna Ydalia Mercedes Santos C. de Rivera, titular de la cédula de identidad y electoral núm. 0370000441-3.
