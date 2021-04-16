@@ -1,0 +1,3 @@
+ARTÍCULO 5. Se crea la Oficina Técnica de Ejecución de Desarme (OTEDE) como una dependencia administrativa y presupuestaria del Ministerio de Interior y Policía, específicamente del Viceministerio de Control y Regularización de Armas de Fuego y Municiones.
+
+PÁRRAFO. Se instruye al Ministerio de Hacienda y a la Dirección General de Presupuesto (DIGEPRES) a hacer los arreglos administrativos pertinentes para que, en forma no limitativa, de la partida aprobada en el Presupuesto 2021 para el Ministerio de Interior y Policía, se prevean los recursos necesarios para el cumplimiento de lo dispuesto en el presente decreto
