@@ -1,0 +1,1 @@
+Artículo 134.-Prohibición de doble persecución. Ninguna persona privada de libertad puede ser sancionada dos veces por la misma falta. Párrafo. - Solo se puede imponer la sanción por el período fijado en la presente ley.
