@@ -1,0 +1,1 @@
+Artículo 117.- Revocación de órdenes de traslado. Las órdenes o medidas de traslado pueden ser revocadas por la autoridad judicial competente, siempre que se compruebe la violación de los derechos fundamentales de la persona privada de libertad. TÍTULO XII DEL RÉGIMEN DISCIPLINARIO DE LAS PERSONAS PRIVADAS DE LIBERTAD CAPÍTULO I DE LA FINALIDAD DEL RÉGIMEN DISCIPLINARIO
