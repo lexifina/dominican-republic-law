@@ -1,0 +1,1 @@
+Artículo 18. - Sistema Automatizado de Información Penitenciaria y Correccional. Se crea el Sistema Automatizado de Información Penitenciaria y Correccional (SAIPC), el cual tiene como finalidad la administración de la información relativa a las personas privadas de libertad.

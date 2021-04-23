@@ -1,0 +1,1 @@
+Artículo 156.- Multas por contravenciones. Las multas o sanciones pecuniarias para los casos de contravenciones penales, que no provengan de infracciones de tránsito, serán establecidas por el tribunal competente en el monto comprendido entre la quinta y tercera parte del salario mínimo del sector público. TITULO XV DE LAS DISPOSICIONES FINALES

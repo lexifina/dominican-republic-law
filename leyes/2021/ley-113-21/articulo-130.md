@@ -1,0 +1,1 @@
+Artículo 130.- Comunicación de la sanción y presentación de defensa. La persona privada de libertad tiene derecho a que se le comunique por escrito la sanción que se le haya impuesto. Párrafo. - Ninguna persona privada de libertad será sancionada sin ser previamente informada de la falta que se le atribuya y sin que se le haya permitido presentar su defensa verbal o escrita.

@@ -1,0 +1,1 @@
+Artículo 69.-Etapa de aislamiento mínimo. La etapa de aislamiento mínimo se aplica a las personas privadas de libertad que no presenten peligrosidad. CAPITULO XIII DEL FUNCIONAMIENTO DE LOS CENTROS PENITENCIARIOS DE CORRECCIÓN Y REHABILITACIÓN

@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. El ámbito de aplicación de la presente ley está dirigido a las personas privadas de libertad, a personas en conflicto con la ley, a los servidores correccionales, autoridades judiciales, Ministerio Público, Defensa Pública, representantes legales y religiosos, y otros que serán establecidos en el reglamento de aplicación de la presente ley.
