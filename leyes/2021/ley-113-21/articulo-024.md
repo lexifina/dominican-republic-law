@@ -1,0 +1,1 @@
+Artículo 24.- Funciones del Instituto de Estudios Penitenciarios y Correccionales. El Instituto de Estudios Penitenciarios y Correccionales está a cargo de la dirección y control del proceso de reclutamiento, formación, capacitación, evaluación del personal de la carrera del servicio correccional, e investigaciones derivadas de estas atribuciones.
