@@ -1,0 +1,1 @@
+Artículo 141.- Concesión de beneficios judiciales. Las calificaciones de conducta y de grado de rehabilitación sirven como antecedentes para la concesión de beneficios como salidas temporales, libertad condicional e indulto. CAPÍTULO VI DE LAS MEDIDAS DE SUJECIÓN
