@@ -1,0 +1,1 @@
+Artículo 154.- Fuente de financiamiento de operación del Sistema Penitenciario y Correccional. El funcionamiento y operatividad del Sistema Penitenciario se financia con los fondos provenientes de una partida del presupuesto nacional de la nación.
