@@ -1,0 +1,1 @@
+Artículo 85.- Asistencia médica. Cada centro de corrección y reinserción social contará con un médico general, un psiquiatra y un dentista, del mismo modo, debe existir en el establecimiento un personal paramédico. Párrafo.- El médico general y el personal paramédico deben residir en el centro de corrección y reinserción social, o en sus alrededores.
