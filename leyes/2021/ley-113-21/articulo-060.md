@@ -1,0 +1,1 @@
+Artículo 60.- Período de tratamiento. El período de tratamiento persigue la rehabilitación de la persona privada de libertad conforme las necesidades identificadas en el período de observación, a través de las jornadas ocupacionales, motivacionales y de educación o capacitación.

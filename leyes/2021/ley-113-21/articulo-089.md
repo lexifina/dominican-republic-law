@@ -1,0 +1,1 @@
+Artículo 89.- Asistencia médica externa. Las personas privadas de libertad pueden solicitar, a su costo, los servicios médicos de profesionales ajenos al centro de corrección y reinserción social, excepto cuando las razones de seguridad aconsejen limitar este derecho.

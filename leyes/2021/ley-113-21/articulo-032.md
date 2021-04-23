@@ -1,0 +1,1 @@
+Artículo 32.- Personal de vigilancia interior. Es el personal que tiene a su cargo el control interior de los centros de corrección y rehabilitación, por lo que mantendrán, en el ejercicio de sus funciones, un contacto permanente con las personas privadas de libertad.

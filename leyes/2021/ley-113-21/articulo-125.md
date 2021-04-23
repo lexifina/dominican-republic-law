@@ -1,0 +1,1 @@
+Artículo 125.- Finalidad de las sanciones disciplinarias. Las sanciones disciplinarias tienen como finalidad educar, prevenir y disuadir a las personas privadas de libertad de la comisión de faltas disciplinarias o de reincidir en ellas.

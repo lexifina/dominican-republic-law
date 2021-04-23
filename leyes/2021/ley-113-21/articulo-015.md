@@ -1,0 +1,1 @@
+Artículo 15.- Designación del director general de Servicios Penitenciarios y Correccionales. El director general de Servicios Penitenciarios y Correccionales es designado por el procurador general de la República.
