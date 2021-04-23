@@ -1,0 +1,1 @@
+ARTÍCULO 4. Mantenimiento de medidas de distanciamiento. Todas las demás excepciones previstas por el Decreto núm. 133-21 que establece el toque de queda y las demás medidas de distanciamiento físico en el territorio nacional, del 1 de marzo de 2021, y sus modificaciones, siguen vigentes.
