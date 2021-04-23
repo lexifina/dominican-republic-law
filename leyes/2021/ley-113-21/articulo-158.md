@@ -1,0 +1,1 @@
+Artículo 158.- Transitorio: Reglamento de aplicación. La Procuraduría General de la República cuenta con un plazo de ciento veinte días para someter al Poder Ejecutivo el proyecto de reglamento de aplicación de la presente ley. El Poder Ejecutivo cuenta con un plazo de no mayor de sesenta días, para su aprobación y publicación.
