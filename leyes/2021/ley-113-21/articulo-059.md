@@ -1,0 +1,1 @@
+Artículo 59.- Duración. El período de observación dura de diez a treinta días, y se mantiene a la persona privada de libertad en una dependencia separada del resto de la población privada de libertad. _________________________________________________________________________ CAPÍTULO VII DEL PERÍODO DE TRATAMIENTO
