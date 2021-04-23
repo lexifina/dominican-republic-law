@@ -1,0 +1,1 @@
+Artículo 51.- Deliberaciones cuórum. Para las deliberaciones de la Junta de Tratamiento será necesaria la presencia de más de la mitad de los miembros y sus integrantes deben guardar discreción sobre las deliberaciones.
