@@ -1,0 +1,1 @@
+Artículo 87.- Atención especial por condiciones de salud. Las personas privadas de libertad con situaciones especiales de salud, y específicamente de enfermedades infectocontagiosas, recibirán un tratamiento especial, conforme los lineamientos trazados en el reglamento de aplicación de la presente ley y protocolos correspondientes.

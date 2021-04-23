@@ -1,0 +1,1 @@
+Artículo 136.- Modificación o suspensión de sanciones. La Comisión de Vigilancia, Evaluación y Sanción podrá, previo informe del médico general, modificar o suspender las sanciones disciplinarias, si la salud física o mental de la persona privada de libertad se ve afectada por dichas sanciones.

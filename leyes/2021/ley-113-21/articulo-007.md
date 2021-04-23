@@ -1,0 +1,1 @@
+Artículo 7.- Consejo Nacional Consultivo de Servicios Penitenciarios y Correccionales. Se crea el Consejo Nacional Consultivo de Servicios Penitenciarios y Correccionales (CNCSPC), el cual funge como órgano asesor y de consulta de la Dirección de Servicios Penitenciarios y Correccionales.

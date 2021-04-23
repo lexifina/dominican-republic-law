@@ -1,0 +1,1 @@
+Artículo 137.- Infracción de carácter penal. Los casos que constituyan infracción a la ley penal serán remitidos ante el Ministerio Público del lugar donde se hayan cometido los hechos. CAPÍTULO V DE LA CONDUCTA
