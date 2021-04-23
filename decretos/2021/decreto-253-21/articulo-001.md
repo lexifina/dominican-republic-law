@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del decreto. El presente decreto tiene por único objeto disponer la variación del horario del toque de queda vigente, establecido en el Decreto núm. 133-21 de fecha 1 de marzo de 2021 y prorrogado por el Decreto núm. 231-21 de fecha 14 de abril del año 2021.
