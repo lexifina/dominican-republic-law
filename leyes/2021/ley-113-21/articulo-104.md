@@ -1,0 +1,1 @@
+Artículo 104.- Medidas de seguridad para ingreso y egreso de visitas. Los centros de corrección y reinserción social adoptarán las medidas de seguridad pertinentes para toda visita o contacto de la persona privada de libertad con el mundo exterior, incluyendo el conocimiento previo de las características de las personas visitantes o con aquellas que se relacionen en el exterior.
