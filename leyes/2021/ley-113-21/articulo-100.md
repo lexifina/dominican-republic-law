@@ -1,0 +1,1 @@
+Artículo 100. - Política de remuneración del trabajo. La política de remuneración, una vez aprobada por la Procuraduría General de la República, será aplicada por la dirección de los centros de rehabilitación correccional, quienes deben fijar el monto de los salarios de las personas privadas de libertad, conforme a los criterios establecidos en el artículo 101.

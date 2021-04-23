@@ -1,0 +1,1 @@
+Artículo 29.- Formación del personal penitenciario y correccional. Los miembros del personal penitenciario y correccional, antes de ser nombrados y durante el desempeño de sus funciones, quedan sujetos a la obligación de tomar y aprobar los cursos de formación y de actualización que establezca el Instituto de Estudios Penitenciarios y Correccionales.

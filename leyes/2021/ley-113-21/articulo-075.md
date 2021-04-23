@@ -1,0 +1,1 @@
+Artículo 75.- Alimentación. Toda persona privada de libertad debe recibir una alimentación adecuada para el mantenimiento de su salud. _________________________________________________________________________

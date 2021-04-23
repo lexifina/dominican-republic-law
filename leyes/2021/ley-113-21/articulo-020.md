@@ -1,0 +1,1 @@
+Artículo 20.- Contenido de la información del Sistema. La información depositada en el Sistema Automatizado de Información Correccional relativa a las personas privadas de libertad, debe incluir los datos personales, así como los relativos a su proceso judicial y al protocolo unificado del interno, y otros que el reglamento de aplicación determine.
