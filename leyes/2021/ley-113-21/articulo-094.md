@@ -1,0 +1,1 @@
+Artículo 94.-Trabajo. El trabajo es un derecho y un deber de las personas privadas de libertad, y constituye un elemento fundamental en la función motivacional y de formación profesional, por lo que deberá permitirse a los internos de los centros que tengan la facilidad, conforme el reglamento correspondiente y para contribuir a una posterior reinserción a la sociedad.

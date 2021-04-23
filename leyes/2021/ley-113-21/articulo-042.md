@@ -1,0 +1,1 @@
+Artículo 42. - Integrantes. La Comisión de Vigilancia, Evaluación y Sanción está integrada por: 1. El director del Centro de Corrección y Reinserción Social. 2. El consultor jurídico del centro. 3. El subdirector administrativo. 4. El psiquiatra y el médico del centro. 5. Un miembro de la Comisión de Cárceles de la Defensa Pública.

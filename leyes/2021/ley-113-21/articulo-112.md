@@ -1,0 +1,1 @@
+Artículo 112.- Restricciones del permiso. La persona privada de libertad, beneficiaria de un permiso de salida por enfermedad grave o muerte, será acompañada por dos o más vigilantes para garantizar la seguridad.

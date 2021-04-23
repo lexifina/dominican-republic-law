@@ -1,0 +1,1 @@
+Artículo 90.- Servicios de obstetricia y pediatría. Los centros de corrección y rehabilitación para mujeres contarán con una dependencia dotada del material de obstetricia y pediatría necesario para el tratamiento de las embarazadas y de las que acaban de dar a luz, así como para atender aquellos partos cuya urgencia no permita el traslado a un centro de la Red Nacional de Salud.

@@ -1,0 +1,1 @@
+Artículo 97.- Dirección y control del trabajo. La organización y dirección del trabajo correccional será establecido en el reglamento de aplicación para los centros penitenciarios y correccionales que les aplique.

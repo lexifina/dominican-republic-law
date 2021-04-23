@@ -1,0 +1,1 @@
+Articulo 160.- Entrada en vigencia. La presente ley entrará en vigencia a partir de la fecha de su promulgación y publicación, según lo establecido en la Constitución de la República, y una vez transcurridos los plazos señalados en el Código Civil de la República Dominicana.

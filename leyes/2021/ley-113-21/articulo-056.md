@@ -1,0 +1,1 @@
+Artículo 56.-Disponibilidad de plazas. La Dirección General de Servicios Penitenciarios y Correccionales debe definir la cantidad de plazas disponibles de cada centro de corrección y reinserción social, conforme los reglamentos vigentes. CAPÍTULO V DEL SISTEMA PROGRESIVO DEL RÉGIMEN PENITENCIARIO Y CORRECCIONAL

@@ -1,0 +1,1 @@
+Artículo 105.- Información a los visitantes. Los centros de corrección y reinserción social informarán a todos los visitantes las reglas y normas que seguirán durante su permanencia en el establecimiento.
