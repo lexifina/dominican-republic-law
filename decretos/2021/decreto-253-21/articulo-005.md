@@ -1,0 +1,1 @@
+ARTÍCULO 5. Vigencia de las medidas dispuestas en el presente decreto. Todas las medidas dispuestas en el presente decreto entrarán en vigor a partir del lunes 19 de abril y hasta el domingo 16 de mayo del año en curso, ambos inclusive, en cuyo momento las autoridades revisarán dichas medidas.
