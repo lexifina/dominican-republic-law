@@ -1,0 +1,1 @@
+Artículo 45. - Evaluación de propuestas. La Comisión de Evaluación y Sanción debe resolver sobre las propuestas que deben ser sometidas al juez de la ejecución de la pena relativa al avance, retroceso, sanciones y permisos de las personas privadas de libertad sometidas a tratamiento.

@@ -1,0 +1,1 @@
+Artículo 119.- Suministro de información sobre el régimen disciplinario. Toda persona privada de libertad, al momento de ingresar al centro de corrección y reinserción social será correcta y oportunamente informada acerca del régimen disciplinario que rige el centro. CAPÍTULO II DE LAS FALTAS DISCIPLINARIAS
