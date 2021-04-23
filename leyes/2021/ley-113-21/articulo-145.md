@@ -1,0 +1,1 @@
+Artículo 145.- Carácter obligatorio de la reinserción social. La reinserción social debe ser obligatoria, como la garantía que el Estado provee a la sociedad dominicana, por lo que es responsabilidad del juez de ejecución de la pena instruir, requerir y demandar la inclusión, seguimiento y cumplimiento del programa de inserción social de los egresados de los centros.

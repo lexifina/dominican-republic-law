@@ -1,0 +1,1 @@
+Artículo 155.- Actualización de cuantía de multas por infracciones penales. Se establece que las multas o sanciones pecuniarias para las diferentes infracciones, sean crímenes o delitos, cuya cuantía sea menor a la tercera parte del salario mínimo del sector público, en lo adelante se elevan a un salario mínimo del sector público.

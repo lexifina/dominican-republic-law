@@ -1,0 +1,1 @@
+Artículo 12.-Finalidad de la Dirección General de Servicios Penitenciarios y Correccionales. La Dirección General de Servicios Penitenciarios y Correccionales tiene a su cargo la supervisión de la aplicación de las políticas correccionales, a través de las direcciones de los centros de corrección y rehabilitación y del medio libre.
