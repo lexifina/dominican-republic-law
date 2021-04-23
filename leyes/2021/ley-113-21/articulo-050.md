@@ -1,0 +1,1 @@
+Artículo 50.- Reuniones. La Junta de Tratamiento se debe reunir ordinariamente una vez por semana y, extraordinariamente todas las veces que sea necesario. _________________________________________________________________________
