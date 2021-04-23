@@ -1,0 +1,1 @@
+Artículo 140.- Concesión de beneficios internos. La calificación de conducta tendrá valor para la concesión de beneficios, tales como: 1. Recibir visitas con mayor frecuencia. 2. Prolongación de tiempo de recreación. 3. Asistencia a actividades deportivas, culturales o recreativas. 4. Las demás prerrogativas que se establezcan en la presente ley y los reglamentos.
