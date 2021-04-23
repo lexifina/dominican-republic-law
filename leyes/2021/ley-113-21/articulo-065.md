@@ -1,0 +1,1 @@
+Artículo 65.- Régimen de clasificación interior por grado de tratamiento. El régimen de clasificación interior por grado de tratamiento, aplicable a las personas privadas de libertad, se ejecutará previo informe de la Junta de Tratamiento y conforme se establezca en el reglamento de aplicación de la presente ley.
