@@ -1,0 +1,1 @@
+Artículo 121.- Clasificación de las faltas. Las faltas disciplinarias se clasifican en: 1. Faltas leves. 2. Faltas graves, y _________________________________________________________________________ 3. Faltas muy graves.

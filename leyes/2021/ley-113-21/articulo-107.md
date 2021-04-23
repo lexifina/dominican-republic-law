@@ -1,0 +1,1 @@
+Artículo 107.- Vigilancia en la reunión o entrevistas. Las reuniones o entrevista contarán con la presencia de un vigilante de seguridad, el cual permanecerá a una distancia prudente que garantice la privacidad de la conversación entre la persona privada de libertad y el visitante.
