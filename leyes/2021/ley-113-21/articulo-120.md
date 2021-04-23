@@ -1,0 +1,1 @@
+Artículo 120.- Faltas disciplinarias. Las faltas disciplinarias son los actos cometidos por las personas privadas de libertad que transgreden las normas de la disciplina interna y que conllevan la aplicación de las sanciones.
