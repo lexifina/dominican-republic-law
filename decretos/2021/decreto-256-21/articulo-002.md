@@ -1,0 +1,17 @@
+ARTÍCULO 2. Se modifica el artículo 7 del referido Decreto núm. 78-14, para que en lo adelante disponga de la siguiente manera:
+
+“Artículo 7. Métodos. A los efectos de lo dispuesto en el párrafo VII del artículo 281 del Código Tributario, que establece los métodos aplicables para la determinación del precio de libre competencia de las operaciones entre partes relacionadas:
+
+a) Método del Precio Comparable No Controlado: consiste en comparar el precio facturado por bienes transferidos o servicios prestados en una operación entre partes relacionadas, con el precio facturado por bienes o servicios iguales o similares, transmitidos en una operación con o entre independientes en circunstancias comparables.
+
+b) Método del Precio de Reventa: consiste en restar del precio de venta de un bien o de un servicio a una parte independiente, el margen de utilidad bruta aplicado con o entre partes independientes en operaciones comparables, para obtener el costo de adquisición en condiciones de libre competencia. Es fundamentalmente aplicable en operaciones de compra, distribución, comercialización o adquisición de bienes para la reventa, que no han sufrido una alteración o modificación sustantiva o a las cuales no se les ha agregado un valor significativo.
+
+c) Del Costo Adicionado: consiste en incrementar al valor de adquisición o costo de producción de un bien o de la prestación de un servicio, en una transacción con o entre partes relacionadas, el margen de utilidad bruta que se obtenga en operaciones idénticas o similares con o entre partes independientes. Es fundamentalmente aplicable en operaciones de ventas de bienes y servicios sobre los cuales existen márgenes de utilidad bruta comparables.
+
+d) Método de la Partición de Utilidades: consiste en asignar a cada parte relacionada que realice de forma conjunta una o varias operaciones, la parte del resultado común derivado de dicha operación u operaciones. Esta asignación se hará en función de un criterio que refleje adecuadamente las condiciones que habrían suscrito personas o entidades independientes en circunstancias similares. Para esta asignación se podrá utilizar alguno de los siguientes enfoques:
+
+1) Análisis de contribución: consiste en dividir los beneficios relevantes de la transacción relacionada con base en el valor relativo de las contribuciones realizadas por cada participante.
+
+2) Análisis residual: consiste en dividir los beneficios relevantes de la transacción relacionada con base en la evaluación de dos categorías: i) las contribuciones que puedan efectivamente ser asignadas de acuerdo con alguno de los métodos descritos en los literales a), b), c) y e) de este artículo, y ii) las que tienen carácter único y de alto valor y que son atribuibles a un alto nivel de integración o a la asunción de riesgos económicamente significativos.
+
+e) Método del Margen Neto de la Transacción: consiste en fijar el precio a través del margen de utilidad que hubieren obtenido partes independientes en operaciones comparables. El margen de utilidad puede ser obtenido con base a variables tales como activos, ventas, costos, gastos o flujos de efectivo. Es aplicable cuando se realicen operaciones en las que existen prestaciones o transacciones desarrolladas por las partes relacionadas, cuando no puedan identificarse los márgenes brutos de las operaciones o cuando sea difícil obtener información confiable sobre precios de alguna de las partes involucradas en la transacción”.
