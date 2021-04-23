@@ -1,0 +1,1 @@
+Artículo 61.- Actividades. El período de tratamiento se nutre de actividades educativas, laborales, deportivas, culturales, artísticas, recreativas y espirituales, las cuales se desarrollan en el marco de los valores éticos y morales y en un ambiente de disciplina.
