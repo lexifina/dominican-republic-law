@@ -1,0 +1,1 @@
+Artículo 148.- Finalidad. La finalidad de la Dirección para el Medio Libre es contribuir a la reinserción social de las personas egresadas de los centros de corrección y reinserción social, en el período de prueba, así como la gestión de las medidas alternativas a la prisión.
