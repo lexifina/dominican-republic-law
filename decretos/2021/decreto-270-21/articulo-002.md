@@ -1,0 +1,3 @@
+ARTÍCULO 2. El parque de zona franca industrial SOUTH INDUSTRIAL PARK SIP funcionará en tres (3) porciones de terrenos con un área total de ciento treinta y cinco mil veinte y siete punto treinta metros cuadrados (135,027.30 m²) dentro del ámbito de los inmuebles con designaciones catastrales: 308368802838(117,381.93 m²), 308368736365 (14,050.37 m²) y 308368835409 (3,595.00 m²), provincia San Cristóbal, República Dominicana, correspondiéndoles en conjunto los siguientes linderos:
+
+Al norte: Autopista 6 de Noviembre, e inmueble con designación catastral 308368933217. Al sur: Parcelas núm. 241, 4-POR-B-3-E, e inmueble con designación catastral 308367684425. Al este: Parcela núm. 4-POR-B-6. Al oeste: Parcela núm. 192.
