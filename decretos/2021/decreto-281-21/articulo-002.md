@@ -1,0 +1,1 @@
+ARTICULO 2. Modificación al artículo 3 del Decreto núm. 57-18. Se modifica el artículo 3 del Decreto núm. 57-18, para que, en vez del Ministerio de la Presidencia, sea el Ministerio de Medio Ambiente y Recursos Naturales que presida la Comisión Presidencial para el Manejo de la Cuenca del Río Yaque del Norte.
