@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a la suma ochenta mil pesos dominicanos con 00/100 (RD$80,000.00) mensuales, la pensión asignada por el Estado dominicano a Andrés Joaquín Marte Fuertes, titular de la cédula de identidad y electoral núm. 056-0002979-6.
