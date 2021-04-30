@@ -1,0 +1,3 @@
+ARTÍCULO 4. Se agrega el siguiente artículo 32 al capítulo II del Reglamento de la Ley 50-88, sobre Drogas y Sustancias Controladas de la República Dominicana:
+
+“ARTÍCULO 32. Cada empresa que cuente con el Certificado de Inscripción de Drogas Controladas Clase “B” de los precursores alcohol metílico (metanol), alcohol etílico (etanol), alcohol isopropílico (isopropanol) y alcohol propílico (propanol) debe llevar un inventario por separado de cada tipo de estos productos. Toda merma o pérdida debe estar técnicamente justificada y ser debidamente comprobada por la Dirección General de Aduanas (DGA) e informada a la Dirección Nacional de Control de Drogas (DNCD)”.
