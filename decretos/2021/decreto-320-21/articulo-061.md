@@ -1,0 +1,1 @@
+Artículo 61.- Garantía de participación informada. Los Planes de Comunicación para la Educación y Participación Social son instrumentos para garantizar la participación informada de los sectores de la sociedad en los programas y demás instrumentos de política establecidos en el artículo 19 de la Ley núm. 225-20.
