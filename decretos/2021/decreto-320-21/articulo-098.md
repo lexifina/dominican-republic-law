@@ -1,0 +1,3 @@
+Artículo 98.- Reutilización de residuos. Los envases que hayan estado en contacto con materiales o residuos peligrosos podrán ser reutilizados para contener el mismo tipo de materiales o residuos peligrosos u otros compatibles con los envasados originalmente, siempre y cuando dichos envases no permitan la liberación de los materiales o residuos peligrosos contenidos en ellos.
+
+Párrafo.- Los envases vacíos que contuvieron agroquímicos o plaguicidas o sus residuos se sujetarán a los criterios establecidos en los planes de manejo, en el reglamento técnico correspondiente o en otras disposiciones legales aplicables.
