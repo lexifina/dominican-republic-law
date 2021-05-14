@@ -1,0 +1,1 @@
+Artículo 158.- Para la puesta en ejecución de lo establecido en el artículo 32 de este Reglamento, se deberá emitir y publicar en un medio de circulación nacional y en el portal institucional del Ministerio, el acto administrativo que establezca montos y formas de cálculo para los seguros y garantías en un plazo no mayor a seis meses desde la entrada en vigencia del Reglamento.

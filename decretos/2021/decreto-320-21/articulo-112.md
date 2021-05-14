@@ -1,0 +1,1 @@
+Artículo 112.- Características de los centros de confinamiento. Las características de construcción y las distancias asociadas a las formaciones geológicamente estables deben ser tales que garanticen la estabilidad mecánica de la cavidad, la correcta operación en la misma y la nula migración de residuos de la cavidad, conforme al reglamento técnico correspondiente.
