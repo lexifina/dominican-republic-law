@@ -1,0 +1,3 @@
+Artículo 113.- Características de los centros de confinamiento. Las obras superficiales de los confinamientos en formaciones geológicamente estables deben diseñarse y construirse con sujeción a los criterios establecidos en el artículo 112 del presente Reglamento, así como en las especificaciones previstas en los reglamentos técnicos.
+
+Párrafo.- La evaluación de las instalaciones del confinamiento se realizará al concluir su construcción y antes de empezar con la operación, para lo cual se deben realizar pruebas que confirmen la integridad mecánica, estabilidad y volumen final del confinamiento.
