@@ -1,0 +1,1 @@
+Artículo 59.- Divulgación. Se dará a conocer cada Plan Municipal para la Gestión Integral de Residuos mediante una audiencia pública en la respectiva jurisdicción, con el fin de promover su implementación y fomentar la participación ciudadana.
