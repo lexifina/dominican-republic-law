@@ -1,0 +1,1 @@
+Artículo 3. Partes del Fideicomiso. Serán parte del FIDEICOMISO MASGAS, el Estado dominicano, actuando a través del Ministerio de Industria, Comercio y Mipymes como Fideicomitente y Fideicomisario, y la sociedad comercial Fiduciaria Reservas, S.A., como Fiduciaria.
