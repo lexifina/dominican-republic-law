@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se eleva a la suma de sesenta mil pesos dominicanos con 0/100 (RD$60,000.00) mensuales, la pensión asignada por el Estado dominicano a Héctor Lirio Galván Conde, titular de la cédula de identidad y electoral núm. 067-0000647-8.
