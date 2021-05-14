@@ -1,0 +1,5 @@
+Artículo 28.- Empresa prestadora de servicio. La responsabilidad de gestión de residuos, por parte de las empresas autorizadas para la prestación de servicios de gestión, iniciará desde el momento en que les sean entregados los mismos por el generador, por lo cual, deberán revisar que tales residuos se encuentren debidamente identificados, clasificados, etiquetados o marcados y envasados. La responsabilidad terminará cuando entreguen los residuos al destinatario de la siguiente etapa de gestión y este suscriba el manifiesto de recepción correspondiente.
+
+Párrafo I.- La información que se contengan en los manifiestos se expresará bajo declaración jurada por parte del generador y de los prestadores de servicios que intervengan en cada una de las etapas de gestión.
+
+Párrafo II.- Cuando la información contenida en el manifiesto resulte falsa o inexacta y con ello se ocasione una gestión inadecuada que cause daño al medio ambiente o afecte la seguridad de las personas, corresponderá a quien proporcionó dicha información responder por los daños ocasionados.
