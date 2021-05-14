@@ -1,0 +1,1 @@
+Artículo 15.- Obligación de evitar riesgos para la salud y garantizar seguridad de las personas y el ambiente. De conformidad con la evaluación de riesgos y la etapa de gestión en la que se encuentra, el almacenamiento, transporte y manejo de residuos peligrosos deberán efectuarse de manera tal que no sea un riesgo para la salud y seguridad de las personas y el ambiente.

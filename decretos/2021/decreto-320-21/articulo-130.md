@@ -1,0 +1,3 @@
+Artículo 130.- Valorización de residuos. Para el cumplimiento del principio de valorización y aprovechamiento de los residuos a que se refiere el numeral 2 del artículo anterior, se podrá transmitir la propiedad de los mismos, a título oneroso o gratuito, para ser utilizados como insumo o materia prima en otro proceso productivo y podrán considerarse como subproductos cuando la transmisión de propiedad se encuentre documentada e incluida en el plan de manejo que se haya registrado ante el Ministerio.
+
+Párrafo.- Los residuos serán valorizados cuando se incorporen al proceso que los generó, ya sea a un proceso biológico, físico o químico y ello sea determinado en el plan de manejo que se haya registrado ante el Ministerio.

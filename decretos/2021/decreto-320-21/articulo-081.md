@@ -1,0 +1,1 @@
+Artículo 81.- Plazos de resolución. Los plazos de resolución para las autorizaciones, atendiendo a la actividad respecto de la cual se solicite, serán los establecidos en el procedimiento de autorizaciones ambientales del Ministerio de Medio Ambiente y Recursos Naturales.
