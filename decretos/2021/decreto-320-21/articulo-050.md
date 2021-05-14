@@ -1,0 +1,1 @@
+Artículo 50.- Mesas de trabajo. Se podrán convocar mesas de trabajo locales, regionales y sectoriales, para efectos de elaborar instrumentos legales, propuestas técnicas, análisis de problemáticas concretas, en la búsqueda de soluciones locales, regionales o sectoriales, las cuales serán convocadas y coordinadas por la institución responsable de conformarlas.
