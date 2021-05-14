@@ -1,0 +1,3 @@
+Artículo 37.- La Secretaría del Sistema Nacional para la Gestión Integral de los Residuos, para el cumplimiento de su objeto podrá requerir la creación de comisiones técnicas especiales, así como la participación en calidad de invitados, de otras instituciones, sectores y profesionales.
+
+Párrafo.- Se podrán crear las siguientes comisiones especiales: comisión de asuntos concernientes a la gestión de residuos peligrosos, comisión de asuntos concernientes a la gestión de residuos especiales, comisión de grandes generadores; sin detrimento de cualquier otra que sea necesaria para el cumplimiento de su objeto.
