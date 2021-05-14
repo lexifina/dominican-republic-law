@@ -1,0 +1,1 @@
+Artículo 16.- Residuos peligrosos generados en unidades habitacionales. En la recolección de residuos peligrosos generados en las unidades habitacionales, cada ayuntamiento deberá emitir las indicaciones respectivas acerca de la forma en que estos serán recolectados. Sin embargo, los usuarios del servicio están obligados a separar los residuos peligrosos de los no peligrosos.

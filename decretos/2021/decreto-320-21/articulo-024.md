@@ -1,0 +1,1 @@
+Artículo 24.- Obligaciones respecto al Plan de Manejo. Sin perjuicio de las obligaciones previstas en el artículo anterior, los grandes generadores de residuos someterán a consideración del Ministerio el plan de manejo de sus residuos conforme al procedimiento previsto en el artículo 134 del presente Reglamento.
