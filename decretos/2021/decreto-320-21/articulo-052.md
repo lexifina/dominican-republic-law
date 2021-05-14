@@ -1,0 +1,1 @@
+Artículo 52.- Competencia. Compete al Ministerio de Medio Ambiente y Recursos Naturales, la creación del Programa Nacional de Remediación y Rehabilitación de Sitios Contaminados mediante reglamento técnico.
