@@ -1,0 +1,3 @@
+ARTÍCULO 2. Modificación del artículo 1 del Decreto núm. 268-16. Se modifica el artículo 1 del Decreto núm. 268-16 para que en lo adelante se lea de la siguiente manera:
+
+“ARTÍCULO 1.- El presente decreto tiene por objeto crear una comisión especial encargada de inventariar todos los terrenos propiedad del Estado, auditar las operaciones inmobiliarias de que han sido objeto, determinar la vocación de uso de los mismos, hacer eficientes los actos de levantamientos, modificaciones y actualizaciones parcelarias que permitan regularizar dichos terrenos y su tenencia, y decidir sobre su aprovechamiento por parte de otras instituciones del Estado”.
