@@ -1,0 +1,5 @@
+Artículo 88.- Transferencia de autorizaciones de manejo de residuos. Los titulares de una autorización podrán solicitar al Ministerio la modificación de dicha autorización, para lo cual deberán presentar una solicitud, mediante el formato establecido, la cual contendrá el número de autorización, la modificación que solicita y las causas que motivan la modificación, anexando los documentos con los cuales se acrediten dichas causas.
+
+Párrafo I.- El Ministerio aprobará, en su caso, la modificación solicitada en apego a las disposiciones contenidas en este Reglamento para el otorgamiento de autorizaciones.
+
+Párrafo II.- Cuando se trate de cambio de denominación o razón social bastará con que se dé aviso al Ministerio, mismo que se formulará por escrito y el cual deberá acompañarse de copia certificada del registro en el Registro Mercantil correspondiente de la persona jurídica, y en la cual se haya acordado y aprobado el cambio de denominación o razón social, así como el instrumento jurídico mediante el cual se acredita la personalidad de quien será el representante legal de la empresa a la que se ha cambiado la denominación o razón social.
