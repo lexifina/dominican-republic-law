@@ -1,0 +1,3 @@
+Artículo 152.- Importación temporal de residuos. Las industrias que utilicen insumos sujetos al régimen de importación temporal para producir mercancías de exportación, estarán obligadas a presentar al Ministerio el aviso acerca de los materiales importados en el formato que al efecto expida, señalando su volumen y en su caso, características de peligrosidad, así como los volúmenes y características de los residuos peligrosos y/o de manejo especial que se generen a partir de ellos.
+
+Párrafo.- Los volúmenes y características de los residuos se informarán al momento del retorno o aviso de reciclaje, según corresponda.
