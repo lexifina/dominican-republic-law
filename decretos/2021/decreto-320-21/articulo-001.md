@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. El presente Reglamento tiene por objeto regular la implementación de la Ley núm. 225-20, General de Gestión Integral y Coprocesamiento de Residuos Sólidos, estableciendo el régimen jurídico para la gestión integral de los residuos, a fin de prevenir la generación y fomentar su reducción, reutilización, reciclaje, aprovechamiento y valorización.
