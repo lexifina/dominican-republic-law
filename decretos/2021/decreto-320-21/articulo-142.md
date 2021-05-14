@@ -1,0 +1,1 @@
+Artículo 142.- Modificación a la autorización de importación y exportación. Cualquier cambio en la autorización de importación o exportación deberá ser solicitado al Ministerio y deberá presentarse el original de la misma para su cancelación y los documentos que se requieran para hacer los cambios procedentes.

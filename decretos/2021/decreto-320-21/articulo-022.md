@@ -1,0 +1,1 @@
+Artículo 22.- Responsabilidad del generador de la gestión integral de los residuos. El generador es el responsable de la gestión de los residuos desde su generación hasta su disposición final, salvo lo señalado en el artículo 28 del presente Reglamento.
