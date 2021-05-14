@@ -1,0 +1,3 @@
+Artículo 29.- Portal electrónico de residuos. Para el cumplimiento de lo dispuesto en el artículo 67 de la Ley núm. 225-20, el Ministerio establecerá el Subsistema de Información Ambiental de los Residuos, en el cual operará una base de datos que contenga información sobre las empresas autorizadas para el manejo de residuos y la pondrá a disposición del particular a través de su portal electrónico.
+
+Párrafo.- El Subsistema Nacional de Información de Residuos, en virtud del artículo 31 de la Ley núm. 225-20, es creado dentro del Sistema Nacional de Información de Medio Ambiente y Recursos Naturales referido en la Ley núm. 64-00, que crea el Ministerio de Medio Ambiente y Recursos Naturales.
