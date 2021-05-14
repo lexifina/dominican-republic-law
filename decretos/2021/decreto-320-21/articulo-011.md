@@ -1,0 +1,1 @@
+Artículo 11.- Manejo de residuos especiales. Las etapas de gestión de almacenamiento, transporte y manejo de residuos especiales deberán efectuarse de manera tal que no sean un riesgo para la salud y seguridad de las personas y el ambiente.
