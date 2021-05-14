@@ -1,0 +1,3 @@
+Artículo 9. Oficina Coordinadora. En el contrato constitutivo se estipulará que el FIDEICOMISO MASGAS se apoyará en la Oficina Coordinadora General que creará la Fiduciaria dentro de su estructura interna, conforme a las normas y procedimientos legales vigentes, con el objeto de realizar, coordinar, fiscalizar y supervisar las labores técnicas y operativas que le sean encargadas en el marco de sus atribuciones.
+
+Párrafo. A través de la Oficina Coordinadora se llevará a cabo el proceso operativo de contratación de una empresa especializada para la operación del Sistema de Control de Expendio (SICOEX).
