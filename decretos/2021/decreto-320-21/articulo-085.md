@@ -1,0 +1,1 @@
+Artículo 85.- Unificación de trámites. El Ministerio podrá establecer los mecanismos que permitan unificar en un solo procedimiento los trámites derivados del presente ordenamiento con otros que sean de su competencia, mediante el acto administrativo que se publique en el portal electrónico institucional del Ministerio de Medio Ambiente y Recursos Naturales.
