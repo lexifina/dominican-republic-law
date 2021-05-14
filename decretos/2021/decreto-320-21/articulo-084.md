@@ -1,0 +1,1 @@
+Artículo 84.- Acumulación de autorizaciones. Cuando alguno de los trámites previstos en el presente Reglamento requiera de otra autorización por parte del Ministerio, se acumularán los procedimientos y se emitirá la resolución que corresponda dentro del plazo más alto que haya sido establecido entre los trámites acumulados.

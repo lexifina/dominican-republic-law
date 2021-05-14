@@ -1,0 +1,5 @@
+Artículo 127.- Planes de manejo de microgeneradores. Las autoridades de cada ayuntamiento o distrito municipal, en coordinación con el Ministerio, instrumentarán planes de manejo que incorporen el manejo integral de los residuos que se generen en los hogares en cantidades iguales o menores a las que generan los microgeneradores, al desechar productos de consumo que contengan materiales peligrosos, así́ como en unidades habitacionales o en oficinas, instituciones, dependencias y municipios y que serán implementados por estas.
+
+Párrafo I.- Los ayuntamientos y juntas de distritos municipales que presten el servicio público de limpieza o que ejecuten programas para la separación, recolección y acopio de los residuos señalados en el párrafo anterior y que por tal razón posean residuos peligrosos, deberán observar los criterios de manejo establecidos en la ley, el presente Reglamento y los reglamentos técnicos aplicables.
+
+Párrafo II.- Los planes de manejo señalados en el presente artículo pueden incluir otros residuos de manejo especial y sólidos urbanos que, conforme a la ley, no estén sujetos a un plan de manejo.
