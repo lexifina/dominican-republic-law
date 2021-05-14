@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Este Reglamento al igual que la Ley núm. 225-20, rige en todo el territorio nacional sobre todas las actividades, procesos y operaciones que generen residuos, así como el manejo de éstos, incluyendo actividades de importación y exportación.
