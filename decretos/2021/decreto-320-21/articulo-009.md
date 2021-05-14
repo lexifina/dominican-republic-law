@@ -1,0 +1,5 @@
+Artículo 9.- Residuos nuevos o no incluidos. Además de los residuos indicados tanto en la Ley núm. 225-20 como en este Reglamento, cualquier persona física o jurídica podrá solicitar al Ministerio de Medio Ambiente y Recursos Naturales la inclusión de un residuo particular no considerado hasta el momento como de manejo especial para que sea evaluado, según los criterios que se indican en el artículo 10 de este Reglamento.
+
+Párrafo I.- Dicha solicitud debe presentarse con la respectiva justificación fundamentada en la normativa y realidad nacionales, así como con estudios técnicos, económicos, ambientales y de salud sustentados por organizaciones o instituciones científicas existentes en el país o en otros países.
+
+Párrafo II.- Asimismo, el Ministerio de Medio Ambiente y Recursos Naturales podrá declarar el residuo como de manejo especial o de cualquier otro tipo, fundamentándose en las disposiciones técnicas y legales de la Ley núm. 225-20. De ser aprobada la solicitud, la inclusión se realizará mediante reglamento técnico o especial, y de igual manera podrá ser declarado por el Ministerio mediante resolución motivada.
