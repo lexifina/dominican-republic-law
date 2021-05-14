@@ -1,0 +1,1 @@
+Artículo 160.-En un plazo no mayor a seis meses, a partir de la promulgación del presente decreto, cada ayuntamiento deberá publicar el Plan Municipal de Gestión Integral de Residuos Sólidos y los contratos tipo para el sistema de recolección señalados en el artículo 21 de este Reglamento, a partir de los lineamientos del Plan Nacional de Gestión Integral de Residuos (PLANGIR).
