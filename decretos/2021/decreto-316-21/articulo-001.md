@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 4 del Decreto núm. 236-15, del 3 de agosto de 2015, que designó a Yomarys Altagracia Saldaña Payano, subdirectora del Instituto de Desarrollo y Crédito Cooperativo (IDECOOP).
