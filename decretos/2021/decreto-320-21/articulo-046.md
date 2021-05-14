@@ -1,0 +1,3 @@
+Artículo 46.- Participación ciudadana. Para la elaboración del Plan Nacional para la Prevención y Gestión Integral de los Residuos Sólidos, el Ministerio de Medio Ambiente y Recursos Naturales deberá considerar las opiniones y criterios de la ciudadanía y los diferentes sectores en sus distintas expresiones organizativas, utilizando los mecanismos de participación que correspondan conforme las disposiciones legales que rigen la materia.
+
+Párrafo.- El proceso de participación, consulta y socialización del Plan Nacional para la Prevención y Gestión Integral de los Residuos Sólidos deberá considerar los requerimientos establecidos en el Capítulo VI. De los Planes de Comunicación para la Educación y Participación Social.

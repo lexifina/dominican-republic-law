@@ -1,0 +1,3 @@
+Artículo 156.- A partir de la promulgación del presente decreto, el Ministerio de Medio Ambiente y Recursos Naturales, en un plazo no mayor a un mes, deberá requerir mediante oficio a las entidades establecidas en el artículo 36 de este Reglamento, el nombramiento de su representación y suplente ante el Sistema Nacional para la Gestión Integral de los Residuos, nombramiento que deberá darse en un plazo no mayor a un mes al requerimiento del Ministerio.
+
+Párrafo.- Transcurrido el plazo de nombramientos, el Sistema Nacional para la Gestión Integral de los Residuos debe iniciar al mes siguiente con las sesiones ordinarias.
