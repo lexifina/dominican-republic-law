@@ -1,0 +1,1 @@
+Artículo 45.- Coordinación intersectorial. El Plan Nacional para la Prevención y Gestión Integral de los Residuos Sólidos será elaborado en coordinación con un grupo intersectorial de instituciones públicas, sector privado y sociedad civil, para los cuales se deberán definir las metodologías y mecanismos de participación intersectorial.
