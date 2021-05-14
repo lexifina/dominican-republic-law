@@ -1,0 +1,1 @@
+Artículo 67.- Proceso de selección de la sociedad fiduciaria. El proceso de selección de la sociedad fiduciaria a contratar, sea pública o privada, lo realizará el Ministerio de Medio Ambiente y Recursos Naturales, con rigurosa observancia de la normativa aplicable.

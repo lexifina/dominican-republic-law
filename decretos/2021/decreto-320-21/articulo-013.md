@@ -1,0 +1,3 @@
+Artículo 13.- Clasificación de los residuos peligrosos. Los residuos peligrosos se enlistan y clasifican de acuerdo a la tabla 1: Clasificación de sustancias y residuos por sus características, del Anexo 1 del Reglamento para la Gestión de Sustancias y Desechos Químicos Peligrosos en la República Dominicana o con la legislación vigente en la materia.
+
+Párrafo.- De igual manera, los indicadores de peligros potenciales y los efectos ambientales de los compuestos de residuos peligrosos se regirán de acuerdo a la tabla 4: Ejemplos de indicadores de peligros potenciales, de ese mismo instrumento o con la legislación vigente.
