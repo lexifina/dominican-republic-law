@@ -1,0 +1,1 @@
+Artículo 18.- Atribuciones del Ministerio de Medio Ambiente y Recursos Naturales. El Ministerio de Medio Ambiente y Recursos Naturales es el órgano responsable de la rectoría en las políticas nacionales y la regulación de la gestión de los residuos sólidos, de conformidad con los principios y disposiciones de la Ley núm. 225-20 y demás legislaciones sectoriales vigentes.
