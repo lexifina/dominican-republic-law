@@ -1,0 +1,1 @@
+Segundo: Disponer que el Presidente de la República informe quincenalmente al Congreso Nacional las medidas adoptadas por las autoridades sanitarias para enfrentar la COVID- 19 , mientras permanezca el estado de emergencia .
