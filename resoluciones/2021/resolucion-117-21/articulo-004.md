@@ -1,0 +1,1 @@
+Cuarto : Disponer que e l Presidente de la República , a través del Ministerio de Relaciones Exteriores , notifique la declaración de estado de emergencia a los estados que hayan suscrito los tratados internacionales de derechos humanos , en la Secretaría General de la Organización de las Naciones Unidas (ONU) y la Secretaría de l a Organización de Estados Americanos (OEA) .
