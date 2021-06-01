@@ -1,0 +1,3 @@
+Artículo 7.- Obras no iniciadas o detenidas sin responsabilidad del contratista. Cuando la falta de ejecución contractual es producto de la inexistencia del inmueble donde se realizarán los trabajos de construcción o por una falta imputable exclusivamente a la Administración Pública, serán actualizadas en cuanto a sus presupuestos al momento de iniciarlas y su ejecución se regirá por la Ley No.340-06, sobre Compras y Contrataciones de Bienes. Servicios, Obras y Concesiones, y sus modificaciones, y demás normas complementarias.
+
+Párrafo.- Una vez resuelta la situación que no ha permitido iniciar o reanudar los trabajos, el contratista será notificado para el inicio de los mismos en un plazo no mayor a treinta días hábiles.
