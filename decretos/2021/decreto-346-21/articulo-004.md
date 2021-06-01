@@ -1,0 +1,1 @@
+ARTÍCULO 4. Requerimientos especiales para ingresar al territorio nacional. Se instruye a la Junta de Aviación Civil (JAC) a adoptar, en coordinación con las demás instituciones pertinentes, las acciones necesarias para establecer requerimientos especiales para poder ingresar al territorio nacional desde los países en donde están circulando nuevas variantes de la COVID-19.
