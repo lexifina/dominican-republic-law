@@ -1,0 +1,3 @@
+Artículo 6.- Modificación de obras en ejecución. Las obras que se encuentran activas o en ejecución, podrán modificarse en hasta un veinticinco por ciento, de acuerdo a la Ley No.34006, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones, y sus modificaciones, tomando como monto de partida el nuevo presupuesto generado luego de la actualización de precios por el Ministerio de Obras Públicas y Comunicaciones (MOPC).
+
+Párrafo.- Como resultado de la actualización de precios, el nuevo presupuesto solo incluirá las partidas pendientes de ejecución para terminar el proyecto, sin afectar las partidas cubicadas y pagadas o en trámite de pago.
