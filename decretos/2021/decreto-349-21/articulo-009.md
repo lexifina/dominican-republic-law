@@ -1,0 +1,1 @@
+ARTÍCULO 9. Regulación de lugares de consumo de alimentos y bebidas. Se dispone que los lugares de consumo de alimentos y bebidas en todo el territorio nacional podrán recibir clientes en sus instalaciones hasta el 50% de su capacidad total, en estricto cumplimiento de los protocolos sanitarios vigentes, y sin exceder 6 personas por mesa en los lugares que aplique.
