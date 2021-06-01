@@ -1,0 +1,1 @@
+Artículo 15.- Comisión Supervisora. El presidente de la República designará una comisión para la supervisión de la ejecución de la presente ley, la cual será coordinada por la Dirección General de Ética e Integridad Gubernamental.
