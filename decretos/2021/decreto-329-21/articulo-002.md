@@ -1,0 +1,1 @@
+ARTÍCULO 2. El vicepresidente ejecutivo del Consejo Unificado de Edeeste, Edenorte y Edesur asumirá, transitoriamente y sin otra remuneración fuera de la de su cargo ya asignado, las funciones de la vacante que se desprende del artículo 1 del presente decreto.
