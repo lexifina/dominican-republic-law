@@ -1,0 +1,5 @@
+Artículo 8.- Presupuesto de obras paralizadas por responsabilidad del contratista. Las obras paralizadas por el contratista o con contratos terminados por faltas incurridas del contratista. Los presupuestos de las obras que se encuentren en estas condiciones serán actualizados, sustituyendo el nuevo presupuesto al contratado inicialmente, sin perjuicio de la posibilidad de modificar en un veinticinco por ciento el monto de la contratación. Su ejecución se regirá por la Ley No.340-06, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones, y sus modificaciones.
+
+Párrafo.- El contratista que se encuentra en falta podrá beneficiarse de esta actualización de precios, donde el Estado tendrá que pagar el avance del veinte por ciento de la diferencia del presupuesto original con el nuevo presupuesto actualizado, si y solo si lo ejecutado en obra corresponde con el dinero recibido anteriormente.
+
+CAPÍTULO III DEL CONTROL SOBRE LAS CONTRATACIONES CONTENIDAS EN LA PRESENTE LEY TRANSITORIA
