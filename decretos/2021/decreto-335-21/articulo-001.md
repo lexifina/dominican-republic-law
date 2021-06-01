@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara el 30 de mayo de cada año “Día de la Libertad”, en homenaje a la resistencia nacional y a las víctimas de asesinatos, desapariciones, torturas y abusos ejecutados, así como los desmanes cometidos contra el patrimonio del Estado dominicano durante los 31 años de gobierno dictatorial dirigido por Rafael Leónidas Trujillo Molina.
