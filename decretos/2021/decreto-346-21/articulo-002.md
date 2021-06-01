@@ -1,0 +1,1 @@
+ARTÍCULO 2. Vigencia de las medidas dispuestas en el Decreto núm. 133-21. Se mantienen vigentes todas las medidas dispuestas en el Decreto núm. 133-21, del 1 de marzo de 2021, y sus modificaciones, hasta el viernes 11 de junio del año en curso, inclusive.
