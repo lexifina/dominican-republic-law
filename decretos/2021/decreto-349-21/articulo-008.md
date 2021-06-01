@@ -1,0 +1,1 @@
+ARTÍCULO 8. Expendio de bebidas alcohólicas. Queda prohibido a nivel nacional el expendio de bebidas alcohólicas para ser consumidas en espacios públicos y privados de uso público desde las 3:00 p.m. hasta las 5:00 a.m., así como el consumo mismo de estos productos en dichos lugares.
