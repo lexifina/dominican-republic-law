@@ -1,0 +1,1 @@
+ARTÍCULO 2. Vigencia del Decreto núm. 346-21. Se modifica el Decreto núm. 346-21 del 26 de mayo de 2021, para que las medidas dispuestas en el mismo tengan vigencia hasta el martes 1 de junio de 2021, inclusive.
