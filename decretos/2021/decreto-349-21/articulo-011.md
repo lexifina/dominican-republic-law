@@ -1,0 +1,1 @@
+ARTÍCULO 11. Regulación de lugares dedicados a prácticas deportivas y ejercicio físico. Se dispone que los lugares dedicados a prácticas deportivas y ejercicio físico en todo el territorio nacional, tales como gimnasios, podrán recibir clientes en sus instalaciones hasta el 50% de su capacidad total, en estricto cumplimiento de los protocolos sanitarios vigentes.
