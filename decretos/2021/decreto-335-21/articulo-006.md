@@ -1,0 +1,3 @@
+ARTÍCULO 6. Se instruye al Ministerio Administrativo de la Presidencia para realizar todos los actos necesarios para la ejecución de las tareas y actividades propias de este decreto. De igual forma, se instruye a todas las instituciones gubernamentales competentes y a sus dependencias, al igual que a los funcionarios civiles y militares, a prestar la colaboración necesaria a la comisión que se crea e integra en el presente decreto.
+
+PARRAFO. Se ordena disparar una salva en honor a las víctimas, de acuerdo a los protocolos militares correspondientes. Asimismo, se dispone rendir los honores militares de rigor a las victimas en todas las instalaciones militares de la República Dominicana.
