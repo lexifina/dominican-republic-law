@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del decreto. El objeto del presente decreto es extender la vigencia de las medidas de distanciamiento social dispuestas en el Decreto núm. 133-21 y sus modificaciones para todo el territorio nacional, así como modular algunas de estas específicamente para la zona del gran Santo Domingo.
