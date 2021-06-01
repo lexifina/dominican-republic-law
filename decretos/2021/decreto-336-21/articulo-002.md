@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables en todos sus efectos aquellas disposiciones contenidas en el Decreto núm. 510-03, del 22 de mayo de 2003, que no hayan sido modificadas por medio del presente decreto.
