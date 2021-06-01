@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Gabinete de Transporte con el objetivo de fijar las orientaciones, programas y acciones necesarias para el diseño del Plan de Movilidad Urbana Sostenible, así como también la coordinación y supervisión de su implementación.
