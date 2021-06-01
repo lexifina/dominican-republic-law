@@ -1,0 +1,1 @@
+ARTÍCULO 7. Persecución por el mal uso de los recursos del fondo de asistencia para los trabajadores del sector turismo. Cualquier tipo de abuso o uso fraudulento del fondo de asistencia para los trabajadores del sector turismo podrá ser perseguido de conformidad con lo establecido en el Código Penal de la República Dominicana y las demás leyes que regulan 1a. materia.
