@@ -1,0 +1,1 @@
+ARTICULO 3. Se crea una comisión para la conmemoración de los 60 años del ajusticiamiento del dictador Rafael Leónidas Trujillo Molina, para reconocer la vocación democrática permanente del pueblo dominicano.
