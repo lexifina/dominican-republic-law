@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se otorga al Comité para la Preservación de la Ciudad Colonial de Santo Domingo un plazo de 45 días hábiles a partir de la promulgación del presente decreto para que presente una propuesta de estructura administrativa y operativa idónea para la administración y regulación del patrimonio de la Ciudad Colonial, que será implementado en lo adelante.
