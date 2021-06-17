@@ -1,0 +1,3 @@
+ARTÍCULO 4. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender al señor Nelson Alirio García Rodríguez, titular de la cédula de identidad y electoral núm. 031-0475746-7, por la suma de noventa y cuatro mil setenta y tres pesos dominicanos con 00/100 (RD$94,073.00), el solar municipal núm. 1, manzana municipal núm. 46, parcela catastral núm. 129-A, D. C. núm. 06, con un área superficial de 134.39 m2, ubicado en el sector Manolo Tavárez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, Calle Proyecto. 2. Al sur, solar núm. 47. 3. Al este, solar núm. 2. 4. Al oeste, Calle núm. 11.
