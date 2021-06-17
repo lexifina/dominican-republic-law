@@ -1,0 +1,3 @@
+ARTÍCULO 11. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Roselio Ramón Arias y Belkis María Elizabeth Mata Mejía, pasaporte núm. 111206971 y titular de la cédula de identidad y electoral núm. 031-03020206, respectivamente, por la suma de doscientos cincuenta y ocho mil novecientos cuarenta y cinco pesos dominicanos con 00/100 (RD$258,945.00), el solar núm. 18, manzana núm. 26, parcela catastral núm. 56, D. C. núm. 8, con un área superficial de 172.63 m2, ubicado en el sector Los Héroes (Pekín), municipio Santiago de los caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 19. 2. Al sur, solar núm. 17. 3. Al este, solares 16 y 20. 4. Al oeste, Calle núm. 18.
