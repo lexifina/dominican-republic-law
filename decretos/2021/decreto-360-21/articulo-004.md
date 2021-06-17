@@ -1,0 +1,1 @@
+ARTÍCULO 4. Queda derogado el Decreto núm. 622-20, del 10 de noviembre de 2020, que modifica los artículos 3 y 6 del Decreto núm. 260-14, así como cualquier otra disposición de igual o inferior jerarquía que sea contraria al presente decreto.
