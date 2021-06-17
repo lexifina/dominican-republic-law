@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se modifica el artículo 6 del Decreto núm. 260-14, del 23 de julio de 2014, para que en lo adelante se lea de la siguiente manera:
+
+“ARTÍCULO 6. El Gabinete para la rehabilitación, saneamiento, preservación y uso sostenible de las cuencas de los ríos Ozama e Isabela tendrá una Dirección Ejecutiva integrada por cinco (5) miembros representantes de los siguientes comisionados: el Ministerio de Medio Ambiente y Recursos Naturales, la Dirección General de Proyectos Estratégicos y Especiales de la Presidencia, la Corporación del Acueducto y Alcantarillado de Santo Domingo, la Mancomunidad del Gran Santo Domingo y la Fundación Tropigas”.
