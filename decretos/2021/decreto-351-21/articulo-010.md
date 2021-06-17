@@ -1,0 +1,3 @@
+ARTÍCULO 10. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Luz del Carmen Morán Rodríguez, titular de la cédula de identidad y electoral núm. 031-0077986-1, por la suma de cuatrocientos treinta mil doscientos sesenta pesos dominicanos con 00/100 (RD$430,260.00), los solares municipales números 28, 29 y 30, ref. 28-A, manzana municipal núm. B, parcela catastral núm. 47, D. C. núm. 8, con un área superficial 286.84 m2, ubicados en el sector Hato Mayor, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, Peatón núm. 1. 2. Al sur, Calle núm. 3. 3. Al este, solares números 25, 26 y 27. 4. Al oeste, solares números 28-B y 31.
