@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las demás medidas dispuestas en los artículos del 7 al 20 del Decreto núm. 349-21, del 30 de mayo de 2021, quedan extendidas hasta el miércoles 23 de junio de 2021, inclusive, momento en el cual las autoridades correspondientes revisarán tales medidas, así como las dispuestas en el presente decreto.
