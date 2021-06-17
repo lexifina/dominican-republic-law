@@ -1,0 +1,5 @@
+ARTÍCULO 31. Queda modificado el numeral 4 del artículo 1 del Decreto núm. 48-06, del 3 de febrero de 2016, que fue modificado mediante el artículo 26 del Decreto núm. 473-19, del 13 de diciembre de 2019, para que en lo adelante diga y disponga de la siguiente manera:
+
+"4. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a José Manuel Pereyra Rodríguez, titular de la cédula de identidad y electoral núm. 032-0001785-7, por la suma de sesenta y siete mil setecientos noventa y ocho pesos dominicanos con 00/100 (RD$67,798.00), una porción de terreno que mide trescientos treinta y ocho metros cuadrados punto noventa y nueve decímetros cuadrados (338.99 m2), solar municipal núm. 40, manzana núm. 6, dentro de la parcela catastral núm. 201, D. C. núm. 06, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 39. 2. Al este, Calle Buena Vista. 3. Al sur, solar municipal núm. 41. 4. Al oeste, solar municipal núm. 37".
