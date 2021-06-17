@@ -1,0 +1,3 @@
+ARTÍCULO 24. Se autoriza al Ayuntamiento del municipio de Padre Las Casas, provincia Azua, a vender a Nery Arioto Germán Adamez, titular de la cédula de identidad y electoral núm. 017-0018136-3, el solar núm. 8, manzana catastral núm. 31, D. C. núm. 1, con una extensión superficial de cuatrocientos ochenta y dos punto cero uno metros cuadrados (482.01 m2), por la suma de trescientos ochenta y cinco mil seiscientos ocho pesos dominicanos con 00/00 (RD$385,608.00), municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, solares números 3 y 4. 2. Al sur, Calle José Francisco Bobadilla. 3. Al este, solares números 6 y 7. 4. Al oeste, solar núm. 9.
