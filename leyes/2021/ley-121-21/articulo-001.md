@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto designar con el nombre “Doctora Asela Morell Pérez” la calle “Primera” del sector La Esperilla, de la ciudad Santo Domingo de Guzmán, Distrito Nacional.
