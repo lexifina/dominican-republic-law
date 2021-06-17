@@ -1,0 +1,3 @@
+ARTÍCULO 8. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago a vender a Ángel Miguel Martínez Moreno, titular de la cédula de identidad y electoral núm. 031-0008897-4, por la suma de veintinueve mil novecientos veintiocho pesos dominicanos con 00/100 (RD$29,928.00), el solar municipal núm.1-D, manzana núm. 56, parcela catastral núm. 154-A, D. C. núm. 6, con una extensión superficial de 37.41 m2, ubicado en el sector Francis Caamaño, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, Calle 10. 2. Al sur, solar núm. 2. 3. Al este, solar núm. 3. 4. Al oeste, solar núm. 1-C.
