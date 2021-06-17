@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se modifica el artículo 5 del Decreto núm. 349-21, del 30 de mayo de 2021, para que, desde el miércoles 16 y hasta el miércoles 23 de junio del año en curso, ambos inclusive, en las siguientes demarcaciones el toque de queda sea todos los días desde las 6:00 p.m. hasta las 5:00 a.m., con una gracia de libre circulación hasta las 9:00 p.m., con el único propósito de que las personas puedan dirigirse a sus respectivas residencias:
+
+a) Distrito Nacional. b) Provincia Azua. c) Provincia Bahoruco. d) Provincia Barahona. e) Provincia Dajabón.
+
+f) Provincia Elias Piña. g) Provincia El Seibo. h) Provincia Hato Mayor. i) Provincia Hermanas Mirabal. j) Provincia Independencia. k) Provincia La Romana. 1) Provincia María Trinidad Sánchez. m) Provincia Monseñor Nouel. n) Provincia Monte Cristi. o) Provincia Monte Plata. P) Provincia Pedernales. q) Provincia Peravia. r) Provincia San Cristóbal. s) Provincia San José de Ocoa. t) Provincia San Juan. u) Provincia San Pedro de Macorís v) Provincia Sánchez Ramírez w) Provincia Santiago Rodríguez x) Provincia Santo Domingo y) Provincia Valverde
