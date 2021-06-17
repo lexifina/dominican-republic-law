@@ -1,0 +1,3 @@
+ARTÍCULO 22. Se autoriza al Ayuntamiento del municipio de Monte Plata, provincia Monte Plata, a vender a Víctor Nicolás Pichardo Custodio, titular de la cédula de identidad y electoral núm. 008-0017636-4 , una porción de terreno con una extensión superficial de mil doscientos noventa y cuatro punto cinco metros cuadrados (1,294.05 m2) dentro del ámbito de la parcela núm. 41, D. C. núm. 64-B, por la suma de seiscientos cuarenta y siete mil veinticinco pesos dominicanos con 00/00 (RD$647,025.00), municipio Monte Plata, provincia Monte Plata, con los siguientes linderos:
+
+1. Al norte, campamento Ejército Dominicano. 2. Al sur, calle en proyecto. 3. Al este, carretera Gregorio Luperón. 4. Al oeste, Yénnifer Gómez Puello (terreno municipal).
