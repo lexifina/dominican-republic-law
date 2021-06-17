@@ -1,0 +1,1 @@
+ARTÍCULO 12. Sede. El Programa Supérate tendrá su sede en el Distrito Nacional, pudiendo establecer representaciones en el resto de la geografía nacional, según las necesidades definidas por su director o directora.
