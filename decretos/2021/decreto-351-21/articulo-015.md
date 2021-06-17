@@ -1,0 +1,3 @@
+ARTÍCULO 15. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Osiris Lamar Rodríguez, titular de la cédula de identidad y electoral núm. 402-2732078-1, por la suma de doscientos doce mil setecientos setenta y cinco pesos dominicanos con 00/100 (RD$212,775.00), el solar municipal núm. 29, manzana núm. 46, parcela catastral núm. 56, D. C. núm. 8, con un área superficial de 141.85 m2, ubicado en el sector Los Héroes, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, peatón núm. 2. 2. Al sur, solar núm. 28. 3. Al este, solar núm. 3. 4. Al oeste, solar núm. 33.
