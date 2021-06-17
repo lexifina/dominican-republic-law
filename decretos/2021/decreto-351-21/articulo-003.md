@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Ramón Concepción, titular de la cédula de identidad y electoral núm. 031-0185073-7, por la suma de trescientos treinta y seis mil ochocientos doce pesos dominicanos con 00/100 (RD$336,812.00), el solar municipal núm. 17, manzana núm. 6-norte, parcela catastral núm. 127-A-2, D. C. núm. 6, con una extensión superficial de 240.58 m2, ubicado en el sector Ensanche Libertad, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, Calle núm. 6 futura. 2. Al sur, solar municipal núm. 16. 3. Al este, solar municipal núm. 23. 4. Al oeste, Calle núm. 12.
