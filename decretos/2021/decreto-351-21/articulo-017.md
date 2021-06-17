@@ -1,0 +1,3 @@
+ARTÍCULO 17. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Juan Ramón Rodríguez Jiminián, titular de la cédula de identidad y electoral núm. 031-0369125-3, por la suma de ciento diez mil seiscientos dieciséis pesos dominicanos con 00/100 (RD$110,616.00), el solar municipal núm. 39-B, manzana municipal núm. 10, parcela catastral núm. 154-A, D. C. núm. 6, con un área superficial de 100.56 m2, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 39-A. 2. Al sur, solar núm. 38. 3. Al este, solar núm. 4. 4. Al oeste, Calle núm. 6.
