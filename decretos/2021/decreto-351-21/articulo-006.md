@@ -1,0 +1,3 @@
+ARTÍCULO 6. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Marcia Altagracia Pérez Quezada de Jorge, titular de la cédula de identidad y electoral núm. 031-0265572-1, por la suma de ciento cincuenta y ocho mil setecientos sesenta pesos dominicanos con 00/100 (RD$158,760.00), el solar municipal núm. 06, manzana núm. 48, parcela catastral núm. 129-A, D. C. núm. 06, con una extensión superficial de 226.80 m2, del sector Manolo Tavárez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solares municipales números 29-B y 5. 2. Al sur, solares municipales números 7 y 28. 3. Al este, Calle núm. 12. 4. Al oeste, solar municipal núm. 29-A.
