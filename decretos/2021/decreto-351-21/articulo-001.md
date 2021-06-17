@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Silvia Margarita Domínguez Domínguez, titular de la cédula de identidad y electoral núm. 031-0152550-3, por la suma de ciento sesenta y seis mil ochocientos pesos dominicanos con 00/100 (RD$166,800.00), el solar municipal núm. 14, manzana núm. 7, parcela catastral núm. 56 (parte), del D. C. núm. 8, con una superficie de 111.20 m2, ubicado en la calle 20 del sector Conani, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 13. 2. Al sur, solar municipal núm. 12. 3. Al este, Calle 20. 4. Al oeste, solar municipal núm. 23.
