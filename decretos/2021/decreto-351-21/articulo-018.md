@@ -1,0 +1,3 @@
+ARTÍCULO 18. Se autoriza al Ayuntamiento del municipio de Padre Las Casas, provincia Azua, a vender a Omar Adames Castillo, titular de la cédula de identidad y electoral núm. 017-0020116-1, por la suma de quinientos veintitrés mil seiscientos noventa y dos pesos dominicanos con 00/100 (RD$523,692.00), el solar dentro del ámbito de la parcela catastral núm. Porción-H, D. C. núm. 1, con un área superficial de 402.84 m2, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, Sr. Dionys Ricardo Alcántara Martínez. 2. Al sur, Calle Mateo Adames. 3. Al este, Sr. Hermógenes Martínez. 4. Al oeste, Sra. Gloria Segura Calderón.
