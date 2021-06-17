@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre “Doctora Asela Morell Pérez” la calle “Primera” del sector La Esperilla, de la ciudad Santo Domingo de Guzmán, Distrito Nacional, República Dominicana.
