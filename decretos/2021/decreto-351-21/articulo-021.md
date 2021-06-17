@@ -1,0 +1,3 @@
+ARTÍCULO 21. Se autoriza al Ayuntamiento del municipio de Padres Las Casas, provincia Azua, a vender a Mélida Altagracia Aristy Moreno, titular de la cédula de identidad y electoral núm. 001-0273971-1, el solar municipal núm. 2, manzana núm. 11, D. C. núm. 01, con una extensión superficial de ciento setenta y seis metros cuadrados (176.00 m2), por la suma de cincuenta y dos mil ochocientos pesos dominicanos con 00/100 (52,800.00), ubicado en el barrio Caonabo, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, solar núm. 1, Sr. Hungría Segura. 2. Al sur, calle Caonabo. 3. Al este, calle Valverde. 4. Al oeste, solares números 3 y 4, Sra. Mélida Alt. Aristy.
