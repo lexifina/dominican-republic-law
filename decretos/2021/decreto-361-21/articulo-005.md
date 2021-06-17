@@ -1,0 +1,1 @@
+ARTÍCULO 5. Efectos del decreto. Las disposiciones del presente decreto que modifican requisitos para los miembros de las Fuerzas Armadas ocupar ciertas posiciones no aplicarán para quienes ya ostenten dichas posiciones al momento de la publicación de este.
