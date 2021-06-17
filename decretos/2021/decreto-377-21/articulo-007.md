@@ -1,0 +1,1 @@
+ARTÍCULO 7. Criterios de salida y graduación del Programa Supérate. El Programa Supérate, junto al Sistema Único de Beneficiarios (SIUBEN), realizará evaluaciones periódicas a los hogares participantes para identificar aquellos casos de superación de criterios de elegibilidad, con la finalidad de reasignar los tipos de apoyo o acompañamiento requerido.
