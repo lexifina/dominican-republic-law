@@ -1,0 +1,3 @@
+ARTÍCULO 25. Se autoriza al Ayuntamiento del municipio de Santa Cruz de El Seibo, provincia El Seibo, a vender a Dinorah Altagracia García Acosta, titular de la cédula de identidad y electoral núm. 025-0030716-6, el solar núm. 9, manzana catastral núm. 46, D. C. núm. 1, identificado con la matrícula núm. 3000434287, con una extensión superficial de seiscientos metros cuadrados (600.00 m2), por la suma de ciento veinte mil pesos dominicanos con 00/00 (RD$120,000.00), municipio Santa Cruz de El Seibo, provincia El Seibo, con los siguientes linderos:
+
+1. Al norte, solar núm. 3. 2. Al sur, Calle. 3. Al este, solar núm. 8. 4. Al oeste, solares números 10 y 11.
