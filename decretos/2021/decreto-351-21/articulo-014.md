@@ -1,0 +1,3 @@
+ARTÍCULO 14. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Reyna Mercedes Torres, titular de la cédula de identidad y electoral núm. 031-0509098-3, por la suma de ciento cincuenta y cinco mil cuatrocientos noventa y seis pesos dominicanos con 00/100 (RD$155,496.00), el solar municipal núm. 1B, manzana municipal núm. 21, parcela catastral núm. 154-A, D. C. núm. 6, con un área superficial de 141.36 m2, ubicado en el sector Gregorio Luperón, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, Av. 1ro de Mayo. 2. Al sur, solar municipal núm. 20. 3. Al este, solares números 2 y 3. 4. Al oeste, solar núm. 1-A.
