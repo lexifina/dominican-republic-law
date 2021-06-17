@@ -1,0 +1,1 @@
+Artículo 1. Se excluye de la expropiación efectuada mediante el Decreto núm. 3142, del 2 de febrero de 1973, una porción de terreno con una extensión superficial de cuarenta y seis punto sesenta y cinco metros cuadrados (46.65 m2), dentro del ámbito de la parcela núm. 187, D. C. núm. 4, sector Arroyo Hondo, Distrito Nacional, propiedad del señor Julio Celestino Brito de León.
