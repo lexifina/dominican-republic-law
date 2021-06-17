@@ -1,0 +1,1 @@
+ARTÍCULO 2. Coordinación del Programa Supérate. El Programa Supérate será coordinado por el Gabinete de Coordinación de Políticas Sociales, el cual se encargará de monitorear la consecución de los objetivos de este Programa, así como de la ejecución de sus iniciativas y componentes.
