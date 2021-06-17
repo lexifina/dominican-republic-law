@@ -1,0 +1,3 @@
+ARTÍCULO 13. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a Luis Gómez y Leonarda Gómez de Rodríguez, titulares de las cédulas de identidad y electoral números 001-1421384-6 y 001-0478146-3, respectivamente, por la suma de ciento cincuenta y un mil ciento cuarenta y cuatro pesos dominicanos con 00/100 (RD$151,144.00), el solar municipal núm. 17, manzana núm. 22, parcela catastral núm. 129-A, D. C. núm. 6, con un área superficial de 215.92 m2, ubicado en el sector Manolo Tavárez, con los siguientes linderos:
+
+1. Al norte, solar núm. 16. 2. Al sur, solares números 18 y 19. 3. Al este, Calle núm. C. 4. Al oeste, solar núm. 21.
