@@ -1,0 +1,3 @@
+ARTÍCULO 7. Se autoriza al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, a vender a José Valentín López Guzmán y Zenaida Orquídea Reyes, titulares de las cédulas de identidad y electoral números 032-0027435-9 y 031-0427900-9, respectivamente, por la suma de ciento un mil setecientos veinte pesos dominicanos con 00/100 (RD$101,720.00), el solar municipal núm. 4, manzana núm. 8, parcela catastral núm. 154-A (parte), D. C. núm. 06, con un área de 127.15 m2, ubicado en la calle 11 del sector Francis Caamaño, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 3. 2. Al sur, solar núm. 5. 3. Al este, Calle núm. 11. 4. Al oeste, solar núm. 39.
