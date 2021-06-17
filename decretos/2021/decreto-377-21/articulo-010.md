@@ -1,0 +1,1 @@
+ARTÍCULO 10. Financiamiento del Programa. Los gastos operativos y de asistencia del Programa Supérate se financiarán con los recursos de la Tesorería Nacional que le asigne la Ley General de Presupuesto del Estado, donaciones y/o préstamos de organismos internacionales.
