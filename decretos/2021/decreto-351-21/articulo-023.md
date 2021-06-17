@@ -1,0 +1,3 @@
+ARTÍCULO 23. Se autoriza al Ayuntamiento del municipio de Baní, provincia Peravia, a vender a Manuel Emilio Díaz, titular de la cédula de identidad y electoral núm. 003-00570405, el solar núm. 10, manzana catastral núm. 90, D. C. núm. 1, con una extensión superficial de doscientos ochenta y cinco punto treces metros cuadrados (285.13 m2), por la suma de dos millones ochocientos cincuenta y un mil trescientos pesos dominicanos con 00/00 (RD$2,851.300.00), municipio Baní, provincia Peravia, con los siguientes linderos:
+
+1. Al norte, solar núm. 11. 2. Al sur, solar núm. 9. 3. Al este, solar núm. 8. 4. Al oeste, Calle Duvergé.
