@@ -1,0 +1,3 @@
+ARTÍCULO 3. Prohibición. Quedan prohibidas las nuevas asignaciones de militares y policías para que presten servicios de seguridad en las instituciones públicas y de escoltas de funcionarios y dignatarios. Esta prohibición se mantiene vigente hasta tanto sean cumplidas las instrucciones contenidas en los artículos 1 y 2 del presente decreto.
+
+PÁRRAFO. En caso excepcional, el Consejo de Seguridad y Defensa Nacional podrá autorizar nuevas asignaciones de militares y policías para que presten servicios de seguridad en las instituciones públicas y de escoltas de funcionarios y dignatarios, mediante solicitud motivada.
