@@ -1,0 +1,1 @@
+ARTÍCULO 4. Queda sin efecto el cierre de los mercados binacionales dispuesto en el artículo 15 del Decreto núm. 349-21, y sus modificaciones, cuyo funcionamiento será regulado por las autoridades correspondientes.
