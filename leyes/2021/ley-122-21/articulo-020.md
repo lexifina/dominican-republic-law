@@ -1,0 +1,1 @@
+Artículo 20. Garantías de los valores y demás obligaciones. Los valores y demás obligaciones emitidos por el Banco de Desarrollo y Exportaciones (BANDEX) a que hace referencia esta ley, y los intereses devengados por los mismos, estarán garantizados por los activos de dicha entidad y por la garantía ilimitada del Estado dominicano.
