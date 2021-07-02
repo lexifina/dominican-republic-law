@@ -1,0 +1,1 @@
+Articulo 3.- Designación. Se designa con el nombre Autopista Héroes de Junio, la carretera que comunica el municipio de Bisonó, en su intersección con la Autopista Presidente Joaquín Balaguer, provincia Santiago, con la ciudad de San Felipe de Puerto Plata, municipio Puerto Plata, provincia del mismo nombre.
