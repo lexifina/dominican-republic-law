@@ -1,0 +1,1 @@
+ARTÍCULO 1. Creación de la Oficina de Desarrollo de Proyectos de Movilidad Urbana e Interurbana. Se crea la Oficina de Desarrollo de Proyectos de Movilidad Urbana e Interurbana, bajo la adscripción administrativa, financiera y funcional del Ministerio de la Presidencia.
