@@ -1,0 +1,1 @@
+ARTÍCULO 5. Únicamente se autorizarán exoneraciones y exenciones de vehículos según lo disponen las correspondientes leyes aplicables. Se denegará toda solicitud de exoneración o exención que no tenga su base en una ley.
