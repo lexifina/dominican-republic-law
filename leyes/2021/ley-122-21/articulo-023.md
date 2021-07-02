@@ -1,0 +1,1 @@
+Artículo 23. Plazo de transformación. A partir de la promulgación de esta ley, el Banco Nacional de las Exportaciones (BANDEX) tiene un plazo de cuatro (4) meses para completar el proceso de transformación a Banco de Desarrollo y Exportaciones (BANDEX) en términos legales, operativos y administrativos.
