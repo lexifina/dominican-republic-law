@@ -1,0 +1,1 @@
+Artículo 24. Derogaciones. Esta ley deroga en todas y cada una de sus partes la Ley Núm.126-15, que transforma el Banco Nacional de Fomento de la Vivienda y la Producción (BNV) en el Banco Nacional de las Exportaciones (BANDEX), promulgada el 17 de julio de 2015.
