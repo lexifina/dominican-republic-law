@@ -1,0 +1,5 @@
+ARTÍCULO 9. Se ordena a los Ministerios de Defensa y de Interior y Policía la revisión de todo el personal policial y militar a disposición de instituciones públicas y a servidores públicos, funcionarios y otros dignatarios, a los fines de reducir a la cantidad estrictamente necesaria dichas asignaciones y eficientizar la distribución del mismo. Su distribución se hará siempre priorizando aquellos sectores que requieran mayor apoyo para asegurar la protección de la ciudadanía.
+
+PÁRRAFO I. En el caso de la Policía Nacional, se le ordena la reducción del personal asignado a instituciones y funcionarios de acuerdo a lo antes indicado en al menos 50%, de forma tal que el mismo pueda ser dedicado a la implementación de la Estrategia Nacional Integral de Seguridad Ciudadana “Mi País Seguro”.
+
+PÁRRAFO II. El personal militar y policial asignado a funcionarios o instituciones públicas tiene carácter estrictamente personal o de uso institucional, estableciéndose en razón de las necesidades de la institución o de la investidura que ostente el funcionario en cuestión o que haya desempeñado el beneficiario; en consecuencia, dicho personal es intransferible.
