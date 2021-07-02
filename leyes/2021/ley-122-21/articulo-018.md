@@ -1,0 +1,1 @@
+Artículo 18. Normas prudenciales, supervisión y transparencia. El Banco de Desarrollo y Exportaciones (BANDEX), estará sujeto a todas las disposiciones de la Ley Monetaria y Financiera, que rigen a las entidades de intermediación financiera, así como a las normas especiales que sean dictadas por la Junta Monetaria y la Superintendencia de Bancos.
