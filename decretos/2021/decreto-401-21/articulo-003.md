@@ -1,0 +1,1 @@
+ARTÍCULO 3. Quedan extendidas hasta el miércoles 7 de julio de 2021, inclusive, las demás medidas dispuestas en los artículos del 7 al 14 y del 16 al 20 del Decreto núm. 349-21, y sus modificaciones, momento en el cual las autoridades correspondientes revisarán tales medidas, incluyendo los horarios del toque de queda.
