@@ -1,0 +1,1 @@
+Articulo 1.- Objeto. Esta ley tiene por objeto honrar la memoria de los héroes nacionales que el 14 y el 20 de junio llegaron al país por Constanza, Maimón y Estero Hondo, a luchar por la libertad y la democracia, designando con el nombre Autopista Héroes de Junio la autopista que comunica al municipio de Bisonó con la ciudad de San Felipe de Puerto Plata.
