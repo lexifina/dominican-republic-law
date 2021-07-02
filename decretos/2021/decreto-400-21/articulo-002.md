@@ -1,0 +1,1 @@
+ARTÍCULO 2. Evaluación de normas que regulan asignación de escoltas. Se instruye al Consejo de Seguridad y Defensa Nacional evaluar las normas vigentes sobre las asignaciones dé militares y policías que prestan servicios de escoltas a exmilitares y exfuncionarios.
