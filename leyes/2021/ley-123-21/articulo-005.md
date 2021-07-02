@@ -1,0 +1,1 @@
+Articulo 5.- Señalización. El Ministerio de Obras Públicas y Comunicaciones tomará todas las medidas correspondientes para la señalización, rotulación, mantenimiento y acondicionamiento permanente del tramo carretero Autopista Héroes de Junio.
