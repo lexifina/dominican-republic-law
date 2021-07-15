@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se instruye a la Dirección General de Contrataciones Públicas actualizar la Guía para la Contratación de los Servicios de Agencias de Viajes para la Emisión de Boletos Aéreos, del 22 de agosto de 2018.
