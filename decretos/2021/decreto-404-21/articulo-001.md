@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda sin efecto el artículo 11 del Decreto núm. 125-21 del 25 de febrero de 2021. ARTÍCULO 2. Queda sin efecto el artículo 5 del Decreto núm. 261-21 del 23 de abril de 2021. ARTÍCULO 3. Queda sin efecto el artículo 13 del Decreto núm. 261-21 del 23 de abril de 2021. ARTÍCULO 4. Queda sin efecto el artículo 16 del Decreto núm. 261-21 del 23 de abril de 2021.
