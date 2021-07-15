@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Unidad de Viajes Oficiales de la Oficina de Coordinación Presidencial deberá ejercer sus funciones en el marco de la racionalidad, eficiencia y economía administrativa y con el objetivo de hacer más costo-eficiente el proceso de adquisición de boletos de viaje de los funcionarios de las instituciones gubernamentales en misión oficial al extranjero.
