@@ -1,0 +1,1 @@
+Artículo 4.- Competencia. Queda a cargo del Ministerio de Cultura, en coordinación con los ministerios de Educación y de Defensa, los ayuntamientos de los municipios de la provincia María Trinidad Sánchez y todas las instituciones interesadas, en promover los valores y obra de vida de la heroína, y de ejecutar las medidas correspondientes para la aplicación de esta ley.
