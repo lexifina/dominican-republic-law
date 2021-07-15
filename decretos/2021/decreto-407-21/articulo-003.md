@@ -1,0 +1,1 @@
+ARTÍCULO 3. Los servidores públicos que manejen fondos al momento de salir del país, deben de tener un permiso de viaje firmado por el ministro Administrativo de la Presidencia, exceptuando a los ministerios de Relaciones Exteriores (MIREX) y de Turismo (MITUR).
