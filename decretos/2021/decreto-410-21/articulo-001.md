@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 2 del Decreto núm. 426-20, del 31 de agosto de 2020, mediante el cual se designó a Reynaldo Ferreiras Genao, director ejecutivo de la Comisión Nacional del Cacao (CONACADO) (Renunciante).
