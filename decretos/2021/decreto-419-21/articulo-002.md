@@ -1,0 +1,1 @@
+ARTÍCULO 2. Vigencia del Decreto núm. 349-21 y sus modificaciones. Las medidas dispuestas en el Decreto núm. 349-21, del 30 de mayo de 2021, y sus modificaciones, seguirán vigentes hasta las 5:00 a.m. del miércoles 7 de julio de 2021.
