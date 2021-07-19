@@ -1,0 +1,1 @@
+ARTÍCULO 10. Espacios abiertos al aire libre. Las personas podrán utilizar los espacios abiertos al aire libre del territorio nacional, tales como parques y malecones, para actividades que no impliquen aglomeración y en cumplimiento de los protocolos sanitarios vigentes.
