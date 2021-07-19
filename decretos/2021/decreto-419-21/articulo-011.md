@@ -1,0 +1,1 @@
+ARTÍCULO 11. Uso de mascarillas y cumplimiento de protocolos. Se confirma en el territorio nacional el uso obligatorio de mascarillas en lugares públicos y privados de uso público, así como las demás medidas y protocolos sanitarios adoptados por las autoridades correspondientes.
