@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se reitera la prohibición permanente de la pesca de Anguillidae (Anguila rostrata) en todas las etapas de su desarrollo (incluyendo las Angulas) y de cualquier otra especie de fauna, dentro de las unidades del Sistema Nacional de Áreas Protegidas y sus zonas de amortiguamiento, conforme a lo establecido en el artículo 35 de la Ley núm. 64-00.
