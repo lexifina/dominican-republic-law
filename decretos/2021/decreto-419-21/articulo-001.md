@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del presente decreto. El presente decreto tiene por objeto modificar el toque de queda y las demás medidas de distanciamiento social dispuestas en el marco del estado de emergencia declarado para combatir la COVID-19.
