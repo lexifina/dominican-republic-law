@@ -1,0 +1,1 @@
+ARTÍCULO 7. Prohibición de actividades y eventos masivos. Se mantienen prohibidas en el territorio nacional las actividades y eventos masivos que impliquen la aglomeración de personas, sin importar el lugar de que se trate.
