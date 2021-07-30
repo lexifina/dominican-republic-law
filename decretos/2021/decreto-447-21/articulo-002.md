@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables en todos sus efectos aquellas disposiciones contenidas en el Decreto núm. 449-19, del 13 de diciembre de 2019, que no hayan sido modificadas por medio del presente decreto.
