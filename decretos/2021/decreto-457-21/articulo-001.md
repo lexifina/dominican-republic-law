@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el Decreto núm. 24-06, del 24 de enero de 2006, mediante el cual se autorizó la extensión de la ZONA FRANCA INDUSTRIAL DE SAN CRISTÓBAL, ubicada en la avenida Independencia, esquina calle Pedro Ignacio Espaillat, Distrito Nacional, República Dominicana.
