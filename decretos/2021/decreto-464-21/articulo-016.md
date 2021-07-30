@@ -1,0 +1,1 @@
+ARTÍCULO 16. Colaboración de los órganos del Estado. Los órganos de la administración del Estado y sus funcionarios (as) deberán prestar, dentro del ámbito de sus respectivas competencias y atribuciones, la colaboración que el Gabinete requiera para el cumplimiento de sus objetivos.
