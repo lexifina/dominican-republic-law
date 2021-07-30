@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 6 del Decreto núm. 725-20, del 23 de diciembre de 2020, para que la autorización dada en el referido decreto se extienda por seis (6) meses a partir de la emisión del presente decreto.
