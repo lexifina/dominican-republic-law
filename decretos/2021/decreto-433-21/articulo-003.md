@@ -1,0 +1,1 @@
+Artículo 3. La adquisición de esta inmueble se hará respetando los lineamientos establecidos en la Ley núm. 340-06, sobre Compras y Contrataciones de Bienes, Servicios, Obras y Concesiones, y sus modificaciones, y el Decreto núm. 543-12, que establece el Reglamento de Aplicación de la Ley núm. 340-06, del 6 de septiembre de 2012.
