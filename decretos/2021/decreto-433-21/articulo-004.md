@@ -1,0 +1,1 @@
+Artículo 4. El Ministerio de Relaciones Exteriores queda autorizado a realizar esta compra a través de su Comité de Compras y Contrataciones, respetando siempre los principios establecidos en la Ley núm. 340-06.
