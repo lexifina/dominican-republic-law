@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 1 del decreto núm.417-19, del 22 de noviembre de 2019, mediante el cual se designó a José Bencosme Barcácel, subadministrador del Mercado Central de Mayoristas de Santo Domingo (Merca Santo Domingo).
