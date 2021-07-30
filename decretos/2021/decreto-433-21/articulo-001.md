@@ -1,0 +1,1 @@
+Artículo 1. Se crea la comisión negociadora para la adquisición de un inmueble en la ciudad de Nueva York que alojará las oficinas de servicios en el exterior que demandan los dominicanos de la diáspora, con carácter honorífico.
