@@ -1,0 +1,1 @@
+ARTÍCULO 19. Vigencia. La Comisión Ejecutiva tendrá vigencia hasta cumplir con establecer el marco de referencia de las políticas, las metas y responsabilidades institucionales y la estructura de articulación del sistema.
