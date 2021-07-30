@@ -1,0 +1,1 @@
+ARTÍCULO 14. Sesiones del Gabinete de Innovación. Hasta tanto no sea aprobada la Política Nacional de Innovación, el Gabinete se reunirá en sesiones mensuales. Una vez aprobada, las sesiones serán realizadas de conformidad con el artículo 7 del presente decreto.
