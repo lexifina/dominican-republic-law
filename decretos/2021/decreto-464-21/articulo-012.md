@@ -1,0 +1,1 @@
+ARTÍCULO 12. Estrategia de Comunicación de la Política Nacional de Innovación 2030. La Coordinación General del Gabinete, la Comisión Ejecutiva, en conjunto con la Dirección de Comunicación (D1COM) y representantes del área de comunicación de las instituciones que conforman el Gabinete de Innovación, propondrán la estrategia comunicacional de la Política Nacional de Innovación.
