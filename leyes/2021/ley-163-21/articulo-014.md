@@ -1,0 +1,1 @@
+Artículo 14.- Transitorio. Plazo para el disfrute de las exenciones. Las sociedades cotizadas que se acojan a las disposiciones de los artículos 5 y 7 de la presente ley, disfrutarán del régimen de exención por el plazo de tiempo que quede vigente hasta la llegada del término de la vigencia de la exención correspondiente.
