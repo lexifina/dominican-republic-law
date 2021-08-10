@@ -1,0 +1,1 @@
+Artículo 4.- Tarja. El Ministerio de Cultura, en coordinación con la Junta del distrito municipal Santiago Oeste, debe colocar una tarja en un espacio idóneo de la calle Los Panfleteros de Santiago, en la que se transcriban los nombres de todos los que integraron la Unión de Grupos Revolucionarios Independientes (UGRI).
