@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre “Pastor Abad Carpio Sosa” la calle B de la urbanización Ensanche La Hoz, tramo comprendido entre la avenida Santa Rosa y calle A del sector Villa Nazaret, municipio La Romana, provincia La Romana.
