@@ -1,0 +1,1 @@
+Artículo 5.- Exención de impuestos al aumento de capital. El aumento de capital que realicen las sociedades cotizadas, mediante oferta pública de acciones, durante los tres años contados a partir de la entrada en vigencia de esta ley, estará exento de impuesto.
