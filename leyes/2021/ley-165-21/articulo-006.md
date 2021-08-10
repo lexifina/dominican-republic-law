@@ -1,0 +1,1 @@
+Artículo 6.- Identificación de fondos. Los fondos para la ejecución de esta ley provendrán de los recursos asignados al distrito municipal Santiago Oeste y al Ministerio de Cultura, en el Presupuesto General del Estado.
