@@ -1,0 +1,1 @@
+Artículo 3.- Declaratoria de interés nacional. Se declara de interés nacional el fomento y desarrollo de la oferta pública de valores, como mecanismo de financiamiento de los proyectos de inversión, emprendimientos y las sociedades comerciales para contribuir con la dinamización de diversos sectores de la economía nacional.
