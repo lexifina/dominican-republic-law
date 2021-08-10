@@ -1,0 +1,1 @@
+Artículo 5.- Ejecución de la ley. El Ayuntamiento del municipio La Romana queda a cargo de ejecutar las medidas correspondientes para la señalización, rotulación, mantenimiento y acondicionamiento permanente de la calle “Pastor Abad Carpio Sosa”.
