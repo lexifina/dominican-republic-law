@@ -1,0 +1,1 @@
+Artículo 2.- Total de erogaciones. Se aprueba al Gobierno Central un nuevo total de erogaciones para el ejercicio presupuestario del año 2021, por un monto de un billón setenta y cuatro mil trescientos diecisiete millones ciento veintisiete mil setecientos once pesos dominicanos (RD$1,074,317,127,711).
