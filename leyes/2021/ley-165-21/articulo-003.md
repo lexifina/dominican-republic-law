@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Los Panfleteros de Santiago la calle 5, comprendida entre la calle 44 y la calle primera, del pueblo Cienfuegos Central, distrito municipal Santiago Oeste, municipio Santiago, provincia Santiago.
