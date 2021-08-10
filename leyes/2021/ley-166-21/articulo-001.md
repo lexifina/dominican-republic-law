@@ -1,0 +1,1 @@
+Artículo 1.- Estimación de ingresos. Se aprueba una nueva estimación de los ingresos del Gobierno Central para el ejercicio presupuestario del año 2021, por un monto de setecientos sesenta y seis mil trescientos sesenta y cinco millones cuatrocientos veintitrés mil novecientos cincuenta y tres pesos dominicanos (RD$766,365,423,953).
