@@ -1,0 +1,3 @@
+Artículo 10.- Gobierno Corporativo. El Consejo Nacional del Mercado de Valores, tendrá competencias para conceder tratamientos regulatorios diferenciados temporales para el cumplimiento de las disposiciones contenidas en el numeral 7) del artículo 216; artículo 217; numeral 3) del artículo 219; artículos 224 y 225 y el párrafo del artículo 226 de la Ley No.249-17, del 19 de diciembre de 2017, del Mercado de Valores de la República Dominicana, por parte de las sociedades que soliciten la autorización e inscripción en el Registro del Mercado de Valores de una oferta pública de acciones.
+
+Párrafo.- Las competencias dadas al Consejo Nacional del Mercado de Valores podrán ser ejercidas dentro de un plazo de tres años, contado a partir de la entrada en vigencia de esta ley.
