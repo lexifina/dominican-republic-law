@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se deroga el artículo 1 del Decreto núm. 664-08, del 21 de octubre de 2008, que designó a Víctor Sánchez, ministro consejero en la Embajada de la República Dominicana en la República de Colombia.
