@@ -1,0 +1,1 @@
+Artículo 5.- Suspensión de aplicación de la Ley No.45-20 y nueva entrada en vigencia. Se suspende la aplicación de la Ley No.45-20, del 18 de febrero de 2020, de Garantías Mobiliarias y se dispone su entrada en vigencia a partir del 20 de enero de 2023.
