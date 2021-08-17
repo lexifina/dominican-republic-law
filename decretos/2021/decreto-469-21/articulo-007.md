@@ -1,0 +1,1 @@
+ARTÍCULO 7. Se deroga el artículo 13 del Decreto núm. 469-10, del 20 de agosto de 2010, que designó a Gina Mireya Quezada B., vicecónsul en el Consulado de la República Dominicana en Puerto Príncipe, Haití.

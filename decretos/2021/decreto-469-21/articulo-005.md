@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se deroga el artículo 12 del Decreto núm. 708-08, del 29 de octubre de 2008, y su modificación en el Decreto núm. 742-08, del 13 de noviembre de 2008, que designó a Rosanna María Rodríguez Medina, primera secretaria en la Embajada de la República Dominicana en la República de Costa Rica.
