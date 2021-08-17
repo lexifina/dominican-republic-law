@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto suspender la aplicación de la Ley No.45-20, del 18 de febrero de 2020; modificar su artículo 51 y reincorporar de forma temporal los artículos derogados de su artículo 132 y de forma definitiva el artículo 109, del Código de Comercio.
