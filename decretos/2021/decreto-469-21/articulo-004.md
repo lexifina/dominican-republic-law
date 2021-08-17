@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se deroga el artículo 4 del Decreto núm. 416-08, del 29 de agosto de 2008, que designó a Frank Amézquita, ministro consejero en la Embajada de la República Dominicana en la República de Panamá.
