@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 3 del Decreto núm. 126-21, del 25 de febrero de 2021, que designó a Nadia Indira López Cabrera, vicecónsul en el Consulado de la República Dominicana en Tokio, Japón.
