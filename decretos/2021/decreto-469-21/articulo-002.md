@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se deroga el artículo 6 del Decreto núm. 7-09, del 7 de enero de 2009, que designó a Marciano Mateo Espinosa, vicecónsul en el Consulado de la República Dominicana en Río de Janeiro, República Federativa de Brasil.
