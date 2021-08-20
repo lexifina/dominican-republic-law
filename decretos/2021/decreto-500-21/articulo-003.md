@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las empresas que se establezcan en el Parque Zona Franca Industrial San Juan, una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de las exenciones e incentivos contenidos en las leyes, los decretos y los reglamentos vigentes y aquellos que pudiesen establecerse en el futuro.
