@@ -1,0 +1,1 @@
+ARTÍCULO 4. Partes del Fideicomiso. Serán partes del Fideicomiso de Patrimonio Público Recuperado, el Estado dominicano, en calidad de Fideicomitente y Fideicomisario, respectivamente, el cual actuará a través de la Consultoria Jurídica del Poder Ejecutivo y Fiduciaria Reservas, S. A., que actuará como La Fiduciaria.
