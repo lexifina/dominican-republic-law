@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al mayor general piloto Leonel Amílcar Muñoz Noboa y al coronel piloto Mario Alberto Rivas Díaz, FARD, a aceptar y usar la “Medalla de Legión al Mérito Confraternidad Aérea Interamericana”, en su clase Gran Cruz, otorgada por el señor comandante general de la Fuerza Aérea Hondureña.
