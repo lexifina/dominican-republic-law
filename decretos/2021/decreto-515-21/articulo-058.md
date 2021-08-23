@@ -1,0 +1,1 @@
+Artículo 58. Adecuaciones. Se establece un plazo de 6 meses a los prestadores del servicio de transporte en taxis para su adecuación a las normas y criterios establecidos en el presente Reglamento, contados a partir de su publicación en Gaceta Oficial.
