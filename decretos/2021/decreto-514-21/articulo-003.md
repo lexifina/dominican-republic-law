@@ -1,0 +1,1 @@
+ARTÍCULO 3. Partes del Fideicomiso. Serán partes del Fideicomiso para el Desarrollo del Sistema de Transporte Masivo de la República Dominicana, el Estado dominicano, que actuará a través del Ministerio de la Presidencia en calidad de Fideicomitente y Fideicomisario, y Fiduciaria Reservas, S. A., que actuará como La Fiduciaria.
