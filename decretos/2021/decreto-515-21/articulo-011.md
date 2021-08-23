@@ -1,0 +1,7 @@
+Artículo 11. Las empresas de redes de transporte, o sus empresas relacionadas, podrán establecer en forma individual los precios sugeridos de cobros, así como los conductores privados que puedan registrarse en su aplicación móvil o en la aplicación móvil de una empresa relacionada, a los fines de ofrecer su servicio de transporte privado de pasajeros a través de plataformas tecnológicas a los conductores que estén registrados en su plataforma.
+
+Párrafo I. En cumplimiento de las disposiciones del numeral 2 del artículo 89 de la Ley núm. 63- 17, el tope del precio estipulado por las empresas de redes de transporte será definido por el INTRANT.
+
+Párrafo II. Los usuarios del servicio de transporte privado de pasajeros a través de plataformas tecnológicas deberán cumplir las condiciones consignadas en los términos y condiciones establecidos por cada empresa de redes de transporte o sus empresas relacionadas para los fines del servicio de interconexión.
+
+Párrafo III. Los usuarios podrán reconocer el costo aproximado del viaje y seleccionar su método de pago previo a aceptarlo. Cualquier modificación o variación en el destino o su trayecto por parte del usuario durante el recorrido, tendrá como consecuencia una modificación en la tarifa cotizada a través de la aplicación móvil. Al finalizar el viaje, los usuarios deberán recibir por correo electrónico un recibo del viaje que detalle el trayecto y su costo.
