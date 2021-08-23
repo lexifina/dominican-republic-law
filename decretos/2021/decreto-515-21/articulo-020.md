@@ -1,0 +1,1 @@
+Artículo 20. Permisos. El otorgamiento de permisos para el servicio de taxis para contratos vigentes anteriores a la promulgación de la Ley núm. 63-17 o del presente Reglamento, procederá cuando dichos contratos sean modificados a los fines de ser adecuados a las disposiciones de la ley y del presente Reglamento.
