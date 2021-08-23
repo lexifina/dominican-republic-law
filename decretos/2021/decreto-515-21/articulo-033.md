@@ -1,0 +1,3 @@
+Artículo 33. Vinculación de vehículos. Para el inicio de la prestación del servicio autorizado con los vehículos asignados, independientemente de la modalidad de la prestación, deberá consignarse y registrarse previamente su información relevante en la licencia de operación y en la resolución de parámetros operativos, previa comprobación del cumplimiento de cada uno de los requisitos contenidos en el presente Reglamento.
+
+Párrafo. Verificado el cumplimiento de las condiciones legales, técnicas y reglamentarias, la vinculación se formalizará con la entrega del rótulo que será adherido al cristal delantero del vehículo en la parte inferior izquierda.
