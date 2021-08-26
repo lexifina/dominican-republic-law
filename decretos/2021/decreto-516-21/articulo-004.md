@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se autoriza a la raso Daliza Agramonte Amancio, FARD, para que pueda aceptar y usar la “Medalla de Legión al Mérito Confraternidad Aérea Interamericana, en la Clase Caballero”, otorgada por el secretario general del Sistema de Cooperación de las Fuerzas Aéreas Americanas (SICOFAA) de la ciudad de Tucson, Arizona, Estados Unidos.
