@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se autoriza al coronel piloto Miguel Antonio Torres Rodríguez, DEM, para que pueda aceptar y usar la “Medalla de Legión al Mérito Confraternidad Aérea Interamericana, en la Clase Oficial”, otorgada por el secretario general del Sistema de Cooperación de las Fuerzas Aéreas Americanas (SICOFAA) de la ciudad de Tucson, Arizona, Estados Unidos.
