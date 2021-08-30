@@ -1,0 +1,1 @@
+ARTÍCULO 2. Articulación con otros poderes del Estado. El Gabinete de Transformación Digital invitará a los demás poderes del Estado y órganos constitucionales a sumar sus iniciativas de transformación digital a la Agenda Digital 2030, con el propósito de coordinar con estos las acciones que entiendan pertinentes.
