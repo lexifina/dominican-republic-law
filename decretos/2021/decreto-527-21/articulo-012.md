@@ -1,0 +1,3 @@
+ARTÍCULO 12. Transformación digital en los instrumentos de planificación. Todas las entidades del Poder Ejecutivo deberán incorporar en sus planes plurianuales, estratégicos y operativos, bajo las directrices del Ministerio de Economía, Planificación y Desarrollo (MEPyD), sus programas, proyectos e iniciativas de transformación digital, como forma de asegurar su financiamiento y oportuna ejecución.
+
+PÁRRAFO. La Secretaría Técnica del Gabinete de Transformación Digital deberá apoyar a las entidades del Poder Ejecutivo en la formulación, ejecución y evaluación de los programas, proyectos e iniciativas contemplados en la Agenda Digital 2030.
