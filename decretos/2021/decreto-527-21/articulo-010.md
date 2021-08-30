@@ -1,0 +1,1 @@
+ARTÍCULO 10. Coordinación de proyectos de transformación digital. Todas las entidades del Poder Ejecutivo deberán coordinar sus iniciativas y proyectos de transformación digital e innovación tecnológica con el Gabinete de Transformación Digital, procurando su alineación estratégica, técnica y operativa con la Agenda Digital 2030.
