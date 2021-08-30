@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se prorroga por un período de 45 días, a partir del 28 de agosto de 2021, el estado de emergencia declarado en el territorio nacional mediante el Decreto núm. 265-20 para combatir la pandemia generada por la COVID-19.
