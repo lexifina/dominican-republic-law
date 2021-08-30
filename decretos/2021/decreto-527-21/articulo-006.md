@@ -1,0 +1,3 @@
+ARTÍCULO 6. Seguimiento de la Agenda Digital 2030. La Coordinación General del Gabinete de Transformación Digital, a cargo del Ministerio de la Presidencia, desarrollará a través de su Viceministerio de Agenda Digital, una metodología de seguimiento de los avances de la Agenda Digital y de monitoreo de sus indicadores con el apoyo y acompañamiento de la Oficina Gubernamental de Tecnologías de la Información y Comunicación (OGTIC), en su calidad de Secretaría Técnica del Gabinete.
+
+PÁRRAFO. La revisión de los indicadores se realizará mensualmente y sus avances serán presentados trimestralmente al Gabinete de Transformación Digital.
