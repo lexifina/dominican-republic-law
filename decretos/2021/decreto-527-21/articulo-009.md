@@ -1,0 +1,1 @@
+ARTÍCULO 9. Logo de la Agenda Digital 2030. Se instruye a todas las instituciones del Poder Ejecutivo a incorporar el logo de la Agenda Digital 2030 a sus proyectos de transformación digital y a sus portales institucionales, que se enlazarán al portal oficial indicado en el artículo 7 del presente decreto.
