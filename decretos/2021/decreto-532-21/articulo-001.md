@@ -1,0 +1,11 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Juan Aniauris Graciano (a) Juan Graciano (a) Juan Amaury Graciano González (a) Juan A. Graciano (a) Amaury, por motivo de los cargos que se le imputan en el acta de acusación de reemplazo núm. 20 Cr. 130 (también conocida como S2 20 Cr. 130 (CM), S2-20-CR-130 y 20 Cr. 130) ante la Corte de Distrito de los Estados Unidos para el Distrito Sur de Nueva York, del 21 de julio de 2020, los cuales se describen a continuación:
+
+Cargo uno: Asociación delictuosa para violar las leyes sobre narcóticos de los Estados Unidos, a saber: asociarse delictuosamente para distribuir y poseer con intención de distribuir una sustancia controlada, cinco (5) kilogramos y más de mezclas y sustancias
+
+que contienen una cantidad detectable de cocaína, en violación del Título 21, Código de los Estados Unidos, secciones 841(a)(l). 841 (b)(1)(A) y 846.
+
+Cargo dos: Haber sido liberado bajo fianza en conexión con un cargo por un delito castigable por un término de prisión de quince años o más, y a sabiendas no haber comparecido ante la corte como lo requerían las condiciones de su liberación, a saber: no haber comparecido ante el juez presidente de Distrito de los Estados Unidos, Colleen McMahon, en o alrededor del 9 de julio de 2020, para una audiencia en el caso sobre Estados Unidos c. Juan Graciano, núm. 20 Cr. 130, en violación al Título 18, Código de los Estados Unidos, Sección 3146(a)(1) y 3146(b)(l)(A)(i).
+
+La cocaína es una sustancia controlada del Anexo 11, conforme al Título 21, Código de los Estados Unidos, Sección 812.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Juan Amauris Graciano (a) Juan Graciano (a) Juan Amaury Graciano González (a) Juan A. Graciano (a) Amaury, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
