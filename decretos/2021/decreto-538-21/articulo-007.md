@@ -1,0 +1,1 @@
+ARTÍCULO 7. Director Ejecutivo del Fideicomiso CTPC. El Comité Técnico del Fideicomiso CTPC designará a un Director Ejecutivo que, actuando por cuenta y bajo las instrucciones de dicho Comité Técnico, se encargará de supervisar la conducción del Fideicomiso CTPC, las operaciones del mismo, las actuaciones del operador y La Fiduciaria respecto al Fideicomiso CTPC.
