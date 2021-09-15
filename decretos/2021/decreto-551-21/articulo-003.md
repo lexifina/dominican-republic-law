@@ -1,0 +1,1 @@
+ARTÍCULO 3. Partes del Fideicomiso. Serán partes del Fideicomiso de Becas y Créditos Educativos, en primer lugar, el Estado dominicano, que actuará a través del Ministerio de Educación Superior, Ciencia y Tecnología, en calidad de fideicomitente y fideicomisario, y, segundo, Fiduciaria Reservas, S. A., que actuará como La Fiduciaria.
