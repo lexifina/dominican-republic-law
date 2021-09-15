@@ -1,0 +1,5 @@
+ARTÍCULO 2. Creación del Programa de Intervención Nacional de los Sitios de Disposición Final de Residuos Sólidos (ECO5RD). En adición a los programas especiales dispuestos en el artículo 5 del Decreto núm. 491-12 y sus modificaciones, se crea el Programa de Intervención Nacional de los Sitios de Disposición Final de Residuos Sólidos (ECO5RD), a cargo de la Dirección General de Proyectos Estratégicos y Especiales de la Presidencia (PROPEEP), para que en lo adelante impulse como política pública la mejora de la calidad de vida de la población y el medioambiente a través del manejo adecuado de los residuos sólidos.
+
+PÁRRAFO I. Bajo el Programa ECO5RD se ejecutarán las actividades necesarias para dar cumplimiento a las disposiciones contenidas en el Decreto núm. 62-21 del 5 de febrero de 2021.
+
+PÁRRAFO II. La Dirección General de Proyectos Estratégicos y Especiales de la Presidencia (PROPEEP) podrá realizar intervenciones adicionales en cualesquiera otros vertederos de la República Dominicana mediante la ejecución de subprogramas que complementen y fortalezcan la solución integral de la recolección y disposición final de los residuos sólidos en el país.
