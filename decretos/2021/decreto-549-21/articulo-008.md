@@ -1,0 +1,1 @@
+ARTÍCULO 8. Gestión del Sistema. El Sistema Nacional de Becas y Crédito de Apoyo Educativo será gestionado de conformidad con la Ley núm. 139-01, que establece el Sistema Nacional de Educación Superior, Ciencia y Tecnología, y su Secretaría de Estado, del 13 de agosto de 2001, y los lineamientos establecidos por el Consejo Nacional de Educación Superior, Ciencia y Tecnología.
