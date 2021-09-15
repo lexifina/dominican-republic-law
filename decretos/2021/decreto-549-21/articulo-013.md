@@ -1,0 +1,3 @@
+ARTÍCULO 13. Evaluación de estructura organizativa. Se instruye a los ministerios de Educación Superior, Ciencia y Tecnología y de Administración Pública a evaluar y determinar la forma organizativa idónea para el correcto funcionamiento del Sistema Nacional de Becas y Crédito de Apoyo Educativo.
+
+PÁRRAFO. Dentro del marco de esta evaluación, se instruye al Ministerio de Educación Superior, Ciencia y Tecnología para que ponga en marcha un sistema de gobernanza y de regulación para el funcionamiento del Sistema Nacional de Becas y de Crédito de Apoyo Educativo, de conformidad con los lineamientos del Consejo Nacional de Educación Superior, Ciencia y Tecnología.
