@@ -1,0 +1,1 @@
+ARTICULO 5. Principios rectores del Sistema Nacional de Besas y de Crédito de Apoyo Educativo. El Sistema Nacional de Becas y de Crédito de Apoyo Educativo se fundamenta en los principios de inclusión, solidaridad, innovación, transparencia, rendición de cuentas, inteligencia colectiva y orientación al mérito.
