@@ -1,0 +1,1 @@
+ARTICULO 2. Supresión de órganos. A partir de la entrada en vigor del presente decreto, quedan eliminadas la Dirección General de Comunicación (DICOM), la Dirección de Información, Análisis y Programación Estratégica (DIAPE) y la Dirección de Información y Prensa de la Presidencia.
