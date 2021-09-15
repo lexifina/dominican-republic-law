@@ -1,0 +1,1 @@
+ARTÍCULO 3. Sistema de Comunicación Gubernamental. Se crea el Sistema de / Comunicación Gubernamental, a cargo de la Dirección de Estrategia y Comunicación Gubernamental, para la coordinación de las políticas de comunicación de los distintos entes y órganos del Poder Ejecutivo.
