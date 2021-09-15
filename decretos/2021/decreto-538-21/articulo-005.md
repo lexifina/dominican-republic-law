@@ -1,0 +1,1 @@
+ARTÍCULO 5. Patrimonio Fideicomitido. Para el cumplimiento de los fines del Fideicomiso CTPC, éste estará constituido por todos los bienes y derechos de naturaleza mobiliaria o inmobiliaria, corporal o incorporal, tangibles e intangibles, transferidos y afectos para su constitución en lo presente y lo futuro y por los frutos que estos generen.

@@ -1,0 +1,1 @@
+ARTÍCULO 3. Partes del Fideicomiso. Serán partes del Fideicomiso CTPC: el Estado dominicano, representado por la CDEEE, que actuará a través de su órgano de gobierno, en calidad de Fideicomitente; el Estado dominicano, representado por el Ministerio de Hacienda, en calidad de Fideicomisario; y la Fiduciaria Reservas, S.A., en calidad de Fiduciaria.
