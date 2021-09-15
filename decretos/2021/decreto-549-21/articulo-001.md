@@ -1,0 +1,1 @@
+ARTÍCULO 1. Creación del Sistema Nacional de Becas y Crédito de Apoyo Educativo. Se crea el Sistema Nacional de Becas y Crédito de Apoyo Educativo, cuyo objeto será el fomento al desarrollo profesional del talento humano que requieren los sectores productivos y sociales de la República Dominicana.
