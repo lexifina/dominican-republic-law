@@ -1,0 +1,1 @@
+ARTICULO 3. La Comisión para las Importaciones Agropecuarias queda facultada para, en un plazo no mayor de 15 días, elaborar un reglamento que establezca su funcionamiento y los procedimientos a seguir para la adjudicación de los permisos para las importaciones agrícolas. _________________________________________________________________________
