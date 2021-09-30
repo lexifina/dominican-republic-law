@@ -1,0 +1,1 @@
+ARTÍCULO 2. Personal asignado al Censo. La Oficina Nacional de Estadística (ONE) reclutará los colaboradores necesarios para la realización del Censo, quienes estarán en la obligación de ejecutar las tareas establecidas en la legislación vigente hasta el término de sus funciones, salvo casos de fuerza mayor que sean oportunamente justificados y aceptados por esa institución.
