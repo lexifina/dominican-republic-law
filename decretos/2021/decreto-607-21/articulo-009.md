@@ -1,0 +1,1 @@
+ARTICULO 9. Cese de funciones. La Comisión Nacional Censal y las respectivas comisiones censales municipales y distritales cesarán sus funciones cuando concreticen las disposiciones y funciones contenidas en el presente decreto o, en su defecto, cuando así lo comunique la Oficina Nacional de Estadística (ONE) al Poder Ejecutivo a través de la Comisión Nacional Censal.
