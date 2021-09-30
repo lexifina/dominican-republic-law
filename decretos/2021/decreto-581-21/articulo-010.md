@@ -1,0 +1,1 @@
+Artículo 10. Presupuesto. Se instruye al Ministro de Hacienda y a la Dirección General de Presupuesto (DIGEPRES) a realizar los arreglos administrativos pertinentes para que, en forma no limitativa, de la partida aprobada en el presupuesto 2021 para el Ministerio de Interior y Policía, se prevean los recursos necesarios para el cumplimiento de lo dispuesto en el presente decreto.
