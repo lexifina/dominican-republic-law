@@ -1,0 +1,1 @@
+ARTICULO 3. Partes del Fideicomiso. Serán partes del Fideicomiso de Administración del Fondo de Cohesión Territorial, el Estado dominicano, que actuará a través del Ministerio de Economía, Planificación y Desarrollo (MEPYD), en calidad de Fideicomitente y Fideicomisario, y, Fiduciaria Reservas, S. A., que actuará en condición de Fiduciaria.
