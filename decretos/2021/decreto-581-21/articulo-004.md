@@ -1,0 +1,1 @@
+Artículo 4. Marco estratégico. El Sistema Nacional de Seguridad Ciudadana tiene por objeto ejecutar eficazmente las acciones del Estado en las implementaciones de políticas públicas de prevención del delito y promover la participación ciudadana, para garantizar y conservar la paz y la seguridad ciudadana.
