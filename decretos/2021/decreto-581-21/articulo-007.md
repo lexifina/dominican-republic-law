@@ -1,0 +1,1 @@
+Artículo 7. El Sistema Nacional de Seguridad Ciudadana estará bajo la dependencia directa del Ministerio de Interior y Policía, de cuya instancia recibirá las directrices a ejecutar, acorde a las definiciones de la Estrategia Nacional Integral de Seguridad Ciudadana.
