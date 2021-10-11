@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el numeral 7 del artículo 4 del Decreto 514-21 que dispone la constitución del Fideicomiso para el Desarrollo del Sistema de Transporte Masivo de la República Dominicana (FITRAM), del 17 de agosto de 2021, para que en lo adelante se lea de la manera siguiente:
+
+“7. Suscribir, por cuenta del Fideicomiso para el Desarrollo del Sistema de Transporte Masivo de la República Dominicana y con cargo al patrimonio fideicomitido, los contratos que se deriven de los procesos de compras y contrataciones públicas que se requieran para el cumplimiento de su objeto y fines, conforme le instruya el fideicomitente, de conformidad con los principios de compras y contrataciones públicas.”
