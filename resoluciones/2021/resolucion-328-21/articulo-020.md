@@ -1,0 +1,3 @@
+Artículo 20 Consultas
+
+Cada Parte podrá, toda vez que estime conveniente, solicitar por vía diplomática la celebración de consultas sobre la implementación, interpretación, aplicación o enmienda del presente Acuerdo, o sobre el cumplimiento de las disposiciones de este último. Dichas consultas, salvo el caso de interpretación, podrán celebrarse entre autoridades aeronáuticas y se iniciarán en un plazo de sesenta (60) días, contados a partir de la fecha en que la otra Parte reciba una solicitud escrita, salvo disposición contraria establecida por mutuo acuerdo entre las Partes o disposición contraria contenida en el presente Acuerdo.
