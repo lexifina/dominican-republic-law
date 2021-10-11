@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye a las demás instituciones del Poder Ejecutivo a proveer todas las facilidades necesarias para la elaboración del informe al Ministerio de Industria, Comercio y Mipymes (MICM), al Ministerio de Relaciones Exteriores (MIREX) y al Consejo Nacional de Competitividad (CNC).
