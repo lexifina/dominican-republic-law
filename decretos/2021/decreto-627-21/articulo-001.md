@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del Reglamento. Este Reglamento tiene por objeto regular las disposiciones de la Ley núm. 57-18, Sectorial Forestal de la República Dominicana, del 10 de diciembre de 2018, en materia de instrumentos de la gestión forestal y el manejo y aprovechamiento sostenible de los ecosistemas forestales y sus recursos, así como su conservación, protección y restauración.
