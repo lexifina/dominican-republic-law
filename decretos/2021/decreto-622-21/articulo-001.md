@@ -1,0 +1,3 @@
+ARTÍCULO 1. Levantamiento del estado de emergencia. A partir de las 5:00 a.m. del lunes 11 de octubre de 2021, queda levantado el estado de emergencia declarado para combatir la pandemia de la COVID-19 mediante el Decreto núm. 265-20, y prorrogado por última vez mediante el Decreto núm. 528-21, en virtud de las respectivas autorizaciones dadas por el Congreso Nacional a través de sus resoluciones núm. 70-20 y núm. 323-21.
+
+PÁRRAFO. Con el levantamiento del estado de emergencia quedan sin efecto en el territorio nacional el toque de queda y las restricciones a las libertades de tránsito, asociación y reunión dispuestas en el Decreto núm. 419-21 y sus modificaciones.
