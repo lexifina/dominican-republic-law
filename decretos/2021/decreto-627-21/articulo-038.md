@@ -1,0 +1,1 @@
+ARTÍCULO 38. Preservado de la madera. El preservado de la madera deberá realizarse con métodos que ocasionen los menores impactos negativos posibles al medioambiente y con productos químicos cuyo uso no esté prohibido por las normas ambientales vigentes.
