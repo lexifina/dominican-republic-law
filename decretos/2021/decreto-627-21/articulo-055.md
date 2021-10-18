@@ -1,0 +1,1 @@
+ARTÍCULO 55. Atención inicial al combate de incendios forestales. Todo administrador de áreas protegidas, encargado municipal y encargado de Departamento Provincial del Sistema Nacional de Áreas Protegidas será responsable de atender, de manera inicial, los incendios y conatos ocurridos en su jurisdicción.

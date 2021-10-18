@@ -1,0 +1,1 @@
+ARTÍCULO 33. Resolución sobre los procedimientos de autorizaciones forestales. Los requerimientos y los procedimientos para las autorizaciones de uso y aprovechamiento forestal se adoptarán por resolución del Ministerio de Medio Ambiente y Recursos Naturales.
