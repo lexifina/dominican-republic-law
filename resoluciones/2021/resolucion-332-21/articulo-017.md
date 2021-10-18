@@ -1,0 +1,3 @@
+Artículo 17 Horarios
+
+Ninguna de las Partes requerirá la presentación de horarios, programas de vuelos o planes operativos a la(s) Aerolínea(s) de la otra Parte para su aprobación, salvo que sea necesario sobre una base no discriminatoria, para hacer cumplir las condiciones uniformes previstas en el párrafo 2 del artículo 8 (Competencia leal) del presente Acuerdo o como sea específicamente autorizado en el Anexo del presente Acuerdo. Si una Parte requiere registros para propósitos informativos, deberá reducir al mínimo las cargas administrativas de los requisitos o procedimientos de presentación sobre los intermediarios del transporte aéreo y sobre las Aerolíneas Designadas de la otra Parte.
