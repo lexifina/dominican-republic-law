@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se deroga el numeral 326 del artículo 1 del Decreto núm. 387-21, del 17 de junio de 2021, que le concedió el beneficio de una pensión del Estado dominicano por antigüedad a Santiago de Jesús de Jesús, por un monto de diez mil pesos dominicanos con 00/100 (RD$10,000.00) mensuales.
