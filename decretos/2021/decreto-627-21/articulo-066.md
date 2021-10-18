@@ -1,0 +1,1 @@
+ARTÍCULO 66. Solicitud de autorización de chapeos. Las tierras con uso agropecuario aledaño a bosques podrán ser sujetas a rozas, en cuyo caso toda persona individual o jurídica debe solicitar autorización a la oficina del Ministerio de Medio Ambiente y Recursos Naturales más próxima a su predio.
