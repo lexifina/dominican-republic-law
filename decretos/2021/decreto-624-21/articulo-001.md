@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede el beneficio de una pensión especial del Estado dominicano a Santiago de Jesús de Jesús, titular de la cédula de identidad y electoral núm. 001-00620194, por un monto de quince mil pesos dominicanos con 00/100 (RD$15,000.00) mensuales.
