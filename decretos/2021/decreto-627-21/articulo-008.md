@@ -1,0 +1,1 @@
+ARTÍCULO 8. Capacidad productiva de la tierra. El sistema adoptado por el Ministerio de Medio Ambiente y Recursos Naturales estará basado, en principio, en la capacidad productiva de la tierra, según la clasificación definida por la Organización de Estados Americanos (OEA) en 1967 en el estudio Reconocimiento y Evaluación de los Recursos Naturales de la República Dominicana.
