@@ -1,0 +1,1 @@
+ARTÍCULO 41. Aserraderos móviles. El Ministerio de Medio Ambiente y Recursos Naturales podrá autorizar el funcionamiento de aserraderos móviles cuando un promotor disponga de proyectos de plantaciones y aprovechamientos forestales en diferentes lugares con autorización vigente.
