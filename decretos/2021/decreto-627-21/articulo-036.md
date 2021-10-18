@@ -1,0 +1,1 @@
+ARTÍCULO 36. Plan de abastecimiento de las industrias forestales. Las industrias forestales que laboren con materia prima (madera sin procesar) deberán presentar, al momento de la supervisión de las autoridades ambientales, las facturas, conduces o cartas de rutas que avalen la compra o adquisición de sus existencias
