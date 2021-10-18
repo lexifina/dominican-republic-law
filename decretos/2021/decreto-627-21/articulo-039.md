@@ -1,0 +1,1 @@
+ARTÍCULO 39. Control de ruido. Las actividades de la industria forestal deberán realizarse tomando en cuenta las debidas precauciones en el control de los ruidos, manteniendo los niveles de intensidad, conforme a lo establecido en las normas ambientales vigentes que apliquen.
