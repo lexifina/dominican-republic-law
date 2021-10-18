@@ -1,0 +1,1 @@
+ARTÍCULO 60. Equipamiento del bombero forestal. Al bombero forestal se le reconocerán los riesgos laborales y las compensaciones especiales que requiere su labor, además de la dotación de equipos e implementos de protección personal y herramientas idóneas para el efectivo ejercicio de su labor de forma segura.
