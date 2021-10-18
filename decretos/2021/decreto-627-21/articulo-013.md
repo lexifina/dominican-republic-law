@@ -1,0 +1,3 @@
+ARTÍCULO 13. Fuentes semilleras privadas. Para procurar la protección de los árboles con potencial para la producción de semillas, tanto dentro como fuera del bosque de propiedad privada, el Banco de Semillas Endémicas y Nativas de la República Dominicana establecerá fuentes semilleras privadas. Para ello, en cada caso, se firmará un convenio con el propietario de los terrenos, estableciéndose los compromisos de cada una de las partes involucradas.
+
+PÁRRAFO. Los productos forestales con valor comercial que se generen como resultado de la aplicación de tratamientos silvícolas a fuentes semilleras ubicadas en terrenos privados serán propiedad del dueño de dichos terrenos.
