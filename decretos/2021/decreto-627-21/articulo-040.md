@@ -1,0 +1,1 @@
+ARTÍCULO 40. Seguridad laboral. Las industrias forestales deberán ejecutar programas ocupacionales de seguridad industrial e higiene laboral, para controlar el entorno de trabajo y reducir o eliminar los riesgos de accidentes laborales.

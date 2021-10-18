@@ -1,0 +1,5 @@
+ARTÍCULO 54. Funciones de prevención y control de incendios forestales. El Programa Nacional de Gestión y Manejo del Fuego se constituye como un instrumento a cargo del Ministerio de Medio Ambiente y Recursos Naturales para realizar las actividades necesarias para prevenir, controlar y extinguir cualquier incendio forestal, así como para mitigar su impacto.
+
+PÁRRAFO I. El Programa tendrá un coordinador nacional que será asistido por al menos tres encargados regionales (sur, norte y este), los cuales deberán ser profesionales calificados y entrenados para tales fines, con funciones en las oficinas provinciales o municipales del Ministerio de Medio Ambiente y Recursos Naturales, quienes se constituyen como puntos focales de este Programa Nacional de Gestión y Manejo del Fuego.
+
+PÁRRAFO II. Todo el personal del Ministerio de Medio Ambiente y Recursos Naturales de una localidad donde se declare un incendio forestal quedará a disposición del Programa Nacional de Gestión y Manejo del Fuego y depondrán cualquiera otra actividad y recurso en apoyo a su combate.
