@@ -1,0 +1,1 @@
+ARTÍCULO 67. Permisos de quema en terrenos forestales. Le corresponde al Ministerio de Medio Ambiente y Recursos Naturales dar asesoría técnica y extender los permisos de quema en terrenos privados de uso forestal. Para ello dará las pautas a seguir para las respectivas autorizaciones.
