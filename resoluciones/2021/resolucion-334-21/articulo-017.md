@@ -1,0 +1,3 @@
+ARTÍCULO 17 CAMBIO DE EQUIPO
+
+En cualquier segmento internacional o segmentos de las rutas acordadas, una aerolínea designada puede realizar el transporte aéreo internacional sin ninguna limitación en cuanto al cambio, en cualquier punto de la ruta, en el tipo o cantidad de aeronaves operadas; siempre que (con la excepción de los servicios de carga completa) el transporte más allá de dicho punto sea una continuación del transporte desde el territorio de la Parte que ha designado a la aerolínea, y en la dirección de entrada, el transporte al territorio de la Parte que ha designado a la aerolínea como una continuación del transporte desde más allá de dicho punto.
