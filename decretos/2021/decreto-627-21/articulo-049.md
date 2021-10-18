@@ -1,0 +1,9 @@
+ARTÍCULO 49. Restricciones en las zonas de protección forestal. Las extensiones, restricciones, limitaciones y criterios de definición y manejo de cada tipo de zonas de protección forestal serán los siguientes:
+
+a) Nacimientos de ríos y arroyos: En las áreas circundantes a los nacimientos de ríos y arroyos en todo el territorio nacional, el Ministerio de Medio Ambiente y Recursos Naturales regulará el uso sostenible de servicios y bienes ecosistémicos bajo condiciones que aseguren la sostenibilidad del potencial productivo, atendiendo a las características particulares de cada caso.
+
+b) Bosques costeros: Para estas áreas se reconoce el establecimiento de la franja de protección comprendiendo sesenta metros (60 m) a partir de la pleamar, de acuerdo con el artículo 49 de la Ley núm. 1474, sobre Vías de Comunicación, y sus modificaciones.
+
+c) Riberas de los ríos y arroyos: En terrenos ondulados, o colinas de las zonas montañosas, se debe proteger un ancho mínimo de treinta metros (30 m) a partir de la ribera de los ríos y arroyos, para favorecer la deposición de los sedimentos acarreados y disminuir la velocidad de las aguas. En estas zonas el aprovechamiento sostenible está referido a uso pasivo (producción de miel y subproductos no maderables), ecoturismo y la extracción de productos maderables y no maderables, siempre y cuando el uso de maquinaria sea mínimo para reducir los impactos.
+
+d) Riberas de lagos, lagunas y embalses naturales y artificiales: De acuerdo con el artículo 129 de la Ley núm. 64-00, que crea la Secretaría de Estado de Medio Ambiente y Recursos Naturales, se protegerá en un ancho de treinta metros (30 m) alrededor de los márgenes de estas reservas de agua a partir de la cota máxima de inundación. En estas zonas el aprovechamiento sostenible está referido a uso pasivo, ecoturismo y el aprovechamiento de productos maderables y no maderables, siempre y cuando el uso de maquinaria sea mínimo para reducir los impactos.

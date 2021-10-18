@@ -1,0 +1,1 @@
+ARTÍCULO 35. Origen de la materia prima. La materia prima que se procese en las industrias forestales primarias deberá proceder de plantaciones forestales y de bosques amparados por planes de manejo y planes operativos vigentes o de aprovechamientos autorizados.
