@@ -1,0 +1,1 @@
+ARTÍCULO 14. Registro de fuentes semilleras. El Banco de Semillas Endémicas y Nativas de la República Dominicana instaurará y mantendrá actualizado un registro de los rodales y árboles fuera del bosque calificados como fuentes semilleras.
