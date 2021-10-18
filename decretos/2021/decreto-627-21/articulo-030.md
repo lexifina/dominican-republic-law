@@ -1,0 +1,1 @@
+ARTÍCULO 30. Responsabilidad del regente forestal. El regente forestal que autorice la realización de acciones que causen daño y perjuicio al Plan de Manejo Forestal será responsable de lo que se haya ejecutado y será pasible de las sanciones establecidas en la Ley núm. 64-00 y la Ley núm. 57-18.
