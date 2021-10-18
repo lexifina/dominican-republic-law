@@ -1,0 +1,3 @@
+ARTÍCULO 48. Autorización de biomasa forestal para fines energéticos. La utilización de la biomasa forestal con fines energéticos será autorizada por el Ministerio de Medio Ambiente y Recursos Naturales con apego a lo establecido en la Ley núm. 64-00, que crea la Secretaría de Estado de Medio Ambiente y Recursos Naturales, la Ley núm. 57-18, Sectorial Forestal de la República Dominicana, este y otros reglamentos complementarios, excepto cuando esta no asegure una producción sostenible desde el punto de vista ambiental, conforme a los principios establecidos en las leyes ambientales vigentes.
+
+CAPÍTULO VII DE LA PROTECCIÓN DEL PATRIMONIO FORESTAL
