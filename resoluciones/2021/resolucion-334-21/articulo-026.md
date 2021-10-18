@@ -1,0 +1,3 @@
+ARTÍCULO 26 RESCISIÓN DEL ACUERDO
+
+Cualquiera de las Partes podrá, en cualquier momento, notificar por escrito por la vía diplomática, a la otra Parte, su decisión de rescindir el presente Acuerdo. Dicha notificación será comunicada simultáneamente a la Organización de Aviación Civil Internacional. En tal caso, el Acuerdo terminará doce (12) meses después de la fecha de recepción del aviso por la otra Parte, o después de un período de tiempo más corto según lo acordado por ambas Partes, a menos que el aviso de terminación sea retirado por acuerdo antes del período de vencimiento. A falta de acuse de recibo por la otra Parte, la notificación se considerará recibida catorce (14) días después de recibida la notificación por la Organización de Aviación Civil Internacional.
