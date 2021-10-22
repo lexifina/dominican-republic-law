@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se autoriza a la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE) o su continuador jurídico a realizar las compras y contrataciones de la cantidad de carbón mineral que considere necesaria para garantizar la estabilidad del abastecimiento regular de la Central Termoeléctrica Punta Catalina.
