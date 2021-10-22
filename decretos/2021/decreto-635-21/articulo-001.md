@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se declaran de emergencia las compras y contrataciones de carbón mineral para el abastecimiento de la Central Termoeléctrica Punta Catalina, de acuerdo a lo establecido en el numeral 1 del párrafo del artículo 6 de la Ley núm. 340-06 y sus modificaciones, y el artículo 3, numeral 2, y el artículo 4, numeral 1, del Decreto núm. 54312, que establece el Reglamento de Aplicación de la referida ley, debido a la situación provocada por el escenario internacional en el mercado de los combustibles.
+
+PÁRRAFO. El alcance del presente decreto se circunscribe exclusivamente a satisfacer el suministro de carbón mineral que no sea posible suplir por medio de las modalidades ordinarias de contratación pública establecidas en la Ley núm. 340-06.
