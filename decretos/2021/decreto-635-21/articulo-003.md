@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las compras y contrataciones a ser realizadas en el marco del presente decreto deben ejecutarse con estricto apego a los principios generales de la Ley núm. 340-06 y cumplir con el procedimiento establecido en los numerales 8, 9 y 10 del artículo 4 del Decreto núm. 543-12.
