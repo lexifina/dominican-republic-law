@@ -1,0 +1,1 @@
+ARTÍCULO 22. Se designa al Gabinete del Sector Eléctrico como punto de contacto del Gobierno con el Comité de Seguimiento y Veeduría, y se le instruye prestar toda la colaboración necesaria para el cumplimiento de los objetivos de dicho Comité.
