@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifican los artículos 1, 5 numeral II, 11, 12, 13, 15, 16, 17, 18, 20, 24, 25, 26, 27 y 28 del Decreto núm. 3230, del 12 de marzo del 1973, que establece el Reglamento para el Fondo Especial para el Desarrollo Agropecuario, para que en lo adelante se lea como “director ejecutivo” la referencia al “secretario ejecutivo”.
