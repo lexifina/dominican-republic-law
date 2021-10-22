@@ -1,0 +1,1 @@
+ARTICULO 11. Catálogo de partidas y precios de insumos de obras. La atención a las disposiciones del presente reglamento, el Ministerio de Obras Públicas y Comunicaciones deberá publicar cada año, por los medios v portales oficiales, el catálogo actualizado de partidas y precios de insumos de obras.
