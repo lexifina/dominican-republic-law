@@ -1,0 +1,3 @@
+ARTICULO 12. Interoperatividad institucional para el restablecimiento económico financiero. El procedimiento establecido en este reglamento se encuentra supeditado al fiel cumplimiento de las normas y disposiciones referentes al sistema de control e inversión pública durante la vigencia de los contratos de obras públicas.
+
+PARRAFO. Todos los proyectos de inversión pública que han sido objeto de restablecimiento del equilibrio económico financiero deberán contar con una apropiación presupuestaria vigente, conforme a la disponibilidad, debiendo comprometerse a garantizar el monto total en el presupuesto de los años subsiguientes.
