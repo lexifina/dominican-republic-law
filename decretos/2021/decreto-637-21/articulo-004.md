@@ -1,0 +1,1 @@
+ARTÍCULO 4. Ruptura del equilibrio económico financiero. La ruptura del equilibrio económico financiero se origina como consecuencia de acontecimientos posteriores a la suscripción del contrato que generan un desbalance financiero en su ejecución en perjuicio de una de las partes, siempre que se origine por razones no imputables a la parte reclamante.
