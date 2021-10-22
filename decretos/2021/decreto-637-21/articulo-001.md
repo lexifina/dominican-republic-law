@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del reglamento. El presente reglamento tiene por objeto regular los procesos de restablecimiento del equilibrio económico financiero de los contratos de obras suscritos por las entidades de la Administración Pública en virtud de las disposiciones que rigen las contrataciones públicas.
