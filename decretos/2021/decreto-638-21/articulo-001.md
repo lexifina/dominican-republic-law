@@ -1,0 +1,1 @@
+Artículo 1. Queda derogado el artículo 1 del Decreto Núm. 467-20, de fecha 11 de septiembre de 2020, que designó a Juan Maldonado Castro como director ejecutivo de la Dirección General de Comunidad Digna.
