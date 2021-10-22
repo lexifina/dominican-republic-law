@@ -1,0 +1,1 @@
+Artículo 9. Presupuesto. Se instruye al Ministerio de Hacienda y a la Dirección General de Presupuesto (DIGEPRES), para que se provean los recursos necesarios para la ejecución del presente decreto, en la formulación presupuestaria del año dos mil veintidós (2022) y los años subsiguientes.
