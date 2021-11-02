@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Bienvenido Rodríguez, por motivo del cargo que se le imputa en el acta de acusación formal núm. 3042/2019 ante el Tribunal Supremo del Estado de Nueva York, Condado de Kings, el cual se describe a continuación:
+
+Cargo uno: Asesinato en segundo grado, a saber: Rodríguez en o alrededor del 17 de julio de 1996, en el Condado de Kings, con la intención de causar la muerte de Malpica, causó la muerte de Malpica, en violación del artículo 125 de la Ley Penal de Nueva York, Sección 125.25(1).
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Bienvenido Rodríguez, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, que es de treinta (30) años, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
