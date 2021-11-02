@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. El objeto de la presente ley es modificar el artículo 8 de la Ley núm.2569, del 4 de diciembre de 1950, de Impuestos sobre Sucesiones y Donaciones, que coordina y actualiza la legislación anterior.
