@@ -1,0 +1,1 @@
+Artículo 3.- Modificación artículo 8. Se modifica el artículo 8 de la Ley núm. 2569, del 4 de diciembre de 1950, de Impuestos sobre Sucesiones y Donaciones, que coordina y actualiza la legislación anterior para que diga de la siguiente manera:
