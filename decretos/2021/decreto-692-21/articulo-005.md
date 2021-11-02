@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Ministerio de Medio Ambiente y Recursos Naturales deberá incluir en su presupuesto anual los fondos necesarios para la ejecución de los planes operativos del proyecto durante el plazo de vigencia. Estos fondos deberán ser aportados a la Fundación Sur Futuro, Inc., para la ejecución de las actividades previstas en el proyecto.
