@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el Decreto núm. 351-20, del 17 de agosto de 2020, mediante el cual se designó a Serafín Canario de la Rosa como administrador general de la Central Termoeléctrica de Punta Catalina.
