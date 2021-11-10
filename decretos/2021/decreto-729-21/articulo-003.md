@@ -1,0 +1,1 @@
+ARTÍCULO 3. Partes del Fideicomiso. Serán partes del Fideicomiso FTPN el Estado dominicano, que actuará a través del Ministerio de Interior y Policía, en calidad de Fideicomitente y la Policía Nacional, en calidad de Fideicomisario, así como la Fiduciaria Reservas, S. A., que actuará como La Fiduciaria.
