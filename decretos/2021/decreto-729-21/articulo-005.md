@@ -1,0 +1,1 @@
+ARTÍCULO 5. Duración del Fideicomiso. La duración del Fideicomiso FTPN será de treinta (30) años, contados a partir de la fecha de suscripción del contrato constitutivo. Transcurrido ese plazo, el Fideicomiso FTPN se extinguirá y se reintegrará el patrimonio fideicomitido al Estado dominicano en su calidad de Fideicomisario, salvo prórroga expresa por decisión del Fideicomitente.
