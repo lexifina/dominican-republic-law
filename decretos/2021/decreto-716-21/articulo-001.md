@@ -1,0 +1,1 @@
+Artículo 1. Se deroga el decreto núm. 418-19, del 22 de noviembre de 2019, que modificó los artículos 5 y 7 del Decreto núm. 373-17, que estableció la selección anual de cuatro (4) artistas merecedores del Premio Nacional de Artes Visuales y estableció una dotación económica de un millón de pesos dominicanos (RD$1,000,000.00) a favor de cada uno de los galardonados.
