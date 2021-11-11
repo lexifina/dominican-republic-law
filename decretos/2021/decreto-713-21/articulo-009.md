@@ -1,0 +1,1 @@
+ARTICULO 9. Observadores. El Foro Multiactor de Gobierno Abierto podrá invitar a entidades, organizaciones, grupos o instituciones gubernamentales o no gubernamentales para ser observadores, si las mismas resultan de interés estratégico en beneficio de la población con derecho a voz, pero no a voto.
