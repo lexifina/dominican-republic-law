@@ -1,0 +1,3 @@
+ARTÍCULO 7. Conformación de los equipos de trabajo y grupos temáticos. El Foro Multiactor de Gobierno Abierto conformará equipos de trabajo y grupos temáticos, los cuales serán integrados por personas voluntarias, de acuerdo con sus necesidades específicas, el interés y área de experiencia temática de sus integrantes.
+
+PÁRRAFO. Cuando se trate de equipos de trabajo para el seguimiento de los planes de acción de Gobierno Abierto éstos deberán ser coordinados por los servidores públicos a cargo de la implementación de los compromisos y promoverán la inclusión de las organizaciones de la sociedad civil, academias, universidades o sector privado que sean contraparte y tengan interés en colaborar.
