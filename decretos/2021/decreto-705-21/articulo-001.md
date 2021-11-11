@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea una Comisión Técnico-científica para dirigir los trabajos de investigación que fundamenten el eventual reconocimiento de la Reserva Antropológica Cuevas de Borbón o del Pomier como Capital Prehistórica de República Dominicana.
