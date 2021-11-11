@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a la suma de cuarenta y cinco mil pesos dominicanos con 00/100 (RD$45,000.00) mensuales, la pensión asignada por el Estado dominicano a Eddy Antonio Curiel Vásquez, titular de la cédula de identidad y electoral núm. 001-0247682-7.
