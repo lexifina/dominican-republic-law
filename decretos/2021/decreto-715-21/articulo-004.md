@@ -1,0 +1,1 @@
+ARTÍCULO 4. El beneficio de aumento otorgado a través de la emisión de este decreto en cuanto a las pensiones que se encuentren inactivas y/o suspendidas empezará a surtir efecto a partir de la solicitud de reactivación realizada por el ciudadano.
