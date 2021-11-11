@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto fomentar los principios de Gobierno Abierto, a ser implementados en la Administración Pública dominicana mediante la participación y colaboración de la ciudadanía, la innovación y el uso intensivo de las Tecnologías de la Información y Comunicación (TIC), así como la creación del Foro Multiactor para un Gobierno Abierto.
