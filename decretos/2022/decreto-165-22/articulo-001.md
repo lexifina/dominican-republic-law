@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el párrafo del artículo 1 del Decreto núm. 44-22, del 3 de febrero de 2022, para que en lo adelante se lea de la siguiente manera:
+
+“PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Isaías Rodríguez, (a) Pedro D. Torres, bajo ninguna circunstancia se le juzgará por una infracción distinta a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado”.
