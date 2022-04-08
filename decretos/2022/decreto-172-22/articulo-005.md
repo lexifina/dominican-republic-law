@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Gabinete para el Desarrollo de las Exportaciones contará con una coordinación, responsable del seguimiento de todos los asuntos decididos y consensuados por el pleno o contenidos en el plan de trabajo.
