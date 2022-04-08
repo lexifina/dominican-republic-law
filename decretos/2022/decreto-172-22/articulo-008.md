@@ -1,0 +1,1 @@
+ARTÍCULO 8. Se deroga el Decreto núm. 174-09, del 10 de marzo de 2009, que crea la Mesa Presidencial de Fomento a las Exportaciones, así como cualquier otra norma de igual o menor jerarquía que le sea contraria.
