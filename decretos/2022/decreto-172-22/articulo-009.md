@@ -1,0 +1,1 @@
+ARTÍCULO 9. En un plazo no mayor de tres meses a partir de la entrada en vigor del presente decreto, el Gabinete, o quien éste delegue, deberá realizar un levantamiento de todos los temas en proceso y pendientes de la Mesa Presidencial de Fomento a las Exportaciones, a fin de evaluar la pertinencia o no de su continuidad o modificación, según corresponda.
