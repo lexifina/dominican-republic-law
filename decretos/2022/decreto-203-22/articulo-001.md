@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 19 del Decreto núm. 706-20, del 17 de diciembre de 2020, respecto a la reposición de Irma Milagros Castro Cruz como ministra consejera en la Embajada de la República Dominicana en la República Portuguesa. En consecuencia, se deroga el artículo 12 del Decreto núm. 83-18 del 20 de febrero de 2018.
