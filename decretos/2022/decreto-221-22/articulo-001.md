@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el Decreto núm. 239-00. del 2 de junio de 2000, que dispone que el Club Recreativo Los Trinitarios permanezca bajo la administración del Instituto de Seguridad Social de las Fuerzas Armadas y la Policía Nacional (ISSFAPOL).
