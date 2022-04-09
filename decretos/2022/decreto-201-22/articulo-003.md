@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Comité Organizador de los Juegos Centroamericanos y del Caribe - Santo Domingo 2026, si lo considera necesario, podrá requerir la asistencia de las distintas federaciones deportivas nacionales.
