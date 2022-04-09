@@ -1,0 +1,1 @@
+Artículo 5.- Construcción de estatua. Queda a cargo del Ministerio de Deportes y Recreación (MIDEREC), levantar una estatua en bronce en honor al ilustre deportista, la que será instalada en la entrada principal del Estadio La Normal Osvaldo Virgil.
