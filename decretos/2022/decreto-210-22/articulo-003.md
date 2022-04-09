@@ -1,0 +1,1 @@
+ARTÍCULO 3. Posibles aumentos eventuales las jubilaciones. Los jubilados que se señalan en el presente decreto podrán beneficiarse de los aumentos de salario que a su favor disponga el Ministerio de Educación.
