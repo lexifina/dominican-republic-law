@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se instruye a todas las instituciones del Poder Ejecutivo a prestar sus servicios al Comité Organizador de los Juegos Centroamericanos y del Caribe - Santo Domingo 2026 para lograr los fines del presente decreto.
