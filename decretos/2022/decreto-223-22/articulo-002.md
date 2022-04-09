@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes todas las demás medidas dispuestas en el Decreto núm. 635-21, del 11 de octubre de 2021, que declara de emergencia las compras y contrataciones de carbón mineral, para el abastecimiento de la Central Termoeléctrica Punta Catalina.
