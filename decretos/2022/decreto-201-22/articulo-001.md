@@ -1,0 +1,1 @@
+ARTICULO 1. Se dispone la conformación del Comité Organizador de los Juegos Centroamericanos y del Caribe - Santo Domingo 2026, que tendrá como propósito planificar, coordinar y ejecutar las acciones necesarias para la realización de este evento multideportivo.
