@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre en bronce Estadio La Normal Osvaldo Virgil, en la parte frontal del edificio del estadio y una tarja identificativa con los datos biográficos del señor Osvaldo Virgil.
