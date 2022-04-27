@@ -1,0 +1,1 @@
+ARTÍCULO 4: La Dirección de la Biblioteca Nacional Pedro Henríquez Ureña, con sus técnicos y especialistas, se encargará de elaborar el Reglamento que regirá este Premio, con todo lo relacionado a la escogencia del autor a galardonar y el montaje de la premiación.
