@@ -1,0 +1,1 @@
+ARTÍCULO 2. Alcance. El Premio Biblioteca Nacional de Literatura Infantil se otorgará exclusivamente a un escritor o escritora dominicano, cuya trayectoria como autor de libros para niños, niñas y adolescentes lo haga merecedor de tal distinción.
