@@ -1,0 +1,1 @@
+ARTÍCULO 52. Direcciones. Son direcciones sustantivas del Viceministerio de la Vivienda, Hábitat y Edificaciones, la Dirección de Asistencia y Apoyo Comunitario, la Dirección de Mejoramiento y Desarrollo del Hábitat y la Dirección de Acceso a la Vivienda.

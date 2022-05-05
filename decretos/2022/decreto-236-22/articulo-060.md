@@ -1,0 +1,1 @@
+ARTÍCULO 60. Direcciones. Son direcciones sustantivas del Viceministerio de Cooperación y Relaciones Internacionales: la Dirección de Fomento a la Inversión de la Diáspora y la Dirección de Apoyo a los Dominicanos en el Exterior.
