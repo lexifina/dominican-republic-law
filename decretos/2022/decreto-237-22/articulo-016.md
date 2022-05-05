@@ -1,0 +1,1 @@
+ARTÍCULO 16. Acreditación de las personas voluntarias. Para la incorporación de la persona voluntaria en el programa o proyecto, la entidad gestora del voluntariado emitirá la credencial correspondiente. Con la expedición del carné de identificación de la persona voluntaria se materializa su integración al servicio de voluntariado.
