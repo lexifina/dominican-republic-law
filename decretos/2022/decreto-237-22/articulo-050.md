@@ -1,0 +1,3 @@
+ARTÍCULO 50. El Registro Nacional de Personas Voluntarias será público y podrán acceder las entidades gestoras de voluntariado, públicas y privadas, así como los analistas designados internamente por el CASFL, el cual además establecerá la política de regulación de acceso a la información del registro; tomando en consideración los criterios establecidos sobre la materia por la Ley núm. 200-04, la Ley núm. 107-13, los artículos 44, 49 y 70 de la Constitución de la República, así como los estándares específicos establecidos en la Ley núm. 136-03 y demás instrumentos normativos vinculantes, en el caso de la información relativa a niños, niñas y adolescentes.
+
+CAPÍTULO XI DE LOS DAÑOS Y PERJUICIOS
