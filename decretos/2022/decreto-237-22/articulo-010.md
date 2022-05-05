@@ -1,0 +1,1 @@
+ARTÍCULO 10. Son programas o proyectos de voluntariado las actividades coordinadas e interrelacionadas, realizadas con carácter honorífico o sin fines de lucro, que promueven el desarrollo o valores cívicos en uno o varios de los ámbitos de actuación y modalidades de voluntariado que se han definido en el capítulo anterior de este Reglamento.
