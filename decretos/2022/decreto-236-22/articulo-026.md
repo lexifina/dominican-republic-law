@@ -1,0 +1,1 @@
+ARTÍCULO 26. Direcciones. Son direcciones sustantivas del Viceministerio de Normas, Reglamentaciones y Tramitaciones, la Dirección de Supervisión de Obras Privadas, la Dirección de Normas y Reglamentaciones y la Dirección de Tramitación, Tasación y Licencias.
