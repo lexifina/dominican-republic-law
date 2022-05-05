@@ -1,0 +1,1 @@
+ARTÍCULO 68. Objetivo general de la Dirección de Comunicaciones. Velar por la buena imagen del MIVHED, diseñando y ejecutando las políticas de comunicación, tanto a lo interno como a lo externo de la institución, así como promover una buena relación con los medios para mantener bien informada a la ciudadanía.

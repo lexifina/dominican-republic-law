@@ -1,0 +1,1 @@
+ARTÍCULO 70. Objetivo general de la Dirección de Planificación y Desarrollo. Asesorar a la máxima autoridad de la institución en materia de políticas, planes, programas y proyectos del ministerio, así como elaborar el Plan Estratégico Institucional y las propuestas de cambios organizacionales y de reingeniería de procesos.
