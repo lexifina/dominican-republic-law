@@ -1,0 +1,1 @@
+ARTÍCULO 74. De las Direcciones de Apoyo del MIVHED. Son Direcciones de Apoyo del ministerio: la Dirección Administrativa, la Dirección de Tecnología de la Información y Comunicación, la Dirección Financiera, la Dirección de Atención Integral al Usuario y la Dirección de Seguridad.
