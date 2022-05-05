@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 58-17, del 15 de marzo de 2017, que no hayan sido modificadas por medio del presente decreto.
