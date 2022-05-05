@@ -1,0 +1,1 @@
+ARTÍCULO 18. Durante su participación en las actividades de voluntariado, las personas voluntarias deben portar el carné que las acredita como tales. Corresponde a las entidades gestoras de voluntariado determinar internamente sus políticas de entrega, devolución o revocación de los carnés.
