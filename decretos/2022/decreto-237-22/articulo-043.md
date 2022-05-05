@@ -1,0 +1,1 @@
+ARTÍCULO 43. El CASFL otorgará los permisos de acceso al Registro Nacional de Personas Voluntarias a las entidades gestoras de voluntariado, a los fines de que registren y mantengan actualizados los datos de las personas voluntarias que gestionan.
