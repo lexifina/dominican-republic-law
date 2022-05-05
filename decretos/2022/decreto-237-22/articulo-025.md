@@ -1,0 +1,1 @@
+ARTÍCULO 25. El Comité Gestor de Voluntariado de Instituciones Públicas tiene como función gestionar y acompañar los programas de voluntariado del sector público e incentivar la apertura de nuevos programas e iniciativas vinculadas al voluntariado de asistencia social o caritativo, así como de fiscalización y control de la gestión pública.
