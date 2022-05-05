@@ -1,0 +1,1 @@
+ARTÍCULO 13. Objetivo general de la Dirección de Fiscalización. Velar por el fiel cumplimiento de los procesos constructivos, cubicaciones y financiamiento de obras de vivienda y edificaciones (obras, bienes y servicios), en tiempo y calidad, bajo las normas, políticas y procedimientos establecidos.
