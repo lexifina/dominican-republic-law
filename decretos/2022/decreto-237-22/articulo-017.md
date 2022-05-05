@@ -1,0 +1,1 @@
+ARTÍCULO 17. El carné que acredite la condición de persona voluntaria debe indicar los nombres y apellidos de la persona, el nombre de la entidad gestora y el título del programa o proyecto al que pertenece la persona voluntaria.
