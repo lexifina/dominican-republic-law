@@ -1,0 +1,1 @@
+ARTÍCULO 44. El CASFL designará analistas con funciones para revisar y validar los registros de las personas voluntarias, quienes se asegurarán de que cada registro contiene la documentación y los datos requeridos en el artículo 49 de este Reglamento.
