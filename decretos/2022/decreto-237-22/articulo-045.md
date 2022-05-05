@@ -1,0 +1,1 @@
+ARTÍCULO 45. Luego de revisados los registros, el CASFL notificará a las entidades gestoras de voluntariado sobre informaciones incompletas o desactualizadas que se identifiquen, a los fines de que sean corregidas.
