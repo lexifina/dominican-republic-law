@@ -1,0 +1,1 @@
+ARTÍCULO 46. Constancia de inscripción. El CASFL expedirá una constancia de inscripción de cada persona voluntaria, una vez sea completado el proceso de registro. Esta constancia estará disponible a través del Sistema Integrado de Gestión de las Asociaciones sin Fines de Lucro (SIGASFL).
