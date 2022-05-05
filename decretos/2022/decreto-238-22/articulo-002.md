@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye a las instituciones que integran el Gabinete del Sector Agua y el Gabinete de Salud a prestar toda la colaboración requerida en la organización del XXXVIII Congreso Interamericano de Ingeniería Sanitaria y Ambiental, así como a incentivar la participación de sus técnicos e interesados en dicha actividad.
