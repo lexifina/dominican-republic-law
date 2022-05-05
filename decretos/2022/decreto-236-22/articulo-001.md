@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente Reglamento tiene por objeto definir las competencias, funciones, estructura interna y organización del Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED), así como el nivel de autoridad e interrelación de sus funcionarios a nivel interno y con las entidades que le estén adscritas.
