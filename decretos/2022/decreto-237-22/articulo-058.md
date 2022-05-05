@@ -1,0 +1,1 @@
+ARTÍCULO 58. Reconocimiento de las personas voluntarias. Las personas voluntarias disfrutarán del reconocimiento y la valoración social por la acción voluntaria que desarrollen tanto en instituciones públicas como privadas, lo cual deberá ser tomado en cuenta para su acceso a empleos.
