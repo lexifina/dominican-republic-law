@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de interés nacional la celebración en la República Dominicana del XXXVIII Congreso Interamericano de Ingeniería Sanitaria y Ambiental, el cual se efectuará del 13 al 16 de noviembre del presente año 2022, en Bávaro, Punta Cana, provincia La Altagracia.
