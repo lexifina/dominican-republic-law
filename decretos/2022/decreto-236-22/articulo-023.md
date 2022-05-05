@@ -1,0 +1,1 @@
+ARTÍCULO 23. Objetivo general del Departamento de Identificación de Terrenos e Inmuebles. Supervisar los levantamientos e identificación de los terrenos e inmuebles y de bienes de uso público por concesiones para la inversión en construcción que serán asignados a la construcción de edificaciones de viviendas, salud, educación, gubernamental y demás obras conexas del MIVHED.
