@@ -1,0 +1,1 @@
+ARTÍCULO 21. Objetivo general de la Dirección de Registro Inmobiliario de Proyectos de Construcción. Ejecutar de manera efectiva el Plan Nacional de Titulación, de cara a garantizar la seguridad jurídica y el derecho de propiedad de las unidades habitacionales.
