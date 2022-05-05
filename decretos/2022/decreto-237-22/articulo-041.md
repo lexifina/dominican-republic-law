@@ -1,0 +1,1 @@
+ARTÍCULO 41. Registro de personas voluntarias. Para ser reconocida formalmente como tales, las personas voluntarias deberán estar inscritas en el Registro Nacional de Personas Voluntarias gestionado por el Centro Nacional de Fomento y Promoción de las Asociaciones sin Fines de Lucro (CASFL).
