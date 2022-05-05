@@ -1,0 +1,3 @@
+ARTÍCULO 57. Subvenciones y ayudas públicas. Las instituciones y organismos sectoriales del Estado concederán ayudas y subvenciones para el fomento de los programas y proyectos de voluntariado. Los organismos e instituciones del Gobierno y los municipios concederán las ayudas en el marco de convocatorias públicas de carácter periódico o no, mediante convenios o acuerdos determinados, celebrados en el marco regulatorio de la Ley núm. 122-05, la Ley núm. 61-13, así como de cualquier instrumento normativo que prevea apoyo financiero como incentivo al desarrollo del voluntariado en el país.
+
+- 109 -
