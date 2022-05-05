@@ -1,0 +1,1 @@
+ARTÍCULO 81. Objetivo general de la Dirección de Atención Integral al Usuario. Proveer a los usuarios del acceso a los servicios de información, orientación y asistencia relacionada con los productos, actividades y servicios del sector vivienda, hábitat y edificaciones.
