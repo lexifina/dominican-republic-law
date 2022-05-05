@@ -1,0 +1,1 @@
+ARTÍCULO 4. Ministro de la Vivienda, Hábitat y Edificaciones. El ministro de la Vivienda, Hábitat y Edificaciones es la máxima autoridad del ministerio y rector de las políticas públicas sectoriales establecidas por la ley, y ejercerá, bajo su responsabilidad, los deberes y atribuciones que la ley le asigna y las funciones que el presidente de la República le delegue.
