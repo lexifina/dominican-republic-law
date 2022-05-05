@@ -1,0 +1,1 @@
+ARTÍCULO 16. Direcciones. Son direcciones sustantivas del Viceministerio de Políticas y Planificación de Viviendas y Edificaciones, la Dirección de Políticas de Viviendas y Edificaciones, la Dirección de Estadísticas e Investigación, la Dirección de Registro Inmobiliario de Proyectos de Construcción y el Departamento de Identificación de Terrenos e Inmuebles.
