@@ -1,0 +1,1 @@
+ARTÍCULO 65. De las Direcciones Asesoras del MIVHED. Son Direcciones Asesoras del Ministerio: la Dirección Jurídica, la Dirección de Comunicaciones, la Dirección de Planificación y Desarrollo y la Dirección de Recursos Humanos.
