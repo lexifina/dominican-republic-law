@@ -1,0 +1,1 @@
+ARTÍCULO 63. Objetivo general de la Dirección de Apoyo a los Dominicanos en el Exterior. Dirigir la gestión de programas, planes, proyectos de vivienda en sus aspectos rurales y urbanos en beneficio a la comunidad dominicana en el exterior.
