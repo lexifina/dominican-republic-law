@@ -1,0 +1,1 @@
+ARTÍCULO 30. Validación. La Comisión Mixta de Habilitación validará los programas de voluntariado y las personas voluntarias adscritas a ellos, tramitando la información pertinente para el Registro Nacional de Programas y Personas Voluntarias al CASFL.
