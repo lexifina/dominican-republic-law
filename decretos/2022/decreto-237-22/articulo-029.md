@@ -1,0 +1,1 @@
+ARTÍCULO 29. Registro. Los Programas de Voluntariado para Instituciones Públicas serán registrados, a través del módulo de voluntariado del SIGASFL, vía la Oficina de Habilitación del organismo sectorial correspondiente, la cual fungirá como mecanismo operativo de enlace entre la Comisión Mixta de Habilitación y el Comité Gestor de Voluntariados de Instituciones Públicas.
