@@ -1,0 +1,1 @@
+ARTÍCULO 28. Propuesta. El Comité Gestor de Voluntariados de Instituciones Públicas presentará a los ministros de las sectoriales correspondientes las entidades conformadas para la implementación y gestión de los programas de voluntariado.

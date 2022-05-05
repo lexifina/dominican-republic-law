@@ -1,0 +1,1 @@
+ARTÍCULO 22. Voluntariado en las instituciones y organismos públicos. Las instituciones y organismos públicos podrán desarrollar programas de servicio voluntario para atender necesidades o problemas sociales, erradicar o mitigar condiciones de vulnerabilidad y riesgo que afecten a personas o comunidades.
