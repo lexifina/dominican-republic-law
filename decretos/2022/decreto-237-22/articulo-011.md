@@ -1,0 +1,1 @@
+ARTÍCULO 11. El programa o proyecto de voluntariado deberá exponer sus objetivos, resultados esperados, las actividades a realizar y los recursos humanos, logísticos y financieros de que se dispone. Asimismo, contemplará las medidas de apoyo y protección a las personas voluntarias.
