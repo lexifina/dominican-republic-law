@@ -1,0 +1,1 @@
+ARTÍCULO 93. Desarrollo normativo. El ministro goza de potestad reguladora para desarrollar, mediante resoluciones, los requisitos, procedimientos y tasas aplicables a los servicios ofrecidos por el ministerio.
