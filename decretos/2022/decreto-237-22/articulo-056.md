@@ -1,0 +1,3 @@
+ARTÍCULO 56. Los ayuntamientos preverán en el Fondo Concursable de Asociaciones sin Fines de Lucro al que se refiere el párrafo del artículo 227 de la Ley núm. 176-07 del Distrito Nacional y los Municipios, un subfondo para apoyar iniciativas locales de voluntariado.
+
+PÁRRAFO. Las ayudas municipales concedidas a acciones de voluntariado que tengan por objeto el desarrollo de programas educativos, de género y salud, podrán ser erogadas con cargo al cuatro por ciento (4%) de los fondos que destinan los ayuntamientos para promover los referidos ejes temáticos, según lo dispuesto en el literal d) del artículo 21 de la Ley núm. 176-07.
