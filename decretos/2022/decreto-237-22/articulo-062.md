@@ -1,0 +1,1 @@
+ARTÍCULO 62. Transitorio. Las disposiciones contenidas desde el artículo 41 al 50 de este Reglamento, entrarán en vigor a partir marzo de 2023, para habilitar la plataforma para el registro virtual de las personas voluntarias.
