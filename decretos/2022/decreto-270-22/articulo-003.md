@@ -1,0 +1,1 @@
+ARTÍCULO 3. Pueblo Viejo Dominicana Jersey 2 Limited presentará al Ministerio de Energía y Minas el programa de trabajo para la construcción de la facilidad de codisposición de relaves y rocas sin valor económico, con los hitos descriptivos de las actividades que serán realizadas.
