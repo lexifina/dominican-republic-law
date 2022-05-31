@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables en todos sus efectos aquellas disposiciones contenidas en los decreto números 146-95, del 25 de junio de 1995; 807-09, del 30 de octubre de 2009; y 156-14, del 15 de mayo de 2014, que no hayan sido modificadas por medio del presente decreto.
