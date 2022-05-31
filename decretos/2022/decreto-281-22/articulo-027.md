@@ -1,0 +1,3 @@
+ARTÍCULO 27. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Jesús María Paniagua Segura, titular de la cédula de identidad y electoral núm. 017-0003495-0, por la suma de ciento setenta y ocho mil seiscientos ocho pesos dominicanos con 00/100 (RD$178,608.00), el solar núm. 2, manzana catastral núm. 31, D. C. núm. 1, matrícula núm. 0500039766, con una extensión superficial de doscientos veintitrés punto veintiséis metros cuadrados (223.26 m2), ubicado en el barrio Lima, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, calle Arturo Segura. 2. Al sur, solar núm. 9 (Alba Valenzuela). 3. Al este, solar núm. 3 (Estela Paniagua). 4. Al oeste, solar núm. 1 (Danilo Paniagua), solar núm. 11 (Clema Lebrón).
