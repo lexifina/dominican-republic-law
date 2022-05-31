@@ -1,0 +1,1 @@
+ARTÍCULO 4. Queda establecido que la duración del término de la vigencia de la ampliación de la Reserva Minera Fiscal Montenegro será la misma estipulada en el Contrato Especial de Arrendamiento de Derechos Mineros.
