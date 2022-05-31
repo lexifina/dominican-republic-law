@@ -1,0 +1,3 @@
+ARTÍCULO 15. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Altagracia Mirope Vargas Adames, titular de la cédula de identidad y electoral núm. 017-0000436-7, por la suma de doscientos cuarenta mil ochocientos cincuenta y seis pesos dominicanos con 00/100 (RD$240,856.00), el solar núm. 10, dentro del ámbito de la manzana catastral núm. 31, D. C. núm. 1, con una extensión superficial de trescientos un punto cero siete metros cuadrados (301.07 m2), ubicado en el Barrio Lima, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, solar núm. 11 (Clemencia Lebrón). 2. Al sur, calle José Francisco Bobadilla. 3. Al este, solar núm. 9 (Alba Paniagua Familia). 4. Al oeste, calle Gregorio Luperón.
