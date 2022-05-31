@@ -1,0 +1,1 @@
+ARTÍCULO 12. Portal de la Política Nacional de Innovación 2030. La Política Nacional de Innovación 2030 tendrá un portal web que servirá de canal oficial de difusión al público de los avances de la PNI2030, sus planes de acción y cada uno de los proyectos que la compongan.
