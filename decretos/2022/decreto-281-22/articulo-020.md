@@ -1,0 +1,3 @@
+ARTÍCULO 20. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Kiory Esthel Lebrón Martínez, titular de la cédula de identidad y electoral núm. 017-0023643-1, por la suma de ciento dieciocho mil cuarenta y cuatro pesos dominicanos con 00/100 (RD$118,044.00), el solar núm. 9, manzana catastral núm. 2, D. C. núm. 1, con una extensión superficial de trescientos noventa y tres punto cuarenta y ocho metros cuadrados (393.48 m2), ubicado en el barrio Caonabo, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, calle Enrique Jiménez Moya. 2. Al sur, porción N. 3. Al este, solar núm. 10. 4. Al oeste, solar núm. 8.
