@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a la suma de setenta mil pesos dominicanos con 00/100 (RD$70,000.00) mensuales, la pensión asignada por el Estado dominicano a Sención Bahirma Morales M de Díaz, titular de la cédula de identidad y electoral núm. 027-00059583.
