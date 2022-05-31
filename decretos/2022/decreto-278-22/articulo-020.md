@@ -1,0 +1,1 @@
+ARTÍCULO 20. Portal de Consulta Ciudadana. Se institucionaliza el Portal de Consultas Ciudadanas (www.consultaspublicas.gob.do) como un espacio de participación complementario habilitado por el Gobierno, en el cual todos los entes y órganos que conforman la Administración Pública podrán realizar las diferentes consultas que ameriten la opinión de la ciudadanía.
