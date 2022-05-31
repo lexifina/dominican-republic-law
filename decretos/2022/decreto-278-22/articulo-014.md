@@ -1,0 +1,1 @@
+ARTÍCULO 14. Logo de la Política Nacional de Innovación 2030. Se instruye a todas las instituciones del Poder Ejecutivo a incorporar el logo de la Política Nacional de Innovación a sus proyectos vinculados a innovación y a sus portales institucionales, las cuales se enlazarán al portal oficial de la PNI2030.
