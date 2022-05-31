@@ -1,0 +1,1 @@
+ARTÍCULO 17. Coordinación de proyectos de innovación. Todas las entidades del Poder Ejecutivo deberán coordinar sus iniciativas y proyectos de innovación con la Dirección de Innovación Gubernamental, procurando su alineación estratégica, técnica y operativa con la Política Nacional de Innovación 2030.
