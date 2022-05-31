@@ -1,0 +1,1 @@
+ARTÍCULO 5. El presente decreto modifica los decretos números 169-02, del 7 de marzo de 2002 y 722-04, del 3 de agosto de 2004, sujeto a lo dispuesto en el párrafo IX del artículo 2 del presente decreto.
