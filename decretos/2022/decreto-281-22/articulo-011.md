@@ -1,0 +1,3 @@
+ARTÍCULO 11. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Celenia Altagracia Pérez de Cepeda, titular de la cédula de identidad y electoral núm. 031-0121138-5, por la suma de cuatrocientos ochenta y siete mil quinientos pesos dominicanos con 00/100 (RD$487,500.00), el solar municipal núm. 06, manzana municipal núm. 14, parcela catastral núm. 199, D. C. núm. 06, con una extensión superficial de doscientos cuarenta y tres punto setenta y cinco metros cuadrados (243.75 m2), ubicado en el sector Fernández Domínguez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solares núm. 19 y 20. 2. Al sur, calle núm. 08. 3. Al este, solar núm. 07. 4. Al oeste, solar núm. 5.
