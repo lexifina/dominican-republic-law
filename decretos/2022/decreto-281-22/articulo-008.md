@@ -1,0 +1,3 @@
+ARTÍCULO 8. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Eleodoro Domínguez, titular de la cédula de identidad y electoral núm. 031-0260959-5, por la suma de ciento noventa y un mil doscientos noventa y cinco pesos dominicanos con 00/100 (RD$191,295.00), el solar municipal núm. 15, manzana municipal núm. 46, parcela catastral núm. 56, D. C. núm. 08, con una extensión superficial de ciento veintisiete punto cincuenta y tres metros cuadrados (127.53 m2), ubicado en el sector Los Héroes, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm.14. 2. Al sur, solar núm. 16. 3. Al este, calle Pablo Rojas. 4. Al oeste, solar núm. 17.
