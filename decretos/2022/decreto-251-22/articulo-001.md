@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de interés nacional la intervención y establecimiento de nuevos museos, que estará a cargo de la Dirección General de Museos, en su calidad de órgano desconcentrado del Ministerio de Cultura.
