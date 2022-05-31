@@ -1,0 +1,3 @@
+ARTÍCULO 18. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Braulio Bladimil Santana Martínez, titular de la cédula de identidad y electoral núm. 017-0022908-9, por la suma de cuarenta y dos mil tres pesos dominicanos con 00/100 (RD$42,003.00), el solar núm. 1, ubicado dentro de la manzana catastral núm. 10, D. C. núm. 1, con una extensión superficial de ciento cuarenta punto cero un metros cuadrados (140.01 m2), ubicado en el barrio Caonabo, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, calle 27 de Febrero. 2. Al sur, solar núm. 2. 3. Al este, porción H. 4. Al oeste, calle Palo Hincado.
