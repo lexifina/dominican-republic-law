@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Flérida Mercedes Galván Tavárez, titular de la cédula de identidad y electoral núm. 031-0348152-3, por la suma de quinientos noventa y seis mil cuatrocientos pesos dominicanos con 00/100 (RD$596,400.00), el solar municipal núm. 123D-10-B, con una extensión superficial de ochenta y cinco punto veinte metros cuadrados (85.20 m2), manzana municipal núm. 2, parcela catastral núm. 219, D. C. núm. 6, ubicado en el sector Villa Progreso, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 123-D-11-B. 2. Al sur, P. 123-D-9. 3. Al este, P. 123-D-11-D. 4. Al oeste, Av. 27 de Febrero ant. Central.
