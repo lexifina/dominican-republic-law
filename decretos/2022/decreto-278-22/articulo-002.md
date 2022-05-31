@@ -1,0 +1,1 @@
+ARTÍCULO 2. Prioridad nacional. Se declara de alta prioridad nacional la innovación como política transversal del Estado dominicano y como herramienta para la generación y producción de conocimiento útil para transformar la sociedad.
