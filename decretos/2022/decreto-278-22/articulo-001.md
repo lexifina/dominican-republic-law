@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto aprobar la Política Nacional de Innovación 2030 (PNI2030), la cual se encontrará disponible en el portal web de la Política Nacional de Innovación, en la dirección www.innovacionrd.gob.do, y será administrado por la Dirección de Innovación Gubernamental (DIG).
