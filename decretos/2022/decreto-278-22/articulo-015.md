@@ -1,0 +1,3 @@
+ARTÍCULO 15. Observatorio de la Política Nacional de Innovación 2030. La Dirección de Innovación Gubernamental habilitará un observatorio para el monitoreo del avance del ecosistema de innovación de la sociedad dominicana y de los objetivos fijados en la Política Nacional de Innovación 2030, en coordinación con la Oficina Nacional de Estadísticas (ONE), y entidades vinculadas.
+
+PARRAFO. Siempre que sea requerido para el desarrollo y ejecución de la PNI2030, los entes y órganos que conforman la Administración Pública bajo dependencia del Poder Ejecutivo, conforme lo indicado en el artículo 4 del presente decreto, designarán un enlace para los temas derivados de la implementación de la Política Nacional de Innovación 2030.
