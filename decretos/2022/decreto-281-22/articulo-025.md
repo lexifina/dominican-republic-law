@@ -1,0 +1,3 @@
+ARTÍCULO 25. Se autoriza al Ayuntamiento del municipio Bayaguana, provincia Monte Plata, a vender José Miguel Natera Castillo, titular de la cédula de identidad y electoral núm. 004-0013813-7, por la suma de trecientos setenta y cuatro mil doscientos noventa y siete pesos dominicanos con 40/100 (RD$374,297.40), una porción de terreno con una extensión superficial de dieciocho mil setecientos catorce punto ochenta y siete metros cuadrados (18,714.87 m2) dentro del ámbito de la parcela núm. 125 (parte), D. C. núm. 02, ubicada en la sección Cojobal, Camino Real, paraje Babieca, municipio Bayaguana, provincia Monte Plata, con los siguientes linderos:
+
+1. Al norte, finca los cubanos. 2. Al sur, El Camino. 3. Al este, parcela arrendada. 4. Al oeste, Suc. Renato Castillo.
