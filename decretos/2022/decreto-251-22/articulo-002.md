@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye al Ministerio de Cultura y a la Dirección General de Presupuesto (DIGPRES) a proceder con la desconcentración presupuestaria de los recursos asignados para el funcionamiento y operación de la Dirección General de Museos y sus dependencias.
