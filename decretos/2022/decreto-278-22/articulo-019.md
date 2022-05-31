@@ -1,0 +1,1 @@
+ARTÍCULO 19. Articulación con otros poderes del Estado. La Dirección de Innovación Gubernamental invitará a los demás poderes del Estado y órganos constitucionales a sumar sus iniciativas de innovación a la Política Nacional de Innovación 2030, con el propósito de coordinar con ellos las acciones que entiendan pertinentes.
