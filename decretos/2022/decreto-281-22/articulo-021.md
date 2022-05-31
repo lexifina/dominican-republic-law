@@ -1,0 +1,3 @@
+ARTÍCULO 21. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Alfredo Cristóbal Morel Morel, titular de la cédula de identidad y electoral núm. 017-0012998-2, por la suma de ciento setenta y ocho mil novecientos sesenta pesos dominicanos con 00/100 (RD$178,960.00), el solar dentro del ámbito de la parcela catastral núm. Porción H (parte), D. C. núm. 1, con una extensión superficial de trescientos cincuenta y siete punto noventa y dos metros cuadrados (357.92 m2), ubicado en el barrio Los Multi, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, Ramona Mancebo. 2. Al sur, Jorge Vicente Sánchez. 3. Al este, calle Neftalí Bobadilla. 4. Al oeste, Carmen Agustina Sánchez.
