@@ -1,0 +1,1 @@
+ARTÍCULO 11. Seguimiento de la Política Nacional de Innovación 2030. El seguimiento a la ejecución de la Política Nacional de Innovación 2030 queda a cargo de la Dirección de Innovación de Gubernamental.
