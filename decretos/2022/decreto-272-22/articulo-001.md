@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica la parte capital del artículo 4 del Decreto 64-22, de fecha 10 de febrero del año 2022 que crea Plan para el Desarrollo Económico de la Provincia de San Juan, para que en lo sucesivo disponga lo siguiente:
