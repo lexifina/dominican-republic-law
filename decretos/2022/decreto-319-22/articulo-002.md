@@ -1,0 +1,1 @@
+ARTÍCULO 2. Ámbito de aplicación. Este Reglamento se aplicará en todo el territorio nacional, a todas las personas físicas y jurídicas que se dediquen a la importación de productos agropecuarios sujetos a licencias.
