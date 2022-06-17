@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se concede el beneficio de incorporación a la Cámara de Comercio de Jamaica en la República Dominicana (JAMCHAMDR), con domicilio en la avenida Gustavo Mejía Ricart, núm. 102, esquina avenida Abraham Lincoln. Torre Corporativo 2010. piso 14. Piantini, Santo Domingo, Distrito Nacional, República Dominicana, cuyos estatutos fueron aprobados mediante el Acta de Asamblea General Constitutiva del 3 de agosto de 2021.
+
+PÁRRAFO. Dicha incorporación será efectiva tan pronto como la indicada asociación efectúe el depósito y la publicación a que hacen referencia los párrafos I. II. III y IV del artículo 5 de la Ley núm. 122-05, sobre regulación y fomento de las asociaciones sin fines de lucro en la República Dominicana, del 8 de abril de 2005.
