@@ -1,0 +1,1 @@
+Artículo 4. Director ejecutivo: La Comisión para la Identificación y Eficientización de los Inmuebles del Estado tendrá un director ejecutivo designado por el presidente de la República, a quien informará directamente sobre el avance del trabajo de la comisión.
