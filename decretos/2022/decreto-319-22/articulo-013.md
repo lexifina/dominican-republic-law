@@ -1,0 +1,1 @@
+ARTÍCULO 13. Actas. De todas las actividades de inspección, vigilancia y control, se levantarán actas que deberán ser firmadas por las partes que intervienen. Los importadores y sus empleados están obligados a permitir la entrada de los inspectores y garantizar el cumplimiento de sus funciones de manera pacífica. CAPÍTULO IV DISPOSICIONES FINALES
