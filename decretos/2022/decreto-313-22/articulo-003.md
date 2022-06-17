@@ -1,0 +1,1 @@
+ARTÍCULO 3. Visión de la Estrategia Nacional de Ciberseguridad 2030. Para el año 2030, la República Dominicana cuenta con un ciberespacio más seguro, en el que están implementadas las medidas necesarias para el desarrollo confiable de las actividades productivas y lúdicas de toda la población, dentro del marco del respeto de los derechos fundamentales.
