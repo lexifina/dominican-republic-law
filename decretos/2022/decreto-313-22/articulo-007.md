@@ -1,0 +1,3 @@
+ARTÍCULO 7. Monitoreo y seguimiento de la Estrategia Nacional de Ciberseguridad 2030. El Centro Nacional de Ciberseguridad, a través de su Dirección Ejecutiva, será responsable de monitorear y dar seguimiento al desarrollo e implementación de la Estrategia Nacional de Ciberseguridad 2030, al logro de sus respectivos objetivos y a la ejecución del plan de acción, con base en los indicadores y metas aprobados por su Consejo Directivo.
+
+PÁRRAFO. El monitoreo y seguimiento de los indicadores y metas de la Estrategia Nacional de Ciberseguridad 2030 se realizarán trimestralmente. Los avances serán presentados trimestralmente al Consejo Directivo del Centro Nacional de Ciberseguridad y semestralmente al Gabinete de Transformación Digital.
