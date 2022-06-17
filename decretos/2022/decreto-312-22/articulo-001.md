@@ -1,0 +1,1 @@
+ARTÍCULO 1. El objeto del presente decreto es modificar el Decreto núm. 523-09, que aprueba el Reglamento de Relaciones Laborales en la Administración Pública, del 21 de julio de 2009, para revisar algunas de las licencias y permisos de los servidores públicos, con el propósito de garantizar en su justa medida los derechos que conllevan tanto la maternidad como la paternidad.
