@@ -1,0 +1,1 @@
+ARTÍCULO 8. Se instruye al Ministerio Administrativo de la Presidencia a realizar todos los actos necesarios para el traspaso al Ministerio de Cultura del Programa Arte Público Dominicano y su comisión, así como del Fideicomiso de Arte Público y su comité técnico.
