@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque Zona Franca Industrial Villa Tapia, bajo la administración técnica y operativa de la compañía Grupo Graf, S.R.L., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, del 15 de enero de 1990, de Fomento de Zonas Francas.
