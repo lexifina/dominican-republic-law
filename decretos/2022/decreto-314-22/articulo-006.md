@@ -1,0 +1,1 @@
+Artículo 6. Se priorizará el uso de terrenos del Estado para la construcción de edificaciones sufragadas con fondos públicos, siempre y cuando los terrenos cumplan con las condiciones técnicas y geográficas pertinentes al proyecto.
