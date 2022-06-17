@@ -1,0 +1,1 @@
+ARTÍCULO 14. Notificación. En cumplimiento del Acuerdo sobre Procedimientos de Licencias de Importación, este Reglamento Técnico, y cualquier modificación posterior del mismo, debe ser notificado ante el Comité de Licencias de Importación de la OMC dentro de los 60 días posteriores a la publicación en la Gaceta Oficial.
