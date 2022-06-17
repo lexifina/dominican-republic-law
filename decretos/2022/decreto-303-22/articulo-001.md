@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque de zona franca THE FACTORY INDUSTRY, bajo la administración técnica y operativa de la compañía THE FACTORY INDUSTRY TFI, S.A., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 890, del 15 de enero de 1990, de Fomento de Zonas Francas.
