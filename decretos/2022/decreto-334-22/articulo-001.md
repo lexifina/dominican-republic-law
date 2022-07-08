@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a la suma de sesenta mil pesos dominicanos con 00/100 (RD$60,000.00) mensuales, la pensión asignada por el Estado dominicano a Milagros Castaños Peralta, titular de la cédula de identidad y electoral núm. 037-0002306-6.
