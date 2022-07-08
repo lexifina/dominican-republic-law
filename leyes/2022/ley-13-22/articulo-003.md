@@ -1,0 +1,1 @@
+Artículo 3.- Colocación de tarja. Se dispone que el Ministerio de Deportes y Recreación coloque una tarja con el nombre Roberto Antonio Núñez (Chori) en el estadio de béisbol de la ciudad Hato Mayor del Rey.
