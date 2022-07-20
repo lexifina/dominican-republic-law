@@ -1,0 +1,1 @@
+Artículo 59. En la aplicación del Código PBIP, los procedimientos de auditorías externas por parte del CESEP, constituyen el medio para aprobar los planes de protección o verificar que el PPIP sigue siendo válido, en cuyo caso se podrá expedir, renovar o refrendar una Declaración de Cumplimiento de la Instalación Portuaria (DCIP).

@@ -1,0 +1,1 @@
+Artículo 79. Para que una instalación portuaria pueda obtener la firma de su recertificación deberá haber recibido y aprobado cuatro auditorías externas consecutivas (una por cada año) y recibir una auditoría final para tales fines, por parte del equipo de auditores PBIP del CESEP.
