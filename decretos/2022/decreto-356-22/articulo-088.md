@@ -1,0 +1,1 @@
+Artículo 88. Las compañías marítimas o navieras designarán a una persona como Oficial para la Protección Marítima, la cual podrá desempeñar este cargo en uno o más buques, según la cantidad o tipo de buques que explote la agencia o compañía naviera, informando claramente a la Autoridad Designada cuáles buques son responsable a dichas personas.
