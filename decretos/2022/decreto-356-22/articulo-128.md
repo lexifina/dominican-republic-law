@@ -1,0 +1,1 @@
+Artículo 128. Estas empresas tienen a su vez la responsabilidad de asegurarse de que se ha impartido la formación adecuada al personal responsable de la protección de la instalación portuaria, por lo cual deberán solicitar a las empresas de seguridad privada, mostrar evidencias de las competencias con que cuenta el personal de seguridad privada destinado a labores de protección.
