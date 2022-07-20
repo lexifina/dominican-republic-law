@@ -1,0 +1,1 @@
+ARTÍCULO 3. La Comisión Técnica para la Reestructuración del Sistema Educativo de la Policía Nacional, en cumplimiento del artículo 36 de la Ley núm. 247-12, Orgánica de Administración Pública, cesará sus funciones cuando se logren los objetivos para los que fue creada.
