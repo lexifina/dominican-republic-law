@@ -1,0 +1,1 @@
+Artículo 28. Es una atribución del Cuerpo Especializado de Seguridad Portuaria (CESEP), como Autoridad Designada, examinar y aprobar la Evaluación de la Protección de las Instalaciones Portuarias (EPIP) y sus respectivas modificaciones, la cual es parte integral y esencial del proceso de elaboración y actualización del Plan de Protección de la Instalación Portuaria (PPIP).
