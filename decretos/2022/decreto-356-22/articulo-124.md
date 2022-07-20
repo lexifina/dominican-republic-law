@@ -1,0 +1,1 @@
+Artículo 124. Las agencias navieras, empresas concesionarias o arrendatarias de instalaciones portuarias públicas o privadas, están obligadas a cumplir con todas las exigencias vistas en este Reglamento de Aplicación del Código PBIP, de acuerdo con el contrato firmado con la Autoridad Portuaria Dominicana.
