@@ -1,0 +1,1 @@
+Artículo 77. La refrenda anual es el proceso que legítima que durante una verificación efectuada de conformidad con el cumplimiento por parte de la instalación portuaria de las disposiciones del Capítulo XI-2 y de la parte A del Código PBIP y que esta instalación portuaria observa el Plan de Protección de la Instalación Portuaria (PPIP) aprobado.
