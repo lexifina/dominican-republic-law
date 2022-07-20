@@ -1,0 +1,1 @@
+Artículo 82. Este es un documento o acuerdo alcanzado entre un buque y una instalación portuaria u otro buque con el que se realiza operaciones de interfaz, en el que se especifican las medidas de protección que aplicará cada uno.

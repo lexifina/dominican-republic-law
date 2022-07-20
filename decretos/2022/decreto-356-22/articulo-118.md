@@ -1,0 +1,1 @@
+Artículo 118. Todo plan de protección debe indicar el método y la periodicidad en que el OPIP debe realizar auditorías internas dentro de la instalación portuaria para verificar la eficacia de su plan de protección. Esto sin perjuicio a las auditorías externas realizadas cada año por el CESEP.

@@ -1,0 +1,1 @@
+Artículo 75. El director general del CESEP es responsable de la firma de la refrenda PBIP de todas las instalaciones portuarias que han cumplido un año de haber obtenido su certificación que acredita a la IP, y que haya cumplido con las directrices y exigencias del Código Internacional de Buques e Instalaciones Portuarias (PBIP).
