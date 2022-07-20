@@ -1,0 +1,1 @@
+Artículo 9. El presente Reglamento no se aplicará a los puertos, bases, estaciones, arsenales e instalaciones navales de carácter militar, es decir, pertenecientes a la Armada de República Dominicana, salvo aquellas que hayan adquirido administración privada, por delegación militar mediante contrato.
