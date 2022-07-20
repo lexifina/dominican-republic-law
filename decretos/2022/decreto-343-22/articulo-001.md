@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto crear una comisión especial encargada de velar para que los funcionarios del Gobierno Central cumplan con la obligación de presentar declaraciones juradas de patrimonio, de conformidad con lo previsto en la Ley núm. 311-14.
