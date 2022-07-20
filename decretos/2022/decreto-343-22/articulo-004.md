@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se instruye a la Contraloría General de la República a no autorizar la inclusión en nómina pública de los funcionarios del Poder Ejecutivo que no hayan cumplido con el requisito de presentar su correspondiente declaración jurada de patrimonio.
