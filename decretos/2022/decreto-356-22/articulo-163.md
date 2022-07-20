@@ -1,0 +1,1 @@
+Artículo 163. El cumplimiento de los compromisos, responsabilidades, funciones, potestades, competencias y deberes estipulados en el presente Reglamento es obligatorio y su incumplimiento queda sujeto a las sanciones administrativas, civiles y penales que establece la normativa vigente, nacional e internacional.
