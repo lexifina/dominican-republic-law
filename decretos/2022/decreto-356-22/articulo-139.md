@@ -1,0 +1,1 @@
+Artículo 139. La Autoridad Designada tiene la facultad de recomendar la suspensión, renuncia o rescisión del contrato con aquellas empresas de seguridad privada que no cumplan con las exigencias vistas en este Reglamento de Aplicación y en el Código Internacional de Protección de Buques e Instalaciones Portuarias (PBIP).
