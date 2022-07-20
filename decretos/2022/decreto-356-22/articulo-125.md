@@ -1,0 +1,1 @@
+Artículo 125. Es responsabilidad de los explotadores de puertos e instalaciones portuarias asegurarse de que sus planes indiquen las medidas y los procedimientos que implantarán cuando un buque funcione a un nivel de protección establecido por su administración, más elevado que el nivel aplicable a sus puertos o instalación portuaria.
