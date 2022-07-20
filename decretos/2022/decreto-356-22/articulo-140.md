@@ -1,0 +1,1 @@
+Artículo 140. Toda empresa destinada a brindar servicios de asesorías, consultorías, capacitaciones, entrenamientos e investigaciones de seguridad privada, enfocadas en el sector marítimo portuario, deberán contar con las licencias correspondientes emitidas para tales fines por el Ministerio de Defensa a través de la Superintendencia de Vigilancia y Seguridad Privada.
