@@ -1,0 +1,1 @@
+Artículo 157. Las recomendaciones de suspensión o cancelación para operar como empresa de seguridad privada dentro del puerto e instalaciones portuarias, serán remitidas por parte del director general del CESEP, al superintendente de Vigilancia y Seguridad Privada (SVSG), vía el ministro de Defensa.
