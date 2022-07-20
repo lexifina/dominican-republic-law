@@ -1,0 +1,1 @@
+Artículo 1. Se modifica el artículo 3, del Decreto núm. 276-21, del 26 de abril de 2021, para que la autorización dada en el referido decreto, se extienda por un período de doce (12) meses, a partir de la emisión del presente decreto.
