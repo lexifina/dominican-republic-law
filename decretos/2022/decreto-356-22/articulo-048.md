@@ -1,0 +1,1 @@
+Artículo 48. Todo plan de protección aprobado por la Autoridad Designada debe establecer procedimientos de auditorías internas, que deben seguir todos los explotadores o administradores de las instalaciones portuarias, para garantizar que el PPIP siga siendo eficaz.
