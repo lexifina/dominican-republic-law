@@ -1,0 +1,1 @@
+Artículo 1. Se modifica el artículo 8 del Decreto núm. 342-20, del 16 de agosto de 2020, que declara del alto interés nacional la liquidación de la Corporación Dominicana de Empresas Eléctricas Estatales, para que en lo adelante se lea de la siguiente manera:
