@@ -1,0 +1,1 @@
+ARTICULO 4. Se instruye al Instituto Nacional de Bienestar Magisterial (INABIMA) a realizar todas las coordinaciones y las disposiciones administrativas correspondientes a los fines de aplicar los aumentos que se disponen mediante el presente decreto.
