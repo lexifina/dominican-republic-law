@@ -1,0 +1,1 @@
+ARTICULO 2. Se aumentan a la suma de treinta mil pesos dominicanos con 00/100 (RD$30,000.00) mensuales, en los casos que corresponda, las pensiones asignadas por el Estado dominicano a los pensionados Inmortales y Viejas Glorias del Deporte Dominicano.
