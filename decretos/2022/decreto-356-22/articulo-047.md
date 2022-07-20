@@ -1,0 +1,1 @@
+Artículo 47. El Oficial de Protección de la Instalación Portuaria (OPIP) notificará al CESEP sobre la intención de realizar una enmienda a su plan de protección o de la contratación de una OPR para que realice la misma. El CESEP aprobará las enmiendas realizadas por el Oficial de Protección de la Instalación Portuaria (OPIP) o la Organización de Protección Reconocida (OPR).
