@@ -1,0 +1,1 @@
+Artículo 60. El equipo auditor debe definir las actividades a realizar, de manera que permita que se logren los objetivos y alcances establecidos por el Cuerpo Especializado de Seguridad Portuaria (CESEP). Asimismo, debe considerar las coordinaciones necesarias para el desarrollo del trabajo.

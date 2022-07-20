@@ -1,0 +1,1 @@
+Artículo 143. La Autoridad Designada podrá realizar inspecciones de protección, anunciadas o no, a las instalaciones portuarias regidas por el Código PBIP, las cuales pueden dar lugar a la aplicación de medidas coercitivas para regir las deficiencias o no conformidades de protección detectadas y evitar que se repitan en el futuro.
