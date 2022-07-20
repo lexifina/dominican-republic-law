@@ -1,0 +1,1 @@
+Artículo 20. Es un organismo con carácter autónomo, patrimonio propio e independencia y duración ilimitada, sujeta a las prescripciones de la Ley núm. 70, del 17 de diciembre de 1970, y a los reglamentos que dicte el Poder Ejecutivo.

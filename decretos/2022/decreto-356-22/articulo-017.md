@@ -1,0 +1,1 @@
+Artículo 17. Es el organismo encargado de la seguridad y de la supervisión de los procesos y sistemas de protección en los puertos y del cumplimiento de las leyes nacionales e internacionales sobre la materia como el Código PBIP.

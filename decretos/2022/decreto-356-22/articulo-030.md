@@ -1,0 +1,1 @@
+Artículo 30. Las instalaciones portuarias presentarán una Evaluación de Protección, la cual estará redactada en idioma español, utilizando la metodología y forma descritas en este Reglamento, para el correspondiente estudio, análisis y eventual aprobación por parte de la Autoridad Designada.
