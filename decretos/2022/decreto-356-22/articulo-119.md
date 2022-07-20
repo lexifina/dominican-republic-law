@@ -1,0 +1,1 @@
+Artículo 119. Toda persona que participe en la realización de las auditorías internas en una instalación portuaria, deberá contar con la formación mínima establecida por la Autoridad Designada. De igual modo se recomienda que este personal sea independiente de las labores a auditar.

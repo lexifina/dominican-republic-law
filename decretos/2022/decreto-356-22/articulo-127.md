@@ -1,0 +1,1 @@
+Artículo 127. Es obligación de las empresas arrendatarias o concesionarias, informar con anticipación a la Autoridad Designada la fecha en que se procederá a implementar estas medidas de protección. De igual manera deberá contar con un plan de contingencia para caso en que se produzca algún retraso.
