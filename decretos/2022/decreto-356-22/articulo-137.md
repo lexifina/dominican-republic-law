@@ -1,0 +1,1 @@
+Artículo 137. La empresa de seguridad privada no podrá instalar los servicios contratados hasta que el personal destinado a labores de protección haya recibido curso básico de formación en materia de Código PBIP, por el CESEP.

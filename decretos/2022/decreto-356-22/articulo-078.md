@@ -1,0 +1,1 @@
+Artículo 78. El director ejecutivo de APORDOM y el director general del CESEP, son los responsables de la firma de la nueva certificación de todas las instalaciones portuarias que han cumplido los cinco (5) años de haber obtenido su primera certificación que acredita a la IP, que hayan cumplido con las directrices y exigencias del Código PBIP.
