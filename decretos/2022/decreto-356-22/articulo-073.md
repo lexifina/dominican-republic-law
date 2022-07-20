@@ -1,0 +1,1 @@
+Artículo 73. La Declaración del Cumplimiento de la Instalación Portuaria (DCIP) será expida por la Autoridad Designada, la cual tiene validez por cinco (5) años y no excederá este plazo. La validez estará sujeta a una verificación obligatoria anual (refrenda), la cual será anunciada o no.
