@@ -1,0 +1,1 @@
+Artículo 83. Su objeto es garantizar que el buque y la Instalación Portuaria (IP), u otros buques con los que realice operaciones de interfaz, lleguen a un acuerdo sobre las medidas de protección y responsabilidades que cada uno de ellos va a adoptar, de conformidad con las disposiciones de sus respectivos planes de protección aprobados.
