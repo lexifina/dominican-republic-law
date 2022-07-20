@@ -1,0 +1,1 @@
+Artículo 146. La Autoridad Designada, independientemente de las sanciones que pueda aplicar, adoptará un enfoque progresivo cuando trate de garantizar que el puerto o el buque corrijan una deficiencia determinada que no impida que los puertos, instalaciones portuarias o el buque sigan funcionando en los niveles de protección del 1 al 3.

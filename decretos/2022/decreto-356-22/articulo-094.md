@@ -1,0 +1,1 @@
+Artículo 94. Las medidas de protección marítimas que establezca la Autoridad Designada, deberán reunir y evaluar la información sobre las amenazas para la protección marítima que puedan ocurrir a una instalación portuaria o un buque que se encuentre en territorio nacional y que esté regido por el Convenio SOLAS.
