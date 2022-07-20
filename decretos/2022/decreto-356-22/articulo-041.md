@@ -1,0 +1,1 @@
+Artículo 41. Cada Instalación Portuaria elaborará un Plan de Protección de Instalación Portuaria (PPIP) adecuado para la interfaz buque-puerto, basándose en la Evaluación de Protección de la Instalación Portuaria (EPIP) previamente realizada y aprobada por la Autoridad Designada.
