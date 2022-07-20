@@ -1,0 +1,3 @@
+ARTÍCULO 4. Comité Académico del IPE. Se crea el Comité Académico del Instituto Policial de Educación (IPE). Su función es velar porque el desarrollo de las estrategias educativas que se apliquen, así como los ingresos de los nuevos miembros a los diversos programas académicos, estén acorde con las nuevas políticas trazadas en el proceso de transformación de la institución.
+
+PÁRRAFO. El Comité Académico del IPE deberá responder a la Junta Directiva, debiendo enviar informes de actividades cada quince días a ese organismo y, conjuntamente, al Consejo Superior Policial en su calidad de órgano superior jerárquico.
