@@ -1,0 +1,1 @@
+Artículo 108. El personal de la instalación portuaria, antes de realizar funciones de protección, deberá recibir un curso de familiarización con los aspectos de protección correspondiente a las tareas, el cual será impartido por el OPIP o por el Centro de Capacitación del CESEP.
