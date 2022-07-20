@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a la suma de cuarenta y cinco mil setecientos diez pesos dominicanos con 80/100 (RD$45,710.80) mensuales, la pensión asignada por el Estado dominicano a Gloria Pimentel Pérez de Espinal, titular de la cédula de identidad y electoral núm. 044-0014384-0.
