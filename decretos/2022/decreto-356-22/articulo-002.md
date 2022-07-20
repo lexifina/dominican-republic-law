@@ -1,0 +1,1 @@
+Artículo 2. Las disposiciones del presente Reglamento de aplicación son complementarias al texto del Código Internacional para la Protección de los Buques y de las Instalaciones Portuarias (PBIP) y al Capítulo XI-2 del Convenio Internacional para la Seguridad de la Vida Humana en el Mar (Convenio SOLAS-74).
