@@ -1,0 +1,1 @@
+Artículo 27. La EPIP es un análisis del riesgo de todos los aspectos en las operaciones de la Instalación Portuaria (IP) para determinar qué elementos de estas son más susceptibles, o tienen más probabilidad de ser vulnerables.

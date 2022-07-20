@@ -1,0 +1,1 @@
+Artículo 58. Las auditorías externas regidas con el modelo PBIP, son un proceso sistemático, independiente y documentado para obtener evidencias y evaluarlas objetivamente, a fin de determinar hasta qué punto los criterios de auditoría se cumplen, en relación con lo establecido en el Código PBIP y el Plan de Protección de la Instalación Portuaria (PPIP).
