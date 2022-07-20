@@ -1,0 +1,1 @@
+Artículo 142. Las empresas concesionarias, agencias navieras, administradores de los puertos e instalaciones portuarias, deben cumplir con las medidas de protección portuaria establecidas en el Código PBIP.
