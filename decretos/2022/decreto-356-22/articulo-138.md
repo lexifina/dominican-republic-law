@@ -1,0 +1,1 @@
+Artículo 138. Luego de haber culminado los entrenamientos y capacitaciones, este personal deberá mostrar competencias y conocimientos adecuados de las operaciones de los buques, puertos e instalaciones portuarias.
