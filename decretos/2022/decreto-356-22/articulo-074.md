@@ -1,0 +1,1 @@
+Artículo 74. La Declaración del Cumplimiento de la Instalación Portuaria (DCIP) es la evidencia del proceso que legítima que durante una verificación efectuada de conformidad con el párrafo B/16.62.4 del Código PBIP, se ha comprobado que la instalación portuaria cumple las prescripciones pertinentes del Capítulo XI-2, del Convenio y de la parte A, del Código PBIP.
