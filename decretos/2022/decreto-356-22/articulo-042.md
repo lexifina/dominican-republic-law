@@ -1,0 +1,1 @@
+Artículo 42. El plan de protección estará redactado en idioma español, estará basado en procedimientos detallados que claramente definan las actividades de preparación, prevención y respuesta que tendrán lugar en cada nivel de amenaza, a cumplir por la organización o el personal que será responsable de llevar a cabo esas actividades.
