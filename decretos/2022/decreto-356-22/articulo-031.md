@@ -1,0 +1,1 @@
+Artículo 31. La Autoridad Designada podrá autorizar a una Organización de Protección Reconocida (OPR) para que realice la evaluación de la protección de una determinada instalación portuaria situada en el territorio nacional, sin que esta tenga facultad para aprobar la misma.
