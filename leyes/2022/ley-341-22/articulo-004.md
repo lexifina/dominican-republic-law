@@ -1,0 +1,1 @@
+Artículo 4.- Órgano de ejecución. El Ministerio de Cultura coordinará la protección y conservación del tabaco y el cigarro dominicano como patrimonio cultural de la Nación. Tendrá a su cargo la promoción de las acciones y actividades necesarias para asegurar la plena implementación de las disposiciones contenida en esta ley.
