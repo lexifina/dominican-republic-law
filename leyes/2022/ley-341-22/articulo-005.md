@@ -1,0 +1,1 @@
+Artículo 5.- Coordinación de estrategias. El Ministerio de Industria, Comercio y Mipymes (MICM) coordinará las estrategias y mecanismos de apoyo para el desarrollo de estas industrias, así como para la expansión del tabaco y el cigarro ante los mercados nacionales e internacionales.
