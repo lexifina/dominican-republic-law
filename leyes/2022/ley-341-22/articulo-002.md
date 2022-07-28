@@ -1,0 +1,1 @@
+Artículo 2.- Declaratoria. Se declaran al tabaco y al cigarro dominicano como patrimonio cultural de la República Dominicana y, por tanto, es de interés nacional su promoción, preservación, defensa y desarrollo, en el marco de las políticas de fomento de la competitividad y las exportaciones.
