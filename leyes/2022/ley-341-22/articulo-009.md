@@ -1,0 +1,1 @@
+Artículo 9.- Entrada en vigencia. Esta ley entrará en vigencia después de su promulgación y publicación, según lo establecido en la Constitución de la República y una vez transcurridos los plazos señalados en el Código Civil de la República Dominicana.
