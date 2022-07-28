@@ -1,0 +1,1 @@
+Artículo 8.- Promoción del tabaco y el cigarro dominicano. El Estado dominicano, a través de las embajadas, consulados y misiones en el exterior, promoverá el tabaco y el cigarro dominicano como parte de la marca país de República Dominicana.
