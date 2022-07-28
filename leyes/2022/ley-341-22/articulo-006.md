@@ -1,0 +1,1 @@
+Artículo 6.- Colaboración. El Ministerio de Agricultura, de manera directa, y en sus funciones de presidente del Consejo Directivo del Instituto del Tabaco (INTABACO), colaborará con el Ministerio de Industria, Comercio y Mipymes (MICM), para lograr los objetivos que sean definidos de acuerdo con esta ley.
