@@ -1,0 +1,1 @@
+Artículo 36.- Reserva de las actuaciones. El Ministerio Público podrá mantener reserva de las actuaciones de investigación y de las diligencias probatorias realizadas, hasta tanto se ejecuten medidas cautelares sobre los bienes que son objeto de la acción de extinción de dominio.
