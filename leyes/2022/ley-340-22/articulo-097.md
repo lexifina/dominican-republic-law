@@ -1,0 +1,1 @@
+Artículo 97.- Órgano responsable. El órgano responsable de la administración, disposición y gestión de los bienes sujetos a un procedimiento de extinción de dominio, tanto durante su tramitación como a consecuencia de éste, será la Oficina de Custodia y Administración de Bienes Incautados y Decomisados (OCABID).
