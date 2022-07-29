@@ -1,0 +1,3 @@
+Artículo 12.- Utilización de la firma digital o firma electrónica cualificada. Los jueces, secretarios, servidores judiciales y oficiales de la justicia de los tribunales y los órganos administrativos del Poder Judicial tendrán la alternativa de utilizar la firma digital o electrónica cualificada para rubricar las sentencias, resoluciones, autos y cualquier otro documento vinculado a un proceso jurisdiccional o administrativo.
+
+Párrafo. - Las decisiones y documentos firmados de conformidad con la presente ley, para su validez y autenticidad solo requerirán el procedimiento de certificados de firma digital, previo pago de las tasas e impuestos establecidos por las leyes, en los casos que aplique.
