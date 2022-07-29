@@ -1,0 +1,3 @@
+Artículo 7.- Responsabilidad institucional. Los organismos que integran el Sistema Nacional de Protección y Atención Integral a la Primera Infancia, actuando de manera coordinada, deben promover acciones que garanticen a las madres gestantes y a los niños y a las niñas en edades de cero (0) a cinco (5) años, la prestación de los servicios de salud, apoyo socioemocional, educación, cultura, deporte, seguridad social, registro civil, recreación, atenciones especiales a discapacidades y cuidado diario, entre otros servicios.
+
+Párrafo. - Los organismos que integran el sistema podrán apoyarse en las organizaciones sociales, la familia, comunidad, organizaciones no gubernamentales, iglesias, academias y empresas privadas.
