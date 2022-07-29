@@ -1,0 +1,1 @@
+Artículo 35.- Técnicas especiales de investigación. El Ministerio Público estará facultado para realizar las actuaciones e implementar las técnicas especiales de investigación previstas en la normativa procesal penal, así como en la normativa contra el lavado de activos y financiamiento del terrorismo en cualquier otra legislación.
