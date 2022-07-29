@@ -1,0 +1,1 @@
+Artículo 52.- Ampliación de las medidas. Durante la tramitación del procedimiento se podrá solicitar la ampliación de medidas cautelares respecto de los bienes sobre los que se haya ejercido la acción, así como respecto de otros sobre los que no se hayan solicitado inicialmente, pero que formen parte del procedimiento.
