@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre en bronce en la parte frontal del complejo deportivo del municipio San Pedro de Macorís y una tarja identificativa con datos biográficos de José Tomás Binet Mies (Tomasito).
