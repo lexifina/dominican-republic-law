@@ -1,0 +1,1 @@
+Artículo 49.- Reglamento Interno. Las normas internas de funcionamiento, así como la estructura orgánica y los aspectos gerenciales del INAIPI, incluyendo el manual de puestos y régimen salarial, deberán ser dictados en un plazo de ciento veinte (120) días, a partir de su entrada en vigencia.
