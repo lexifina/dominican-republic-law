@@ -1,0 +1,1 @@
+Artículo 6.- Validez de los trámites digitales. Los trámites realizados en forma digital tendrán los mismos efectos jurídicos que los realizados de forma física o presencial, en consecuencia, la documentación que se genere será considerada como buena y válida con toda la eficacia probatoria de rigor.
