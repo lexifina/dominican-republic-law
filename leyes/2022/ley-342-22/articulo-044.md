@@ -1,0 +1,1 @@
+Artículo 44.- Sistema de información de la atención integral. El Instituto Nacional de Atención Integral a la Primera Infancia (INAIPI) deberá crear un sistema de información con datos y estadísticas generados por los programas y servicios ofrecidos por estos.
