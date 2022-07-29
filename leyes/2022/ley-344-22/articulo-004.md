@@ -1,0 +1,1 @@
+Artículo 4.- Identificación de fondos. Los fondos para la ejecución de la presente ley provendrán de los recursos económicos asignados en la Ley de Presupuesto General del Estado al Ministerio de Salud Pública y Asistencia Social.
