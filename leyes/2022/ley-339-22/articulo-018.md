@@ -1,0 +1,1 @@
+Artículo 18.- Reglamento de aplicación. La Suprema Corte de Justicia cuenta con un plazo no mayor de seis meses, a partir de la promulgación y publicación de esta ley, para la aprobación del reglamento de aplicación de la presente ley.
