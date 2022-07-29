@@ -1,0 +1,1 @@
+Artículo 89.- Diligencias preliminares. Una vez recibida la solicitud, el Ministerio Público procederá a identificar y ubicar a los afectados y a identificar la ubicación y estado actual de el o los bienes materia del requerimiento.
