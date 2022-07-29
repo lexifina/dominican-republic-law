@@ -1,0 +1,1 @@
+Artículo 9.- Consejo consultivo. Se crea el Consejo para la Protección y Atención Integral a la Primera Infancia, dependiente del Ministerio de la Presidencia, como organismo de consulta, opinión, orientación y recomendación de políticas sobre protección y atención integral a la primera infancia.
