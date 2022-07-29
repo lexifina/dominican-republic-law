@@ -1,0 +1,1 @@
+Artículo 37.- Dirección ejecutiva. Se crea la Dirección Ejecutiva del Instituto Nacional de Atención Integral a la Primera Infancia (INAIPI), como instancia técnica, administrativa y de representación legal del INAIPI, la cual estará dirigida por un director ejecutivo.
