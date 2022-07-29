@@ -1,0 +1,3 @@
+Artículo 92.- Otros titulares. Si él o los titulares del bien son una o más personas distintas de él o los titulares del bien respecto del cual la autoridad extranjera emitió el fallo, el tribunal competente deberá rechazar la solicitud debiendo el Ministerio Público iniciar un procedimiento de extinción de dominio como si la adquisición o uso ilícito hubiese ocurrido en República Dominicana, pudiendo para ello utilizar como fundamento los antecedentes que obren en la solicitud rechazada.
+
+Párrafo. - Iniciado el procedimiento se deberán cumplir todas las exigencias de esta ley de extinción de dominio, salvo la indicada en este artículo en relación a la ficción legal ya mencionada.
