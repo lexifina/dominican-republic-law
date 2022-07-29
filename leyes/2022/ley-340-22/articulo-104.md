@@ -1,0 +1,1 @@
+Artículo 104.- Ministerio Público especializado. El Consejo Superior del Ministerio Público podrá acordar mediante los instrumentos que correspondan, según su ley orgánica, la creación de procuradurías o unidades especializadas para el desarrollo de las funciones que les atribuye esta ley.
