@@ -1,0 +1,1 @@
+Artículo 45.- Colaboración institucional. La Junta Central Electoral, en el ámbito de su autonomía, colaborará con las instituciones que prestan atención integral a la primera infancia, a los fines de garantizar el registro de nacimiento de los niños y de las niñas de cero (0) a cinco (5) años de edad.
