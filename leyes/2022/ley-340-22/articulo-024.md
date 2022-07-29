@@ -1,0 +1,5 @@
+Artículo 24.- Reglas especiales de publicidad. Sin perjuicio de lo establecido en el artículo 23, se establecen reglas especiales de publicidad para las siguientes actuaciones:
+
+1) Al acordarse medidas cautelares sobre bienes objeto de la acción de extinción de dominio, dentro los cinco (5) días posteriores a la decisión, deberá ser publicado el listado de bienes en un periódico de circulación nacional por dos (2) días consecutivos, además de ser publicado en la sección habilitada a esos fines en los portales institucionales del Poder Judicial y del Ministerio Público. La publicación deberá indicar que los bienes están sujetos a un procedimiento de extinción de dominio en curso;
+
+2) Al dictarse la decisión de fondo que declare la extinción de dominio de bienes, deberá procederse con las mismas reglas de publicidad previstas en el numeral 1 de este artículo. La publicación deberá indicar que sobre los bienes ha recaído sentencia que declara la extinción de dominio y dispone su titularidad a favor del Estado.
