@@ -1,0 +1,1 @@
+Artículo 29.- Servicios sectoriales. Los servicios sectoriales son los servicios públicos y privados especializados, prestados a niños y a niñas de cero (0) a cinco (5) años, por los organismos e instituciones a cargo de ello, según sus respectivas leyes.
