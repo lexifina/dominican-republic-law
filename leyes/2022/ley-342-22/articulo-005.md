@@ -1,0 +1,3 @@
+Artículo 5.- Creación del sistema. Se crea el Sistema Nacional de Protección y Atención Integral a la Primera Infancia, como mecanismo de articulación y coordinación de todas las políticas, instrumentos, acciones y programas desarrollados por órganos del Estado, instituciones autónomas, organizaciones sociales, dirigidos a la protección y la atención integral de todos los niños y las niñas desde la gestación hasta los cinco (5) años de edad, sus familias y comunidades.
+
+Párrafo. - Corresponde al Ministerio de la Presidencia la rectoría del Sistema Nacional de Protección y Atención Integral a la Primera Infancia, y la coordinación de los organismos que lo integran.

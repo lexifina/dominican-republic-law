@@ -1,0 +1,1 @@
+Artículo 46.- Gestión de conocimiento. Las instituciones destinadas a prestar servicios a la primera infancia deberán procurar la formación continua del personal destinado a prestar servicios a la primera infancia, propiciando la enseñanza sistemática sobre los derechos de la niñez a los padres, madres y tutores, así como a todos los profesionales que trabajan con esta población.
