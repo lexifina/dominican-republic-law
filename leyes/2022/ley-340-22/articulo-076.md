@@ -1,0 +1,1 @@
+Artículo 76.- Sentencia de apelación. La sentencia que decida un recurso de apelación podrá rechazarlo, en cuyo caso quedará confirmada la sentencia de primer grado, o acoger el recurso, en cuyo caso decidirá directamente la sentencia del caso.
