@@ -1,0 +1,1 @@
+Artículo 106.- Derogación. Esta ley deroga cualquier disposición que le sea contraria. Sin perjuicio de lo anterior, no es contraria a esta ley ninguna ley que disponga, tipifique u ordene la confiscación o decomiso en otras materias.
