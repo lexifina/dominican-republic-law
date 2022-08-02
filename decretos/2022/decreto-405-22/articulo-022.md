@@ -1,0 +1,1 @@
+ARTÍCULO 22. Las resoluciones administrativas sancionadoras dictadas por los órganos reguladores serán independientes de la responsabilidad civil o penal que pudiera derivarse de la violación de las disposiciones de la ley y del presente Reglamento.
