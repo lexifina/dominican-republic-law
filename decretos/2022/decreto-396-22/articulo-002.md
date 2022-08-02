@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye a la Dirección General de Presupuesto a realizar los aprestos de lugar, de cara al presupuesto correspondiente al año 2023, para que los fondos asignados a este programa prioritario queden bajo la ejecución del Ministerio de Economía, Planificación y Desarrollo.
