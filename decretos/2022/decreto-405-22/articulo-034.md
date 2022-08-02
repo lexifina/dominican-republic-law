@@ -1,0 +1,1 @@
+ARTÍCULO 34. La Procuraduría General de la República deberá convocar a la primera sesión del Consejo Interinstitucional Público-Privado de Prevención, dentro del plazo de sesenta (60) días contados a partir de la entrada en vigencia del presente Reglamento.
