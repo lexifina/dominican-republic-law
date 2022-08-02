@@ -1,0 +1,1 @@
+ARTÍCULO 15. El Ministerio de Industria, Comercio y Mipymes (MICM) tendrá la custodia del combustible decomisado por su procedencia ilícita. Dicho combustible será asignado a órganos del Estado según dispone el párrafo III del artículo 23 de la ley.
