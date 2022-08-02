@@ -1,0 +1,1 @@
+ARTÍCULO 9. En cualquier momento del proceso de inspección y vigilancia, los órganos reguladores podrán adoptar, razonada y motivadamente, las medidas provisionales que estimen pertinentes para hacer cesar la actuación que se presuma ilícita y eliminar el peligro existente para la salud, la seguridad o el bienestar de los consumidores y sectores regulados en el mercado.
