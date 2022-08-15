@@ -1,0 +1,9 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Wilkin Pérez-Pérez, alias “Wilkin Rafael Pérez Pérez”, alias “Christopher Pagán-Bula”, por motivo de los cargos que se le imputan en la acusación formal núm. L-18-172 DS (también conocido como 5:18-cr-00172, 5:18-CR-172-2, y 5:18cr-172-2), presentado el 13 de marzo de 2018, por ante el Tribunal de Distrito de los Estados Unidos, Distrito Sur de Texas, por los siguientes delitos:
+
+Cargo 1: Asociación delictuosa para transportar personas indocumentadas dentro de los Estados Unidos, resultando en una muerte, en violación del Título 8 del Código de los Estados Unidos, secciones 1324(a) (1)(A)(ii), 1324(a)(1)(A)(v)(I), y 1324(a) (1)(B)(iv);
+
+Cargo 2: Asociación delictuosa para albergar personas indocumentadas dentro de los Estados Unidos, resultando en una muerte, en violación del Título 8 del Código de los Estados Unidos, secciones 1324(a) (1)(A)(iii),1324(a)(1)(A)(v)(I), y 1324(a)(1)(B)(iv); y
+
+Cargos del 8 al 10: Albergar personas indocumentadas, en violación al Título 8 del Código de los Estados Unidos, secciones 1324(a) (1)(A) (iii) y 1324(a)(1)(A)(v)(II); Pérez-Pérez no está acusado de los cargos del tres al siete, ni del once al trece de la acusación formal.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Wilkin Pérez-Pérez, alias “Wilkin Rafael Pérez Pérez”, alias “Christopher Pagán-Bula”, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
