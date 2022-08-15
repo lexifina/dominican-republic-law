@@ -1,0 +1,1 @@
+ARTÍCULO 4. La población residente en el país deberá suministrar la información necesaria para responder las preguntas contenidas en la boleta censal, de conformidad con las leyes que rigen la materia.
