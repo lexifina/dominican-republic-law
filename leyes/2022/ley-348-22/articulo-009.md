@@ -1,0 +1,1 @@
+Artículo 9.- Remisión de adendas al Congreso Nacional. Las adendas contratadas por el Poder Ejecutivo, según lo establecido en esta ley, deberán ser sometidas al Congreso Nacional, para fines de su aprobación.
