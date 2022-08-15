@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque Zona Franca Industrial La Isabela, bajo la administración técnica y operativa de la compañía Parque Zona Franca Isabela, S. A. S., la cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 890, del 15 de enero de 1990, de Fomento de Zonas Francas.
