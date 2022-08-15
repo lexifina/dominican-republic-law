@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 2 del Decreto núm. 144-97, del 24 de marzo de 1997, modificado por el artículo 1 del Decreto núm. 59-06, del 16 de febrero de 2006, para que en lo adelante disponga lo siguiente:
