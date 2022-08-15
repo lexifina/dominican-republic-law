@@ -1,0 +1,1 @@
+Artículo 3. Autorización de modificación de monto. Se autoriza al Poder Ejecutivo, en cumplimiento con las condiciones que estuvieren en los pliegos de condiciones o en la documentación contractual, a modificar o aumentar el monto del contrato original de dicha obra, siempre y cuando se mantenga el objeto del contrato como única forma de satisfacer plenamente el interés público.
