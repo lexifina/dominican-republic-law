@@ -1,0 +1,9 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Orlando Herrera-Pérez, alias “Rolo”, por motivo de los cargos que se le imputan en la acusación formal denominada Caso núm. 16 CRIM 388 (también llamado 1:16-cr-00388 y 16 Cr. 388) ante la Corte Distrital de los Estados Unidos para el Distrito Sur de Nueva York, del 3 de junio de 2016, los cuales se describen a continuación:
+
+Cargo l: Confabulación para: (1) importar en los Estados Unidos. y (2) manufacturar y distribuir, a sabiendas y con la intención de que serían importadas ilícitamente en los Estados Unidos, un kilogramo o más de mezclas y sustancias conteniendo una cantidad detectable de heroína, y cinco kilogramos o más de mezclas y sustancias conteniendo una cantidad detectable de cocaína, en violación de las secciones 952(a), 959(a), 959(c), 960(a)(1), 960(a)(3), 960(b) (1)(A), 960 (b)(1)(B)(ii), y 963 del Título 21 del Código de los Estados Unidos, y de la Sección 3238 del Título 18 del Código de los Estados Unidos; y,
+
+Cargo 2: Confabulación para distribuir y poseer con la intención de distribuir un kilogramo o más de mezclas y sustancias conteniendo una cantidad detectable de heroína, y cinco kilogramos o más de mezclas y sustancias conteniendo una cantidad detectable de cocaína en violación de las secciones 841 (a)(1), 841(b)(1)(A), y 846 del Título 21 del Código de los Estados Unidos.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Orlando Herrera-Pérez, alias “Rolo”, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
+
+- 20 -
