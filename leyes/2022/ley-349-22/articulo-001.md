@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar a la Ingeniera-Arquitecta Tomasina Cabral Mejía, por su trayectoria social y política, designando con su nombre el tramo de carretera que va desde el puente sobre el río Juana Núñez, del municipio Salcedo, hasta el puente sobre el río Platanal, del municipio Tenares, en la provincia Hermanas Mirabal.
