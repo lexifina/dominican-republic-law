@@ -1,0 +1,5 @@
+ARTÍCULO 8. Instrucciones a instituciones gubernamentales. Se otorga Poder Especial al ministro de Deportes y Recreación (M1DEREC) y al ministro de Obras Públicas y Comunicaciones (MOPC), para realizar todos los actos necesarios, en los términos de las disposiciones legales aplicables, para constituir el Fideicomiso Filantrópico de los Juegos Centroamericanos y del Caribe Santo Domingo 2026, objeto del presente decreto, con Fiduciaria Reservas, S.A. Asimismo, se instruye a todas las instituciones gubernamentales competentes, a través de sus dependencias, a realizar todos los trámites correspondientes para transferir los bienes y derechos afectos al Fideicomiso Filantrópico de los Juegos Centroamericanos y del Caribe Santo Domingo 2026, en cumplimiento de las normas legales aplicables.
+
+DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los dieciséis (16) días del mes de agosto del año dos mil veintidós (2022); año 179 de la Independencia y 159 de la Restauración.
+
+LUIS ABINADER
