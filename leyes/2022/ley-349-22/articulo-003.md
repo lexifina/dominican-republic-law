@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Ingeniera-Arquitecta Tomasina Cabral Mejía, el tramo de carretera que va desde el puente sobre el río Juana Núñez, del municipio Salcedo, hasta el puente sobre el río Platanal, del municipio Tenares, de la provincia Hermanas Mirabal.
