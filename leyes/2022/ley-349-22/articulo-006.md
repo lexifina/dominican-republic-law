@@ -1,0 +1,1 @@
+Artículo 6.- Órgano de ejecución de la ley. El Ministerio de Obras Públicas y Comunicaciones queda encargado de la ejecución de esta ley.
