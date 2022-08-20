@@ -1,0 +1,1 @@
+Artículo 5.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en el presupuesto correspondiente al Ministerio de Obras Públicas y Comunicaciones, a partir de las partidas presupuestarias asignadas en la Ley de Presupuesto General del Estado.
