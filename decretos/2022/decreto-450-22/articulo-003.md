@@ -1,0 +1,3 @@
+ARTÍCULO 3. Partes del Fideicomiso. Serán parte del Fideicomiso Filantrópico de los Juegos Centroamericanos y del Caribe Santo Domingo 2026, el Estado dominicano, que actuará a través del Ministerio de Deportes y Recreación (M1DEREC), en calidad de fideicomitente; el Ministerio de Deportes y Recreación (MIDEREC) y Ministerio de Obras Públicas y Comunicaciones (MOPC), en calidad de fideicomisarios; y Fiduciaria Reservas, S.A., que actuará como La Fiduciaria.
+
+PÁRRAFO. Podrán incorporarse al fideicomiso, personas físicas o jurídicas, privadas o públicas, que realicen aportes de bienes o derechos al Fideicomiso Filantrópico de los Juegos Centroamericanos y del Caribe Santo Domingo 2026, en calidad de fideicomitentes, previa aprobación del Comité Técnico.
