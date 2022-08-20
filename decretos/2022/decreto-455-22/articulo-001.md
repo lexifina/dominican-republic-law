@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se eleva a la suma de cincuenta mil pesos dominicanos con 00/100 (RD$50,000.00) mensuales, la pensión asignada por el Estado dominicano a Ángela Iluminada Alcántara, titular de la cédula de identidad y electoral núm. 001-0909437-5.
