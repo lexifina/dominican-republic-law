@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifican los decretos núm. 510-03, del 22 de mayo de 2003 y núm. 33621, del 21 de mayo de 2021, para que en lo adelante donde aparezcan los nombres de la empresa Operadora Zona Franca Industrial La Palma, LTD y de la Zona Franca Industrial La Palma, sea y se lea: Parque Industrial Llanos de Canca, LTD y Parque Industrial Llanos de Canca, respectivamente.
