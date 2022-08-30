@@ -1,0 +1,1 @@
+ARTÍCULO 23. Cuando el jurado de premiación no otorgue premios en determinada(s) categoría(s) por no hallar méritos suficientes, podrá adjudicar premios especiales que serán determinados en las bases del concurso de la Bienal Nacional de Artes Visuales correspondiente.
