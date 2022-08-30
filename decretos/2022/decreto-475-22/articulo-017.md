@@ -1,0 +1,3 @@
+ARTÍCULO 17. Los jurados sesionarán en distintos períodos o jomadas en el Museo de Arte Moderno (MAM), sin interferencias y en condiciones que garanticen la confiabilidad y validez de sus resultados, de los cuales serán los únicos responsables.
+
+PÁRRAFO: Tanto el jurado de selección como el jurado de premiación, cada uno en su categoría, deberán establecer los criterios específicos de evaluación a los cuales serán sometidas las obras participantes, adicionales a los contenidos en el presente decreto, a fin de que sean publicados dentro de las bases del concurso elaboradas por la comisión organizadora para cada Bienal Nacional de Artes Visuales, previo a su inauguración.
