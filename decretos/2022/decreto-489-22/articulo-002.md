@@ -1,0 +1,1 @@
+ARTICULO 2. Nueva denominación de la actual Dirección de Emergencias Médicas. La actual Dirección de Emergencias Médicas pasa a denominarse Dirección de Servicios de Atención a Emergencias Extrahospitalarias y se mantiene como dependencia de la Dirección Central del Servicio Nacional de Salud (SNS).
