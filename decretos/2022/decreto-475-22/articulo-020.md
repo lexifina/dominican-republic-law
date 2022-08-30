@@ -1,0 +1,1 @@
+ARTÍCULO 20. Ningún miembro de la comisión organizadora, del Museo de Arte Moderno (MAM) o funcionario de alto cargo del Ministerio de Cultura podrá ser jurado ni participar en la Bienal Nacional de Artes Visuales.
