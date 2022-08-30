@@ -1,0 +1,1 @@
+ARTÍCULO 11. Cada obra o propuesta enviada a la Bienal Nacional de Artes Visuales deberá estar registrada en una ficha técnica proporcionada por el Departamento de Registro del Museo de Arte Moderno (MAM).
