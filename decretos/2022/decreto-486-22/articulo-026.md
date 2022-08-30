@@ -1,0 +1,11 @@
+ARTÍCULO 26. Consultas previas. Las autoridades convocantes podrán realizar consultas con anterioridad a la elaboración del borrador de proyecto de regulación y del Reporte Preliminar de Análisis de Impacto Regulatorio, así como para la formulación de su agenda o planificación regulatoria, con el fin de obtener información sobre el problema a resolver, la necesidad de la regulación, sus objetivos y las posibles alternativas regulatorias y no regulatorias para solucionar el problema, de forma que se garantice que dichas consultas contribuyan al proceso regulatorio.
+
+PÁRRAFO I. Las consultas previas podrán ser con actores relevantes afectados por el problema de política pública y potencialmente afectados por la futura regulación, los órganos y entes de la Administración Pública, y las personas o instituciones con conocimientos técnicos o cualquier otro actor que el ente u órgano de la Administración Pública entienda pertinente que pueda aportar al proceso de redacción y análisis correspondientes.
+
+PÁRRAFO II. Las modalidades de consultas previas que se producen en el seno del procedimiento de elaboración regulatoria podrán extenderse también a los momentos iniciales o de elaboración de las prioridades y esquemas del borrador de la propuesta regulatoria, conforme lo establecido en el artículo 31 de la Ley núm. 107-13, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.
+
+PÁRRAFO III. Cuando las autoridades convocantes realicen consultas previas deberán indicarlo en el Reporte de Análisis de Impacto Regulatorio correspondiente, incluyendo los actores consultados, la forma en que fue realizada la consulta y el resumen de los resultados.
+
+PÁRRAFO IV. Las consultas previas deberán ser realizadas siguiendo los criterios y formatos establecidos en el instructivo que emitirá el Ministerio de Administración Pública a estos fines.
+
+PÁRRAFO V. Al realizar los Análisis de Impacto Regulatorio ex post, la autoridad convocante deberá llevar a cabo consultas previas al Reporte de Análisis de Impacto Regulatorio, a fin de recabar información sobre la implementación y ejecución de la regulación, de acuerdo a las modalidades descritas en la presente sección.
