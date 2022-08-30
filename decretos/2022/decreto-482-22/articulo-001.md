@@ -1,0 +1,1 @@
+ARTICULO 1. Se declaran de emergencia nacional tas compras y contrataciones de bienes, servicios y obras para la construcción de muros de contención y obras conexas en cí paso a desnivel de la Avenida Las Carreras esquina 30 de Marzo, en la ciudad de Santiago de los Caballeros, provincia Santiago.
