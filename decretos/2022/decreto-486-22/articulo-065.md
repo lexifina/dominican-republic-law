@@ -1,0 +1,3 @@
+ARTÍCULO 65. Actualización del Inventario Regulatorio. El Ministerio de Administración Pública coordinará con los entes y órganos de la Administración Pública que al momento de la puesta en vigencia de este Reglamento ya hayan realizado el inventario de sus regulaciones vigentes, la actualización de cualquier información faltante y la inclusión de las regulaciones que hayan sido emitidas recientemente. Esta actualización deberá realizarse dentro de los plazos establecidos por el Ministerio de Administración Pública y bajo los lineamientos, metodologías y formatos designados para tales fines.
+
+SECCIÓN II DEROGACIONES Y ENTRADA EN VIGENCIA
