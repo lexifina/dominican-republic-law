@@ -1,0 +1,1 @@
+ARTÍCULO 3. Objetivo general de la Dirección de Servicios de Atención a Emergencias Extrahospitalarias. El objetivo general de la Dirección de Servicios de Atención a Emergencias Extrahospitalarias es la provisión de los servicios de traslado sanitario y gestión del riesgo en situaciones de emergencias y desastres.
