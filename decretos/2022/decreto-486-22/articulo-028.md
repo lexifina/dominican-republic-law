@@ -1,0 +1,1 @@
+ARTÍCULO 28. Consultas técnicas. Cuando la autoridad convocante lo considere conveniente, podrá realizar consultas con personas u organizaciones que por sus competencias o capacidades técnicas puedan suministrar opiniones calificadas respecto a la iniciativa regulatoria.
