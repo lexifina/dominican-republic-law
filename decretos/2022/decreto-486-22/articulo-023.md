@@ -1,0 +1,1 @@
+ARTÍCULO 23. Publicidad del Análisis de Impacto Regulatorio ex post. Los Reportes de Análisis de Impacto Regulatorio ex post realizados deben ser publicados en el Registro Único de Mejora Regulatoria, así como el informe técnico emitido por el Ministerio de Administración Pública.
