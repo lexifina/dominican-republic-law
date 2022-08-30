@@ -1,0 +1,1 @@
+ARTÍCULO 5. La Bienal Nacional de Artes Visuales será inaugurada el 17 de agosto de cada año de celebración y se llevará a cabo en las instalaciones del Museo de Arte Moderno (MAM), ubicado en la Plaza de la Cultura de la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana.
