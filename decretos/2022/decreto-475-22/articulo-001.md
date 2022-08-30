@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se establece que la celebración permanente de la Bienal Nacional de Artes Visuales, evento de divulgación de las artes con el objetivo de estimular, mostrar, evaluar, valorar y proyectar el desarrollo de las artes visuales dominicanas, se llevará a cabo cada dos (2) años, y se encontrará regida de acuerdo a las disposiciones del presente decreto.
