@@ -1,0 +1,7 @@
+ARTÍCULO 9. Metodologías e instructivos para el Análisis de Impacto Regulatorio. La metodología a ser utilizada por los entes y órganos de la Administración Pública dependerá del tipo de Análisis de Impacto Regulatorio a ser realizado, el tipo de costos y beneficios, entre otros factores. El Ministerio de Administración Pública emitirá un instructivo de Análisis de Impacto Regulatorio que incluirá una guía para su realización, las metodologías a ser utilizadas, así como los formularios necesarios.
+
+PÁRRAFO I. El Ministerio de Administración Pública deberá proveer entrenamientos continuos a los funcionarios encargados de llevar a cabo los Análisis de Impacto Regulatorio. Cuando sea requerido por la autoridad convocante, el Ministerio de Administración Pública proveerá acompañamiento para la realización de los Análisis de Impacto Regulatorio.
+
+PÁRRAFO II. A fin de facilitar la realización del Análisis de Impacto Regulatorio, los entes y órganos de la Administración Pública deberán crear sistemas de información que les permitan monitorear y supervisar regulaciones existentes, y recolectar datos sobre su ejecución, cumplimiento, inspección y efectos en la sociedad.
+
+PÁRRAFO III. La metodología a ser utilizada dependerá del tipo de regulación sujeta al análisis. Sin embargo, esta deberá permitir el análisis de los impactos generados por la regulación evaluada. El instructivo emitido por el Ministerio de Administración Pública contendrá las diferentes metodologías que pueden ser utilizadas para el Análisis de Impacto Regulatorio ex post.
