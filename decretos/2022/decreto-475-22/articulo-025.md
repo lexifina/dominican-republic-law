@@ -1,0 +1,1 @@
+ARTÍCULO 25. En el proceso del montaje museográfico de la exposición de la Bienal Nacional de Artes Visuales se utilizarán todas las salas y espacios expositivos que la comisión organizadora, el Departamento de Museografía y la Dirección del Museo de Arte Moderno estimen convenientes.
