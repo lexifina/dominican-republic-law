@@ -1,0 +1,1 @@
+ARTÍCULO 10. Las obras o propuestas participantes deberán ser originales e inéditas, es decir, que no hayan sido presentadas en exhibiciones públicas o privadas, o concursos anteriores, públicos o privados, dentro o fuera del país.
