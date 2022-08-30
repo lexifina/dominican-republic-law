@@ -1,0 +1,1 @@
+ARTÍCULO 30. Transitorio. La Bienal Nacional de Artes Visuales que se organizará a partir de la publicación del presente decreto será celebrada el 17 de agosto de 2023. A partir de dicha celebración, será celebrada cada dos años, en cumplimiento de las disposiciones del artículo 5 del presente decreto.
