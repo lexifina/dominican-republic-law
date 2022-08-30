@@ -1,0 +1,3 @@
+ARTÍCULO 7. Publicidad de la Agenda o Planificación Regulatoria. A los fines de dar cumplimiento a lo dispuesto en el artículo 8 de la Ley núm. 167-21, de Mejora Regulatoria y Simplificación de Trámites, el Ministerio de Administración Pública , como órgano coordinador y supervisor de mejora regulatoria, emitirá los instructivos y formularios necesarios para la creación y publicación de la Agenda Regulatoria que deberán ser aplicados por los entes y órganos de la Administración Pública , incluyendo las condiciones para la modificación de las Agendas Regulatorias fuera de los plazos establecidos en el referido artículo.
+
+SECCIÓN II ANÁLISIS DE IMPACTO REGULATORIO
