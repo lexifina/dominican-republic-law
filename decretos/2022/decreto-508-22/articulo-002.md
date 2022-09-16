@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio Santa Cruz de El Seibo, provincia El Seibo, a vender a Marino Cotes Mota, titular de la cédula de identidad y electoral núm. 025-0024365-0, por la suma de quinientos mil pesos dominicanos con 00/100 (RD$500,000.00), el solar que está dentro del ámbito de la manzana catastral núm. 159, D. C. núm. 01, con designación catastral del solar núm. 6, con una extensión superficial de doscientos metros cuadrados (200.00 m2), ubicado en el barrio Jina Andiana, municipio Santa Cruz de El Seibo, provincia EL Seibo, con los siguientes linderos:
+
+1. Al norte, Sr. Alejandro Cueto Álvarez. 2. Al sur, Sra. Carmen Gabriela de la Rosa. 3. Al este, calle General C. B. C. Febrero. 4. Al oeste, Sra. Rosa Rodríguez Beras.
