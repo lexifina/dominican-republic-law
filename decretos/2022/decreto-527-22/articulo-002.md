@@ -1,0 +1,1 @@
+ARTÍCULO 2. Quedará a cargo de la o del ministro de Salud Pública y Asistencia Social la designación de la o del director ejecutivo del Centro RESIDE, de la o del subdirector médico y de la o del subdirector administrativo y financiero.
