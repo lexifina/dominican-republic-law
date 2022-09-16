@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 1 del Decreto núm. 222-11, del 13 de abril de 2011, que designó a Eloísa Sosa Campusano, vicecónsul en el Consulado de la República Dominicana en New Orleans, Estados Unidos de América.
