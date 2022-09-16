@@ -1,0 +1,3 @@
+ARTÍCULO 5. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Jhoel Ferreras Delgado, titular de la cédula de identidad y electoral núm. 0170021650-8, por la suma de trescientos sesenta y dos mil treinta y siete pesos dominicanos con 56/100 (RD$362,037.56), el solar que está dentro del ámbito de la parcela catastral núm. Porción-H, D. C. núm. 01, con una extensión superficial de doscientos dieciséis punto setenta y cinco metros cuadrados (216.75 m2), ubicado en el barrio Santa Ana, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, calle Padre Billini. 2. Al sur, Sr. José María. 3. Al este, Sr. Antonio Lebrón. 4. Al oeste, parcela núm. Porción H (resto).
