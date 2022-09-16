@@ -1,0 +1,1 @@
+ARTÍCULO 7. Dentro de la Terminal Marítima del Puerto de Puerto Plata y de las tiendas de exhibición y venta se aplicarán las leyes tributarias, sanitarias, laborales y de seguridad social de la República Dominicana.
