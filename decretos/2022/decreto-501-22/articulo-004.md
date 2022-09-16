@@ -1,0 +1,1 @@
+ARTICULO 4. La importación, exportación y venta de mercancía por y en las zonas francas comerciales habilitadas en la Terminal Marítima del Puerto de Puerto Plata deberán cumplir con los trámites, reglas y procedimientos establecidos en la legislación aduanera y tributaria vigente.
