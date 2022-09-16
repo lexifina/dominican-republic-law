@@ -1,0 +1,3 @@
+ARTÍCULO 6. Se autoriza al Ayuntamiento del municipio Bayaguana, provincia Monte Plata, a vender a Ricardo Eladio Pimentel Delmonte, titular de la cédula de identidad y electoral núm. 001-0530773-0, por la suma de doscientos cuatro mil cuarenta y ocho pesos dominicanos con 56/100 (RD$204,048.56), el solar que está dentro del ámbito de la parcela catastral núm. 125, D. C. núm. 02, con una extensión superficial de doscientos cincuenta y cinco punto seis metros cuadrados (255.06 m2), ubicado en el sector Villa Agro (Los Agrónomos), municipio Bayaguana, provincia Monte Plata, con los siguientes linderos:
+
+1. Al norte, resto de la parcela. 2. Al sur, resto de la parcela. 3. Al este, calle en proyecto. 4. Al oeste, resto de la parcela.
