@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Hanirka Alexandra Segura Pinales, titular de la cédula de identidad y electoral núm. 017-0017176-0, por la suma de setecientos cinco mil setecientos ochenta y cinco pesos dominicanos con 34/100 (RD$705,785.34), el solar que está dentro del ámbito de la parcela catastral núm. Porción-H, D. C. núm. 01, con una extensión superficial de cuatrocientos veintidós punto cincuenta y cinco metros cuadrados (422.55 m2), ubicado en el barrio Santa Ana, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, calle Padre Billini. 2. Al sur, Sra. Maritza Delgado. 3. Al este, Sr. José Altagracia Amancio. 4. Al oeste, Sra. Bélgica Pinales.
