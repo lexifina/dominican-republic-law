@@ -1,0 +1,1 @@
+ARTÍCULO 2. A partir de la fecha de publicación del presente decreto, queda derogado el Decreto núm. 203-03, el cual autorizaba a las empresas operadoras de los aeropuertos internacionales privados y concesionados a aplicar una tasa de seguridad aeroportuaria de USS 1.25 por cada pasajero transportado.
