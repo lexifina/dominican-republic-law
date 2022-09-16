@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica solamente la parte capital del artículo 14 del Decreto núm. 37616, que establece el Reglamento de Aplicación de la Ley núm. 188-11, sobre Seguridad Aeroportuaria y de la Aviación Civil, del 27 de diciembre de 2016, para que en lo adelante establezca lo siguiente:
+
+“ARTÍCULO 14. SERVICIOS DE SEGURIDAD EFICIENTES. Para asegurar el cumplimiento de lo dispuesto en el artículo 14 de la Ley núm. 188-11, los explotadores u operadores de aeropuertos deben establecer en su presupuesto anual, a requerimiento del CESAC, una partida que satisfaga la adquisición y mantenimiento de los equipos, sistemas e instalaciones auxiliares de seguridad, en la cantidad y variedad necesarias.”
