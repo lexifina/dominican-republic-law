@@ -1,0 +1,1 @@
+ARTÍCULO 43. Sistema de Registro, Control e Información. Se instituye en la Dirección General de Impuestos Internos un Sistema de Registro, Control e Información, compuesto por políticas y procedimientos, que consiste en la organización, actualización y custodia de los documentos y las bases de datos relacionadas con la gestión de los recursos humanos de la institución.

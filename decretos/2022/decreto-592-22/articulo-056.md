@@ -1,0 +1,1 @@
+ARTÍCULO 56. Cuando un servidor de la Dirección General de Impuestos Internos sea desvinculado del servicio por causa de sustracción, desfalco, destrucción o cualquier otra causa que atente contra la integridad del patrimonio institucional, según dispone el presente Reglamento, perderá el derecho del bono de vacaciones.

@@ -1,0 +1,3 @@
+ARTÍCULO 39. En base al sistema de remuneración se establecerá una escala salarial para ser aplicada a los servidores de la institución, la cual deberá ser diseñada y actualizada por la Gerencia de Recursos Humanos y aprobada por el director general de la Dirección General de Impuestos Internos.
+
+PÁRRAFO. Anualmente, los salarios deberán ser ajustados en función de la inflación publicada por el Banco Central de la República Dominicana. Cuando la inflación supere un dígito, la Dirección General de Impuestos Internos solo estará obligada a realizar el ajuste hasta un 10 %, sin perjuicio de que cuando las disponibilidades presupuestarias lo permitan, el ajuste pueda ser mayor.
