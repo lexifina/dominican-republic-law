@@ -1,0 +1,1 @@
+ARTÍCULO 207. Sobre los instructivos procedimentales de la DGA. El Consejo de Dirección de la Dirección General de Aduanas tendrá facultad para emitir instructivos procedimentales sobre todos los aspectos contenidos en este Reglamento y cualquier otra situación relativa a la función pública aduanera, en el contexto de su descentralización.
