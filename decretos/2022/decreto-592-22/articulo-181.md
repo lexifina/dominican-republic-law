@@ -1,0 +1,1 @@
+ARTÍCULO 181. Las solicitudes de licencia por cualquier motivo deberán ser formuladas por escrito, excepto la que se otorga por enfermedad o accidente y por embarazo o paternidad, para las cuales resulta suficiente la presentación del certificado médico.
