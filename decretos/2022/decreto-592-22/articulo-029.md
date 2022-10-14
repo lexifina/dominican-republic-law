@@ -1,0 +1,1 @@
+ARTÍCULO 29. Nombramientos definitivos. Los nombramientos definitivos serán expedidos por el director general a favor de los servidores que hayan cumplido satisfactoriamente el período de prueba de seis (6) meses.
