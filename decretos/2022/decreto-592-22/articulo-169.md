@@ -1,0 +1,1 @@
+ARTÍCULO 169. El Comité de Gestión Humana, luego de estudiar las reclamaciones que le sean sometidas por los empleados, citará a las partes envueltas en las evaluaciones para que expongan sus puntos de vista, revisará los procedimientos seguidos y los criterios tomados en consideración por los supervisores para otorgar las calificaciones.

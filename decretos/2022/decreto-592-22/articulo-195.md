@@ -1,0 +1,1 @@
+ARTÍCULO 195. Procedimiento disciplinario. Para la imposición de las sanciones disciplinarias, se aplicará el procedimiento establecido por la Ley núm. 41-08, de Función Pública, así como las reglas y principios de la Ley núm. 107-13, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.
