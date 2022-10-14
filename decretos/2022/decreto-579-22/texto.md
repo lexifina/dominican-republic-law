@@ -1,0 +1,1 @@
+Dec. núm. 579-22 que excluye de la expropiación efectuada mediante el artículo 1, numeral 26, del Dec. núm. 82-14, una porción de terreno de 17,463.49M² en el municipio Los Alcarrizos, provincia Santo Domingo, la cual sería destinada a edificaciones escolares. G. O. No. 11084 del 14 de octubre de 2022.
