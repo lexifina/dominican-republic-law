@@ -1,0 +1,5 @@
+ARTÍCULO 14. Escalafón. El director general de Impuestos Internos, a propuesta de la Gerencia de Recursos Humanos, establecerá un escalafón y las líneas de promoción y ascenso que correspondan para cada uno de los puestos del Sistema de Carrera de la institución, para lo cual puede solicitar la asesoría del Ministerio de Administración Pública (MAP).
+
+PÁRRAFO I. El escalafón de los servidores del Sistema de Carrera Especial de la DGII se estructurará en base a datos personales y familiares, académicos, publicaciones, reconocimientos, antigüedad en la institución y en la Administración Pública, puestos ocupados en la institución, en otras entidades del Estado y del sector privado, así como en informaciones relativas a traslados, promociones, ascensos, resultados de evaluaciones y cualquiera otra fuente de interés laboral-institucional.
+
+PÁRRAFO II. Las líneas de promoción y ascenso deberán estar fundamentadas en la clasificación y requerimientos del puesto de trabajo, en el Sistema de Evaluación del Desempeño, en el Sistema de Capacitación y Desarrollo Profesional, en la escala salarial y en el régimen de incentivos de la institución.
