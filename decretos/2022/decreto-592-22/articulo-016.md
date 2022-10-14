@@ -1,0 +1,1 @@
+ARTÍCULO 16. Ascensos y promociones. Los servidores del Sistema de Carrera tendrán derecho a recibir los ascensos y promociones de acuerdo a lo que se disponga en el escalafón y las líneas de promoción y ascenso de la institución.

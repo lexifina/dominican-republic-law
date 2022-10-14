@@ -1,0 +1,1 @@
+ARTÍCULO 4. Ámbito de aplicación respecto a la DGII. Las disposiciones del presente Reglamento rigen para el personal nombrado de la Dirección General de Impuestos Internos, pertenezca o no al sistema de carrera.
