@@ -1,0 +1,1 @@
+ARTÍCULO 130. Escala salarial. En base a dicho sistema se establecerá una escala salarial para ser aplicada a los servidores de la institución, la cual deberá ser diseñada y actualizada por la Gerencia de Recursos Humanos, revisada por el Comité de Gestión Humana y aprobada por el director general.
