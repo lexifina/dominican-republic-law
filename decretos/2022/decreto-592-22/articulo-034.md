@@ -1,0 +1,1 @@
+ARTÍCULO 34. Clasificación de puestos. Los puestos de la Dirección General de Impuestos Internos serán clasificados en función de las tareas que les son propias, de la naturaleza del trabajo, de la complejidad y responsabilidad que encierran, así como debido al alcance del trabajo, en función de la supervisión y de cualquier otro criterio de relevancia.

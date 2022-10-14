@@ -1,0 +1,1 @@
+ARTÍCULO 87. Facultades. El Consejo Superior de Administración Tributaria aprobará un Manual de Clasificación de Puestos y Escala de Sueldos, a los fines de garantizar la viabilidad para la aplicación de los subsistemas de gestión de personal establecidos en el artículo 17 de este Reglamento.
