@@ -1,0 +1,1 @@
+ARTÍCULO 40. Incentivos. La Dirección General de Impuestos Internos establecerá para sus servidores un régimen de incentivos en función de sus posibilidades, que podrá ser de carácter material o económico y de carácter motivacional.

@@ -1,0 +1,5 @@
+ARTÍCULO 12. Incorporación a Carrera Especial de la DGII. Los servidores públicos que actualmente laboran en la Dirección General de Impuestos Internos y que habían sido incorporados a la Carrera Administrativa General mantendrán su estatus en la misma. Sin embargo, serán sometidos al proceso de evaluación establecido en este Reglamento a los fines de determinar si procede su ingreso a la Carrera Especial de la DGII, según califique y corresponda.
+
+PÁRRAFO. En todos los casos aplicará el proceso de evaluación de desempeño. Cuando un servidor que pertenezca al Sistema de Carrera Administrativa General establecido por la Ley de Función Pública, no cumpla con los requisitos para el ingreso al Sistema de Carrera Especial de la DGII, luego de dos evaluaciones fallidas, el Comité de Carrera recomendará su desvinculación de la institución. En estos casos, cuando el Comité de Carrera recomiende la desvinculación del servidor de la institución, la indemnización que se le otorgue no será nunca menor a la que le hubiere correspondido como empleado de carrera.
+
+- 62 -

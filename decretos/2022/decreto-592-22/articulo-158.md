@@ -1,0 +1,3 @@
+ARTÍCULO 158. Programa de Becas Internacionales. Los servidores públicos de la DGA tendrán derecho de postular para participar en programas internacionales a partir de un (1) año laborando en la institución, salvo que el programa académico establezca lo contrario, según la disponibilidad expresada por los organismos internacionales a los que pertenezca la DGA.
+
+PÁRRAFO. La División de Capacitación y Desarrollo, de acuerdo a la naturaleza del programa, cantidad de participantes y tiempo para realizar la postulación, convocará un Comité de Evaluación a los colaboradores a participar en los programas de becas internacionales, el cual estará compuesto por expertos en aduanas, de acuerdo con el tipo de programa y los temas que se traten.
