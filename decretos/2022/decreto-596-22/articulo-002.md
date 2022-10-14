@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se declara de alto interés nacional la franja de 125.00 metros hacia ambos márgenes de la Avenida Circunvalación de Santo Domingo, desde la carretera Sánchez, en el municipio San Cristóbal, hasta la autopista Juan Pablo II en el municipio Santo Domingo Este.
