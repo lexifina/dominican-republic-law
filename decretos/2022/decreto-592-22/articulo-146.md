@@ -1,0 +1,1 @@
+ARTÍCULO 146. Club de Empleados. Los servidores de la DGA, incluyendo sus dependientes, se beneficiarán de todas las actividades que realice el Club de Empleados de la DGA, incluyendo las actividades culturales y educativas que se promuevan en las instalaciones del club o fuera del mismo.
