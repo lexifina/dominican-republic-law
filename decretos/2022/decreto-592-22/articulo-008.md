@@ -1,0 +1,1 @@
+ARTÍCULO 8. Sistema Técnico de Gestión de Recursos Humanos. A los fines de que la Dirección General de Impuestos Internos pueda desarrollar eficazmente sus atribuciones, se establece un Sistema Técnico de Gestión de Recursos Humanos, basado en los principios, técnicas y procedimientos de la administración científica.
