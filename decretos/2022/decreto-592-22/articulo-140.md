@@ -1,0 +1,1 @@
+ARTÍCULO 140. La Dirección General de Aduanas establecerá para sus servidores un régimen de incentivos en función de sus posibilidades, los cuales podrán ser de carácter material, económico o de carácter moral.
