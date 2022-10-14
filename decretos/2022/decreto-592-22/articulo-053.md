@@ -1,0 +1,1 @@
+ARTÍCULO 53. Permisos con disfrute de salario. El superior inmediato del servidor es la autoridad competente para conceder el permiso con disfrute de salario cuando no exceda de tres (3) días. Cuando exceda dicho plazo, el responsable de su otorgamiento será el gerente de Recursos Humanos, en coordinación con el subdirector del área.
