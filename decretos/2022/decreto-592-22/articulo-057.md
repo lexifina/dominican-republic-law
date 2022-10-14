@@ -1,0 +1,1 @@
+ARTÍCULO 57. Salario de Navidad o salario trece. Los servidores de la Dirección General de Impuestos Internos recibirán el salario de Navidad todos los años, a más tardar el 20 de diciembre, y el mismo será el equivalente a la duodécima parte de los salarios devengados durante el año.

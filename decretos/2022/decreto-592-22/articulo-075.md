@@ -1,0 +1,1 @@
+ARTÍCULO 75. La Comisión de Personal decidirá por unanimidad las reclamaciones en la forma más justa e imparcial, y para ello considerará los hechos que entienda pertinentes. En caso de incumplimiento de lo pactado, podrá solicitarse su ejecución forzosa ante la Jurisdicción Contencioso Administrativa, de conformidad con el artículo 17 de la Ley núm. 41-08, de Función Pública.
