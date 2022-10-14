@@ -1,0 +1,1 @@
+ARTÍCULO 71. Evaluación del personal en período de prueba. El personal que ingresa sujeto a período de prueba será evaluado y calificado al finalizar el mismo. La calificación obtenida será presentada por el supervisor del nuevo servidor al gerente de Recursos Humanos. Del resultado de esta evaluación dependerá el nombramiento o no del evaluado en el puesto.
