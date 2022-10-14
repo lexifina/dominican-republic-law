@@ -1,0 +1,1 @@
+ARTÍCULO 86. Seguridad y riesgo laboral. La Dirección General de Impuestos Internos adoptará un Sistema de Seguridad y Riesgo Laboral observando las disposiciones contenidas en el nuevo Sistema de Seguridad Social establecido por la Ley núm. 87-01.

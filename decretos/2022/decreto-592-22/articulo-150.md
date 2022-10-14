@@ -1,0 +1,1 @@
+ARTÍCULO 150. Responsabilidad del Sistema de Capacitación, Formación y Desarrollo del Personal. La articulación del Subsistema de Capacitación, Formación y Desarrollo es responsabilidad de la Gerencia de Recursos Humanos y compromiso de todas las instancias de la DGA.
