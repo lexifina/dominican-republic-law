@@ -1,0 +1,1 @@
+ARTÍCULO 194. Acerca de las infracciones disciplinarias. Con el propósito de prevenir y corregir conductas inadecuadas por parte de los servidores públicos de la Dirección General de Aduanas (DGA), así como contrarrestar acciones que laceren las buenas costumbres y la imagen institucional, se aplicará el régimen disciplinario establecido en la Ley de Función Pública.
