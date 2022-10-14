@@ -1,0 +1,1 @@
+ARTÍCULO 54. Capacitación. Los servidores de la Dirección General de Impuestos Internos tendrán derecho a recibir la capacitación que les permita elevar sus competencias y desarrollar sus funciones con mayor eficiencia.
