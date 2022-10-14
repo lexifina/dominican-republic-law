@@ -1,0 +1,1 @@
+ARTICULO 7. La Dirección General de Jubilaciones y Pensiones a Cargo del Estado, tendrá un plazo de tres (3) meses para hacer efectivo el pago de las pensiones, a partir de la fecha que el interesado haya tramitado su solicitud de inclusión a la nómina de pensionados. El pago de la pensión se considerará efectivo y con derecho a pago retroactivo luego de cumplido dicho plazo.
