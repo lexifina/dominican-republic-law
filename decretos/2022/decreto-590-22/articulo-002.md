@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Parque de Zona Franca Port Cabo Rojo, funcionará en una (1) porción de terreno con un área de ciento veinte mil seiscientos veintiún punto noventa y un metros cuadrados (120,621.91 m2), ubicada en el puerto Cabo Rojo, provincia Pedernales, República Dominicana.
