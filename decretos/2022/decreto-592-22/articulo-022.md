@@ -1,0 +1,1 @@
+ARTÍCULO 22. Para participar en las pruebas de selección de personal de la Dirección General de Impuestos Internos, los aspirantes deben reunir los requisitos generales de ingreso establecidos en el artículo 25 del presente Reglamento.

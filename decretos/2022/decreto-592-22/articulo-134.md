@@ -1,0 +1,1 @@
+ARTÍCULO 134. Salario. El salario se refiere al sueldo o remuneración que se paga al personal de la institución por el trabajo realizado. Se acreditará los días veinticinco (25) de cada mes. En caso de que dicha fecha sea fin de semana o día feriado, el pago se realizará el día laborable próximo anterior al mismo.
