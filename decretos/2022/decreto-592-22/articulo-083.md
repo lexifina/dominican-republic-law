@@ -1,0 +1,1 @@
+ARTÍCULO 83. El servidor de la Dirección General de Impuestos Internos beneficiado con una beca está obligado a aprobar los estudios cursados. De lo contrario deberá rembolsar a la institución la mitad (50 %) del total de valores, beneficios y otros gastos en que haya incurrido la institución como efecto de la beca.
