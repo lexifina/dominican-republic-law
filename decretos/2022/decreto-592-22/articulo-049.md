@@ -1,0 +1,1 @@
+ARTÍCULO 49. Solicitudes de licencia. Las solicitudes de licencia por cualquier motivo deberán ser formuladas por escrito, excepto las que se otorgan por enfermedad, accidente, embarazo y paternidad, para las cuales es suficiente con la presentación del certificado médico.
