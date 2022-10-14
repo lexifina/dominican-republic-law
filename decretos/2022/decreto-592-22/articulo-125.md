@@ -1,0 +1,3 @@
+ARTÍCULO 125. Clasificación de cargos. Los cargos de la Dirección General de Aduanas serán clasificados en función de las tareas que les son propias, de la naturaleza del trabajo, de la complejidad y responsabilidad que envuelven, del alcance de las labores, en función de la supervisión y de cualquier otro criterio de relevancia.
+
+PÁRRAFO. Cuando se produzcan cambios en la naturaleza y contenido del cargo, se harán las reclasificaciones que sean necesarias en el manual elaborado al efecto, informando con suficiente antelación al servidor público con la finalidad de que se adecúen a los nuevos requerimientos en virtud de la reclasificación realizada.

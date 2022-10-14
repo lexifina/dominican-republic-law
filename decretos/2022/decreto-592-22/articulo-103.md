@@ -1,0 +1,7 @@
+ARTÍCULO 103. Sistema de Carrera. Se instituye en la Dirección General de Aduanas (DGA) un Sistema de Carrera, el cual procurará la profesionalización de los servidores que en ella laboran, siendo este un sistema técnico que constituye la base de la administración de personal que permita la igualdad de oportunidades para el ingreso, posibilite la permanencia, ascenso y promoción en los cargos de trabajo, regule los mecanismos de retiro, así como también promueva la capacitación y desarrollo de los empleados de carrera con base en el desempeño profesional.
+
+PÁRRAFO. El sistema de Carrera Especial de la Dirección General de Aduanas (DGA) se dividirá en los siguientes componentes:
+
+1) Carrera Administrativa. Comprenderá todos los cargos de trabajo que por la naturaleza de sus funciones sirvan como soporte y apoyo a las labores en materia administrativa de la institución. Las áreas dentro de las cuales los puestos de trabajo podrán estar adscritos a esta carrera son todos los puestos de trabajo que realizan funciones de apoyo directo a los procesos sustantivos o misionales.
+
+2) Carrera Aduanera. Comprenderá todos los cargos de trabajo cuyas funciones estén directamente relacionadas a las labores en materia aduanera. Las áreas dentro de las cuales los cargos podrán estar adscritos a esta carrera son aquellas identificadas y descritas en el Manual de Descripción de Cargos o incorporadas al Sistema de Carrera por el Comité de Gestión Humana.

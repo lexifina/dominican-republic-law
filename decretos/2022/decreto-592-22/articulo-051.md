@@ -1,0 +1,1 @@
+ARTÍCULO 51. Cuando las autoridades de la Dirección General de Impuestos Internos tuvieren dudas sobre la veracidad de los motivos que avalen las solicitudes de licencia, podrán realizar las investigaciones que entiendan pertinentes, de conformidad con la ley.
