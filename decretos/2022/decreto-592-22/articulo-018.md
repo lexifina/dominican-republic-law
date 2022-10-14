@@ -1,0 +1,3 @@
+ARTÍCULO 18. Planificación operativa de Recursos Humanos. La Gerencia de Recursos Humanos y la Gerencia de Finanzas elaborarán anualmente el Plan de Recursos Humanos de la Dirección General de Impuestos Internos, en el cual se harán las previsiones presupuestarias correspondientes a nuevo personal, reajuste salarial, ascensos, promociones, pago de vacaciones, salario de navidad, jubilaciones y pensiones, capacitación y cualquiera otro factor que se establezca en las normas de la entidad.
+
+PÁRRAFO. Previo a la planificación, la Gerencia de Recursos Humanos hará las evaluaciones correspondientes sobre la necesidad de personal de la institución.
