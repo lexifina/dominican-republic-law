@@ -1,0 +1,3 @@
+ARTÍCULO 205. Recursos administrativos. El servidor de la Dirección de General de Aduanas que se sienta perjudicado por una decisión de vías de hecho o administrativa emanada de algún funcionario de la institución, incluyendo al director general, tiene el derecho de interponer el recurso de reconsideración o recurso jerárquico, con el objetivo de revisar la decisión que le ha provocado una afectación, y procurar la revocación del acto administrativo. Estos recursos se interpondrán de conformidad a lo previsto en la Ley núm. 107-13, sobre los Derechos de las Personas y sus Relaciones con la Administración Pública.
+
+- 116 -
