@@ -1,0 +1,1 @@
+ARTÍCULO 102. Sistema Técnico de Gestión de Recursos Humanos. Para que la Dirección General de Aduanas (DGA) pueda desarrollar eficazmente sus atribuciones, se establece un Sistema Técnico de Gestión de Recursos Humanos basado en las reglas, principios y mandatos éticos establecidos en el presente Reglamento y demás normas aplicables a la institución.
