@@ -1,0 +1,1 @@
+ARTÍCULO 62. Con el propósito de que las actuaciones de los funcionarios y servidores de la Dirección General de Impuestos Internos se enmarquen en los cánones de la ética y la moral, así como de los excelsos valores de la sociedad dominicana, en la entidad regirán los deberes, prohibiciones e incompatibilidades que a continuación se disponen.
