@@ -1,0 +1,1 @@
+ARTÍCULO 37. Retribución. La Dirección General de Impuestos Internos aprobará un subsistema uniforme y equitativo de remuneración para su personal, tomando como referencia, la clasificación del puesto, los indicadores económicos oficiales, encuestas u otros estudios que reflejen la realidad del mercado laboral en el país, así como la calidad y tipo de trabajo.

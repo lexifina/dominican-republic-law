@@ -1,0 +1,1 @@
+ARTÍCULO 15. Estabilidad. Los servidores de la Dirección General de Impuestos Internos pertenecientes al Sistema de Carrera gozarán de estabilidad en el desempeño de sus funciones. No obstante, podrán ser destituidos, de conformidad con lo establecido en el artículo 94 de la Ley núm. 41-08.

@@ -1,0 +1,1 @@
+ARTÍCULO 141. Transporte al personal. La DGA podrá ofrecer al personal el servicio de transporte matutino hacia sus principales oficinas, incluyendo cuando el empleado labore después de las 7:00 p.m., en las oficinas centrales.
