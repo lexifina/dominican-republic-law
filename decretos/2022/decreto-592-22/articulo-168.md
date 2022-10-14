@@ -1,0 +1,1 @@
+ARTÍCULO 168. Revisión de calificaciones. Los servidores públicos podrán solicitar ante el Comité de Gestión Humana la revisión de las calificaciones de su evaluación, dentro de un plazo de cinco (5) días hábiles contados a partir de la entrega de su resultado. A pena de inadmisibilidad, dicha reclamación deberá estar fundamentada en medios de inconformidad objetivos.
