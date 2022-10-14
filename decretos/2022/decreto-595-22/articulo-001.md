@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. Se crea la Comisión de Fomento al Ordenamiento Territorial, Planificación y Desarrollo Sostenible de la Provincia de Santo Domingo para la elaboración de la Estrategia Provincial de Ordenamiento Territorial, Planificación y Desarrollo Sostenible, denominada “Iniciativa Santo Domingo 2050”.
