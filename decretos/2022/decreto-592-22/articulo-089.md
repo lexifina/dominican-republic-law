@@ -1,0 +1,1 @@
+ARTÍCULO 89. El Consejo de Dirección de la Dirección General de Impuestos Internos tendrá facultad para emitir instructivos procedimentales sobre todos los aspectos contenidos en el presente Reglamento.
