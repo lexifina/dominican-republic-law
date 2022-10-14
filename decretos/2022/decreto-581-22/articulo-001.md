@@ -1,0 +1,13 @@
+ARTICULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Héctor Pujols Guerrero, alias “Luis Rodríguez Luna”, por motivo de los cargos que se le imputan en el caso núm.20-cr-10214-ADB (también referido como caso núm. l:20-cr-10214-ADB y caso núm. 20-cr-10214), presentada el 29 de septiembre de 2020 en la Corte de Distrito de Los Estados Unidos para el Distrito de Massachusetts, por las siguientes infracciones:
+
+Cargo 1: Asociación delictuosa para distribuir y poseer con la intención distribuir 400 gramos o más de una mezcla y sustancia que contenga una cantidad detectable de N-fenilo- N-[l-(2-fenilctilo)-4 piperidinilo] propenamida, también conocido como fentanilo, y 100 gramos o más de una mezcla y sustancia que contenga una cantidad detectable de heroína, en violación del Título 21, Código de los Estados Unidos, secciones 846, 841 (a)(l) 841 (b) (1)(A) (Vi), y 841 (b) (1)(B)(1).
+
+Cargos 2 y 3: Dirigir e intentar dirigir una transacción financiera, a saber, la entrega y la transferencia en su mayoría en moneda de Estados Unidos en la cantidad aproximada de $50.000, sabiendo que la propiedad involucrada en dicha transacción representaba las ganancias de alguna forma de una actividad ilícita, y la cual de hecho involucró las ganancias de actividad ilícita específica, sabiendo que la transacción fue diseñada, en todo o en parte, para ocultar y disfrazar la naturaleza, ubicación, fuente, propiedad y control de las ganancias de la actividad ilícita específica, todo en violación del Título 18, Código de los Estados Unidos. secciones 1956(a)(l) (B)(i).
+
+Cargo 5: Como extranjero y habiendo sido excluido, removido y deportado de los Estados Unidos en o alrededor del 7 de enero de 2015, haber sido encontrado en los Estados Unidos sin haber recibido el consentimiento expreso del Secretario de Estado de Seguridad Nacional para reaplicar a una admisión a los Estados Unidos, en violación del Título 8, Código de los Estados Unidos, secciones 1326(a), 1326(b)(2), y Título 6, Código de los Estados Unidos, secciones 202(3), 202(4), y 557.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Héctor Pujols Guerrero, alias “Luis Rodríguez Luna”, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se
+
+- 19 -
+
+le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
