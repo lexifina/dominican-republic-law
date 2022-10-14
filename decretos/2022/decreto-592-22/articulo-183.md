@@ -1,0 +1,1 @@
+ARTÍCULO 183. Permisos. Se entiende por permiso la autorización dada a un servidor público por una autoridad competente, conforme a las disposiciones de la ley y el presente Reglamento, dispensándole de asistir al trabajo durante un período de hasta tres (3) días laborables.
