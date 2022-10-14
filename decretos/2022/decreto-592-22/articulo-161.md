@@ -1,0 +1,1 @@
+ARTÍCULO 161. Período de permanencia en la institución. Todo servidor aduanero beneficiado con una beca de estudio, investigación o de observación, estará en la obligación de prestar servicios al organismo al cual pertenece por un lapso igual al doble del período cubierto por dicha beca.
