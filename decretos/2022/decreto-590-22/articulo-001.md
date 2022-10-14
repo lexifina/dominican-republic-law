@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque de zonas francas que se denominará Parque de Zona Franca Port Cabo Rojo, bajo la administración técnica y operativa de la compañía ITM RED PORT INVESTMENTS, S.R.L., el cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, del 1 5 de enero de 1990, sobre Zonas Francas de Exportación.
