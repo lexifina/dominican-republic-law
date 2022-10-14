@@ -1,0 +1,1 @@
+ARTÍCULO 154. Capacitación inicial introductoria del personal de nuevo ingreso. Al ingresar a la Dirección General de Aduanas, el servidor deberá recibir una capacitación inicial inductora sobre el funcionamiento interno de la institución.

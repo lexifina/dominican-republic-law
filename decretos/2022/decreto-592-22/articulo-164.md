@@ -1,0 +1,1 @@
+ARTÍCULO 164. La evaluación del desempeño se convertirá en una de las herramientas principales para la toma de decisiones sobre aspectos, tales como ascenso, promociones, traslados, aumentos de sueldo, referencias, bonos, licencias para estudio, así como para cualquier otra acción de recursos humanos.

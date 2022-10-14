@@ -1,0 +1,1 @@
+ARTÍCULO 88. Luego de aprobados los referidos manuales, y una vez sean puestos en funcionamiento, su revisión corresponderá a la Gerencia de Recursos Humanos, la cual someterá al Consejo de Dirección los cambios pertinentes para que este, a su vez, los someta al Consejo Superior de Administración Tributaria para fines de aprobación.

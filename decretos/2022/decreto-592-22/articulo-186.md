@@ -1,0 +1,1 @@
+ARTÍCULO 186. Los funcionarios a nivel de dirección o de superior jerarquía que se propongan viajar a otro país, deberán obtener autorización previa del director general, salvo cuando estén de vacaciones.
