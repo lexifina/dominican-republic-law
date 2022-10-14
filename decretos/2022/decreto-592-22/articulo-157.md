@@ -1,0 +1,3 @@
+ARTÍCULO 157. Planes de subvención educativa universitaria. Los servidores públicos de la DGA que posean mínimo un (1) año laborando en la institución, podrán ser beneficiados de los planes de subvención educativa universitaria, a los fines de fortalecer sus competencias y el desarrollo de los integrantes de la institución, mediante su participación en programas a nivel de grado o postgrado ofrecidos por universidades nacionales o internacionales.
+
+PÁRRAFO. El servidor de la DGA beneficiado con un plan de subvención educativa está obligado a aprobar los estudios cursados. De lo contrario, deberá rembolsar a la institución la mitad (50 %) del total de valores, beneficios y otros gastos en que haya incurrido la misma como efecto de la aludida subvención.
