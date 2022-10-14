@@ -1,0 +1,1 @@
+ARTÍCULO 32. Tanto los nombramientos temporales y definitivos, como los contratos, deberán ser registrados debidamente en la Gerencia de Finanzas y en la Gerencia de Recursos Humanos de la institución.
