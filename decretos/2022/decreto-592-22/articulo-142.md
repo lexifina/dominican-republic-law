@@ -1,0 +1,1 @@
+ARTÍCULO 142. Uniformes. La institución dotará de uniformes al personal técnico que por la naturaleza de sus funciones lo requiera, así como a mensajeros, celadores, servicio al contribuyente, conserjes, choferes, empleados de mayordomía, mantenimiento y de seguridad, entre otros.

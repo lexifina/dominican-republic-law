@@ -1,0 +1,1 @@
+ARTÍCULO 177. De las licencias. La licencia es la dispensa oficial que se le hace a un servidor de la Dirección General de Aduanas, que lo exonera de asistir a su trabajo por un período que excede los tres (3) días laborables, cuando haya justo motivo para ello. Esta puede ser con disfrute o sin disfrute de salario.
