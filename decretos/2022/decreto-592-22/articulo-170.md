@@ -1,0 +1,1 @@
+ARTÍCULO 170. Evaluación de la persona en período de prueba. El personal que ingresó sujeto a un período de prueba será evaluado y calificado al finalizar el mismo. La calificación obtenida será presentada por el supervisor del nuevo servidor al Gerente de Recurso Humanos. Del resultado de esta evaluación dependerá el nombramiento o no del evaluado en el cargo.
