@@ -1,0 +1,1 @@
+Artículo 7. Se otorga un plazo máximo de cuatro (4) meses para que sea emitida la Política Nacional sobre Compras Verdes, elaboración de la cual quedará a cargo el Ministerio de Medio Ambiente y Recursos Naturales y la Dirección General de Contrataciones Públicas con el visto bueno del Gabinete de Compras Sostenibles e Inclusivas, dispuesto por el presente decreto.
