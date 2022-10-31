@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se instruye a las instituciones públicas adquirir productos agrícolas crudos, priorizando en las compras por debajo del umbral, a los pequeños agricultores familiares y asociaciones o cooperativas integradas por estos, considerando que el volumen de cosecha de estos agricultores no es competitivo en los procedimientos de gran escala.
+
+PÁRRAFO: Se instruye para las contrataciones públicas priorizar a los agricultores familiares que se encuentren en situación de pobreza, conforme los datos del Sistema Único de Beneficiarios (SIUBEN), o que formen parte del programa SUPÉRATE, así como los que hayan sido favorecidos por programas de apoyo económico para realizar inversiones o mejoras en sus cultivos por parte del Gobierno dominicano.
