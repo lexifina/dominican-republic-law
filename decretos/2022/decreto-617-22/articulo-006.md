@@ -1,0 +1,1 @@
+Artículo 6. Se instruye al Ministerio de Medio Ambiente y Recursos Naturales y a la Dirección General de Contrataciones Públicas para que procedan a la elaboración de una Resolución de Política Nacional sobre Compras Verdes que fomente en las instituciones públicas la adquisición de bienes, servicios y obras de menor impacto medioambiental y mayor obtención de valor por dinero.
