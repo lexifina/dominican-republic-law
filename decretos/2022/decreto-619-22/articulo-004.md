@@ -1,0 +1,1 @@
+ARTÍCULO 4. De conformidad con las operaciones y actividades especificadas en este decreto, la terminal marítimo-portuaria "'Manzanillo Energy’' deberá ser considerada, en lo adelante, como Zona Primaria Aduanera, bajo el régimen de supervisión y fiscalización que, al efecto, determine la Dirección General de Aduanas.
