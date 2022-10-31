@@ -1,0 +1,1 @@
+Artículo 2: Se instruye a la Dirección General de Compras y Contrataciones Públicas a incluir en sus planes de capacitación presencial y virtual, formaciones sobre compras públicas sostenibles e inclusivas para los funcionarios, que tienen a su cargo la ejecución y seguimiento de las compras públicas, así como para los proveedores de los distintos sectores productivos.
