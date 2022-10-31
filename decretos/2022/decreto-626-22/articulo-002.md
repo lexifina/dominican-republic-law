@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantiene la vigencia del artículo 2 del Decreto núm. 679-20 del 27 de noviembre de 2020 que nombra a la señora Ligia Amada Melo representante de los expresidentes del CONES o exministros de Educación Superior, Ciencia y Tecnología (MESCYT).
