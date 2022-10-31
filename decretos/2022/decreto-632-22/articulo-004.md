@@ -1,0 +1,1 @@
+Artículo 4. Queda modificado el artículo 5 del Decreto núm. 303-05, del 7 de mayo de 2005, modificado mediante el artículo 26 del Decreto núm. 722-09, del 29 de septiembre de 2009, para que en lo adelante diga y disponga lo siguiente:
