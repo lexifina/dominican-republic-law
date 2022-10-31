@@ -1,0 +1,1 @@
+ARTÍCULO 8. Se instruye al Ministerio de Agricultura a incluir a la Dirección de Contrataciones Públicas en el Consejo Consultivo de la Agricultura Familiar, a los fines de que pueda articular acciones y velar el cumplimiento de las mismas respecto a las compras públicas a la agricultura familiar.
