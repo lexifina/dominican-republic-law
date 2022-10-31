@@ -1,0 +1,3 @@
+Artículo 2. Se modifican el numeral 4 del artículo 1 del Decreto núm. 295-04, del 5 de abril de 2004, y el artículo 3 del Decreto núm. 534-22, del 13 de septiembre de 2022, para que se lea y rija de la manera siguiente:
+
+Cooperativa de Ahorro, Crédito y Servicios Múltiples de Comerciantes y Productores de los Mercados de Santo Domingo (COOPMERSA), con su domicilio en las instalaciones del Merca Santo Domingo, km. 22 de la Autopista Juan Pablo Duarte, distrito municipal La Guáyiga, Santo Domingo Oeste, provincia Santo Domingo, República Dominicana, cuyos estatutos fueron aprobados en la asamblea general extraordinaria celebrada el 10 de octubre de 2021.
