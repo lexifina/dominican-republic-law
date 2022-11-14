@@ -1,0 +1,3 @@
+ARTÍCULO 20. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Maximina Veloz Ramírez, titular de la cédula de identidad y electoral núm. 017-0007306-5, por la suma de seiscientos doce mil ciento cincuenta y tres pesos dominicanos con 00/100 (RD$612,153.00), el solar núm. 209752250001, manzana catastral núm. 34, D. C. núm. 01, con designación municipal de solar núm. 2, manzana núm. 34, con una extensión superficial de trescientos sesenta punto cero nueve metros cuadrados (360.09 m2), ubicado en el centro del municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, S. núm. 201100527-1-2. 2. Al sur, S. núm. 4. 3. Al este, calle Duarte. 4. Al oeste, S. núm. 6.
