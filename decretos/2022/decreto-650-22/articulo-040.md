@@ -1,0 +1,3 @@
+ARTÍCULO 40. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Nidia Altagracia Torres Guzmán, titular de la cédula de identidad y electoral núm. 031-0403462-8, por la suma de ochenta mil doscientos veinticuatro pesos dominicanos con 00/100 (RD$80,224.00), el solar municipal núm. 64, manzana municipal núm. 38 de la parcela catastral núm. 154-A, D.C. núm. 06, con una extensión superficial de cien punto veintiocho metros cuadrados (100.28 m2), ubicado en el sector Francis Caamaño, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle núm. 16. 2. Al sur, solares municipales números 31 y 34. 3. Al este, solar municipal núm. 65. 4. Al oeste, solar municipal núm. 63.
