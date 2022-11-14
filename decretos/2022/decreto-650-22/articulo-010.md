@@ -1,0 +1,3 @@
+ARTÍCULO 10. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Yobania Altagracia de Jesús Núñez Madera, titular de la cédula de identidad y electoral núm. 031-0016008-8, por la suma de ciento treinta y dos mil seiscientos sesenta y cuatro pesos dominicanos con 00/100 (RD$132,664.00), el solar municipal núm. 31, manzana municipal núm. 15, parcela catastral núm. 129-A, D.C. núm. 06, con una extensión superficial de ciento ochenta y nueve punto cincuenta y dos metros cuadrados (189.52 m2), ubicado en el sector Manolo Tavárez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 12. 2. Al sur, calle núm. 2. 3. Al este, solar núm. 30. 4. Al oeste, solar núm. 32.
