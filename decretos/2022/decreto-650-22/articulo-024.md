@@ -1,0 +1,3 @@
+ARTÍCULO 24. Se autoriza al Ayuntamiento del municipio de Santa Cruz de El Seibo, provincia El Seibo, a vender a Ernesto Adán Moreno Altagracia, titular de la cédula de identidad y electoral núm. 001-0534898-1, por la suma de seiscientos veinticinco mil pesos dominicanos con 00/00 (RD$625,000.00), el solar núm. 5, manzana catastral núm. 93, D. C. núm. 1, identificado con la matrícula núm. 3000524284, con una extensión superficial de doscientos cincuenta metros cuadrados (250.00 m2), ubicado en el sector Los Hoyitos, municipio Santa Cruz de El Seibo, provincia El Seibo, con los siguientes linderos:
+
+1. Al norte, calle Nuestra Señora del Rosario. 2. Al sur, Cholola Taváres. 3. Al este, calle Julio Damasi. 4. Al oeste, José Guerrero.
