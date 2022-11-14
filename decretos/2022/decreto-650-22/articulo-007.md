@@ -1,0 +1,3 @@
+ARTÍCULO 7. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Andrea Rodríguez, titular del pasaporte estadounidense núm. 523398520, por la suma de cuarenta y ocho mil ochocientos cuatro pesos dominicanos con 00/100 (RD$48,804.00), el solar municipal núm. 6, manzana núm. 49, parcela catastral núm. 129-A, D.C. núm. 06, con una extensión superficial de sesenta y nueve punto setenta y dos metros cuadrados (69.72 m2), ubicado en la calle 13, entre la calle Proyecto y calle 0 del sector Manolo Tavárez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 5. 2. Al sur, solar núm. 7. 3. Al este, solar núm. 13. 4. Al oeste, solar núm. 19.

@@ -1,0 +1,3 @@
+ARTÍCULO 18. Se autoriza al Ayuntamiento del municipio Baní, provincia Peravia, a vender a Héctor Manuel Arismendy Cabrera, titular de la cédula de identidad y electoral núm. 001-1273089-0, por la suma de cuatro millones ciento sesenta y ocho mil pesos dominicanos con 00/100 (RD$4,168,000.00), el solar dentro del ámbito de la parcela catastral núm. 976 (parte), D. C. núm. 5, con designación municipal de solar núm. 210-A, con una extensión superficial de ochocientos treinta y tres punto sesenta metros cuadrados (833.60 m2), ubicado en la carretera Las Calderas-Salinas, municipio Baní, provincia Peravia, con los siguientes linderos:
+
+1. Al norte, resto de la parcela. 2. Al sur, carretera Las Calderas. 3. Al este, solar núm. 210. 4. Al oeste, solar núm. 210.
