@@ -1,0 +1,3 @@
+ARTICULO 4. La expulsión de estas personas deberá ser notificada al consulado correspondiente a través del Ministerio de Relaciones Exteriores.
+
+PARRAFO. Se dispone que el Ministerio de Relaciones Exteriores instruya a los consulados de la República Dominicana establecidos en los países de origen de los ciudadanos extranjeros que incurran en la violación de la ley que señala el presente decreto, a establecer un registro particular, con el propósito de que estos ciudadanos no puedan optar jamás por ningún tipo de visado o permiso de entrada al territorio de la República Dominicana, así sea en calidad de turista o de residente.
