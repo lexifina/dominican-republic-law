@@ -1,0 +1,3 @@
+ARTÍCULO 28. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Marydalia Martínez López, titular de la cédula de identidad y electoral núm. 031-0432026-6, por la suma de noventa y tres mil quinientos veinte pesos dominicanos con 00/100 (RD$93,520.00), el solar municipal núm. 13, manzana municipal núm. 3, de la parcela catastral núm. 154-A, D.C. núm. 6, con una extensión superficial de noventa y tres metros cuadrados punto cincuenta y dos decímetros (93.52 m2), ubicado en el sector Gregorio Luperón, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 12. 2. Al sur, solar núm. 14. 3. Al este, calle núm. 6. 4. Al oeste, solar núm. 44.
