@@ -1,0 +1,3 @@
+Artículo 19 Solución de controversias
+
+Toda controversia en que intervengan dos o más Miembros relativa a la interpretación o aplicación del presente Estatuto que no se solucione mediante negociaciones entre las partes interesadas o, de ser necesario, merced a los buenos oficios de la Junta, se someterá, a petición de las partes en controversia, a cualesquiera de los medios de solución pacífica de controversias previstos en la Carta de las Naciones Unidas dentro de los tres meses siguientes a la fecha en que la Junta declare que la controversia no puede solucionarse por conducto de sus buenos oficios.
