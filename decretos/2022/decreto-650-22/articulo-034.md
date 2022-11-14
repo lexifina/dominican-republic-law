@@ -1,0 +1,3 @@
+ARTÍCULO 34. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Vinicio Torres Hernández, titular de la cédula de identidad y electoral núm. 031-0323104-3, por la suma de un millón trescientos quince mil cien mil pesos dominicanos con 00/100 (RD$1,315,100.00), el solar municipal núm. 1-A, manzana municipal núm. 7 de la parcela catastral núm. 6-B-45, D.C. núm. 08, con una extensión superficial de seiscientos cincuenta y siete metros cuadrados punto cincuenta y cinco decímetros (657.55 m2), ubicado en el sector Hoya del Caimito, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle 1ra. 2. Al sur, calle 19-B. 3. Al este, solar núm. 1-B. 4. Al oeste, calle Primera.
