@@ -1,0 +1,3 @@
+ARTÍCULO 5. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Mayra Genara Jiménez Reyes, titular de la cédula de identidad y electoral núm. 031-0442432-4, por la suma de ciento veintisiete mil treinta pesos dominicanos con 00/100 (RD$127,030.00), el solar municipal núm. 19, manzana núm. 8, parcela catastral núm. 1, porción B, D.C. núm. 01, con una extensión superficial de ciento veintisiete punto cero tres metros cuadrados (127.03 m2), ubicado en el sector Ensanche Bolívar, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle Amado Fco. Bidó. 2. Al sur, solar núm. 5. 3. Al este, solares números 2 y 20. 4. Al oeste, solar núm. 8.
