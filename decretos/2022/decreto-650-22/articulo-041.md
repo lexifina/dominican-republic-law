@@ -1,0 +1,3 @@
+ARTÍCULO 41. Se autoriza al Ayuntamiento del municipio Esperanza, provincia Valverde, a vender a José Luis Almánzar Pérez, titular de la cédula de identidad y electoral núm. 0330007055-8, por la suma de seiscientos noventa y dos mil quinientos ochenta pesos dominicanos con 00/100 (RD$692,580.00), el solar ubicado dentro del ámbito de la parcela catastral núm. 89-F-1, D.C. núm. 4, con una extensión superficial de cuatrocientos sesenta y un punto setenta y dos metros cuadrados (461.72 m2), ubicado en el barrio Sur, municipio Esperanza, provincia Valverde, con los siguientes linderos:
+
+1. Al norte, Sr. Humberto Minier. 2. Al sur, Sra. Minerva Cabrera. 3. Al este, calle Juana Saltitopa. 4. Al oeste, Julio Rodríguez y Bertico Madera.
