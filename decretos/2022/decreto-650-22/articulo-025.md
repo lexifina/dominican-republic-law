@@ -1,0 +1,3 @@
+ARTÍCULO 25. Se autoriza al Ayuntamiento del municipio de Dajabón, provincia Dajabón, a vender a Milagros de Jesús Martínez Jiménez, titular de la cédula de identidad y electoral núm. 044-0012767-8, por la suma de quinientos ochenta y cinco mil ciento cuarenta y seis pesos dominicanos con 50/100 (RD$585,146.50), el solar núm. 14, manzana catastral núm. 23, del D. C. núm. 01, matrícula núm. 1300005811, con un área superficial de doscientos veinte punto ochenta y un metros cuadrados (220.81 m2), municipio Dajabón, provincia Dajabón, con los siguientes linderos:
+
+1. Al norte, Sr. Derminio Fernández. 2. Al sur, Sr. Juan Baldayaque. 3. Al este, Sra. Felicia Campusano. 4. Al oeste, calle Sánchez.
