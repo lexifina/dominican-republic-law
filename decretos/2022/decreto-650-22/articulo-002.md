@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Silvia Ramona López L. de Valdez, titular de la cédula de identidad y electoral núm. 031-0103997-6, por la suma de un millón cuatrocientos tres mil ochocientos cuarenta pesos dominicanos con 00/100 (RD$1,403,840.00), el solar municipal núm. 897-A-2-Q-3, manzana municipal núm. 43 de la parcela catastral núm. 1-Prov-A Porción F, D.C. núm. 01, con una extensión superficial de ciento setenta y cinco punto cuarenta y ocho metros cuadrados (175.48 m2), municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, 897-A-2-Q-4. 2. Al sur, 897-A-1. 3. Al este, solar núm. 987-A-2-Q-2. 4. Al oeste, calle Constanza.
