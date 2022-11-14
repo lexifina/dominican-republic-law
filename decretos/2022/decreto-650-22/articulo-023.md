@@ -1,0 +1,3 @@
+ARTÍCULO 23. Se autoriza al Ayuntamiento del municipio Higüey, provincia La Altagracia, a vender a Ana Cecilia Brito González, titular de la cédula de identidad y electoral núm. 028-0007407-8, por la suma de un millón ciento noventa y ocho mil setecientos cincuenta pesos dominicanos con 00/100 (RD$1,198,750.00), el solar dentro del ámbito de los solares catastrales números 2 (parte), 6 (parte) y 7 (parte), manzana catastral núm. 130, D. C. núm. 01, con una extensión superficial de doscientos setenta y cuatro metros cuadrados (274.00 m2), ubicado en el sector Enriquillo, municipio Higüey, provincia La Altagracia, con los siguientes linderos:
+
+1. Al norte, Sra. Delia López. 2. Al sur, solar núm. 7 (resto). 3. Al este, calle Colón. 4. Al oeste, solar núm. 2 (resto).
