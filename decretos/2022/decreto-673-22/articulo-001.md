@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 3 del Decreto núm. 595-22, del 14 de octubre de 2022. que crea la Comisión de Fomento al Ordenamiento Territorial, Planificación y Desarrollo Sostenible de la Provincia de Santo Domingo, con el único propósito de agregar al Ministerio de Cultura como parte de los miembros del referido órgano.
