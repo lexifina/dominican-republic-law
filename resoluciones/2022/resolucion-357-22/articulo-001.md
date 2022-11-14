@@ -1,0 +1,3 @@
+ARTICULO 1
+
+Los familiares dependientes del personal diplomático, consular, administrativo y técnico de las Misiones Diplomáticas y Consular de la República Dominicana en Colombia y de Colombia en la República Dominicana, quedan autorizados para ejercer actividades remuneradas en el Estado receptor, en las mismas condiciones que los nacionales de dicho Estado, una vez obtenida la autorización correspondiente de conformidad con lo dispuesto en este Acuerdo. Este beneficio se extenderá igualmente a los familiares dependientes de nacionales dominicanos o colombianos acreditados ante Organizaciones Internacionales con sede en cualquiera de los países.
