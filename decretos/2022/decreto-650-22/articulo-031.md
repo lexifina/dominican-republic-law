@@ -1,0 +1,3 @@
+ARTÍCULO 31. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Ponciano Antonio Alfonso Rodríguez, titular de la cédula de identidad y electoral núm. 031-0393419-0, por la suma de doscientos veintitrés mil seiscientos cincuenta pesos dominicanos con 00/100 (RD$223,650.00), el solar municipal núm. 1, manzana municipal núm. 60, de la parcela catastral núm. 56, D.C. núm. 08, con una extensión superficial de ciento cuarenta y nueve metros cuadrados punto diez decímetros (149.10 m2), ubicado en el sector Los Héroes, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle núm. 1. 2. Al sur, solar municipal núm. 2. 3. Al este, solar municipio núm. 5. 4. Al oeste, calle núm. 6.
