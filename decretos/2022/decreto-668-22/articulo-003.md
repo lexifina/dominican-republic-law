@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye al director general de Migración a que, en los casos en que se compruebe que ciudadanos extranjeros hayan incurrido en el ilícito señalado en el artículo 2 del presente decreto, ejecute su expulsión del país. Asimismo, a impedir de manera definitiva a personas en estas circunstancias ingresar nuevamente a territorio nacional.
