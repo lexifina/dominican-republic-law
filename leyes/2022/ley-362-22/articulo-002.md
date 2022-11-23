@@ -1,0 +1,1 @@
+Articulo 2.- Designación. Se designa con el nombre “Simón Alfonso Pemberton Swanson” la calle conocida actualmente con el nombre Recta Final desde la calle Pepillo Salcedo hasta la calle Licenciado Arturo Logroño, del ensanche La Fe, de la ciudad Santo Domingo de Guzmán, Distrito Nacional, República Dominicana.
