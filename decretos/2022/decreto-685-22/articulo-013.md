@@ -1,0 +1,1 @@
+Artículo 13. Reportes complementarios. Los entes y órganos de la Administración Pública deberán, inmediatamente reciban la información, efectuar los reportes adicionales o complementarios que permitan al CSIRT-RD actualizar la información sobre el incidente, en caso de que se descubriera información adicional o diferente a la declarada inicialmente.
