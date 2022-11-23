@@ -1,0 +1,1 @@
+Articulo 1.- Objeto. Esta ley tiene por objeto modificar el régimen de la acción penal, mediante la supresión del "robo sin violencia y sin armas" como hecho punible dependiente de instancia privada para que sea perseguible de oficio por parte del ministerio público, una vez tenga conocimiento, por cualquier vía, de su perpetración.
