@@ -1,0 +1,1 @@
+Articulo 1.- Objeto. Esta ley tiene por objeto honrar a Leida Santana Tiburcio, con la designación de su nombre al Centro Educativo Cerro Bohío, de la sección El Mamón, distrito municipal Yerba Buena, municipio Hato Mayor, provincia del mismo nombre.
