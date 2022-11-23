@@ -1,0 +1,1 @@
+Artículo 6. Gestión de riesgos cibernéticos. Los entes y órganos de la Administración Pública deberán tratar adecuadamente los riesgos cibernéticos en sus servicios, aplicaciones, sistemas de información e infraestructura tecnológica conforme las normas, estándares y políticas vigentes en la institución y en la Administración Pública.
