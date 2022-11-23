@@ -1,0 +1,1 @@
+Artículo 4. - Rotulación. El Ayuntamiento del Distrito Nacional queda encargado de realizar la rotulación de la calle “Simón Alfonso Pemberton Swanson”, en el ensanche La Fe, de la ciudad Santo Domingo de Guzmán, Distrito Nacional.
