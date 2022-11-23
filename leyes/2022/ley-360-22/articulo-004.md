@@ -1,0 +1,1 @@
+Articulo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre en bronce de Leida Santana Tiburcio en la parte frontal del edificio que aloja el centro educativo Cerro Bohío, de la sección El Mamón, distrito municipal Yerba Buena, municipio Hato Mayor, provincia del mismo nombre y una tarja identificativa con sus datos biográficos.
