@@ -1,0 +1,1 @@
+Artículo 16. Intercambio de información e inteligencia de amenazas. El CSIRT-RD deberá establecer los protocolos, mecanismos, interfaces y herramientas para facilitar el intercambio de información e inteligencia de amenazas cibernéticas, así como indicadores de compromiso a los entes y órganos de la Administración Pública con el propósito de fortalecer los controles internos.
