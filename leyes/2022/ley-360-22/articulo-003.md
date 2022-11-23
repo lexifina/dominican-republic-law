@@ -1,0 +1,1 @@
+Articulo 3.- Designación. Se designa con el nombre de Leida Santana Tiburcio al Centro Educativo Cerro Bohío, de la sección El Mamón, distrito municipal Yerba Buena, municipio Hato Mayor, provincia del mismo nombre.
