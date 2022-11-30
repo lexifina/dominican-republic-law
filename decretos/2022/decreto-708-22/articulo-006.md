@@ -1,0 +1,3 @@
+ARTÍCULO 6. Las iniciativas, productos y resultados que se deriven del Plan Sectorial de Reforma y Modernización de la Seguridad Ciudadana deberán insertarse en los planes y planificaciones de las instituciones del sector de la seguridad ciudadana.
+
+PÁRRAFO. El Ministerio de Administración Pública, el Ministerio de Hacienda y la Dirección General de Presupuesto deberán hacer los arreglos administrativos pertinentes para la ejecución de lo dispuesto en el presente decreto, particularmente en lo relativo a cambios y adecuaciones de estructuras orgánicas y de personal, así como para que en el presupuesto aprobado para el Ministerio de Interior y Policía se provean los recursos necesarios para ello.
