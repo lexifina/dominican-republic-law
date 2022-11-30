@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede la autorización al teniente de navío Rafael Antonio Pérez García, ARD, para que pueda aceptar y usar la insignia "Caballero de las Ciencias Médicas (Doctor Honoris Causa en Ciencias Médicas)”, otorgada por la Sociedad Internacional en Investigación, Salud, Desarrollo Empresarial y Tecnologías (SIISDET), de la ciudad de Santander, España.
