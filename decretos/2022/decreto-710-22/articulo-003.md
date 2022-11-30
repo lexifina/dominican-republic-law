@@ -1,0 +1,1 @@
+ARTÍCULO 3. Si los beneficiarios del presente decreto hubiesen cotizado en el Sistema de Capitalización Individual previsto por la Ley núm. 87-01, que crea el Sistema Dominicano de Seguridad Social, deberán agotar el proceso de traspaso de fondos del Sistema de Capitalización Individual al Sistema de Reparto.
