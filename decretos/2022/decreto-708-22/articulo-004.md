@@ -1,0 +1,1 @@
+ARTÍCULO 4. La Comisión para la Reforma y Modernización del sector de la Seguridad Ciudadana deberá presentar, en un plazo máximo de 90 días a partir de la publicación del presente decreto el Plan Sectorial de Reforma y Modernización de la Seguridad Ciudadana, el cual responda a los lineamientos del presente decreto.
