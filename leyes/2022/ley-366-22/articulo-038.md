@@ -1,0 +1,1 @@
+Artículo 38.- Regularización de fondos de terceros. Se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, a incorporar como fuente o aplicaciones financieras los fondos de terceros depositados en la Cuenta Única del Tercero, durante la ejecución del ejercicio 2023.
