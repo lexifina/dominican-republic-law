@@ -1,0 +1,1 @@
+Artículo 3.- Supresión de la CDEEE. A partir de la entrada en vigencia de esta ley, se suprime la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE), transfiriéndose sus funciones al Ministerio de Energía y Minas.
