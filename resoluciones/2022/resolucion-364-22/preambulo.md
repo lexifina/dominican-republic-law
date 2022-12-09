@@ -1,0 +1,27 @@
+Res. núm. 364-22 que aprueba el Contrato de Préstamo No.2289, entre la República Dominicana y el Banco Centroamericano de Integración Económica, por un monto de US$60,000,000.00, para ser destinado al financiamiento del Proyecto de Fortalecimiento para el Sector Agropecuario con Enfoque Tecnológico y Sostenible, denominado como Plan de Apoyo y Financiamiento al Pequeño y Mediano Productor, a ser ejecutado por el Ministerio de Agricultura. G. O. No. 11090 del 9 de diciembre de 2022.
+
+EL CONGRESO NACIONAL En Nombre de la República
+
+Res. núm. 364-22
+
+Visto: El artículo 93, numeral 1), literales j) y k) de la Constitución de la República;
+
+Visto: El Contrato de Préstamo No.2289, suscrito el 4 de agosto de 2022, entre la República Dominicana y el Banco Centroamericano de Integración Económica (BCIE), por un monto de hasta sesenta millones de dólares de los Estados Unidos de América con 00/100 (US$60,000,000.00), para el financiamiento del Proyecto de Fortalecimiento para el Sector Agropecuario con Enfoque Tecnológico y Sostenible, denominado como Plan de Apoyo y Financiamiento al Pequeño y Mediano Productor, el cual será ejecutado por el Ministerio de Agricultura.
+
+RESUELVE:
+
+Único: Aprobar el Contrato de Préstamo No.2289, suscrito el 4 de agosto de 2022, entre la República Dominicana y el Banco Centroamericano de Integración Económica (BCIE), por un monto de hasta sesenta millones de dólares de los Estados Unidos de América (US$60,000,000.00), para el financiamiento del Proyecto de Fortalecimiento para el Sector Agropecuario con Enfoque Tecnológico y Sostenible, denominado como Plan de Apoyo y Financiamiento al Pequeño y Mediano Productor, el cual será ejecutado por el Ministerio de Agricultura, que copiado a la letra dice de la manera siguiente:
+
+- 49 -
+
+CONTRATO DE PRÉSTAMO Núm. 2289
+
+SECTOR PÚBLICO
+
+COMPARECENCIA DE LAS PARTES......................................................................- 52 ARTÍCULO 1.-DEFINICIONES Y REFERENCIAS ................................................- 52 -
+
+SECCIÓN 1.01 DEFINICIONES. ........................................................................................ - 52 SECCIÓN 1.02 REFERENCIAS.......................................................................................... - 56 ARTÍCULO 2.- DEL PROYECTO ..............................................................................- 56 SECCIÓN 2.01 BREVE DESCRIPCIÓN DEL PROYECTO...................................................... - 56 SECCIÓN 2.02 DESTINO DE LOS FONDOS........................................................................ - 56 SECCIÓN 2.03 ORGANISMO EJECUTOR........................................................................... - 57 ARTÍCULO 3.-TÉRMINOS Y CONDICIONES DEL FINANCIAMIENTO .........- 57 SECCIÓN 3.01 MONTO. .................................................................................................. - 57 SECCIÓN 3.02 PLAZO Y PERÍODO DE GRACIA. ............................................................... - 57 SECCIÓN 3.03 MONEDA. ................................................................................................ - 57 SECCIÓN 3.04 TIPO DE CAMBIO. .................................................................................... - 57 SECCIÓN 3.05 CONDICIONES APLICABLES AL PAGO DE INTERESES, COMISIONES Y CARGOS. ...................................................................................................................................... - 57 SECCIÓN 3.06 LUGAR DE PAGO. .................................................................................... - 57 SECCIÓN 3.07 IMPUTACIÓN DE PAGOS........................................................................... - 58 SECCIÓN 3.08 AMORTIZACIÓN....................................................................................... - 58 SECCIÓN 3.09 PAGOS EN DÍA INHÁBIL........................................................................... - 58 SECCIÓN 3.10 INTERESES............................................................................................... - 58 SECCIÓN 3.11 CARGOS POR MORA. ............................................................................... - 59 SECCIÓN 3.12 COMISIONES Y OTROS CARGOS............................................................... - 59 SECCIÓN 3.13 PAGOS ANTICIPADOS. ...................................................................- 59 SECCIÓN 3.14 CARGOS POR PAGOS ANTICIPADOS. ........................................................ - 61 SECCIÓN 3.15 PENALIZACIÓN POR PAGOS ANTICIPADOS. .............................................. - 61 ARTÍCULO 4.-GARANTÍAS .......................................................................................- 62 SECCIÓN 4.01 GARANTÍAS............................................................................................. - 62 ARTÍCULO 5.-DESEMBOLSOS .................................................................................- 63 SECCIÓN 5.01 PERIODICIDAD Y DISPONIBILIDAD DE LOS DESEMBOLSOS....................... - 63 SECCIÓN 5.02 SUSPENSIÓN TEMPORAL DE LOS DESEMBOLSOS...................................... - 63 -
+
+- 50 -
+
+SECCIÓN 5.03 CESE DE LA OBLIGACIÓN DE DESEMBOLSO............................................. - 63 SECCIÓN 5.04 CESE DE LOS DESEMBOLSOS A SOLICITUD DEL PRESTATARIO................. - 64 SECCIÓN 5.05 PERTURBACIÓN DE MERCADO. ............................................................... - 64 -
