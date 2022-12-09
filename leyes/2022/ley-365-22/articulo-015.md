@@ -1,0 +1,1 @@
+Artículo 15.- Domicilio social. El domicilio social o principal establecimiento de la Empresa de Generación Eléctrica Punta Catalina (EGEPC) será el distrito municipal de Catalina, Baní, provincia Peravia, en República Dominicana, pudiendo mantener y establecer oficinas y almacenes en cualquier lugar de la República Dominicana.

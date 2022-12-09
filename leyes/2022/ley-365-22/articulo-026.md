@@ -1,0 +1,1 @@
+Artículo 26.- Adecuación de reglamentos. En un plazo de ciento ochenta (180) días, contados a partir de la vigencia de esta ley, el Ministerio de Energía y Minas deberá presentar al Poder Ejecutivo, una propuesta de adecuación de los decretos y reglamentos relacionados con esta ley.
