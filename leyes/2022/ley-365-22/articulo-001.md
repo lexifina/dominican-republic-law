@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto suprimir la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE), la supresión de la Unidad de Electrificación Rural y Sub-Urbana (UERS), así como disponer la creación de la Empresa de Generación Eléctrica Punta Catalina.
