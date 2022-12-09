@@ -1,0 +1,1 @@
+Artículo 22.- Referencias a la CDEEE y a la UERS. Cuando se haga referencia a la Corporación Dominicana de Empresas Eléctricas Estatales (CDEEE) y a la Unidad de Electrificación Rural y Sub-Urbana (UERS), en las normas que no derogue o modifique expresamente esta ley, se entenderá que se hace referencia al Ministerio de Energía y Minas.
