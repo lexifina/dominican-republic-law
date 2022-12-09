@@ -1,0 +1,3 @@
+Artículo 45.- Suspensión a la exoneración para la importación de maquinarias de juegos de azar. Durante el ejercicio presupuestario del año 2023, se suspende la exoneración prevista en el artículo 2 de la Ley No.96-88, del 31 de diciembre de 1988, que autoriza a los casinos de juegos a operar máquinas tragamonedas, para la importación de máquinas tragamonedas, las partes, piezas, repuestos y equipos accesorios, así como cualesquiera otros artefactos mecánicos, eléctricos o electrónicos empleados en estos juegos de azar.
+
+Párrafo. Sin perjuicio de lo anterior quedan vigentes los controles, autorizaciones y registros previstos en la Ley No.96-88, del 31 de diciembre de 1988, sus modificaciones y los establecidos a través de cualquier otro instrumento jurídico vigente.
