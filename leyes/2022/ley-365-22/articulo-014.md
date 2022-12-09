@@ -1,0 +1,1 @@
+Artículo 14.- Transferencia de los activos y pasivos que componen la CTPC. Los activos y pasivos que componen la Central Termoeléctrica Punta Catalina (CTPC), serán transferidos a la Empresa de Generación Eléctrica Punta Catalina (EGEPC).
