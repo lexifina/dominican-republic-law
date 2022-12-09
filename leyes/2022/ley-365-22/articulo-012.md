@@ -1,0 +1,1 @@
+Artículo 12.- Régimen. La Empresa de Generación Eléctrica Punta Catalina (EGEPC) estará regida por los términos de la Ley núm.479-08, del 11 de diciembre de 2008, Ley General de Sociedades Comerciales y Empresas Individuales vigente en la República Dominicana y por sus estatutos sociales.
