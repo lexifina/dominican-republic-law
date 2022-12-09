@@ -1,0 +1,1 @@
+Artículo 10.- Creación. El Poder Ejecutivo creará la Empresa de Generación Eléctrica Punta Catalina (EGEPC), con el fin de traspasar la titularidad y administración de las unidades de generación eléctrica, equipos, sistemas y edificaciones que componen la Central Termoeléctrica Punta Catalina, según las disposiciones establecidas por esta ley.
