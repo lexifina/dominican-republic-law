@@ -1,0 +1,1 @@
+Artículo 5.- Transferencia de funciones. El Ministerio de Energía y Minas será el responsable de llevar a cabo los programas del Estado en materia de electrificación rural y suburbana a favor de las comunidades de escasos recursos económicos.
