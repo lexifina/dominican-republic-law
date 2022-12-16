@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 2 del Decreto núm. 499-22, del 2 de septiembre de 2022, con el objetivo de agregar al Ministerio de Industria, Comercio y MIPYMES a la integración del referido Consejo, para que en lo adelante se lea de la siguiente manera:
