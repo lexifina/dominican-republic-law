@@ -1,0 +1,1 @@
+ARTICULO 2. El Premio Nacional de las Artes Escénicas se otorgará al artista que haya desarrollado toda una trayectoria de labor artística a través de una de las disciplinas siguientes: teatro, danza y música; y que lo hagan merecedor de tal distinción.
