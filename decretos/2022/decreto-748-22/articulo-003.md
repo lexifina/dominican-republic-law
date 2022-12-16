@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Premio Nacional de las Artes Escénicas consistirá en un premio único al artista galardonado en una de las disciplinas dispuesta en el artículo 2 del presente decreto y que cumpla con una alta distinción de labor artística de toda una vida.
