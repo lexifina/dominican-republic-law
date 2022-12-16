@@ -1,0 +1,1 @@
+Artículo 1. Se excluye de la expropiación efectuada mediante el Decreto núm. 413-14, del 14 de noviembre de 2014, artículo 1, literal b), una porción de terreno con una extensión de 171,128 m2 dentro del ámbito de la parcela núm. 4- B-2 del distrito catastral núm. 19, ubicada en La Yaguaza, municipio Santo Domingo Norte, provincia Santo Domingo.
