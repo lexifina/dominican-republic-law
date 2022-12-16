@@ -1,0 +1,1 @@
+Artículo 3.- Ámbito de aplicación. Esta ley es de aplicación específica en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, y de aplicación general en el territorio nacional.
