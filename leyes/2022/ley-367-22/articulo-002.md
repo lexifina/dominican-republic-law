@@ -1,0 +1,1 @@
+Artículo 2.- Designación. Se designa con el nombre “Iván Tovar” la calle El Vergel, del sector El Vergel, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana.
