@@ -1,0 +1,1 @@
+ARTÍCULO 3. La Corporación de] Acueducto y Alcantarillado de Santo Domingo (CAASD), suplirá a la Dirección General de Jubilaciones y Pensiones a cargo del Estado, todo el apoyo logístico necesario para la puesta en ejecución del presente decreto.
