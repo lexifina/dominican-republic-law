@@ -1,0 +1,17 @@
+ARTICULO 2: Se concede el beneficio de una pensión con cargo al Estado por un monto de diez mil pesos dominicanos con 00/100 (RD$10,000.00), a los ex-trabajadores cañeros, amparado por la Ley núm. 1896 del 1948, Sobres Seguros Sociales, que se detallan a continuación:
+
+Núm.
+
+Nombres y apellidos
+
+1 ALEJANDRO ANTONIO GARCIA 2 DANIEL ANTERO MOISES SANCHEZ 3 DOMINGO VARGAS LUCAS 4 HECTOR OZUNA RAMIREZ 5 JOSE ALTAGRACIA ORTIZ 6 JULIO GONZALEZ 7 MANUEL SANTANA ENCARNACION 8 NICOLAS ROSARIO CASTILLO 9 RAMON JIMENEZ 10 TOMAS CORDONES 11 YUNA JEAN
+
+Cédula de identidad y
+
+electoral 001-0498335-8 031-0104813-4 001-0196781-8 023-0023085-7 023-0108718-1 026-0039370-2 001-0897343-9 024-0015559-0 026-0000301-2 025-0013011-3 085-0001965-1
+
+Cant. Cotizaciones
+
+346 302 395 303 341 303 387 319 311 303 306
+
+- 68 -
