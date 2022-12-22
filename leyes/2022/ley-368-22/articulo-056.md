@@ -1,0 +1,1 @@
+Artículo 56.- Excepción de uso de suelo forestal.  Se excluye del cambio de uso del suelo forestal, los terrenos dedicados a bosques de conservación, de manejo sostenible y bosques de protección. SECCIÓN IV DEL USO DEL SUELO MINERO Y DE INDUSTRIAS EXTRACTIVAS
