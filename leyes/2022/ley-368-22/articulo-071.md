@@ -1,0 +1,1 @@
+Artículo 71.- Órgano competente para la elaboración y aprobación de las Normas Subsidiarias. La elaboración y aprobación de las Normas Subsidiarias Regionales de Planificación corresponde al MEPyD, como órgano rector competente en materia de ordenamiento territorial.
