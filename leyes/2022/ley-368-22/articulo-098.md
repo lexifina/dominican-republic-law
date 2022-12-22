@@ -1,0 +1,1 @@
+Artículo 98.- Faltas disciplinarias. Constituyen faltas disciplinarias las siguientes: 1) Asignar o sustituir categorías de uso del suelo sin respetar los criterios establecidos para cada categoría en esta ley y en los planes de ordenamiento territorial; y 2) Emitir autorizaciones para la clasificación del suelo y/o el uso del suelo sin contar con la ordenanza correspondiente;
