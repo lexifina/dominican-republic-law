@@ -1,0 +1,1 @@
+Artículo 93.- Actuación inicial. Ante la denuncia impuesta o la actuación de oficio, la autoridad sancionadora procederá a la verificación del lugar donde se alegue que se ha producido la infracción y procederá a la imposición de la sanción, siguiendo el procedimiento establecido en el reglamento de esta ley, observando en todo momento la tutela efectiva y el debido proceso.

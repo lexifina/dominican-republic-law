@@ -1,0 +1,1 @@
+Artículo 104.- Reglas sobre concurrencia con infracciones penales. Si la autoridad sancionadora verifica indicios de infracciones penales, previo al inicio de un procedimiento administrativo sancionador o un procedimiento disciplinario, tendrá que denunciarlo por ante el Ministerio Público, con la finalidad de que se inicien las investigaciones correspondientes.
