@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer el marco regulatorio para el ordenamiento territorial, el uso del suelo, la formulación y ejecución de los planes de ordenamiento territorial en los distintos niveles político-administrativos, atendiendo a lineamientos de interés ambiental, cultural, económico, social, de gestión de riesgos y de desarrollo sostenible.
