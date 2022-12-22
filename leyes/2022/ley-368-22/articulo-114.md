@@ -1,0 +1,1 @@
+Artículo 114.- Plazo de elaboración de los Planes de Ordenamiento Territorial. Para la elaboración de los distintos Planes de Ordenamiento Territorial, se otorga un plazo no mayor de veinticuatro (24) meses contado a partir de la vigencia del reglamento de aplicación de esta ley.
