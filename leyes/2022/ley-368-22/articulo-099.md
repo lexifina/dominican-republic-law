@@ -1,0 +1,1 @@
+Artículo 99.- Sanciones por faltas disciplinarias. Las faltas disciplinarias establecidas en el artículo 98, serán sancionadas como faltas de tercer grado, según lo establecido en la Ley núm.41-08, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública.
