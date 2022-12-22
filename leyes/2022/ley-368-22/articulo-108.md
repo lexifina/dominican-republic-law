@@ -1,0 +1,1 @@
+Artículo 108.- Elaboración del reglamento y las normas subsidiarias. Para la elaboración de las Normas Subsidiarias Regionales de Planificación a que se refiere esta ley, y los aspectos reglamentarios, se otorga un plazo no mayor de nueve (9) meses contado a partir de la vigencia de esta ley. SECCIÓN II DE LAS DISPOSICIONES TRANSITORIAS
