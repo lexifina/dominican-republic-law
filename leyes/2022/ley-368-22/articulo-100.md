@@ -1,0 +1,1 @@
+Artículo 100.- Procedimiento disciplinario sancionador. El procedimiento sancionador y los recursos a las sanciones disciplinarias, será el establecido en la Ley núm.41-08, del 16 de enero de 2008, de Función Pública y crea la Secretaría de Estado de Administración Pública.
