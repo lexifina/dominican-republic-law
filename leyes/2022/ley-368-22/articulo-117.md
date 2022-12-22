@@ -1,0 +1,1 @@
+Artículo 117.- Entrada en vigencia. Esta ley entrará en vigencia a partir de su promulgación y publicación, según lo establecido en la Constitución de la República y transcurridos los plazos fijados en el Código Civil.
