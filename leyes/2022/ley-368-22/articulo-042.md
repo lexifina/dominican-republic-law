@@ -1,0 +1,1 @@
+Artículo 42.- Vocación de los tipos de uso de suelo. Los tipos de uso del suelo se definirán dentro del PMOT de acuerdo con su vocación actual y futura. Párrafo.- Los tipos de uso de suelo establecidos en el artículo 41, no son limitativos ni excluyen a otros posibles de ser incluidos en otras leyes complementarias, ordenanzas y en el reglamento de esta ley.

@@ -1,0 +1,1 @@
+Artículo 92.- Actuación de oficio. Ante el conocimiento de una violación a lo establecido en esta ley y en las ordenanzas municipales correspondientes, la autoridad ejecutiva del gobierno local podrá actuar de oficio.
