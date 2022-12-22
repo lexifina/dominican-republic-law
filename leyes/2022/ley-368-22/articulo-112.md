@@ -1,0 +1,1 @@
+Artículo 112.- Terminología de suelo no urbanizable. Los suelos denominados rurales son los suelos no urbanizables conforme a esta ley y en todo documento que figure la clasificación rural, se interpretará la clasificación como no urbanizable.

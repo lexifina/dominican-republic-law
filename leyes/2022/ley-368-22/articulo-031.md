@@ -1,0 +1,1 @@
+Artículo 31.- Puesta en marcha del SNIT. El reglamento de aplicación de esta ley, presentará el calendario que deberá observar el MEPyD para la puesta en marcha del SNIT, como también los instrumentos de coordinación interinstitucional que viabilicen la integración progresiva del mismo, a los organismos sectoriales.
