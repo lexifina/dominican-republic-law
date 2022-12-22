@@ -1,0 +1,1 @@
+Artículo 7.- Potestad del ordenamiento territorial. El ordenamiento territorial es potestad obligatoria del Estado, sustentada sobre la base del interés general para establecer las regulaciones, incentivos y restricciones que afectan el uso del suelo y los asentamientos humanos, haciéndolos compatibles con el desarrollo humano.
