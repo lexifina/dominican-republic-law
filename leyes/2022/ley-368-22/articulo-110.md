@@ -1,0 +1,1 @@
+Artículo 110.- Expiración de autorizaciones administrativas. Las autorizaciones administrativas con dos (2) años o más de emisión, sin que se haya iniciado la actuación solicitada, se reputará expirada y deberá renovarse la solicitud de uso del suelo, conforme a los parámetros de esta ley y sus normas subsidiarias.

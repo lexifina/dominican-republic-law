@@ -1,0 +1,1 @@
+Artículo 88.- Incremento de multas por costo de reposición de bienes. Cuando la suma de la multa impuesta es menor al costo de las actuaciones para la reposición de los bienes a su estado original, se incrementará su cuantía hasta alcanzar el monto de la reposición.

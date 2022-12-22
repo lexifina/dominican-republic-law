@@ -1,0 +1,1 @@
+Artículo 6.- Ordenamiento territorial. El ordenamiento territorial es la política de Estado al servicio de los intereses generales que contribuye a la organización del territorio y debe ejercerse de acuerdo con la Constitución, las leyes y los instrumentos de planificación regulados en esta ley.
