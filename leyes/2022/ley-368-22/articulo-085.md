@@ -1,0 +1,1 @@
+Artículo 85.- Remediación. En la resolución sancionatoria se dispondrá la remediación a la que haya lugar. Párrafo.- En caso de incumplimiento por parte del infractor, la autoridad competente asumirá la remediación y procederá a incluir el valor total asumido, en contra de dicho infractor, sin menoscabo de las acciones que por daños y perjuicios haya lugar.

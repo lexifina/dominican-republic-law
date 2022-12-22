@@ -1,0 +1,1 @@
+Artículo 111.- Adopción de la terminología de clasificación y calificación de los suelos. A partir de la entrada en vigencia de esta ley, se adoptará la terminología para la clasificación y calificación de los suelos en todas las instancias de la Administración Pública.
