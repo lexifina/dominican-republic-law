@@ -1,0 +1,1 @@
+Artículo 10.- Protección de los bienes integrados en el dominio público. El ordenamiento territorial sirve para la protección de los bienes integrados en el dominio público. Párrafo.- Ningún instrumento de planificación territorial podrá afectar la funcionalidad de estos bienes ni su libre acceso.
