@@ -1,0 +1,1 @@
+Artículo 113.- Registro de Planes Municipales de Ordenamiento Territorial. A partir de la entrada en vigencia de esta ley, los municipios y distritos municipales con planes de ordenamiento territorial, remitirán los mismos al MEPyD para fines de registro en el Sistema Nacional de Información Territorial.
