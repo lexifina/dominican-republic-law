@@ -1,0 +1,1 @@
+Artículo 103.- Daño ambiental. Sin perjuicio de las sanciones que correspondan según lo establecido en esta ley, todo infractor deberá responder por el daño ambiental que cause, conforme a lo establecido por la Ley núm.64-00, del 18 de agosto del 2000, que crea la Secretaría de Estado de Medio Ambiente y Recursos Naturales.
