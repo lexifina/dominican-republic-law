@@ -1,0 +1,1 @@
+Artículo 109.- Validez de autorizaciones administrativas. Las actuaciones iniciadas avaladas por autorizaciones administrativas otorgadas por autoridad competente conforme a los procedimientos vigentes al momento de su emisión conservarán su validez.
