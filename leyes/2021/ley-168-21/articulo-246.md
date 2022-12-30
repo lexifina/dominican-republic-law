@@ -1,0 +1,1 @@
+ARTÍCULO 246. Apertura del procedimiento administrativo sancionador ordinario. El procedimiento administrativo sancionador ordinario se apertura fruto de la determinación y verificación por parte de la DGA de la posible comisión de faltas sancionables con multa y hechos sancionados con suspensión y cancelación de licencia.
