@@ -1,0 +1,1 @@
+ARTÍCULO 54. Remisión de comentarios. Con posterioridad a la visita de fiscalización, el sujeto de fiscalización puede remitir a la comisión de fiscalización una comunicación con los comentarios u observaciones de la visita, si los tuviere, en un plazo de cinco días (5) hábiles.

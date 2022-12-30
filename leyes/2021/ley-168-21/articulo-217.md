@@ -1,0 +1,1 @@
+ARTÍCULO 217. El retiro de las mercancías en categoría D se efectuará una vez pagados los tributos que las afectan o garantizando su pago en los casos que corresponda, así como habiendo cumplido con las formalidades y regulaciones aduaneras propias de las mercancías objeto de despacho.
