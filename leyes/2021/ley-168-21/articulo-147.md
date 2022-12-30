@@ -1,0 +1,1 @@
+ARTÍCULO 147. Aceptada a trámite la declaración, esta no podrá ser modificada o alterada de forma unilateral por el declarante. En caso de existir motivos para la enmienda o corrección de la declaración, se deberá agotar el procedimiento previsto en la ley y este Reglamento.
