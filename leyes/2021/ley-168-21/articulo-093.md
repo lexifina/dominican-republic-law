@@ -1,0 +1,5 @@
+ARTÍCULO 93. Mercancía de prohibida importación. De conformidad con lo previsto en la Ley de Aduanas, en los casos de mercancías de prohibida importación, debe procederse al reembarque de dicha mercancía en el plazo de veinte (20) días calendario contados a partir de la notificación de dicho plazo o del interesado haber tomado conocimiento. En el caso de que el operador aduanero no reembarque en el plazo establecido, dicha mercancía se considerará en estado de abandono y se procederá a levantar el acta correspondiente para su indisposición, inutilización, desmantelamiento, desarme o destrucción, según corresponda, o determinación de su mejor uso, esto sin perjuicio de la sanción dispuesta en el artículo 374 de la Ley de Aduanas.
+
+- 42 -
+
+PÁRRAFO. La DGA, una vez levantada el acta correspondiente, podrá poner en venta en pública subasta los residuos, partes o desperdicios de las mercancías prohibidas que no representen un riesgo para la salud o el medioambiente, que, al ser destruidas, desmanteladas o desarmadas, resultaren con algún valor residual.
