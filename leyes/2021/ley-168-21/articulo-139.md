@@ -1,0 +1,1 @@
+ARTÍCULO 139. Autorización de embarque. Cuando el artículo 184, numeral 1, de la Ley núm. 168-21 establece que la Administración de Aduanas autorizará el embarque cuando no se reporten las inconsistencias señaladas en el artículo 183 de dicha ley, se entenderá que se refiere a las causales y condiciones para rechazar el embarque previstas en el artículo 185 de la misma ley.
