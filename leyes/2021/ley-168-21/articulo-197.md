@@ -1,0 +1,3 @@
+ARTÍCULO 197. De la entrega a la Aduana de los bultos arribados al país. Los bultos que hayan sido presentados a la Aduana de conformidad con los términos establecidos en el apartado precedente, una vez descargados, deberán entregarse de inmediato por parte de la empresa de despacho expreso de envíos a la dependencia de la Aduana correspondiente. Estos bultos permanecerán bajo el control de las autoridades de aduanas hasta cumplir con las formalidades de la legislación aduanera y este Reglamento.
+
+PÁRRAFO. Al arribo al aeropuerto, los bultos serán presentados a la autoridad aduanera de manera separada de la carga general, independientemente del modo de transporte, peso o valor.
