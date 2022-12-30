@@ -1,0 +1,3 @@
+ARTÍCULO 198. Los bultos faltantes o sobrantes y sus correcciones y justificaciones (plazo, procedimiento y eximentes de responsabilidad) correspondientes a envíos expresos que se detecten en el proceso de descarga, traslado y verificación, se regirán por lo dispuesto en la ley y este Reglamento. Los envíos no manifestados recibirán el tratamiento previsto para la categoría D y, por ende, se regirán por el procedimiento normal de despacho aduanero.
+
+PÁRRAFO. La detección de envíos faltantes o sobrantes, cuando sean de carácter parcial sobre una determinada guía, no debe afectar el procesamiento agilizado de los demás envíos contenidos en el manifiesto, sin perjuicio de las eventuales sanciones aplicables, derivadas de las faltas comprobadas al envío en cuestión.

@@ -1,0 +1,1 @@
+ARTÍCULO 212. Si no corresponde revisión, la Aduana autorizará el levante de los envíos después que la empresa de transporte expreso internacional haya efectuado el pago de los impuestos, se hayan garantizados los mismos (cuando proceda) o la empresa se beneficie de la postergación de los derechos e impuestos posterior al levante.
