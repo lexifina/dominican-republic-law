@@ -1,0 +1,7 @@
+ARTÍCULO 57. Participantes en la vista de conciliación y su designación. En caso de alegaciones y para los fines del proceso y vista de conciliación, la persona sujeta de fiscalización debe designar un representante titular y uno sustituto. Participará también el fiscalizador oficial que haya rendido el informe técnico preliminar. La Subdirección de Fiscalización designará un oficial fiscalizador conciliador que no haya participado en ninguna etapa previa en el proceso de fiscalización.
+
+PÁRRAFO I. La conciliación implica la celebración de vistas orales ante la Subdirección de Fiscalización o por plataformas digitales, a los fines de que se puedan controvertir y sustentar los alegatos presentados por escrito y aquellos adicionales que se deseare invocar oralmente.
+
+PÁRRAFO II. La persona sujeta de fiscalización durante el proceso de conciliación puede desapoderar el representante designado. El desapoderamiento del representante no conlleva la anulación de las acciones y acuerdos previos durante el proceso de conciliación, ni retrotrae a situaciones y etapas anteriores del proceso, ni tampoco implica la interrupción del plazo de conciliación.
+
+PÁRRAFO III. En caso de que sea necesario celebrar una nueva vista de conciliación, los participantes fijarán de común acuerdo la fecha y hora de la próxima reunión, la que no deberá exceder del plazo de diez (10) días hábiles y constituirá la última vista a celebrarse, pudiendo la persona sujeta de fiscalización depositar documentos adicionales en el referido plazo.
