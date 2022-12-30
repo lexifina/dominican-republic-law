@@ -1,0 +1,1 @@
+ARTÍCULO 90. Ente competente para realizar la subasta pública. El ente administrativo facultado para llevar a cabo la venta de mercancías en pública subasta es la Dirección General de Aduanas (DGA), a través del Departamento de Subasta, quien se encargará de dar cumplimiento escrito la ley y este Reglamento, la cual podrá ser realizada de manera presencial o electrónica.

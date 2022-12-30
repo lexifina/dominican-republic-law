@@ -1,0 +1,7 @@
+ARTÍCULO 132. Bultos o elementos de transporte dañados o averiados. En caso de que la descarga de bultos o elementos de transporte con señales de daño o avería se realice con intervención del funcionario aduanero, este en conjunto con el representante de la administración portuaria, aeroportuaria o de los pasos fronterizos, el transportista, levantará constancia de ello.
+
+PÁRRAFO I. El funcionario aduanero solicitará al operador portuario, aeroportuario o de los pasos fronterizos, en coordinación con el transportista, la colocación en zona segura de los bultos o elementos de transporte con señales de daños, para la verificación de su contenido, peso y posterior reconstrucción, reembalaje, precintado, sellado o que se tomen otras medidas de seguridad y protección pertinentes de los bultos o elementos de transporte.
+
+- 55 -
+
+PÁRRAFO II. En caso de que la descarga se realice sin intervención de funcionario aduanero, el transportista en conjunto con el representante de la administración portuaria, aeroportuaria o de los pasos fronterizos, dentro de la zona primaria aduanera, deberá contar y verificar los bultos o mercancías averiadas o con signos de haber sido violadas y reportar el resultado en forma inmediata a la aduana. El transportista deberá presentar el resultado a la autoridad aduanera por escrito y debidamente firmado por la autoridad portuaria, aeroportuaria o de los pasos fronterizos avalando su contenido.
