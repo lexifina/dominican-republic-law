@@ -1,0 +1,1 @@
+ARTÍCULO 194. El sistema informático de la Aduana validará la información, verificando para ello la congruencia de los requerimientos preestablecidos y en consecuencia asignará a cada ítem o envío un número de identificación.
