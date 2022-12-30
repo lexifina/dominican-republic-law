@@ -1,0 +1,1 @@
+ARTÍCULO 315. Adecuación y actualización de datos de operadores aduaneros. Los operadores aduaneros deberán actualizar sus datos en la Unidad de Registro de la Gerencia Legal o ante el órgano administrativo de la DGA que corresponda en los plazos previstos para cada uno de ellos, los cuales contarán a partir de la fecha de publicación de este Reglamento.
