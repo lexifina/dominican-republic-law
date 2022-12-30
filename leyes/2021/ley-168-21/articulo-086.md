@@ -1,0 +1,7 @@
+ARTÍCULO 86. Procedimiento y condiciones para la constitución de la garantía. Cuando concurran una o varias de las circunstancias previstas en este Reglamento, el importador deberá presentar una solicitud de despacho bajo garantía, la cual será respondida por la DGA, acogiendo o no la misma, debiendo en cualquier caso motivar su decisión. En caso de que la DGA acoja la solicitud, le indicará al sujeto pasivo el monto y tipo de garantía que deberá constituir, sobre la base de los parámetros establecidos en la Ley de Aduanas y en este Reglamento.
+
+PÁRRAFO I. Cuando se trate de un operador aduanero de alto riesgo que requiera el levante de las mercancías previa constitución de garantía, la Aduana solo aceptará como condición para el levante de las mercancías, la garantía bancaria, instrumentos financieros autorizado por la autoridad competente depositado o consignados a favor de la Aduanas.
+
+PÁRRAFO II. Cuando se exija una garantía relacionada con los aspectos de la obligación tributaria aduanera, el monto de la garantía se limitará a cubrir la diferencia o el monto total, cuando esto aplique, de los derechos e impuestos a que pueda estar sujeta la mercancía.
+
+PÁRRAFO III. En los casos de que la garantía sea exigible como consecuencia de la detección por parte de la Aduana de la presunta comisión de una falta, el monto de la garantía abarcará, además de los derechos e impuestos, las posibles multas y sanciones que pudieran aplicarse como consecuencia de la resolución del procedimiento sancionador.
