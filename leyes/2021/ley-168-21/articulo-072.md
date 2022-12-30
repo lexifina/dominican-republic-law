@@ -1,0 +1,3 @@
+ARTÍCULO 72. Autodeterminación. La posibilidad de determinar el monto de los tributos aduaneros a pagar, de manera autónoma por el sujeto pasivo de la obligación tributaria aduanera, será concedida a los operadores que, de conformidad con el nivel de riesgo generado por el sistema de gestión de riesgo, puedan acogerse a este modo de determinación, o se hayan certificado como Operadores Económicos Autorizados (OEA) o que hayan presentado garantías previas del pago de dichos tributos.
+
+PÁRRAFO. En ningún caso la autodeterminación comportará una autorización automática para el levante de las mercancías.

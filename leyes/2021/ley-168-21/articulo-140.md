@@ -1,0 +1,1 @@
+ARTÍCULO 140. Rechazo del embarque. El párrafo I del artículo 185 de la Ley de Aduanas, cuando hace mención de los literales c) y d) de la parte capital de ese mismo artículo, debe entenderse que se refiere a los numerales 3 y 4 del citado artículo.
