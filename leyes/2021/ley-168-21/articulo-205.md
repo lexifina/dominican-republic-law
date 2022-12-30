@@ -1,0 +1,1 @@
+ARTÍCULO 205. La Aduana autoriza a la empresa de despacho expreso de envíos el traslado de los envíos declarados en las categorías C y D al recinto habilitado para su depósito, así como cualquier envío de las categorías A o B, por disposición de la Aduana o a solicitud de la empresa.
