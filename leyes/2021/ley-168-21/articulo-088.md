@@ -1,0 +1,7 @@
+ARTÍCULO 88. Subasta de mercancías abandonadas. Las mercancías que han caído en abandono por las causales que establece el régimen jurídico aduanero, tal y como lo dispone el artículo 121 de la ley, serán subastadas de conformidad con la ley, la presente sección de este Reglamento y las normas generales que al efecto dicte la DGA.
+
+PÁRRAFO I. Quedan exentas del procedimiento de subasta aquellas mercancías perecederas, corrosibles, que sufran algún daño, carente de valor comercial o que su valor sea insuficiente para cubrir los gastos de la subasta, las cuales podrán venderse grado a grado conforme lo dispone la ley.
+
+PÁRRAFO II. En los casos de mercancías corruptibles, corrosibles, que hayan sufrido algún daño, y perecederas, podrán ser dispuestas a favor de instituciones del Gabinete de Política Social, iglesias y organizaciones sin fines de lucro, siempre y cuando se produzca un requerimiento expreso por parte de estas instituciones, de cara a los diferentes planes sociales del Gobierno dominicano, en el contexto de las distintas prestaciones sociales que lleva a cabo el mismo y para las cuales colaboran diversas instituciones.
+
+PÁRRAFO III. Se instruye a la Dirección General Aduanas (DGA), en coordinación con el Gabinete de Política Social, la habilitación de un registro de iglesias y organizaciones sin fines de lucro debidamente acreditadas, que deben objetivamente orientar su actividad en el marco de las diferentes políticas sociales del Gobierno, con la finalidad de coadyuvar en la consecución de dichas políticas.
