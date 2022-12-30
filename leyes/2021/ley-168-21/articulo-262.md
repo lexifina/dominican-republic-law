@@ -1,0 +1,1 @@
+ARTÍCULO 262. La tramitación simplificada del procedimiento administrativo sancionador no es un impedimento a la facultad del órgano instructor de imponer medidas provisionales en los casos que aplique.
