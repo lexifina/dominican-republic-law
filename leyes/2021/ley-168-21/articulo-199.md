@@ -1,0 +1,1 @@
+ARTÍCULO 199. El manifiesto de la empresa de despacho expreso de envíos no se considerará en firme hasta el momento de arribo de la aeronave al aeropuerto de ingreso. Las correcciones que la empresa requiera efectuar con posterioridad a dicho arribo serán solicitadas en el plazo y forma establecido en la ley y su reglamento.
