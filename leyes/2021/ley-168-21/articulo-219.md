@@ -1,0 +1,1 @@
+ARTÍCULO 219. El consignatario final podrá gestionar directamente el despacho aduanero de mercancías correspondientes a las categorías C y D, previo pago a la empresa de despacho expreso de envíos, de los adeudos correspondientes, a fin de que esta le entregue los documentos respectivos o delegar en la empresa de despacho expreso de envíos la desaduanización respectiva.

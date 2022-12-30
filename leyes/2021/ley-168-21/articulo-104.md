@@ -1,0 +1,3 @@
+ARTÍCULO 104. Objeto de la visita de inspección a bordo. La visita, cuando proceda, tendrá por objeto verificar que la carga y los equipajes de los pasajeros y tripulantes del medio de transporte se ajusten a las disposiciones legales en materia aduanera, así como adoptar las medidas de vigilancia y seguridad fiscal que fueren necesarias sobre las mercancías y el medio de transporte.
+
+PÁRRAFO. La autoridad aduanera podrá ordenar la colocación de los precintos de seguridad en los bultos o el cierre de bodegas o compartimientos. La violación de estos dispositivos de seguridad estará sujeta a las sanciones previstas en la ley. El resultado de la visita de inspección se consignará en un acta a cargo del personal aduanero asignado.

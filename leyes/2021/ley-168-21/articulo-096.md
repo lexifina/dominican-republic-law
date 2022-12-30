@@ -1,0 +1,11 @@
+ARTÍCULO 96. Requisitos esenciales para el ingreso o salida de mercancías. Las mercancías que ingresen o salgan de territorio aduanero deberán ser presentadas ante la administración aduanera respectiva, amparadas con la documentación de soporte que corresponda, la que deberá contener la información pertinente sobre las mercancías que portan las personas, medios y unidades de transporte. Toda persona, operador aduanero o transportista que ingrese o salga del territorio aduanero debe cumplir en los plazos legales correspondientes con los siguientes requisitos esenciales:
+
+- 43 -
+
+1) Los transportistas internacionales autorizados o su agente bajo cualquier modalidad de transporte, deberán presentar ante las aduanas de partida, de entrada, de salida o de destino, la mercancía transportada, así como el manifiesto general de carga (manifiesto internacional de carga) y el manifiesto particular de carga que corresponda, en virtud de los convenios internacionales, cumpliendo con las formalidades exigidas en la ley y el presente Reglamento.
+
+2) Las empresas de servicio de entrega rápida (courier) deberán presentar a la administración aduanera un manifiesto expreso (manifiesto courier) que distinga y clasifique los envíos y mercancías por categoría, indicando, sin que esta lista se considere limitativa, la cantidad, los números de guías que identifican cada envío, el valor en aduana, el remitente y destinatario, de acuerdo con las disposiciones de la ley y este Reglamento.
+
+3) Las empresas autorizadas para la carga o descarga de mercancías que por su naturaleza ameriten que se realice a través de ductos, tuberías, cables u otros medios similares, presentarán el manifiesto general de carga u otro documento que contengan los datos y elementos propios de dichos manifiestos
+
+4) Los pasajeros y tripulantes, al momento de la llegada o salida del territorio aduanero, son sujetos obligados a presentar ante la administración aduanera respectiva, el equipaje o efectos personales y las mercancías que trae consigo, acompañada o no, según corresponda. El presente Reglamento establece aquellos artículos que se consideran exentos de presentar declaración, por considerarse parte del equipaje acompañado de los pasajeros.
