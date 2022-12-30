@@ -1,0 +1,3 @@
+ARTÍCULO 28. Órganos administrativos competentes. La Subdirección de Fiscalización de la DGA y sus oficiales fiscalizadores son los funcionarios y órganos administrativos fiscalizadores que están habilitados y tienen la competencia para el ejercicio de las actuaciones de fiscalización, así como los órganos de control en zona primaria aduanera y los de investigación de la DGA en sus distintas modalidades, según corresponda.
+
+PÁRRAFO. Las áreas de control interno evaluarán el cumplimiento de políticas y procedimientos establecidos para el desempeño de las funciones de control aduanero. Los auditores actuantes reportarán sus hallazgos a las áreas competentes.
