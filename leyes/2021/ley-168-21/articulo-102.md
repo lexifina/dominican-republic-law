@@ -1,0 +1,3 @@
+ARTÍCULO 102. De la recepción legal de medios de transporte. A los fines de la recepción legal de los medios de transporte, el personal autorizado de la Aduana validará a través del sistema informático que se hayan presentado todos los documentos e informaciones previstas en la ley, y que el agente consignatario del medio de transporte, o su agente transportista, haya emitido la notificación de llegada a la administración aduanera correspondiente.
+
+PÁRRAFO. La Aduana autorizará la recepción legal del medio de transporte por vía electrónica, y autorizará la carga o descarga, tanto al operador del puerto como al transportista, sin perjuicio de las sanciones que correspondan por la presentación incompleta, incorrecta o tardía de los documentos e informaciones requeridas.

@@ -1,0 +1,3 @@
+ARTÍCULO 286. El Comité Nacional de Facilitación de Comercio, en sus atribuciones de conocer, promover y gestionar todos aquellos temas vinculados a la facilitación comercial, servirá como de espacio de diálogo permanente público-privado y socialización de los temas relacionados con el fortalecimiento y desarrollo del Sistema de Ventanilla Única de Comercio Exterior, así como para analizar y dar seguimiento continuo a los trámites, avances y dificultades relacionados con el Sistema de Ventanilla Única de Comercio Exterior, que concluyan en recomendaciones a las autoridades gubernamentales competentes, de soluciones expeditas y efectivas, de acuerdo a la naturaleza del caso o situación de que se trate.
+
+Sección II Del Operador Económico Autorizado (OEA)

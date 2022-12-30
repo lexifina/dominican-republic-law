@@ -1,0 +1,1 @@
+ARTÍCULO 21. Aplicación del Control Aduanero. Las acciones a realizar como medidas de control serán el resultado del nivel de riesgo y la selectividad de la carga que presenten las mercancías, pasajeros, tripulación y los operadores aduaneros y se ejecutarán según lo establecido en la Ley de Aduanas de la República Dominicana y este Reglamento.
