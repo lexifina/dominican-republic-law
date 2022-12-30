@@ -1,0 +1,1 @@
+ARTÍCULO 216. La liberación para la categoría D deberá ser facilitada utilizando la guía de empresa de despacho expreso de envíos, cuando la información necesaria haya sido recibida por Aduana y todos los requisitos para su liberación hayan sido cumplidos.
