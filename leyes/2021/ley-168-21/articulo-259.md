@@ -1,0 +1,1 @@
+ARTÍCULO 259. Recursos. La resolución decisoria al ponerle fin al procedimiento administrativo sancionador ordinario o simplificado podrá ser objeto de los recursos en sede administrativa, así como de los recursos contenciosos ante la Jurisdicción Contenciosa Administrativa, en la forma y plazos contemplados en las leyes respectivas sobre la materia.
