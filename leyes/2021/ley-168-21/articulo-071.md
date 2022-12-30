@@ -1,0 +1,1 @@
+ARTÍCULO 71. Determinación de la obligación tributaria aduanera. La determinación de la obligación tributaria aduanera por parte de la Administración se realizará a partir de las informaciones y elementos suministrados por el sujeto pasivo en la declaración. Corresponderá a la Administración determinar y fijar la cuantía de los tributos adeudados al fisco por dicho sujeto.

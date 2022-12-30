@@ -1,0 +1,1 @@
+ARTÍCULO 169. Desistimiento de la declaración. Cuando se produzca y autorice el desistimiento de una declaración, si el declarante ha pagado los derechos e impuestos correspondientes, la DGA otorgará, previa evaluación, un crédito para futuras importaciones.

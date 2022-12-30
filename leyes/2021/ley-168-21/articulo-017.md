@@ -1,0 +1,1 @@
+ARTÍCULO 17. Mesa Técnica de Riesgo. En cada institución paraaduaneras y en las otras instituciones citadas en el artículo anterior, se constituirá una Mesa Técnica de Riesgo con representantes de las áreas vinculadas a los roles de control paraaduanero.
