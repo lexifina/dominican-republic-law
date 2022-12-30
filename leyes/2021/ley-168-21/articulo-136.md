@@ -1,0 +1,3 @@
+ARTÍCULO 136. Condiciones para reclamación por avería posterior al levante de las mercancías. El consignatario tendrá un plazo de cinco (5) días calendario a partir del levante de las mercancías para solicitar la estimación de la avería. Constituye un requisito indispensable que las mercancías no hayan sido sometidas a un proceso de transformación, reparación o utilizadas, salvo que la utilización de las mercancías haya sido necesaria para constatar su avería.
+
+PÁRRAFO. La Aduana conformará la comisión correspondiente, procederá a verificar las mercancías en las instalaciones del consignatario y los hechos circunstanciados del caso.
