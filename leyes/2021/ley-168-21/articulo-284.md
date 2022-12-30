@@ -1,0 +1,1 @@
+ARTÍCULO 284. Los recaudos legalmente establecidos por concepto de autorizaciones, permisos, certificaciones o evaluación de conformidad, de las diferentes instituciones públicas para la realización de las operaciones de comercio exterior, se llevarán a cabo a través del pago electrónico con que contará el Sistema de Ventanilla Única de Comercio Exterior.

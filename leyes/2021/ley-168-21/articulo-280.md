@@ -1,0 +1,1 @@
+ARTÍCULO 280. Gerencia de Ventanilla Única de Comercio Exterior. Se crea la Gerencia de Ventanilla Única de Comercio Exterior, que tiene por objeto la implementación y funcionamiento del Sistema de Ventanilla Única de Comercio Exterior. La Gerencia de Ventanilla Única de Comercio Exterior dependerá orgánica y jerárquicamente del director general de la DGA.
