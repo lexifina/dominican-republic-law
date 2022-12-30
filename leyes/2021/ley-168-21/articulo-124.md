@@ -1,0 +1,1 @@
+ARTÍCULO 124. En caso de que la falta que dio lugar a la corrección no se justifique de conformidad con la ley, o no se configuren ninguno de las eximentes de responsabilidad previstas en la ley, se aplicarán las sanciones que correspondan, previo el agotamiento del procedimiento administrativo sancionador y observando los criterios de gradualidad previstos en la ley.
