@@ -1,0 +1,1 @@
+ARTÍCULO 195. De existir algún error de tipo lógico en los campos del mensaje transmitido a la Aduana, esta lo comunicará por vía electrónica para la realización de las rectificaciones correspondientes.
