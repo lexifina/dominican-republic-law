@@ -1,0 +1,1 @@
+ARTÍCULO 190. Con la información de ese manifiesto, la empresa de transporte expreso internacional podrá acceder ante la Aduana para requerir la liberación de envíos conforme a la categorización dispuesta en el presente Reglamento, así como preparar y presentar el despacho simplificado al tráfico de importación o exportación.

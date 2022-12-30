@@ -1,0 +1,1 @@
+ARTÍCULO 184. Las empresas de despacho expreso de envíos debidamente autorizadas serán las responsables de recoger los bultos, paquetes o encomiendas recibidas y trasladarlas al local del depósito correspondiente.

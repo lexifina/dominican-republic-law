@@ -1,0 +1,3 @@
+ARTÍCULO 6. Equipos e instrumentos de control, de seguridad electrónica, medición y prueba. En caso de que lo consideren necesario, los oficiales de aduanas podrán solicitar la cooperación de los operadores aduaneros para poner a su disposición los equipos de medición, de seguridad electrónica o prueba con que cuenten, así como los medios que sean necesarios para ejercer las tareas de control aduanero en la jurisdicción donde se produjo algún hallazgo, incidencia o discrepancia.
+
+PÁRRAFO. La negativa de cooperación por parte de los operadores aduaneros se sancionará conforme lo previsto en la Ley de Aduanas y el Código Tributario.
