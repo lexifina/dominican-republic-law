@@ -1,0 +1,1 @@
+ARTÍCULO 145. Inicio del plazo para realizar la declaración aduanera. El computo del plazo de los cinco (5) días hábiles para la declaración inicia a partir de la fecha de la recepción legal del medio de transporte.
