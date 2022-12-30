@@ -1,0 +1,3 @@
+ARTÍCULO 14. Órganos responsables de la gestión coordinada del riesgo. Se crea el Comité Nacional de Gestión de Riesgo, que será encabezado y presidido por la DGA, compuesto, asimismo, por los titulares de las entidades paraaduaneras enunciadas en este Reglamento. Este Comité establecerá las políticas, estrategias, lineamientos y directrices para la definición, establecimiento, implementación y administración de la GIR en las aduanas dominicanas. Estos lineamientos estarán definidos en el Manual de Riesgo de cada institución, los que deberán ser aprobados por el Comité Nacional de Riesgo en Aduanas.
+
+PÁRRAFO. El Comité podrá adoptar, para sus mejores prácticas, las recomendaciones de los organismos internacionales.

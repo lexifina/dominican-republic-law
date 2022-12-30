@@ -1,0 +1,1 @@
+ARTÍCULO 117. Las mercancías que ingresen por vía terrestre al territorio nacional serán sometidas al control aduanero en el paso fronterizo habilitado por el cual hayan ingresado, cumpliendo con todos los requisitos de ley para su despacho y levante, de acuerdo con el régimen al que se destinen.

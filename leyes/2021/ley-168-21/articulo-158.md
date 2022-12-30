@@ -1,0 +1,21 @@
+ARTÍCULO 158. Formalidades para la toma o extracción de muestras durante el examen previo y el proceso de despacho. El importador, exportador, consignatario o agente aduanero representante, una vez aprobado el examen previo, debe solicitar por escrito al Administrador de Aduanas de la jurisdicción de competencia la extracción de una muestra de la mercancía objeto de examen previo, indicando la cantidad que desea retirar y los motivos por los cuales hace dicha solicitud. Se hará uso de un acta de extracción de muestra, que es un documento en el que se registrarán las informaciones de la toma de muestra, y que servirá para autorizar su retiro, en caso de ser requerido durante un examen previo.
+
+PÁRRAFO I. La extracción de una muestra de la mercancía también se podrá llevar a cabo, posterior a la realización de la declaración aduanera, en el curso del proceso de verificación o aforo en zona primaria aduanera o en las instalaciones del operador aduanero donde se encuentre la mercancía en los casos de verificación a destino, cuando exista necesidad de resolver cualquier diferendo entre la autoridad aduanera y el importador, exportador, consignatario o agente aduanero representante, respecto de la mercancía y algún elemento que incida en la obligación tributaria aduanera.
+
+PÁRRAFO II. El Administrador de Aduanas ponderará las razones y, de justificarse, procederá a autorizar el retiro de muestras de zona primaria aduanera o donde se encuentre la mercancía, al operador aduanero correspondiente, indicando la mercancía autorizada a extraer, la cantidad y a qué documento de transporte pertenece.
+
+PÁRRAFO III. El oficial de Aduanas actuante, habilitado durante el examen previo, deberá completar el Acta de Extracción de Muestras con los siguientes datos: Número de documento de embarque, número de contenedor, en caso de que aplique; fecha de la extracción, administración aduanera o lugar donde se realice la extracción, cantidad, condición y descripción detallada de las muestras, marca y número de los bultos correspondientes, empaques utilizados para protegerlas y cualquier otra observación adicional aplicable.
+
+PÁRRAFO IV. El Acta de Extracción de Muestra será firmada por el oficial de Aduanas designado por la persona que llevó a cabo la solicitud o su representante y, en última instancia, por el administrador de Aduanas de la jurisdicción de competencia.
+
+PÁRRAFO V. La extracción de muestras se justifica cuando se requiera de un análisis, que puede ser simple o de laboratorio, para determinar su composición, naturaleza, características físicas y químicas, a los fines de poder realizar una correcta clasificación arancelaria u otra causal atendible. En los casos de extracción para fines de análisis de laboratorio, deberá realizarse por personal técnico del mismo, siguiendo el procedimiento establecido en el protocolo de extracción de muestras. El análisis puede ser realizado en el laboratorio de la DGA u otro debidamente acreditado.
+
+- 73 -
+
+PÁRRAFO VI. En caso de que las muestras hayan sido analizadas tanto por el laboratorio de la DGA como por un laboratorio acreditado y los resultados sean contradictorios y discrepen uno del otro, se deberá contratar a un tercer laboratorio nacional o internacional debidamente acreditado, cuyo dictamen será definitivo y vinculante para todas las partes, en aras de cumplir con el principio de objetividad y buena administración. Si las dos primeras pruebas son coincidentes, se tomará como vinculante la prueba realizada por la DGA.
+
+PÁRRAFO VII. La cantidad a extraer como muestra no debe exceder de la cantidad necesaria a los efectos del reconocimiento o análisis; y todo gasto en que se incurra durante el proceso de examen previo, extracción y análisis de las muestras, será responsabilidad del declarante.
+
+PÁRRAFO VIII. La Aduana no exigirá una declaración de mercancías por separado respecto a las muestras cuya extracción fuera autorizada bajo la supervisión de la Aduana, a condición de que las muestras mencionadas sean incluidas en la correspondiente declaración.
+
+PÁRRAFO IX. La DGA establecerá, mediante norma general, el protocolo para las tomas de muestras de mercancías sujetas a pruebas de laboratorio.

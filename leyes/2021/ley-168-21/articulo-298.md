@@ -1,0 +1,1 @@
+ARTÍCULO 298. De los beneficios de la Certificación como Operador Económico Autorizado. Las empresas OEA podrán hacer uso de los beneficios establecidos en las leyes que regulan la materia, este Reglamento y las normas aplicables.

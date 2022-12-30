@@ -1,0 +1,1 @@
+ARTÍCULO 311. Notificación de revocación. La DGA notificará la resolución de revocación donde se exponen concretamente los motivos de la medida la cual puede ser recurrible por las vías que la ley y este Reglamento disponen.
