@@ -1,0 +1,7 @@
+ARTÍCULO 137. Procedimiento para expedición indirecta. Si el aforo se realizó en las instalaciones del exportador y las mercancías aún no han sido trasladadas a la administración aduanera por donde estaba previsto embarcarse, el declarante deberá corregir la declaración y la solicitud de entrada de la carga, cuando esta se haya efectuado, para indicar la administración aduanera de salida efectiva.
+
+PÁRRAFO I. Si las mercancías se encuentran en la administración aduanera por donde se iban a embarcar inicialmente, y se procedió con el aforo de las mercancías, se deberá corregir la declaración, y el traslado de las mercancías podrá realizarse con una custodia o utilizando únicamente sellos y precintos electrónicos en función del nivel de riesgo del exportador. En todo caso, el traslado se efectuará mediante carta de porte carretero, la que será aprobada por la Administración de Aduanas de partida, y validada por la Administración de Aduanas de salida efectiva.
+
+- 57 -
+
+PÁRRAFO II. En la administración aduanera de salida efectiva no se volverá a practicar el aforo de las mercancías, salvo que los contenedores presenten evidencias de haber sido manipulados, no cuenten con los dispositivos electrónicos de seguridad exigidos o los sellos presenten signos de haber sido forzados o violados, se haya reportado anomalía en su operación durante el viaje, o cuando el sistema de análisis de riesgo así lo establezca, sin menoscabo de las facultades legales de control que tiene la autoridad aduanera y los demás organismos paraaduaneros del Estado.

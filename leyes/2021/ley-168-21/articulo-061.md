@@ -1,0 +1,1 @@
+ARTÍCULO 61. Recursos. La resolución decisoria, al ponerle fin al procedimiento de fiscalización posterior, podrá ser objeto de los recursos administrativos, así como de los recursos contenciosos ante la jurisdicción contencioso administrativa, en la forma y plazos contemplados en las leyes que rigen la materia.
