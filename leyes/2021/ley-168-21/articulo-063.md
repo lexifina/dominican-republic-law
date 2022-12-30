@@ -1,0 +1,1 @@
+ARTÍCULO 63. Carácter preclusivo del proceso de conciliación. Una vez finalizado el proceso de conciliación y transcurridos los plazos correspondientes, se producirá la preclusión y se perderá la oportunidad de realizar las actuaciones de que se trate, salvo por hecho fortuito, fuerza mayor o causas atribuibles a la Administración.
