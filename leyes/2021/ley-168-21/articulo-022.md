@@ -1,0 +1,3 @@
+ARTÍCULO 22. Empresas certificadas como Operadores Económicos Autorizados (OEA). Al margen de los beneficios establecidos para las empresas calificadas como Operadores Económicos Autorizados en virtud de la Ley núm. 168-21 y el presente Reglamento, sus declaraciones y operaciones serán sometidas a los procesos de evaluación y análisis, que podrán recibir revisiones aleatorias, o que partan de indicios de riesgos no detectados en el sistema de la selectividad de la carga, para evaluación del nivel de cumplimiento de estas y ser sometidas a controles de inspección física por los funcionarios aduaneros y paraaduaneros competentes, en virtud de la potestad de control que le es inherente e indelegable a la DGA.
+
+- 13 -

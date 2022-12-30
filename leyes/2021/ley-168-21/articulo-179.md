@@ -1,0 +1,1 @@
+ARTÍCULO 179. Los envíos que sean transportados por las empresas de despacho expreso de envíos, deberán identificarse individualmente con su número de guía expresa que para todos los efectos equivaldrá a la guía aérea hija Air waybill.

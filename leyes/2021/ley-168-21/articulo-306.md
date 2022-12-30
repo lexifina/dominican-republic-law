@@ -1,0 +1,5 @@
+ARTÍCULO 306. De la suspensión y revocación de la autorización como Operador Económico Autorizado. La resolución que autoriza un Operador Económico Autorizado es un acto sujeto a condición, Por tanto, no obstante su expedición, si con posterioridad se comprueba el incumplimiento de las condiciones o requisitos exigidos para su emisión, la DGA podrá suspender o revocar dicha autorización
+
+PÁRRAFO I. La suspensión de la autorización es una medida cautelar o provisional que conlleva la interrupción temporal e inmediata de los beneficios otorgados al Operador Económico Autorizado. La DGA podrá de oficio declarar la suspensión de la certificación OEA mediante comunicación escrita que deberá ser notificada por la vía correspondiente; y que se regirá por las medidas cautelares o provisionales del procedimiento administrativo sancionador y de cancelación de licencias las cuales resultan ser comunes a los demás procedimientos.
+
+PÁRRAFO II. La revocación debe tramitarse conforme al capítulo del procedimiento administrativo sancionador y cancelación de licencias previsto en el presente Reglamento.
