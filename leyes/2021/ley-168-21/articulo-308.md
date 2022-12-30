@@ -1,0 +1,1 @@
+ARTÍCULO 308. Si la DGA establece, de acuerdo con la sección precedente, que no cabe ninguna otra solución, en caso de incumplimiento sustancial de las condiciones y modalidades de la autorización, puede resolver la revocación de la autorización del OEA existente o en proceso de certificación, previo agotamiento del debido procedimiento administrativo.

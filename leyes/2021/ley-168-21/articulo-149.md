@@ -1,0 +1,3 @@
+ARTÍCULO 149. Punto de partida del plazo para presentar la declaración de exportación en pasos fronterizos terrestres. El plazo para la presentación de la declaración de salida de mercancías por aduanas fronterizas terrestres se calculará a partir de la recepción de la solicitud de entrada de la carga en la administración aduanera de salida, el cual no podrá ser mayor de dos (2) días hábiles.
+
+PÁRRAFO. La carta porte debe contener la fecha de salida e indicar la administración fronteriza terrestre por la que estará saliendo la carga. Debe ser solicitada tres (3) días antes de generar la declaración de exportación. Esto aplicará también para los tránsitos que van a salir por fronteras terrestres.
