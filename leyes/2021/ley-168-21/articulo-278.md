@@ -1,0 +1,3 @@
+ARTÍCULO 278. Las instituciones públicas que por mandato legal deban intervenir en la verificación física de la mercancía o en la revisión de la carga que ingrese o salga del territorio nacional por puertos, aeropuertos o pasos fronterizos, garantizarán que esta operación se realice de manera simultánea y una única vez, bajo la coordinación de la Dirección General de Aduanas, sin desmedro de aquellos casos de flagrante delito, legítima sospecha o seguridad nacional.
+
+PÁRRAFO. Las instituciones actuantes utilizarán los estándares locales e internacionales generalmente aceptados para la realización de las verificaciones físicas a los fines de garantizar la inocuidad y calidad de la carga.

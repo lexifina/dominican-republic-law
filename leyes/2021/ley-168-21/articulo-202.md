@@ -1,0 +1,1 @@
+ARTÍCULO 202. La Aduana podrá, sin entorpecer la fluidez del trámite, aplicar verificaciones físicas aleatorias de las mercancías, de conformidad con la metodología de análisis de riesgo preestablecida.
