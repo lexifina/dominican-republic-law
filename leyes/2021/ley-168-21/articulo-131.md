@@ -1,0 +1,1 @@
+ARTÍCULO 131. Notificación de averías y mermas por parte del transportista. El transportista debe informar en el reporte de finalización de descarga, las mermas, averías o daños que se produjeron durante su transporte y descarga.
