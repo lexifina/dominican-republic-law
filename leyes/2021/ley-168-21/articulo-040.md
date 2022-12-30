@@ -1,0 +1,1 @@
+ARTÍCULO 40. Fiscalización durante el proceso de despacho aduanero. Los órganos fiscalizadores podrán ejercer y adoptar las medidas de supervisión y control sobre las mercancías, la declaración y todos los documentos de importación exigible que la sustentan.
