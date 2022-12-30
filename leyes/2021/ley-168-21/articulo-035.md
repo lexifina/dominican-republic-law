@@ -1,0 +1,1 @@
+ARTÍCULO 35. Plazos. Los plazos previstos en los procedimientos administrativos de fiscalización se entenderán como días francos. Por tanto, para fines de cómputos de dichos plazos, no se contará el día de la notificación ni el día de vencimiento, y serán hábiles, es decir, se computarán de lunes a viernes, excluyendo sábados, domingos y días feriados.
