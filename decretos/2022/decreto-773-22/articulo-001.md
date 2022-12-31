@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone la suspensión de labores en el territorio nacional, en los sectores tanto público como privado, durante el día 2 de enero de 2023, a causa de las razones indicadas en la parte considerativa del presente decreto.
