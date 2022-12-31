@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Premio Anual de Artesanía, el cual será organizado y costeado con fondos del Ministerio de Cultura, con el objetivo de premiar la creatividad y la innovación en la producción artesanal.
