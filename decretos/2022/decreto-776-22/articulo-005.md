@@ -1,0 +1,1 @@
+Artículo 5. Reglamento interno. Los miembros del Consejo Interministerial de Propiedad Intelectual deberán elaborar y aprobar su reglamento interno, en un plazo no mayor de 3 meses desde la fecha de emisión del presente decreto.
