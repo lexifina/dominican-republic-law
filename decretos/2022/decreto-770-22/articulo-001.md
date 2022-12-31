@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Premio Internacional Pedro Henríquez Ureña en honor a la productividad literaria, la crítica y la creación del pensamiento en la obra de toda una vida de Pedro Henríquez Ureña; con el propósito de incentivar la creación literaria, la crítica literaria y el pensamiento humanístico.
