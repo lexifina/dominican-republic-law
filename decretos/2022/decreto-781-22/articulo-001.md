@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque de zonas francas que se denominará Zona Franca Industrial Duarte-Cayacoa, bajo la administración técnica y operativa de la compañía Corporación Zona Franca Autopista Duarte Cayacoa, S.R.L., el cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, del 15 de enero de 1990, sobre el Fomento de Zonas Francas.
