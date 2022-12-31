@@ -1,0 +1,1 @@
+Artículo 6. Derogación. El presente decreto deroga el Decreto núm. 303-01, que crea e integra la Comisión Nacional para la Protección de los Derechos de la Propiedad Intelectual, del 2 de marzo de 2001.
