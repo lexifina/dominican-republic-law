@@ -1,0 +1,1 @@
+Artículo 5.- Responsabilidad de difusión. Es responsabilidad del Ministerio de Educación y el Ministerio de Cultura la difusión del Caballo de Paso Higüeyano como Raza Nacional, lo que debe ser explicado en todas las escuelas públicas y privadas del territorio nacional y promovido como parte de la cultura nacional.
