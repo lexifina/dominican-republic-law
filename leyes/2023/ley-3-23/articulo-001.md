@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto declarar el Caballo de Paso Higüeyano como Raza Nacional de la República Dominicana, con la finalidad de exaltar la existencia, salvaguardar la genética y proteger el desarrollo del Caballo de Paso Higüeyano.
