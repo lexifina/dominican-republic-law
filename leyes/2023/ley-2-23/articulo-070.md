@@ -1,0 +1,1 @@
+Artículo 70.- Intervención de terceros. La intervención de los terceros ante la jurisdicción de envío está sometida a las mismas reglas que las aplicables ante la jurisdicción cuya decisión ha sido casada.
