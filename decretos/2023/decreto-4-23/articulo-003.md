@@ -1,0 +1,3 @@
+ARTICULO 3. Las bancas de apuestas de loterías, agencias o puntos de venta que incumplan con sus deberes tributarios establecidos en las leyes, así como las normativas que regula el sector, serán objeto de las sanciones establecidas en la normativa correspondiente.
+
+PARRAFO. La Dirección de Casinos y Juegos de Azar del Ministerio de Hacienda, conjuntamente con la Lotería Nacional, deberá mantener una inspección constante de todas las bancas de loterías, agencias o puntos de ventas. Para tales fines, la Dirección General de Impuestos Internos (DGII) deberá proporcionar las informaciones necesarias de forma permanente.
