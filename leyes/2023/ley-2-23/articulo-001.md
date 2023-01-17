@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer un procedimiento para conocer de los recursos de casación interpuestos en el ámbito de las materias civil, comercial, laboral, inmobiliaria, contencioso administrativo y contencioso tributario.
