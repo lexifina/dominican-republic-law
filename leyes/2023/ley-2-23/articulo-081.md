@@ -1,0 +1,1 @@
+Artículo 81.- Definición de días hábiles. Para los fines de esta ley los días hábiles son aquellos que sean laborables para la secretaría general de la Suprema Corte de Justicia, fuera de estos días no podrá realizarse ninguna actuación, aun fuere extrajudicial.
