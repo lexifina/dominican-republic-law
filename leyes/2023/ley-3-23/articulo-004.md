@@ -1,0 +1,1 @@
+Artículo 4.- Responsabilidad de salvaguardia y promoción. Es responsabilidad del Ministerio de Agricultura la salvaguardia del Caballo de Paso Higüeyano, mediante el fomento y la ejecución de planes y programas de investigación, crear condiciones para inversiones y desarrollo y su difusión en el ámbito nacional.
