@@ -1,0 +1,1 @@
+Artículo 48.- Motivos de inhibición y recusación. Los jueces pueden inhibirse o ser recusados por las partes en razón de las causas legales establecidas en el derecho común, así como en cualquier otra causa, fundada en motivos graves, que afecten su imparcialidad o independencia.
