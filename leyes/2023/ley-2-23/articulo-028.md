@@ -1,0 +1,1 @@
+Artículo 28.- Remisión del expediente a la sala. Una vez depositados los originales de los memoriales de casación y de defensa y sus correspondientes notificaciones, o vencidos los plazos establecidos, el secretario general remitirá en un plazo de tres (3) días hábiles el expediente así completado al presidente de la sala que conocerá el recurso, vía secretaria de dicha sala.
