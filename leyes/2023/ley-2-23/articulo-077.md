@@ -1,0 +1,1 @@
+Artículo 77.- Segunda casación. Si la segunda sentencia es casada con envío por igual motivo que la primera, el segundo tribunal al cual se reenvíe el asunto deberá atenerse estrictamente a la decisión de las Salas Reunidas de la Corte de Casación respecto a este punto de derecho juzgado por ésta.
