@@ -1,0 +1,1 @@
+Artículo 84.- Fijación de plazo. En los casos en que esta ley permite la fijación de un plazo judicial, los jueces lo fijan conforme con la naturaleza del procedimiento y a la importancia de la actividad que se debe cumplir, teniendo en cuenta los derechos de las partes.
