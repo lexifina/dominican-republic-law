@@ -1,0 +1,1 @@
+Artículo 91.- Dictado de resolución. El pleno de la Suprema Corte de Justicia, dentro de los dos (2) meses de la promulgación de esta ley, dictará la resolución sobre el procedimiento para la interposición y juzgamiento de las demandas en suspensión de la ejecución de la sentencia recurrida en casación, conforme con esta ley.
