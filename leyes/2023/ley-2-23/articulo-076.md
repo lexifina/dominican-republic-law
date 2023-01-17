@@ -1,0 +1,1 @@
+Artículo 76.- Procedimiento. El procedimiento de casación a seguir ante las Salas Reunidas de la Corte de Casación será el mismo establecido por esta ley para el primer recurso de casación sobre cualquier punto de derecho.
