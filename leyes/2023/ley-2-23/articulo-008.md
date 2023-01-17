@@ -1,0 +1,1 @@
+Artículo 8.- Alcance de la casación. Al conocer del fondo del recurso de casación la Corte de Casación decide si admite o desestima los medios en que se funda el recurso, pero sin conocer del fondo del asunto, salvo en los casos excepcionalmente establecidos en esta ley.
