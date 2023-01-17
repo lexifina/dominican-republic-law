@@ -1,0 +1,1 @@
+Artículo 73.- Fallo de la jurisdicción de envío. La jurisdicción de envío estatuye sobre todas las pretensiones de las partes en las mismas condiciones y atribuciones que el tribunal cuya decisión fue casada, pero conforme con el alcance de la casación.
