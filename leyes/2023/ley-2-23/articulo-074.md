@@ -1,0 +1,1 @@
+Artículo 74.- Recursos contra los fallos de la jurisdicción de envío. Las decisiones dictadas por la jurisdicción de envío serán susceptibles de las vías de recursos ordinarios y extraordinarios que sean admisibles conforme con el derecho común.

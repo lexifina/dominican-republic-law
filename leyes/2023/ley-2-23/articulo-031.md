@@ -1,0 +1,1 @@
+Artículo 31.- Asignación de expedientes. Corresponde al presidente de la sala distribuir de forma aleatoria los expedientes a los jueces ponentes, sin perjuicio de que con el acuerdo del pleno de la sala se disponga cualquiera otra modalidad de asignación de los expedientes.
