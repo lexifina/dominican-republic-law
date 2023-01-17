@@ -1,0 +1,1 @@
+Artículo 6.- Fondos. Los fondos para la ejecución de esta ley serán consignados en el presupuesto del Ministerio de Agricultura, en base a los recursos asignados en el Presupuesto General del Estado, a partir del año siguiente a la entrada en vigencia de esta ley.
