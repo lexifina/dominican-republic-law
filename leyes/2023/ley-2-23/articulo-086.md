@@ -1,0 +1,1 @@
+Artículo 86.- Cálculo de otros plazos. Los plazos que establece el procedimiento de casación y el término de la distancia, se calcularán del mismo modo que los fijados en las leyes de procedimiento común.
