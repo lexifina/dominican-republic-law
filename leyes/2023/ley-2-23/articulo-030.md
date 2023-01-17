@@ -1,0 +1,1 @@
+Artículo 30.- Estado de fallo. El recurso de casación quedará en estado de ser fallado desde el momento en que la sala correspondiente reciba del secretario general el expediente completo, salvo que la Corte de Casación decida fijar audiencia para conocer del recurso, en cuyo caso el asunto quedará en estado de fallo al día siguiente de celebrada dicha audiencia.
