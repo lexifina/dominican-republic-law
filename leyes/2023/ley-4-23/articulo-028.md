@@ -1,0 +1,1 @@
+Artículo 28.- Conformación de las Oficialías del Estado Civil. Las oficialías del Estado Civil estarán conformadas por un oficial del Estado Civil, un número de suplentes y personal auxiliar determinados, según las necesidades del servicio y un asistente administrativo (a), cuyas funciones serán reglamentadas por el Pleno de la Junta Central Electoral.
