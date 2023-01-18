@@ -1,0 +1,1 @@
+Artículo 8.- Atribuciones en materia de Registro Civil. La Junta Central Electoral es el custodio de la identidad de las personas y la máxima autoridad de la cual dependen el Registro del Estado Civil y la Cédula de Identidad y Electoral.

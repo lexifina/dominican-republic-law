@@ -1,0 +1,1 @@
+Artículo 53.- Método de respaldo tecnológico. Los archivos almacenados tecnológicamente deberán ser duplicados con copias generadas conforme al método de respaldo que se adopte, en el marco de las aplicaciones utilizadas en el sistema de almacenamiento original.
