@@ -1,0 +1,1 @@
+Artículo 47.- Formas de registro. Los actos del Estado Civil se registrarán en formatos y soportes electrónico y físico, cuyo asiento, después de su cierre, se archivará en registros de seguridad conforme a los modelos aprobados por el Pleno de la Junta Central Electoral.
