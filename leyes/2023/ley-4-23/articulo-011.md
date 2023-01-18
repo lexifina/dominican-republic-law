@@ -1,0 +1,1 @@
+Artículo 11.- Conservación y custodia de los registros del Estado Civil. La Junta Central Electoral tendrá a su cargo la conservación y custodia de los registros y datos llevados por las oficialías del Estado Civil y delegaciones de oficialías, conforme las formalidades reglamentadas por la Junta Central Electoral.

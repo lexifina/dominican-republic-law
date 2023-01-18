@@ -1,0 +1,1 @@
+Artículo 52.- Custodia y conservación. Los libros registros físicos originales y documentación de soporte, de los que se dispusiere a la entrada en vigencia de esta ley, sujetos al sistema de almacenamiento tecnológico, deberán mantenerse en los archivos de la Junta Central Electoral en un lugar adecuado para su custodia y conservación.
