@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer las disposiciones que rigen las actuaciones y efectos del Sistema Nacional de Registro del Estado Civil y los requerimientos para la obtención de los servicios ciudadanos relativos a los Actos del Estado Civil.
