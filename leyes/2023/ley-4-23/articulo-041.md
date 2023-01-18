@@ -1,0 +1,1 @@
+Artículo 41.- Acta del Estado Civil. El acta del Estado Civil es el documento instrumentado por un funcionario autorizado del Registro del Estado Civil, que prueba la ocurrencia de un acto del estado civil, el cual constituye un registro permanente y oficial de un acontecimiento en particular relacionado con el estado civil inherente a las personas.
