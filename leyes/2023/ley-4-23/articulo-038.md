@@ -1,0 +1,1 @@
+Artículo 38.- Delegaciones de oficialías. Las oficialías del Estado Civil tendrán bajo su responsabilidad oficinas dedicadas al registro de nacimiento y defunciones ubicadas en centros de salud y cementerios que funcionan en el territorio nacional.
