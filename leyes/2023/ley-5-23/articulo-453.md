@@ -1,0 +1,5 @@
+Artículo 453.- Modalidades del seguro. El seguro de naves puede ser contratado en dos modalidades:
+
+1) Por viaje: Si el seguro se contrata por viaje, salvo estipulación en contrario en la póliza, el riesgo comienza para el asegurador tan pronto la nave se encuentre en el lugar de salida, en condiciones de seguridad, en el momento en que el contrato se perfecciona. La expresión condiciones de seguridad significa que la nave esté en posesión del asegurado y no bajo captura o arresto y en condiciones aptas de navegabilidad; y
+
+2) Por tiempo: Si el seguro se contrata por tiempo, salvo estipulación en contrario en la póliza, el riesgo comienza para el asegurador tan pronto inicia la vigencia contratada. En el seguro por tiempo, si al vencimiento del plazo la nave se encuentra navegando o está en peligro o en un puerto de refugio o de escala, el seguro queda prorrogado, previa notificación por escrito y aceptación por parte del asegurador, hasta que la nave arribe al puerto de destino, abonando al asegurador la proporción de prima que corresponda al tiempo de prórroga.
