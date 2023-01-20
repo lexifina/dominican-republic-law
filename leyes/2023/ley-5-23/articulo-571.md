@@ -1,0 +1,1 @@
+Artículo 571.- Pagos a cuenta. El ajustador de avería gruesa podrá solicitar a los interesados o a sus aseguradores, por escrito firmado y fechado por él y en cualquier momento del proceso de la liquidación, pagos a cuenta de la contribución final que les correspondan, los que deberán ser abonados sin demora.

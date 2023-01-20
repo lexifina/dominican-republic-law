@@ -1,0 +1,3 @@
+Artículo 102.- Exclusiones. Se excluyen los créditos señalados en los numerales 3) y 4) del artículo 101, cuando deriven del transporte marítimo de hidrocarburos u otras sustancias nocivas o peligrosas, si estuvieran amparados por las previsiones de una cobertura aseguradora obligatoria, dispuesta por un convenio internacional.
+
+Párrafo.- Se excluyen los créditos de los numerales 3) y 4), del artículo 101, cuando deriven de las propiedades radioactivas o de sus combinaciones con las propiedades tóxicas, explosivas u otras propiedades peligrosas del combustible nuclear o de los productos o desechos radioactivos.
