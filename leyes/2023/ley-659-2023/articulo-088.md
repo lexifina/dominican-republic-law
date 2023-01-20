@@ -1,0 +1,1 @@
+Artículo 88.- Procedimiento para la declaración de nacimiento póstuma (Post-Mortem). La Junta Central Electoral reglamentará el procedimiento e indicará los requisitos para la aplicación efectiva del artículo 86 conforme al ordenamiento jurídico interno.

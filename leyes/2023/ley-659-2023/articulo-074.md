@@ -1,0 +1,3 @@
+Artículo 74.- Restricciones para registro de nombre. Los nombres que se le otorguen a una persona no podrán atentar contra la dignidad ni objetivamente perjudicar ni crear confusión en cuanto a la identificación del sexo de la persona.
+Párrafo I.- En caso de que surjan conflictos en lo relativo al nombre, el oficial del Estado Civil queda facultado a negar la asignación de nombres que se encuentren en alguno de los supuestos mencionados y pondrá en conocimiento sobre el particular a la Dirección Nacional de Registro del Estado Civil para dirimir y resolver el conflicto.
+Párrafo II.- No podrá imponerse al nacido nombre que ostente uno de sus hermanos con idénticos apellidos, a no ser que hubiera fallecido.

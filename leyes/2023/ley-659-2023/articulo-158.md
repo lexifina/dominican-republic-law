@@ -1,0 +1,1 @@
+Artículo 158.- Matrimonio religioso. El matrimonio religioso es aquel que se contrae de acuerdo a las normas establecidas en la Ley No.198-11, de fecha 3 de agosto de 2011, que regula los matrimonios religiosos y sus efectos en la República Dominicana.

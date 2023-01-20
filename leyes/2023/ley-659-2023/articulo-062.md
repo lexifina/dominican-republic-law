@@ -1,0 +1,1 @@
+Artículo 62.- Verificación y consulta. La Junta Central Electoral, a través de la Dirección Nacional de Registro del Estado Civil, podrá brindar por internet u otros sistemas de comunicación, servicios de verificación y consulta de identificación ciudadana, de conformidad con las tarifas y la reglamentación aprobada al efecto por el Pleno de la Junta Central Electoral.
