@@ -1,0 +1,2 @@
+Artículo 123.- El reconocimiento voluntario. El reconocimiento voluntario será hecho por el padre; en caso del fallecimiento, ausencia o incapacidad de este, el reconocimiento podrá ser hecho por el abuelo paterno o por la abuela paterna, estando sujeto a que él, a su vez, haya reconocido a su hijo.
+Párrafo.- En caso de que el hijo fallecido no haya sido reconocido, podrán realizarse ambos reconocimientos, el del hijo fallecido y el del nieto.

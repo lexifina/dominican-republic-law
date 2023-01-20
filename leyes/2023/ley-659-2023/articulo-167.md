@@ -1,0 +1,1 @@
+Artículo 167.- Consentimiento. Se dispone que el consentimiento para contraer matrimonio dado por los contrayentes se hará de manera verbal ante el oficial del Estado Civil que celebra el matrimonio y en presencia de los testigos, quedando el consentimiento escrito al firmar el acta de matrimonio.
