@@ -1,0 +1,1 @@
+Artículo 549.- Definición. La avería gruesa consiste en un sacrificio o un gasto extraordinario realizado en forma intencional y razonable, para la seguridad común y con el propósito de preservar la propiedad comprendida en la aventura marítima de un peligro real, actual o inminente.

@@ -1,0 +1,1 @@
+Artículo 199.- Demandas incidentales. Cualquier contestación, medios de nulidad, de forma o de fondo, contra el procedimiento de embargo que surja en el curso del mismo y que produzca algún efecto respecto del mismo, constituirá un verdadero incidente del embargo y deberá regirse según este capítulo.
