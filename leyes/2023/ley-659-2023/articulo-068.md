@@ -1,0 +1,1 @@
+Artículo 68.- Registro de Nacimiento. El registro de nacimiento es la inscripción del nacimiento de una persona en el registro civil, el cual permite reconocer su existencia legal e individualizarla con la designación de un nombre, apellido y un número único de identidad (NUI).
