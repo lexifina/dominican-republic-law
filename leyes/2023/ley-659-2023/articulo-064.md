@@ -1,0 +1,2 @@
+Artículo 64.- Firma digital. La Junta Central Electoral y sus dependencias dispondrán de firma digital reconocida. Mediante dicha firma, serán practicados los asientos del Registro Civil, las actas y las certificaciones que se expidan de su contenido.
+Párrafo.- Los ciudadanos podrán acceder a los servicios del Registro Civil mediante firma digital, de acuerdo con lo dispuesto en la Ley No.126-02, del 4 de septiembre de 2002, sobre Comercio Electrónico, Documentos y Firmas Digitales.
