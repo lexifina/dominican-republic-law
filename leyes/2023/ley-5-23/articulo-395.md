@@ -1,0 +1,1 @@
+Artículo 395.- Formularios tipo. Cuando el seguro se sujete a cláusulas de formularios conocidos en la práctica del mercado, bastará que se consigne con precisión dichas cláusulas en la póliza para que formen parte integrante del contrato.

@@ -1,0 +1,1 @@
+Artículo 361.- Tasas portuarias y otras tarifas. Las tasas portuarias, practicaje o cualesquiera otras tasas vinculadas con el atraque de la embarcación remolcada serán sufragadas por el armador o naviero de la nave remolcada, así como todos los gastos de la apertura de los puentes o bloqueos.

@@ -1,0 +1,1 @@
+Artículo 391.- Declaración falsa. La declaración falsa y la ocultación u omisión de declarar los hechos o circunstancias a que se refiere el artículo 390 efectuadas de mala fe, acarrean la nulidad absoluta del contrato de seguro y liberan de toda responsabilidad al asegurador, el que tendrá derecho a hacer suya la prima entera.

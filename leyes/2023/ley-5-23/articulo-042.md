@@ -1,0 +1,1 @@
+Artículo 42.- Control, supervisión y vigilancia de las naves marítimas. La Armada de República Dominicana mantendrá bajo su dependencia, el control, la supervisión y vigilancia de la seguridad de las naves marítimas, de conformidad con las normas vigentes.

@@ -1,0 +1,1 @@
+Artículo 401.- Vigencia del seguro por viaje. Cuando se contrata una póliza por viaje, la aventura deberá iniciarse dentro de un lapso razonable después del perfeccionamiento del contrato, de lo contrario el asegurador podrá rescindir el contrato, cursando aviso por escrito al asegurado.

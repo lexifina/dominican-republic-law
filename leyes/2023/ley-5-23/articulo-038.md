@@ -1,0 +1,1 @@
+Artículo 38.- Condición de publicidad del registro de naves marítimas. El registro, que afecta a las naves marítimas inscritas, es público, por lo que cualquier persona que tenga un interés legítimo tendrá acceso al conocimiento del contenido de sus asientos y podrá obtener certificaciones, extractos y copias, en los términos que se determinen reglamentariamente.

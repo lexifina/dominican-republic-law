@@ -1,0 +1,3 @@
+Artículo 240.- Responsabilidad civil y penal. El jefe y los oficiales de máquinas responderán ante el armador o el naviero de todos los daños y perjuicios que se produzcan como consecuencia del incumplimiento doloso o culposo de sus obligaciones, sin perjuicio de la responsabilidad penal a que hubiere lugar si resultare probado haber mediado delito o falta.
+
+Párrafo.- El jefe de máquinas ejercerá el mando sobre todos los demás oficiales de máquinas y sobre todo el personal del departamento y tendrá a su cargo el aparato motor, las máquinas auxiliares, el combustible, lubricantes y todo cuando, según los reglamentos, constituye a bordo materia de la competencia del departamento de máquinas.

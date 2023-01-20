@@ -1,0 +1,1 @@
+Artículo 21.- Registro de naves en representación consular dominicana. Si la nave se encuentra fuera del Estado dominicano, el registro se realizará ante cualquier representación consular de la República Dominicana en el extranjero, la cual actuará en coordinación con el Registro Nacional de Naves Marítimas.

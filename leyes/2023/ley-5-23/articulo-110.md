@@ -1,0 +1,1 @@
+Artículo 110.- Reclamo por fletes y pasajes. Los privilegios por créditos sobre fletes y pasajes solo podrán ser exigibles cuando no hubiesen sido percibidos por el armador (propietario) o por el naviero, aunque los importes por esos conceptos estuvieran en poder del capitán o del agente consignatario de naves marítimas.
