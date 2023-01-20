@@ -1,0 +1,1 @@
+Artículo 146.- Matrimonio civil. El matrimonio civil es aquel celebrado por ante un oficial del Estado Civil, persona investida con la facultad legal de conformidad con esta ley, para inscribirlo en los registros a su cargo.
