@@ -1,0 +1,1 @@
+Artículo 31.- Desplazamiento en lastre. El desplazamiento en lastre es el peso total de una nave marítima cuando está lista para navegar y solo contiene avituallamientos, provisiones, agua, combustibles y la dotación.
