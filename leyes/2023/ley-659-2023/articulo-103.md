@@ -1,0 +1,1 @@
+Artículo 103.- Instrumentalización de registros de nacimientos. Los registros de nacimiento citados en el artículo 101, son instrumentados por los oficiales del Estado Civil dentro de sus atribuciones y jurisdicciones correspondientes, así como dentro del marco legal establecido para estos fines.
