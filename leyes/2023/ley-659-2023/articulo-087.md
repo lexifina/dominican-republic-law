@@ -1,0 +1,1 @@
+Artículo 87.- Declaración de nacimiento póstuma (Post-Mortem). El oficial del Estado Civil, a requerimiento de la parte interesada, tramitará la solicitud de declaración de nacimiento de una persona ya fallecida, por ante la Dirección Nacional de Registro del Estado Civil, la cual será aprobada por el Pleno de la Junta Central Electoral.

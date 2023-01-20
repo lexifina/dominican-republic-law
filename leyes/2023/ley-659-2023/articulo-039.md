@@ -1,0 +1,2 @@
+Artículo 39.- Composición de las delegaciones de oficialías. Funcionarán como oficinas adscritas a la Oficialía del Estado Civil de la circunscripción correspondiente, las cuales estarán conformadas por un personal de apoyo, que tendrá facultad para registrar y expedir las actas del Estado Civil, cuyas firmas podrán ser electrónicas o digitales.
+CAPÍTULO VII DE LOS ACTOS Y LAS ACTAS DEL ESTADO CIVIL

@@ -1,0 +1,2 @@
+Artículo 193.- Requisitos para la solicitud. La parte interesada o su representante legal procederán a completar el formulario destinado para la corrección administrativa, al cual le anexará los documentos justificativos para sustentar la corrección de datos por la vía administrativa.
+Párrafo.- En un plazo no mayor de treinta (30) días contados desde el momento de la solicitud, la Dirección Nacional de Registro del Estado Civil deberá dar respuesta mediante oficio firmado y sellado, dando cumplimiento al principio de celeridad.

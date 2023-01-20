@@ -1,0 +1,1 @@
+Artículo 86.- Registro de nacimientos sin vida. Los que nazcan sin vida se declararán en los registros de nacimiento que corresponda con la anotación de defunción, en base al certificado de defunción fetal.

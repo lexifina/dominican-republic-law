@@ -1,0 +1,1 @@
+Artículo 200.- Actas del Estado Civil inscritas en registro especial. En los casos previstos en el artículo 199, las actas del Estado Civil serán inscritas en un registro especial, cuyo cuidado y conservación serán objeto de reglamentación mediante resolución del Ministerio de las Fuerzas Armadas.
