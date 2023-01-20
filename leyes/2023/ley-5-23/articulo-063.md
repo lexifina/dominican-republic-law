@@ -1,0 +1,1 @@
+Artículo 63.- Requisitos para navegar. La nave marítima de pabellón nacional no podrá navegar sin estar provista de su patente de navegación y el certificado de navegabilidad, ya sea en aguas fluviales y territoriales dominicanas, como en aguas de otro Estado o aguas internacionales.

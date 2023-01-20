@@ -1,0 +1,1 @@
+Artículo 24.- Nacionalidad temporal. En los casos de abanderamiento provisional, la nave marítima poseerá la nacionalidad temporal del Estado de abanderamiento provisional, y a él corresponderá el ejercicio de la jurisdicción y del control, así como velar por el cumplimiento de las obligaciones establecidas en las leyes o convenios de dicho Estado de abanderamiento provisional.

@@ -1,0 +1,1 @@
+Artículo 508.- Importe de la remuneración. El importe de la remuneración será fijado por acuerdo entre las partes y en su defecto por el juez o el procedimiento de resolución alterna de conflicto que hayan convenido.

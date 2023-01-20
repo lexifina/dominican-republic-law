@@ -1,0 +1,3 @@
+Artículo 318.- Documento de embarque no negociable. El documento de embarque marítimo no negociable, conocido como Sea WayBill (SWB), evidencia el contrato de transporte y el recibo de la mercancía por el transportista o armador, aunque es un documento de título, no puede ser negociado como instrumento de crédito o bancario ni es endosable y solo funciona como una entrega expresa cuando el expedidor o cargador decide de antemano liberar de inmediato el control de la carga en puerto al consignatario o destinatario de la misma.
+
+Párrafo.- La mercancía no puede ser comercializada ni vendida durante el transporte.

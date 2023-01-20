@@ -1,0 +1,1 @@
+Artículo 449.- Aceptación parcial de la reclamación. El asegurador podrá aceptar parcialmente la reclamación del asegurado, en cuyo caso estará obligado a pagar el importe de la indemnización que no cuestiona, en el plazo establecido en este capítulo.

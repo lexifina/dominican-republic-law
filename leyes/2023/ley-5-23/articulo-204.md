@@ -1,0 +1,5 @@
+Artículo 204.- Puja. En caso de que el persiguiente adjudicatario sea un acreedor distinto al del primer rango, este deberá pagar el valor adeudado al acreedor en primer rango en manos del acreedor inscrito en primer rango, dentro de los diez (10) días siguientes a la adjudicación, so pena de falsa subasta.
+
+Párrafo I.- Con el precio de la adjudicación desinteresará, en primer término, al acreedor en primer rango y si hubiere excedente, a los demás acreedores en prelación, según el orden de sus inscripciones.
+
+Párrafo II.- El acreedor en primer rango que deba ser desinteresado conforme a lo establecido en este artículo y cualquier otro acreedor, cuya inscripción se encuentre en prelación al persiguiente adjudicatario, que pretenda ser desinteresado del excedente de la subasta, si lo hubiere, deberán depositar en el tribunal, constancia auténtica y fehaciente del monto adeudado en capital, intereses, mora o accesorios, según corresponda, documento probatorio a ser depositado en la secretaría del tribunal, dentro de los diez (10) días siguientes de la notificación del depósito del pliego de condiciones.

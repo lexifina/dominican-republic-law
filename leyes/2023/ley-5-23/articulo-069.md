@@ -1,0 +1,1 @@
+Artículo 69.- Cuaderno de bitácora. Las naves marítimas, cuando vayan enrolados dos o más oficiales de puente, deberán llevar un cuaderno de bitácora, en el que los pilotos de guardia registrarán cuantas vicisitudes náuticas y meteorológicas se produzcan durante la navegación.
