@@ -1,0 +1,1 @@
+Artículo 431.- Medidas razonables. La pérdida o el daño que sufra el objeto asegurado, como consecuencia de las medidas adoptadas para evitar la realización de un riesgo cubierto por la póliza, es recuperable como pérdida ocasionada por ese riesgo.

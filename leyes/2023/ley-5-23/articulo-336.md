@@ -1,0 +1,1 @@
+Artículo 336.- Límite de responsabilidad respecto de muertes y lesiones. La responsabilidad del transportista por la muerte o las lesiones de un pasajero en virtud del artículo 328, no excederá en ningún caso de cuatrocientos mil (400,000) unidades de cuenta por pasajero, en cada caso concreto.
