@@ -1,0 +1,1 @@
+Artículo 21.- Atribuciones del Ministerio de Interior y Policía. El Ministerio de Interior y Policía tiene la atribución de expedir las documentaciones relativas a la obtención de nacionalidad en las modalidades establecidas por la ley.
