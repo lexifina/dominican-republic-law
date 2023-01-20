@@ -1,0 +1,1 @@
+Artículo 191.- Notificación a la parte embargada y a los acreedores inscritos. Las pruebas del cumplimiento de las condiciones de la adjudicación, conjuntamente con la decisión de adjudicación, serán notificadas al deudor, a la parte embargada, al nuevo adquiriente de la nave y a los acreedores inscritos, si los hubiere, por acto de alguacil.

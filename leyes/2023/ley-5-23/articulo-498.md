@@ -1,0 +1,1 @@
+Artículo 498.- Daños de estela. Cuando una nave marítima cause daños a otra nave a consecuencia del movimiento de ondas en el agua a su paso cerca de ésta, se considerará abordaje, aunque no haya contacto físico con la nave.

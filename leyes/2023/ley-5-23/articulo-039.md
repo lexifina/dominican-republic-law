@@ -1,0 +1,1 @@
+Artículo 39.- Estructuración del registro. El sistema del registro de las naves marítimas deberá estar estructurado, tomando como parámetro tanto los datos identificables de las naves marítimas, como el nombre o denominación social de las personas naturales o jurídicas que intervienen en los actos registrados, conforme a las normas vigentes.
