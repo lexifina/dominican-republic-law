@@ -1,0 +1,1 @@
+Artículo 427.- Efecto del aviso oportuno. Dado el aviso de abandono oportunamente y en debida forma, no sufrirán menoscabo alguno los derechos del asegurado por el hecho de que el asegurador rehusase aceptarlo y sus efectos se retrotraerán a la fecha de recepción del aviso.

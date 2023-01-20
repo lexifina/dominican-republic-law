@@ -1,0 +1,1 @@
+Artículo 261.- Régimen legal del arrendamiento o fletamento a casco desnudo. El arrendamiento o fletamento a casco desnudo de naves, salvo pacto en contrario, se regirá por las disposiciones de esta ley.
