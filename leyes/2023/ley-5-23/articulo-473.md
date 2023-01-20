@@ -1,0 +1,1 @@
+Artículo 473.- Cesión del contrato. El asegurado no podrá ceder a terceras personas el contrato de seguro marítimo, a menos que sea por escrito y con el consentimiento del asegurador, quedando entendido y convenido que el cesionario adquiere todos los derechos y asume todas las obligaciones del asegurado original.

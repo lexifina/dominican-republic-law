@@ -1,0 +1,1 @@
+Artículo 70.- Rescate de documentos y papeles utilizados durante el viaje. El capitán y los miembros de la tripulación antes de abandonar la nave, en caso de verse conminados a ello, realizarán su máximo esfuerzo para rescatar el diario de navegación, el cuaderno de bitácora, las cartas náuticas, documentos y papeles utilizados durante el viaje, así como los objetos de valor.
