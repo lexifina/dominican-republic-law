@@ -1,0 +1,1 @@
+Artículo 135.- Embargo preventivo o conservatorio El acreedor. En las condiciones previstas para las medidas preventivas o conservatorias, puede embargar preventivamente o conservatoriamente la nave marítima de su deudor o de su garante.
