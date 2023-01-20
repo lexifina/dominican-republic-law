@@ -1,0 +1,1 @@
+Artículo 15.- Órgano Rector. La Junta Central Electoral, encabezada por el Pleno, ejerce la rectoría del Sistema Nacional de Registro del Estado Civil, a cuyo efecto dictará las normas administrativas relativas a su funcionamiento y organización, de conformidad con lo dispuesto en esta ley, su reglamento y resoluciones.
