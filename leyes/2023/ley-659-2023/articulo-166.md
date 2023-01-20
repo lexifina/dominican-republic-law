@@ -1,0 +1,2 @@
+Artículo 166.- Régimen de testigos. Los testigos podrán ser familiares o no de los contrayentes, siempre que sean mayores de edad, que sepan firmar y porten cédula de identidad y electoral o pasaporte vigente para el caso de los extranjeros.
+Párrafo.- Queda establecido el número mínimo de dos testigos y el máximo de cuatro testigos, de conformidad con la ley y la viabilidad operativa del sistema automatizado del Registro Civil.
