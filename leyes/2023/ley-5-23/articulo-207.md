@@ -1,0 +1,1 @@
+Artículo 207.- Facultad de renuncia. Al armador o propietario le asiste la facultad de renunciar a sus derechos de propiedad sobre la nave marítima, en beneficio de sus acreedores titulares de un crédito marítimo, asimilado a una dación en pago según el derecho común.

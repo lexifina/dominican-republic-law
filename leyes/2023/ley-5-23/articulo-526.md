@@ -1,0 +1,3 @@
+Artículo 526.- Protección de las propiedades accidentadas. La Armada de la República Dominicana con carácter de urgencia y de forma inmediata proveerá la defensa de la propiedad de los bienes naufragados o accidentados, evitando cualquier acto de pillaje o de apropiación indebida de los mismos.
+
+Párrafo.- La Armada de la República Dominicana procederá de oficio a informar a los propietarios de las naves y demás bienes siniestrados de todo naufragio o accidente se hayan producido en aguas nacionales y respecto a los cuales aquellos no tengan conocimiento, a fin de que puedan adoptar las medidas urgentes que más convengan a sus intereses.

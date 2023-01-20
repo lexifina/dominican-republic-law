@@ -1,0 +1,1 @@
+Artículo 176.- Causas de inadmisibilidad de los reparos u observaciones. Los reparos y observaciones contra las cláusulas del pliego de condiciones, redactados en términos genéricos o sin precisar cuáles son las cláusulas impugnadas y los motivos específicos por los cuales se realiza la impugnación, serán declarados inadmisibles.

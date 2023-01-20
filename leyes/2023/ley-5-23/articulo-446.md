@@ -1,0 +1,3 @@
+Artículo 446.- Notificación del siniestro. El asegurado deberá comunicar al asegurador la ocurrencia del siniestro tan pronto sea de su conocimiento e igualmente deberá proporcionarle la información y documentos que el asegurador requiera para la liquidación del siniestro.
+
+Párrafo.- El incumplimiento por parte del asegurado de las mencionadas obligaciones faculta al asegurador a liberarse del pago de la indemnización que pudiese haber correspondido al asegurado, siempre y cuando dicho incumplimiento impida al asegurador la constatación y evaluación oportuna de las pérdidas o averías materia de la reclamación.

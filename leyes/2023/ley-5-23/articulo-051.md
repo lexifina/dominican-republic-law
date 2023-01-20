@@ -1,0 +1,1 @@
+Artículo 51.- Información para la identificación. El Registro Nacional de Naves Marítimas le asignará a la nave en proceso de construcción registrada, conjuntamente con la expedición del certificado de registro provisional de naves marítimas en construcción, todos los números y datos necesarios para su identificación.

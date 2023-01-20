@@ -1,0 +1,1 @@
+Artículo 22.- Apoderamiento de abogado para el registro de naves. Cuando el registro de la nave se haga directamente en el Registro Nacional de Naves Marítimas de la República Dominicana, será realizado por medio de un abogado debidamente apoderado.

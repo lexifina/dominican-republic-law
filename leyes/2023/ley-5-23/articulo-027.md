@@ -1,0 +1,1 @@
+Artículo 27.- Arqueo. El arqueo de una nave marítima comprende la expresión de su tamaño en función de su arqueo de registro bruto y neto, determinado por la Armada de República Dominicana según la legislación nacional vigente.

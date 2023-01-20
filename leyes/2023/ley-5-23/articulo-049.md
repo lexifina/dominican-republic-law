@@ -1,0 +1,3 @@
+Artículo 49.- Registro provisional. El registro provisional de naves marítimas en construcción es el proceso mediante el cual se expide una matrícula, de manera provisoria, a aquellas naves marítimas en proceso de construcción, y hasta tanto el armador o naviero cumpla con los requisitos para el registro definitivo.
+
+Párrafo.- La vigencia del registro provisional de naves marítimas en construcción se expedirá tomando en cuenta el proyecto de construcción de la nave presentado, para ponderación y aprobación del Registro Nacional de Naves Marítimas, teniendo como plazo prorrogable de seis (6) meses.

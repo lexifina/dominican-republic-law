@@ -1,0 +1,1 @@
+Artículo 394.- Acreditación de la póliza. Los términos y condiciones del contrato de seguro marítimo se acreditan mediante la póliza u otro documento que en la práctica emplee el asegurador para consignar las estipulaciones del contrato.

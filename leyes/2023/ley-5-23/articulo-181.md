@@ -1,0 +1,1 @@
+Artículo 181.- Medios de prueba. La prueba de la publicación y la fijación de pregones, se hará por medio de un ejemplar del periódico certificado y del acto de alguacil donde aparezcan consignados dichos actos, los cuales deberán ser depositados en la secretaría del tribunal que conoce del embargo, en los plazos establecidos en este capítulo.
