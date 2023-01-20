@@ -1,0 +1,1 @@
+Artículo 92.- Orden para cobrar los créditos. El cobro de los créditos garantizados, bien sea por hipoteca o privilegios sobre naves marítimas, se regirá por el orden de su inscripción, sin tomar en cuenta las manos en que se encuentren dichos bienes.

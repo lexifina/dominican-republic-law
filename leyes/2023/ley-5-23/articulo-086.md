@@ -1,0 +1,1 @@
+Artículo 86.- Efecto de la hipoteca de nave marítima. La hipoteca de una nave marítima, salvo pacto en contrario, afecta a todo, por cuanto forma parte del derecho de propiedad de la misma, conforme lo establecido en el artículo 33.

@@ -1,0 +1,1 @@
+Artículo 417.- Clasificación de pérdida total. Las pérdidas totales pueden ser reales o efectivas y real o constructivas o virtuales, las que se encuentran incluidas en la cobertura contra pérdida total, salvo estipulación en contrario.
