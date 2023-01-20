@@ -1,0 +1,1 @@
+Artículo 210.- Aporte de datos de actas. El que en escritura pública suministrare maliciosamente datos falsos sobre un acto del Estado Civil sufrirá las penas que el Código Penal Dominicano aplica al que faltare a la verdad en la noción de hechos substanciales en documentos públicos.
