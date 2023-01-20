@@ -1,0 +1,1 @@
+Artículo 539.- Procedimiento de la declaratoria de abandono. La declaratoria de abandono se realiza a breve término, a fecha fija, a requerimiento de la Armada de la República Dominicana en su función de Autoridad Marítima Nacional, sin necesidad de auto previsto en el Código de Procedimiento Civil.
