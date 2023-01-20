@@ -1,0 +1,1 @@
+Artículo 29.-Arqueo de registro neto. El arqueo de registro neto es la expresión de la capacidad utilizable de una nave marítima, determinado de acuerdo con las disposiciones de la legislación vigente.
