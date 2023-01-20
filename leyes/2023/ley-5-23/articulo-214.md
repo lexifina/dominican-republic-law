@@ -1,0 +1,1 @@
+Artículo 214.- Eximentes de responsabilidad en el estado de excepción. Los armadores o propietarios de las naves marítimas puestas a disposición del Estado dominicano, en ocasión de la declaración de un estado de excepción, no comprometerán su responsabilidad por los hechos cometidos en el mar por la gente de guerra o tripulaciones que lleven a bordo.

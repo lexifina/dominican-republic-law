@@ -1,0 +1,1 @@
+Artículo 116.- Crédito privilegiado sobre el equipaje. El crédito por el precio del pasaje adeudado por un pasajero, resulta privilegiado sobre su equipaje, mientras se encuentre en poder del transportista.

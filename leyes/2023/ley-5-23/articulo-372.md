@@ -1,0 +1,1 @@
+Artículo 372.- Datos del documento de transporte multimodal. Los datos y especificaciones generales del documento de transporte multimodal serán los mismos que se utilizan en el capítulo referente al transporte marítimo de mercancías.

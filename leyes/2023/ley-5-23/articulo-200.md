@@ -1,0 +1,1 @@
+Artículo 200.- Calidad para interponer demandas incidentales. Tendrán calidad para interponer demandas incidentales las partes señaladas en el artículo 170, con aptitud para solicitar reparos al pliego de condiciones.
