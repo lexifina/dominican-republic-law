@@ -1,0 +1,1 @@
+Artículo 126.- Desistimiento de la medida preventiva o conservatoria. Los acreedores que hayan trabado una medida preventiva fundamentada en cualesquiera de los títulos previstos por esta ley para las medidas ejecutorias, podrán desistir de la medida para, en su lugar, trabar la medida ejecutoria correspondiente.
