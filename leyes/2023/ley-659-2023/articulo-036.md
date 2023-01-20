@@ -1,0 +1,1 @@
+Artículo 36.- Atribuciones de los suplentes. Las tareas y responsabilidades de los suplentes serán definidas conforme a las necesidades y requerimientos propios de los servicios ofrecidos en la Oficialía del Estado Civil, la cual deberá cumplir las resoluciones y disposiciones emanadas del Pleno de la Junta Central Electoral y la Dirección Nacional de Registro del Estado Civil.

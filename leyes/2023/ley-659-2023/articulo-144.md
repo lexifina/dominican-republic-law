@@ -1,0 +1,2 @@
+Artículo 144.- Facultad reguladora de la renuncia o readquisición de la nacionalidad. El Pleno de la Junta Central Electoral, como rectora del Registro del Estado Civil y en el ejercicio de su facultad reglamentaria, podrá regular los requisitos, condiciones y formalidades para la renuncia o readquisición de la nacionalidad dominicana.
+CAPÍTULO XIV DE LOS MATRIMONIOS CIVILES, CANÓNICOS Y RELIGIOSOS

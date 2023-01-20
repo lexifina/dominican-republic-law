@@ -1,0 +1,1 @@
+Artículo 180.- Certificado de defunción. La defunción originalmente se acreditará mediante el certificado de defunción, expedido por el médico en el formulario habilitado por el Ministerio de Salud Pública y Asistencia Social (MISPAS).
