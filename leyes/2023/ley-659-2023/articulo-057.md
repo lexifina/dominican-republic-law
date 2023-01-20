@@ -1,0 +1,5 @@
+Artículo 57.- Cesión de datos biométricos. Los datos biométricos solo podrán ser cedidos con el consentimiento del titular y para el cumplimiento de fines directamente relacionados con las funciones legítimas del cedente y del cesionario y no será necesario el consentimiento erigido cuando:
+1) La cesión esté autorizada en una ley;
+2) La cesión derive de una relación contractual del titular de los datos y sea la consecuencia de un contrato, cuyo desarrollo, cumplimiento y control requiera la transferencia de los datos a terceros. En este caso, la cesión será legítima en la medida en que se limite a la finalidad que le sirve de causa;
+3) La cesión se produzca entre órganos del Estado, en el ejercicio de sus funciones y atribuciones y el tratamiento de los datos tenga fines históricos, estadísticos o científicos.
+Párrafo.- En caso de que el consentimiento otorgado por el titular al momento de la recolección de los datos no haya considerado la cesión de los mismos, deberá informarse al titular antes de que esta se produzca, la finalidad a la cual serán destinados los datos o el tipo de actividad de aquel a quien se le pretenden ceder.

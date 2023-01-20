@@ -1,0 +1,7 @@
+Artículo 73.- Plazo y jurisdicción para el registro de nacimiento. El nacimiento ocurrido en el país cuando uno o ambos progenitores sean dominicanos, el plazo para el registro es de ciento ochenta (180) días contados a partir de la fecha del alumbramiento del niño o la niña, en la Oficialía del Estado Civil del lugar del nacimiento, de la residencia o el domicilio de uno de los padres; o ante el delegado correspondiente si el nacimiento ha ocurrido en un centro asistencial donde funciona una delegación de oficialía.
+Párrafo I.- Si en las solicitudes de inscripciones de nacimiento fuera de la jurisdicción donde ocurrió el nacimiento, existieran desavenencias o desacuerdos entre los padres, el nacimiento se inscribirá en la Oficialía del Estado Civil dentro de la jurisdicción del lugar de nacimiento.
+Párrafo II.- Si el oficial del Estado Civil tuviere alguna duda sobre la existencia del niño o la niña cuyo nacimiento se declara, podrá exigir su presentación inmediata.
+
+
+- 28 -
+Párrafo III.- Si la declaración de nacimiento del niño o niña es realizada por el padre y el oficial del Estado Civil tuviere alguna duda sobre la paternidad, solicitará a la Dirección Nacional del Registro del Estado Civil, a los fines de que promueva ante el juez de paz del municipio correspondiente, la autorización para la realización de la prueba científica que permita establecer la paternidad, cuyo costo estará a cargo del presupuesto de la Junta Central Electoral.
