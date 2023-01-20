@@ -1,0 +1,1 @@
+Artículo 165.- Disposiciones aplicables a los matrimonios canónicos y religiosos. Las disposiciones legales que rigen la expedición de copias de actas del Estado Civil también se aplican a las copias de las actas concernientes a los matrimonios canónicos y religiosos.
