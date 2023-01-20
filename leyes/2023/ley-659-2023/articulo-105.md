@@ -1,0 +1,1 @@
+Artículo 105.- Contenido. Las actas contenidas en los registros de nacimiento de hijos de madres extranjeras no residentes deberán consignar los datos de la madre y del padre contenidos en la Constancia de Nacido Vivo expedida por el centro de salud.

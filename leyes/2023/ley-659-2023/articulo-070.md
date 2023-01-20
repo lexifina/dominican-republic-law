@@ -1,0 +1,2 @@
+Artículo 70.- Registro de nacimiento de hijos de menores de edad documentados. La madre y/o el padre del menor de edad podrán declarar el nacimiento de sus hijos con la presentación de la cédula de identidad o el acta de nacimiento en la cual se consigne el Número Único de Identidad (NUI).
+Párrafo.- La Junta Central Electoral reglamentará el procedimiento a implementar para la aplicación efectiva de este artículo, conforme al ordenamiento jurídico interno.

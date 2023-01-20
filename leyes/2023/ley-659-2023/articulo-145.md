@@ -1,0 +1,1 @@
+Artículo 145.- Concepto de matrimonio. El matrimonio es una institución que se origina en el contrato celebrado entre un hombre y una mujer que han dado libre consentimiento para casarse y que están en plena capacidad requerida para verificar este acto.

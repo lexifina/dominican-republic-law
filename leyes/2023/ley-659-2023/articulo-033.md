@@ -1,0 +1,1 @@
+Artículo 33.- Jurisdicción de los oficiales del Estado Civil. Los oficiales del Estado Civil podrán actuar fuera de los límites de su jurisdicción en aquellos casos en que sean debidamente autorizados por la Dirección Nacional de Registro del Estado Civil.
