@@ -1,0 +1,1 @@
+Artículo 588.- Reglamento de aplicación. El presidente de la República dictará el reglamento de aplicación de esta ley, dentro del plazo de noventa (90) días contados a partir de la fecha de su entrada en vigencia.

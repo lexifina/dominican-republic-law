@@ -1,0 +1,1 @@
+Artículo 580.- Días hábiles. En esta ley, cuando se hace referencia a días hábiles o día laborable se entenderán los días de trabajo normales que no incluyen los días festivos o días de descanso para su cómputo.
