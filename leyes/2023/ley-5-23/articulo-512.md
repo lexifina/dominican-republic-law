@@ -1,0 +1,1 @@
+Artículo 512.- Gastos del salvador. Se considerarán gastos del salvador los desembolsos razonablemente incurridos en las operaciones de asistencia y una asignación justa por el personal y equipo, efectiva y razonablemente empleadas en dichas operaciones, teniendo en cuenta los criterios enunciados en los numerales 8), 9) y 10) del artículo 509.
