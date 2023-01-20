@@ -1,0 +1,1 @@
+Artículo 221.- Dirección técnica del capitán. Corresponde al capitán el deber de dirección técnica de la navegación y del gobierno de la nave marítima, para conducirlo en seguridad al puerto de destino.

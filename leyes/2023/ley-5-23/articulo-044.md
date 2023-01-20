@@ -1,0 +1,1 @@
+Artículo 44.- Regulación de procedimiento interno. La Armada de República Dominicana y el Ministerio de Industria, Comercio y Mipymes regularán en sus respectivas áreas de competencia, los procedimientos internos para lo establecido en este capítulo.

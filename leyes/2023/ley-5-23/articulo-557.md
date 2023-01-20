@@ -1,0 +1,3 @@
+Artículo 557.- Nuevo por viejo. Las reparaciones que sean reconocidas en avería gruesa no estarán sujetas a deducciones por concepto de nuevo por viejo, cuando material o partes usadas sean reemplazadas por nuevas, salvo que la nave tenga más de quince (15) años de fabricada en cuyo caso se aplicará una deducción de un tercio.
+
+Párrafo.- Las deducciones serán reguladas por la edad de la nave computada desde el 31 de diciembre del año en que se completó su construcción hasta la fecha del acto de avería gruesa, con excepción de sus aislamientos, botes salvavidas y similares, aparatos y equipos de comunicaciones y de navegación, maquinarias y calderas, para las cuales las deducciones se regularán independientemente de acuerdo a la edad de cada parte.
