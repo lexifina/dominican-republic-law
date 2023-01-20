@@ -1,0 +1,1 @@
+Artículo 162.-Otras menciones en el acta de embargo. El funcionario actuante describirá en su actuación, todas las dificultades y obstáculos que se presenten para la realización de su función y que le impidieren obtener toda la información relativa a su actuación.
