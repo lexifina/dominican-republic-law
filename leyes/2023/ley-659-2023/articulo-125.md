@@ -1,0 +1,2 @@
+Artículo 125.- Registro del reconocimiento voluntario. El oficial del Estado Civil que recibe un reconocimiento puede solicitar cualquier medio de prueba para despejar dudas, en caso de que la hubiera, así como asegurarse de que el mismo no tenga obstáculo de conformidad con la ley, como, por ejemplo, que el hijo no sea producto de una relación incestuosa o que no se trate de una adopción disfrazada.
+Párrafo.- El acto de reconocimiento será registrado en el Sistema de Registro Civil Informatizado dispuesto por el Pleno de la Junta Central Electoral.
