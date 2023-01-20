@@ -1,0 +1,1 @@
+Artículo 418.- Pérdida total real. Existirá pérdida total real y en tal caso no será necesario dar aviso de abandono, cuando a consecuencia de la acción de un riesgo cubierto por la póliza, el objeto asegurado quede destruido o de tal modo averiado que pierda la aptitud para el fin a que está naturalmente destinado, o cuando el asegurado sea irremediablemente privado de él.

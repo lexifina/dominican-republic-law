@@ -1,0 +1,1 @@
+Artículo 441.- Importe de gasto de salvamento. En caso de que el asegurador sea responsable por gastos de salvamento, el importe de la indemnización será determinado conforme a las disposiciones de la póliza.
