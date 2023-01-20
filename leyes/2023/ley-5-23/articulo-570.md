@@ -1,0 +1,1 @@
+Artículo 570.- Depósito de las garantías. Las sumas de dinero entregadas en garantía del pago de la contribución a la avería gruesa, deberán ser depositadas de inmediato en una cuenta específica a la orden mancomunada del ajustador de la avería y de un representante de los depositantes, en el banco designado por ambos.

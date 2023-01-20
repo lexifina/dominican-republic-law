@@ -1,0 +1,1 @@
+Artículo 256.- Rescisión de contrato. Si el fletante no pusiere la nave a disposición del fletador en la fecha y lugar convenidos o dentro del plazo de tolerancia que se hubiera pactado, el fletador tiene derecho a rescindir el contrato, notificándolo al fletante, sin necesidad de intimarle su cumplimiento ni ponerlo en mora.
