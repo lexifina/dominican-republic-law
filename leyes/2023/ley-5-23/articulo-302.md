@@ -1,0 +1,1 @@
+Artículo 302. Normas especiales relativas a las mercancías peligrosas. El cargador deberá marcar o etiquetar las mercancías peligrosas, de conformidad con los convenios internacionales, las leyes, los reglamentos y demás exigencias de las autoridades públicas que resulten aplicables durante cualquiera de las etapas del transporte de las mercancías que se haya previsto.

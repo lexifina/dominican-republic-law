@@ -1,0 +1,1 @@
+Artículo 168.- Depósito del pliego de condiciones. El embargante, a pena de nulidad, depositará en la secretaría del Juzgado de Primera Instancia de la jurisdicción dentro de la cual se encuentra la nave marítima, dentro de los diez (10) días que siguieren al vencimiento del plazo de la inscripción del embargo, el pliego de condiciones que regirá la venta en pública subasta.
