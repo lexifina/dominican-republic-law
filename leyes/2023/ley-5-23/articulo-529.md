@@ -1,0 +1,3 @@
+Artículo 529.- Facultad de remoción subsidiaria. Si las personas obligadas no iniciaren o concluyeren la remoción en el plazo prescrito, la nave, la carga o los demás bienes se entenderán tácitamente abandonados al Estado y la Armada de la República Dominicana quedará facultada, sin más trámite, para proceder a realizar por sí misma o mediante contratación con terceros la realización de las operaciones de remoción.
+
+Párrafo.- Todos los gastos derivados de la ejecución subsidiaria de la remoción y de las medidas de seguridad y preventivas complementarios, serán por cuenta de las personas obligadas a la remoción y que no la ejecutaron.
