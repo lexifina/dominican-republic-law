@@ -1,0 +1,1 @@
+Artículo 114.- Cónsules. Los cónsules son funcionarios consulares que, para los fines de esta ley, están facultados para instrumentar actos en lo que concierne a los hechos vitales de los dominicanos residentes en el extranjero.
