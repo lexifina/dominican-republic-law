@@ -1,0 +1,2 @@
+Artículo 13.- Programa de formación académica. La Junta Central Electoral, a través de su órgano educativo, dispondrá la ejecución de programas académicos y planes de capacitación con el fin de asegurar la formación de manera integral, sistemática y progresiva, a todo el personal integrante del Sistema Nacional de Registro del Estado Civil y dirigido al público en general.
+CAPÍTULO V DEL SISTEMA NACIONAL DE REGISTRO DEL ESTADO CIVIL

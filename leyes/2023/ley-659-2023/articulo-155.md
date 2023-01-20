@@ -1,0 +1,2 @@
+Artículo 155.- Funcionarios competentes para la celebración del matrimonio civil. Los oficiales del Estado Civil son los únicos funcionarios capacitados para celebrar el matrimonio civil de acuerdo con esta ley.
+Párrafo.- En caso de que los oficiales del Estado Civil se encuentren fuera del lugar o imposibilitados para el ejercicio de sus funciones, actuarán los suplentes, de acuerdo con esta ley.

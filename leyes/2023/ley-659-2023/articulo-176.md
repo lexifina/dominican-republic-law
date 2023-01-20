@@ -1,0 +1,1 @@
+Artículo 176.- Cumplimiento de formalidades para pronunciamiento de divorcio. El oficial del Estado Civil solo pronunciará el divorcio cuando se hayan cumplido las formalidades establecidas por la ley y cuando se le demuestre haber sido hecha la intimación al otro cónyuge para comparecer al pronunciamiento del divorcio.

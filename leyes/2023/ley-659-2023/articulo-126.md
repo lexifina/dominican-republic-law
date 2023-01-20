@@ -1,0 +1,1 @@
+Artículo 126.- Reconocimiento de mayores de edad. Cuando la persona en favor de quien se pretenda realizar un reconocimiento voluntario sea mayor de edad, el oficial del Estado Civil requerirá el consentimiento expreso del hijo o hija, para proceder al registro del mismo, lo cual estará reglamentado por el Pleno de la Junta Central Electoral.

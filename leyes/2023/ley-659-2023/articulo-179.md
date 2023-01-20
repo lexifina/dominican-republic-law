@@ -1,0 +1,4 @@
+Artículo 179.- Plazo para declaración de defunción. La declaración de defunción que no se haya realizado antes de la inhumación del cadáver, se hará dentro de los sesenta (60) días calendarios de ocurrida esta, ante la delegación u Oficialía del Estado Civil del lugar de fallecimiento o del domicilio del difunto o del lugar del entierro.
+Párrafo I.- La declaración de defunción la podrá realizar un pariente del difunto o cualquier otra persona que posea los datos del estado civil del fallecido.
+Párrafo II.- En los casos de cremación, la declaración se hará antes de que se produzca esta, en la forma indicada en el párrafo I de este artículo.
+Párrafo III.- De no ser realizada la declaración de defunción antes de la cremación, la misma deberá ser autorizada por la Dirección Nacional de Registro del Estado Civil, dentro del plazo establecido en este artículo.

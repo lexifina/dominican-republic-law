@@ -1,0 +1,2 @@
+Artículo 83.- Proceso para la inscripción de nacimiento de personas mayores de edad. Las personas mayores de dieciocho años, que hayan sido abandonadas en su infancia y que desconozcan a sus padres, podrán solicitar por ante la Oficialía del Estado Civil del lugar de residencia o del que presuman haber nacido, inscripción de su nacimiento, cumpliendo con los requisitos, condiciones y procedimientos establecidos mediante reglamento dictado por la Junta Central Electoral.
+SECCIÓN VI DEL REGISTRO DE LA ADOPCIÓN DE ADULTOS

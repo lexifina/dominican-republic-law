@@ -1,0 +1,2 @@
+Artículo 42.- Constancia en el Registro del Estado Civil. En el Registro del Estado Civil constarán los hechos y actos susceptibles de ser registrados y que afectan al estado civil de los dominicanos (as) y los referidos a extranjeros(as), estos últimos, siempre y cuando ocurran en territorio dominicano.
+Párrafo.- Se registrarán y transcribirán los hechos y actos del estado civil que hayan tenido lugar fuera de República Dominicana, cuando los correspondientes registros sean exigidos por el Derecho dominicano.

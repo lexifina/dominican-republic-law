@@ -1,0 +1,7 @@
+Artículo 6.- Formato del Registro Civil. El Registro Civil es único, en formato electrónico y físico, en el cual se hará constar oficialmente los hechos y actos que se refieren al estado civil de las personas.
+Párrafo I.- El registro del estado civil de las personas es obligatorio y concierne a los involucrados directamente en el acto susceptible de inscripción. Es imprescindible e irrenunciable el derecho a solicitar que se inscriban los hechos y actos relativos a la identificación y el estado civil de las personas.
+Párrafo II.- El Estado deberá promover el registro de los actos del estado civil de las personas de manera oportuna.
+Párrafo III.- Los datos serán objeto de tratamiento automatizado y se integrarán en una base de datos única, cuya estructura, organización y funcionamiento es competencia de la Junta Central Electoral, a los cuales les serán aplicadas las medidas de seguridad establecidas en la ley en materia de protección de datos de carácter personal.
+Párrafo IV.- El contenido del Registro Civil está integrado por el conjunto de registros individuales de las personas físicas y por el resto de los registros que se practiquen en el mismo, conforme a lo previsto en la ley.
+Párrafo V.- Todos los actos del Estado Civil que hayan sido registrados en los libros físicos tendrán fuerza de ley y validez probatoria, y además, servirán como consulta cuando se les requiera.
+CAPÍTULO III DE LOS DERECHOS ANTE EL REGISTRO DEL ESTADO CIVIL

@@ -1,0 +1,1 @@
+Artículo 59.- Captura y custodia de datos biométricos. La Junta Central Electoral está encargada de manera exclusiva de la recaudación, almacenamiento, tratamiento y procesamiento de los datos biométricos de las personas, los cuales se harán de la manera determinada por los reglamentos de aplicación subsiguientes a esta ley.
