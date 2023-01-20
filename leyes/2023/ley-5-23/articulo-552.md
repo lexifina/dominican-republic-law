@@ -1,0 +1,1 @@
+Artículo 552.- Pérdidas o daños. No serán admitidas como avería gruesa las pérdidas o daños sufridos por la nave o la carga durante la demora, ya sea en el transcurso del viaje o luego de terminado éste, tal como sobreestadías y toda pérdida indirecta o consecuencial o pérdida de mercado.
