@@ -1,0 +1,1 @@
+Artículo 173.- Oficial del Estado Civil competente en caso de inexistencia de domicilio en el país. En caso de que ni el demandante ni el demandado tengan domicilio en el país, el oficial del Estado Civil competente para pronunciar el divorcio será uno de la jurisdicción del tribunal que dictó la sentencia.

@@ -1,0 +1,2 @@
+Artículo 55.- Responsabilidad de recopilación y tratamiento de datos. La Junta Central Electoral es la encargada de la recopilación, tratamiento y procesamiento de los datos biométricos, con el propósito de autenticar y certificar la identidad de las personas.
+Párrafo.- La recopilación, tratamiento, procesamiento y uso se hará de la manera determinada por los reglamentos de aplicación subsiguientes a esta ley.

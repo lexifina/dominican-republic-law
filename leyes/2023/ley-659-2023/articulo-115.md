@@ -1,0 +1,2 @@
+Artículo 115.- Atribuciones de las funciones consulares. Los funcionarios consulares acreditados ejercerán, dentro de sus respectivas jurisdicciones, las funciones de oficial del Estado Civil en los actos que conciernan a los dominicanos en la jurisdicción donde hayan sido acreditados.
+Párrafo.- Los funcionarios consulares deberán cumplir con las formalidades previstas en esta ley para la instrumentación de las actas.

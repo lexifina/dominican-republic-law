@@ -1,0 +1,1 @@
+Artículo 135.- Autorización de uso de apellido. Toda persona mayor de edad y en plena capacidad civil puede autorizar a otra para que lleve su apellido, el cual deberá ser agregado después del que legalmente le corresponde a la persona favorecida, consignado en el registro de nacimiento y no será transferible a los descendientes del autorizado.

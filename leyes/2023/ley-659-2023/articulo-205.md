@@ -1,0 +1,1 @@
+Artículo 205.- Inscripción de registro de sentencias. Solo procederá la inscripción en el Registro Civil de las sentencias y demás resoluciones judiciales extranjeras que hayan adquirido la autoridad de la cosa irrevocablemente juzgada. Tratándose de resoluciones de jurisdicción voluntaria, estas deberán ser definitivas.

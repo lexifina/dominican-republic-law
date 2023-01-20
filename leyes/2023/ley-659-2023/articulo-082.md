@@ -1,0 +1,2 @@
+Artículo 82.- Inscripción de niños y niñas abandonados. Los niños y niñas, sin importar la edad, que se encuentren en estado de abandono y no tengan filiación conocida, podrán ser inscritos en las oficialías del Estado Civil, a requerimiento del Consejo Nacional para la Niñez y la Adolescencia mediante un procedimiento administrativo establecido por la Junta Central Electoral y el Consejo Nacional para la Niñez y la Adolescencia (CONANI).
+SECCIÓN V DEL REGISTRO DE PERSONAS MAYORES DE EDAD ABANDONADAS
