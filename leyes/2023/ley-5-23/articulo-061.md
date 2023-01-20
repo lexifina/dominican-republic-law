@@ -1,0 +1,1 @@
+Artículo 61.- Menciones del certificado de matrícula. En el certificado de matrícula deberá hacerse constar, entre otros, el registro de los demás derechos reales, principales, accesorios, anotaciones, cargas y demás gravámenes inscritos contra la nave marítima.

@@ -1,0 +1,1 @@
+Artículo 558.- Costos de limpieza, pintado y revestido de los fondos de la nave. No se admitirán en avería gruesa los costos de limpiar, pintar ni revestir los fondos de la nave, salvo que los fondos hayan sido pintados o revestidos dentro de los doce (12) meses anteriores a la fecha del acto de avería gruesa, en cuyo caso se reconocerá la mitad de tales costos.

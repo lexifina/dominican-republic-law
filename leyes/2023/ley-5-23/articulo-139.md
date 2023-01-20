@@ -1,0 +1,1 @@
+Artículo 139.- Descripción de los bienes embargados. La descripción de los bienes embargados se hará detalladamente y de tal manera que, en la medida de lo posible, no puedan ser confundidos con otros de la misma naturaleza.
