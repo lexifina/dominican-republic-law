@@ -1,0 +1,3 @@
+Artículo 149.- Prohibición. Las personas menores de dieciocho (18) años de edad no podrán contraer matrimonio en ninguna circunstancia, quedando el oficial del Estado Civil impedido de celebrarlo.
+Párrafo I.- Los cónsules en función de oficial del Estado Civil, antes de la celebración del matrimonio, comprobarán que los contrayentes cumplen con el requisito de la edad, conforme lo establece este artículo.
+Párrafo II.- En los casos de las solicitudes de transcripción de las actas de matrimonio instrumentadas por autoridad extranjera, en las cuales uno de los cónyuges o ambos sean dominicanos, se observará lo establecido en este artículo con relación a la edad de los contrayentes.
