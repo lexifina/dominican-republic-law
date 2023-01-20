@@ -1,0 +1,1 @@
+Artículo 5.- Naturaleza jurídica del Registro Civil. El Registro Civil es un ente de carácter público y de interés social que tiene como finalidad brindar prueba auténtica y constancia de todos los actos relacionados con el estado de la persona física.

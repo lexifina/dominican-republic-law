@@ -1,0 +1,1 @@
+Artículo 51.- Forma de conservación. El sistema de almacenamiento tecnológico que se utilice deberá garantizar que la información relativa al estado civil de las personas se procese en dispositivos que la mantengan íntegra, irreversible, recuperable, verificable e inalterable, conforme a los datos que le dieron origen.
