@@ -1,0 +1,1 @@
+Artículo 497.- Extensión normativa. Las normas contenidas en esta ley se aplicarán a los daños que una nave marítima causa a otro y a las personas y efectos que se hallaren a bordo y al medioambiente, aunque no hubiera habido contacto material entre los mismos.
