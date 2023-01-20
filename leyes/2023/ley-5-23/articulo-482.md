@@ -1,0 +1,3 @@
+Artículo 482.- Cartas de Garantías de los clubes de protección e indemnización. Las cartas de garantías son el instrumento mediante el cual, el club se compromete con el reclamante a abonarle, en caso de que el asegurado no lo haga, la suma de su reclamación o demanda, según sea el caso, tan pronto un tribunal o árbitro, de manera irrevocable declare su derecho frente al asegurado miembro del club, o por solución amigable.
+
+Párrafo.- Esta carta se considera válida garantía para el reclamante y se otorga a cambio de la liberación de una nave marítima en un embargo o ante la amenaza de embargo o detención cuando existe un reclamo legítimo contra esa embarcación.
