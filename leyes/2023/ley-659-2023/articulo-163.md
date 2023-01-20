@@ -1,0 +1,1 @@
+Artículo 163.- Transcripción de matrimonio religioso celebrado en el extranjero. El matrimonio religioso o canónico celebrado frente a una autoridad extranjera accederá al Registro Civil Dominicano mediante la inscripción del acta de matrimonio, cuando los cónyuges o uno de ellos sea dominicano.

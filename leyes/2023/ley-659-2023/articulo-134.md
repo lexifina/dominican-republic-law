@@ -1,0 +1,4 @@
+Artículo 134.-Cambios de nombres. Toda persona que tenga interés de cambiar sus nombres, suprimir o añadir a sus propios nombres otros, deberá dirigirse al Tribunal Superior Electoral, a través de su Secretaría General, las Juntas Electorales, así como en las dependencias del Tribunal Superior Electoral mediante instancia motivada, exponiendo las razones de su petición y enviando adjuntos los documentos justificativos.
+Párrafo I.- El Tribunal Superior Electoral procederá a evaluar la solicitud de cambio de nombre, conforme al procedimiento que establecerá para tales fines.
+Párrafo II.- De ser acogida la solicitud, el Tribunal Superior Electoral comunicará su decisión a la Junta Central Electoral quien promoverá, mediante anotación al registro, la autorización del cambio de nombre para que este surta efecto en todos aquellos actos del estado civil registrados con anterioridad relacionados con la persona.
+CAPÍTULO XII DE LA AUTORIZACIÓN DE USO DE APELLIDO
