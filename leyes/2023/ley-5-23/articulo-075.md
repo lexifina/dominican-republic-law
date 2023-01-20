@@ -1,0 +1,1 @@
+Artículo 75.- Publicidad del Registro Nacional de Naves Marítimas. En adición a la inscripción y matriculación de las naves marítimas y los documentos objeto de registro, el Registro Nacional de Naves Marítimas asentar, para fines de publicidad, fecha cierta y oponibilidad, los derechos reales principales y accesorios sobre toda nave marítima, conforme lo establece esta ley.
