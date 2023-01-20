@@ -1,0 +1,1 @@
+Artículo 75.- Plazo para la declaración de nacimiento en el extranjero. En país extranjero, las declaraciones deben hacerse en los ciento ochenta (180) días del nacimiento ante los agentes diplomáticos o cónsules, sin costo alguno.
