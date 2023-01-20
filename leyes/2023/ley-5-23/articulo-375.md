@@ -1,0 +1,3 @@
+Artículo 375.- Período de responsabilidad del operador. La responsabilidad del operador del transporte multimodal abarca el período comprendido desde el momento en que toma las mercancías bajo su custodia, hasta el momento en que las entrega, y sin perjuicio de su derecho de repetición.
+
+Párrafo.- El operador de transporte multimodal será responsable de los perjuicios resultantes de la pérdida, daño, o retraso de las mercancías, si el hecho que las ha causado, se produjo cuando las mercancías estaban bajo su custodia, a menos que el operador pruebe que él, sus empleados o agentes, o cualquier otra persona a cuyo servicio recurra, pruebe que se adoptaron todas las medidas razonables para evitar el hecho y sus consecuencias.

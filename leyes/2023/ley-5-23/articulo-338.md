@@ -1,0 +1,1 @@
+Artículo 338.- Límites de responsabilidad más elevados. El transportista y el pasajero podrán acordar, de forma expresa y por escrito, límites de responsabilidad más elevados que los estipulados en el artículo 336 y 337.

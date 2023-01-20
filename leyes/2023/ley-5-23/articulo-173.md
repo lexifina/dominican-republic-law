@@ -1,0 +1,1 @@
+Artículo 173.- Instrucción de la audiencia. La audiencia de reparos y observaciones se instruirá mediante debates verbales y no será objeto de aplazamiento, ni de plazos para el depósito de escritos de defensa ni documentos, los cuales serán conocidos en la misma audiencia.
