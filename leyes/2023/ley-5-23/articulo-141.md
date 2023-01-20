@@ -1,0 +1,5 @@
+Artículo 141.- Cantidad y naturaleza de las monedas a ser depositadas. Si hubiere dinero efectivo, se hará constar la cantidad y la naturaleza de las monedas y el funcionario actuante lo depositará en la entidad de intermediación financiera del Estado o en el Banco Agrícola de la República Dominicana, salvo que entre el embargante y la parte embargada, unidos a los oponentes, si los hubiere, convengan en elegir otro depositario.
+
+Párrafo.- Cuando hubiere lugar al depósito de dinero en efectivo, según esta disposición, la consignación se hará a nombre del funcionario actuante, quien no podrá retirarlo hasta la distribución de las sumas obtenidas con la subasta de los bienes embargados. Artículo 142.- Efectos del acta de embargo preventivo o conservatorio. Un primer embargo preventivo o conservatorio no es obstáculo a un embargo ejecutivo sobre los mismos bienes.
+
+Párrafo.- El acta de embargo preventivo o conservatorio tendrá los efectos de una oposición a la distribución del producto de la venta, si al momento de esta última, el primer persiguiente hubiese notificado título ejecutorio al segundo persiguiente.

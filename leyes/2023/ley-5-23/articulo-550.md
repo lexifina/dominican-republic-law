@@ -1,0 +1,1 @@
+Artículo 550.- Consecuencia directa. Solo aquellas pérdidas, daños o gastos que sean consecuencia directa de un acto de avería gruesa conforme se define en el artículo 549, serán admitidos como avería gruesa.
