@@ -1,0 +1,1 @@
+Artículo 392.- Reajuste de la prima. Si el asegurado o quien contrató por él, hubiese actuado de buena fe, esto es sin intención de ocultar la verdadera magnitud del riesgo, el contrato será válido y el asegurador tendrá derecho a reajustar el monto de la prima.

@@ -1,0 +1,1 @@
+Artículo 388.- Pérdida total. Las partes podrán estipular, para el fin de determinar si existe o no pérdida total real o constructiva o virtual, que el valor reparado del objeto asegurado sea considerado como el valor convenido en la póliza.

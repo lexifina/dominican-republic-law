@@ -1,0 +1,1 @@
+Artículo 495.- Obligación de prestar auxilio. Ocurrido un abordaje, el capitán de cada una de las naves, estará obligado cuando no constituya un serio peligro para su nave, su dotación y sus pasajeros, a prestar auxilio a la otra nave, a su dotación y a sus pasajeros.

@@ -1,0 +1,1 @@
+Artículo 513.- Concurrencia de compensaciones. La compensación especial de que trata el artículo 511 se abonará solo en el caso y por el monto que esta compensación exceda de la retribución que corresponda al salvador conforme a lo dispuesto en el artículo 509.

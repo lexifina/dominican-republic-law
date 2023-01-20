@@ -1,0 +1,1 @@
+Artículo 80.- Competencia del tribunal. La solución de toda controversia respecto de la propiedad de una nave marítima, será de la competencia de los juzgados de primera instancia, actuando en atribuciones comerciales.

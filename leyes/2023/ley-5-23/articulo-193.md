@@ -1,0 +1,1 @@
+Artículo 193.- Transferencia de la propiedad oponible a los terceros. La transferencia de la propiedad de la nave marítima adjudicada, solo después de la inscripción de la venta pública en el Registro Nacional de Naves Marítimas, será oponible a los terceros.

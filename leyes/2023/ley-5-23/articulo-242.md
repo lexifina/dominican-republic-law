@@ -1,0 +1,3 @@
+Artículo 242.- Oficiales de comunicaciones. Los oficiales de comunicaciones deben ser titulados y certificados por las autoridades competentes y son los que, a las órdenes del capitán, están encargados de organizar y cumplir los deberes relacionados con el servicio de radiocomunicación de a bordo.
+
+Párrafo.- En el ejercicio de su cargo, los oficiales de comunicaciones deberán cumplir las obligaciones relativas al servicio de telecomunicaciones que se establecen en la legislación específica y en los reglamentos internacionales relativos al uso y empleo de los servicios móviles y satelitales marítimos.

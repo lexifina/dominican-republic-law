@@ -1,0 +1,1 @@
+Artículo 487.- Perjuicios derivados de un abordaje. Los perjuicios derivados de un abordaje comprenden los ocasionados a las naves marítimas que participen en el accidente, a las personas y a los efectos y mercancías que se encuentren a bordo, correspondiendo su reparación integral.

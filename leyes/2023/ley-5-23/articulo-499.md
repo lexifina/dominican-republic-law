@@ -1,0 +1,3 @@
+Artículo 499.- Daños a objetos fijos y flotantes causados por naves. No se considerará abordaje, sino como daño a objetos fijos y flotantes, cuando una nave marítima haga contacto o choque con algún objeto distinto a una nave marítima, bien sea, una boya, o cualquier otro artefacto que sirve de ayuda a la navegación, muelles o duque de alba, grúas de tierra, puentes, cables y tuberías, pontones, balizas, diques, embarcaderos flotantes, islas flotantes, o cualquier artefacto que floten y les causa daños a las mismas.
+
+Párrafo.- La nave que ocasione el daño tiene la obligación de repararlo de conformidad con las normas establecidas por el derecho común para los casos de responsabilidad civil.

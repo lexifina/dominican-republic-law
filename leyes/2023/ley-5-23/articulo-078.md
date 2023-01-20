@@ -1,0 +1,1 @@
+Artículo 78.- Registro de la propiedad de las naves marítimas. El derecho de propiedad sobre una nave marítima se formaliza a través de su inscripción en el Registro Nacional de Naves Marítimas, el cual es competente para registrar la propiedad de las naves marítimas que tengan pabellón nacional provisional o definitivo, y las naves marítimas que los adquieran en el futuro.
