@@ -1,0 +1,1 @@
+Artículo 48.- Registro electrónico o informatizado. Para el registro de los actos del Estado Civil la Junta Central Electoral creará el registro electrónico o informatizado, consistente en una plataforma tecnológica de última generación, que garantice la seguridad e idoneidad del registro y que sirva de base para el servicio a la ciudadanía.
