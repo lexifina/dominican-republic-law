@@ -1,0 +1,1 @@
+Artículo 501.- Facultades. El capitán de toda nave marítima está facultado para celebrar contratos de asistencia y salvamento en nombre y por cuenta de los armadores o navieros de la nave y de los demás bienes que se encuentren a bordo.
