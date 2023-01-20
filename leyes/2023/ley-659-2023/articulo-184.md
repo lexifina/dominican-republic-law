@@ -1,0 +1,1 @@
+Artículo 184.- Registro de defunción para sepultura de cadáver. Ninguna autoridad municipal podrá negar la sepultura de un cadáver, cuando se haya demostrado el fallecimiento mediante el certificado médico de defunción habilitado para estos fines por el Ministerio de Salud Pública y Asistencia Social (MISPAS).
