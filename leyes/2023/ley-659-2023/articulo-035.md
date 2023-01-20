@@ -1,0 +1,1 @@
+Artículo 35.- Suplentes. Los suplentes en funciones de oficiales del Estado Civil, así como todo el personal auxiliar que integran la oficialía, estarán sujetos y actuarán bajo la coordinación del oficial del Estado Civil, en quien descansa la responsabilidad y administración de la oficialía.
