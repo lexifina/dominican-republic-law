@@ -1,0 +1,1 @@
+Artículo 106.- Concurrencia de créditos. Los créditos enumerados en el artículo 101 concurren a prorrata entre sí, en caso de insuficiencia del valor del bien que les sirve de base, con excepción del crédito por salvamento.

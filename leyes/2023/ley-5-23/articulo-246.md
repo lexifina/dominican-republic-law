@@ -1,0 +1,5 @@
+Artículo 246.- Del pilotaje o practicaje marítimo. Es un Servicio Público de Seguridad Marítima y Alto Interés para la Economía Nacional; que consiste en asesorar y dar apoyo profesional a los capitanes de buques y artefactos flotantes, desde la zona de arribo, anclaje o antepuerto, hasta el atracadero o sitio que se le destine y viceversa; a cargo de las naves; obligatorio a todo buque nacional o extranjero con cincuenta (50) o más unidades de registro bruto, mientras navegue o realice maniobras en las zonas de pilotaje o practicaje obligatorio y zonas de jurisdicción portuaria (puertos habilitados de la República, sus radas, boyas, atracaderos, ante puertos, fondeaderos, bahías, terminales especiales y sistemas de boyas de amarre a mar abierto), determinado por la hora de abordaje y desabordaje.
+
+- 140 -
+
+Párrafo.- La obligatoriedad del servicio de pilotaje o practicaje no exime a los capitanes de los buques de su responsabilidad y mando en la navegación, debiendo considerarse la presencia de los prácticos a bordo como asesores o asistentes del capitán, quien puede o no aceptar las recomendaciones que le hagan.

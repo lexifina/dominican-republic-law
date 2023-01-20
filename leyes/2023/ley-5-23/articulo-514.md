@@ -1,0 +1,1 @@
+Artículo 514.- Pérdida de la compensación especial. Si el salvador ha sido negligente y por ello no ha logrado evitar o disminuir el daño al medio ambiente, podrá privársele total o parcialmente de la compensación especial que le habría correspondido de acuerdo con el artículo 511.

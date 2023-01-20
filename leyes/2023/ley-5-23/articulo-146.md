@@ -1,0 +1,1 @@
+Artículo 146.- Declaración tomada por el alguacil. Si el deudor embargado o el guardián de la nave marítima embargada estuvieren presentes, el alguacil hará constar su declaración acerca de cualquier embargo previo sobre la misma nave o parte de ella.

@@ -1,0 +1,1 @@
+Artículo 89.- Hipoteca sobre nave marítima en construcción. La hipoteca de una nave marítima podrá convenirse en construcción, siempre que haya obtenido el registro provisional establecido en el artículo 49.

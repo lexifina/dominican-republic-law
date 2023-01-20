@@ -1,0 +1,1 @@
+Artículo 579. Coordinación. La Armada de República Dominicana coordinará con las diferentes instituciones del Estado dominicano para facilitar la comunicación interinstitucional en los aspectos relacionados con el registro de naves marítimas.

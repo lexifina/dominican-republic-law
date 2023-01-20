@@ -1,0 +1,1 @@
+Artículo 458.- Valor asegurable. En el seguro de transporte de mercancías u otros bienes el valor asegurable está constituido por el costo de las mercancías o bienes, en el lugar de origen y los gastos derivados de su embarque y transporte, así como el costo del seguro.

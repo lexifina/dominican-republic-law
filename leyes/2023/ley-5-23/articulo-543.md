@@ -1,0 +1,1 @@
+Artículo 543.- Plazo para dictar sentencia. La sentencia debe ser emitida, a pena de denegación de justicia, dentro de los quince días después de haber cerrado los debates y depositar escritos o documentos justificativos de conclusiones.
