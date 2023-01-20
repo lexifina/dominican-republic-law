@@ -1,0 +1,1 @@
+Artículo 34.- Modos de adquirir la propiedad de las naves marítimas o los buques. Las naves marítimas constituyen propiedades que se pueden adquirir y transmitir por cualesquiera de los modos reconocidos en el derecho común y las leyes aplicables.

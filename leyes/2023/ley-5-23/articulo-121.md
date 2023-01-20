@@ -1,0 +1,3 @@
+Artículo 121.- Instrumentos que permiten trabar medidas preventivas o conservatorias. Los créditos marítimos permiten la ejecución de medidas preventivas o conservatorias.
+
+Párrafo.- Al autorizar la medida, el tribunal debe exigir al acreedor, la justificación previa de la solvencia suficiente o la presentación de un certificado de depósito bancario o de una fianza emitida por una entidad aseguradora o cualesquiera de las establecidas en el derecho común; en ambos casos, para garantizar la reparación de los daños y perjuicios que se pudiesen ocasionar con la ejecución de la medida autorizada, incluyendo cargos portuarios, el costo de estadía en puerto y la manutención de la nave, si fuere el caso.
