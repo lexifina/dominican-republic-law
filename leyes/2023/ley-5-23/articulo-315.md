@@ -1,0 +1,1 @@
+Artículo 315.-Conocimiento de embarque. El conocimiento de embarque es un documento que da constancia de la existencia de un contrato de transporte marítimo y que acredita que el porteador ha tomado a su cargo o ha cargado las mercancías y que las entregará contra la presentación del mismo, en la forma establecida en la ley y normas aplicables.

@@ -1,0 +1,1 @@
+Artículo 577.- Organismo competente para establecer la unidad de cuenta. El órgano competente lo es el Banco Central de la República Dominicana, que tiene a su cargo determinar la cotización oficial del Derecho Especial de Giro (DEG).

@@ -1,0 +1,1 @@
+Artículo 53.- Inscripción en el registro provisional. Durante la vigencia del registro provisional de naves marítimas en construcción, podrán ser inscritos en dicho registro todos los derechos reales y accesorios relativos a la nave de que se trate, conforme se establece para el registro definitivo.
