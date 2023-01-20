@@ -1,0 +1,1 @@
+Artículo 212.- Naviero o compañía naviera. El naviero o compañía naviera es la persona física o jurídica que, siendo o no propietaria de la nave marítima, se dedica a la explotación de las mismas bajo cualquier modalidad admitida por los usos y costumbres internacionales. No tiene que tener la posesión.
