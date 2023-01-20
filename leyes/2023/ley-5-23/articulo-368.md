@@ -1,0 +1,1 @@
+Artículo 368.- Contrato de transporte multimodal. Se entenderá por contrato de transporte multimodal al acuerdo de voluntades en virtud del cual un operador del transporte multimodal se obliga, contra el pago de un flete, a ejecutar el Transporte Multimodal internacional de mercancías.

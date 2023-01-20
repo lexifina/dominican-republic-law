@@ -1,0 +1,1 @@
+Artículo 535.- Prohibición del abandono. Queda prohibido el abandono de naves marítimas o artefactos navales nacionales o extranjeros en aguas territoriales o jurisdiccionales y fluviales del Estado dominicano.
