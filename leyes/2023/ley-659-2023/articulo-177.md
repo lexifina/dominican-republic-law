@@ -1,0 +1,1 @@
+Artículo 177.- Inicio del cómputo del plazo para pronunciamiento de divorcio. El plazo de los dos (2) meses señalados para pronunciar el divorcio comenzará a contarse a partir del vencimiento de los plazos para los recursos a que esté sujeta la sentencia.

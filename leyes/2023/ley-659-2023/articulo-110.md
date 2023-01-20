@@ -1,0 +1,1 @@
+Artículo 110.- Tiempo de presentación de la demanda en nulidad. La acción de nulidad por vía judicial podrá ser presentada en cualquier tiempo a partir de la fecha de instrumentación del acto viciado.

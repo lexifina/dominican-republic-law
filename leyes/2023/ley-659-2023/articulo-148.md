@@ -1,0 +1,1 @@
+Artículo 148.- Pruebas de mayoría de edad para contraer matrimonio. Los que deseen contraer matrimonio presentarán previamente al funcionario que haya de solemnizarlo, las pruebas referentes a su edad, valiéndose para ello de los medios de pruebas establecidos en la ley.
