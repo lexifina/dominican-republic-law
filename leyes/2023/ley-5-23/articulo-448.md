@@ -1,0 +1,1 @@
+Artículo 448.- Aceptación y liquidación del siniestro. Salvo estipulación distinta en la póliza, el asegurador deberá pronunciarse sobre el reclamo del asegurado y efectuar la liquidación del siniestro en el plazo establecido en la legislación vigente.

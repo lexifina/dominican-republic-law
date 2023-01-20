@@ -1,0 +1,1 @@
+Artículo 30.- Desplazamiento en rosca o ligero. El desplazamiento en rosca de una nave marítima es su peso total cuando está terminada su construcción y lista para la navegación, pero no contiene avituallamientos, provisiones, agua, combustibles, ni dotación; es cuando posee su mínimo calado.

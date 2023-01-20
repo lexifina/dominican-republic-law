@@ -1,0 +1,1 @@
+Artículo 555.- Costos de manipulación a bordo o de descarga de mercancías, combustible o provisiones. Los costos de manipulación a bordo o de descarga de mercancías, combustibles o provisiones no serán admitidos como avería gruesa, si se efectúan con el sólo propósito de reestiba debido a corrimientos durante el viaje, salvo que la reestiba sea necesaria para la seguridad común.

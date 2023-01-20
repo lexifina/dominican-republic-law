@@ -1,0 +1,1 @@
+Artículo 156.- Embargo ejecutivo. Los acreedores titulares de un crédito y privilegios marítimos validados irrevocablemente por un tribunal y los provistos de una hipoteca convencional debidamente registrada, pueden embargar ejecutivamente la nave marítima de su deudor o de su garante, aunque ésta se encontrare en manos de terceros.
