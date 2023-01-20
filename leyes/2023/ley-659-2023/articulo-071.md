@@ -1,0 +1,1 @@
+Artículo 71.- Condición para el registro. Todo nacimiento ocurrido en la República Dominicana será registrado sin costo alguno en el Registro Civil, tomando en cuenta la nacionalidad de los padres y condición migratoria de éstos al momento del nacimiento de la criatura, de conformidad con la Ley No.285-04, del 15 de agosto de 2004, Ley General de Migración.

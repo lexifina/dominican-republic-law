@@ -1,0 +1,1 @@
+Artículo 204.- Resoluciones judiciales extranjeras. Las decisiones judiciales extranjeras en materias contenciosas y voluntarias serán reconocidas en los términos previstos en la Ley No.544-14, del 5 de diciembre de 2014, sobre Derecho Internacional Privado de la República Dominicana.
