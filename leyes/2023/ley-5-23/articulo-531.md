@@ -1,0 +1,3 @@
+Artículo 531.- Remoción por terceros. En el supuesto de que la Armada de la República Dominicana encargue total o parcialmente a terceros la realización de las operaciones de remoción, la persona o personas al efecto contratadas deberán realizar los trabajos en los plazos y condiciones establecidas por dicha institución, bajo apercibimiento de caducidad de derechos.
+
+Párrafo.- La Armada de la República Dominicana con las instituciones correspondientes determinará reglamentariamente, los casos y la cuantía necesarios que requieran el depósito de una garantía suficiente para el éxito de las operaciones.

@@ -1,0 +1,1 @@
+Artículo 79.- Propiedad de las naves marítimas. Las naves marítimas podrán ser propiedad total o parcial de una o varias personas físicas o jurídicas, de derecho público o privado, dominicanas o extranjeras.

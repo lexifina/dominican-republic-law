@@ -1,0 +1,1 @@
+Artículo 273.- Contrato de fletamento por viaje. El contrato de fletamento por viaje es aquel mediante el cual el fletante conviene poner la nave equipada y con tripulación a disposición del fletador, percibiendo un precio llamado flete, para realizar uno o más viajes determinados, para el transporte de personas o cosas.

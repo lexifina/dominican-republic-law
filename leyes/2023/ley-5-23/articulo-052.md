@@ -1,0 +1,1 @@
+Artículo 52.- Asignación de datos de registro. El armador o naviero, por medio de asignación de datos preliminares de registro, podrá utilizar los datos asignados en la documentación debidamente preparada para la nave, durante su construcción, ya sea financiación o cualquier otra operación técnica y comercial de su interés.

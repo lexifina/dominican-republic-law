@@ -1,0 +1,1 @@
+Artículo 55.- Registro de naves marítimas de las personas físicas o jurídicas. Las personas físicas o jurídicas, podrán registrar una o más naves marítimas de su propiedad ante el Registro Nacional de Naves Marítimas, a cargo de la Armada de República Dominicana en su función de Autoridad Marítima Nacional, cumpliendo con los requisitos y formalidades establecidos a tal fin.
