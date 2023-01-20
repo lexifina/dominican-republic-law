@@ -1,0 +1,1 @@
+Artículo 327.- Ámbito de aplicación. Las estipulaciones relativas al contrato de pasaje y sus equipajes, establecidas en esta ley, se aplicarán en el territorio nacional, sin importar el pabellón de la nave, si el contrato de transporte se ha concertado en el territorio nacional o cuando el lugar de partida o llegada incluya el territorio dominicano.

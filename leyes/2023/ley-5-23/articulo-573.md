@@ -1,0 +1,1 @@
+Artículo 573.-Limitación de responsabilidad. Exclusión de los intereses y costas. Los montos limitativos de responsabilidad dispuestos en esta ley no incluyen los intereses ni los gastos que guarden relación con las causas o litigios, que pudieran corresponder.

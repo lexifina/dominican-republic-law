@@ -1,0 +1,1 @@
+Artículo 504.- Restitución de los bienes salvados. Los armadores o propietarios de la nave o navieros de los bienes que han sido salvados y llevados a un lugar seguro, deben aceptar su restitución cuando los salvadores consideren razonablemente que han terminado sus labores.

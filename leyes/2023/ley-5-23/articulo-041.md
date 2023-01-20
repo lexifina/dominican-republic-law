@@ -1,0 +1,1 @@
+Artículo 41.- Multiplicidad de registro. Se puede inscribir la propiedad de la nave marítima en dos registros internacionales de naves marítimas o buques, siempre y cuando el registro principal sea el Registro Nacional de Naves Marítimas a cargo de la Armada de República Dominicana; lo que permite a una nave marítima poder navegar bajo el pabellón nacional.

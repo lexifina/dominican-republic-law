@@ -1,0 +1,1 @@
+Artículo 415.- Dolo o culpa del asegurado. El asegurador no será responsable por las pérdidas, daños o gastos atribuibles a dolo o culpa inexcusable del asegurado, pero, salvo pacto en contrario, responderá por las pérdidas, daños o gastos cuya causa inmediata sea un riesgo asegurado, aunque hubiese mediado dolo o negligencia del capitán o de la tripulación.

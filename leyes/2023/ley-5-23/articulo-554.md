@@ -1,0 +1,1 @@
+Artículo 554.- Maquinaria. En ninguna circunstancia y por ningún motivo se admitirán como avería gruesa las pérdidas ni los daños en la maquinaria, calderos u otros implementos de la nave ocurridos cuando este se encuentre a flote.
