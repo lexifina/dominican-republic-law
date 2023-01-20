@@ -1,0 +1,1 @@
+Artículo 430.- Avería simple o particular. La avería simple o particular es la pérdida parcial o el daño que sufra el objeto asegurado a consecuencia de un riesgo cubierto por la póliza y que no constituya avería gruesa.

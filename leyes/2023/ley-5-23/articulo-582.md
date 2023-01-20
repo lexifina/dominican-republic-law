@@ -1,0 +1,1 @@
+Artículo 582.- Días. En esta ley cualquier referencia a días sin hacer distinción entre días hábiles, laborables o naturales se entenderá que se refiere a días naturales tal y como ha sido descrito en el artículo 581.
