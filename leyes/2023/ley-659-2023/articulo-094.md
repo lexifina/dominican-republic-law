@@ -1,0 +1,1 @@
+Artículo 94.- Inscripción del registro de nacimiento. Una vez que se haya cumplido con todas las formalidades establecidas por la Junta Central Electoral a través de la Dirección Nacional de Registro del Estado Civil, el oficial del Estado Civil procederá al registro del nacimiento y podrá expedir actas a los interesados de manera inmediata.

@@ -1,0 +1,1 @@
+Artículo 19.- Atribuciones del MIREX. El Ministerio de Relaciones Exteriores (MIREX) tiene el deber de tramitar a la Junta Central Electoral los actos concernientes a los hechos vitales de los dominicanos residentes en el extranjero instrumentados por los cónsules, en la jurisdicción donde hayan sido acreditados, en cumplimiento con las formalidades previstas en esta ley.

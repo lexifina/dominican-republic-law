@@ -1,0 +1,1 @@
+Artículo 153.- Existencia de un matrimonio anterior. La existencia de un matrimonio anterior, civil o religioso, constituye un impedimento para contraer un segundo o ulterior matrimonio sin antes haberse disuelto o declarado nulo el precedente.

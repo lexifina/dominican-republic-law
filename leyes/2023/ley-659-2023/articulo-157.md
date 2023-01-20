@@ -1,0 +1,2 @@
+Artículo 157.- Transcripción de matrimonios canónicos. Los matrimonios celebrados por la Iglesia Católica gozarán de efectos civiles, para lo cual deben ser transcritos en la Oficialía del Estado Civil correspondiente, en un plazo de ocho (8) días siguientes a su solemnización.
+Párrafo.- Si ha vencido el referido plazo establecido en este artículo y no se ha hecho la transcripción, la misma debe ser autorizada por la Dirección Nacional de Registro del Estado Civil.
