@@ -1,0 +1,1 @@
+Artículo 20.- Atribuciones del MISPAS. El Ministerio de Salud Pública y Asistencia Social (MISPAS) remitirá a la Junta Central Electoral los certificados de nacidos vivos y de defunciones, los cuales sirven de base para la instrumentación de los registros de nacimientos y de defunciones a cargo de las oficialías del Estado Civil.
