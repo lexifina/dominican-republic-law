@@ -1,0 +1,1 @@
+Artículo 164.- Transcripción de las actas de matrimonios canónicos y religiosos. Las actas de matrimonios canónicos y religiosos serán transcritas en el Registro del Estado Civil de cualquier jurisdicción.

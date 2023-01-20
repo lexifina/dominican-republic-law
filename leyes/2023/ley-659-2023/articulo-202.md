@@ -1,0 +1,2 @@
+Artículo 202.- Militares habilitados para funciones de oficiales del Estado Civil. Los militares habilitados para actuar en función de oficiales del Estado Civil, de conformidad con el artículo 199, con relación a las situaciones señaladas en la indicada disposición, remitirán, a la mayor brevedad posible, las actas de nacimiento, matrimonio y defunción levantadas por ellos al oficial del Estado Civil del domicilio de las partes, quien deberá inscribir inmediatamente en sus registros.
+CAPÍTULO XIX DE LAS NORMAS DE DERECHO INTERNACIONAL PRIVADO
