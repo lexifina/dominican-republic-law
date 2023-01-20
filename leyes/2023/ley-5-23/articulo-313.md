@@ -1,0 +1,1 @@
+Artículo 313.- Derecho de retención. Lo dispuesto en esta ley no afectará al derecho que, al tenor del contrato de transporte o de la ley aplicable, pueda corresponder al porteador o una parte ejecutante de retener las mercancías para garantizar el pago de las sumas que le sean debidas, conforme se establece en esta ley.

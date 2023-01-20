@@ -1,0 +1,1 @@
+Artículo 151.- Interposición de medidas preventivas o conservatorias. El derecho de retención o la interposición de cualquier otra medida conservatoria, no constituye obstáculo al embargo preventivo o conservatorio de nave marítima.
