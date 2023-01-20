@@ -1,0 +1,1 @@
+Artículo 493.- La responsabilidad por el abordaje. La responsabilidad del armador o naviero y del capitán subsistirán, aunque la causa del abordaje sea atribuible a un práctico y su servicio resultará obligatorio.

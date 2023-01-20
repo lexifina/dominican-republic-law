@@ -1,0 +1,1 @@
+Artículo 434.- Concurrencias de intereses asegurados. Si la nave, carga y flete, o dos cualesquiera de estos intereses pertenecen al mismo asegurado, el asegurador responderá por las pérdidas o contribuciones de avería gruesa, como si pertenecieran a distintos asegurados.

@@ -1,0 +1,3 @@
+Artículo 99.- Nave marítima no susceptible de venta. La parte indivisa de un coheredero o entre copropietarios de una nave marítima, no puede ponerse en venta por los acreedores personales de uno o de varios de los sucesores o copropietarios antes de la partición.
+
+Párrafo.- Los acreedores de los sucesores o de los copropietarios, para evitar que se haga la partición en fraude de sus derechos, pueden oponerse a que se ejecute sin su presencia y tienen derecho a intervenir en ella a expensas suyas, pero no pueden impugnar una partición consumada, a no ser que se haya procedido en fraude a sus derechos o si hubiesen violado su derecho de defensa y en caso de oposición, sin la notificación previa al oponente.
