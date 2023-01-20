@@ -1,0 +1,1 @@
+Artículo 76.- Derechos reales. Los derechos reales principales sobre la nave marítima que están sometidos al Registro Nacional de Naves Marítimas, son el derecho de propiedad sobre la nave marítima y su desmembración consistente en el arrendamiento o fletamento a casco desnudo.

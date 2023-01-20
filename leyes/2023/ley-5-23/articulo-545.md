@@ -1,0 +1,1 @@
+Artículo 545.- Declaratoria de abandono en caso de urgencia. En los casos especiales y de urgencia nacional, la Armada de la República Dominicana en su función de Autoridad Marítima Nacional, solicitará por ante el juez competente la declaración de abandono para conocer de dicha solicitud en un plazo no mayor de veinticuatro (24) horas y en una sola audiencia.

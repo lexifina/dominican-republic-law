@@ -1,0 +1,1 @@
+Artículo 568.- Ajustador de avería gruesa. La liquidación de las averías gruesas será practicada por un perito ajustador nombrado por el naviero de la nave el que deberá comunicarlo de inmediato a las partes que tengan algún interés a bordo de la nave al momento de efectuarse el acto de avería gruesa.
