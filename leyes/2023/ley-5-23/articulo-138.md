@@ -1,0 +1,1 @@
+Artículo 138.- Designación de guardián. Si la parte embargada declarare interés en no ser designada como guardián o no presentare depositario solvente y de la calidad requerida, lo designará el alguacil actuante.
