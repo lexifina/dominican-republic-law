@@ -1,0 +1,1 @@
+Artículo 433.- Riesgos no cubiertos. El asegurador no será responsable por los sacrificios, gastos ni contribuciones de avería gruesa que se hayan realizado con el objeto de evitar una pérdida por un riesgo no cubierto por la póliza.
