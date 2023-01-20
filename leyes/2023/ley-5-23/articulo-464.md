@@ -1,0 +1,3 @@
+Artículo 464.- Indemnización por pérdida de efecto asegurado. Si parte de los efectos asegurados se perdiese totalmente, la indemnización a que tendrá derecho el asegurado consistirá en una proporción del valor asegurado en el caso de una póliza valuada, o en una proporción del valor asegurable tratándose de una póliza no valuada, igual a la que represente el valor asegurable de la parte siniestrada respecto del valor asegurable de la totalidad de los bienes asegurados.
+
+Párrafo.- Todo lo establecido en este artículo se aplicará de conformidad con lo pactado por las partes en el contrato póliza.

@@ -1,0 +1,3 @@
+Artículo 330.- Derechos del transportista. El transportista tiene derecho a cancelar el viaje, debiendo restituir el precio proporcional de los pasajes, y reconocer las indemnizaciones que correspondieran, salvo casos de fuerza mayor o hecho fortuito.
+
+Párrafo.- El transportista puede establecer todas las normas y reglamentaciones sobre el proceso de embarque y desembarque de los pasajeros, incluyendo horarios, itinerarios y control de acceso, por razones de seguridad, reservándose el derecho de impedir el embarque a la nave marítima en cumplimiento a las normativas nacionales e internacionales, el contrato de pasaje y prevención de actos ilícitos o conductas contrarias a la moral y las buenas costumbres.

@@ -1,0 +1,1 @@
+Artículo 325.- El contrato de transporte marítimo de pasajeros y sus equipajes. El contrato de transporte marítimo de pasajeros y sus equipajes es todo contrato concertado por un transportista o en nombre de un transportista para el transporte por mar de un lugar a otro de un pasajero o de un pasajero y su equipaje, según sea el caso, a cambio de un pago denominado pasaje.
