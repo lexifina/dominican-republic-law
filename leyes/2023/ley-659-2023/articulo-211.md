@@ -1,0 +1,1 @@
+Artículo 211.- Violación de los artículos 31 y 32. La violación a lo dispuesto por los artículos 31 y 32 por parte de los oficiales del Estado Civil, dará lugar a las sanciones disciplinarias dispuestas en el reglamento que rige las relaciones laborales de funcionarios y empleados de la Junta Central Electoral.
