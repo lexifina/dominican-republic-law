@@ -1,0 +1,1 @@
+Artículo 540.- Constitución de abogado y elección de domicilio. El demandado hará constitución de abogado y elección de domicilio, el día de la audiencia con las calidades o poder especial correspondiente, y sin otras formalidades.
