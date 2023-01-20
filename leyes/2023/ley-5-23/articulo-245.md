@@ -1,0 +1,1 @@
+Artículo 245.- Servicios auxiliares de la navegación. Se entenderá como servicios auxiliares de la navegación, aquellos que viabilicen la entrada, permanencia, fondeo, atraque, desatraque, maniobrabilidad y salida de las naves marítimas a los puertos habilitados, así como aquellos que el reglamento para los fines, contemple o incluya.

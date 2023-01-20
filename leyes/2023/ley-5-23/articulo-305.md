@@ -1,0 +1,1 @@
+Artículo 305.- Deficiencias en los datos del contrato. La ausencia o inexactitud de uno o más de los datos del contrato indicados en el artículo 301 no afectará entre las partes, por sí sola, a la naturaleza jurídica o la validez del documento de transporte o del documento electrónico de transporte.

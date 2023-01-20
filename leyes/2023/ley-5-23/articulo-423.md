@@ -1,0 +1,1 @@
+Artículo 423.- Tratamiento de la pérdida real constructiva. En caso de pérdida total constructiva, el asegurado y el asegurador, de común acuerdo podrán tratarla como avería simple o particular o alternativamente abandona el objeto asegurado a favor del asegurador y tratar la pérdida como si fuese una pérdida total real o efectiva.

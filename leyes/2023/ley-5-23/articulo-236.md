@@ -1,0 +1,1 @@
+Artículo 236.- Unidad de enfermería. Las naves marítimas con arqueo bruto igual o superior a quinientas (500) unidades o con capacidad de llevar once (11) o más pasajeros, deberán disponer a bordo de una unidad de enfermería.

@@ -1,0 +1,1 @@
+Artículo 262.- Oponibilidad a terceros. Para que el contrato de fletamento a casco desnudo sea oponible a terceros, deberá inscribirse en el Registro Nacional de Naves Marítimas y asentarse en el certificado de matrícula de la nave.

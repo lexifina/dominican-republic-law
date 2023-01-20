@@ -1,0 +1,1 @@
+Artículo 352.- Derecho del armador o naviero de la nave remolcada. El armador o naviero de la nave remolcada tiene derecho de rescindir el contrato de remolque ante el incumplimiento de las obligaciones previstas en los numerales 1) y 3) del artículo 349 del naviero de la nave remolcadora, sin necesidad de intimar su cumplimiento o poner en mora a la contraparte.

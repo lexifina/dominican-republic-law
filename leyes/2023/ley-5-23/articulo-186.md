@@ -1,0 +1,1 @@
+Artículo 186.- Admisión de la puja ulterior. La puja ulterior será admitida en caso de venta llevada a cabo de conformidad con las disposiciones de este capítulo y para la misma regirán las disposiciones de las leyes que rigen la puja ulterior en el Código de Procedimiento Civil sobre el embargo inmobiliario.
