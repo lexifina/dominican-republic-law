@@ -1,0 +1,1 @@
+Artículo 192.- Solicitud de correcciones administrativas. La solicitud de corrección administrativa será sometida a la Junta Central Electoral, a través de la Dirección Nacional de Registro del Estado Civil y sus dependencias.
