@@ -1,0 +1,1 @@
+Artículo 208.- Falsedades. La falsedad en que incurra una persona al realizar una solicitud de registro, en nombre propio o en su condición de madre, padre, ascendiente, colateral privilegiado o tutor o en el procedimiento de naturalización especial, será sancionado de conformidad a lo tipificado en el Código Penal Dominicano.
