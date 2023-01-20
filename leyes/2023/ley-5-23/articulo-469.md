@@ -1,0 +1,1 @@
+Artículo 469.- Seguro por tiempo o a término. Si el seguro se contrata por tiempo, la responsabilidad del asegurador, comienza y termina a la hora y día estipulados y para su cómputo se tomará el horario vigente en el lugar donde se celebró el contrato, salvo pacto en contrario.

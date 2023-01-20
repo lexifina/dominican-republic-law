@@ -1,0 +1,1 @@
+Artículo 520.- Servicios prestados en contra de la prohibición expresa y razonable. Los servicios prestados en contra de la prohibición expresa y razonable del capitán o del naviero de la nave o del armador de los otros bienes en peligro, no dan derecho a las retribuciones ni compensaciones establecidas en este título.

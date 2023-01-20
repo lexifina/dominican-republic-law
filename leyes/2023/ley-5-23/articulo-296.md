@@ -1,0 +1,1 @@
+Artículo 296.- Efectos del desvío de ruta. Cuando un desvío de ruta constituya un incumplimiento de las obligaciones del porteador, dicho desvío no privará, por sí solo, al porteador de su derecho a invocar ninguna exoneración o límite de responsabilidad con arreglo a esta ley.
