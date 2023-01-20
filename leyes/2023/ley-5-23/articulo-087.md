@@ -1,0 +1,1 @@
+Artículo 87.- Otorgamiento de hipoteca convencional. La hipoteca convencional de una nave marítima, solo podrá ser otorgada por su armador o por quien detente poder o mandato expreso del armador o propietario.

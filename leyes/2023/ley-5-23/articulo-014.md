@@ -1,0 +1,1 @@
+Artículo 14.- Naves marítimas registradas. Las naves marítimas debidamente registradas bajo matrícula dominicana y por consiguiente, abanderadas bajo pabellón nacional tendrán, la nacionalidad de la República Dominicana y estarán sujetas a la soberanía nacional del Estado dominicano.

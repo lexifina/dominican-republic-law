@@ -1,0 +1,1 @@
+Artículo 239.- Oficiales de máquinas. Sin perjuicio del poder de mando del capitán, los oficiales de máquinas estarán a las órdenes del jefe de máquinas y desempeñarán las funciones que les correspondan, con la diligencia debida y cuidarán de que así lo haga también el personal a sus órdenes.

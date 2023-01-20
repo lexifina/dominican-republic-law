@@ -1,0 +1,1 @@
+Artículo 480.- Extensión de las coberturas. Las coberturas que ofrece el Club de Protección e Indemnización, será determinada por sus propios estatutos y reglas, siempre vinculadas con la responsabilidad de sus miembros en el ejercicio de sus funciones, así como la protección de los mismos frente a reclamos de terceros.

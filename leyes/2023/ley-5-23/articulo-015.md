@@ -1,0 +1,1 @@
+Artículo 15.- Objeción para la obtención de pabellón definitivo de las naves marítimas. Las naves marítimas, salvo lo dispuesto en esta ley, para el abanderamiento provisional por arrendamiento o fletamento a casco desnudo, no podrán obtener pabellón definitivo de la República Dominicana mientras tengan pabellón de otro Estado.

@@ -1,0 +1,1 @@
+Artículo 435.- Gastos para evitar pérdidas. Cuando se incurre en gastos o se sufren daños para evitar una pérdida por riesgos cubiertos por la póliza, éstos serán recuperables como pérdidas ocasionadas como si fueran a consecuencia de esos mismos riesgos.
