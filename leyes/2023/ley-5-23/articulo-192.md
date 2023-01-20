@@ -1,0 +1,5 @@
+Artículo 192.- Inscripción ante el Registro Nacional de Naves Marítimas. El acta de adjudicación será inscrita ante el Registro Nacional de Naves Marítimas, dentro de los quince días de la fecha del pago del precio y de los demás accesorios, el cual procederá a cancelar el registro de la nave marítima a favor del anterior propietario o armador y proceder con el registro de la transferencia de la propiedad a favor del adjudicatario de la venta pública de la nave marítima.
+
+Párrafo I.- En caso que la nave marítima embargada fuere de pabellón extranjero, adicionalmente, la notificación establecida en el artículo 157 será hecha al pabellón de la nave y al cónsul del Estado del pabellón de la nave, ante la República Dominicana, o el funcionario que haga sus veces.
+
+Párrafo II.- La constancia de dicha notificación al cónsul será suficiente para que el Registro Nacional de Naves Marítimas dominicano proceda a efectuar un registro de la nave adjudicada y matricularla a favor del adjudicatario, siempre que cumpla con los requisitos establecidos para su abanderamiento.
