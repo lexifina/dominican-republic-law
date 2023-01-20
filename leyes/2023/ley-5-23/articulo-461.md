@@ -1,0 +1,3 @@
+Artículo 461.- La póliza abierta o flotante. La póliza abierta o flotante o sujeta a declaraciones, se limita a describir las condiciones generales del seguro, dejando la identificación y valoración de los bienes objeto del contrato, lo mismo que otros datos necesarios para su individualización, para ser definidos en declaraciones posteriores que se harán constar mediante anexo o endoso a la póliza, certificado de seguro, o por cualquier otro medio aceptado por el uso o costumbre.
+
+Párrafo.- La póliza expresará la responsabilidad máxima del asegurador por embarques que se efectúen durante la vigencia de la misma y, sujeto a estipulación en la póliza, la responsabilidad máxima del asegurador por cada embarque o cúmulo de embarque.
