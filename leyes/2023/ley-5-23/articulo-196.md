@@ -1,0 +1,3 @@
+Artículo 196.- Reparos y Observaciones al precio fijado por el persiguiente. Las partes con interés para participar de los reparos y observaciones al pliego de condiciones tienen calidad para que sea designado, a través de una demanda incidental, un tasador experto en la materia para establecer el valor del bien subastado, a los fines de que, en presencia de subastadores, al momento de abrirse el orden o distribución del precio entre los acreedores debidamente inscritos, sean desinteresados por el adjudicatario, sea el persiguiente o un licitador.
+
+Párrafo.- La sentencia que intervenga no será objeto de ningún recurso y será ejecutoria de pleno derecho.
