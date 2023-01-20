@@ -1,0 +1,1 @@
+Artículo 169.- Elección de matrimonio canónico o religioso. Los contrayentes pueden elegir el matrimonio canónico o el matrimonio religioso y el hecho de haber celebrado el matrimonio civil no resulta ser obstáculo para que los mismos contrayentes puedan celebrarlo con las formalidades religiosas.
