@@ -1,0 +1,5 @@
+Artículo 37.- Gravamen cero para las naves marítimas. Las naves marítimas que se incorporen al Registro Nacional de Naves Marítimas serán consideradas como una inversión de capital y tendrán gravamen o tasa arancelaria cero.
+
+Párrafo I.- Igual gravamen o tasa arancelaria de cero se aplicará a las naves marítimas previstas en las subpartidas arancelarias núms. 8904.00.00, 8905.10.00, 8905.20.00, 8905.90.00, 8906.90.10 y 8906.90.90, previstas en la Ley núm.146-00 de fecha 27 de septiembre del año 2000, correspondiente a las siguientes partidas: 8904.00.00 Remolcadores y Barcos empujadores; 8905.10.00 Dragas; 8905.20.00 Plataformas de perforación o explotación, flotantes o sumergibles; 8905.90.00 Los demás; 8906.90.10 De Salvamento; 8906.90.90 Los demás.
+
+Párrafo II.- Se aplica tasa arancelaria o gravamen cero a los equipos, maquinarias, piezas y materias primas, a las naves marítimas de cargas o pasajeros o buques mercantes que se abanderen en República Dominicana, necesarios para los servicios en puerto, zona primaria aduanera y conexa.

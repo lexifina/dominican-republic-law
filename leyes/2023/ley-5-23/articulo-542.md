@@ -1,0 +1,1 @@
+Artículo 542.- Tribunal competente. La declaratoria de abandono será competencia del Juzgado de Primera Instancia en sus atribuciones comerciales del lugar donde se encuentra la nave marítima abandonada ordenará plazos breves de réplica y contrarréplica, si fuere necesario.
