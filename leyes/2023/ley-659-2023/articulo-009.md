@@ -1,0 +1,1 @@
+Artículo 9.- Competencia del Registro Civil. El Registro del Estado Civil es la entidad competente para administrar los actos del estado civil de las personas, lo cual constituye un reconocimiento de sus derechos fundamentales.
