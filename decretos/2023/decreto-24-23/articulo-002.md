@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 118-22, del 15 de marzo de 2022, que no hayan sido modificadas por medio del presente decreto.
