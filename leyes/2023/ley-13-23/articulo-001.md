@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la trayectoria deportiva de Luis Arcadio Báez (Luis Báez), con la designación de su nombre al estadio de béisbol amateur, del complejo deportivo del municipio San José de Ocoa, en la provincia San José de Ocoa.
