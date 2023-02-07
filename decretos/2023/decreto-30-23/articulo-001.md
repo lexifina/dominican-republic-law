@@ -1,0 +1,3 @@
+ARTÍCULO 1. A partir de la publicación del presente decreto, las empresas debidamente registradas y autorizadas como empresas importadoras de armas, sus partes, accesorios y municiones, durante un período de seis (6) meses, podrán importar armas de fuego de uso civil y sus respectivas municiones y partes para el uso exclusivo de las empresas de seguridad privada.
+
+PARRAFO. Las gestiones para la tramitación de las licencias de importación de armas de fuego deberán ser realizadas por las empresas correspondientes de conformidad con el procedimiento y los requisitos establecidos en el artículo 33 de la Ley núm. 631-16, para el Control y Regulación de Armas. Municiones y Materiales Relacionados.
