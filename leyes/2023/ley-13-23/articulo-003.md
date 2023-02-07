@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Luis Arcadio Báez Tejeda el estadio de béisbol amateur ubicado en el complejo deportivo del municipio San José de Ocoa, provincia San José de Ocoa.
