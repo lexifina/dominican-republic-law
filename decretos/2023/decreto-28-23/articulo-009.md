@@ -1,0 +1,1 @@
+ARTÍCULO 9. Queda derogado el Decreto núm. 535-21, del 14 de septiembre de 2021, que crea el Programa de Unidad Gubernamental de Rápida Acción, y el Programa de Intervención Nacional de los Sitios de Disposición Final de Residuos Sólidos. Modifica el artículo 5 del Decreto núm. 491-12.
