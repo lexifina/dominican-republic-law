@@ -1,0 +1,1 @@
+Artículo 6.- Presupuesto. Para el desarrollo del ecoturismo en la provincia de Hato Mayor y el funcionamiento del CODEPRHAM, se incluirá en el Presupuesto General del Estado de cada año, una partida presupuestaria de veinte millones de pesos (RD$20,000,000.00), pudiendo ser aumentados según las provisiones presupuestarias.
