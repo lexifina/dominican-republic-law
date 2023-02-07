@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre de Luis Arcadio Báez Tejeda (Luis Báez) en la parte frontal del estadio de béisbol amateur del municipio San José de Ocoa y una tarja identificativa con datos biográficos de dicho deportista.
