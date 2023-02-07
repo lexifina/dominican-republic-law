@@ -1,0 +1,1 @@
+Artículo 7.- Fondos. Los fondos para la rotulación serán consignados en el presupuesto del Ministerio de Salud Pública y Asistencia Social (MISPAS), a partir de los fondos asignados en la Ley de Presupuesto General del Estado.
