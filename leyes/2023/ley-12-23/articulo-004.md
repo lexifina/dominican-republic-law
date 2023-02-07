@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre en bronce en la parte frontal del edificio que aloja el hospital y una tarja identificativa con los datos biográficos del doctor José Manuel Rodríguez Jimenes.
