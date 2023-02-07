@@ -1,0 +1,1 @@
+Artículo 1.- Se declara el 9 de mayo de cada año como el “Día Nacional del Bioanalista”, con el objetivo de enaltecer la valiosa labor y el servicio vital de este profesional de la salud en favor de todos los ciudadanos.
