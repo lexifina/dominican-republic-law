@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Parque Industrial La Ceiba funcionará en una porción de terreno con un área de veintisiete mil quinientos cuarenta y cuatro punto noventa y dos metros cuadrados (27,544.92 m2), dentro del ámbito del inmueble identificado como parcela núm. 313552396506 del Distrito Catastral. núm.12, ubicada en el municipio Moca, provincia Espaillat, República Dominicana.
