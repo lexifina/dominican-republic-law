@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del señor Julio Antonio González Burell (Machacho) y designar con su nombre la avenida Circunvalación San Francisco de Macorís-Nagua, de la provincia Duarte.
