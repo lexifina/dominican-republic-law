@@ -1,0 +1,1 @@
+Artículo 1.- Esta ley tiene por objeto modificar la Ley núm.77-02, del 19 de julio de 2002, que declara la provincia de Hato Mayor, como Provincia Ecoturística, a los fines de adecuar la integración del Consejo, sus atribuciones y competencias y crear un director ejecutivo del mismo.
