@@ -1,0 +1,1 @@
+Artículo 4.- Señalización. El Ministerio de Obras Públicas y Comunicaciones queda encargado de la señalización, de la avenida Circunvalación San Francisco de Macorís-Nagua Julio Antonio González Burell (Machacho).
