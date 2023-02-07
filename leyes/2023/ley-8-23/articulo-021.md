@@ -1,0 +1,1 @@
+Artículo 21.- Reglamento de aplicación. El presidente de la República debe aprobar el reglamento de aplicación de esta ley en un plazo no mayor de ciento veinte (120) días, a partir de la entrada en vigencia de esta ley.
