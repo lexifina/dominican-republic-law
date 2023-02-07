@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye al Ministerio de Interior y Policía a establecer mediante resolución la cantidad de armas de fuego que. durante el plazo previsto en el artículo 1 del presente decreto, podrán importar las empresas registradas y autorizadas.
