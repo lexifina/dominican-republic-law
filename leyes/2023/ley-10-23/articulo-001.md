@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto declarar a la provincia El Seibo como Polo Turístico, con la finalidad de fomentar el turismo en beneficio del desarrollo económico y social de toda la provincia.
