@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del doctor José Manuel Rodríguez Jimenes, con la designación de su nombre al Hospital Materno Infantil Santo Socorro, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
