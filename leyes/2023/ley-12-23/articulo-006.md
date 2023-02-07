@@ -1,0 +1,1 @@
+Artículo 6.- Plazo de ejecución. En un plazo de seis (6) meses, a partir de la entrada en vigencia de esta ley, el Ministerio de Salud Pública y Asistencia Social (MISPAS) ejecutará lo establecido en el artículo 4.
