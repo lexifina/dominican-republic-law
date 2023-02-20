@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Ministerio de Educación (MINERD) deberá gestionar los procedimientos de excepción por emergencia nacional a través del Portal Transaccional administrado por la Dirección General de Contrataciones Públicas.
