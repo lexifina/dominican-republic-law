@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto impulsar la protección cultural del carnaval que se celebra en la ciudad La Vega, como patrimonio cultural inmaterial de la Nación y establecer las condiciones para su protección, desarrollo y promoción.
