@@ -1,0 +1,1 @@
+ARTICULO 1. El presente decreto introduce modificaciones al Decreto núm. 117-18, que establece el Reglamento para la Renovación Automática de los Registros Sanitarios de los Alimentos, Medicamentos, Productos Sanitarios, Cosméticos y de Higiene.
