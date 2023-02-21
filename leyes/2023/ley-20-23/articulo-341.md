@@ -1,0 +1,1 @@
+Artículo 341.- Derogación ley 15-19. Esta ley y sus disposiciones derogan y sustituyen la Ley núm.15-19, del 18 de febrero de 2019, Ley Orgánica de Régimen Electoral y sus modificaciones, o cualquier otra que le sea contraria.
