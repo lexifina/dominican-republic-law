@@ -1,0 +1,1 @@
+Artículo 323.- Titular de la Procuraduría Especializada. La Procuraduría Especializada para la Investigación y Persecución de los Crímenes y Delitos Electorales será dirigida por un Procurador General Adjunto o un Procurador General de Corte de Apelación, proveniente de la carrera del Ministerio Público y tendrá competencia a nivel nacional.
