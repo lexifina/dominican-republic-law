@@ -1,0 +1,1 @@
+Artículo 13.- Composición e integración. La Junta Central Electoral está integrada por un presidente y cuatro (4) miembros, y sus suplentes, elegidos por un período de cuatro (4) años por el Senado de la República, con el voto de las dos terceras partes de los senadores presentes.
