@@ -1,0 +1,1 @@
+Artículo 257.- Derecho de verificación. Cualquier representante de un partido, agrupación o movimiento político que haya sustentado candidatura, podrá verificar, en presencia del colegio, cuando así lo solicite, el contenido de una boleta que haya sido leída.
