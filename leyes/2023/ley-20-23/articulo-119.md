@@ -1,0 +1,1 @@
+Artículo 119.- Inscripción en la lista definitiva de electores residentes en el exterior. Los ciudadanos residentes en el exterior, para poder ejercer el derecho al sufragio, deben estar inscritos en la Lista Definitiva de Electores Residentes en el Exterior.
