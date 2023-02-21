@@ -1,0 +1,1 @@
+Artículo 231.- Libertad de tránsito. En ningún caso, podrá estorbarse el tránsito de los electores hasta los lugares de votación durante el tiempo necesario para trasladarse a ellos con el fin de ejercer este derecho y para regresar a sus domicilios o puntos de partida.
