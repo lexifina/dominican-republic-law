@@ -1,0 +1,3 @@
+Artículo 149.- Corrección de defectos e irregularidades. Los defectos e irregularidades de que adolezcan las propuestas, pueden ser corregidos en la secretaría de la junta a la cual hayan sido sometidas por cualquier representante debidamente autorizado del organismo que las hubiere formulado, hasta el momento en que la junta competente hubiere conocido de dichas propuestas.
+
+Párrafo.- Las correcciones no podrán versar sobre la modificación de las propuestas depositadas ni del orden de los candidatos o candidatas, a menos que se trate del cumplimiento de disposiciones contenidas en leyes especiales o reglamentaciones dictadas al efecto por la Junta Central Electoral.
