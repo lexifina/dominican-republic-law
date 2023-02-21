@@ -1,0 +1,3 @@
+Artículo 31.- Publicación de las decisiones. Las decisiones que adopte la Junta Central Electoral serán publicadas, según lo requieran los casos, mediante colocación en los medios de comunicación, la notificación a las partes interesadas o la inserción en la página web de la institución, con lo cual serán consideradas oficialmente públicas.
+
+Párrafo.- Siempre que en esta ley se disponga la publicación de actas, avisos u otros documentos, sin determinarse el modo de publicación, se entenderá que ésta debe hacerse por medios de comunicación masivos o la disponibilidad en la página web de la institución.

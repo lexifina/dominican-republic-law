@@ -1,0 +1,1 @@
+Artículo 8.- Junta Central Electoral. La Junta Central Electoral es una entidad de derecho público con capacidad para realizar todos los actos jurídicos que fueren necesarios para el cumplimiento de sus fines, en la forma y en las condiciones que la Constitución, las leyes y sus reglamentos determinen.
