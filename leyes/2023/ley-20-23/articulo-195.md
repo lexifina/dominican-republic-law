@@ -1,0 +1,1 @@
+Artículo 195.- Prohibición de las contramanifestaciones. Se prohíben las contramanifestaciones, entendiendo como tales, aquellos actos que se organicen con el propósito abierto o vedado de contrarrestar o entorpecer la celebración de manifestaciones públicas de otra organización política con fines de campaña electoral.

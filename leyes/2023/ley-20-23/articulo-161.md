@@ -1,0 +1,1 @@
+Artículo 161.- Falta de designación. Cuando un partido, agrupación o movimiento político que tenga el derecho de hacerlo de conformidad con esta ley, no hubiere designado su delegado ante una junta electoral, o el designado hubiere cesado y no hubiere sido reemplazado, esta podrá constituirse válidamente sin su participación hasta cuando lo hiciere.

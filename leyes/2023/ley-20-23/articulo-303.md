@@ -1,0 +1,1 @@
+Artículo 303.- Franquicia de comunicaciones. Toda la correspondencia oficial, postal o por cualquier medio de comunicación, procedente de la Junta Central Electoral y de sus dependencias, gozará de franquicia absoluta y será, en consecuencia, transmitidas sin costo alguno por las vías y servicios pertenecientes al Estado o a los municipios o administrado por éstos.

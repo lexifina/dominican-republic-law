@@ -1,0 +1,5 @@
+Artículo 266.- Auditoría y prueba de los medios tecnológicos. La Junta Central Electoral, previo consenso con los partidos, agrupaciones y movimientos políticos, deberá someter los medios tecnológicos que se usarán para el escrutinio automatizado a una rigurosa auditoría por una entidad especializada en la materia electoral, que tenga prestigio internacional y probar los medios que se usarán para el escrutinio automatizado, por lo menos con un (1) año de anticipación a la fecha de la votación, para verificar su idoneidad, funcionalidad y seguridad.
+
+Párrafo I.- Las pruebas podrán incluir simulacros realizados exclusivamente para la validación de los programas y equipos a usar en el escrutinio.
+
+Párrafo II.- Para la implementación de los medios tecnológicos para el escrutinio automatizado, luego de realizar las auditorías, los simulacros, pruebas técnicas, etapas de preparación tecnológica y de seguridad, se consensuará con los partidos, agrupaciones y movimientos políticos, para su definitiva implementación.
