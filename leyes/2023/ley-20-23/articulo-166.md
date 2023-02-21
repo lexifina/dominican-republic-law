@@ -1,0 +1,3 @@
+Artículo 166.- Derecho de campaña electoral. Son titulares del derecho a realizar campaña electoral los partidos, agrupaciones o movimientos políticos y sus alianzas o coaliciones, que postulen candidatos, así como los candidatos admitidos y los movimientos de apoyo o ciudadanos en particular que no constituyan el partido, agrupación o movimiento político.
+
+Párrafo.- La Junta Central Electoral realizará, durante el período de campaña electoral, una gestión de carácter institucional destinada a informar e incentivar la participación en las elecciones, sin influir en la orientación del voto de los electores.
