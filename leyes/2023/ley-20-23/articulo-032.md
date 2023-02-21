@@ -1,0 +1,1 @@
+Artículo 32.- Publicaciones de actas. A más tardar las cuarenta y ocho (48) horas que sigan al día en que se hubiere celebrado una sesión, el secretario de la Junta Central Electoral hará publicar las decisiones adoptadas, conforme al procedimiento establecido anteriormente.

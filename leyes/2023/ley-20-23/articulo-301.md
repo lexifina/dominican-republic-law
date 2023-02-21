@@ -1,0 +1,3 @@
+Artículo 301.- Duplicado de los certificados de elección. Al mismo tiempo que el original, se extenderá un duplicado de todo certificado de elección, el cual se remitirá por carta certificada o por un oficio al presidente del ayuntamiento correspondiente, cuando se trate de certificados de elección para cargos municipales; y a los presidentes de las cámaras legislativas respectivas, si se trata de certificados de elección a los cargos de senador y de diputados al Congreso Nacional, ante los parlamentos internacionales o del exterior.
+
+Párrafo.- Los duplicados de los certificados de elección para los cargos de presidente y vicepresidente de la República serán remitidos al presidente del Senado en calidad de presidente de la Asamblea Nacional.

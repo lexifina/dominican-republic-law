@@ -1,0 +1,3 @@
+Artículo 332.- Desempeño del cargo. El presidente y los miembros titulares de la Junta Central Electoral disfrutarán de sueldos permanentes, que se consignarán en el Presupuesto de la Junta Central Electoral y estarán sometidos a la prohibición del ejercicio de toda actividad partidista y de todo cargo público, con excepción de las labores docentes.
+
+Párrafo.- Los suplentes disfrutarán de iguales sueldos que los que recibe el presidente, cuando sean llamados a reemplazar a los titulares en el ejercicio de sus funciones o cuando sean integrados a labores contempladas en la legislación electoral.
