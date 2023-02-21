@@ -1,0 +1,1 @@
+Artículo 139.- Derecho de proponer candidatos. Toda candidatura será sustentada por un partido, agrupación y movimiento político siempre que se ciña a los requisitos, formalidades y plazos que para ello se establecen más adelante.

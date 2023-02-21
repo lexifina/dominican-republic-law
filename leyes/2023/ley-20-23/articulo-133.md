@@ -1,0 +1,1 @@
+Artículo 133.- Efectos de la fusión. La fusión determina la extinción de la personería de todos los partidos, agrupaciones o movimientos políticos que intervengan en ella, subsistiendo únicamente la de aquél que personifique la fusión.

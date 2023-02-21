@@ -1,0 +1,1 @@
+Artículo 36.- Sellos de las juntas electorales. Las juntas electorales tendrán un sello, en el cual aparecerá su denominación y jurisdicción territorial, y que será estampado en todas sus actas, registros y documentos oficiales.

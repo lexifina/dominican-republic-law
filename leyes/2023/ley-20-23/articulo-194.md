@@ -1,0 +1,1 @@
+Artículo 194.- Prohibición de uso de fuegos pirotécnicos y de pólvora o inflamables. Queda prohibido el uso de fuegos pirotécnicos y de pólvora, u otros materiales inflamables en los actos públicos de campaña, a menos que sean parte de la organización del evento y estén bajo el control de los organizadores del mismo.
