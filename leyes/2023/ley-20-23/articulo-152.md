@@ -1,0 +1,1 @@
+Artículo 152.- Apelación a las decisiones de las juntas electorales. Las decisiones adoptadas por las juntas electorales según lo dispuesto por el artículo 149, podrán ser apeladas por ante el Tribunal Superior Electoral en un plazo de tres (3) días francos, contados a partir de su notificación.

@@ -1,0 +1,3 @@
+Artículo 64.- Requisito especial. Los integrantes de los colegios electorales no deberán ser miembros dirigentes de partidos, agrupaciones o movimientos políticos o pertenecer a comités de campaña de algún candidato.
+
+Párrafo.- En caso de que fueren afiliados a partidos, agrupaciones o movimientos políticos o simpatizantes de las candidaturas que tercian en las elecciones, las juntas electorales, velarán para que la composición de los colegios electorales no se corresponda con un sólo partido, agrupación, movimiento político o candidatura, debiéndose integrar con la mayor pluralidad y equilibrio posible.
