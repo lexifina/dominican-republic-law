@@ -1,0 +1,1 @@
+Artículo 123.- Secretario administrativo de las OCLEE. Para el despacho de las cuestiones administrativas, cada Oficina de Coordinación de Logística Electoral en el Exterior (OCLEE), se asistirá de un secretario administrativo, cuyas funciones serán desempeñadas por el representante de las Oficinas de Servicios en el Exterior.
