@@ -1,0 +1,1 @@
+Artículo 238.- Lista definitiva de electores. En cada colegio electoral habrá una lista definitiva de electores con los nombres de los ciudadanos con derecho al voto, en el que figurará la foto, el número de la cédula de identidad y electoral de los electores y cualquiera otra de sus generales que estime conveniente la Junta Central Electoral.

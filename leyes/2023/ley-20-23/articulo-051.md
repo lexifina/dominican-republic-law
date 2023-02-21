@@ -1,0 +1,1 @@
+Artículo 51.- Funciones de los inspectores y funcionarios. Salvo circunstancias especiales, los inspectores y funcionarios designados por la Junta Central Electoral para realizar sus funciones en las juntas electorales limitarán sus funciones a una labor de supervisión.

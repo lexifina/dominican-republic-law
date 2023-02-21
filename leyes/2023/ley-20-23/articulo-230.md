@@ -1,0 +1,1 @@
+Artículo 230.- Libertad individual. Ninguna autoridad podrá detener o reducir a prisión o privar en cualquiera otra forma de su libertad a un ciudadano hábil para votar, durante las veinticuatro horas anteriores a la clausura de la votación, salvo en caso de flagrante delito, o en virtud de orden escrita y motivada de juez competente.

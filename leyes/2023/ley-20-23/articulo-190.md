@@ -1,0 +1,3 @@
+Artículo 190.- Cambios de fecha de actos públicos. Los mítines, manifestaciones o desfiles políticos, deberán celebrarse en el día y lugar acordados, por ello, sólo se permitirán cambios en tal sentido, por situaciones de fuerza mayor, caso fortuito u otras debidamente justificadas, a criterio de la Junta Central Electoral.
+
+Párrafo.- En caso de reprogramación de un acto suspendido en atención a lo establecido en este artículo, el partido, agrupación o movimiento político perderá el derecho de preferencia que tenía al momento de programar el evento original, y podrá realizarlo en la fecha que haya disponible.
