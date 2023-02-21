@@ -1,0 +1,1 @@
+Artículo 203.- Costos de producción de la propaganda. Cada organización política concurrente deberá asumir el costo de producción y realización de los programas y mensajes que transmitirá por los espacios que le serán asignados por los medios estatales.

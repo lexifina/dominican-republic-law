@@ -1,0 +1,1 @@
+Artículo 268.- Relaciones de votaciones. Terminado el escrutinio, y una vez consignadas en el acta las operaciones correspondientes al mismo, se llenarán las relaciones dispuestas por la Junta Central Electoral, para los cargos de elección popular, según los casos que apliquen.

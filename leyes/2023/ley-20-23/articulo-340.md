@@ -1,0 +1,1 @@
+Artículo 340.- Reglamentos. En un plazo de ciento ochenta (180) días a partir de entrada en vigencia de esta ley, la Junta Central electoral dictará su reglamento de aplicación y todos los reglamentos especiales y particulares necesarios para su óptima ejecución.
