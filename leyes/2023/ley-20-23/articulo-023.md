@@ -1,0 +1,3 @@
+Artículo 23.- Sesiones ordinarias y extraordinarias. La Junta Central Electoral celebrará sesiones con la frecuencia que juzgue necesaria para el ejercicio de las atribuciones que le están encomendadas.
+
+Párrafo.- Las sesiones donde se conozca de la solicitud de reconocimiento y extinción de partidos, agrupaciones o movimientos políticos o de la solicitud de aprobación de los pactos de fusión, de alianzas o coalición de dos o más agrupaciones políticas; de la creación, supresión o traslados de colegios electorales; así como del nombramiento de los integrantes de las juntas electorales, serán convocadas y celebradas con arreglo a lo prescrito en esta ley.

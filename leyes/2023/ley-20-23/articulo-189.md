@@ -1,0 +1,3 @@
+Artículo 189.- Informe previo a actos públicos. La Junta Central Electoral y las juntas electorales, previo a fijar el orden de preferencia de los actos públicos de campaña, deberá contar con un informe en el que se establezca si los lugares solicitados para celebrar la manifestación, el mitin o desfile, dentro de la jurisdicción electoral que corresponda, resultan aptos de acuerdo a lo dispuesto en esta ley, o en su defecto, se establezca cualesquier otro lugar dentro de la misma jurisdicción electoral, que reúna las condiciones de aptitud necesaria de conformidad con el ordenamiento.
+
+Párrafo.- El informe dispuesto por este artículo, deberá rendirse dentro de los tres (3) días siguientes al requerimiento.

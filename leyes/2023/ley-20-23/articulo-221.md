@@ -1,0 +1,1 @@
+Artículo 221.- Sanción por exceso de gasto de campaña. El candidato que exceda el cinco por ciento (5%) del tope de gastos de campaña, será sancionado con una multa equivalente al triple del monto excedido.
