@@ -1,0 +1,3 @@
+Artículo 273.- Plazo para efectuar el cómputo y la relación. Inmediatamente después de concluidas las elecciones, la junta electoral comenzará a levantar una relación provisional del resultado de los comicios en sus jurisdicciones respectivas, basada en las relaciones de votación a que se refiere esta ley.
+
+Párrafo.- En dicha relación se indicarán los votos obtenidos para cada partido, agrupación o movimiento político en las candidaturas nacionales, congresuales y municipales; la relación será confeccionada en presencia de los delegados de los partidos, agrupaciones o movimientos políticos participantes en las elecciones.

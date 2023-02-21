@@ -1,0 +1,1 @@
+Artículo 199.- Distribución de los espacios de publicidad. La distribución de los espacios de publicidad en los municipios deberá hacerse respetando el criterio de equidad en el acceso para su designación y tomando en consideración los niveles de elección a que aspiran los candidatos y candidatas.
