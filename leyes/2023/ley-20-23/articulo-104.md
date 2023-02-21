@@ -1,0 +1,5 @@
+Artículo 104.- Entrega y responsabilidad. Con no más de cuatro (4) ni menos de dos (2) días de antelación a la fecha de una elección, el presidente y el secretario de cada colegio electoral se presentarán en la secretaría de la junta electoral de su jurisdicción y recibirán del secretario de la misma los materiales para uso del colegio electoral, así como las boletas y copias certificadas de la lista de electores a quienes corresponda votar en ella, la que será extractada del Registro Electoral.
+
+Párrafo I.- El secretario administrativo de la junta electoral expedirá el recibo correspondiente y, a partir de ese momento, el presidente y el secretario de cada colegio electoral serán responsables de la debida conservación y uso de dicho material.
+
+Párrafo II.- El presidente del colegio electoral quedará especialmente encargado de la conservación y el uso del sello del colegio electoral, del cual no deberá desprenderse, a no ser para entregarlo a quien legalmente le sustituya en el ejercicio de sus funciones.

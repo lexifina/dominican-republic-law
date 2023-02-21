@@ -1,0 +1,1 @@
+Artículo 135.- Pacto de alianzas y coaliciones. Las alianzas o coaliciones podrán pactarse con recuadro único y recuadro individual, solamente con respecto al partido, agrupación o movimiento político que personifique la alianza en la boleta electoral.
