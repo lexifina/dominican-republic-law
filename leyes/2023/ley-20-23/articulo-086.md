@@ -1,0 +1,1 @@
+Artículo 86.- Suspensión de las inscripciones. Las personas que se inscribieren en el Archivo Maestro de Cedulados durante el período en que se encuentre suspendido el registro electoral, serán dotadas de una certificación que les servirá como documento de identidad, hasta tanto sea reabierto el Registro Electoral.
