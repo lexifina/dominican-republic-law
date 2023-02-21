@@ -1,0 +1,1 @@
+Artículo 201.- Espacios para promover candidaturas. Durante la campaña electoral, la Junta Central Electoral garantizará gratuitamente a los partidos, agrupaciones o movimientos políticos, alianzas o coaliciones que presenten candidatos, espacios para promover sus candidaturas en los medios de radio y televisión propiedad del Estado, de conformidad con la ley.

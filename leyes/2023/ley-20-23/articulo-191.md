@@ -1,0 +1,1 @@
+Artículo 191.- Medidas para evitar confrontaciones. El día en que una agrupación política celebre reunión, mitin político, manifestación o desfile en una población, debidamente acordada, la Policía Militar Electoral retirará a una distancia de doscientos metros a toda persona o grupo de personas que perturbe o intente perturbar una reunión o manifestación política.
