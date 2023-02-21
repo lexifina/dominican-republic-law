@@ -1,0 +1,1 @@
+Artículo 223.- Contribuciones limitadas y personales. Todas las contribuciones deberán ser personales y limitadas en cantidad y ninguna persona física, corporación, empresa o institución puede hacer o realizar donaciones o contribuciones económicas electorales a nombre de otra persona.
