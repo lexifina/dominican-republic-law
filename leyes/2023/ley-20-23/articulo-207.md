@@ -1,0 +1,1 @@
+Artículo 207.- Fijación de propaganda en edificios públicos. No se podrá pintar ni diseñar letreros, dibujos, lemas, emblemas o cualquier otro tipo de propaganda electoral en los edificios donde funcionen organismos públicos, ni ser utilizados para fines de propaganda y utilización electoral.

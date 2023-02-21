@@ -1,0 +1,1 @@
+Artículo 202.- Calendario de presentaciones. Las organizaciones políticas someterán a más tardar tres (3) días antes del inicio de la campaña electoral su propuesta de calendario de presentaciones de programas y mensajes en televisión y radio para ser sometida a los medios de comunicación estatales.

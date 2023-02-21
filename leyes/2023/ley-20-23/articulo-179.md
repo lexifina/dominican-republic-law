@@ -1,0 +1,3 @@
+Artículo 179.- Prohibición de propaganda. No puede difundirse propaganda electoral ni realizarse acto alguno de campaña electoral fuera del período electoral definido por esta ley, con excepción de lo dispuesto por la Ley de Partidos, Agrupaciones y Movimientos Políticos con relación a las precampañas.
+
+Párrafo.- Se prohíbe a todas las personas, naturales o jurídicas hacer propaganda electoral por medio de la prensa, la radio, la televisión, así como realizar mítines, manifestaciones o concentraciones en lugares públicos desde las doce de la noche del jueves inmediatamente anterior al día de las elecciones y hasta que la Junta Central Electoral emita los resultados.
