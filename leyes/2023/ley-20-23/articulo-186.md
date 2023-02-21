@@ -1,0 +1,1 @@
+Artículo 186.- Prohibición de impedir campañas electorales. Durante la campaña electoral, ninguna autoridad podrá, por motivos políticos, para favorecer a determinados candidatos y organizaciones políticas, impedir la celebración de manifestaciones o reuniones públicas con fines electorales a quienes tienen derecho a ello.
