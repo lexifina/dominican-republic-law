@@ -1,0 +1,1 @@
+Artículo 338.- Carrera administrativa electoral. La Junta Central Electoral dictará, dentro de su facultad reglamentaria, las disposiciones pertinentes para asegurar el establecimiento y funcionamiento de la carrera administrativa electoral.
