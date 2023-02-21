@@ -1,0 +1,5 @@
+Artículo 175.- Derecho de rectificación. Cuando por cualquier medio de comunicación se difundan hechos que aludan a candidaturas admitidas o dirigentes de las organizaciones políticas concurrentes a la elección, que éstos consideren atentatorios en perjuicio de su moral, su honor o su honra, que se consideren campaña negativa y cuya divulgación pueda causarles perjuicio, siempre que sean comprobados por la Junta Central Electoral, los afectados podrán ejercer frente al medio de comunicación el derecho de rectificación.
+
+Párrafo I.- Si la información que se pretende rectificar se hubiera difundido en una publicación cuya periodicidad no permita divulgar la rectificación, en los tres días siguientes a su recepción, el director del medio de comunicación deberá hacerla publicar o difundir, a su costo y dentro del plazo indicado, en otro medio de la misma zona y de similar difusión.
+
+Párrafo II.- La Junta Central Electoral, en caso de comprobar que el medio haya incurrido en perjuicio del reclamante, podrá dictar las medidas cautelares que entienda de lugar.

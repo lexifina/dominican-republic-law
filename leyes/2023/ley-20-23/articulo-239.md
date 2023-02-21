@@ -1,0 +1,1 @@
+Artículo 239.- Acuerdos y actas. Todas las actuaciones que se realicen en cada colegio electoral se consignarán en un acta, que será firmada por todos los miembros del mismo, así como por los representantes, titulares o sustitutos, de partidos, agrupaciones o movimientos políticos que hubieren tomado parte en tales actuaciones, si desearen hacerlo.
