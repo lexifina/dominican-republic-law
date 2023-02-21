@@ -1,0 +1,1 @@
+Artículo 167.- Prohibición a militares y funcionarios electorales. En atención a las disposiciones constitucionales y legales vigentes, a todo miembro activo de las Fuerzas Armadas, la Policía Nacional, los funcionarios y empleados de los organismos electorales les está prohibido difundir propaganda electoral o llevar a cabo otras actividades propias de la campaña electoral.
