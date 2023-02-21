@@ -1,0 +1,3 @@
+Artículo 196.- Obstáculos a la libertad de reunión y manifestaciones. Cualquier obstáculo deliberado o inmotivado a la libertad de propaganda electoral o de reunión, a que se refiere este capítulo, proveniente de funcionarios públicos, deberá informarse inmediatamente a la Junta Central Electoral.
+
+Párrafo.- La Junta Central Electoral al establecer plenamente y en forma sumaria la veracidad de la denuncia, se dirigirá a la autoridad responsable de atender el caso para que se sancione sin pérdida de tiempo al funcionario público actuante, y si fuera de lugar, emitirá las admoniciones requeridas.
