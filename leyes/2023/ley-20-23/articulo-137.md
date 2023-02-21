@@ -1,0 +1,1 @@
+Artículo 137.- Alianzas o coaliciones de agrupaciones y movimientos políticos. Las agrupaciones y movimientos políticos podrán establecer alianzas o coaliciones con los demás partidos, agrupaciones y movimientos políticos, las cuales, en razón de su carácter, estarán limitadas al ámbito territorial en el que tengan alcance.

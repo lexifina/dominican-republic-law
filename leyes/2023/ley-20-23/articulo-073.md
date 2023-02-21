@@ -1,0 +1,1 @@
+Artículo 73.- Cédula de identidad para extranjeros residentes legales. Aquellos extranjeros residentes legales que al momento de la entrada en vigencia de esta ley porten cédula de identidad de extranjeros, deberán renovar la vigencia de la misma, en las condiciones que disponga la Junta Central Electoral.
