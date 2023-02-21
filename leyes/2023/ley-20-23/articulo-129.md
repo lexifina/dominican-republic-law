@@ -1,0 +1,1 @@
+Artículo 129.- Ámbito de los reglamentos. Las disposiciones y reglamentaciones que dicte la Junta Central Electoral para las elecciones, tendrán aplicación para la organización de las elecciones en el exterior.

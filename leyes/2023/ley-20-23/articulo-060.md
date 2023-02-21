@@ -1,0 +1,1 @@
+Artículo 60.- Designación y numeración. Los colegios electorales se designarán por el nombre del barrio o sección, el municipio y la provincia a que pertenezcan, y se distinguirán entre sí por un número de orden, comenzando por el número uno en cada municipio.
