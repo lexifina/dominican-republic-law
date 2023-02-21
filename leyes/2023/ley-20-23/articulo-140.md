@@ -1,0 +1,1 @@
+Artículo 140.- Transfuguismo en las candidaturas. Las personas que hayan sido nominadas para ser postuladas por un partido, agrupación, movimiento político o alianza a la cual pertenezca el mismo, a un cargo de elección, no podrán ser postuladas por ningún otro partido, agrupación, movimiento político o alianza, en el mismo proceso electoral.

@@ -1,0 +1,1 @@
+Artículo 254.- Boletas con manchas e imperfecciones. No será anulable ninguna boleta por tener manchas, ni tampoco porque presente alguna imperfección en la preparación, siempre que se pueda determinar con certeza a favor de cuáles candidatos se ha querido votar.
