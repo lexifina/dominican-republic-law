@@ -1,0 +1,1 @@
+Artículo 176.- Actos con matiz religioso. Se prohíbe toda forma de propaganda electoral en las cuales se utilicen símbolos religiosos, para motivar a los ciudadanos a que voten o no por determinada organización política concurrente o candidatura admitida.

@@ -1,0 +1,1 @@
+Artículo 178.- Utilización de los símbolos nacionales. Se prohíbe el uso de los símbolos patrios y los retratos o imágenes de los próceres de nuestra Independencia o Restauración en la propaganda electoral, de manera negativa o de una forma tal que desnaturalice la solemnidad de estos símbolos.
