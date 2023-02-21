@@ -1,0 +1,1 @@
+Artículo 115.- Presentación de candidaturas. Las candidaturas para diputados en representación de la comunidad dominicana en el exterior son presentadas por los partidos legalmente reconocidos en la Junta Central Electoral, mediante listas cerradas y desbloqueadas, sometidas por ante la secretaría general del organismo electoral, en los plazos establecidos por las leyes.

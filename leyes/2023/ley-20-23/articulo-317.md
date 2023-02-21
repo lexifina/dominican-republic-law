@@ -1,0 +1,3 @@
+Artículo 317.- Crímenes contra la integridad de las elecciones. Serán sancionados con penas de tres (3) a diez (10) años de prisión y multa de cien (100) a doscientos (200) salarios mínimos a los que, utilizando cualquier mecanismo, impidan la celebración de las elecciones en las fechas previstas por la Constitución, o que ejecuten acciones tendentes a dicho propósito.
+
+Párrafo.- Si las acciones a que se refiere este artículo se hicieren utilizando sistemas informáticos, electrónicos, telemáticos o de telecomunicaciones, se impondrá a los autores la pena prevista para el sabotaje en la Ley núm.53-07, del 23 de abril de 2007, sobre Crímenes y Delitos de Alta Tecnología.
