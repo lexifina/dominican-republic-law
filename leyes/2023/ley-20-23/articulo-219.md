@@ -1,0 +1,1 @@
+Artículo 219.- Tope en el gasto de campaña electoral. El límite de gasto por campaña electoral, por partidos, agrupaciones o movimientos políticos, será el equivalente a uno punto setenta y cinco pesos dominicanos (RD$1.75) por electores hábiles inscritos en el Registro Electoral.
