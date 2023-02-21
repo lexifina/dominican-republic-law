@@ -1,0 +1,1 @@
+Artículo 212.- Encuestas y sondeo electoral. Las encuestas y el sondeo electoral son las actividades que se despliegan para conocer la opinión o preferencias de un conjunto de personas, seleccionadas al azar mediante el procedimiento de muestreo, a las que se les formulan preguntas sobre determinados candidatos, organizaciones políticas o situaciones electorales.

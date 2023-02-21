@@ -1,0 +1,1 @@
+Artículo 329.- Equipos técnicos y personal de apoyo. La Procuraduría Especializada para la Investigación y Persecución de los Crímenes y Delitos Electorales contará con un personal técnico especializado y de apoyo que servirá de soporte en las labores de investigación y persecución de las infracciones electorales y que desarrollará sus funciones a nivel nacional.
