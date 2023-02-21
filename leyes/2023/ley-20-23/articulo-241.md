@@ -1,0 +1,3 @@
+Artículo 241.- Identificación de los electores. Una vez abierta la votación, los electores entrarán al local que ocupe el colegio electoral, en el orden de su llegada, para lo cual el presidente dispondrá, con el auxilio del personal del colegio y de los agentes de la Policía Militar Electoral destinados a su servicio, si fuere necesario, que los electores se coloquen en filas en el orden de llegada.
+
+Párrafo.- El elector entregará su cédula de identidad y electoral al presidente del colegio electoral, o a quien haga sus veces, para verificar que figura en el listado de electores (padrón electoral), sin lo cual el elector no podrá ejercer el derecho al voto.
