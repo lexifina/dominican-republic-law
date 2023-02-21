@@ -1,0 +1,1 @@
+Artículo 333.- Conflictos internos y contenciosos. El conocimiento de los asuntos contenciosos electorales y los conflictos suscitados a lo interno de los partidos, agrupaciones o movimientos políticos, estará a cargo del Tribunal Superior Electoral, órgano responsable de la justicia electoral de conformidad con la Constitución y las leyes.
