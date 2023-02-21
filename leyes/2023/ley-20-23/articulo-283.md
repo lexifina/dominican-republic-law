@@ -1,0 +1,1 @@
+Artículo 283.- Relación de candidatos elegidos a cargos municipales. La junta electoral formulará, igualmente, una relación expresiva de los candidatos a cargos de la elección municipal que hubieren resultado elegidos.

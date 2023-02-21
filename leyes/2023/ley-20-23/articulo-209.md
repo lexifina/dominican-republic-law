@@ -1,0 +1,3 @@
+Artículo 209.- Actos públicos por entidades estatales. La celebración de los actos públicos realizados por las entidades estatales no podrá servir de escenario para la promoción de cualquiera de los candidatos postulados por los partidos, agrupaciones o movimientos políticos a las elecciones.
+
+Párrafo.- Se prohíbe la realización de marchas, mítines o cualquier tipo de manifestación o la presentación de pancartas, letreros o propaganda de cualquier tipo en estos actos o alrededor de ellos, que promuevan un determinado candidato a puestos de elección popular; así como cualquier otra actividad de carácter político electoral que afecte la solemnidad institucional que debe caracterizar a estos eventos.
