@@ -1,0 +1,1 @@
+Artículo 17.- Requisito de residencia. Los miembros de la Junta Central Electoral deben fijar su residencia en la ciudad de Santo Domingo de Guzmán, Distrito Nacional o en la provincia de Santo Domingo.
