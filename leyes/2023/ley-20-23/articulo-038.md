@@ -1,0 +1,1 @@
+Artículo 38.- Designación de funcionarios de las Juntas Electorales. Los funcionarios de las juntas electorales serán designados por la Junta Central Electoral, la cual podrá removerlos y aceptarles sus renuncias.
