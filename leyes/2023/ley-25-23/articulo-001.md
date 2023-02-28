@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar al Doctor Antonio Manuel Florencio Estrella, con la designación de su nombre al Palacio de Justicia del Distrito Judicial de la provincia Hermanas Mirabal.
