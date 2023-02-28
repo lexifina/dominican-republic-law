@@ -1,0 +1,1 @@
+ARTÍCULO 58. La Comisión Nacional de Energía (CNE) mediante resolución emitirá la normativa correspondiente a las modalidades de autoproducción y sus requisitos, así como las características de las solicitudes para acogerse a los incentivos de los autoproductores renovables, además de precisar las exigencias de forma y fondo.
