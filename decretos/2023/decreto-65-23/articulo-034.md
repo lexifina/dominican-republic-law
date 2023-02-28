@@ -1,0 +1,1 @@
+ARTÍCULO 34. La Comisión Nacional de Energía (CNE), mediante resolución, podrá precisar las exigencias de forma y fondo de los requisitos antes mencionados, así como establecer los requerimientos para cualquier otro tipo de fuente primaria de generación de energía, a partir de fuentes renovables no contemplados en este Reglamento.

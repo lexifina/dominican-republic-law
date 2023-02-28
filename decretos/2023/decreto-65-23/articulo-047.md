@@ -1,0 +1,1 @@
+ARTÍCULO 47. Exclusión de la Concesión Definitiva. Una vez otorgada la Concesión Definitiva en un área específica, la Comisión Nacional de Energía (CNE) no podrá otorgar una nueva Concesión Definitiva sobre la misma área sin que haya expirado el plazo estipulado en la Concesión otorgada.
