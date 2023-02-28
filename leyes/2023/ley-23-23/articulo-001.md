@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria de Emilio Cordero Michel, con la designación de su nombre al edificio que aloja el Museo Nacional de Historia y Geografía, en la ciudad de Santo Domingo de Guzmán.
