@@ -1,0 +1,1 @@
+ARTÍCULO 92. La Comisión Nacional de Energía (CNE) deberá resolver dicha solicitud en un plazo no mayor a treinta (30) días hábiles, contados a partir del vencimiento del plazo para la recepción de los documentos complementarios alegaciones u observaciones.
