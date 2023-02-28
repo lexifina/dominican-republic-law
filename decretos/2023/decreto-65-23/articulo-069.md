@@ -1,0 +1,1 @@
+ARTÍCULO 69. Los titulares de las empresas generadoras de energía renovable incluidas en el Registro del Régimen Especial, podrán vender parte o la totalidad de su producción de energía eléctrica a los Agentes del mercado eléctrico mayorista a precios libremente pactados mediante contratos o en el mercado spot, acogiéndose a las disposiciones establecidas en la Ley 57-07.
