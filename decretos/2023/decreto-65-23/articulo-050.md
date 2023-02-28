@@ -1,0 +1,1 @@
+ARTÍCULO 50. Las instalaciones deberán contar con equipos de medición de energía eléctrica, de conformidad con lo establecido en el Reglamento de Aplicación de la Ley núm. 125-01 y sus modificaciones.
