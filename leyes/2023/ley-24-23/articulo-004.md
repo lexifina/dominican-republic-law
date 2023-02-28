@@ -1,0 +1,1 @@
+Artículo 4.- Dependencia. El Jardín Botánico Doctor Miguel Canela Lázaro, es dependiente del Ministerio de Medio Ambiente y Recursos Naturales, el cual procurará su desarrollo, sostenimiento y mantenimiento.
