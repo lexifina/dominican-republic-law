@@ -1,0 +1,1 @@
+Artículo 4.- Gestión Monumento Natural Río Partido. El área del Monumento Natural Río Partido en la provincia Hermanas Mirabal, estará gestionada por el Ministerio de Medio Ambiente y Recursos Naturales, según lo establecido en la Ley núm.202-04, del 30 de julio de 2004, Sectorial de Áreas Protegidas.
