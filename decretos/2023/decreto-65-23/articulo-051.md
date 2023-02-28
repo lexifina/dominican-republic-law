@@ -1,0 +1,3 @@
+ARTÍCULO 51. Inspecciones anuales. Las instalaciones de energías renovables de generación de electricidad serán inspeccionadas por los técnicos de la Comisión Nacional de Energía (CNE), el Ministerio de Energía y Minas (MEM), la Superintendencia de Electricidad (SIE) y el Ministerio de Medio Ambiente y Recursos Naturales (MIMARENA), anualmente o cuando una de estas instituciones lo requiera, a efectos de comprobar el cumplimiento de la reglamentación eléctrica vigente y el cumplimiento de los compromisos empresariales, medioambientales y energéticos adquiridos.
+
+PÁRRAFO. Cada una de estas instituciones dispondrá mediante resolución, el alcance y el procedimiento necesario para la realización de las inspecciones, de acuerdo con las competencias otorgadas a estas por ley.
