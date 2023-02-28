@@ -1,0 +1,1 @@
+ARTÍCULO 4. Para efectos del presente decreto, la importación, distribución, comercialización, prescripción y promoción de los medicamentos, requieren previamente su registro sanitario ante la FDA y la EMA y del reconocimiento ante el Ministerio de Salud Pública y Asistencia Social, a través de la DIGEMAPS.
