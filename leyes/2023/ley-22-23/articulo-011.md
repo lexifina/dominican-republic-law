@@ -1,0 +1,1 @@
+Artículo 11.- Acreditación de servicios y protocolos. El MISPAS debe establecer las normas para acreditar los servicios y establecimientos incluidos en esta ley, los protocolos de diagnóstico y tratamiento para las distintas variantes clínicas y de grado de la hipoacusia.
