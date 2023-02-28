@@ -1,0 +1,1 @@
+Artículo 14.- Recursos financieros. Los fondos para la administración del Jardín Botánico Miguel Canela Lázaro provendrán de los recursos presupuestarios asignados al Ministerio de Medio Ambiente y Recursos Naturales (MIMARENA) en el Presupuesto General del Estado.
