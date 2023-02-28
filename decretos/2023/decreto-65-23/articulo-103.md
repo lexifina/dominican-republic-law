@@ -1,0 +1,1 @@
+ARTÍCULO 103. El Instituto Nacional de Recursos Hidráulicos (INDRHI) contará con un plazo de seis (6) meses a partir de la emisión del presente Reglamento de ley para que, mediante resolución emita un procedimiento complementario para las hidroeléctricas cuyo potencial no supere los 5 MW, conforme a lo establecido en el párrafo V del artículo 3 del presente Reglamento.
