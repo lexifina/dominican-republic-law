@@ -1,0 +1,1 @@
+Artículo 15.- Plazo de habilitación. Se establece un plazo de veinticuatro (24) meses contados a partir de la entrada en vigencia de esta ley, para que los centros públicos y privados de salud, establecidos en el territorio nacional, sean habilitados con los equipos y personal necesarios para la realización de estudio audiológico a todo niño recién nacido y adulto.
