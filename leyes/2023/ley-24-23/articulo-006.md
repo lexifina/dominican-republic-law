@@ -1,0 +1,1 @@
+Artículo 6.- Creación del Consejo. Se crea el Consejo Consultivo del Jardín Botánico Doctor Miguel Canela Lázaro, adscrito al Ministerio de Medio Ambiente y Recursos Naturales, con la responsabilidad de tutelar sobre la administración del jardín y emitir las consultas sobre su administración y el desarrollo de sus objetivos.
