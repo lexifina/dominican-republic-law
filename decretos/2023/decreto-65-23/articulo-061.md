@@ -1,0 +1,1 @@
+ARTÍCULO 61. En ningún caso se considerarán inversiones beneficiarias de los incentivos fiscales, los costos indirectos de los proyectos, estudios y gastos administrativos, ni la inversión en la obra civil y edificios necesarios para acoger las instalaciones.

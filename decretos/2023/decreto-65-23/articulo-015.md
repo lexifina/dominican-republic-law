@@ -1,0 +1,1 @@
+ARTÍCULO 15. La Comisión Nacional de Energía (CNE) publicará en un periódico de circulación nacional u otro medio de publicación, a cuenta del peticionario, el otorgamiento de la concesión provisional, dos (2) veces consecutivas, en un plazo de quince (15) días a partir de la fecha de otorgamiento de esta.
