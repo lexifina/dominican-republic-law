@@ -1,0 +1,3 @@
+ARTÍCULO 3. El Ministerio de Cultura, aprobará anualmente mediante resolución las bases de la premiación, en las cuales deberá regular el perfil de los jurados, el monto correspondiente a cada premiación, la definición de cada categoría, plazo del proceso del premio desde su convocatoria hasta su premiación, los requisitos y condiciones que debe cumplir para participar, la documentación a depositar, los criterios de evaluación de los participantes y selección de los ganadores, y los asuntos relacionados con el tratamiento de la imagen y derechos de autor de los ganadores, entre otros requisitos necesarios para su correcta ejecución.
+
+PÁRRAFO I. Los Premios Anuales de Carnaval Dominicano serán convocados anualmente entre los meses de enero y febrero.
