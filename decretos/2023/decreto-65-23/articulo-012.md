@@ -1,0 +1,1 @@
+ARTÍCULO 12. Dentro de diez (10) días laborables luego de haber recibido la solicitud, la Comisión Nacional de Energía (CNE) la publicará en un periódico de circulación nacional, con el objeto de que cualquier interesado presente, en un plazo no mayor de cinco (5) días laborables contados a partir de la publicación, sus observaciones u objeciones al respecto.
