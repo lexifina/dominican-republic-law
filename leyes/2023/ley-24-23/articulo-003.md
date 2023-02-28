@@ -1,0 +1,1 @@
+Artículo 3.- Creación. Se crea el Jardín Botánico Doctor Miguel Canela Lázaro, en la provincia Hermanas Mirabal, localizado dentro de las coordenadas: Parcela núm.109 D.C. núm.4, municipio Salcedo, provincia Hermanas Mirabal, con una extensión superficial de cincuenta mil cincuenta y cinco metros cuadrados.
