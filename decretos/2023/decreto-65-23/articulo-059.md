@@ -1,0 +1,1 @@
+ARTÍCULO 59. La Superintendencia de Electricidad (SIE) emitirá o ajustará la normativa correspondiente a: (i) la autorización de instalación y puesta en servicio de las obras eléctricas, y (ii) el tratamiento de las ventas de electricidad proveniente de los excedentes de las instalaciones de autoproducción en Régimen Especial.
