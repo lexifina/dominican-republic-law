@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto la creación del Monumento Natural Río Partido, a fin de garantizar su conservación, adicionándolo como tal en la Ley núm.202-04, de fecha 30 de julio de 2004, Sectorial de Áreas Protegidas, a la vez de impulsar el ecoturismo en la provincia Hermanas Mirabal.
