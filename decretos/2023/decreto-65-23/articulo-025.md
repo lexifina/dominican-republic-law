@@ -1,0 +1,1 @@
+ARTÍCULO 25. Para la obtención de una concesión definitiva es necesario contar previamente con una concesión provisional vigente, dictada por resolución de la Comisión Nacional de Energía (CNE) o, en caso de recurso contencioso administrativo, por sentencia del tribunal correspondiente.
