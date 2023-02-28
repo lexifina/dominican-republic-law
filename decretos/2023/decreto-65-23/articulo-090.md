@@ -1,0 +1,1 @@
+ARTÍCULO 90. De acuerdo con el artículo 9 de la Ley núm. 57-07, para calificar como receptor de los beneficios e incentivos de la ley, las entidades interesadas o productores independientes deberán realizar una solicitud inicial ante la Comisión Nacional de Energía, en lo relativo a su calificación como receptor de los beneficios e incentivos de la ley.
