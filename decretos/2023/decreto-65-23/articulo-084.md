@@ -1,0 +1,1 @@
+ARTÍCULO 84. Las entidades que hayan obtenido autorización para su inclusión en el Registro de Instalaciones en el Régimen Especial, deberán obtener previa autorización, mediante resolución del MICM y de la Refinería Dominicana de Petróleo (REFIDOMSA), el programa de la puesta en marcha efectiva de sus instalaciones para la producción de biocombustibles y combustibles sintéticos.

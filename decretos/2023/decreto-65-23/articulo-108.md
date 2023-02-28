@@ -1,0 +1,1 @@
+ARTÍCULO 108. Para lo no previsto en el presente Reglamento, será supletorio todo lo que le resulte aplicable a la Ley General de Electricidad núm. 125-01, del 26 de julio de 2001, y sus modificaciones, así como su Reglamento de Aplicación.
