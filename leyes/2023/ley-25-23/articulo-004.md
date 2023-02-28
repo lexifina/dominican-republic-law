@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de tarja. Se ordena la colocación de una tarja identificativa con los datos biográficos del Doctor Antonio Manuel Florencio Estrella y el nombre en bronce en la parte frontal del edificio que aloja el Palacio de Justicia de la provincia Hermanas Mirabal.
