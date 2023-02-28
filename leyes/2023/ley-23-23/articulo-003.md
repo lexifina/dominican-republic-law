@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Emilio Cordero Michel, el edificio que aloja el Museo Nacional de Historia y Geografía, ubicado en la Plaza de la Cultura, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
