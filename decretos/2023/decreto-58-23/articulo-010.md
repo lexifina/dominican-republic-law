@@ -1,0 +1,1 @@
+ARTÍCULO 10. Todo certificado o documento oficial requerido debe de estar vigente al momento de su presentación. Los documentos oficiales tendrán la validez que les otorgue la FDA y la EMA. En caso de no contener fecha de vigencia, se le reconocerá dos (2) años de vigencia a partir de la fecha de emisión de los mismos.
