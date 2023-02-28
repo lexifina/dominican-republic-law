@@ -1,0 +1,1 @@
+Artículo 13.- Fondos. El Poder Ejecutivo, a partir del año siguiente a la entrada en vigencia de esta ley, consignará en el Presupuesto General del Estado, en el capítulo correspondiente al Ministerio de Salud Pública y Asistencia Social (MISPAS), los fondos para la ejecución de esta ley
