@@ -1,0 +1,1 @@
+ARTÍCULO 20. Limitaciones de la concesión provisional. En ningún caso, la obtención de una concesión provisional supone o garantiza al solicitante, el otorgamiento de una concesión definitiva, derechos de explotación de obras eléctricas de generación o la inscripción en el Registro de Producción en Régimen Especial.
