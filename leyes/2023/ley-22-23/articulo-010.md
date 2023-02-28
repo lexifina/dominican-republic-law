@@ -1,0 +1,1 @@
+Artículo 10.- Seguro de salud. Las administradoras de riesgo de salud (ARS), deben incluir dentro de su cobertura, la realización de las pruebas audiológicas para la detección temprana de la hipoacusia.
