@@ -1,0 +1,1 @@
+ARTÍCULO 11. El Ministerio de Salud Pública y Asistencia Social, a través de la DIGEMAPS, creará, mediante resolución, los requisitos con los que deberán cumplir los productos que sufran cambios o modificaciones al registro otorgado.
