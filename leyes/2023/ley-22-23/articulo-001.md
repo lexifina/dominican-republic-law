@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto garantizar a todos los niños y niñas recién nacidos, así como a la población adulta, la realización de estudios audiológicos, para lograr la prevención, detección, atención, corrección y seguimiento de la hipoacusia.
