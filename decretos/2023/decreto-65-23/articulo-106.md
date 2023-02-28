@@ -1,0 +1,1 @@
+ARTÍCULO 106. El presente Reglamento deroga y sustituye en todas sus partes el Decreto núm. 202-08, que instituye el Reglamento de Aplicación de la Ley núm. 57-07, sobre Incentivo al Desarrollo de Fuentes Renovables de Energías y sus Regímenes Especiales.
