@@ -1,0 +1,5 @@
+ARTÍCULO 76. A partir de la entrada en vigencia del presente Reglamento, se prohíbe el uso de los terrenos con vocación para el cultivo de productos agrícolas destinados para la alimentación humana y animal, con el propósito de incorporarlos a la siembra de plantas para la producción de biomasa vegetal, para la fabricación de aceites vegetales provenientes de plantas oleaginosas, así como de cualquier aceite de origen no fósil, celulosa y lignocelulosa, licores de azúcar o jugo de caña de azúcar para la producción de biocombustibles. Para cada caso en particular, la Comisión Nacional de Energía (CNE) exigirá a las empresas interesadas en la construcción y explotación de instalaciones de producción de biocombustibles (bioetanol o biodiesel) y de combustibles sintéticos provenientes de residuos sólidos (RS), para su inclusión en el Régimen Especial, las certificaciones a las instituciones competentes, sobre las características y naturaleza del terreno a ser utilizado en el proyecto.
+
+SECCIÓN III
+
+PROCEDIMIENTO DE TRAMITACIÓN DE AUTORIZACIONES EN EL RÉGIMEN ESPECIAL DE BIOCOMBUSTIBLES
