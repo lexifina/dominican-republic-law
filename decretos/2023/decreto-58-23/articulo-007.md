@@ -1,0 +1,3 @@
+ARTÍCULO 7. La DIGEMAPS tendrá un plazo de 30 días calendarios para revisar el expediente y validar que cumple con lo dispuesto en la legislación nacional. Finalizado ese plazo y constatado su cumplimiento se emitirá el reconocimiento definitivo. En caso de que la solicitud no cumpla con lo establecido en este decreto, se cancelará el número de registro otorgado y se deberá realizar una nueva solicitud conforme a lo establecido en las normativas vigentes por el proceso regular. En caso de que exista alguna observación leve, se le otorgarán cinco (5) días laborables improrrogables, para que pueda subsanar la misma; en caso de que sea una observación grave, inmediatamente se cancelará el número de registro.
+
+- 38 -
