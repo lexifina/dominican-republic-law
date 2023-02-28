@@ -1,0 +1,1 @@
+ARTÍCULO 95. Las entidades que hayan obtenido autorización para su inclusión en el Registro de Instalaciones en el Régimen Especial, deberán obtener previamente autorización mediante resolución de la Comisión Nacional de Energía (CNE), el programa de la puesta en marcha efectiva de sus instalaciones para la producción de energía, biogás, y abono orgánico.
