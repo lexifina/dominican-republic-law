@@ -1,0 +1,1 @@
+ARTÍCULO 9. No podrán optar por homologación de registro sanitario los productos que en su formulación contengan alguna sustancia prohibida establecida en la Ley sobre Drogas y Sustancias Controladas o cualquier otra normativa vigente aplicable.
