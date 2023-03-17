@@ -1,0 +1,7 @@
+Artículo 6.- Constitución de los fideicomisos públicos. La constitución de todo fideicomiso público correspondiente al Poder Ejecutivo deberá estar precedida por un decreto que disponga su constitución, sin el cual no tendrá validez.
+
+- 10 -
+
+Párrafo I.- Los fideicomisos públicos que contengan disposiciones relativas a la afectación de las rentas nacionales, a la enajenación de bienes del Estado, al levantamiento de empréstitos o cuando estipulen exenciones de impuestos en general, estarán sujetos a la aprobación del Congreso Nacional, de acuerdo con el artículo 128, numeral 2), literal d) de la Constitución de la República.
+
+Párrafo II.- En los casos en que el acto constitutivo del fideicomiso contemple la posibilidad de incorporación de entes públicos o empresas públicas como fideicomitentes adherentes, que no intervinieron originalmente en el acto constitutivo del fideicomiso, las mismas deberán someterse a la aprobación del fideicomitente, especificando la naturaleza y monto del aporte, los elementos o características que permitan la individualización de los bienes o derechos a ser aportados, así como el mecanismo de contrapartida económica de dichos aportes, si estos fueren realizados a título oneroso, sin que esto en ningún modo implique modificación en la persona del Fideicomisario establecido en el acto constitutivo del fideicomiso público; todo ello de conformidad a las condiciones, reglas y procedimientos establecidas en el acto constitutivo del fideicomiso.
