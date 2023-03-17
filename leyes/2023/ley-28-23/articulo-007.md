@@ -1,0 +1,1 @@
+Artículo 7.- Constitución de los fideicomisos públicos de los demás poderes. La constitución de todo fideicomiso público correspondiente a los demás poderes y órganos extra poderes del Estado deberán ser aprobados por el Congreso Nacional.
