@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara el 16 de mayo de cada año como Día Nacional de las Sufragistas, fecha escogida para esta celebración por ser el día en el que por primera vez se ejerce el voto femenino en la República Dominicana en 1942.
