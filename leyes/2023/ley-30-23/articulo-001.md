@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar al señor Juan Ramón Díaz, “Papá Mon”, por su trayectoria de ciudadano ejemplar, con la designación de su nombre al liceo secundario localizado en el distrito municipal Yerba Buena, provincia Hato Mayor.
