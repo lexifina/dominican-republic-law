@@ -1,0 +1,1 @@
+Artículo 31. Se concede el beneficio de la incorporación a la Cooperativa Agropecuaria y Servicios Múltiples Tayoteros de Sarabanda (COOPSOTASO), con domicilio en la calle Taveras No.03 municipio Neyba, provincia Bahoruco, República Dominicana, cuyos estatutos fueron aprobados en la asamblea general constitutiva celebrada el día seis (06) de junio de dos mil veintidós (2022).
