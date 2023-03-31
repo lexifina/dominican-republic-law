@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el Decreto núm.11-23, del 20 de enero de 2023, en consecuencia, se deja sin efecto la entrega en extradición a la República Federativa de Brasil del nacional estadounidense y ciudadano dominicano Samuel Francisco Valdez.
