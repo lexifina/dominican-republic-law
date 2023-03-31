@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se designa al Ministerio de la Mujer como entidad responsable de organizar cada año los actos conmemorativos al Día Nacional de las Sufragistas, como compromiso del Estado dominicano de visibilizar los aportes de esas mujeres extraordinarias a la construcción del sistema democrático y de derechos de la República Dominicana.
