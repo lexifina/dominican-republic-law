@@ -1,0 +1,1 @@
+ARTÍCULO 2. De la misión, régimen y naturaleza. La misión, régimen y naturaleza de la Empresa de Generación Eléctrica Punta Catalina (EGEPC) serán los establecidos en los artículos 11, 12 y 13 del Capítulo III de la Ley núm. 365-22, y su órgano de gobierno actuará de acuerdo a su estatuto social.
