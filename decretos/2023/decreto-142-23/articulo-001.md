@@ -1,0 +1,3 @@
+ARTÍCULO 1. De la constitución de la Empresa de Generación Eléctrica Punta Catalina (EGEPC). En aplicación de la Ley núm. 365-22, se crea la Empresa de Generación Eléctrica Punta Catalina (EGEPC), como Sociedad Anónima (S.A.), de conformidad con los términos y disposiciones contenidos en el estatuto social que habrá de ser suscrito por los socios fundadores, Fondo Patrimonial de las Empresas Reformadas (FONPER), representado por su presidente y el Estado dominicano, representado por el ministro de Hacienda, al amparo de la Ley núm. 479-08, General de Sociedades Comerciales y Empresas Individuales de Responsabilidad Limitada en la República Dominicana.
+
+- 10 -
