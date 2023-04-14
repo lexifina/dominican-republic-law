@@ -1,0 +1,3 @@
+ARTÍCULO 8. Metas de ahorro de consumo energético. La meta de ahorro y eficiencia energética debe formar parte de los planes estratégicos y operativos de todas las instituciones o consumidores descritos en el artículo 2 del presente decreto, con sus respectivas partidas presupuestarias de acuerdo a los planes de ahorro y eficiencia energética definidos por cada institución.
+
+PÁRRAFO. Todos los planes de ahorro y eficiencia energética que sean incluidos en el Plan Operativo Anual (POA) deben contar con un análisis de factibilidad técnica – financiera y deberán ser comunicados al Ministerio de Energía y Minas.
