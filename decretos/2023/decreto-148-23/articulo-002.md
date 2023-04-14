@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Parque Industrial de Zona Franca del Este 23 funcionará en una (1) porción de terreno con un área de doscientos quince mil ciento quince punto setenta metros cuadrados (215,115.60 m²), dentro del ámbito de la parcela núm. 72-REF-52, del distrito catastral núm. 16/9, municipio y provincia San Pedro de Macorís, República Dominicana.
