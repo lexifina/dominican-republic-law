@@ -1,0 +1,1 @@
+ARTÍCULO 14. Del comisario de cuentas. La Asamblea General de Accionistas designará al Comisario de Cuentas, el cual deberá cumplir con todos los requisitos de ley. En caso de muerte, renuncia o inhabilitación del comisario, será sustituido por un suplente que deberá ser designado en un plazo no mayor de 3 días calendarios.
