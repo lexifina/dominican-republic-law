@@ -1,0 +1,1 @@
+ARTÍCULO 14. Acompañamiento institucional. Los ministerios de la Presidencia, de Hacienda, de Administración Pública y la Consultoría Jurídica del Poder Ejecutivo acompañarán y brindarán el apoyo técnico necesario en el proceso de formalización de la Operadora Metropolitana de Servicios de Autobuses (OMSA) como empresa pública.
