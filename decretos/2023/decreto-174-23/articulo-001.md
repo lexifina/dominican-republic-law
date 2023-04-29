@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al mayor general técnico de aviación Carlos Ramón Febrillet Rodríguez, FARD, para que pueda aceptar y usar la Medalla de Honor en Conmemoración al Centenario de la Aviación Militar Paraguaya, otorgada por las Fuerzas Armadas de la nación en la República del Paraguay.
