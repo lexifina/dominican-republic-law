@@ -1,0 +1,1 @@
+ARTÍCULO 9. Queda derogado el numeral 2 del artículo 17 del Decreto núm. 251-15, que aprueba el Reglamento de Reclutamiento y Selección de Personal para ocupar cargos de Carrera Administrativa en la Administración Pública dominicana, así como también los artículos 18, 36 y 37 del referido decreto.
