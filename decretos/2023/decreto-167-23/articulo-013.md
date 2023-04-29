@@ -1,0 +1,1 @@
+ARTÍCULO 13. Libre acceso a la información pública en el marco de la empresa pública denominada OMSA. La empresa pública Operadora Metropolitana de Servicios de Autobuses (OMSA) está sujeta a las disposiciones de la Ley núm. 200-04, General de Libre Acceso a la Información Pública.
