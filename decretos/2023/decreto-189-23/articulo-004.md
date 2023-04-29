@@ -1,0 +1,1 @@
+ARTICULO 4. Se dispone que los nuevos empleados contratados por la Junta Central Electoral (JCE) ingresaran al Sistema de Capitalización Individual conforme a lo establecido en la Ley núm. 87-01, del 9 de mayo de 2001, sobre el Sistema Dominicano de la Seguridad Social.
