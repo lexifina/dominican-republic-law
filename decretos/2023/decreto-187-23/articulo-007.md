@@ -1,0 +1,5 @@
+ARTÍCULO 7. Se modifica el artículo 44 del Decreto núm. 251-15, que aprueba el Reglamento de Reclutamiento y Selección de Personal para ocupar cargos de Carrera Administrativa en la Administración Pública dominicana, para que en lo adelante se lea de la manera siguiente:
+
+‘‘ARTÍCULO 44. Con los candidatos que hayan alcanzado las más altas calificaciones, después de superar todas las fases del concurso, se conformarán ternas por cada plaza vacante concursada, de las cuales el supervisor inmediato seleccionará al candidato o candidata que entienda más idóneo para desempeñar la posición vacante. Los candidatos de las ternas no seleccionados encabezarán la lista del registro de elegibles y, a continuación, serán colocados los demás candidatos que superen todas las fases del proceso.
+
+PÁRRAFO. El supervisor, durante los cinco (5) días laborables contados a partir de la fecha de la entrega del acta final, seleccionará al candidato de la terna correspondiente mediante las técnicas, procedimientos y herramientas que se definan en el instructivo correspondiente, aprobado por el Ministerio de Administración Pública (MAP)”.
