@@ -1,0 +1,1 @@
+ARTÍCULO 3. La Junta Central Electoral (JCE) suplirá a la Dirección General de Jubilaciones y Pensiones a cargo del Estado, todo el apoyo logístico que fuere necesario para la puesta en ejecución del presente decreto.
