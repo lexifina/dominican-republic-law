@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se modifica el artículo 5 del Decreto núm. 251-15, que aprueba el Reglamento de Reclutamiento y Selección de Personal para ocupar cargos de Carrera Administrativa en la Administración Pública dominicana, con el único fin de agregarle el numeral 34, para que en lo adelante se lea de la manera siguiente:
+
+“34. Evaluación de competencias: Proceso mediante el cual el evaluador recoge evidencias sobre el evaluado, en relación con su desempeño, valor que aporta y conocimientos demostrados, haciendo uso de las herramientas pertinentes que permitan diagnosticar y verificar habilidades y destrezas para alcanzar el éxito en el ejercicio de las funciones de dicho evaluado”.
