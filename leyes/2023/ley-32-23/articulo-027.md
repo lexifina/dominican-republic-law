@@ -1,0 +1,1 @@
+Artículo 27.- Sanciones. Lo dispuesto en los numerales 1), 2), 3), 4), 5), 6), 7), 8), 9), 10), 11), 12), 13), 14) y 15) del artículo 26 será sancionado según lo establecido por el artículo 257 de la Ley núm.11-92, del 16 de mayo de 1992, que aprueba el Código Tributario de la República Dominicana y sus modificaciones.
