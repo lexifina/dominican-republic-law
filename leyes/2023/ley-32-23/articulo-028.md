@@ -1,0 +1,1 @@
+Artículo 28.- Sanción por no envío oportuno. Lo dispuesto en el numeral 16) del artículo 26 será sancionado según lo establecido por el numeral 3) del artículo 205 de la Ley núm.1192, del 16 de mayo de 1992, que aprueba el Código Tributario de la República Dominicana y sus modificaciones.
