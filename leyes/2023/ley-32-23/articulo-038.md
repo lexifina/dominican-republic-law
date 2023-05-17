@@ -1,0 +1,1 @@
+Artículo 38.- Período de voluntariedad. Se dispone un periodo de voluntariedad para todos los contribuyentes que deseen ser emisores de facturas electrónicas antes de la implementación del calendario de los E-CF, establecido en el artículo 37.
