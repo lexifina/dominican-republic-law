@@ -1,0 +1,9 @@
+Artículo 8.- Validación de la factura electrónica. Toda factura electrónica emitida en República Dominicana debe cumplir con el formato estándar establecido por la DGII, el cual será validado por los sistemas informáticos de envío y recepción y solo serán admisibles cuando cumplan con esta validación.
+
+Párrafo I.- Las facturas electrónicas serán remitidas a la DGII y al receptor electrónico, a través de aplicativos electrónicos conectados a internet y en un archivo de lenguaje marcado extensible, que consiste en un registro de texto sin formato que utiliza una serie de etiquetas personalizadas con la finalidad de describir tanto la estructura como otras características del documento denominado XML (siglas en inglés de Extensible Markup Language).
+
+Párrafo II.- La factura electrónica tendrá una Representación Impresa (RI) del E-CF, que será entregada, de manera excepcional, a los receptores no electrónicos, o a los receptores electrónicos cuando se encuentran en contingencia, para que puedan probar y reportar sus transacciones de compras ante la DGII y terceros, así como sustentar crédito fiscal o consumo, y conservar los indicados documentos según lo establece la legislación vigente.
+
+Párrafo III.- Los requisitos de los formatos de RI correspondientes a cada tipo de comprobante electrónico serán definidos por normativa separada emitida por la DGII, sin desmedro del diseño de imagen y colores particulares que le agregue el emisor o el medio de impresión seleccionado, así como las vías por las cuales el emisor y receptor acuerdan la entrega.
+
+Párrafo IV.- La DGII podrá modificar la versión del formato estándar o el tipo de lenguaje de intercambio de información en función de la evolución de las tecnologías, otorgando a los contribuyentes un plazo razonable para su adecuación, según establezcan los reglamentos y normas complementarias.
