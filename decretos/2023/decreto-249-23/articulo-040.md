@@ -1,0 +1,1 @@
+Artículo 40.-Centro de Atención Integral para la Discapacidad (CAID). El Ministerio de Salud Pública y Asistencia Social (MISPAS) podrá desarrollar lo establecido en esta ley a través del Centro de Atención Integral para la Discapacidad (CAID), a partir de su decreto de creación núm.170-21, del 16 de marzo de 2021 u otros entes u órganos de su dependencia.
