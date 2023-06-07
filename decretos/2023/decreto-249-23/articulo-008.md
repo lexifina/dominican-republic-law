@@ -1,0 +1,1 @@
+Artículo 8.- Obligación del MISPAS. El Ministerio de Salud Pública y Asistencia Social (MISPAS) es el responsable de garantizar el pleno y efectivo acceso a la salud de las personas con Trastorno del Espectro Autista (TEA), que les permita obtener un diagnóstico oportuno, tratamiento y atención integral dentro del sistema nacional de salud.
