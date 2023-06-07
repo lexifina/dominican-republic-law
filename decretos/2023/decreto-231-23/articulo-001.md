@@ -1,0 +1,1 @@
+ARTICULO 1. Objeto del presente decreto. El presente decreto tiene por objeto otorgar a la Dirección General de Medicamentos, Alimentos y Productos Sanitarios (DIGEMAPS) la condición de órgano desconcentrado funcionalmente del Ministerio de Salud Pública y Asistencia Social, a los fines de garantizar su fortalecimiento institucional y el desarrollo eficiente de sus atribuciones.
