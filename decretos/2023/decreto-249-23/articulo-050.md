@@ -1,0 +1,1 @@
+Artículo 50.- Creación de veedurías. Los representantes de los sectores de la vida nacional, podrán crear veedurías ciudadanas como un mecanismo de vigilancia y de participación directa en procura de garantizar la implementación de las políticas públicas para la atención, protección e inclusión de las personas con Trastorno del Espectro Autista (TEA).
