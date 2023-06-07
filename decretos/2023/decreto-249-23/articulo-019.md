@@ -1,0 +1,1 @@
+Artículo 19.- Formación técnica. El Instituto Nacional de Formación Técnico-Profesional (INFOTEP), con la asistencia del Consejo Nacional de Discapacidad (CONADIS), realizará los ajustes metodológicos y de contenido en los programas de formación que imparte, para que en los mismos puedan participar personas con Trastorno del Espectro Autista (TEA).
