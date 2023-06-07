@@ -1,0 +1,3 @@
+ARTÍCULO 2. Modificación del Decreto núm. 82-15. Se modifica el artículo 1 del Decreto núm. 82-15, mediante el cual se crea la Dirección General de Medicamentos, Alimentos y Productos Sanitarios (DIGEMAPS), bajo la dependencia del Ministerio de Salud Pública y Asistencia Social, para que en lo adelante disponga lo siguiente:
+
+ARTICULO 1. Se crea la Dirección General de Medicamentos, Alimentos y Productos Sanitarios (DIGEMAPS), como órgano con desconcentración funcional, administrativa y financiera del Ministerio de Salud Pública y Asistencia Social, con el objetivo de mejorar la prestación de los servicios de su competencia.
