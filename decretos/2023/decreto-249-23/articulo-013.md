@@ -1,0 +1,5 @@
+Artículo 13.- Obligación del MINERD. El Ministerio de Educación de la República Dominicana (MINERD), es el responsable de garantizar el pleno y efectivo acceso a la educación a las personas con Trastornos del Espectro Autista (TEA), que les permita potenciar y desarrollar sus capacidades individuales en atención a sus posibilidades de aprendizaje, desarrollo cognitivo, social y emocional, en todas las modalidades del sistema educativo nacional.
+
+Párrafo I.- El Ministerio de Educación de la República Dominicana (MINERD), junto al Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED), se encargará de desarrollar y habilitar aulas a nivel nacional que faciliten la incorporación de personas con Trastornos del Espectro Autista (TEA), adaptadas a su condición.
+
+Párrafo II.- El Ministerio de Educación de la República Dominicana (MINERD), contratará especialistas que permitan atender en el proceso educativo las diversas gamas de limitaciones conductuales que incurren debido al Trastorno del Espectro Autista (TEA).
