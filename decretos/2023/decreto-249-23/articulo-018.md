@@ -1,0 +1,3 @@
+Artículo 18.- Obligación del MESCyT. El Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT) coordinará con el Consejo Nacional de Discapacidad (CONADIS), la formulación de políticas y apoyos para la inclusión en la educación superior, de las personas con Trastorno del Espectro Autista (TEA).
+
+Párrafo.- Las universidades que integran el sistema de educación superior en el ámbito nacional, identificarán las características de las personas con Trastorno del Espectro Autista (TEA), a fin de brindar el apoyo necesario para la inclusión y participación de esta población en los ámbitos académico y social.
