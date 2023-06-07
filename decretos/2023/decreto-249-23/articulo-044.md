@@ -1,0 +1,1 @@
+Artículo 44.- Programas de asistencia sociales selectivos. Las personas con Trastorno del Espectro Autista (TEA), debidamente certificadas por el Consejo Nacional de Discapacidad (CONADIS), que presenten situación de pobreza o pobreza extrema, tendrán acceso a programas sociales selectivos, atendiendo diversas necesidades para su desarrollo personal e inclusión social.

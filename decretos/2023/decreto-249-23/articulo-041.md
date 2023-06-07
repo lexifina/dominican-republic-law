@@ -1,0 +1,1 @@
+Artículo 41.- Programas en cultura, deporte y recreación. Las instituciones públicas promoverán la inclusión de personas con Trastorno del Espectro Autista (TEA) en programas de entretenimiento físico, capacitación, actividades culturales y deportivas, tanto a nivel competitivo como recreativo.
