@@ -1,0 +1,1 @@
+Artículo 6.- Órgano responsable. El Consejo Nacional de Discapacidad (CONADIS) es el órgano responsable de coordinar, promover y vigilar el cumplimiento de las políticas, programas y medidas relativas a las necesidades de la población con Trastorno del Espectro Autista (TEA).
