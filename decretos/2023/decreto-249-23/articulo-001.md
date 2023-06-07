@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto regular la atención, protección e inclusión plena y efectiva en la sociedad de las personas con Trastorno del Espectro Autista (TEA), mediante la protección y garantía de sus derechos y la satisfacción de sus necesidades.
