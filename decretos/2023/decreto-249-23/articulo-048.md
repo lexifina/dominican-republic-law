@@ -1,0 +1,1 @@
+Artículo 48.- Habilitación de espacios en comercios. El Ministerio de Industria, Comercio y Mipymes (MICM) en coordinación con el Consejo Nacional de Discapacidad (CONADIS), fomentará la habilitación de áreas libre de gluten en los supermercados, accesibles a las personas con Trastorno del Espectro Autista (TEA).
