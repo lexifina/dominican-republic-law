@@ -1,0 +1,1 @@
+Artículo 14.- Modelo educativo. El Ministerio de Educación de la República Dominicana (MINERD), coordinará con el Consejo Nacional de Discapacidad (CONADIS), la elaboración del modelo de educación inclusiva para personas con Trastorno del Espectro Autista (TEA).
