@@ -1,0 +1,9 @@
+Artículo 5.- Modificación artículo 16, Ley núm.50-87. Se modifica el artículo 16 de Ley núm.50-87, del 4 de junio de 1987, que deroga y sustituye la Ley núm.42, de 1942, sobre las Cámaras Oficiales de Comercio, Agricultura e Industrias de la República, modificada a su vez por la Ley núm.181-09 del 06 de julio de 2009, que dirá lo siguiente:
+
+“Artículo 16.- Integración de la Corte. La Corte de Arbitraje y Resolución Alternativa de Conflictos está dirigida por un Bufete Directivo elegido por la Junta Directiva de la Cámara de Comercio correspondiente. Dicho Bufete Directivo estará compuesto por un máximo de 15 miembros, los cuales serán elegidos cada 2 años. Los miembros designados serán un presidente, un vicepresidente, un tesorero y tantos vocales u otros cargos considerados adecuados como miembros restantes hubiere. La Corte tendrá una Secretaría del Bufete Directivo y estará bajo la dirección de un secretario general, el cual tendrá voz, pero no voto en las deliberaciones del Bufete Directivo.
+
+Párrafo I.- El manejo operativo del Bufete Directivo estará a cargo de un Comité Ejecutivo, que estará conformado por el presidente, el vicepresidente y el tesorero, y cuatro miembros del Bufete designados por la Junta Directiva de la Cámara de Comercio y Producción correspondiente.
+
+Párrafo II.- El Bufete Directivo no resuelve por sí mismo los conflictos sometidos a los métodos de resolución alternativa de conflictos ofrecidos por la Corte, sino que administrará su resolución a través de tribunales arbitrales, conciliadores, mediadores o comisiones designadas a tales fines, de conformidad con el reglamento aplicable según el método que hayan convenido las partes.
+
+Párrafo III.- Cada Bufete Directivo preparará un reglamento interno contentivo de las normas que regirán las funciones del Comité Ejecutivo en un plazo de seis (6) meses a partir del establecimiento de la Corte”.
