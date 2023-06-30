@@ -1,0 +1,1 @@
+ARTÍCULO 5. La Comisión Revisora de Contratos Relativos a la Disposición de Terrenos Propiedad del Consejo Estatal del Azúcar (CEA), en cumplimiento al artículo 36 de la Ley núm. 247-12, Orgánica de Administración Pública, cesará sus funciones cuando se logren los objetivos para los que fue creada.
