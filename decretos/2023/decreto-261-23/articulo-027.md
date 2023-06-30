@@ -1,0 +1,3 @@
+ARTÍCULO 27. Se autoriza al Ayuntamiento del municipio Baní, provincia Peravia, a vender a Ramón Milcíades Melo Matos, titular de la cédula de identidad y electoral núm. 001-0085546-9, por la suma de un millón novecientos setenta y dos mil seiscientos pesos dominicanos con 00/100 (RD$1,972,600.00), el solar dentro del ámbito de la parcela catastral núm. 977, D. C. núm. 5, solar núm. 113, con una extensión superficial de seiscientos cincuenta y siete punto veinte metros cuadrados (657.20 m2), ubicado en Salinas, Puerto Hermoso, municipio Baní, provincia Peravia, con los siguientes linderos:
+
+1. Al norte, calle Los Amarillos. 2. Al sur, calle en proyecto. 3. Al este, solar núm. 112, parcela núm. 977 (resto). 4. Al oeste, solar núm. 114, parcela núm. 977 (resto).
