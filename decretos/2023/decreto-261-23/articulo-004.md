@@ -1,0 +1,3 @@
+ARTÍCULO 4. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Luis Rodríguez Estévez, titular de la cédula de identidad y electoral núm. 044-0016565-2, por la suma de doscientos diecisiete mil doscientos diez pesos dominicanos con 00/100 (RD$217,210.00), el solar núm. 17, manzana municipal núm. 24Sur, parcela catastral núm. 127-A-3 del distrito catastral núm. 06, con un área de ciento cincuenta y cinco punto quince metros cuadrados (155.15 m2), ubicado en el sector Ensanche Libertad, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 16. 2. Al sur, solares números 18, 19 y 20. 3. Al este, calle 8. 4. Al oeste, solar municipal núm. 21.

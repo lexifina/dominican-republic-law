@@ -1,0 +1,3 @@
+ARTÍCULO 6. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Mercedes Ferreira de Rodríguez, titular de la cédula de identidad y electoral núm. 035-0014133-2, por la suma de doscientos diecisiete mil cincuenta pesos dominicanos con 00/100 (RD$217,050.00), el solar municipal núm. 3, manzana municipal núm. 24, parcela catastral núm. 56 del distrito catastral núm. 08, con un área de ciento cuarenta y cuatro punto setenta metros cuadrados (144.70 m2), ubicado en el sector Los Héroes, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 82. 2. Al sur, calle Del Sol. 3. Al este, solar núm. 2. 4. Al oeste, solar núm. 4.
