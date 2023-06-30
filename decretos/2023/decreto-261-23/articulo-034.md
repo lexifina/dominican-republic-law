@@ -1,0 +1,3 @@
+ARTÍCULO 34. Se autoriza al Ayuntamiento del municipio Villa González, provincia Santiago, a vender a Abel Alfonso Peña Guillen, titular de la cédula de identidad y electoral núm. 094-0002580-6, por la suma de trescientos setenta y un doscientos setenta pesos dominicanos con 00/100 (RD$371,270.00), dentro del ámbito de la parcela núm. 197, D. C. núm. 04, una porción de terreno con una extensión superficial de trescientos setenta y un punto veintisiete metros cuadrados (371.27 m2), ubicado en el sector Nueva Esperanza, municipio de Villa González, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, Nereida Pichardo, parcela núm. 184. 2. Al sur, calle Blanco Báez. 3. Al este, calle Clemente Silverio. 4. Al oeste, Sr. Pedro Díaz, parcela núm. 201.
