@@ -1,0 +1,1 @@
+ARTÍCULO 3. Queda prohibido el uso de compresores de buceo, equipos, maquinarias y cualquier artefacto, sea industrial, artesanal, eléctrico, de combustible o mecánico que sirva como bomba de aire para la práctica de buceo o submarino con el objeto de pescar o capturar las especies acuáticas puestas en veda por el presente decreto.
