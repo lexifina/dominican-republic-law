@@ -1,0 +1,3 @@
+ARTÍCULO 28. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Nadia Virginia Herasme Batista, titular de la cédula de identidad y electoral núm. 022-0002289-1, por la suma de dos millones cuatrocientos noventa y siete mil trescientos ochenta pesos dominicanos con 00/100 (RD$2,497,380.00), el solar dentro del ámbito de la parcela catastral núm. 19, D. C. núm. 01, solar núm. 11, con una extensión superficial de cuatrocientos dieciséis punto veintitrés metros cuadrados (416.23 m2), ubicado en el municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, propiedad del Ayuntamiento (resto). 2. Al sur, calle Apolinar Perdomo. 3. Al este, propiedad del Ayuntamiento (resto). 4. Al oeste, Sr. Luis Valdez.
