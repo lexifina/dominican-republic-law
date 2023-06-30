@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Juan Carlos Valdez Tavárez, titular de la cédula de identidad y electoral núm. 031-0292238-6, por la suma de seiscientos catorce mil doscientos ochenta pesos dominicanos con 00/100 (RD$614.280.00), el solar núm. 21-B, manzana municipal núm. 5, parcela catastral núm. 220 del distrito catastral núm. 06, con un área de trescientos siete punto catorce metros cuadrados (307.14 m2), ubicado en el sector Villa Progreso, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 21-A. 2. Al sur, calle Rubén Cordero García. 3. Al este, calle H. 4. Al oeste, solar núm. 22.
