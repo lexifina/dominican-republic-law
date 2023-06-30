@@ -1,0 +1,3 @@
+ARTÍCULO 16. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Francisco Alberto García Castro, titular de la cédula de identidad y electoral núm. 031-0070286-3, por la suma de doscientos dieciséis mil pesos dominicanos con 00/100 (RD$216,000.00), el solar municipal núm. 5, manzana municipal núm. 53-G, parcela catastral núm. 56 del distrito catastral núm. 08, con un área de ciento cuarenta y cuatro punto cero cuatro metros cuadrados (144.04 m2), ubicado en la calle 6 del sector Los Héroes, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle núm. 6. 2. Al sur, Play de Los Jazmines. 3. Al este, solar núm. 6. 4. Al oeste, solar núm. 4.
