@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Wilton Andrés García Rodríguez, titular de la cédula de identidad y electoral núm. 031-0026634-9, por la suma de cincuenta y seis mil ochocientos veinticuatro pesos dominicanos 00/100 (RD$56,824.00), el solar municipal núm. 2-A, manzana municipal núm. F, parcela catastral núm. 1-C-1, porción D del distrito catastral núm. 01, con una extensión superficial de setenta y un punto cero tres metros cuadrados (71.03 m2), ubicado en el sector Simón Díaz, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle A. 2. Al sur, solar núm. 3. 3. Al este, solar núm. 12. 4. Al oeste, calle A.
