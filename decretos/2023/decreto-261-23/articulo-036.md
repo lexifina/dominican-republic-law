@@ -1,0 +1,3 @@
+ARTÍCULO 36. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Gilberto de Jesús Rodríguez Delmonte, titular de la cédula de identidad y electoral núm. 031-0341032-4, por la suma de quinientos sesenta y ocho mil doscientos pesos dominicanos con 00/100 (RD$568,200.00), el solar municipal núm. 17, manzana municipal núm. 5, parcela catastral núm. 220 del distrito catastral núm. 06, con un área de doscientos ochenta y cuatro punto diez metros cuadrados (284.10 m2), ubicado en el sector Villa Progreso, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 2. 2. Al sur, solar municipal núm. 18. 3. Al este, calle E. 4. Al oeste, solares números 26, 27 y 28.
