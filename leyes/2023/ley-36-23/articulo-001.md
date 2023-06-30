@@ -1,0 +1,1 @@
+Artículo 1.-Objeto de la ley. Esta ley tiene por objeto modificar los artículos 15, 16, 16.1 y 17, de la Ley núm.50-87, del 4 de junio de 1987, que deroga y sustituye la Ley núm.42, del año 1942, sobre las Cámaras Oficiales de Comercio, Agricultura e Industrias de la República.
