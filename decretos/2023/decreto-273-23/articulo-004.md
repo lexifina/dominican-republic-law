@@ -1,0 +1,1 @@
+ARTÍCULO 4. En un plazo de dos meses contado a partir de la entrada en vigencia del presente decreto, la comisión rendirá un informe al presidente de la República, con el fin de determinar cuáles de esas operaciones jurídicas constituyen actos irreversibles, consumados y hechos de buena fe, y cuáles pueden ser reconsideradas por el Estado dominicano.
