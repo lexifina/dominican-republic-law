@@ -1,0 +1,3 @@
+ARTÍCULO 23. Se autoriza al Ayuntamiento del municipio Padre Las Casas, provincia Azua, a vender a Estebanía Mercedes Luciano Segura, titular de la cédula de identidad y electoral núm. 017-0002101-5, por la suma de ciento cuarenta y tres mil cuatrocientos veintitrés pesos dominicanos con 66/100 (RD$143,423.66), el solar que está dentro de la parcela catastral núm. porción-H (parte), D. C. núm. 01, con una extensión superficial de ciento un punto cero dos metros cuadrados (101.02 m2), ubicado en el barrio Santa Ana, municipio Padre Las Casas, provincia Azua, con los siguientes linderos:
+
+1. Al norte, Sra. Magalis Altagracia Alcántara. 2. Al sur, Sr. Mario Jiménez. 3. Al este, calle General Cabral. 4. Al oeste, calle Independencia.
