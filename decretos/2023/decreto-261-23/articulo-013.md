@@ -1,0 +1,3 @@
+ARTÍCULO 13. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Soledad Altagracia Vicente Acosta, titular de la cédula de identidad y electoral núm. 402-2177277-1, por la suma de ciento once mil pesos dominicanos con 00/100 (RD$111,000.00), el solar municipal núm. 302, manzana municipal núm. 16, parcela catastral núm. 2-B-2-A, porción B del distrito catastral núm. 01, con un área de ciento once metros cuadrados (111.00 m2), ubicado en el sector Ensanche Bolívar, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 303. 2. Al sur, calle Enrique Dechamps. 3. Al este, solar núm. 304. 4. Al oeste, solar núm. 300.
