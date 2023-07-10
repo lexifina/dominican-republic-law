@@ -1,0 +1,1 @@
+ARTÍCULO 4. Autoridad del órgano. La TSS será dirigida por un tesorero designado por el presidente de la República en los términos, condiciones y requisitos establecidos en la Ley núm. 13-20, que fortalece la TSS y la Dirección General de Información y Defensa del Afiliado (DIDA).
