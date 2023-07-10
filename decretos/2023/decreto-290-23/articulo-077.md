@@ -1,0 +1,3 @@
+ARTÍCULO 77. Atribución de la TSS. La TSS, a través de la Dirección Jurídica compuesta por sus abogados internos o mediante contratación y delegación a firmas de abogados externos, ejecutará el proceso de cobranza judicial, para el recaudo del pago de la deuda de los empleadores, sea esta por notificaciones de pago vencidas, por auditorías o por multas. PÁRRAFO. La TSS regulará mediante normativa complementaria todos los aspectos relacionados al proceso de cobranza y sus diversas etapas, tanto administrativas como judiciales, de conformidad con el ordenamiento jurídico vigente.
+
+CAPÍTULO XV DE LAS DISPOSICIONES FINALES
