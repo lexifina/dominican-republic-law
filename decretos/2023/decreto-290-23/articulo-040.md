@@ -1,0 +1,1 @@
+ARTÍCULO 40. Cuentas de la TSS en el banco concentrador/liquidador. La TSS debe tener registrada una cuenta en el Banco Central de la República Dominicana (BCRD) para realizar la liquidación de los aportes de los trabajadores y empleadores al Sistema Dominicano de Seguridad Social, a través del Sistema de Pago y Liquidación de Valores de la República Dominicana (SIPARD).

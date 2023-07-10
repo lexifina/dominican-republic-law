@@ -1,0 +1,1 @@
+ARTÍCULO 13. La TSS emitirá las normas complementarias que establezcan los plazos para el cumplimiento de estos deberes y responsabilidades, así como la modificación de estos en el momento que así lo considere oportuno, a fin de garantizar la eficiencia y agilidad del sistema, en cuyo caso publicará los cambios por los medios de comunicación y publicidad que disponga.
