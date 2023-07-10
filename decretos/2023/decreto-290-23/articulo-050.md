@@ -1,0 +1,5 @@
+ARTÍCULO 50. Exactitud del monto pago. Las entidades recaudadoras solo podrán recibir pagos correspondientes a los montos exactos asociados a los números de referencia de las notificaciones de pago del empleador.
+
+PÁRRAFO I. Los montos recaudados por la TSS, en cumplimiento de las funciones que le asigna la ley, así como las cuentas bancarias que dicha institución deba abrir dentro de la Red Financiera Nacional (RFN) para transferir los pagos que deba realizar para cubrir el Seguro de Vejez, Discapacidad y Sobrevivencia (SVDS), el Seguro Familiar de Salud (SFS) y el Seguro de Riesgos Laborales (SRL), no podrán ser objeto de ningún tipo de embargo u oposición, esto de conformidad con las disposiciones de la Ley núm. 86-11 y de la Ley núm. 13-20.
+
+PÁRRAFO II. La TSS nunca podrá retener más del tiempo establecido por la ley los pagos que deba de realizar a las instituciones públicas, privadas o mixtas participantes en el Sistema Dominicano de Seguridad Social (SDSS) ni podrá actuar como tercero embargado.
