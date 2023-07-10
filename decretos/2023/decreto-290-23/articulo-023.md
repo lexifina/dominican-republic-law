@@ -1,0 +1,1 @@
+ARTÍCULO 23. El empleador que no registre su nómina ante la TSS o no reporte sus novedades de nómina en los plazos establecidos por las normas complementarias, estará sujeto a una actualización de sus cotizaciones y contribuciones, con los recargos y multas correspondientes.
