@@ -1,0 +1,3 @@
+ARTÍCULO 56. Dispersión aportes. La dispersión es el proceso mediante el cual la EPBD remite a las entidades receptoras finales un reporte con el detalle de los créditos o pagos que le serán efectuados por la TSS. Este proceso permite que cada entidad concilie los recursos a ser recibidos con la información disponible en sus bases de datos para que cualquier diferencia se pueda aclarar antes de efectuarse la transferencia de los recursos. El proceso de dispersión se realiza de acuerdo con los plazos y procedimientos establecidos por la ley y sus reglamentos.
+
+PÁRRAFO. El proceso de dispersión se realizará de manera automática y simultánea en la EPBD a través del SUIR, luego de procesarse y conciliarse los pagos recibidos.

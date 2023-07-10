@@ -1,0 +1,1 @@
+ARTÍCULO 5. Domicilio y jurisdicción. La TSS tiene jurisdicción nacional y podrá establecer su sede central en el Distrito Nacional o la provincia de Santo Domingo. En adición, en la medida de sus necesidades podrá crear oficinas regionales o fijar extensión de sus oficinas en distintas zonas del país.
