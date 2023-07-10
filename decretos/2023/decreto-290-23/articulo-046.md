@@ -1,0 +1,1 @@
+ARTÍCULO 46. Obligación de información de las entidades recaudadoras autorizadas. Las entidades recaudadoras autorizadas para recaudar las cotizaciones y contribuciones enviarán a la EPBD toda la información relativa a la recaudación en las ventanas de tiempos establecidas y de acuerdo con los contratos firmados por la TSS con esas entidades.
