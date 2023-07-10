@@ -1,0 +1,1 @@
+ARTÍCULO 57. Aprobación de reportes de dispersión pago. Una vez contestados y conciliados los reportes de dispersión enviados a las entidades receptoras finales de los aportes, se procederá a realizar el pago a las mismas según los plazos siguientes:
