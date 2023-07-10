@@ -1,0 +1,1 @@
+ARTÍCULO 9. Base de Datos de la TSS. La TSS dispone de una base de datos referencial obtenida de la integración de diferentes bases de datos de instituciones públicas y privadas, la cual será utilizada para procesos comparativos con las informaciones remitidas por los empleadores, a fin de detectar eventuales irregularidades, inconsistencias o ausencias de datos.
