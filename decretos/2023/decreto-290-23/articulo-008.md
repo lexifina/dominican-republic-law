@@ -1,0 +1,1 @@
+ARTÍCULO 8. Base de Datos del Sistema Dominicano de Seguridad Social. Conforme lo dispone la ley, la Base de Datos del Sistema Dominicano de Seguridad Social (SDSS) es propiedad exclusiva del Estado dominicano y reposa en el Sistema Único de Información y Recaudo (SUIR), cuya administración es responsabilidad de la TSS.
