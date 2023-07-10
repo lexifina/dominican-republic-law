@@ -1,0 +1,1 @@
+ARTÍCULO 61. Todas las entidades receptoras de recursos provenientes del SDSS deben tener su número de registro en el Registro Nacional de Contribuyentes (RNC), a fin de identificarlos debidamente como institución o empresa.
