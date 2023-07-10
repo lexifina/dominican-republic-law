@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se instruye al Ministerio de Medio Ambiente y Recursos Naturales a hacer los ajustes correspondientes en sus procesos internos para iniciar de inmediato la aplicación del presente decreto y notificar a la ciudadanía en general la prohibición dispuesta por el artículo primero, en relación a las especies de la familia chelonidae y dermochelydae.
+
+PARRAFO. El Ministerio de Medio Ambiente y Recursos Naturales será el ente responsable de la vigilancia, monitoreo, inspección, decomiso y sometimiento a la justicia de todos los establecimientos que comercialicen, manufacturen o colecten las especies puestas en veda por el artículo primero del presente decreto.
