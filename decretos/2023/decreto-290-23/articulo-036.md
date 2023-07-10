@@ -1,0 +1,1 @@
+ARTÍCULO 36. Recaudación. La recaudación es el proceso ordinario mediante el cual la TSS, a través de la Red Financiera Nacional, recibe los aportes y contribuciones de los trabajadores y empleadores al Sistema Dominicano de Seguridad Social.
