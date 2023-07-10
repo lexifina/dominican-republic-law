@@ -1,0 +1,1 @@
+ARTICULO 3. Estos procedimientos de contratación por excepción deberán realizarse acorde con las disposiciones de la Constitución de la República y la normativa vigente en la materia de contrataciones públicas.
