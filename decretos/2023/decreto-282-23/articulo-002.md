@@ -1,0 +1,1 @@
+ARTICULO 2. Se declaran de seguridad nacional la contratación del diseño, suministro de libretas, equipamiento y mantenimiento de los sistemas tecnológicos para la emisión del pasaporte de lectura electrónica (pasaporte electrónico) en la República Dominicana.
