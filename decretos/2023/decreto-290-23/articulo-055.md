@@ -1,0 +1,1 @@
+ARTÍCULO 55. Control de la TSS sobre los recursos. La TSS recibirá diariamente de la EPBD información detallada sobre el proceso de recaudo de todas las entidades participantes. La EPBD será responsable de aclarar las inconsistencias que pudieran surgir en el procesamiento del recaudo con las entidades recaudadoras y procederá a conciliarlas.
