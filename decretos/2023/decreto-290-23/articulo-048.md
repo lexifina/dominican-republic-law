@@ -1,0 +1,1 @@
+ARTÍCULO 48. Fórmula cálculo aportes. El cálculo de los aportes al SDSS se elaborará sobre la base de un tope máximo por categoría para el Seguro Familiar de Salud, el de Riesgos Laborales y el Seguro de Vejez, Discapacidad y Sobrevivencia, de conformidad con las disposiciones de la ley y sus normas complementarias.
