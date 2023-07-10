@@ -1,0 +1,1 @@
+ARTÍCULO 15. Registro de empleadores y trabajadores. Todo empleador persona física o jurídica, con uno o más trabajadores, bajo la modalidad de contrato escrito o verbal, tiene la obligación de gestionar su registro y el de sus trabajadores en el SUIR, para dar cumplimiento a la ley.

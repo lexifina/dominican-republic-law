@@ -1,0 +1,1 @@
+ARTÍCULO 53. Cuentas de la TSS en otras entidades de intermediación financiera. La TSS tendrá cuentas especializadas en entidades de intermediación financiera para realizar operaciones inherentes a sus funciones que no se realicen en el banco concentrador/liquidador.
