@@ -1,0 +1,3 @@
+ARTÍCULO 22. Competencia y control de novedades. Es competencia exclusiva del empleador, a través de sus representantes registrados, el registro de las nóminas y novedades mensuales de sus trabajadores como fuente de información imprescindible para que la TSS pueda generar las notificaciones de pago.
+
+PÁRRAFO. Independientemente de que el empleador es responsable de registrar sus novedades, los salarios reportados por estos estarán sujetos a la revisión automática por parte del SUIR o, posteriormente, de la Dirección de Fiscalización Externa, para asegurarse que cumplan con los lineamientos trazados por los organismos competentes en torno al salario mínimo legal aplicable en cada caso.
