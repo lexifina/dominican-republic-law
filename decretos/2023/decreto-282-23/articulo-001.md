@@ -1,0 +1,1 @@
+ARTICULO 1. Se autoriza a la Dirección General de Pasaportes el uso de los procedimientos de excepción por situaciones de seguridad nacional establecidos en el numeral I del párrafo del artículo 6 de la Ley núm. 340-06 y sus modificaciones, y el numeral 1 del artículo 3, del Decreto núm. 543-12. que establece el Reglamento de aplicación de la Ley núm. 340-06.
