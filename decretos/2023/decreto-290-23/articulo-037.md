@@ -1,0 +1,5 @@
+ARTÍCULO 37. Entidades recaudadoras. Podrán ser recaudadoras aquellas entidades de intermediación financiera autorizadas a operar en territorio dominicano por la Junta Monetaria, siempre y cuando cumplan con los requisitos de carácter técnico-operativos exigidos por la TSS y la EPBD, según los criterios que se establezcan en los contratos a intervenir con la Red Financiera Nacional.
+
+PÁRRAFO I. Una vez que la Superintendencia de Pensiones haya establecido la normativa correspondiente para la recaudación de los aportes al SVDS de los afiliados residentes en el extranjero, se determinará, de común acuerdo con el regulador, cuáles serán las entidades recaudadoras que, sin operar en el territorio dominicano, podrán participar en el proceso de recaudo.
+
+PÁRRAFO II. Los contratos a intervenir entre la TSS, las entidades de intermediación financiera y cualquier otra entidad autorizada para recibir los aportes, estipularán las penalidades que se les impondrán a esas entidades en caso de no cumplimiento de sus obligaciones, en la forma y plazos acordados.
