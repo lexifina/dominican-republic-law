@@ -1,0 +1,3 @@
+ARTÍCULO 19. Registro de nómina de pensionados. Una vez el CNSS determine el monto de los aportes al Seguro Familiar de Salud de los pensionados de los Regímenes Contributivo y Subsidiado, las entidades Administradoras de Fondos de Pensiones (AFP) y las instituciones con nóminas de pensionados de renta vitalicia deberán registrar las nóminas de sus pensionados ante la TSS, así como el monto de la pensión que recibieren, a fin de que se les generen las notificaciones de pago con los montos del Seguro Familiar de Salud, en función del aporte porcentual aprobado de conformidad con lo establecido en el párrafo II del artículo 140 de la Ley núm. 87-01.
+
+CAPÍTULO VI DEL REPORTE DE NOVEDADES
