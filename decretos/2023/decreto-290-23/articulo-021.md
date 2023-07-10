@@ -1,0 +1,3 @@
+ARTÍCULO 21. Plazo para registrar las novedades. Los empleadores deben registrar sus novedades en la forma y plazo que determinen las normas complementarias.
+
+PÁRRAFO. En caso de que no se reporten novedades, el SUIR, de manera automática, generará cada mes las notificaciones de pago correspondientes con los mismos datos contenidos en la última plantilla de nómina reportada por el empleador hasta tanto el mismo realice cambios de estas, mediante un nuevo reporte previo al pago. La notificación de pago del mes representa la aprobación y confirmación por parte del empleador del pago de los salarios a sus trabajadores, de conformidad con las nóminas registradas en la TSS al momento de la transacción.
