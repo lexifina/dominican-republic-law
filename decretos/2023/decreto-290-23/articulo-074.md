@@ -1,0 +1,1 @@
+ARTÍCULO 74. Destino de las multas. Las multas por infringir las disposiciones la Ley núm. 87-01, una vez determinadas y liquidadas, entrarán al SDSS para ser depositadas en la Cuenta Única del Tesoro vinculada a la TSS, para solventar los gastos administrativos y judiciales.

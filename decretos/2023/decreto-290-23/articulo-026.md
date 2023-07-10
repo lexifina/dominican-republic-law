@@ -1,0 +1,1 @@
+ARTÍCULO 26. Separación contable de los regímenes de financiamiento. La TSS operará cada uno de los regímenes de financiamiento vigentes con fondos y contabilidad separados, de conformidad con las disposiciones legales y normas complementarias.

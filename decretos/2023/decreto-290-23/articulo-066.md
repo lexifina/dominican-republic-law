@@ -1,0 +1,1 @@
+ARTÍCULO 66. De los recargos por atraso en el pago de las cotizaciones. Los empleadores que se atrasen en el plazo establecido para el pago, serán objeto del régimen sancionador previsto en los artículos 113 y 115 de la Ley núm. 87-01.
