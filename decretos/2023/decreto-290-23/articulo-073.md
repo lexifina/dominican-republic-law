@@ -1,0 +1,1 @@
+ARTÍCULO 73. Recursos contra la resolución que impone las sanciones. La resolución administrativa que dispone la sanción pecuniaria mediante multa, por constituir un acto administrativo, será recurrible de conformidad con lo establecido por la Ley núm. 107-13, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.
