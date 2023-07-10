@@ -1,0 +1,1 @@
+ARTÍCULO 68. Escala de las multas. De conformidad con el artículo 215 de la Ley 87-01 agregado por el artículo 21 de la Ley núm. 13-20, las multas aplicadas por la TSS tendrán la escala de uno (1) a seis (6) salarios mínimos del sector correspondiente al empleador por cada trabajador afectado.
