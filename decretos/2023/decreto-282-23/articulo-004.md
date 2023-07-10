@@ -1,0 +1,1 @@
+ARTICULO 4. La Dirección General de Pasaportes deberá gestionar el procedimiento de excepción por seguridad nacional a través del Portal Transaccional administrado por la Dirección General de Contrataciones Públicas, que cuenta con un circuito diferenciado para este tipo de proceso.
