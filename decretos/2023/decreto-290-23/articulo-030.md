@@ -1,0 +1,1 @@
+ARTÍCULO 30. Principio de libre elección en la afiliación para el régimen contributivo. Los afiliados del régimen contributivo tienen el derecho de seleccionar la ARS y AFP de su preferencia, de manera individual y por convicción propia, de acuerdo con los procedimientos, plazos y excepciones establecidas por la Ley núm. 87-01 y sus normas complementarias.
