@@ -1,0 +1,1 @@
+ARTÍCULO 72. De la Prescripción. El plazo de prescripción aplicable a las sanciones previstas en la Ley núm. 87-01, modificada por la Ley núm. 13-20, será el dispuesto en el artículo 39 de la Ley núm. 107-13, sobre los Derechos de las Personas de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.
