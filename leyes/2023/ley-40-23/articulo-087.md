@@ -1,0 +1,3 @@
+ARTÍCULO 87. Cambio de componente. Este es un procedimiento interno que establece la transferencia de un componente de carrera (agente antinarcóticos) a un componente militar o policial y viceversa.
+
+PÁRRAFO. Cuando un componente de carrera agente antinarcóticos desee ingresar a uno de los componentes militar o policial, deberá hacerlo mediante solicitud expresa por la vía correspondiente al presidente de la DNCD para su ponderación, quien tendrá la facultad de tramitarla o rechazarla, quedando terminantemente prohibido el trámite de esta solicitud por cualquier otra vía que no sea la especificada en el presente párrafo.

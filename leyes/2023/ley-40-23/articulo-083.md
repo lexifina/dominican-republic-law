@@ -1,0 +1,1 @@
+ARTÍCULO 83. Sujeción a la Ley de Función Pública. A partir de la aprobación del presente Reglamento los agentes de la DNDC que no provengan de las filas militares y policiales, se regirán por las disposiciones contenidas en la Ley de Función Pública.
