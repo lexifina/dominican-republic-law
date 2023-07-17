@@ -1,0 +1,1 @@
+ARTÍCULO 89. Prohibición de reingreso. Quedan prohibidos los reingresos a la DNCD, con excepción de aquellos casos en los que se determine la inobservancia de las normas establecidas para la desvinculación.

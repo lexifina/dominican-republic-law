@@ -1,0 +1,1 @@
+ARTÍCULO 73. Autorización de vacaciones, licencias o permisos. Las vacaciones, licencias o permisos concedidos a los miembros de la DNCD para disfrutarse en el extranjero, requerirán la autorización del presidente de la DNCD.
