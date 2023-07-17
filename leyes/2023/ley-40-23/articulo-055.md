@@ -1,0 +1,1 @@
+ARTÍCULO 55. Limitaciones por enfermedad curable. Los agentes de carrera que en el examen médico aparezcan padeciendo de alguna enfermedad curable en breve tiempo y que la misma no interfiera el desempeño de sus funciones, serán declarados aptos, pero con las reservas del tiempo de incapacidad física transitoria.
