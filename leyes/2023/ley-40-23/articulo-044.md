@@ -1,0 +1,1 @@
+ARTÍCULO 44. La Junta de Evaluación de Ascensos, sólo evaluará agentes de carrera de la DNCD que, de acuerdo a las conclusiones y parámetros establecidos, cumplan con el tiempo y demás requisitos establecidos en el presente Reglamento.
