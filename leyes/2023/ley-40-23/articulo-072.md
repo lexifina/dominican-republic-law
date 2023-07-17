@@ -1,0 +1,1 @@
+ARTÍCULO 72. Las vacaciones de los componentes de carrera serán tramitadas ante la Dirección de Recursos Humanos de la DNCD, calendarizadas de manera tal que no perjudiquen el óptimo desempeño de las diferentes áreas de servicio.
