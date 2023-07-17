@@ -1,0 +1,1 @@
+ARTÍCULO 84. Las modalidades del reconocimiento deberán estar sujetas a los estándares y políticas establecidas en el Manual de Evaluación del Desempeño por Resultados de la Dirección Nacional de Control de Drogas.
