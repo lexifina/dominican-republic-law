@@ -1,0 +1,1 @@
+ARTÍCULO 74. Licencia por nupcias. Cuando un componente de carrera fuere a contraer matrimonio, solicitará una licencia a la Dirección de Recursos Humanos, a través de su jefe inmediato, y en cuyo caso podrá concederle un período no mayor de diez (10) días calendario para ser disfrutada en el territorio nacional o en el extranjero.

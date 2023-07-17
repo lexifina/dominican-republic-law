@@ -1,0 +1,1 @@
+ARTÍCULO 90. Aquellos miembros de la DNCD que cambien de categoría acorde a los criterios expresados en el presente Reglamento, nunca deberán percibir un salario menor al que perciben al momento de entrar en vigencia este Reglamento.
