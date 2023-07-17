@@ -1,0 +1,1 @@
+ARTÍCULO 69. Los directores o encargados de departamento estarán en la obligación de tramitar las solicitudes de vacaciones y permisos de sus subordinados, debiendo ser otorgadas una vez sean aprobadas.
