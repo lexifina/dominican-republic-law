@@ -1,0 +1,1 @@
+ARTÍCULO 2. Rol de la Dirección de Odontología del Servicio Nacional de Salud (SNS). La concepción, elaboración y ejecución del Programa Nacional de Salud Bucal queda a cargo de la Dirección de Odontología del Servicio Nacional de Salud (SNS).
