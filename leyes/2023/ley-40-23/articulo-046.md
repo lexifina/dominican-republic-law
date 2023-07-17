@@ -1,0 +1,1 @@
+ARTÍCULO 46. La promoción laboral debe basarse en la necesidad de ocupar un puesto de trabajo vacante, el cual persigue los fines del reconocimiento a los resultados obtenidos en el pasado (evaluaciones de desempeño satisfactorias), y como muestra de futuro profesional de los miembros DNCD.
