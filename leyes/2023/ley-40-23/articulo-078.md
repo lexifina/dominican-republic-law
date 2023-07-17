@@ -1,0 +1,7 @@
+ARTÍCULO 78. Permisos. Se entiende por permiso, la autorización dada a un miembro de la DNCD, dispensándole de asistir al trabajo durante un período de hasta tres (3) días laborables.
+
+PÁRRAFO I. Todo miembro de la institución que reciba un mensaje en el que se comunique la gravedad o muerte de un familiar directo, informará a su superior inmediato, quien tramitará el permiso correspondiente; debiendo este después de haber hecho las coordinaciones con la Dirección de Recursos Humanos, conceder el permiso de salida hasta tanto llegue la autorización correspondiente. Para los casos del personal que se encuentra de servicio en los aeropuertos, puertos y muelles, estos trámites serán responsabilidad del supervisor de los servicios del CICC de la terminal de que se trate, quien confirmará la información.
+
+PÁRRAFO II. Los permisos por causa de gravedad o muerte de familiares directos de los miembros de la institución, no excederán de tres (3) días hábiles, para tales fines se consideran familiares directos: abuelos, padres, hijos, hermanos y cónyuges del interesado. También se concederán permisos de dos (2) días hábiles en casos de fallecimiento de tíos, suegros y yernos. Si se trata de muerte ocurrida en el interior o el exterior del país y el miembro debe trasladarse al lugar de la misma, el permiso puede ser prorrogado por la misma cantidad de días según las circunstancias de cada caso.
+
+CAPÍTULO XIII DEL RETIRO
