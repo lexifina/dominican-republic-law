@@ -1,0 +1,1 @@
+Artículo 23.- Presupuesto anual. Se dispone asignar de la Ley de Presupuesto General del Estado, a partir del presupuesto del año siguiente a la entrada en vigencia de esta ley, las partidas presupuestarias correspondientes para su ejecución.
