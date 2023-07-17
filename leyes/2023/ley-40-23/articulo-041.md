@@ -1,0 +1,1 @@
+ARTÍCULO 41. Aplicación de requisitos para ascensos. Los requisitos para el ascenso deben aplicarse con equidad, conforme a los resultados de las evaluaciones de desempeño realizadas a los miembros, debiendo en consecuencia registrarse sin discriminación cualquier aspecto físico, mental, moral o de género, que pueda interferir en el desempeño de las funciones y el servicio.
