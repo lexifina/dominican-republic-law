@@ -1,0 +1,1 @@
+ARTÍCULO 53. Cuando una junta médica designada determine qué patologías de anomalías físicas o mentales descubiertas en un miembro de la DNCD, no interfirieren en el desempeño de su servicio, este deberá ser declarado apto para el ascenso, con la consiguiente observación y reserva al respecto.
