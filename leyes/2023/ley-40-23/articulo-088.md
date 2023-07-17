@@ -1,0 +1,1 @@
+ARTÍCULO 88. Designaciones temporales. Ante la ausencia de personal calificado o entrenado para ocupar las plazas requeridas, el presidente de la DNCD podrá designar de forma interina a los encargados en cualquier dependencia que lo considere necesario.
