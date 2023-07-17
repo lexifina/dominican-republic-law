@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto impulsar la conservación y uso sostenible de los recursos naturales y el fomento de las manifestaciones culturales, en beneficio del desarrollo económico y social de la provincia, a través de declarar la provincia San Cristóbal como “Provincia Ecoturística”.
