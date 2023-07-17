@@ -1,0 +1,1 @@
+ARTÍCULO 76. Licencia por paternidad. Durante los primeros tres (3) meses del nacimiento de sus hijos, los agentes de la DNCD (padres) dispondrán de quince (15) días hábiles de permiso, los cuales podrán utilizar de manera consecutiva o parcial.
