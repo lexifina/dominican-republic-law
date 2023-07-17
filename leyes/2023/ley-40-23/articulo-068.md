@@ -1,0 +1,1 @@
+ARTÍCULO 68. Condiciones de concesión de las vacaciones. Las vacaciones serán otorgadas de acuerdo a las necesidades del servicio de forma total o parcial. Cuando se autoricen de forma parcial no podrán ser fraccionadas en más de dos períodos, dentro de un mismo año.

@@ -1,0 +1,1 @@
+ARTÍCULO 92. Transitorio. Los miembros de la DNCD que, al momento de la entrada en vigencia del presente Reglamento, se encuentren laborando en la institución sin provenir de las Fuerzas Armadas o de la Policía Nacional, para ingresar a la carrera de la DNCD, deberán haber cumplido con los requisitos establecidos para tal fin en el presente Reglamento.

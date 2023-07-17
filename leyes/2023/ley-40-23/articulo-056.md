@@ -1,0 +1,1 @@
+ARTÍCULO 56. Prohibición de ascenso sin evaluación. Ningún agente de carrera podrá ascender al grado superior inmediato, sin ser declarado por la junta de evaluación correspondiente, física y mentalmente apto para el desempeño de todas las funciones del servicio establecidas para el mismo.
