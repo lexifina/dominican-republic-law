@@ -1,0 +1,1 @@
+ARTÍCULO 38. La antigüedad de un agente de carrera de la DNCD respecto a otro, se determinará tomando en consideración los criterios siguientes: por la fecha de ascenso al grado que se posee, por antigüedad en el grado anterior, por el tiempo en servicio y por la mayoría de edad.
