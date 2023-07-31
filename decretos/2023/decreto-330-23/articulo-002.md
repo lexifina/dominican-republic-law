@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Teófilo Apolinar Padilla Hilario, titular de la cédula de identidad y electoral núm. 032-0025406-2, por la suma de doscientos ochenta y un mil ciento sesenta pesos dominicanos con 00/100 (RD$281,160.00), el solar municipal núm. 7, manzana municipal núm. 1-C, dentro de la parcela catastral núm. 6-B-34 (parte), del distrito catastral núm. 08, con un área de 140.58 m2, ubicado en el sector Hoya del Caimito, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 6. 2. Al sur, calle. 3. Al este, solar núm. 8. 4. Al oeste, solar municipal núm. 5.
