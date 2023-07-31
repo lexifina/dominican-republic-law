@@ -1,0 +1,7 @@
+ARTÍCULO 2. Miembros del Gabinete de Innovación y Desarrollo Digital. El Gabinete de Innovación y Desarrollo Digital estará integrado por los miembros titulares de los entes y órganos siguientes:
+
+a) Ministerio de la Presidencia (MINPRE), que lo presidirá. b) Ministerio de Educación Superior, Ciencia y Tecnología (MESCYT). c) Ministerio de Hacienda. d) Ministerio de Industria, Comercio y Mipymes (MICM). e) Ministerio de Economía, Planificación y Desarrollo (MEPYD). f) Ministerio de Educación (MINERD). g) Ministerio de Administración Pública (MAP). h) Ministerio de Trabajo. i) Ministerio de Relaciones Exteriores (MIREX). j) Ministerio de la Juventud. k) Ministerio de la Mujer. l) Ministerio Administrativo de la Presidencia (MAPRE). m) Banco Central de la República Dominicana (BCRD). n) Instituto Dominicano de las Telecomunicaciones (INDOTEL). o) Instituto Dominicano para la Calidad (INDOCAL). p) Instituto Nacional de Formación Técnico Profesional (INFOTEP). q) Instituto Tecnológico de las Américas (ITLA). r) Consultoría Jurídica del Poder Ejecutivo (CJPE). s) Consejo Nacional de Competitividad (CNC). t) Centro Nacional de Ciberseguridad (CNCS). u) Oficina Gubernamental de Tecnologías de la Información y Comunicación (OGTIC),
+
+que asumirá la Dirección Ejecutiva del Gabinete de Innovación y Desarrollo Digital.
+
+PÁRRAFO. El Viceministerio de Agenda Digital del Ministerio de la Presidencia asumirá la Coordinación General del Gabinete de Innovación y Desarrollo Digital.
