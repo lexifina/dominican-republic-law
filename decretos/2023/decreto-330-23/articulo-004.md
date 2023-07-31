@@ -1,0 +1,3 @@
+ARTÍCULO 4. Se autoriza al Ayuntamiento del municipio de Moca, provincia Espaillat, a vender a Austria Mercedes Morales Díaz, titular de la cédula de identidad y electoral núm. 054-0019056-6, por la suma de ochenta y cinco mil ochocientos pesos dominicanos con 00/100 (RD$85,800.00), el solar que está dentro de la parcela catastral núm. 1-949 (Parte), D. C. núm. 05, con un área de 171.60 m2, ubicado en el centro del distrito municipal José Contreras, municipio de Moca, provincia Espaillat, con los siguientes colindantes:
+
+1. Al norte, Sr. Lorenzo Sánchez. 2. Al sur, calle Primero de Junio. 3. Al este, calle en proyecto núm. 1. 4. Al oeste, Sr. Juan Antonio Meléndez.
