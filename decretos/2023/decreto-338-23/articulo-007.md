@@ -1,0 +1,5 @@
+ARTÍCULO 7. Disposiciones transitorias. En un plazo máximo de 60 días calendarios, a partir de la publicación del presente decreto, la Presidencia, la Coordinación General y la Dirección Ejecutiva del Gabinete de Innovación y Desarrollo Digital deberán elaborar y proponer su reglamento interno, para aprobación del pleno.
+
+PÁRRAFO I. A partir de la publicación del presente decreto, el Gabinete de Innovación y Desarrollo Digital asumirá las funciones del Gabinete de Transformación Digital y del Gabinete de Innovación estipuladas en sus respectivos decretos de creación o cualquier otra disposición de igual jerarquía.
+
+PÁRRAFO II. Hasta que la Agenda Digital y de Innovación sea aprobada por el Poder Ejecutivo, seguirán vigentes y en plena ejecución, bajo la coordinación del Gabinete de Innovación y Desarrollo Digital, la Agenda Digital 2030, aprobada mediante el Decreto núm. 527-21 del 26 de agosto de 2021, y la Política Nacional de Innovación 2030, aprobada mediante el Decreto núm. 278-22 del 27 de mayo de 2022.
