@@ -1,0 +1,3 @@
+ARTÍCULO 6. Se autoriza al Ayuntamiento del municipio de Neyba, provincia Bahoruco, a vender a Mario Pérez Medina, titular de la cédula de identidad y electoral núm. 0220002356-8, por la suma de dos millones novecientos treinta y cinco mil quinientos pesos dominicanos con 00/100 (RD$2,935,500.00), el solar que está dentro de la manzana catastral núm. 18, solar núm. 9, D. C. núm. 01, con un área de 489.25 m2, ubicado en el centro del municipio de Neyba, provincia Bahoruco, con los siguientes colindantes:
+
+1. Al norte, manzana núm. 18 (resto). 2. Al sur, Av. Apolinar Perdomo. 3. Al este, manzana núm. 18 (resto). 4. Al oeste, calle Duarte.
