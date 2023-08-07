@@ -1,0 +1,1 @@
+Artículo 5.- Responsabilidad del Estado. El Estado fomentará y apoyará actividades de investigación, enseñanza y difusión de la lengua de señas y la integración de intérpretes y guías intérpretes para el acceso a los servicios públicos y económicos de interés general.

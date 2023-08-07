@@ -1,0 +1,1 @@
+Artículo 17.- Registro especial. El Consejo Nacional de Discapacidad (CONADIS) establecerá y llevará un registro especial de intérpretes y guías intérpretes acreditados, el cual estará a disposición de todas las instituciones públicas y privadas.
