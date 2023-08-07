@@ -1,0 +1,1 @@
+Artículo 4.- Supervisión y fiscalización. El Estado y las organizaciones de deportes, públicas y privadas, deberán cumplir con las normas contra dopaje, con la finalidad de preservar la salud de los atletas y acatar las reglas de las disciplinas deportivas para el juego limpio.
