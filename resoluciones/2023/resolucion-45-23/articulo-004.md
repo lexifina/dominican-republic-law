@@ -1,0 +1,1 @@
+Artículo 4.- Reconocimiento. Se reconoce la lengua de señas en la República Dominicana como medio o sistema lingüístico oficial en el territorio nacional para las personas sordas que libremente decidan utilizarla.
