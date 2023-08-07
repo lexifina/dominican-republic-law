@@ -1,0 +1,3 @@
+Artículo 11.- Programas de formación técnica. El Instituto de Formación TécnicoProfesional (INFOTEP) incluirá, dentro de sus cursos de formación, un programa de capacitación y enseñanza de la lengua de señas dirigido especialmente para padres, madres, cónyuges, hermanos y hermanas oyentes de personas sordas, a fin de que puedan disponer de tiempo para aprender la lengua de señas y convivir con la comunidad sorda.
+
+Párrafo.- Los programas de capacitación y aprendizaje de la lengua de señas diseñados por instituciones públicas o privadas deberán ser impartidos por un educador sordo o, en su defecto, por una persona oyente, siempre y cuando se encuentre asistido por una persona sorda.
