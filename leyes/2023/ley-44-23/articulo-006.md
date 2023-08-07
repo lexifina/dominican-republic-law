@@ -1,0 +1,3 @@
+Artículo 6.- Agencia Antidopaje de la República Dominicana. Se crea la Agencia Antidopaje de la República Dominicana (AARD) en el ámbito del deporte, como entidad independiente bajo la dirección del Ministerio de Deportes y Recreación (MIDEREC), responsable del desarrollo y aplicación del programa nacional antidopaje en el territorio de la República Dominicana, cuyo objetivo es combatir el dopaje, de acuerdo con las disposiciones del Código Mundial Antidopaje.
+
+Párrafo.- La AARD aplicará esta ley y su reglamento a todos los deportistas, al personal de apoyo a los deportistas, las federaciones nacionales, entre otras personas que trabajen en el ámbito del deporte en la República Dominicana.
