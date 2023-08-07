@@ -1,0 +1,1 @@
+Artículo 10.- Marco oficial. El Ministerio de Educación (MINERD) y el Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT), deberán utilizar, como referencia, el Diccionario Oficial de Lengua de Señas de la República Dominicana, elaborado por el Consejo Nacional de Discapacidad (CONADIS), el Ministerio de Educación (MINERD) y organizaciones vinculadas o afines.
