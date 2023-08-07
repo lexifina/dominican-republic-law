@@ -1,0 +1,1 @@
+Artículo 13.- Servicios de intérpretes y guías intérpretes. El Estado garantizará y proveerá el servicio de intérpretes y guías intérpretes para que las personas sordas puedan ejercer plenamente los derechos conferidos por la Constitución y las leyes.
