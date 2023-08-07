@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto garantizar la implementación de programas efectivos contra el dopaje en el deporte, de conformidad con la Convención Internacional contra el Dopaje, de la UNESCO, ratificada por el Congreso Nacional, el 6 de septiembre del año 2012.
