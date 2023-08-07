@@ -1,0 +1,1 @@
+Artículo 14.- Facultad para ser intérprete. Están facultados para ejercer como intérpretes y guías intérpretes en la lengua de señas, aquellas personas, nacionales o extranjeras domiciliadas en el país, que estén acreditadas por el Consejo Nacional de Discapacidad (CONADIS), previo el cumplimiento de determinados requisitos académicos.
