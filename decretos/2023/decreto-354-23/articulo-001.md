@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Ministerio de Defensa y sus dependencias a cubrir de los fondos presupuestarios, los viajes, pasajes, hospedajes, boletos aéreos, seguro de viaje y viáticos que sus miembros generen a través de cursos y misiones oficiales, conferencias, seminarios, capacitaciones y entrenamientos en operaciones de inteligencia.
