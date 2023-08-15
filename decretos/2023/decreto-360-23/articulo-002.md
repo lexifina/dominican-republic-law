@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se eleva a la suma de cuarenta mil pesos dominicanos con 00/100 (RD$40,000.00) mensuales, la pensión asignada por el Estado dominicano a Félix de Jesús García, titular de la cédula de identidad y electoral núm. 001-0293729-9.
