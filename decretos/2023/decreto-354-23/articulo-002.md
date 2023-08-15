@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Ministerio de Defensa y sus dependencias quedan excluidos del cumplimiento del artículo 6, del Decreto núm. 6-23, del 16 de enero de 2023, de racionalización de componentes importantes del gasto público por medio de la aplicación y cumplimiento de un conjunto de medidas administrativas.
