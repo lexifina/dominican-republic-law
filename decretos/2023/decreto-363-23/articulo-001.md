@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el artículo 1 del Decreto núm. 553-11, del 7 de septiembre de 2011, para que se lea de la manera siguiente:
+
+Se declara de utilidad pública e interés social, para ser destinadas a los trabajos de construcción del Boulevard Turístico del Este (BTE), en el municipio de Higüey, provincia La Altagracia, la adquisición por parte del Estado dominicano de una porción de terreno con un área superficial de 3,800 m2, ubicada dentro del ámbito de la Parcela núm. 67-B-28-B, del Distrito Catastral núm. 11/3ra., municipio Higüey, provincia La Altagracia, propiedad del señor Michel Basile Yamanis Handras, amparado en el Certificado de Título núm. 2005-327.
