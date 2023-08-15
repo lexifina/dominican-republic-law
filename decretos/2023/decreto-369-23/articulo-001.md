@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición al Reino de España del nacional dominicano Victoriano Lorenzo Arias por motivo de los cargos que se le imputan en la solicitud formal de extradición dictada en su contra por el Juzgado de Primera Instancia e instrucción núm. 6 de Sant Feliu de Llobregat, por los siguientes delitos:
+
+“Tres delitos contra la vida consumados en el seno de un grupo criminal, un delito contra la vida en grado de tentativa en el seno de un grupo criminal, además de delito de tenencia de armas y delito de pertenencia a grupo criminal en relación con un delito contra la salud pública.”
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Victoriano Lorenzo Arias bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por la cuales se dispone su extradición y deberá ser juzgado.
