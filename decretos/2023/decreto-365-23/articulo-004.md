@@ -1,0 +1,1 @@
+ARTÍCULO 4. Plazo. La Comisión para la Reforma y Modernización del Sistema Educativo deberá presentar en un plazo no mayor a los noventa (90) días, contados a partir de la entrada en vigencia del presente decreto, un Plan Sectorial de Reforma y Modernización, que responda a los temas enunciados en el artículo 2 de este decreto.
