@@ -1,0 +1,1 @@
+ARTICULO 1. Se delega al ministro de Administración Pública la atribución para otorgar licencias especiales sin disfrute de sueldo conferida al presidente de la República por el artículo 57. numeral 5, de la Ley núm. 41-08, de Función Pública, y el párrafo III del artículo 74 del Decreto núm. 523-09 que aprueba el Reglamento de Relaciones Laborales en la Administración Pública.

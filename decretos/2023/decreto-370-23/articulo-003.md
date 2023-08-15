@@ -1,0 +1,1 @@
+ARTICULO 3. La delegación dispuesta en el presente decreto tendrá vigencia desde el 26 de noviembre de 2023 y hasta el 20 de mayo de 2024. en consonancia con los plazos dispuestos por las leyes y la Junta Central Electoral para la aceptación de candidaturas y la celebración de elecciones.
