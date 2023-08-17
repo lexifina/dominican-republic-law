@@ -1,0 +1,1 @@
+Artículo 26.- Amnistía de las instituciones del Estado. Se declara una amnistía tributaria en favor de las instituciones del Estado, excluyéndose las empresas públicas o empresas con participación estatal, sobre las deudas fiscales por concepto de retenciones efectuadas y no ingresadas a la Dirección General de Impuestos Internos (DGII).
