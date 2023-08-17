@@ -1,0 +1,1 @@
+Artículo 10.- Periodos fiscales exentos de prescripción. La prescripción de oficio de deudas tributarias dispuesta mediante esta ley, en ningún caso se considera como una amnistía que cierra periodos o ejercicios fiscales no prescritos. Por ende, la DGII, para tales periodos no prescritos, se encuentra habilitada para ejercer sus facultades establecidas en el Código Tributario.
