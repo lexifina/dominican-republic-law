@@ -1,0 +1,1 @@
+Artículo 32.- Excepción. Se dispone una excepción a lo establecido en el párrafo III del artículo 2 de la Ley No.139-11, referente a las bancas de lotería que se hayan acogido al proceso de regularización dentro de lo establecido en el Decreto No.63-22 y la Resolución No.61-22, en lo que respecta a la tasa por emisión de licencia de operación.
