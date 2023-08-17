@@ -1,0 +1,1 @@
+Artículo 11.- Saldos a favor. Los saldos a favor originados en ejercicios y periodos fiscales anteriores al 2015, inclusive, prescribirán de oficio, salvo que el contribuyente presente una fiscalización en curso de dicho saldo. En este caso, el contribuyente podrá solicitar a la DGII su exclusión de la declaratoria de prescripción de oficio.
