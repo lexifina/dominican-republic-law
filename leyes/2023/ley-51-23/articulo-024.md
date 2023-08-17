@@ -1,0 +1,5 @@
+Artículo 24.- Pago de tasa única. El pago de la tasa única del setenta por ciento sobre el impuesto determinado dispuesto en el numeral 1) del artículo 21 de la presente ley, deberá realizarse en el plazo de tres (3) días hábiles a partir de la notificación del acto de acogencia.
+
+Párrafo I.- Los contribuyentes que se acojan a las facilidades de pago establecidas en el numeral 2) del artículo 21 de esta ley, podrán realizar el pago del cien por ciento (100%) del impuesto y hasta la suma equivalente a seis (6) meses de intereses, sin considerar los recargos por mora, en una sola cuota pagadera dentro del plazo de ciento veinte (120) días calendario o podrán fraccionar el pago en hasta cuatro (4) cuotas, iguales, mensuales y consecutivas, o hasta las cuotas disponibles entre la solicitud de acogencia y la vigencia de esta ley, quedando sujeto el acuerdo de pago a los intereses indemnizatorios correspondientes.
+
+Párrafo II.- En caso de incumplimiento de las cuotas de pago establecidas en el párrafo que precede, se aplicarán las sanciones contenidas en el Código Tributario al saldo adeudado.
