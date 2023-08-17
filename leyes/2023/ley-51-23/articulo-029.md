@@ -1,0 +1,1 @@
+Artículo 29.- Desistimiento. A los fines de beneficiarse de la presente amnistía, las entidades estatales indicadas en el artículo 27 de la presente ley deben desistir formalmente ante la Dirección General de Impuestos Internos (DGII) o tribunal de la República de cualquier acción o recurso interpuesto, sea en sede administrativa o jurisdiccional, respecto a estas retenciones.
