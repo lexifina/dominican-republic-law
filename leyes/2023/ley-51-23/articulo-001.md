@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto establecer un tratamiento especial que permita declarar de oficio la prescripción y extinción de las deudas tributarias que cumplan con los requisitos establecidos en esta ley, instaurar un procedimiento abreviado de fiscalización y facilidades de pago de deudas tributarias y amnistiar las deudas tributarias estatales.
