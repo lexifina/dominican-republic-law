@@ -1,0 +1,1 @@
+Artículo 18.- Plazo de pago. Una vez notificada la resolución de determinación por procedimiento especial de fiscalización abreviado, el contribuyente dispondrá de un plazo no mayor de treinta días calendario para realizar el pago.
