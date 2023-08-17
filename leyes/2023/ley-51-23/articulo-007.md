@@ -1,0 +1,3 @@
+Artículo 7.- No invocación. La Dirección General de Impuestos Internos (DGII) deberá declarar prescritas las deudas descritas anteriormente, sin necesidad de invocación o solicitud alguna del contribuyente, siempre que se cumpla con los requisitos establecidos en la presente ley.
+
+Párrafo.- No se tomarán en cuenta las causales de interrupción y suspensión de prescripción para declarar prescritas estas deudas, salvo los casos de fiscalización en curso, recursos que hayan devenido en deudas firmes por sentencia con autoridad de la cosa irrevocablemente juzgada o deudas firmes por la no interposición de recurso alguno en el plazo de ley, y las deudas relacionadas a un proceso penal.
