@@ -1,0 +1,3 @@
+Artículo 31.- Fecha límite para acuerdos de pagos. La Dirección General de Impuestos Internos (DGII) podrá realizar acuerdos de pagos sobre las deudas existentes que pesan sobre los propietarios, físicos o jurídicos de bancas de loterías, a los fines de cumplir con sus obligaciones tributarias, en las condiciones previstas en el artículo 21 de esta ley, hasta el veinte (20) de diciembre de dos mil veintitrés (2023).
+
+Párrafo.- Sin embargo, si estos contribuyentes son susceptibles de beneficiarse del procedimiento de prescripción de oficio, deberán ser tomados en cuenta para la última barrida tecnológica, a los fines de asegurar el cumplimiento del acuerdo de pago suscrito.
