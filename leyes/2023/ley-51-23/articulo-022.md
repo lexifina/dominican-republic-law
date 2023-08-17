@@ -1,0 +1,1 @@
+Artículo 22.- Forma, plazo y opciones para presentar la solicitud. Los interesados en acogerse a las facilidades de pago dispuestas por esta ley podrán hacerlo completando y remitiendo el formulario correspondiente a través de la Oficina Virtual (OFV), o de manera presencial ante la administración local correspondiente, a más tardar el veinte (20) de diciembre de 2023.
