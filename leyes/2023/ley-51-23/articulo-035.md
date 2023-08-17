@@ -1,0 +1,1 @@
+Artículo 35.- Norma General. La Dirección General de Impuestos Internos (DGII) emitirá una Norma General que regule el procedimiento de aplicación de esta ley y de todos los procedimientos en ella establecidos.
