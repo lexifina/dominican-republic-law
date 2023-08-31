@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declaran de emergencia las compras y contrataciones de bienes, servicios y obras para ser utilizadas en las labores de ayuda humanitaria, rescate, construcción y reconstrucción de obras como consecuencia de los daños ocasionados por la explosión e incendios ocurridos la ciudad de San Cristóbal.
