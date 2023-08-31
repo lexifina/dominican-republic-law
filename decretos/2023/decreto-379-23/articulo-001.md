@@ -1,0 +1,1 @@
+ARTÍCULO 1. Creación. Se crea un consejo consultivo bajo la denominación de Gabinete de Lucha contra el Sargazo, con el objetivo de proponer y coordinar la ejecución de las políticas públicas tendentes a revertir los efectos generados por esa macroalga flotante en las playas y costas de la República Dominicana.
