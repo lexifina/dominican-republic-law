@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 34 del Decreto núm. 442-20, del 7 de septiembre de 2020, que designó a Mariel Patricia Vílchez Bournigal, directora jurídica del Ministerio de Relaciones Exteriores, renunciante.
