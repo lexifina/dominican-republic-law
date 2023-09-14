@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se concede la autorización al general Juan Hilario Guzmán Badía, P.N. y al teniente coronel Francisco Manuel Ariza Liberato, P.N., para que puedan usar la Medalla de la Escuela Iberoamericana de Policía (IBERPOL), como reconocimiento por haber participado en el V Curso para Altos Mandos de Policías Iberoamericanas, en la ciudad de Avila, Reino de España.
