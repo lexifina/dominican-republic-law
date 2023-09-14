@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declaran de emergencia las compras y contrataciones de bienes y servicios para ser utilizados en las labores de rescate, construcción y reconstrucción de las obras como consecuencia de los daños ocasionados por la tormenta tropical Franklin en el territorio nacional.
