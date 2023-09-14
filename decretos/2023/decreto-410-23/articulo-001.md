@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se deroga el artículo 3, del Decreto núm. 135-22, del 23 de marzo de 2022, y en consecuencia se declaran pensiones especiales. ARTICULO 2. Se deroga el artículo 4, del Decreto núm. 136-22, del 23 de marzo de 2022. ARTICULO 3. Se deroga el artículo 4, del Decreto núm. 166-22, del 31 de marzo de 2022. ARTICULO 4. Se deroga el artículo 3, del Decreto núm. 711-22, del 29 de noviembre de 2022, y en consecuencia se declaran pensiones especiales. ARTICULO 5. Se deroga el artículo 4, del Decreto núm. 749-22, del 16 de diciembre de 2022. ARTICULO 6. Se deroga el artículo 3, del Decreto núm. 103-23, del 15 de marzo de 2023. ARTICULO 7. Se deroga el artículo 4, del Decreto núm. 105-23, del 15 de marzo de 2023.
+
+- 120 -
