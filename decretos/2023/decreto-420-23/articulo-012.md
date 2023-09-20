@@ -1,0 +1,1 @@
+Artículo 12. Toda modificación en el RNVMR tendrá como requisito el depósito de la matrícula del vehículo, previo a su actualización en el registro, para la emisión de la nueva matrícula con los cambios aplicados.
