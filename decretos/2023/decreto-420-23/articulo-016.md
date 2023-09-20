@@ -1,0 +1,5 @@
+Artículo 16. Vehículo liquidado por sociedades de seguros. Las sociedades de seguros o cualquier interesado deberán informar a la DGII que proceda a eliminar del RNVMR la inscripción de los vehículos de motor y remolques liquidados por accidente, incendio o por cualquier otra causa de destrucción por pérdida total y declarados como chatarras o vehículos inservibles. La declaración de todos los vehículos liquidados durante un mes deberá realizarse dentro de los primeros cinco (5) días del mes siguiente. En caso de incumplimiento, estas sociedades serán multadas conforme lo establece el artículo 183 de la Ley núm. 63-17 y el presente Reglamento.
+
+Párrafo I. Los vehículos de motor y remolques solo podrán ser vendidos por piezas o para ser desmantelados tras ser liquidados y declarados chatarras o vehículos inservibles, de conformidad con las disposiciones legales vigentes. Esta actividad solo la realizarán las personas físicas o jurídicas autorizadas por la DGII.
+
+Párrafo II. La DGII establecerá mediante Norma General los requisitos y procedimientos para que las sociedades aseguradoras puedan liquidar los vehículos de motor y remolques.
