@@ -1,0 +1,3 @@
+Artículo 37. De las contravenciones tributarias. Sin perjuicio de las sanciones establecidas en la Ley núm. 63-17 y atendiendo a lo dispuesto en su artículo 292, al incumplimiento de las obligaciones de pago dispuestas en el presente le corresponde la aplicación de las disposiciones de los artículos 26, 27 y 252 del Código Tributario.
+
+Párrafo. Lo anterior, sin perjuicio a las sanciones dispuestas en el artículo 257 del referido Código Tributario, como consecuencia del incumplimiento de deberes formales establecidos en los artículos 253 y 254, que deben ser cumplidos por los contribuyentes y responsables, así como cualquier otra sanción dispuesta en este, acorde al hecho que la tipifique.
