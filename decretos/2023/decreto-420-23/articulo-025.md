@@ -1,0 +1,1 @@
+Artículo 25. Placas provisionales. La DGII establecerá mediante Norma General las condiciones y requisitos que deben cumplir las personas que se dediquen a la importación y comercialización de vehículos de motor, tales como: los concesionarios, distribuidores y vendedores autorizados.
