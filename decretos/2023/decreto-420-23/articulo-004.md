@@ -1,0 +1,1 @@
+Artículo 4. Registro Nacional de Vehículos de Motor y Remolques (RNVMR). Consiste en la base de datos que está bajo la dependencia y administración de la DGII para el registro de los vehículos de motor y remolques, con la identificación de su propietario, ya sea persona física o jurídica.
