@@ -1,0 +1,1 @@
+Artículo 9. De las alteraciones del color de vehículos de motor y remolques. Los cambios en el color de los vehículos de motor y remolques que están registrados en el RNVMR serán efectuados con la autorización de la DGII; consecuentemente, se realizará la modificación del registro del vehículo luego de realizada la alteración del color.
