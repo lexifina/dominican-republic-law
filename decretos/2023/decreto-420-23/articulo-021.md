@@ -1,0 +1,1 @@
+Artículo 21. Solicitud de las placas. Las personas físicas o jurídicas que soliciten a la DGII las placas según la clasificación dispuesta en el artículo 20 del presente Reglamento, cumplirán con los requisitos dispuestos en la normativa dictada por la DGII para estos fines.
