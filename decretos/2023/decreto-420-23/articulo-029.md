@@ -1,0 +1,1 @@
+Artículo 29. De la licencia. Las personas jurídicas y físicas que deseen dedicarse a la importación y comercialización de vehículos de motor y remolques deben obtener, previo al inicio de sus operaciones, la licencia de concesionario o distribuidor, la cual será emitida por la DGII con vigencia de cinco (5) años y estará sujeta a renovación.
