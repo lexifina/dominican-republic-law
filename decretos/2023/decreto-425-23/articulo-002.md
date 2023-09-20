@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables en todos sus efectos aquellas disposiciones contenidas en el Decreto núm. 56-19, del 7 de febrero de 2019, que no hayan sido modificadas por medio del presente decreto.
