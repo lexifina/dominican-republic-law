@@ -1,0 +1,3 @@
+Artículo 19. De las placas. Los vehículos de motor y remolques, respecto a los cuales se otorgue autorización para circular por la vía pública, llevarán permanentemente las placas alfanuméricas según corresponda, una en la parte delantera y otra en la parte trasera del vehículo, las cuales no podrán estar ocultas, ni ser impedida su visibilidad con objetos de carácter ornamental o de otro tipo, de acuerdo a las disposiciones del artículo 165 de la Ley núm. 63-17.
+
+Párrafo. La DGII y el INTRANT, de manera conjunta, podrán autorizar a ciertos vehículos de motor y remolques a llevar una solo placa en un lugar visible, de acuerdo con la naturaleza del vehículo y previa resolución emitida para estos fines.

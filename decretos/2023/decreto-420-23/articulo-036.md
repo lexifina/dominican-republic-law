@@ -1,0 +1,1 @@
+Artículo 36. De la Sanción. Las violaciones al presente Reglamento serán sancionadas atendiendo a los criterios de gradualidad establecidos en el artículo 285 de la Ley núm. 6317, así como en el Código Tributario, la Ley núm. 155-17, y otras disposiciones legales aplicables.
