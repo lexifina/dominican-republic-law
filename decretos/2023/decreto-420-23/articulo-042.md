@@ -1,0 +1,1 @@
+Artículo 42. Envíese a la Dirección General de Impuestos Internos (DGII), a la Dirección General de Aduanas (DGA) y al Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT), para su conocimiento y ejecución.
