@@ -1,0 +1,3 @@
+ARTICULO 2. Se modifica en su parte capital el artículo 1 del Decreto núm. 170-21, del 16 de marzo de 2021, para que en lo adelante, manteniendo los demás párrafos que lo integran, disponga lo siguiente:
+
+“ARTÍCULO 1. Se crea el Centro de Atención Integral para la Discapacidad (CAID) como un órgano desconcentrado, tanto funcional como territorialmente, adscrito al Ministerio de Educación, con el objetivo de brindar un servicio integral de calidad en la evaluación, diagnóstico y proceso terapéutico de los niños de 0-12 años de edad con trastorno del espectro autista. síndrome de Down y parálisis cerebral, que les permita alcanzar un mayor desarrollo posible de sus potencialidades y lograr su efectiva inserción educativa y social.”
