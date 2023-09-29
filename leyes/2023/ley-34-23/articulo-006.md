@@ -1,0 +1,1 @@
+ARTÍCULO 6. Derogaciones. Queda derogado el artículo 6 del Decreto núm. 170-21, del 16 de marzo de 2021. así como cualquier otra disposición de igual o menor jerarquía que sea contraria al presente decreto.
