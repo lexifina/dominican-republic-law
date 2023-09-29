@@ -1,0 +1,1 @@
+ARTÍCULO 5. Transitorio. El Ministerio de Educación y el Consejo Directivo del CAID creado por el artículo 2 del Decreto núm. 170-21, realizarán las coordinaciones correspondientes para la ejecución de las disposiciones contenidas en este decreto.
