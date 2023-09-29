@@ -1,0 +1,5 @@
+ARTÍCULO 3. Se dispone la creación de una mesa técnica como espacio de coordinación entre los órganos rectores del Sistema Integrado de Administración Financiera del Estado (SIAFE) y sus relacionados, con el objetivo de diseñar e implementar los procesos y procedimientos que operativicen los distintos mecanismos de contratación estratégica, incluyendo las compras conjuntas, en el Sistema Nacional de Compras y Contrataciones Públicas (SNCCP), velando por el estricto cumplimiento del conjunto de principios, normas, sistemas, órganos, procesos e interoperabilidad del SIAFE. Esta mesa técnica estará conformada por las siguientes instituciones públicas:
+
+1. Ministerio de Hacienda. 2. Dirección General de Presupuesto (DIGEPRES). 3. Dirección General de Contabilidad Gubernamental (DIGECOG). 4. Contraloría General de la República (CGR). 5. Dirección de Ética e Integridad Gubernamental (DIGEIG). 6. Dirección General de Contrataciones Públicas (DGCP). 7. Tesorería Nacional. 8. Otras instituciones que pudieran tener vinculación con esta iniciativa.
+
+Párrafo. La Dirección General de Contrataciones Públicas tendrá a su cargo la coordinación y secretaría de la mesa técnica.
