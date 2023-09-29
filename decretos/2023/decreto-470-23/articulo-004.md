@@ -1,0 +1,3 @@
+ARTÍCULO 4 . Se deberá priorizar el mecanismo de compras conjuntas, bajo la coordinación de la Dirección General de Contrataciones Públicas, para la adquisición de bienes, servicios y obras por parte de los entes y órganos de la Administración Pública.
+
+Párrafo. Dentro del marco de las compras conjuntas, se dará preferencia: en materia de bienes muebles, a los equipos de tecnología, mobiliarios y equipos, vehículos y equipo de transporte; en materiales y suministros, al material gastable, combustibles, productos medicinales y suministros médicos; entre otros bienes y servicios que sean propuestos por la Dirección General de Contrataciones Públicas.
