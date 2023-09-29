@@ -1,0 +1,1 @@
+ARTICULO 1. Transferencia del Centro de Atención Integral para la Discapacidad (CAID). Se dispone la transferencia del Centro de Atención Integral para la Discapacidad (CAID) al Ministerio de Educación.
