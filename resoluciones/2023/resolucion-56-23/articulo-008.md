@@ -1,0 +1,1 @@
+Artículo 8.- Solicitud. Toda empresa operadora nacional dedicada al transporte aéreo comercial nacional o internacional, que desee recibir los beneficios de los incentivos fiscales contenidos en esta ley, deberá realizar una solicitud dirigida a la Junta de Aviación Civil.
