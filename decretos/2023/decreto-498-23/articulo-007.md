@@ -1,0 +1,1 @@
+ARTICULO 7. Seguimiento de la Estrategia Nacional de Inteligencia Artificial (ENIA). El Gabinete de Innovación y Desarrollo Digital desarrollará una metodología de seguimiento de los avances de la Estrategia Nacional de Inteligencia Artificial (ENIA) y de monitoreo de sus proyectos.
