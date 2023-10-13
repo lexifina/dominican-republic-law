@@ -1,0 +1,1 @@
+ARTICULO 4. Articulación con otros poderes del Estado. El Gabinete de Innovación y Desarrollo Digital invitará a los demás poderes del Estado y órganos constitucionales a sumar sus iniciativas de innovación y transformación digital a la Estrategia Nacional de Inteligencia Artificial, con el propósito de coordinar con estos las acciones que entiendan pertinentes.
