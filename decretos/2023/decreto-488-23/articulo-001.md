@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al coronel paracaidista Ulises Vianney Guzmán Reyes, FARD, para que pueda aceptar y usar “La Medalla por Servicios Meritorios a la Defensa”, condecoración otorgada por las Fuerzas Armadas de los Estados Unidos de América.
