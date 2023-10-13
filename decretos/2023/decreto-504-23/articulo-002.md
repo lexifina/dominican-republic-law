@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se eleva a la suma de treinta y cinco mil pesos dominicanos con 00/100 (RD$35,000.00) mensuales la pensión asignada por el Estado dominicano a la señora Dianela Hernández Quezada, titular de la cédula de identidad y electoral núm. 001-1208528-7.
