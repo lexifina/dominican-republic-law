@@ -1,0 +1,1 @@
+ARTICULO 9. Coordinación de proyectos de inteligencia artificial. Todas las entidades del Poder Ejecutivo deberán coordinar sus iniciativas y proyectos de inteligencia artificial con el Gabinete de Innovación y Desarrollo Digital, procurando su alineación estratégica, técnica y operativa con la Estrategia Nacional de Inteligencia Artificial (ENIA).
