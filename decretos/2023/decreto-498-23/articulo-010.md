@@ -1,0 +1,3 @@
+ARTÍCULO 10. Inclusión de la inteligencia artificial en los instrumentos de planificación. Todas las entidades del Poder Ejecutivo deberán incorporar en sus planes plurianuales, estratégicos y operativos, bajo las directrices del Ministerio de Economía, Planificación y Desarrollo (MEPyD), sus programas, proyectos e iniciativas de inteligencia artificial, como forma de asegurar su financiamiento y oportuna ejecución.
+
+PARRAFO. La Dirección Ejecutiva del Gabinete de Innovación y Desarrollo Digital deberá apoyar a las entidades del Poder Ejecutivo en la formulación, ejecución y evaluación de los programas, proyectos e iniciativas contemplados en la Estrategia Nacional de Inteligencia Artificial (ENIA).
