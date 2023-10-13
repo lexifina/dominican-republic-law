@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el numeral 4 del artículo 2 del Decreto núm. 451-22, del 16 de agosto de 2022, que aumentó la pensión asignada por el Estado dominicano a la señora Milagro García, titular de la cédula de identidad y electoral núm. 001-0419149-9.
