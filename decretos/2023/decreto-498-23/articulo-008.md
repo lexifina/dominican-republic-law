@@ -1,0 +1,1 @@
+ARTÍCULO 8. Actualización de la Estrategia Nacional de Inteligencia Artificial (ENIA). El Gabinete de innovación y Desarrollo Digital podrá actualizar anualmente el contenido de la Estrategia Nacional de Inteligencia Artificial (ENIA), ajustando los objetivos, líneas de acción y metas que hayan sufrido algún cambio durante ese tiempo.
