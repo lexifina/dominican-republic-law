@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al coronel paracaidista Ulises Vianney Guzmán Reyes, FARD, para que pueda aceptar y usar la “Medalla Especial y el Cintillo de la Junta Interamericana de Defensa, con grado de Distinción de una Estrella Dorada”, condecoración otorgada por la Organización de los Estados Americanos, Junta Interamericana de Defensa.
