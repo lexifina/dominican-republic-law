@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se eleva a la suma de treinta mil pesos dominicanos con 00/100 (RD$30,000.00) mensuales la pensión asignada por el Estado dominicano a la señora Milagro García, titular de la cédula de identidad y electoral núm. 001-0419149-9.
