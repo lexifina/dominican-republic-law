@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el numeral 6 del artículo 2 del Decreto núm. 12-23, del 20 de enero de 2023, que aumentó la pensión asignada por el Estado dominicano a la señora Dianela Hernández Quezada, titular de la cédula de identidad y electoral núm. 001-1208528-7.
