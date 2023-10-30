@@ -1,0 +1,3 @@
+Artículo 86.- Conductas indebidas por omisión. El servidor o funcionario público que omita, retarde, rehúse o deniegue un acto propio de sus funciones, o incurra en desacato de una decisión judicial, emitida en el marco de esta ley será sancionado con tres a cinco años de prisión, multa de cincuenta a cuatrocientos salarios mínimos del sector público, e inhabilitación por cinco años para el ejercicio de derechos y funciones públicas.
+
+Párrafo.- Sin perjuicio de la responsabilidad penal establecida en este artículo, el servidor o funcionario público será responsable por los daños y perjuicios que su conducta genere.
