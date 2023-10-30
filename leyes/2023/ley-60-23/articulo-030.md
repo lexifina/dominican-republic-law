@@ -1,0 +1,1 @@
+Artículo 30.- Flora y fauna. Cuando los bienes incautados o secuestrados consistan en flora y fauna, podrán ser entregados en custodia por el director(a) ejecutivo(a) del INCABIDE, al Ministerio de Medio Ambiente y Recursos Naturales, a zoológicos o a instituciones similares del Estado.
