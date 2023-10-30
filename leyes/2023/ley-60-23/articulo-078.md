@@ -1,0 +1,1 @@
+Artículo 78.- Suspensión de los procedimientos. Todo tribunal competente debe suspender todos los procedimientos de vías de ejecución que tengan como objeto los bienes incautados, secuestrados o abandonados en un proceso penal, hasta tanto intervenga una sentencia definitiva.
