@@ -1,0 +1,1 @@
+Articulo 8.- Decomiso. Cuando una persona sea condenada por la comisión de abigeato o abigeato agravado, el tribunal ordenará que los vehículos, instrumentos, valores producto de la compra o la venta, inmuebles o cualquier otro bien relacionado con la infracción, sean decomisados sin perjuicio de los derechos de terceros de buena fe.
