@@ -1,0 +1,3 @@
+Articulo 7.- Otras sanciones y reparación de daños y perjuicios. En adición a las penas ya indicadas, el o los autores de abigeato serán sancionados a la devolución o al pago al propietario del valor en el mercado del ganado o animales sustraídos, así como al pago de reparación de cercas, linderos o cualquier otro medio de resguardo del ganado que haya resultado destruido o dañado como consecuencia de la comisión de la infracción.
+
+Párrafo.- Si el infractor de abigeato y abigeato agravado comete cualquier tipo de maltrato al ganado, en adición a las penas establecidas por la presente ley, será sancionado con las penas previstas en la Ley No. 248-12, del 9 de agosto de 2012, sobre Protección Animal y Tenencia Responsable.
