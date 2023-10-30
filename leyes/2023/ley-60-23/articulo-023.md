@@ -1,0 +1,7 @@
+Artículo 23.- Registro y anotación. Cuando el INCABIDE reciba para su administración un bien incautado o secuestrado de aquellos que se encuentren sujetos o sometidos a un sistema registral, deberá velar y asegurarse que la resolución judicial que ordenó la medida sobre el respectivo bien haya sido previamente anotada en el respectivo registro del órgano correspondiente. Si al recibir el bien, apareciere que la medida no fue anotada previamente, el INCABIDE librará oficio al registro público respectivo comunicando la resolución judicial a fin de que esta sea anotada.
+
+Párrafo I.- La inmovilización y el impedimento del poder de disposición del bien incautado o secuestrado se mantendrá hasta que la autoridad competente resuelva en forma definitiva y ordene cancelar dicha anotación o se disponga el decomiso o extinción del bien, teniendo prevalencia registral sobre cualquier asiento de presentación e inscripción que recaiga sobre el bien, y estarán exentas de cualquier arancel, timbre, tasa, canon, carga o cualquier forma de contribución.
+
+Párrafo II.- En el caso que dicho asiento e inscripción afecte derechos de terceros de buena fe exentos de culpa, estos podrán ventilar sus derechos en un proceso judicial.
+
+Párrafo III.- El INCABIDE deberá velar por que la respectiva inscripción o anotación haya sido realizada o se comunique a las entidades supervisoras o reguladoras que correspondan según el bien de que se trate.
