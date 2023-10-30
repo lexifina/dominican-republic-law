@@ -1,0 +1,1 @@
+Artículo 91.- Supresión de la OCABID. A partir de la entrada en funcionamiento del Instituto Nacional de Custodia y Administración de Bienes Incautados, Decomisados, y en Extinción de Dominio (INCABIDE), queda suprimida la Oficina de Custodia y Administración de Bienes Incautados y Decomisados (OCABID).
