@@ -1,0 +1,1 @@
+Artículo 93.- Transferencia de fondos. A partir de la entrada en vigencia de esta ley, los fondos, bienes, activos y pasivos de la Oficina de Custodia y Administración de Bienes Incautados y Decomisados (OCABID), se transferirán al Instituto Nacional de Custodia y Administración de Bienes Incautados, Decomisados y en Extinción de Dominio (INCABIDE).
