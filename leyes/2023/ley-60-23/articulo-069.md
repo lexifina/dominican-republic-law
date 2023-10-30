@@ -1,0 +1,1 @@
+Artículo 69.- Potestad de venta anticipada. El INCABIDE tendrá la potestad de vender, de manera anticipada, los bienes incautados, secuestrados o abandonados en un proceso penal, según las disposiciones establecida en esta ley y las establecidas por el artículo 51 de la Ley No.340-22, del 28 de julio del 2022, que regula el Proceso de Extinción de Dominio de Bienes Ilícitos.
