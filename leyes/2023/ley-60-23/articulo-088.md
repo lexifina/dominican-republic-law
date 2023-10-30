@@ -1,0 +1,1 @@
+Artículo 88.- Información privilegiada. Quienes entreguen, soliciten o hagan uso de información privilegiada o reservada para beneficiarse de ella, o para terceros, en los procesos de venta, serán sancionados con la misma pena que la indicada en el artículo 85 de esta ley.
