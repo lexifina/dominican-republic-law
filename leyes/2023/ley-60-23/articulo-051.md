@@ -1,0 +1,1 @@
+Artículo 51.- Convocatoria y aviso. El INCABIDE deberá publicar en un diario de circulación nacional y en su portal electrónico institucional toda la información detallada y completa vinculada al respectivo proceso de venta y sus modificaciones, incluyendo el pliego de condiciones y todo otro antecedente o documento que sea necesario.
