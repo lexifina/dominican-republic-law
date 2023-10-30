@@ -1,0 +1,7 @@
+Artículo 83.- Transparencia y publicidad. Sin perjuicio de los deberes de transparencia y publicidad que esta ley le atribuye al INCABIDE en lo relacionado a la publicación de inventarios de bienes sujetos a administración, en adición, el INCABIDE deberá detallar y emitir informes cada seis meses en su portal electrónico, acerca de la forma en la que se ha administrado el FEBIDE, conteniendo entre otros, el listado de bienes que le dieron origen y los pagos realizados.
+
+Párrafo I.- El INCABIDE deberá realizar, directamente o por intermedio de terceras entidades públicas o privadas, auditorias anuales, a los fondos y bienes que componen el FEBIDE y el INCABIDE.
+
+Párrafo II.- Cada una de las entidades receptoras de bienes que hayan sido distribuidos según lo dispuesto por el artículo 82, numeral 2), deberán reportar, de manera semestral, a través de su portal o página web, las cantidades recibidas, señalando el uso específico que se le dio, informando montos, unidades y actividades vinculadas.
+
+Párrafo III.- Los fondos que se paguen y distribuyan en los términos indicados en el artículo 82 numerales 1) y 2), podrán ser auditados en cualquier momento tanto por el INCABIDE como por los entes estatales con competencia para auditar fondos públicos y una vez entregados los fondos, la forma de gasto, a su vez, se sujetará a las normas específicas que regulan la actividad del receptor de los mismos.

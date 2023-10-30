@@ -1,0 +1,1 @@
+Artículo 31.- Obras de arte o históricas. Cuando los bienes incautados o secuestrados consistan en obras de arte, arqueológicas o históricas, podrán ser entregados en custodia por el director(a) ejecutivo(a) del INCABIDE al Ministerio de Cultura de la República Dominicana, museos, centros o instituciones culturales públicas.
