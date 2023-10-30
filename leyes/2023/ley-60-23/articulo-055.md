@@ -1,0 +1,1 @@
+Artículo 55.- Transferencia del bien libre de gravámenes, limitaciones u oposiciones. En los procesos de venta y entrega del INCABIDE, el acto adjudicatorio del bien, lote o a un tercero, generará el efecto legal de transferir la propiedad del bien libre de gravámenes, limitaciones u oposiciones de cualquier clase que pudieran limitar el ejercicio del derecho de propiedad.
