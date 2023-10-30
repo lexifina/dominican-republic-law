@@ -1,0 +1,1 @@
+Articulo 9.- Derogaciones. La presente ley deroga expresamente el párrafo I del artículo 388 del Código Penal de la República Dominicana, modificado por las leyes No.597, del 1.° de febrero de 1965, y No. 46-99, del 20 de mayo de 1999; así como de cualquier otra ley que le sea contraria.
