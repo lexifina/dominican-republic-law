@@ -1,0 +1,1 @@
+Artículo 57.- Formalización de registro de oferentes. Sin perjuicio de las reglas específicas por tipo de venta o las que se contengan en el pliego de condiciones, el registro del oferente se formaliza con el depósito de la documentación señalada en el artículo 50 de esta ley, la cual deberá estar escrita en idioma español, sin correcciones ni tachaduras.
