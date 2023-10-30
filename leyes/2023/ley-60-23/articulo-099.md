@@ -1,0 +1,3 @@
+Artículo 99.- Cuidado y conservación. Todos aquellos bienes en poder o bajo administración, custodia, uso, tenencia o responsabilidad de una entidad pública o privada, persona jurídica o física, y que, con el mérito de lo dispuesto en esta ley, deban ser entregados o traspasados al Instituto Nacional Custodia y Administración de Bienes Incautados, Decomisados y en Extinción de Dominio (INCABIDE), deberán custodiarse y cuidarse por aquellas en términos tales que el traspaso resulte posible, eficiente y sin daño o perjuicio alguno al respectivo bien.
+
+Párrafo.- El incumplimiento de lo establecido en este artículo, será sancionado con las penas indicadas en el artículo 87 de esta ley.
