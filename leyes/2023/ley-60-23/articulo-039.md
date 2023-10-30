@@ -1,0 +1,5 @@
+Artículo 39.- Depositarios, administradores, interventores y terceros especializados. El INCABIDE deberá considerar, de manera principal, la contratación de entidades públicas o privadas especializadas, o personas físicas dedicadas o con conocimientos específicos sobre administración de activos u operación del respectivo bien.
+
+Párrafo I.- Para la contratación de las entidades especializadas, tanto públicas como privadas, así como las personas físicas, el INCABIDE deberá contratar o designar depositarios, administradores, interventores o terceros especializados, sean personas físicas o jurídicas, quienes tendrán las facultades y obligaciones que se les otorguen mediante contrato para realizar todos los actos para los cuales han sido contratados.
+
+Párrafo II.- Los pagos de sueldos y honorarios de los depositarios, administradores, interventores o terceros especializados, se realizarán con cargo a los ingresos que generen los bienes bajo su control o encargo, que debe quedar debidamente acreditados y registrados.
