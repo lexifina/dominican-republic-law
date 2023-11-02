@@ -1,0 +1,1 @@
+Artículo 9. De los garantes de la carrera. El ministro o la ministra de Educación, el ministro o la ministra de Administración Pública, la Junta de Directores y el Consejo Académico del ISFODOSU serán los garantes del desarrollo de la Carrera Profesoral, a través de los mecanismos establecidos en las leyes que rigen la materia y sus reglamentos de aplicación.
