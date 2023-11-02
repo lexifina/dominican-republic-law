@@ -1,0 +1,1 @@
+Artículo 26. Del escalafón profesoral. El Escalafón Profesoral es la clasificación de las profesoras y profesores de la Carrera Profesoral de acuerdo con sus categorías, establecidas en el presente reglamento de Carrera Profesoral y conforme al Estatuto Orgánico del Instituto Superior de Formación Docente Salomé Ureña.
