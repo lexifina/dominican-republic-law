@@ -1,0 +1,1 @@
+Artículo 56. De los méritos para la promoción de categoría jerárquica. Los méritos para la promoción de categoría jerárquica se han enunciado en el CAPÍTULO IV anterior al describir plenamente cada categoría de la jerarquía que son explicitados en indicadores con sus respectivas valoraciones en el Manual para la Gestión del Profesorado.
