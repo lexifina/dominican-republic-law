@@ -1,0 +1,3 @@
+Artículo 53. Del Registro de los profesores de carrera. Es el listado o registro oficial en el que se inscriben y clasifican conforme a su categoría jerárquica las profesoras y profesores de la Carrera Profesoral. Deberá ser revisado y actualizado cada dos años por la Unidad de Gestión del Profesorado y la Dirección de Recursos Humanos, previa validación por el Comité de Carrera, refrendado por el Consejo Académico y publicado en formato digital y en la página web del ISFODOSU, distribuido a todas las profesoras y profesores de la Carrera Profesoral y remitido al Ministerio de Administración Pública.
+
+CAPÍTULO VIII. DE LA PROMOCIÓN DE CATEGORÍA JERÁRQUICA

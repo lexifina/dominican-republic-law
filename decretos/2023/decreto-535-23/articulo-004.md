@@ -1,0 +1,1 @@
+Artículo 4. De la Carrera Profesoral. La Carrera Profesoral es una carrera especial regida por los términos del Estatuto Orgánico del Instituto Superior de Formación Docente Salomé Ureña, ISFODOSU, Decreto núm. 272-16, del 3 de octubre del 2016, por el presente reglamento y en el marco de la Ley de Función Pública.
