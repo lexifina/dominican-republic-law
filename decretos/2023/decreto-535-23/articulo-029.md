@@ -1,0 +1,1 @@
+Artículo 29. Del profesor adscrito o profesora adscrita. El profesor adscrito o profesora adscrita es el profesor o la profesora de carrera con nivel de maestría en su área disciplinar, que realiza docencia destacada sustentada por la competencia necesaria para conducir procesos docentes y de investigación de calidad. Además, participa en actividades y proyectos de extensión.

@@ -1,0 +1,1 @@
+Artículo 42. Del desempeño insatisfactorio en el período de prueba. Es insatisfactorio el desempeño de una profesora o profesor durante el período de prueba, cuando obtuviere una calificación inferior a 75 puntos.
