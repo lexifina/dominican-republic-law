@@ -1,0 +1,1 @@
+Artículo 79. De los deberes de las profesoras y los profesores de la carrera. Son deberes de las profesoras y los profesores de la Carrera Profesoral los establecidos en el Reglamento de Profesores del Instituto, en la Ley de Función Pública y sus reglamentos de aplicación y en el Código de Ética del ISFODOSU.

@@ -1,0 +1,3 @@
+Artículo 76. Del profesorado de carrera y los cargos de Administración Académica. Las profesoras o profesores de Carrera Profesoral podrán postularse para ocupar cargos directivos de la Administración Académica dentro del ISFODOSU, previa notificación a las instancias correspondientes. En este caso, la designación señalará primero su categoría en la jerarquía profesoral y luego el cargo académico para el cual está siendo designada o designado.
+
+PÁRRAFO: Cuando la profesora o profesor de Carrera haya concluido él o los períodos en sus funciones de administración académica regresará a sus funciones profesorales con su correspondiente categoría en la jerarquía profesoral.
