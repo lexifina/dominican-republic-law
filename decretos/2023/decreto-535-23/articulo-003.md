@@ -1,0 +1,5 @@
+Artículo 3. De los valores y principios fundamentales. El Instituto Superior de Formación Docente Salomé Ureña es un órgano desconcentrado del Ministerio de Educación (MINERD), con autonomía presupuestaria y de gestión académica y administrativa, que integra un sistema formado por recintos, los cuales se rigen por el mismo estatuto y los mismos reglamentos, atendiendo a las necesidades nacionales y de la región en donde están ubicados. La Carrera Profesoral se fundamenta en los valores explicitados en el Estatuto Orgánico del Instituto Superior de Formación Docente Salomé Ureña, ISFODOSU, de los cuales se enfatiza la calidad, la relevancia y la pertinencia en el trabajo intelectual y en el rigor en el quehacer académico; el pluralismo en el campo ideológico, político, religioso y étnico; el respeto a la dignidad y los derechos del ser humano en todas sus dimensiones; la libertad académica de investigación, de expresión, difusión y defensa del pensamiento y las creencias de las personas.
+
+- 123 -
+
+CAPÍTULO II. DE LA CARRERA PROFESORAL, RÉGIMEN, ÁMBITO DE APLICACIÓN Y OBJETIVOS

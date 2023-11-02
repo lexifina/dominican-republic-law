@@ -1,0 +1,1 @@
+Artículo 22. El o la responsable de la Unidad de Gestión del Profesorado. El o la responsable de la Unidad de Gestión del Profesorado es la profesora o el profesor de carrera responsable de la administración y ejecución del régimen de Carrera, Desarrollo y Evaluación Profesoral.
