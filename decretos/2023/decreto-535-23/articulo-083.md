@@ -1,0 +1,1 @@
+Artículo 83. De la vigencia del presente reglamento. El presente reglamento de la Carrera Profesoral rige a partir de la fecha de su aprobación y deja sin efecto, cualquier otra norma de carácter reglamentaria que le sea contraria.

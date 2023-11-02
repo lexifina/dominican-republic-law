@@ -1,0 +1,1 @@
+Artículo 59. De la compensación en las categorías jerárquicas. A cada categoría de la jerarquía profesoral le corresponden condiciones de compensación, de conformidad con las normas y procedimientos definidas a tal efecto.
