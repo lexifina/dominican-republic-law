@@ -1,0 +1,1 @@
+Artículo 10. De la condición de profesor y profesora de carrera. Tienen condición de Profesora o Profesor de la Carrera Profesoral, la y el que en lo sucesivo ingrese a la Carrera Profesoral por Concurso de Libre Competición, de acuerdo con lo establecido en el presente reglamento.
