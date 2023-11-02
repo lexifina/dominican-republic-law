@@ -1,0 +1,1 @@
+Artículo 84. De los manuales y normas de procedimientos. Se emitirán cuantos manuales y normas de procedimientos se consideren necesarios para complementar las disposiciones y regulaciones de este Reglamento de Carrera Profesoral.
