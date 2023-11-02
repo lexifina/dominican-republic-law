@@ -1,0 +1,3 @@
+Artículo 34. De la postulación para ingreso a las diferentes categorías de la carrera profesoral. El ingreso a la Carrera Profesoral de manera regular se realizará a través de la primera categoría: Adscrito.
+
+PÁRRAFO. De forma excepcional, previa aprobación de la Junta de Directores, el ISFODOSU podrá hacer convocatorias para el ingreso de nuevos docentes a Carrera Profesoral directamente en las categorías jerárquicas de adjunto y asociado. En estos casos, para el ingreso a estas categorías no se aplicarán los criterios de tiempo requerido en la categoría anterior y evaluaciones anuales de desempeño.
