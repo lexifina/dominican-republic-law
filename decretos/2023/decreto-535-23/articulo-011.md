@@ -1,0 +1,5 @@
+Artículo 11. De la estabilidad. Las profesoras y profesores de la Carrera Profesoral gozarán de estabilidad y no podrán ser llevadas o llevados a una categoría jerárquica inferior a la que ostentan, conforme a las disposiciones del presente reglamento. Las profesoras y profesores de carrera profesoral podrán ser suspendidas o suspendidos, desvinculadas o desvinculados de la carrera en los casos previstos en el presente reglamento y en sus normas complementarias relativas a la función pública, en cada caso, por aprobación de la Rectoría y cumplimiento de los procedimientos administrativos correspondientes.
+
+PÁRRAFO. La estabilidad de las profesoras y profesores de la Carrera Profesoral estará condicionada al buen desempeño de los servidores y al cumplimiento del régimen ético y disciplinario. En caso de que los derechos a esta estabilidad fuesen vulnerados, la afectada o el afectado podrá interponer los recursos previstos en la Ley de Función Pública, en la forma y plazos establecidos.
+
+CAPÍTULO III. DE LOS ÓRGANOS E INSTANCIAS RESPONSABLES DE LA CARRERA PROFESORAL Y SUS FUNCIONES
