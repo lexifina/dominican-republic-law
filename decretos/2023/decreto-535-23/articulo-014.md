@@ -1,0 +1,3 @@
+Artículo 14. De la Rectoría. La Rectoría es la instancia de dirección ejecutiva y articulación de toda la institución, en ejercicio de las atribuciones que le son conferidas por el Estatuto Orgánico, incluyendo la unidad de mando en el ámbito administrativo y financiero y la dirección general de las actividades académicas en todos los recintos, de modo que se preserve, mantenga y desarrolle la unidad e identidad institucional. Es la instancia que presentará a la Junta de Directores, para su ratificación, la selección del profesorado para ser incorporado a la Carrera Profesoral, sobre la base de las propuestas aprobadas por el Consejo Académico.
+
+SECCIÓN III. DEL CONSEJO ACADÉMICO
