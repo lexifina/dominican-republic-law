@@ -1,0 +1,1 @@
+Artículo 80. De las faltas. Se considerarán faltas en el desempeño de las profesoras y profesores de la Carrera Profesoral, las establecidas en el Reglamento de Profesores del instituto y en la Ley de Función Pública y sus reglamentos de aplicación.
