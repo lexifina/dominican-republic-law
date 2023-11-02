@@ -1,0 +1,1 @@
+Artículo 6. Del Ámbito de Aplicación del reglamento. Las disposiciones del presente reglamento rigen para todo el personal que ingrese a un cargo perteneciente a la Carrera Profesoral, de conformidad con el Estatuto Orgánico del Instituto Superior de Formación Docente Salomé Ureña y en el marco de la Ley núm. 139-01, de Educación Superior Ciencia y Tecnología.
