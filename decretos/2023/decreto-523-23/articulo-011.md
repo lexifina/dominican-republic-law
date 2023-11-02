@@ -1,0 +1,3 @@
+ARTÍCULO 11. De las transacciones económicas de energía reactiva y regulación de tensión. Se modifica el artículo 371 del Reglamento de Aplicación de la Ley General de Electricidad núm. 125-01, emitido mediante el Decreto núm. 555-02, del 19 de julio de 2002, y sus modificaciones, para que en lo adelante se lea como sigue:
+
+Artículo 371. El Organismo Coordinador (OC) realizará mensualmente las transacciones económicas de energía reactiva y regulación de tensión, entre Agentes del Mercado Eléctrico Mayorista (Agentes del MEM) de acuerdo con el procedimiento de valorización de la energía reactiva y compensación por regulación de tensión establecido por la Superintendencia de Electricidad (SIE) mediante resolución.

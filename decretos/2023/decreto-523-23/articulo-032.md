@@ -1,0 +1,3 @@
+ARTÍCULO 32. De la calidad de la regulación de frecuencia. Se modifica el artículo 405 del Reglamento de Aplicación de la Ley General de Electricidad núm. 125-01, emitido mediante el Decreto núm. 555-02, del 19 de julio de 2002, y sus modificaciones, para que en lo adelante se lea como sigue:
+
+Artículo 405. Calidad de la Regulación de Frecuencia en el Sistema Eléctrico Nacional Interconectado (SENI). El Organismo Coordinador (OC) determinará la calidad de la regulación de la frecuencia, considerando los indicadores de calidad de la frecuencia establecidos por la Superintendencia de Electricidad (SIE) mediante resolución.
