@@ -1,0 +1,1 @@
+ARTÍCULO 2. En virtud de lo establecido en el párrafo I del artículo 23 de la Ley núm. 147-02, sobre Gestión de Riesgos, mientras no se haya declarado que la situación ha vuelto a la normalidad, el Poder Ejecutivo podrá modificar la calificación dada a la declaración dispuesta en el artículo 1 del presente decreto.
