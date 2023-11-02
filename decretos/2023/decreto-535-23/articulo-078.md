@@ -1,0 +1,1 @@
+Artículo 78. Del régimen ético y disciplinario de las profesoras y los profesores de la Carrera Profesoral. El Régimen Ético y Disciplinario estará regido por las normativas establecidas en el Reglamento de Profesores del instituto, en la Ley de Función Pública y por las disposiciones que más adelante se indican en el presente capítulo.
