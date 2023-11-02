@@ -1,0 +1,1 @@
+ARTÍCULO 36. Transitorio. En un plazo de treinta (30) días, luego de la publicación del presente decreto, el Ministerio de Energía y Minas aprobará y pondrá en ejecución un plan de acción que permita dictar y verificar la normativa complementaria a que se refiere el artículo 34.
