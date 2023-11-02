@@ -1,0 +1,3 @@
+Artículo 5. Del Régimen de la Carrera Profesoral. El Régimen de la Carrera Profesoral está constituido por las normas, procedimientos y estructuras que garantizan su funcionamiento y operatividad, y que para el efecto están previstas en el Estatuto Orgánico del Instituto Superior de Formación Docente Salomé Ureña, ISFODOSU, y en el presente reglamento. Además, se regirá y orientará de manera supletoria, por las disposiciones, principios y bases de la Carrera Administrativa General establecidas en la Ley de Función Pública y en sus reglamentos de aplicación.
+
+PÁRRAFO: El Régimen Ético y Disciplinario del Personal de la Carrera Profesoral del ISFODOSU, está regulado por las normativas establecidas en el Código de Ética del ISFODOSU y en la Ley de Función Pública.
