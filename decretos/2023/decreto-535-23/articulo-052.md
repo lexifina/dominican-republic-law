@@ -1,0 +1,1 @@
+Artículo 52. De los Expedientes de cada profesora o profesor. La Unidad de Gestión del Profesorado y la Dirección de Recursos Humanos mantendrán organizados y actualizados los expedientes de las profesoras y profesores de la Carrera Profesoral, tanto de forma física, como digital.
