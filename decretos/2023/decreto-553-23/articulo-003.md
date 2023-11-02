@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Ministerio de Salud Pública y Asistencia Social (MISPAS). el Servicio Nacional de Salud (SNS) y el Programa de Medicamentos Esenciales y Central de Apoyo Logístico (PROMESE/CAL) quedan facultados para la aplicación de las medidas derivadas en virtud de la declaración dispuesta en el artículo 1 del presente decreto.
