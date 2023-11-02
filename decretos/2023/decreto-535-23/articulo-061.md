@@ -1,0 +1,3 @@
+Artículo 61. De las evaluaciones para promoción de categoría. Cada profesora o profesor perteneciente a la Carrera Profesoral será evaluado para determinar la proyección de promoción y permanencia en la Carrera Profesoral, teniendo en cuenta los factores e indicadores señalados en el Manual para la Gestión del Profesorado y en el presente reglamento. El evaluado tendrá derecho a los recursos de revisión contemplados en el manual.
+
+PÁRRAFO. El Manual señalado en el presente artículo será elaborado por la Unidad de Gestión del Profesorado y aprobado por el Comité de Carrera y por el Consejo Académico con la autorización del Ministerio de Administración Pública.
