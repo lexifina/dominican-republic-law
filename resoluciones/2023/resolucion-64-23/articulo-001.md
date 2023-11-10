@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto fomentar las actividades turísticas y velar por la conservación y uso sostenible de los recursos naturales, en beneficio del desarrollo económico y social de la provincia, mediante la declaratoria de la provincia Monte Plata, como Provincia Ecoturística.

@@ -1,0 +1,1 @@
+Artículo 18.- Creación de Fondo. Se crea el Fondo Provincial para el Desarrollo Ecoturístico de la Provincia Monte Plata, el cual estará administrado y custodiado por el Consejo de Desarrollo Ecoturístico de la Provincia.
