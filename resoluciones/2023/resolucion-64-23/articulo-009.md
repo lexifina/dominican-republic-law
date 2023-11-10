@@ -1,0 +1,1 @@
+Artículo 9.- Convocatoria. El Consejo de Desarrollo Ecoturístico de la Provincia Monte Plata será convocado por su presidente, debiendo sesionar en la forma que establezca su reglamento operativo interno.
