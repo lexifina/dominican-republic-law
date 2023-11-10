@@ -1,0 +1,1 @@
+Artículo Quinto: Describe la base de determinación de los precios de mano de obra, materiales, equipos y otros conceptos, tales como legislación, tributos, cargas sociales, incidencia de costos locales, entre otros.
