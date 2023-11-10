@@ -1,0 +1,1 @@
+Artículo 6.- Autonomía. El Consejo de Desarrollo Ecoturístico de la Provincia Monte Plata es un organismo público descentralizado, con autonomía administrativa, técnica, económica y financiera, con personalidad jurídica propia y con plena capacidad de obrar para cumplir sus obligaciones.
