@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto exaltar y reconocer a los profesionales de la medicina, especializados en neumología, mediante la declaración del 14 de agosto como Día Nacional del Neumólogo Dominicano.
