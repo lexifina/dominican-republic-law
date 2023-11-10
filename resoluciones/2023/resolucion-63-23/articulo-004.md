@@ -1,0 +1,1 @@
+Artículo Cuarto: Corresponde al monto del contrato, el cual fue estimado en la suma de quinientos ochenta y ocho millones novecientos tres mil ochocientos noventa y dos dólares de los Estados Unidos de América con 28/100 (US$588,903,892.28).
