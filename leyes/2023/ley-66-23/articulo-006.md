@@ -1,0 +1,1 @@
+Artículo 6.- Ejecución. El Ministerio de Salud Pública y Asistencia Social adoptará las medidas que sean necesarias para la ejecución de los objetivos de esta ley, mediante la organización y realización de actividades para la celebración y promoción del Día Nacional del Neumólogo Dominicano.
