@@ -1,0 +1,1 @@
+ARTICULO 1. Se acoge 1a Resolución núm. 6887 dictada por la Comisión Aeroportuaria el 10 de noviembre de 2023, en virtud de la cual se disponen las tasas indicadas en lo adelante en el presente decreto.
