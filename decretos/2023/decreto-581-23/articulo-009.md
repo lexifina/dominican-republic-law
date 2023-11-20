@@ -1,0 +1,1 @@
+ARTÍCULO 9. Director Ejecutivo. El Fondo de Desarrollo de Infraestructuras contará con un director ejecutivo, que tendrá a su cargo la operatividad diaria del fideicomiso, encargándose de ejecutar todas las acciones previstas del fideicomiso, siempre dentro del marco de los planes y presupuestos generales del Consejo Técnico.
