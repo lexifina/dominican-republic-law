@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del doctor Luis Eduardo Morel Pouerié, con la colocación de su nombre al Palacio de Justicia del Distrito Judicial de la provincia El Seibo.
