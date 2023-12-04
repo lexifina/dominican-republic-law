@@ -1,0 +1,3 @@
+ARTÍCULO 1. Creación de comisión. Se crea una comisión presidencial bajo la denominación de Comisión de Supervisión de Infraestructuras Públicas ante el Cambio Climático, con la finalidad de identificar a la mayor brevedad posible las vulnerabilidades de las principales obras públicas, pasos a desnivel, túneles, elevados, puentes, puentes peatonales, taludes en condiciones críticas y edificaciones públicas, que en virtud de estar construidas sobre lugares que representan mayor riesgo de deterioro como consecuencia de los cambios extremos que implica el cambio climático.
+
+PÁRRAFO. La Comisión de Supervisión de Infraestructuras Públicas ante el Cambio Climático dependerá del presidente de la República y estará adscrita administrativamente al Ministerio de la Presidencia.
