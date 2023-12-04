@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye al Ministerio de Trabajo y al Ministerio de Administración Pública a determinar la forma de aplicación de la indicada suspensión en los sectores privado y público, respectivamente.
