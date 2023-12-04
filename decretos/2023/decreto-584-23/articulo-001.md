@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone la suspensión de labores en el territorio nacional, en los sectores tanto público como privado, a partir de las 10 horas de la noche del sábado 18 de noviembre de 2023 hasta las 7 horas de la mañana del lunes 20 de noviembre de 2023, a causa de los efectos del fenómeno atmosférico que afecta actualmente el territorio nacional.
