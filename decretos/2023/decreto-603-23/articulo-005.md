@@ -1,0 +1,1 @@
+ARTÍCULO 5. Vigencia. La Comisión de Supervisión de Infraestructuras Públicas ante el Cambio Climático cesará sus funciones cuando se logren los objetivos para los que fue creada, en cumplimiento de lo que establece el artículo 36 de la Ley núm. 247-12, Orgánica de Administración Pública.
