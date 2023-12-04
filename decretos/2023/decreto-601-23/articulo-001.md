@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 2 del Decreto núm. 585-23, del 18 de noviembre de 2023, modificado por el artículo 1 del Decreto núm. 587-23, del 19 de noviembre de 2023, para incluir a la Dirección General de Aduanas (DGA) al listado de instituciones indicado en el mismo como numeral 35.
