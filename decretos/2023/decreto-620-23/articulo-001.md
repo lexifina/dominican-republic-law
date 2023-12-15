@@ -1,0 +1,1 @@
+ARTICULO 1. Se modifica el artículo 2 del Decreto núm. 585-23, del 18 de noviembre de 2023, modificado por los decretos números 587-23, del 19 de noviembre de 2023, 601-23, del 24 de noviembre de 2023 y 617-23 del 4 de diciembre de 2023, para incluir al Ministerio de Deportes al listado de instituciones indicado en el mismo como numeral 37.
