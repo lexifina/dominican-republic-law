@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica e! artículo 2 del Decreto núm. 585-23, del 18 de noviembre de 2023, modificado por los decretos números 587-23, del 19 de noviembre de 2023, y 601-23, del 24 de noviembre de 2023, para incluir al Ministerio de Cultura al listado de instituciones indicado en el mismo como numeral 36.
