@@ -1,0 +1,3 @@
+ARTÍCULO 15. Inclusión de esquema de regionalización en el PNPSP, el PPSP y el PGE. En la formulación del Plan Nacional Plurianual del Sector Público, en el Presupuesto Plurianual del Sector Público y en el Presupuesto General del Estado, deberá aplicarse el esquema de regionalización previsto por la Ley Orgánica de Regiones Únicas de Planificación, para lo cual el Ministerio de Economía, Planificación y Desarrollo (MEPYD) y el Ministerio de Hacienda, dentro del marco de sus respectivas competencias, deberán hacer las revisiones correspondientes a los manuales y metodologías utilizados al efecto.
+
+PÁRRAFO. Los manuales y las metodologías incluirían los mecanismos a través de los cuales se operativizará el esquema de regionalización.
