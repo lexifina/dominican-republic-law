@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el párrafo del artículo I del Decreto núm. 541-23, del 27 de octubre de 2023, para que en lo adelante se lea de la siguiente manera:
+
+'“PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano José Peralta Méndez, bajo ninguna circunstancia se le juzgará por infracciones distintas a las que motivan su extradición, ni se ejecutará ¡a misma hasta tanto este termine de cumplir la sentencia núm. 1418-2021-SSEN-00122, de! 15 de julio de 2021, dictada por la Primera Sala de la Cámara Penal de la Corte de Apelación del Departamento Judicial de Santo Domingo, cuyo cómputo definitivo ha sido lijado por el juez de ejecución de la pena del Departamento Judicial de Santo Domingo, para el 31 de marzo de 2026”.
