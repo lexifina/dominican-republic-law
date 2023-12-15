@@ -1,0 +1,1 @@
+ARTÍCULO 29. Oficinas Regionales de Planificación (ORP). En cada una de las Regiones Únicas de Planificación el Ministerio de Economía, Planificación y Desarrollo (MEPYD) pondrá en funcionamiento Oficinas Regionales de Planificación (ORP).
