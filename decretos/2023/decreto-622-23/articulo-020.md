@@ -1,0 +1,1 @@
+ARTÍCULO 20. Mesas temáticas. En los distintos Consejos de Desarrollo se conformarán mesas temáticas, a través de las cuales se viabilizará la participación social de la ciudadanía en la discusión e identificación de las demandas territoriales, según su encuadre sectorial.
