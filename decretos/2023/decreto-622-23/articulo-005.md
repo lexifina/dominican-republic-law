@@ -1,0 +1,1 @@
+ARTÍCULO 5. Regiones Únicas de Planificación (RUP). El territorio nacional estará delimitado en las regiones únicas de planificación previstas en el artículo 7 de la Ley núm. 345-22, Orgánica de Regiones Únicas de Planificación de la República Dominicana.

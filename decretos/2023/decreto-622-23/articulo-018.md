@@ -1,0 +1,1 @@
+ARTÍCULO 18. Planes regionales. Los planes regionales establecidos en la Ley de Planificación e Inversión Pública y este reglamento se configurarán en función de las Regiones Únicas de Planificación (RUP).
