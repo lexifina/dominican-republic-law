@@ -1,0 +1,1 @@
+ARTÍCULO 26. Delegación territorial de competencias. Los entes y órganos que no cuenten con estructuras administrativas regionales podrán acudir a las modalidades y reglas de delegación territorial de competencias previstas en la Ley Orgánica de la Administración Pública.
