@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente reglamento tiene por objeto desarrollar el marco normativo establecido por la Ley Orgánica de Regiones Únicas de Planificación de la República Dominicana, así como establecer los lineamientos para su operativización y ejecución por parte de los entes y órganos administrativos responsables.
