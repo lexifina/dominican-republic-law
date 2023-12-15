@@ -1,0 +1,1 @@
+Artículo 23- Presupuesto anual. Se dispone asignar de la Ley de Presupuesto General del Estado, la suma de veinte millones de pesos (RD$20,000,000.00) anuales, durante los próximos cuatro años, a partir del presupuesto del año siguiente a la entrada en vigencia de esta ley.
