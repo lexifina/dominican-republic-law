@@ -1,0 +1,3 @@
+ARTÍCULO 24. Nuevas estructuras administrativas regionales. Las propuestas de creación de nuevas estructuras, órganos y unidades administrativas regionales y territoriales, emanadas de los entes y órganos de la Administración Pública, deberán ceñirse obligatoriamente al esquema de regionalización previsto en la Ley Orgánica de Regiones Únicas de Planificación de la República Dominicana y en este reglamento.
+
+PÁRRAFO. El Ministerio de Administración Pública (MAP) tendrá la obligación de garantizar el cumplimiento del esquema de regionalización definido por la Ley núm. 345-22 en todos los procesos de creación de nuevos órganos y unidades administrativas regionales de los órganos y entes de la Administración Pública.
