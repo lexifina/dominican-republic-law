@@ -1,0 +1,3 @@
+Artículo 38.- Fuentes de financiamiento para apoyo presupuestario. Los préstamos y donaciones que se autorizan en la presente ley y los que se tramiten y sean aprobados durante la ejecución del Presupuesto, para ser destinados como apoyo presupuestario, se incorporarán como parte de la Fuente General durante el proceso de ejecución del presupuesto del año 2024 y podrán utilizarse con los mismos criterios y regulaciones establecidas para este.
+
+Párrafo. Para efectos de información de ejecución presupuestaria y contable, se incorporará un código específico por Fuente de Financiamiento que lo identifique en la Fuente General.
