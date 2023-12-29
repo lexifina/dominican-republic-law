@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al mayor general técnico de aviación Carlos Febrillet Rodríguez, FARD, para que pueda aceptar y usar la Medalla de Legión al Mérito Confraternidad Aérea Internacional, en su clase Gran Cruz, otorgada durante la ‟LXⅡI Conjefamer” en la ciudad antigua de Medellín, Colombia.
