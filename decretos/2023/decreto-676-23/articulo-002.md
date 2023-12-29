@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se autoriza al coronel piloto Richard Amiris Martín Liriano Camilo, FARD, para que pueda aceptar y usar la Medalla de Legión al Mérito Confraternidad Aérea Internacional, en su Clase Oficial, otorgada durante la ‟LXⅡI Conjefamer” en la ciudad antigua de Medellín, Colombia.
