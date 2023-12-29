@@ -1,0 +1,3 @@
+ARTÍCULO 7. Reglamentos derivados del presente decreto. La Dirección del Comisionado Nacional de Béisbol deberá someter al Poder Ejecutivo, para su aprobación, en un plazo máximo de 8 meses, contados a partir de la publicación del presente decreto, los reglamentos necesarios para su ejecución, incluyendo los reglamentos para la supervisión de la práctica del béisbol profesional y aficionado y para la supervisión de las academias de béisbol profesional, aficionado o independiente instaladas en el país, de conformidad con lo dispuesto en el artículo 76 de la Ley núm. 356-05 General de Deportes.
+
+- 230 -
