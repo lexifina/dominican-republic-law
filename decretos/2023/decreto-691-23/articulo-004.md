@@ -1,0 +1,1 @@
+ARTÍCULO 4. Comisionado Nacional de Béisbol. El Comisionado Nacional de Béisbol es el funcionario titular de la Dirección del Comisionado Nacional de Béisbol. Deberá ser una persona calificada y con experiencia en la práctica del béisbol en República Dominicana. Será designado por el Poder Ejecutivo mediante decreto.
