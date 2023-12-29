@@ -1,0 +1,1 @@
+ARTÍCULO 5. Estructura de la Dirección del Comisionado Nacional de Béisbol. La Dirección del Comisionado Nacional de Béisbol contará con una estructura orgánica adecuada a las funciones y necesidades de la misma, con base en los linchamientos y políticas que defina el Ministerio de Administración Pública (MAP).

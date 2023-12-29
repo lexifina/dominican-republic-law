@@ -1,0 +1,1 @@
+ARTÍCULO 2. Creación de la Dirección del Comisionado Nacional de Béisbol. Se crea la Dirección del Comisionado Nacional de Béisbol y se dispone su desconcentración funcional del Ministerio de Deportes y Recreación.
