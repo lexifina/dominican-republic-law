@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye al Ministerio de Agricultura a que, de conformidad con la Ley núm. 4030, del 13 de enero de 1955, elabore y emita el reglamento correspondiente para el cumplimiento del artículo 1 del presente decreto.
