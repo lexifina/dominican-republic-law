@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al coronel piloto Damián Alberto V. Castro Ortiz, FARD, para que pueda aceptar y usar la Medalla de Legión al Mérito Confraternidad Aérea Internacional, en su Clase Oficial, otorgada durante la ‟LXⅡI Conjefamer” en la ciudad antigua de Medellín, Colombia.
