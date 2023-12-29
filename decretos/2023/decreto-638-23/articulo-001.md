@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a la República de Italia del ciudadano dominicano Hamilton Lora, para la ejecución de la sentencia del Tribunal de Florencia, del 22 de marzo de 2006, parcialmente reformada por el Tribuna! de Apelación de Florencia con la sentencia del 30 de enero de 2008, que se hizo firme el día 30 de junio de 2008 en el marco del procedimiento SIEP núm. 2367/2008, a saber:
+
+Para la ejecución de la pena de 8 años de prisión por la participación en el delito de importación con fines de venta de sustancia estupefaciente de tipo cocaína, cometido o acreditado en Florencia, en Rapolano Terme (Siena) y en lugar desconocido en el año 2003.
+
+PARRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Hamilton Lora, bajo ninguna circunstancia se le juzgará por sanciones diferentes a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte.
