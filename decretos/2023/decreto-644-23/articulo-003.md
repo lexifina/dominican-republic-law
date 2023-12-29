@@ -1,0 +1,1 @@
+ARTÍCULO 3. Fiscalización. El Instituto Dominicano de Aviación Civil (IDAC) fiscalizará la construcción, puesta en funcionamiento y operación aeronáutica del Aeropuerto Internacional Cabo Rojo, de conformidad con el artículo 26, literal s) de la Ley núm. 491-06. de Aviación Civil de la República Dominicana, del 28 de diciembre de 2006, y sus modificaciones.
