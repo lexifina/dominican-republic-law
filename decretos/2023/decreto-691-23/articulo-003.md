@@ -1,0 +1,1 @@
+ARTÍCULO 3. Misión de la Dirección del Comisionado Nacional de Béisbol. La misión de la Dirección del Comisionado Nacional de Béisbol es velar por el buen desenvolvimiento y supervisar la práctica del béisbol profesional y aficionado en República Dominicana.
