@@ -1,0 +1,1 @@
+Artículo 26.- Sanciones penales. Quien oculte informaciones requeridas por la Dirección Nacional de Inteligencia (DNI), sobre las cuales se tengan datos o conocimiento, relativas a sus atribuciones señaladas en el artículo 9 de esta ley, será sancionado con prisión menor de dos a tres años y multa de nueve a quince salarios mínimos del sector público.
