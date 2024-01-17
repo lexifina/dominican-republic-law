@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto declarar la provincia Pedernales como “Provincia Ecoturística”, a fin de impulsar la conservación y uso sostenible de los recursos naturales y el fomento de las manifestaciones culturales, en beneficio del desarrollo económico y social de la provincia.
