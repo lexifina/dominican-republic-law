@@ -1,0 +1,1 @@
+ARTÍCULO 10. Planificación. Las instituciones incluirán en su Plan Anual de Compras y Contrataciones (PACC) las colocaciones que pretenden contratar, identificando aquellas que se realizarán de forma directa y las que se realizarán a través de procesos de contratación regulares, en vista de que podrán incluir la producción del contenido a transmitir.
