@@ -1,0 +1,1 @@
+ARTÍCULO 12. Publicidad en periodos electorales. Se instruye a las instituciones públicas a reducir la difusión de publicidad a la estrictamente necesaria en función del servicio público prestado y con especial observancia de la Ley núm. 20-23, Orgánica del Régimen Electoral, así como a las orientaciones o disposiciones emanadas por la Junta Central Electoral (JCE).
