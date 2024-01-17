@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye a los diferentes entes y órganos de la Administración Pública adoptar las acciones correspondientes para la aplicación de las disposiciones contenidas en el presente decreto en el marco del principio de juridicidad, coordinación y colaboración, eficacia, transparencia y responsabilidad.
