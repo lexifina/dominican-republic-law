@@ -1,0 +1,1 @@
+Artículo 10.- Principios de actuación. La Dirección Nacional de Inteligencia (DNI) ejercerá sus atribuciones con apego al marco constitucional y legal vigente y pleno respeto de los derechos fundamentales, bajo los principios de eficacia, necesidad, idoneidad, especialización, proporcionalidad y coordinación.
