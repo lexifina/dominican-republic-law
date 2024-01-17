@@ -1,0 +1,1 @@
+Artículo 27.- Sanción por divulgación. Quien divulgue o destruya informaciones sometidas a secreto oficial de la Dirección Nacional de Inteligencia, será sancionado con prisión menor de dos a tres años y multa de nueve a quince salarios mínimos del sector público.
