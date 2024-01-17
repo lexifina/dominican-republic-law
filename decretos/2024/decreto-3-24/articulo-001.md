@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara de alto interés nacional la promoción y desarrollo de proyectos de generación eléctrica tradicionales y de fuentes renovables a ser ejecutados en el territorio de la República Dominicana para suplir la demanda creciente de electricidad y mantener la estabilidad del servicio eléctrico a nivel nacional.
