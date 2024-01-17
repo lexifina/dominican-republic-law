@@ -1,0 +1,1 @@
+ARTÍCULO 7. Principio de participación. Las instituciones contratantes procurarán la participación de todos los posibles oferentes, para favorecer la equidad y las mejores condiciones de las contrataciones.
