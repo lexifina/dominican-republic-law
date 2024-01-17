@@ -1,0 +1,1 @@
+Artículo 17.- Organización y estructura operativa. La Dirección Nacional de Inteligencia (DNI) se organizará en departamentos, secciones y unidades especiales que se consideren necesarias para su funcionamiento y el cumplimiento de sus funciones.
