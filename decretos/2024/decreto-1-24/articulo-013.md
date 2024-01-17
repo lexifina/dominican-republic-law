@@ -1,0 +1,1 @@
+ARTÍCULO 13. Control de las instrucciones. La Dirección General de Contrataciones Públicas (DGCP) y la Dirección de Estrategia y Comunicación Gubernamental (DIECOM) verificarán el cumplimiento del presente decreto, en sus respectivos ámbitos de competencia.
