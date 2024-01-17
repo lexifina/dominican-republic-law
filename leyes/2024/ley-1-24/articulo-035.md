@@ -1,0 +1,3 @@
+Artículo 35.- Supresión del Departamento Nacional de Investigaciones. A partir de la entrada en funcionamiento de la Dirección Nacional de Inteligencia (DNI), queda suprimido el Departamento Nacional de Investigaciones en el ejercicio de sus funciones y cometidos, quedando subrogado en la titularidad de los bienes, derechos y obligaciones afectos o constituidos en virtud de las mencionadas funciones y de su fondo documental.
+
+Párrafo.- Todas las referencias que contengan las disposiciones normativas vigentes al Departamento Nacional de Investigaciones, se entenderán hechas a la Dirección Nacional de Inteligencia (DNI).
