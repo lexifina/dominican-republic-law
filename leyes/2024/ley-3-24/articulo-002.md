@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Esta ley es de aplicación específica dentro del ámbito del territorio del municipio Comendador, provincia Elías Piña, y con efecto general en todo el territorio nacional.
