@@ -1,0 +1,1 @@
+Artículo 36.- Transferencia de personal. A partir de la entrada en vigencia de esta ley, el personal perteneciente al Departamento Nacional de Investigaciones (DNI), queda transferido e integrado en la misma condición a la Dirección Nacional de Inteligencia (DNI).
