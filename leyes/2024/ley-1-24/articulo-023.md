@@ -1,0 +1,1 @@
+Artículo 23.- Elaboración del presupuesto. El director nacional elaborará el proyecto de presupuesto y lo remitirá al presidente de la República a los fines de su inclusión en el Presupuesto General del Estado, estableciendo las normas necesarias que garanticen su autonomía e independencia funcional.
