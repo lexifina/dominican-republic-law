@@ -1,0 +1,1 @@
+Artículo 5.- Responsabilidades. Los integrantes del Sistema Nacional de Inteligencia (SNI), sin perjuicio de sus responsabilidades específicas, se relacionarán entre sí y cooperarán para intercambiar información a fin de producir información estratégica, bajo la coordinación de la Dirección Nacional de Inteligencia (DNI), en la forma que establezca el reglamento.
