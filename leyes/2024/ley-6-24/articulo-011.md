@@ -1,0 +1,1 @@
+Artículo 11.- Designación encargado del Fondo Provincial de Desarrollo Ecoturístico. El encargado o la encargada del Fondo será designado o designada por el Consejo, quien tomará en cuenta la solvencia moral, el historial de su vida y su vinculación con la provincia e identidad con los recursos naturales.
