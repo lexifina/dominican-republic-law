@@ -1,0 +1,1 @@
+Artículo 32.- Obligación de información por parte de entidades públicas. Toda entidad pública que, en el curso de una investigación, proceso o en ocasión del ejercicio de sus funciones, tome conocimiento de alguna información que a su juicio sea relevante para la seguridad nacional, deberá informarla sin demora a la Dirección Nacional de Inteligencia (DNI).
