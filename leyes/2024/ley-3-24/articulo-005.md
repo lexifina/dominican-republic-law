@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de nombre y tarja. El Ministerio de Educación colocará el nombre en la parte frontal de la escuela y una tarja identificativa con los datos biográficos de la profesora Idaliza Elba Féliz Tapia.
