@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el Decreto núm. 270-20, del 21 de julio de 2020, que aprobó el establecimiento del Aeropuerto Internacional de Bávaro, en el paraje de Tres Piezas, sector El Salado, del municipio Salvaleón de Higüey, provincia La Altagracia.
