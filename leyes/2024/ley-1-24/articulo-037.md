@@ -1,0 +1,1 @@
+Artículo 37.-Reglamento. La Dirección Nacional de Inteligencia (DNI), en un plazo de noventa días a partir de la entrada en vigencia de la presente ley, elaborará y propondrá al Poder Ejecutivo el reglamento de aplicación.
