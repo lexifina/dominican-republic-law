@@ -1,0 +1,1 @@
+ARTÍCULO 1. El presente decreto tiene por objeto establecer los criterios e instrucciones para la contratación de la difusión de publicidad oficial directamente con los medios de comunicación, comunicadores, periodistas o influenciadores de los medios digitales.
