@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto crear la Dirección Nacional de Inteligencia (DNI), como órgano centralizado del Estado, destinado a proteger la seguridad nacional y coordinar lo relativo al Sistema Nacional de Inteligencia.

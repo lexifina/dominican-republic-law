@@ -1,0 +1,1 @@
+Artículo 3.- Definición del sistema. El Sistema Nacional de Inteligencia es el conjunto de relaciones funcionales entre los organismos de inteligencia del Estado dominicano, bajo la coordinación de la Dirección Nacional de Inteligencia (DNI), con la finalidad de proveer información estratégica para la seguridad nacional.
