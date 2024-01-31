@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición al Reino de España del nacional dominicano Rodolfo Antonio Corporán de los Santos , en virtud de la solicitud internacional dictada por el juzgado de instrucción 12 de Zaragoza en virtud de las diligencias previas 66/2015 por los siguientes delitos:
+
+Un delito de asesinato previsto y penado en el artículo 139 del Código Penal, robo a mano armada en casa habitada previsto y penado en el artículo 242 de dicho texto legal, tráfico de drogas previsto y penado en el artículo 368 igualmente de dicho texto legal y posesión ilegal de arma de fuego previsto y penado en el artículo 564 de la citada norma.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Rodolfo Antonio Corporán de los Santos bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por la cuales se dispone su extradición y deberá ser juzgado.
