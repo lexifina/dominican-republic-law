@@ -1,0 +1,3 @@
+ARTÍCULO 1. Creación de comisión. Se crea una comisión interministerial bajo la denominación de Comisión Dominicana del Plátano (CODOPLATANO), con la finalidad de apoyar de manera conjunta al sector agropecuario dedicado a la producción y comercialización del plátano, así como coordinar criterios en esta materia con el objetivo de asesorar al presidente de la República en la definición, planificación, elaboración y ejecución de las políticas públicas concernientes al cultivo, producción, comercialización, procesamiento y exportación del plátano.
+
+PÁRRAFO. La Comisión Dominicana del Plátano (CODOPLATANO) tendrá su dependencia funcional al presidente de la República y estará adscrita administrativamente al Ministerio de la Presidencia.
