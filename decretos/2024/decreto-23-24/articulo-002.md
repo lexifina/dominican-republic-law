@@ -1,0 +1,1 @@
+ARTÍCULO 2. La ZONA FRANCA ECOLÓGICA funcionará en una (1) porción de terreno con un área de seiscientos mil veintiún punto ochenta y siete metros cuadrados (600,021.87 m²), dentro de la designación catastral núm. 0100212558, ubicado en la Autopista Juan Pablo II, km 4, municipio Santo Domingo Este, provincia Santo Domingo, República Dominicana.
