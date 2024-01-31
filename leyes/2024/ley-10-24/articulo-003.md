@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre “Gladys Gutiérrez” la calle 23 Este, paralela a la calle Olof Palme, lado sur, entre la calle Lorenzo Despradel, al oeste, y la calle Abigaíl Coiscou, al este, del sector Los Prados, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
