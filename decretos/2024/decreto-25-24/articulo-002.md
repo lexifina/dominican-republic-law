@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables en todos sus efectos aquellas disposiciones contenidas en el Decreto núm. 419-19, del 22 de noviembre de 2019, que no hayan sido modificadas por medio del presente decreto.
