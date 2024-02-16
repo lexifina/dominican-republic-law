@@ -1,0 +1,3 @@
+ARTÍCULO 5. Queda prohibido el uso de vehículos oficiales durante los sábados, domingos y días feriados, salvo autorización previa y expresa del titular de la institución correspondiente para la ejecución estricta de labores institucionales.
+
+PÁRRAFO. Se exceptúan de esta disposición los servidores públicos vinculados a la seguridad nacional, el personal del sector salud, incluyendo los miembros del Gabinete de Salud conformado mediante el Decreto núm. 498-20, y sus modificaciones, y el personal de entidades dedicadas a la prestación de servicios públicos esenciales que por su naturaleza ameriten uso de vehículos de motor en funciones ordinarias.
