@@ -1,0 +1,3 @@
+Artículo 7.- Asentamientos humanos. En la zona agrícola del municipio Tireo los asentamientos humanos serán desarrollados bajo un concepto rural que no afecte el medio ambiente ni su capacidad agrícola, con una población menor a los veinticinco habitantes por hectárea.
+
+Párrafo.- Las normas de desarrollo se implementarán en coordinación con los ministerios de Economía, Planificación y Desarrollo, Medio Ambiente y Recursos Naturales, y de Agricultura. La violación a la presente ley se sancionará según los criterios establecidos en la Ley No.64-00, que crea la Secretaría de Estado de Medio Ambiente y Recursos Naturales.
