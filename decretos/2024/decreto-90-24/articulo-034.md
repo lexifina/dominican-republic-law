@@ -1,0 +1,3 @@
+ARTÍCULO 34. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Feliciano Corniel Bello, titular de la cédula de identidad y electoral núm. 0310068916-9, por la suma de ciento treinta y cinco mil ciento sesenta y tres pesos dominicanos 00/100 (RD$135,163.00), el solar municipal núm. 9, manzana municipal núm. 5-Bis, dentro de la parcela catastral núm. 129-A, del distrito catastral núm. 06, con una extensión superficial de ciento noventa y tres punto cero nueve metros cuadrados (193.09 m2), ubicado en el sector Manolo Tavárez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 8. 2. Al sur, solar núm. 10. 3. Al este, calle núm. 3. 4. Al oeste, solar núm. 12.
