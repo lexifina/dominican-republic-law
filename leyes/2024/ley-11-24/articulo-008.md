@@ -1,0 +1,1 @@
+Artículo 8.- Ejecución de la ley. El Ministerio de Interior y Policía, el Consejo del Poder Judicial, la Junta Central Electoral, la Liga Municipal Dominicana y la alcaldía del municipio Tireo, tomarán todas las medidas administrativas necesarias para la ejecución de la presente ley.
