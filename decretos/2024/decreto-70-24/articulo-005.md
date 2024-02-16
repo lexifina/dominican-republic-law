@@ -1,0 +1,1 @@
+ARTICULO 5. Vigencia. La comisión dejará de existir, cuando la totalidad de los fondos percibidos por el Estado dominicano a raíz del contrato a que hace referencia el presente decreto, se hayan invertido en las obras públicas que para tales fines hayan sido previstas por el Poder Ejecutivo.
