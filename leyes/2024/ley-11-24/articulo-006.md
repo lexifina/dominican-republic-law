@@ -1,0 +1,1 @@
+Artículo 6.- Declaratoria. El municipio Tireo se declara de alta prioridad para la sostenibilidad alimentaria de la República Dominicana por sus condiciones favorables para hortícolas y la producción de vegetales.
