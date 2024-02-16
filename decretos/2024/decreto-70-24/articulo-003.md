@@ -1,0 +1,1 @@
+ARTICULO 3. Presentación de informes. Cada tres meses, la comisión remitirá al Poder Ejecutivo informes sobre los avances en la inversión de los recursos provenientes de la contraprestación del contrato de concesión indicado en el presente decreto.
