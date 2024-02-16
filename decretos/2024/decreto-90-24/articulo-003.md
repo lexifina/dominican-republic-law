@@ -1,0 +1,3 @@
+ARTÍCULO 3. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Carmen Amparo Padilla, titular de la cédula de identidad y electoral núm. 0310194977-8, por la suma de cuatrocientos dieciséis mil quinientos ochenta pesos dominicanos 00/100 (RD$416,580.00), el solar municipal núm. 24, manzana municipal núm. 4, parcela catastral núm. 220 (parte) del distrito catastral núm. 06, con una extensión superficial de doscientos ocho punto veintinueve metros cuadrados (208.29 m2), ubicado en el sector Villa Progreso, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 25. 2. Al sur, solar municipal núm. 23. 3. Al este, solares números 14 y 15. 4. Al oeste, calle C.

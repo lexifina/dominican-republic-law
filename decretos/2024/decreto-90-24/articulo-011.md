@@ -1,0 +1,3 @@
+ARTÍCULO 11. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Julia Aracena, titular de la cédula de identidad y electoral núm. 041-00084203, por la suma de ochenta y nueve mil novecientos veinte pesos dominicanos 00/100 (RD$89,920.00), el solar municipal núm. 10, manzana municipal núm. 0, dentro de la parcela catastral núm. 7-C-8-I, del distrito catastral núm. 08, con una extensión superficial de ochenta y nueve punto noventa y dos metros cuadrados (89.92 m2), ubicado en el sector Barrio Lindo, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 20. 2. Al sur, calle Hermanas Mirabal. 3. Al este, solar núm. 6. 4. Al oeste, solar núm. 11.
