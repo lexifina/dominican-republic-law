@@ -1,0 +1,1 @@
+ARTÍCULO 11. El Ministerio Administrativo de la Presidencia y el Ministerio de Administración Pública, en coordinación con la Dirección General de Presupuesto y la Contraloría General de la República, serán responsables de dar seguimiento y velar por el cumplimiento de las disposiciones del presente decreto.
