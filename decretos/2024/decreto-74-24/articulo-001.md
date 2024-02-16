@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se autoriza a la sociedad Constructora Playa Morón, S.R.L, a hacer uso de una parte de los 60 metros de la franja marítima terrestre para la construcción de un proyecto turístico residencial denominado “Xavier IV Aparthotel/Residences”, consistente en varios edificios de dos y tres niveles, ubicado en Las Terrenas, provincia Samaná.
+
+PÁRRAFO. Los promotores deberán acogerse a las recomendaciones técnicas de los ministerios de Turismo y de Medio Ambiente y Recursos Naturales, emitidas en los oficios números DPP1168-2023, del 16 de octubre de 2023 y MMARN-INT-2024-00413, del 22 de enero de 2024.
