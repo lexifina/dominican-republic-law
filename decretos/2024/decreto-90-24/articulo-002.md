@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Juan Rafael Germosén, titular de la cédula de identidad y electoral núm. 0310360557-6, por la suma de ciento cuarenta y siete mil ciento cuarenta pesos dominicanos 00/100 (RD$147,140.00), el solar municipal núm. 1, manzana municipal núm. 48, parcela catastral núm. 154-A (parte) del distrito catastral núm. 06, con una extensión superficial de ciento cuarenta y siete punto catorce metros cuadrados (147.14 m2), ubicado en el sector Francis Caamaño, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle núm. 14. 2. Al sur, solar municipal núm. 14. 3. Al este, solar municipal núm. 2. 4. Al oeste, calle 1.
