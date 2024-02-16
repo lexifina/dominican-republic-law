@@ -1,0 +1,3 @@
+ARTÍCULO 39. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Josefa Núñez Tavarez, titular de la cédula de identidad y electoral núm. 0310192846-7, por la suma de ciento cuarenta y un mil quinientos cuarenta y un pesos dominicanos 00/100 (RD$141,541.00), el solar municipal núm. 22, manzana municipal núm. 9-Sur, dentro del parcela catastral núm. 127-A-3 del distrito catastral núm. 06, con una extensión superficial de ciento un punto diez metros cuadrados (101.10 m2), ubicado en el sector Ensanche Libertad, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 23. 2. Al sur, calle Proyecto núm. 1. 3. Al este, solar núm. 21. 4. Al oeste, calle Peatón núm. 2.
