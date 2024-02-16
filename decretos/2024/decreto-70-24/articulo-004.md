@@ -1,0 +1,1 @@
+ARTÍCULO 4. Colaboración institucional. Los entes y órganos del Poder Ejecutivo, en el ámbito de sus respectivas competencias, suministrarán a la comisión la información que requiera para el cumplimiento de sus funciones.
