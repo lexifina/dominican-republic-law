@@ -1,0 +1,3 @@
+ARTÍCULO 21. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Crucita Peña Rodríguez, titular de la cédula de identidad y electoral núm. 4022116631-3, por la suma de cuatrocientos cincuenta y ocho mil pesos dominicanos 00/100 (RD$458,000.00), el solar municipal núm. 29, manzana municipal núm. 4, dentro del parcela catastral núm. 220, del distrito catastral núm. 06, con una extensión superficial de doscientos veintinueve metros cuadrados (229.00 m2), ubicado en el sector Villa Progreso, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 30. 2. Al sur, solar núm. 28. 3. Al este, solares números 6 y 7. 4. Al oeste, calle C.
