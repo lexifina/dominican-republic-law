@@ -1,0 +1,3 @@
+ARTÍCULO 33. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Ana Polonia Tavarez Mármol, titular de la cédula de identidad y electoral núm. 031-0004917-4, por la suma de ciento nueve mil ochocientos sesenta y ocho pesos dominicanos 00/100 (RD$109,868.00), el solar municipal núm. 18, manzana municipal núm. 8, dentro de la parcela catastral núm. 154-A, del distrito catastral núm. 06, con una extensión superficial de noventa y nueve punto ochenta y ocho metros cuadrados (99.88 m2), ubicado en el sector Gregorio Luperón, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 17. 2. Al sur, solar núm. 19. 3. Al este, calle núm. 1. 4. Al oeste, solar núm. 29.
