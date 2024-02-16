@@ -1,0 +1,1 @@
+Artículo 5.- Limites del municipio Tireo. El municipio Tireo conservará los límites del distrito municipal, establecidos en la Ley No.49-93, del 31 de diciembre de 1993, que eleva la comunidad de Tireo Arriba del municipio Constanza a la categoría de Distrito Municipal.
