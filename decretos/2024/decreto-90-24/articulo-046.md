@@ -1,0 +1,3 @@
+ARTÍCULO 46. Se autoriza al Ayuntamiento del municipio Higüey, provincia La Altagracia, a vender a Hussein Mohamad Saab Saab, titular de la cédula de identidad y electoral núm. 0011629685-6, por la suma de tres millones setenta mil quinientos sesenta pesos dominicanos con 00/100 (RD$3,070,560.00), el solar que está dentro de la manzana catastral núm. 11-Pro., del distrito catastral núm. 01, con la designación catastral del solar núm. 16 (parte), con un área de setecientos sesenta y siete punto sesenta y cuatro metros cuadrados (767.64 m2), ubicado en el sector San José, municipio Higüey, provincia La Altagracia, con los siguientes colindantes:
+
+1. Al norte, Sr. Amable Avila. 2. Al sur, calle Las Carreras. 3. Al este, Manny Mueble. 4. Al oeste, Pollera Cibao.

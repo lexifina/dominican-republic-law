@@ -1,0 +1,3 @@
+ARTÍCULO 30. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Eligio Rafael Ynoa Delgado, titular de la cédula de identidad y electoral núm. 031-0367641-1, por la suma de trescientos veintinueve mil novecientos pesos dominicanos 00/100 (RD$329,900.00), el solar municipal núm. 5, manzana municipal núm. 1-B, dentro de la parcela catastral núm. 6-B-33, del distrito catastral núm. 08, con una extensión superficial de ciento sesenta y cuatro punto noventa y cinco metros cuadrados (164.95 m2), ubicado en el sector Hoya del Caimito, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 4. 2. Al sur, solar núm. 6. 3. Al este, calle núm. 22. 4. Al oeste, solar núm. 1.
