@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se autoriza al capitán de fragata Algenis Ant. Manzueta Leonidas, ARD, para que pueda aceptar y usar la Medalla de “Escuela Superior de Guerra”, en su categoría única “Por servicios distinguidos”, otorgada por su desempeño como instructor y docente por la Escuela Superior de Guerra “General Rafael Reyes Prieto”, en la ciudad de Bogotá, República de Colombia.
