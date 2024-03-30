@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Instituto Nacional de Recursos Hidráulicos (INDRHI) deberá remitir un informe al Poder Ejecutivo sobre la contratación de emergencia nacional ejecutada en el marco del presente decreto.
