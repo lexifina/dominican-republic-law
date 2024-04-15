@@ -1,0 +1,1 @@
+ARTICULO 3. Colaboración institucional. Los entes y órganos del Poder Ejecutivo, en el ámbito de sus respectivas competencias, suministrarán a la Comisión la información que requiera para el cumplimiento de sus funciones.
