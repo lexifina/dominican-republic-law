@@ -1,0 +1,1 @@
+ARTÍCULO 12. La participación de los miembros e invitados en la Comisión se considerará la prestación de un servicio público relevante y no remunerado, conforme a lo dispuesto en la Ley núm. 247-12, del 9 de agosto de 2012, Orgánica de la Administración Pública.
