@@ -1,0 +1,1 @@
+ARTÍCULO 3. Adopción de medidas. El Ministerio de Medio Ambiente y Recursos Naturales adoptará las acciones correspondientes, a los fines de ejecutar lo dispuesto en el presente decreto y llevar a cabo el manejo, la gestión y la administración del Santuario Marino Orlando Jorge Mera, conforme a las disposiciones de la Ley Sectorial de Áreas Protegidas.
