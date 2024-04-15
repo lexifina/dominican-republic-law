@@ -1,0 +1,1 @@
+ARTÍCULO 10. Lineamientos a seguir en el tratamiento de las informaciones. Los miembros de la Comisión y quienes sean invitados a sus reuniones, deberán seguir los lineamientos de la Dirección General de Crédito Público en el tratamiento de las informaciones o manifestaciones relacionadas con la emisión de bonos soberanos temáticos del Estado.
