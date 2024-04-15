@@ -1,0 +1,3 @@
+ARTÍCULO 1. Creación de comisión. Se crea la Comisión para el Seguimiento al Plan de Reforma Penitenciaria, que tendrá entre otras funciones, la colaboración con las autoridades correspondientes para la culminación de los trámites legales, administrativos y logísticos necesarios para la habilitación del nuevo recinto penitenciario "Las Parras”, la adecuación de la infraestructura rescatable de la penitenciaría nacional de La Victoria y otras tareas específicas que le sean asignadas por la presidencia de la República.
+
+PÁRRAFO I. La indicada Comisión (en lo adelante, la Comisión) estará adscrita administrativamente al Ministerio de la Presidencia.
