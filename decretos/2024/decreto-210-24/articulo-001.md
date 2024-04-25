@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a la República Francesa del nacional dominicano Reinardo Yan Trinidad, en virtud de la orden de extradición internacional emitida el 7 de febrero de 2018 por la Corte de Apelación de Basse-Terre, Tribunal de Instancia de Pointe-a-Pitre, por los siguientes cargos:
+
+Robo con violencia ocasionando la muerte, hechos cometidos el 18 de noviembre de 2016 en Saint François y previstos por los artículos 311-10 párrafo 1, 311-I, y 311-II del Código Penal conforme a la orden del fiscal de la Republica en fecha 15 de febrero de 2018.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Reinardo Yan Trinidad bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto a las infracciones por la cuales se dispone su extradición y deberá ser juzgado.
