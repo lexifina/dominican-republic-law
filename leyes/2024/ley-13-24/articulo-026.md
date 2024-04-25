@@ -1,0 +1,1 @@
+Artículo 26.- Modalidades de las sesiones. Las sesiones podrán celebrarse de forma presencial y, excepcionalmente, de forma virtual, debiendo dejar constancia de ello y de los mecanismos utilizados para su realización, registro, toma de decisiones y custodia de las actas levantadas al efecto.
