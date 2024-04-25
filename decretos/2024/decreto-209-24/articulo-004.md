@@ -1,0 +1,3 @@
+ARTÍCULO 4. Se modifica el literal b) del artículo 4, del Decreto núm. 551-21, del 8 de septiembre de 2021, para que en lo adelante disponga lo siguiente:
+
+“b) Conservar en propiedad fiduciaria los ingresos provenientes del Estado a través de cualquiera de las entidades de la Administración Central, o cualquier otro aportante público, previa aprobación del fideicomitente, separados de los bienes del fideicomitente, de los bienes de la fiduciaria, así como de los bienes de otros fideicomisos que esta administre. Este patrimonio será destinado a asegurar una adecuada administración y uso de los flujos para pagos de créditos educativos”.
