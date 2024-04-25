@@ -1,0 +1,1 @@
+Artículo 31.- Integración. La Alta Gerencia del Banco está integrada por el presidente ejecutivo y por los principales gerentes de los órganos de dirección, gestión, planificación, y control de las operaciones generales de la entidad pública de intermediación financiera, previamente aprobadas por el Consejo de Directores.

@@ -1,0 +1,1 @@
+Artículo 41.- Régimen laboral. El régimen laboral de los funcionarios y empleados, exceptuando los miembros del Consejo y el presidente ejecutivo se regirán por las previsiones del Código de Trabajo y las disposiciones del Sistema Dominicano de Seguridad Social y el Estatuto Social.
