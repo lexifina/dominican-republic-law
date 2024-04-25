@@ -1,0 +1,1 @@
+Artículo 9.- Propiedad del capital accionario. La propiedad del capital accionario del Banco de Reservas de la República Dominicana-Banco Múltiple es del Estado dominicano, el cual se hará constar mediante títulos o certificados de acciones de capital intransferible emitidos a su nombre, los cuales se mantendrán en custodia de la Tesorería Nacional.
