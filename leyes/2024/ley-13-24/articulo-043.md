@@ -1,0 +1,1 @@
+Artículo 43.- Continuidad de funciones. Las funciones, y obligaciones de los miembros del Consejo de Directores, administrador general y Secretaría General del Banco, al momento de la promulgación de esta ley, serán mantenidos hasta tanto no se realicen los cambios o designaciones conforme a la misma.

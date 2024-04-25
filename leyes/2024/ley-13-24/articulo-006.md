@@ -1,0 +1,1 @@
+Artículo 6.- Función exclusiva. El Banco, como entidad pública de intermediación financiera, tiene como función exclusiva ofrecer servicios y realizar operaciones, conforme a las disposiciones de la Ley Monetaria y Financiera y sus normas de aplicación para los bancos múltiples.
