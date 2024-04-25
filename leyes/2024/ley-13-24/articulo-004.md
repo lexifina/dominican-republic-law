@@ -1,0 +1,1 @@
+Artículo 4.- Naturaleza jurídica. El Banco de Reservas de la República Dominicana-Banco Múltiple, es una empresa de intermediación financiera autónoma, propiedad del Estado dominicano, con patrimonio propio, personalidad jurídica y facultad para contratar, demandar en su propio nombre y ser demandado.
