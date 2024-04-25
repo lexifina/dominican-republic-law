@@ -1,0 +1,1 @@
+Artículo 45.- Derogaciones expresas. Queda derogada la Ley Orgánica del Banco de Reservas de la República Dominicana No.6133, del 17 de diciembre de 1962, y sus modificaciones, así como cualquier disposición legal o reglamentaria que le sea contraria a la presente ley.

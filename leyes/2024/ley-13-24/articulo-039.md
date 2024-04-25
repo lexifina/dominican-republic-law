@@ -1,0 +1,7 @@
+Artículo 39.- Regla general de distribución de beneficios. Los dividendos de los beneficios resultantes generados del ejercicio fiscal del Banco se distribuirán de la manera siguiente:
+
+1) El cuarenta por ciento (40%) de las utilidades será entregado al Estado dominicano, quien deberá recibirlas en el transcurso del año fiscal en que sean declaradas, y de no ejecutarse, las mismas pasarán a formar parte de las reservas patrimoniales del Banco. Del monto resultante, y antes de transferirlo al Estado, podrá destinar directamente un monto máximo de un quince por ciento (15%) para cubrir deudas del Estado y de sus dependencias con el Banco. En todo caso, el monto resultante solo será distribuido al Estado dominicano, cuando el Banco cumpla con los niveles de solvencia regulatoria y adecuación patrimonial, exigidos por la Ley Monetaria y Financiera y sus normas de aplicación;
+
+2) El sesenta por ciento (60%) de las utilidades distribuibles, será destinado a reservas patrimoniales.
+
+Párrafo.- En caso de que los niveles de capital del Banco no satisfagan los requerimientos de capital regulatorio establecidos en la Ley Monetaria y Financiera y sus normas de aplicación, o cuando el Consejo de Directores lo considere conveniente por razones financieras o estratégicas, las utilidades distribuibles o reservas patrimoniales, serán destinadas a cubrir las necesidades de capital hasta alcanzar el cien por ciento (100%) del capital faltante o del capital adicional que se decidiere aumentar.
