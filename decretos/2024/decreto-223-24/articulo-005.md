@@ -1,0 +1,1 @@
+ARTÍCULO 5. El comandante general del Ejército de República Dominicana queda autorizado a realizar las diligencias pertinentes para la ejecución de lo dispuesto en el presente decreto, de conformidad con las leyes.
