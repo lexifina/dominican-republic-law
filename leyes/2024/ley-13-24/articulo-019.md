@@ -1,0 +1,1 @@
+Artículo 19.- Secretaría General del Consejo. El Consejo de Directores será asistido por una Secretaría General, la cual contará con un equipo técnico para el ejercicio de sus funciones, conformado por un(a) secretario(a) titular y un suplente, ambos nombrados por el Consejo e independiente de la Alta Gerencia.
