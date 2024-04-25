@@ -1,0 +1,1 @@
+ARTÍCULO 2. El parque BHL ECO FREE ZONE funcionará en una (1) porción de terreno con un área de trescientos dos mil seiscientos veintiséis punto cuarenta y cinco metros cuadrados (302,626.45 m²), dentro del ámbito del inmueble identificado como Parcela núm. 1 del Distrito Catastral núm. 20, ubicado en el municipio de Montecristi, provincia Montecristi, República Dominicana.
