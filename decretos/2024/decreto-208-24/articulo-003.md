@@ -1,0 +1,1 @@
+ARTÍCULO 3: Se les instruye al Ministerio de Medio Ambiente y Recursos Naturales y al Consejo Estatal del Azúcar, ofrecer la más amplia colaboración posible a la Empresa de Transmisión Eléctrica Dominicana (ETED), con la finalidad de llevar a cabo la ejecución de las obras citadas en el artículo 1 del presente decreto.
