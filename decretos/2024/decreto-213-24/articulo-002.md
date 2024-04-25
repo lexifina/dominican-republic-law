@@ -1,0 +1,1 @@
+ARTÍCULO 2. El parque ZONA FRANCA INDUSTRIAL LA CUABA funcionará en una (1) porción de terreno con un área de cincuenta mil quinientos dieciocho punto diecinueve metros cuadrados (50.518.19 m2), dentro del ámbito del inmueble con designación catastral núm. 308584543436, ubicado en el municipio de Pedro Brand, provincia Santo Domingo, República Dominicana.
