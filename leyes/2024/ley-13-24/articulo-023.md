@@ -1,0 +1,3 @@
+Artículo 23.- Régimen de inhabilidades e incompatibilidades. A los miembros del Consejo les aplican las mismas causas de inhabilitación, separación o incompatibilidad dispuestas en la Ley Monetaria y Financiera y sus normas de aplicación.
+
+Párrafo.- Con excepción del ministro de Hacienda, los miembros del Consejo de Directores cuyo mandato haya terminado, no podrán realizar actividades de dirección, asesoría o representación legal alguna en entidades de intermediación financiera, por el período de un año, contado a partir del cese definitivo y, a su vez, permanecerán sujetos a la obligación de confidencialidad prevista en el artículo 21 de esta ley.
