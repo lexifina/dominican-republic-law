@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Comité de Administración y Cuidado del Estadio Tetelo Vargas tendrá bajo su cargo la administración, cuidado y conservación de dicho Estadio, incluyendo sus entornos, mediante la adopción de un adecuado programa de uso y mantenimiento.
