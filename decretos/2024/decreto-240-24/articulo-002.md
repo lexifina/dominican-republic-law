@@ -1,0 +1,1 @@
+ARTICULO 2. Colaboración institucional. Los entes y órganos del Poder Ejecutivo, en el ámbito de sus respectivas competencias, suministrarán a la Oficina Nacional de Apoyo a la Reforma Penitenciaria, ONAPREP, la colaboración que requiera para el cumplimiento de sus funciones.
