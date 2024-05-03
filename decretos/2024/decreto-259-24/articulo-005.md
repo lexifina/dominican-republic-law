@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Comité de Administración y Cuidado del Estadio Tetelo Vargas elaborará, dentro del plazo de sesenta (60) días hábiles a partir de la publicación del presente decreto, su reglamento de funcionamiento interno.
