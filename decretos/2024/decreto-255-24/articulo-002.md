@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables en todos sus efectos aquellas disposiciones contenidas en el Decreto núm. 425-23, del 18 de septiembre de 2023, que no hayan sido modificadas por medio del presente decreto.
