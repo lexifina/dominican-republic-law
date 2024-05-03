@@ -1,0 +1,1 @@
+ARTÍCULO 8. Las actuaciones del Comité de Administración y Cuidado del Estadio Tetelo Vargas no podrán entenderse en ningún modo como una sustitución de las funciones legalmente atribuidas a! Ministerio de Deportes y Recreación, en lo relativo a la administración, cuidado y conservación del mismo.
