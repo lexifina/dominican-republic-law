@@ -1,0 +1,5 @@
+Artículo 7. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a favor de Josefa Concepción Díaz García, titular de la cédula de identidad y electoral núm. 031-0038533-9, el solar municipal núm. 734, manzana municipal núm. 34, correspondiente al solar catastral núm. 10, manzana catastral núm. 365, D. C. núm. 01, con un área que mide ciento veinte metros cuadrados punto setenta y ocho decímetros cuadrados (120.78 m2), ubicado en el sector de Pueblo Nuevo, municipio Santiago de los Caballeros, provincia Santiago, por la suma de treinta mil setecientos sesenta y cinco pesos dominicanos con 75/100 (RD$30,765.75), con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 735. 2. Al este, solar municipal núm. 736. 3. Al sur, calle Abua Rodríguez 4. Al oeste, solar municipal núm. 732.
+
+Artículo 2. Queda modificado el artículo 5 del Decreto núm. 450-09, del 10 de junio de 2009, el cual fue modificado por el artículo 18 del Decreto núm. 588-10, del 16 de octubre de 2010, para que en lo adelante diga y disponga lo siguiente:
