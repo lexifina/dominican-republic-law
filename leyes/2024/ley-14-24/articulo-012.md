@@ -1,0 +1,1 @@
+Artículo 12.- Gratuidad de pruebas. En los casos de los centros públicos de salud, el Estado cubrirá los costos de realización de las pruebas de tamizaje neonatal para la detección temprana de enfermedades.
