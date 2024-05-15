@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se modifica el artículo 1 del Decreto núm. 273-23, del 28 de junio de 2023, para que en !o adelante disponga lo siguiente:
+
+‘‘ARTÍCULO 1. Se crea la Comisión Revisora de Contratos Relativos a la Disposición de Terrenos Propiedad del Consejo Estatal del Azúcar (CEA), con el objetivo de revisar los contratos suscritos por el CEA pendientes de ser remitidos al Congreso Nacional, efectuados previo a la entrada en vigencia del Decreto núm. 26816. y aquellos suscritos de conformidad con la parte in fine del artículo 6 del mismo decreto, que prohíbe la venta de terrenos propiedad de ese organismo salvo que la misma cuente con una autorización expresa previa del Poder Ejecutivo.”
+
+“PÁRRAFO. Además del objeto descrito en la parte capital del presente artículo, la comisión estará encargada de inventariar todos los terrenos propiedad del Estado, auditar las operaciones inmobiliarias de que han sido objeto, determinar la vocación de uso de los mismos, hacer eficientes los actos de levantamientos, modificaciones y actualizaciones parcelarias que permitan regularizar dichos terrenos y su tenencia.”
