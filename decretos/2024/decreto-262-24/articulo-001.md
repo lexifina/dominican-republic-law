@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea, de manera provisional, el Comité de Administración y Cuidado del Estadio José Briceño, hasta tanto sea incorporado como voluntariado en el Registro de Voluntariados en Instituciones Públicas, de conformidad con la Ley núm. 61-13, del 25 de abril de 2013 y su Reglamento de Aplicación contenido en el Decreto núm. 237-22, del 13 de mayo de 2022.
