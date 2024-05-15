@@ -1,0 +1,1 @@
+Artículo 1. Queda modificado el artículo 7 del Decreto núm. 621-07, del 23 de octubre de 2007, el cual fue modificado por el artículo 14 del Decreto núm. 473-19, del 13 de diciembre de 2019, para que en lo adelante diga y disponga lo siguiente:
