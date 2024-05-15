@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto garantizar a todos los niños y niñas recién nacidos, la detección temprana, atención y seguimiento de posibles alteraciones en el metabolismo y diversas enfermedades congénitas, mediante la realización de las pruebas del tamizaje neonatal.
