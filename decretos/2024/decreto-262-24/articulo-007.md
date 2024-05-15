@@ -1,0 +1,1 @@
+ARTÍCULO 7. La ejecución de los trabajos de mantenimiento del Estadio José Briceño estará a cargo del Ministerio de Deportes y Recreación, con tos fondos que a tales fines destine en su presupuesto, así como también con cualesquiera que para ello se reciban del sector privado y de las actividades remuneradas realizadas en el estadio.
