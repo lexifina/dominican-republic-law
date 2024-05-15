@@ -1,0 +1,5 @@
+Artículo 6.- Realización de prueba. Los centros públicos y privados de salud, establecidos dentro del territorio nacional, habilitados para la toma de pruebas y realización de las pruebas del tamizaje neonatal, están obligados a realizar dichas pruebas a todo niño o niña nacido en sus instalaciones, antes de que éstos abandonen el centro, observando los protocolos médicos establecidos.
+
+Párrafo I.- Si el centro público o privado de salud donde nazca el niño o niña no está habilitado para la realización de las pruebas del tamizaje neonatal, pero si para la toma de muestras, deberá tomarlas y remitirlas a un centro habilitado para su procesamiento y resultados.
+
+Párrafo II.- Si el centro público o privado de salud donde nazca el niño o niña no está habilitado para la toma de muestras ni para el procesamiento de las pruebas del tamizaje neonatal, el niño o niña deberá ser llevado a un centro habilitado para la toma de muestras o para la realización de las pruebas del tamizaje neonatal, bajo la vigilancia y seguimiento del Ministerio de Salud Pública y Asistencia Social (MISPAS).

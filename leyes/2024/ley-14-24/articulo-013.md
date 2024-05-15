@@ -1,0 +1,1 @@
+Artículo 13.- Seguro de salud. Las Administradoras de Riesgos de Salud (ARS), deben incluir, dentro de su cobertura, la realización de las pruebas que integran el tamizaje neonatal, para la detección temprana de alteraciones en el metabolismo y diversas enfermedades congénitas.
