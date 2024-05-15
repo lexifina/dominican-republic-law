@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las disposiciones del Decreto núm. 268-16 del 27 de septiembre de 2016, que no fueron modificadas por el Decreto núm. 307-21, del 10 de mayo de 2021, continúan vigentes y serán aplicadas por esta comisión en las tareas descritas en el artículo 1 del presente decreto.
