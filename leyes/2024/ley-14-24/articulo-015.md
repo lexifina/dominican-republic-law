@@ -1,0 +1,1 @@
+Artículo 15.- Acreditación de servicios y protocolos. El Ministerio de Salud Pública y Asistencia Social (MISPAS), debe establecer las normas para acreditar los servicios y establecimientos incluidos en esta ley, los protocolos de diagnóstico y tratamiento para los distintos tipos de condiciones y patologías diagnosticadas mediante el tamizaje neonatal.
