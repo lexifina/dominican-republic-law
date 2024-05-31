@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Comité de Administración y Cuidado del Pabellón de Voleibol del Centro Olímpico Juan Pablo Duarte tendrá bajo su cargo la administración, cuidado y conservación del pabellón ya mencionado, incluyendo sus entornos, mediante la adopción de un adecuado programa de uso y mantenimiento.
