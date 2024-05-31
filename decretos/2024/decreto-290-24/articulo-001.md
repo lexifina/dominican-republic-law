@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza a la Entidad de Gestión Colectiva de Arreglistas Musicales (EGECAM) a entrar en funcionamiento como una sociedad de gestión colectiva, en virtud del dictamen favorable de la Oficina Nacional de Derecho de Autor (ONDA) emitido mediante la Resolución núm. 010-2023, del 12 de julio de 2023.
