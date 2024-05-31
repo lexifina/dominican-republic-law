@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se excluye de la expropiación efectuada mediante el artículo 1, literal c), numeral 1 del Decreto núm. 1707, del 3 de enero de 1984, la parcela núm. 400402810180 (Antigua 1-F-2-A-2-1-3-Resto-120, del D. C. núm. 3), con una extensión superficial de 2,468.41 m2, ubicada en el Distrito Nacional, propiedad de las empresas Flor de Oro, S. A. y San Mari, S.R.L.
