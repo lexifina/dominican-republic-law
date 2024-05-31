@@ -1,0 +1,1 @@
+ARTÍCULO 5. El Comité de Administración y Cuidado del Pabellón de Voleibol del Centro Olímpico Juan Pablo Duarte elaborará, dentro del plazo de sesenta (60) días hábiles a partir de la publicación del presente decreto, su reglamento de funcionamiento interno.
