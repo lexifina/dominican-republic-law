@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al Centro Dominicano de Derechos Reprográficos (CEDODERE) a entrar en funcionamiento como una sociedad de gestión colectiva, en virtud del dictamen favorable de la Oficina Nacional de Derecho de Autor (ONDA) emitido mediante la Resolución núm. 014-2023, del 13 de noviembre de 2023.
