@@ -1,0 +1,1 @@
+ARTÍCULO 7. La ejecución de los trabajos de mantenimiento del Pabellón de Voleibol del Centro Olímpico Juan Pablo Duarte estará a cargo del Ministerio de Deportes y Recreación, con los fondos que a tales fines destine en su presupuesto, así como también con cualesquiera que para ello se reciban del sector privado y de las actividades remuneradas realizadas en el mismo.
