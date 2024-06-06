@@ -1,0 +1,1 @@
+Articulo 5.- Límites territoriales. Los límites del municipio Villa Central serán los siguientes: al norte, Bahía Neyba o Mar Caribe; al sur, la calle 1ra. con línea imaginaria que colinda con la fortaleza militar de la Base Aérea de Barahona; al este, prolongación avenida Enriquillo y el Mar Caribe; al oeste, colinda con el municipio de Barahona y la urbanización Blanquizales.
