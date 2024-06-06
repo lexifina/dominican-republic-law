@@ -1,0 +1,1 @@
+Articulo 9.- Transitorio. Los directores de juntas y vocales del Distrito Municipal La Victoria, permanecerán en sus funciones hasta tanto sean elegidos las nuevas autoridades del municipio La Victoria.
