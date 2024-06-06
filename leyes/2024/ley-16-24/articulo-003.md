@@ -1,0 +1,1 @@
+Articulo 3.- Creación del municipio. El distrito municipal Villa Central, perteneciente al municipio Barahona, provincia Barahona, queda elevado a la categoría de municipio, con el nombre “Villa Central” y con su cabecera en la zona urbana del actual poblado Villa Central.
