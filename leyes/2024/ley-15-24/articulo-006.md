@@ -1,0 +1,1 @@
+Artículo 6.- Ejecución de la ley. El Ministerio de Interior y Policía, el Consejo del Poder Judicial, la Junta Central Electoral y la Liga Municipal Dominicana tomarán todas las medidas administrativas necesarias para la ejecución de esta ley.
