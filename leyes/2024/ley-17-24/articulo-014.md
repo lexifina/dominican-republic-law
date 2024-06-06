@@ -1,0 +1,3 @@
+Artículo 14.- Modificación artículo 150 de la Ley núm.491-06. Se modifica el artículo 150, de la Ley núm.491-06, del 22 de diciembre de 2006, de Aviación Civil de la República Dominicana, para que diga:
+
+“Artículo 150.- Cualquier persona cuyo certificado, permiso o licencia le haya sido afectada por una orden temporal o definitiva o una sanción administrativa del Director o Directora General, podrá recurrir la decisión mediante los recursos administrativos previstos en la Ley núm.107-13, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.”
