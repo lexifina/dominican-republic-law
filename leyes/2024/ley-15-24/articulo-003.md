@@ -1,0 +1,1 @@
+Articulo 3.- Elevación de categoría. Se eleva el distrito municipal La Victoria, del municipio Santo Domingo Norte, provincia Santo Domingo, a la categoría de municipio, con el nombre municipio La Victoria, con su cabecera en el poblado de La Victoria.
