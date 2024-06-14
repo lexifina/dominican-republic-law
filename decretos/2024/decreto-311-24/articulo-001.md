@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara una situación de desastre de carácter regional como consecuencia de los daños y afectaciones causados por la vaguada que ha impactado el territorio nacional, generando significativos y grandes daños de manera particular en las provincias La Vega, Hermanas Mirabal, Espaillat, Duarte, Santiago y otras demarcaciones del país.
