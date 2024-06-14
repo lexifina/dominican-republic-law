@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye al Ministerio de Educación y el Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED) a realizar los trámites administrativos necesarios para continuar aplicando lo dispuesto en el Decreto núm. 661-22 y el presente decreto, incluyendo modificar en lo que sea requerido el acuerdo de colaboración suscrito entre ambas instituciones.
