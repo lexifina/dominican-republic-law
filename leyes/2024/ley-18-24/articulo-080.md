@@ -1,0 +1,1 @@
+Artículo 80.- Custodia de las evidencias. Las evidencias o documentos recopilados durante las actividades de control y auditoría deberán permanecer en los archivos de la Cámara de Cuentas, a cargo de la unidad responsable de su administración y custodia, conforme a las normas y disposiciones internas.

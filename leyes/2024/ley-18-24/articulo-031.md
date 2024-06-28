@@ -1,0 +1,1 @@
+Artículo 31.- Cuórum válido para sesionar. Para conformarse válidamente el cuórum de la Cámara de Cuentas a los fines de sesionar de forma ordinaria se requiere la presencia de las tres quintas partes (3/5) de sus miembros y de forma extraordinaria de la presencia de cuatro quintas partes (4/5).
