@@ -1,0 +1,3 @@
+Artículo 103.- Ajuste definitivo. Una vez aprobado el Presupuesto General del Estado, en caso de variación a la propuesta sometida, el Pleno de la Cámara de Cuentas deberá emitir una resolución de ajuste presupuestario en el que se consignará, de manera definitiva, los montos asignados a cada renglón y programa, siendo este su presupuesto anual definitivo, en estricto apego al principio de prioridad.
+
+Párrafo.- El presupuesto solo podrá ser variado con el voto favorable de las dos terceras partes de los miembros presentes del Pleno, con la debida justificación, de lo cual se informará a la Dirección General de Presupuesto para los fines pertinentes.
