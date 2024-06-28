@@ -1,0 +1,3 @@
+Artículo 99.- Recurso jerárquico. El recurso jerárquico deberá ejercerse ante el órgano de la Administración Pública de jerarquía inmediatamente superior al órgano que haya tomado la decisión controvertida, dentro de los quince (15) días francos, contados a partir de la fecha de recepción de la resolución que resuelva el recurso de reconsideración o de la fecha en que se considere confirmada la decisión recurrida.
+
+Párrafo.- Transcurridos treinta (30) días sin que la autoridad responsable de conocer del recurso jerárquico se haya pronunciado sobre el mismo, se considerará confirmada la decisión recurrida, y podrá interponerse el recurso contencioso administrativo por ante la Jurisdicción Contenciosa Administrativa.
