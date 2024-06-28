@@ -1,0 +1,1 @@
+Artículo 25.- Responsabilidad de los miembros de la Cámara de Cuentas. Los miembros de la Cámara de Cuentas serán responsables, conjunta y solidariamente, por los daños y perjuicios ocasionados a las personas físicas o jurídicas por actuación u omisión administrativa antijurídica, conforme a lo establecido por la Constitución de la República.
