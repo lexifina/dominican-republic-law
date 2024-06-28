@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Premio Anual Joven de Literatura se otorgará anualmente al joven dominicano que esté entre las edades de dieciocho (18) a treinta y cinco (35) años, que participe en uno de los géneros primarios de la literatura: poesía, cuento, novela o ensayo, con obra inédita.
