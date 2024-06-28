@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Premio Anual Joven de Literatura, organizado y coordinado por los ministerios de Cultura y de la Juventud, con el objetivo de promover la escritura y estimular la producción literaria y el talento de los jóvenes dominicanos.
