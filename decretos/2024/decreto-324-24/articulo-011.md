@@ -1,0 +1,1 @@
+ARTÍCULO 11. Colaboración institucional. Los entes y órganos del Poder Ejecutivo, en el ámbito de sus respectivas competencias, colaborarán con el Ministerio de Industria, Comercio y MIPYMES en la implementación de la ENFIS y sus planes de acción.
