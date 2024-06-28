@@ -1,0 +1,1 @@
+Artículo 108.- Dictado de reglamentos. En un plazo de noventa (90) días a partir de la entrada en vigencia de esta ley, el Pleno de la Cámara de Cuentas, dictará el Reglamento de Aplicación General de la Ley de Cámara de Cuentas, contentivo de todas las disposiciones de carácter reglamentario especial y particulares necesarias para su óptima ejecución.
