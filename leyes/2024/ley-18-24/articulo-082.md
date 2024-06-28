@@ -1,0 +1,1 @@
+Artículo 82.- Dirección de Gestión de Calidad. La Cámara de Cuentas dispondrá de una Dirección de Gestión de Calidad, que actuará a los fines de validar y garantizar el cumplimiento de las normas que rigen el ejercicio de la auditoría externa.
