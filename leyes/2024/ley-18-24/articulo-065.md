@@ -1,0 +1,1 @@
+Artículo 65.- Comunicación permanente. En el transcurso del examen, los auditores gubernamentales mantendrán constante comunicación con los servidores de la entidad u organismo auditado, dándoles oportunidad para que presenten pruebas o evidencias documentadas e información verbal pertinente a los asuntos sometidos a examen.
