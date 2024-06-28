@@ -1,0 +1,1 @@
+Artículo 26.- Separación. Los miembros de la Cámara de Cuentas sólo podrán ser separados de sus cargos, de manera definitiva, durante el ejercicio de su mandato, por la comisión de faltas graves en el ejercicio de sus funciones, cuando hayan sido destituidos por el Senado de la República, conforme a las reglas del juicio político establecidas en la Constitución y las leyes.
