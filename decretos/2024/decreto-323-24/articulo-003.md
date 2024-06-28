@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Premio Anual Joven de Literatura consistirá en un premio metálico y un diploma al joven galardonado en una de las modalidades que dispone el artículo 2, auspiciado por el Ministerio de Cultura o el Ministerio de la Juventud.
