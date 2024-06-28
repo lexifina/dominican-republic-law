@@ -1,0 +1,3 @@
+ARTÍCULO 7. El presente decreto entrará en vigencia el 1 de noviembre de 2024.
+
+PÁRRAFO. A partir de la fecha indicada en la parte capital del presente artículo, queda sin efecto cualquier suma o monto fijado por concepto de tasa aeroportuaria o especializada, así como también cualquier monto fijado como cargo por servicio de manejo de equipaje, establecido previamente mediante decreto o disposición de jerarquía inferior para ser percibido por parte de los aeropuertos concesionados y privados por la prestación de servicios aeroportuarios a los pasajeros, incluyendo, a modo enunciativo, uso de infraestructuras, servicios de seguridad auxiliar e inversiones en equipos y sistemas de seguridad.

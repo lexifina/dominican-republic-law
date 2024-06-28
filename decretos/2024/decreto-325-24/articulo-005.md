@@ -1,0 +1,1 @@
+ARTÍCULO 5. De la tasa aeroportuaria señalada en el artículo 2 del presente decreto, las empresas operadoras de los aeropuertos privados continuarán pagando a favor del Organismo Internacional Regional de Sanidad Agropecuaria (OIRSA) la tasa aeroportuaria gubernamental de quince centavos de dólar de los Estados Unidos de América (USD$ 0.15) por pasajero en entrada y salida.
