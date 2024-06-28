@@ -1,0 +1,1 @@
+Artículo 78.- Receptividad de los auditores. Los auditores deberán mantener una actitud receptiva o de comunicación con los representantes legales, administradores o responsables de los entes u órganos auditados, para ofrecerles oportunidad de presentar pruebas o evidencias documentadas e información verbal relativas a los expedientes sometidos a examen.
