@@ -1,0 +1,1 @@
+ARTÍCULO 12. Articulación con otros poderes del Estado. El Ministerio de Industria, Comercio y MIPYMES, en el proceso de elaboración, coordinación y ejecución de la ENFIS, podrá invitar a los demás poderes del Estado y órganos constitucionales, con el propósito de coordinar con estos las acciones que entiendan pertinentes.
