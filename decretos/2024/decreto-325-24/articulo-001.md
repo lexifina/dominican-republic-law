@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se acogen las resoluciones de la Comisión Aeroportuaria números 6893 y 6900, del 18 de diciembre de 2023 y 21 de marzo de 2024, respectivamente, en virtud de las cuales se disponen las tasas indicadas en lo adelante del presente decreto.
