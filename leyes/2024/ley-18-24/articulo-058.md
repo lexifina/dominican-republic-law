@@ -1,0 +1,1 @@
+Artículo 58.- Facultad. Es facultad exclusiva de la Cámara de Cuentas, el control externo realizado durante y posterior a la ejecución presupuestaria, de conformidad con lo que establece la Constitución de la República.

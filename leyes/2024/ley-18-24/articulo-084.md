@@ -1,0 +1,5 @@
+Artículo 84.- Informe sobre la cuenta pública. La Cámara de Cuentas presentará al Congreso Nacional, a más tardar al día treinta (30) del mes de abril de cada año, su Informe de Análisis y Evaluación de la Ejecución del Presupuesto General del Estado, en base al estado de recaudación e inversión de las rentas, conforme a lo dispuesto por la Constitución de la República.
+
+Párrafo I.- El Informe de Análisis y Evaluación de la Ejecución del Presupuesto General del Estado estará acompañado de los resultados de las auditorías, estudios e investigaciones especiales practicados durante el mismo período, debiendo poner en conocimiento de la sociedad, por medios electrónicos o cualesquiera otros contemplados en su presupuesto, dichos resultados.
+
+Párrafo II.- El Informe de Análisis y Evaluación de la Ejecución del Presupuesto General del Estado contendrá los resultados de la auditoría practicada a la Cámara de Cuentas, así como la forma en que esta ha cumplido sus objetivos y metas institucionales a través de los indicadores de gestión.
