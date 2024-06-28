@@ -1,0 +1,1 @@
+Artículo 70.- Órgano técnico de control. La Cámara de Cuentas es el órgano técnico de control fiscal de los recursos públicos, de los procesos administrativos del Estado y del patrimonio público, función que ejerce a través de los procedimientos de fiscalización establecidos por esta ley y sus reglamentos.
