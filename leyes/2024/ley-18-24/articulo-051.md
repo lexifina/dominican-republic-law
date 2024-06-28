@@ -1,0 +1,3 @@
+Artículo 51.- Estatuto de la función pública de los servidores de la Cámara de Cuentas. Los funcionarios o servidores de la Cámara de Cuentas quedarán sometidos al Régimen de la Carrera Administrativa Especial de la Cámara de Cuentas, el cual se fundamentará en el mérito y profesionalización de la función pública.
+
+Párrafo.- Los funcionarios o servidores de la Cámara de Cuentas que al momento de entrada en vigencia del Régimen de Carrera Administrativa Especial de la Cámara de Cuentas que ya se encontraban inscritos en el Régimen de Carrera Administrativa, podrán optar por el ingreso al Régimen de Carrera Administrativa Especial de la Cámara de Cuentas o continuar en su ley de incorporación.
