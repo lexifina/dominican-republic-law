@@ -1,0 +1,1 @@
+ARTÍCULO 3. De la tasa aeroportuaria señalada en el artículo 2 del presente decreto, la empresa concesionaria de los aeropuertos estatales pagará, a favor del Departamento Aeroportuario, la tasa aeroportuaria gubernamental de un dólar con cincuenta y siete centavos de los Estados Unidos de América (USDS1.57) por pasajero transportado en entrada y salida.
