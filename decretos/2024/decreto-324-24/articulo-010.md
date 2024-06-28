@@ -1,0 +1,1 @@
+ARTÍCULO 10. Actualización de la ENFIS. El Ministerio de Industria, Comercio y MIPYMES podrá actualizar anualmente el contenido de la ENFIS, ajustando los objetivos, líneas de acción y metas que hayan sufrido algún cambio durante ese tiempo. El Ministerio de Industria, Comercio y MIPYMES establecerá la metodología de actualización de la ENFIS.
