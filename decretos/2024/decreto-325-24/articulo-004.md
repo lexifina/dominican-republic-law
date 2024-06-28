@@ -1,0 +1,1 @@
+ARTÍCULO 4. De la tasa aeroportuaria señalada en el artículo 2 del presente decreto, las empresas operadoras de los aeropuertos privados pagarán, a favor del Departamento Aeroportuario, la tasa aeroportuaria gubernamental de un dólar con cuarenta y dos centavos de los Estados Unidos de América (USDS1.42) por pasajero transportado en entrada y salida.
