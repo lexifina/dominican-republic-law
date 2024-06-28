@@ -1,0 +1,1 @@
+Artículo 14.- Jurisdicción. La Cámara de Cuentas tiene jurisdicción nacional, de manera independiente de cualquier gestión administrativa de desconcentración que determine para su efectivo funcionamiento.
