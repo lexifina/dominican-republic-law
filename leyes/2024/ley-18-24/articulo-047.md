@@ -1,0 +1,1 @@
+Artículo 47.- Estructura institucional. La Cámara de Cuentas dispondrá, para el desempeño de sus atribuciones constitucionales, legales y administrativas, de la estructura institucional de conformidad a los parámetros de organización establecidos.
