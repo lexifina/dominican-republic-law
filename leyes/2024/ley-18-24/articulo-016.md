@@ -1,0 +1,1 @@
+Artículo 16.- Composición. La Cámara de Cuentas está compuesta por cinco (5) miembros elegidos por el Senado de la República, de las ternas que le presente la Cámara de Diputados, por un período de cuatro (4) años y permanecerán en sus funciones hasta que sean designados sus sustitutos.
