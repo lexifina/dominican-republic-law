@@ -1,0 +1,1 @@
+Artículo 43.- Secretaría General. La Secretaría General es un órgano de carácter técnico dirigido por un secretario general, que será designado por el Pleno a partir de una terna presentada por el presidente de la Cámara de Cuentas.
