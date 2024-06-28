@@ -1,0 +1,1 @@
+ARTÍCULO 4. Plan de acción. Dentro de un plazo de sesenta (60) días contados a partir de la fecha de publicación del presente decreto, el Ministerio de Industria, Comercio y MIPYMES deberá presentar al presidente de República un plan de acción que incluya un calendario de trabajo para la elaboración e implementación de la ENFIS.
