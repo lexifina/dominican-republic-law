@@ -1,0 +1,1 @@
+Artículo 37.- Transcripción. Las sesiones del Pleno de la Cámara de Cuentas serán ampliadas o inextenso, debiendo ser grabadas en audio y vídeo u otros medios electrónicos, a fin de crear una audioteca y videoteca como extensiones de las actas, manteniéndose para fines de referencia, las grabaciones “inextenso y a viva voz”.

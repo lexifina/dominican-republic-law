@@ -1,0 +1,3 @@
+Artículo 74.- Auditorías de gestión. La auditoría de gestión tiene por finalidad determinar si los programas ejecutados por las instituciones del Estado se ajustan a los objetivos establecidos en el Presupuesto General del Estado y si la administración al ejecutarlos ha cumplido con los criterios de eficiencia, de economía y adecuado cuidado del ambiente, ajustándose a las mejores prácticas gubernamentales.
+
+Párrafo.- Por su alcance, la auditoría de gestión tiene relación con la evaluación de sistemas, procesos, resultados, proyectos de obras públicas, de desarrollo social o el manejo del ambiente.
