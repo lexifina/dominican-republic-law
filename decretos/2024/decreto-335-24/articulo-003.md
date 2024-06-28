@@ -1,0 +1,3 @@
+Artículo 3. Se autoriza al Ayuntamiento del municipio de Moca, provincia Espaillat, a vender a José Francisco Tejada Morel, titular de la cédula de identidad y electoral núm. 054-0062131-3, por la suma de un millón de pesos dominicanos con 00/100 (RD$1,000,000.00), una porción de terreno con un área superficial de cuatrocientos metros cuadrados (400.00 m2), ubicada dentro de la designación catastral núm. 313484030658, D. C. núm. 12, matrícula núm. 1100027985, sector Urbanización Yenny María II, municipio de Moca, provincia Espaillat, con los siguientes colindantes:
+
+1. Al norte, calle I. 2. Al sur, Ayuntamiento Municipal P. núm. 313484030658 (resto). 3. Al este, calle O. 4. Al oeste, Ayuntamiento Municipal P. núm. 313484030658 (resto).
