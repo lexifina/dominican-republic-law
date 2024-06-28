@@ -1,0 +1,1 @@
+Artículo 88.- Responsabilidad civil. Sin perjuicio de las acciones administrativas y penales, la Cámara de Cuentas podrá sugerir que se inicie toda acción de naturaleza civil, que considere pertinente, contra los responsables de los hechos u omisiones que causen perjuicio al Estado.
