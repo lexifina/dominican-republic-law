@@ -1,0 +1,1 @@
+Artículo 11.- Naturaleza. La Cámara de Cuentas es el órgano constitucional, superior, colegiado y externo de control fiscal de los recursos públicos, de los procesos administrativos y del patrimonio del Estado.
