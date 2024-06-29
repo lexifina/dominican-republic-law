@@ -1,0 +1,1 @@
+ARTÍCULO 6. Concluido el procedimiento de contratación bajo el alcance del presente decreto, la Superintendencia del Mercado de Valores deberá remitir un informe al Poder Ejecutivo sobre los resultados de la contratación de seguridad nacional ejecutada en el marco del presente decreto.
