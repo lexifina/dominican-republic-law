@@ -1,0 +1,1 @@
+ARTÍCULO 58. Conducción estratégica institucional. Cada ministro o ministra orientará, seguirá, controlará y autoevaluará su gestión propia y la de las unidades desconcentradas incorporadas a su ministerio, así como ejercerá la tutela administrativa sobre las unidades descentralizadas adscritas a su ministerio.
