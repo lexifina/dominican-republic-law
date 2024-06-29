@@ -1,0 +1,1 @@
+ARTÍCULO 12. Periodicidad y sede. El Consejo de Ministros se reúne de forma ordinaria en el Palacio Nacional sito en la ciudad de Santo Domingo de Guzmán, Distrito Nacional o en el lugar que indique la convocatoria del o de la presidente de la República, por lo menos una vez por trimestre y de manera extraordinaria cuando lo convoque el o la presidente de la República.
