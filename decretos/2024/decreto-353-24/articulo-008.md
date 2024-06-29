@@ -1,0 +1,1 @@
+ARTÍCULO 8. Finalidad. El Consejo de Ministros es el órgano de coordinación de los asuntos generales de gobierno y tiene como finalidad organizar y agilizar el despacho de los asuntos de la Administración Pública en beneficio de los intereses generales de la Nación y al servicio de la ciudadanía.
