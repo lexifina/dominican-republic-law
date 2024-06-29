@@ -1,0 +1,1 @@
+ARTÍCULO 9. Unidad para la Gestión de Resultados. La Unidad para la Gestión de Resultados estará conformada por un representante técnico de alto nivel de cada una de las instituciones que conforman la Comisión Meta RD 2036 y su coordinación será designada por la misma Comisión.
