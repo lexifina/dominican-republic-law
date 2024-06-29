@@ -1,0 +1,3 @@
+ARTÍCULO 4. Dependencias directas de la Presidencia de la República. En adición a los órganos que la Constitución o la ley determinen como dependencia directa del o de la presidente de la República, este o esta contará bajo su autoridad directa, orgánica y funcional con un despacho presidencial integrado por los asesores y personal de confianza y las unidades de asesoría y de apoyo técnico que entienda necesarias.
+
+PÁRRAFO. El o la presidente de la República establecerá, organizará y regulará por decreto las unidades que le brindan apoyo técnico y administrativo con apego a los principios que rigen la organización administrativa.
