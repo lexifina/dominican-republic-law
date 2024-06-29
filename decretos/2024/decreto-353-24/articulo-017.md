@@ -1,0 +1,3 @@
+ARTÍCULO 17. Del ministerio. El ministerio es la unidad básica de la estructura del Poder Ejecutivo en que se distribuyen los asuntos de gobierno, y el órgano central de la dirección, planificación, coordinación, seguimiento, ejecución, evaluación y control de las políticas, estrategias, planes, programas y de toda actividad administrativa sobre la cual ejerce su rectoría.
+
+PÁRRAFO. El ministro o ministra es el garante de la unidad y adecuación de la organización y funcionamiento de su sector, entendido éste como el conjunto de los entes y órganos administrativos cuyas atribuciones públicas incumben, por su materia sustantiva, a la rectoría de dicho ministerio.
