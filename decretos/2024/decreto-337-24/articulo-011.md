@@ -1,0 +1,1 @@
+ARTÍCULO 11. Se instruye a las instituciones y ministerios responsables de ejecutar los programas y proyectos identificados en el Plan Meta 2036 a priorizar los mismos en sus planes estratégicos y operativos, a fin de garantizar su ejecución, así como la asignación presupuestaria necesaria para el cumplimiento de los requerimientos del Plan Meta RD 2036.
