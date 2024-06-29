@@ -1,0 +1,1 @@
+ARTÍCULO 2. El presente procedimiento de excepción deberá realizarse acorde a las disposiciones de la Constitución de la República y la normativa vigente en materia de contrataciones públicas y deberá ejecutarse a través de un circuito especial en el Sistema Electrónico de Contrataciones Públicas, operado por la Dirección General de Contrataciones Públicas (DGCP).
