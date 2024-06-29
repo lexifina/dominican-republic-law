@@ -1,0 +1,5 @@
+ARTÍCULO 76. Transitorio. El Ministerio de Administración Pública coordinará los procesos de readecuación de la estructura interna de los ministerios que deriven de lo dispuesto en el presente reglamento, dentro de un plazo de 12 meses a partir de su entrada en vigencia.
+
+PÁRRAFO I. Los consejos consultivos que se hayan convertido en unidades de gestión sustantivas u operativas, perdiendo su carácter originario, podrán ser integrados a la estructura interna del ministerio correspondiente con el rango idóneo a sus funciones efectivas y la denominación que resulte más conveniente, si así lo considerare el ministro correspondiente. En caso contrario, se deberá disponer su supresión.
+
+PÁRRAFO II. Los consejos que requieran unidades ejecutivas u operativas, y cuya estructura de representación pluralista de los intereses o instituciones constituya una especificidad esencial de su dirección y misión, serán incorporados en la jerarquía de un ministerio en calidad de servicios desconcentrados funcionalmente y podrán guardar su denominación.
