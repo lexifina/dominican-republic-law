@@ -1,0 +1,3 @@
+ARTÍCULO 74. Elaboración de la propuesta de revisión. Con base en la evaluación ex post de su plan estratégico de fortalecimiento institucional, cada ministerio establecerá un diagnóstico de la organización administrativa en su sector y el programa de revisión que necesite, remitiendo el mismo y la propuesta al Ministerio de Administración Pública.
+
+PÁRRAFO. El Ministerio de Administración Pública elaborará, cada 3 años, un diagnóstico institucional de cada sector, con base en los resultados enviados por los ministerios y órganos que monitorean sistemas de evaluación y control. Presentará el informe al o a la presidente de la República y al Consejo de Ministros con las reformas que recomiende.
