@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al uso del procedimiento de excepción por situaciones de seguridad nacional establecidos en el numeral 1 del párrafo del artículo 6 de la Ley núm. 340-06 y sus modificaciones, para la contratación del Servicio de Centro de Operaciones de Seguridad (SOC) por parte de la Superintendencia del Mercado de Valores.
