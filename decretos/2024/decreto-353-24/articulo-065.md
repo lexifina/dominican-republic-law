@@ -1,0 +1,5 @@
+ARTÍCULO 65. Simplificación de las estructuras administrativas. Cada ministerio someterá su sector, por lo menos cada tres años, a un diagnóstico institucional que examine la racionalidad de su estructura organizacional e identifique las duplicaciones de funciones, inadecuaciones de estatuto o atribuciones y dificultades o incumplimientos que se deberían corregir para optimizar su eficacia y eficiencia. Con base en tal diagnóstico y en concertación con el Ministerio de Administración Pública cada ministerio diseñará un programa de fusión, supresión, reestructuración de órganos o entes en el sector con un calendario de vencimiento de plazos.
+
+PÁRRAFO. En la perspectiva de los estudios de impacto previstos en el artículo 7 de la Ley núm. 247-12, Orgánica de la Administración Pública, las propuestas de creación de nuevos órganos o entes administrativos deberán contemplar un análisis de la necesidad, oportunidad y racionalidad de la creación, de la forma jurídica elegida y del impacto sobre el gasto público y una propuesta correlativa de reducción de los órganos o entes ejerciendo funciones o atribuciones similares.
+
+SECCIÓN III CALIDAD DE LA GESTIÓN PÚBLICA
