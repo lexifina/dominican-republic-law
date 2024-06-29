@@ -1,0 +1,1 @@
+ARTÍCULO 2. Objetivo. La Comisión Meta RD 2036 tiene por objetivo articular los sectores público y privado, para identificar acciones y reformas necesarias que permitan lograr la meta de duplicar el tamaño del PIB real dominicano al año 2036, así como lograr las metas establecidas en la Estrategia Nacional de Desarrollo (END) y en la Estrategia Nacional de Competitividad (ENC).
