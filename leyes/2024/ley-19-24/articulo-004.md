@@ -1,0 +1,3 @@
+Artículo 4.- Creación. Se crea el Instituto Dominicano de Meteorología (INDOMET) como una entidad autónoma y descentralizada del Estado dominicano, provisto de personalidad jurídica, con autonomía administrativa, financiera y técnica, encargada del diseño y ejecución de la política meteorológica y climática del territorio nacional.
+
+Párrafo.- El Instituto Dominicano de Meteorología (INDOMET) está adscrito al Ministerio de Medio Ambiente y Recursos Naturales, el cual ejerce sobre él la potestad de tutela, a los fines de verificar que su funcionamiento se ajuste a las disposiciones establecidas en esta ley.
