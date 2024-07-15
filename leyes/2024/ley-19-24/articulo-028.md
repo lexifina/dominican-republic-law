@@ -1,0 +1,1 @@
+Artículo 28.- Traspaso de obligaciones. En un plazo de un año, a partir de la entrada en vigencia de esta ley, el Instituto Dominicano de Meteorología (INDOMET) asume las obligaciones contractuales y pasivos que pesen sobre la Oficina Nacional de Meteorología (ONAMET).
