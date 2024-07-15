@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto crear el Instituto Dominicano de Meteorología (INDOMET) como órgano regulador y responsable de las actividades e informaciones meteorológicas y climáticas en el territorio nacional.
