@@ -1,0 +1,1 @@
+ARTICULO 13. Priorización de la reforma normativa. Se priorizará la elaboración del nuevo anteproyecto de Ley Orgánica de la Policía Nacional y de sus reglamentos de aplicación. Estos marcos legales serán el referente para la organización del banco de proyectos, planes y programas para la implementación del proceso de reforma, modernización y transformación policial.
