@@ -1,0 +1,5 @@
+Artículo 24.- Traslado de apropiaciones presupuestarias. En un plazo de un año, a partir de la entrada en vigencia de esta ley, el Poder Ejecutivo realizará los traslados de las apropiaciones presupuestarias de los recursos asignados a la Oficina Nacional de Meteorología (ONAMET), al Instituto Dominicano de Meteorología (INDOMET), hasta que se apruebe el Presupuesto General del Estado del año siguiente a la entrada en vigencia de esta ley.
+
+Párrafo I.- Se hará una transferencia gradual de los fondos asignados en el Presupuesto General del Estado a la Oficina Nacional de Meteorología (ONAMET), al Instituto Dominicano de Meteorología (INDOMET), en razón de un cincuenta por ciento dentro de los primeros seis meses de la entrada en vigencia de esta ley, hasta completar el cien por ciento del traspaso de estos en un plazo de un año.
+
+Párrafo II.- Los montos de las apropiaciones a trasladar se calcularán deduciendo del total del presupuesto vigente de la Oficina Nacional de Meteorología (ONAMET), de la ejecución presupuestaria realizada hasta la fecha de entrada en vigencia de esta ley.
