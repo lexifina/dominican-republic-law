@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional estadounidense y ciudadano dominicano Edwin José Antigua Ramos, por motivo de los cargos que se le imputan en la acusación sustitutiva en el caso núm. 1:20-CR-140 (J. Wilson), (también conocido como CRIM núm. 1:20-CR-140 y caso núm. 1:20-CR-140), presentado el 1 de julio de 2020 ante el Tribunal de Distrito de los Estados Unidos, Distrito Medio de Pensilvania, los cuales son los siguientes:
+
+Cargo 1. Asociación delictuosa para distribuir y poseer con la intención de distribuir 400 gramos o más de una mezcla y sustancia que contiene una cantidad detectable de fentanilo, en violación del Título 21, Código de los Estados Unidos, secciones 846, 841 (a) (1) y 841 (b) (1) (A) (vi).
+
+Cargo 2. Posesión con la intención de distribuir 40 gramos o más de una mezcla y sustancia que contiene una cantidad detectable de fentanilo, en violación del Título 21, Código de los Estados Unidos, Sección 841 (a) (1) y 841 (b) (1) (B) (vi).
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional estadounidense y ciudadano dominicano Edwin José Antigua Ramos, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
