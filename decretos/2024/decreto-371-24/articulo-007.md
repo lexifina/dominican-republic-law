@@ -1,0 +1,7 @@
+ARTÍCULO 7. Legitimidad social. La Comisión Ejecutiva para la implementación de los planes, estrategias y políticas de transformación y profesionalización de la Policía Nacional, creada mediante el Decreto núm. 2-22, del 17 de enero de 2022, integrará una mesa asesora como la instancia de representación de la sociedad civil para hacer recomendaciones al comisionado ejecutivo y validar que los resultados del diálogo social tengan incidencia sobre el proceso de la reforma, modernización y transformación policial. Este diálogo social tendrá un enfoque nacional, inclusivo y participativo.
+
+- 66 -
+
+Párrafo I. La mesa asesora contará con un secretario, apoyado por un equipo de la Dirección de Planificación y Desarrollo (DIPLAN) de la Policía Nacional. Este secretario tendrá a su cargo el diseño de las metodologías de los diálogos, la recopilación y sistematización de los insumos, la elaboración de los proyectos y la gestión y sistematización de la memoria documental de la reforma, modernización y transformación policial. Será el encargado de presentar los insumos necesarios para las diferentes sesiones de validación de la mesa asesora y proporcionar la información que le sea solicitada por el equipo técnico del comisionado ejecutivo.
+
+Párrafo II. Los demás integrantes de la mesa asesora tendrán carácter honorífico. Todos los miembros deberán contar con experiencia en gestión de proyectos, administración pública, seguridad ciudadana, justicia, persecución penal, policía, academia, cooperación internacional y demás áreas afines.
