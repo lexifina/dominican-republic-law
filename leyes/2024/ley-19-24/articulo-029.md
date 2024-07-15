@@ -1,0 +1,1 @@
+Artículo 29.- Banco Nacional de Datos Meteorológicos. A partir de la entrada en vigencia de esta ley, el Banco Nacional de Datos Meteorológicos (BANDAMET), creado mediante el Decreto No.845-03, del 3 de septiembre de 2003, a cargo de la Oficina Nacional de Meteorología, quedará a cargo del Instituto Dominicano de Meteorología (INDOMET).
