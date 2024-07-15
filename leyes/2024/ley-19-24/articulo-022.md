@@ -1,0 +1,1 @@
+Artículo 22.- Reglamento de aplicación. El Ministerio de Medio Ambiente y Recursos Naturales, en un plazo de ciento ochenta días, a partir de la promulgación y publicación de esta ley, elaborará y propondrá al Poder Ejecutivo el reglamento de aplicación.
