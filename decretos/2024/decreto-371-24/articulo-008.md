@@ -1,0 +1,3 @@
+ARTÍCULO 8. Alineación presupuestaria. Con el objetivo de lograr un adecuado gasto e inversión, se deberá armonizar las distintas fuentes de financiamiento, tanto públicas como privadas, para su uso exclusivo en la ejecución del banco de proyectos estratégicos del proceso de reforma, modernización y transformación policial.
+
+Párrafo. Los gastos operacionales en los que se deba incurrir para la ejecución de lo dispuesto en el presente decreto, incluyendo las contrataciones de personal y asesores, quedan a cargo del Ministerio de Interior y Policía, tras la validación del comisionado ejecutivo establecido en el Decreto núm. 2-22.
