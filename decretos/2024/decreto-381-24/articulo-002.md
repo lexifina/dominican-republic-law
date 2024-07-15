@@ -1,0 +1,3 @@
+Artículo 2. Se autoriza al Ayuntamiento del municipio Monte Plata, provincia Monte Plata, a vender a Dania Aguilera Riverón, titular de la cédula de identidad y electoral núm. 0600018994-1, por la suma de un millón ochocientos setenta y un mil ochocientos sesenta y cuatro pesos dominicanos con 68/100 (RD$1,871,864.68), una porción de terreno con un área superficial de doscientos veintiocho mil doscientos setenta y seis punto dieciocho metros cuadrados (228,276.18 m2), ubicada dentro de la Parcela núm. 41 (Parte), D. C. núm. 64-B, matrícula núm. 1200001822, ubicada en el Mamey, municipio Monte Plata, provincia Monte Plata, con los siguientes linderos:
+
+1. Al norte, Josefa Santana. 2. Al sur, Nasario Santana. 3. Al este, Ramón Marte. 4. Al oeste, José Merchón.
