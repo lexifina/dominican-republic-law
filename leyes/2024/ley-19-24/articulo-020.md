@@ -1,0 +1,1 @@
+Artículo 20.- Asistencia interinstitucional. Ante la emisión de alertas y avisos de cualquier evento meteorológico, que amenace al territorio dominicano, todas las instituciones públicas y privadas deben brindar la asistencia y facilidades que el INDOMET requiera, para el desempeño de sus funciones.
