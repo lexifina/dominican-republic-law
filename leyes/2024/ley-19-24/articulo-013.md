@@ -1,0 +1,1 @@
+Artículo 13.- Dirección Ejecutiva. Se crea la Dirección Ejecutiva del Instituto Dominicano de Meteorología (INDOMET) como la máxima autoridad ejecutiva, administrativa y de representación legal, la cual estará representada por un director ejecutivo.

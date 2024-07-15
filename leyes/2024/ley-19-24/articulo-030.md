@@ -1,0 +1,1 @@
+Artículo 30.- Derogación de Decreto No.176-17, del 25 de mayo de 2017. Queda derogado el Decreto No.176-17, del 25 de mayo de 2017, que dispone que, a partir de la emisión de este decreto, la Oficina Nacional de Meteorología pasará a ser dependiente del Ministerio de Obras Públicas y Comunicaciones, derogando el Decreto No.764-03, del 12 de agosto de 2003.
