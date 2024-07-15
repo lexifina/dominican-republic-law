@@ -1,0 +1,1 @@
+Artículo 27.- Traspaso de bienes. En un plazo de un año, a partir de la entrada en vigencia de esta ley, los bienes muebles e inmuebles que estén siendo usufructuados por la Oficina Nacional de Meteorología (ONAMET), pasarán a formar parte del patrimonio del Instituto Dominicano de Meteorología (INDOMET).
