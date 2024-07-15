@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del presente decreto. El presente decreto tiene por objeto establecer los principios rectores, los lineamientos generales y la gobernanza del proceso de reforma, modernización y transformación policial.
