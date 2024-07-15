@@ -1,0 +1,1 @@
+Artículo 26.- Traspaso de responsabilidades y atribuciones. Todas las responsabilidades y las atribuciones que las leyes y los decretos le asignan a la Oficina Nacional de Meteorología (ONAMET) pasarán a su continuador institucional, el Instituto Dominicano de Meteorología (INDOMET).
