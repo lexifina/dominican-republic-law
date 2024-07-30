@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Esta ley se aplica a todas las actividades realizadas en los centros logísticos, las empresas operadoras de centros logísticos y las empresas operadoras logísticas que se desarrollen en el territorio nacional.

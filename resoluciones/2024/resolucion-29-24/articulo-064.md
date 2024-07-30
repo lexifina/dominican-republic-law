@@ -1,0 +1,1 @@
+Artículo 64.- Unidades de medidas. En el reglamento de esta ley se definirá la forma de declaración de las unidades de medida, en los casos de fraccionamiento o cualquier otra transformación menor de las mercancías que modifique la unidad de medida con la cual ingresaron al inventario de la empresa operadora logística.
