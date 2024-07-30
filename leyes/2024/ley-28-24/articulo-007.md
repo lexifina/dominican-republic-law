@@ -1,0 +1,1 @@
+Artículo 7.- Comando. El Cuerpo Especializado de Mitigación a Emergencias y Desastres (CEMED) estará comandado por un oficial general/contralmirante o un coronel/capitán de navío, miembro de cualquiera de las tres instituciones castrenses que componen las Fuerzas Armadas, designado por el presidente de la República.
