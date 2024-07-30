@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre. Se ordena la colocación en bronce del nombre de Ricardo Gioriber Arias en la parte frontal del palacio de voleibol ubicado dentro del Centro Olímpico Juan Pablo Duarte, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
