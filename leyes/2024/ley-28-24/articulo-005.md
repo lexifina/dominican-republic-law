@@ -1,0 +1,1 @@
+Artículo 5.- Misión. El Cuerpo Especializado de Mitigación a Emergencias y Desastres (CEMED) tendrá por misión Desarrollar Operaciones Militares No Bélicas (OMNB) de mitigación y respuesta ante situaciones de emergencia y desastres, para apoyar a las autoridades nacionales para brindar apoyo a las instituciones encargadas de tareas de mitigación.
