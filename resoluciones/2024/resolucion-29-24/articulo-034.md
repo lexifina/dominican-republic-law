@@ -1,0 +1,3 @@
+Artículo 34.- Evaluación de desempeño de las empresas. El Consejo Nacional de Logística solicitará a la Dirección General de Aduanas (DGA), evaluar cada tres (3) años el desempeño de las empresas operadoras de centros logísticos y las empresas operadoras logísticas, mediante indicadores objetivos y medibles, de conformidad con el mercado internacional y nacional de los servicios brindados por este tipo de empresa.
+
+Párrafo.- La Dirección General de Aduanas (DGA) establecerá, mediante un manual, los parámetros e indicadores objetivos y para evaluar el cumplimiento de los objetivos de exportación de servicios de las empresas operadoras logísticas.
