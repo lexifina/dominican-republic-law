@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar a Ricardo Gioriber Arias, al designar con su nombre el palacio de voleibol ubicado dentro del Centro Olímpico Juan Pablo Duarte, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
