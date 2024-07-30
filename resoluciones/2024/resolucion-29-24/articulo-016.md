@@ -1,0 +1,1 @@
+Artículo 16.- Certificación. La certificación mediante la cual se otorgue la licencia de operación a la empresa operadora del centro logístico, definirá el espacio físico delimitado en el que se autoriza a realizar las operaciones y servicio logístico medido en metros cuadrados, el cual, además, deberá estar identificado con su ubicación o coordenadas geográficas.

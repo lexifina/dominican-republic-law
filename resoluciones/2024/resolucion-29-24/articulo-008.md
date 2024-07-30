@@ -1,0 +1,1 @@
+Artículo 8.- Invitación a otras instituciones. El presidente del Consejo podrá convocar, en calidad de invitados, con voz, pero sin voto, al titular de alguna otra institución pública o privada que se estime necesaria, por las funciones que ejerza y su relación con el desarrollo de los asuntos relacionados a la logística.
