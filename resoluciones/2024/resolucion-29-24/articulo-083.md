@@ -1,0 +1,1 @@
+Artículo 83.- Condición de zona franca. A partir de la entrada en vigencia de esta ley, las empresas que tengan la condición de zonas francas, como centros logísticos, mantendrán esta condición, en virtud de la Ley núm. 8-90, del 15 de enero de 1990, sobre Fomento de Zonas Francas.
