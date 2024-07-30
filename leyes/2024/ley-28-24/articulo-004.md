@@ -1,0 +1,1 @@
+Artículo 4.- Creación. Se crea el Cuerpo Especializado de Mitigación a Emergencias y Desastres (CEMED) compuesto por miembros de las Fuerzas Armadas y dependiente del Ministerio de Defensa, con el objetivo de aumentar la capacidad de respuesta del Estado dominicano ante los efectos de los fenómenos naturales o antropogénicos que incidan en el territorio nacional.
