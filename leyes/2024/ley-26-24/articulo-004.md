@@ -1,0 +1,43 @@
+Artículo 4.- Incremento en las apropiaciones de gastos. Se autoriza al Poder Ejecutivo a incrementar las apropiaciones presupuestarias de gastos por un monto de treinta y cinco mil trescientos sesenta millones cuatro mil cuatrocientos veintitrés pesos dominicanos (RD$35,360,004,423), que se destinarán de acuerdo con el detalle del Cuadro núm. 1. Este monto ha sido incluido en el total de erogaciones indicado en el artículo 2 de la presente ley.
+
+CUADRO 1: AUMENTO DE APROPIACIONES DE GASTOS
+
+DETALLLE
+
+VALORES EN RD$
+
+GASTOS
+
+0201 PRESIDENCIA DE LA REPÚBLICA
+
+0202 MINISTERIO DE INTERIOR Y POLICÍA
+
+0203 MINISTERIO DE DEFENSA
+
+0205 MINISTERIO DE HACIENDA
+
+0207 MINISTERIO DE SALUD PÚBLICA Y ASISTENCIA SOCIAL
+
+0209 MINISTERIO DE TRABAJO
+
+0212 MINISTERIO DE INDUSTRIA, COMERCIO Y MIPYMES (MICM)
+
+0220 MINISTERIO DE ECONOMÍA, PLANIFICACIÓN Y DESARROLLO
+
+0223 MINISTERIO DE LA VIVIENDA, HABITAT Y EDIFICACIONES (MIVHED)
+
+0401 JUNTA CENTRAL ELECTORAL
+
+0999 ADMINISTRACIÓN DE OBLIGACIONES DEL TESORO NACIONAL
+
+Total
+
+AUMENTO 35,360,004,423
+
+320,257,980 3,871,096,767
+
+97,113,875 20,330,808 7,059,034,492 27,177,500 7,000,000,000
+
+6,967,253 6,399,950,000 2,520,800,000 8,037,275,748
+
+35,360,004,423
