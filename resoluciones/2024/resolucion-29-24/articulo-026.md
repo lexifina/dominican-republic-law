@@ -1,0 +1,1 @@
+Artículo 26.- Servicios mutuos. En los casos en que, dentro de un mismo centro logístico, empresas operadoras logísticas y zonas francas industriales se demanden servicios mutuos o se suplan mercancías o materiales, deberán cumplir todos los trámites y controles como si no estuviesen dentro de un mismo parque o centro logístico.
