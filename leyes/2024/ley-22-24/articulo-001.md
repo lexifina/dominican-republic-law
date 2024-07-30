@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto garantizar la atención efectiva al requerimiento de los servicios judiciales por parte de los habitantes de los distintos municipios de la provincia Santo Domingo, a través de la creación de los distritos judiciales de Santo Domingo Este, Santo Domingo Norte y Santo Domingo Oeste.
