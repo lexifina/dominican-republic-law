@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre Ricardo Gioriber Arias, el palacio de voleibol ubicado dentro del Centro Olímpico Juan Pablo Duarte, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
