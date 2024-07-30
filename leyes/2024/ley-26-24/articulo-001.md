@@ -1,0 +1,1 @@
+Artículo 1.- Estimación de ingresos. Se aprueba una nueva estimación de los ingresos del Gobierno Central para el ejercicio presupuestario del año 2024, por un monto de un millón de millones doscientos veintidós mil setecientos treinta y cuatro millones cuatrocientos seis mil ochocientos cincuenta y nueve pesos dominicanos (RD$1,222,734,406,859).
