@@ -1,0 +1,1 @@
+Artículo 57.- Tolerancias en discrepancias de inventario. La Dirección General de Aduanas (DGA) establecerá en el manual de procedimientos y operaciones los índices de tolerancia correspondientes para los arqueos de inventarios, tomando en cuenta la naturaleza, el tipo de mercancías y el proceso de que se trate.
