@@ -1,0 +1,1 @@
+Artículo 12.- Organización interna. El Reglamento para la conformación de la estructura orgánica y funcional del Cuerpo Especializado de Mitigación a Emergencias y Desastres (CEMED), será elaborado por el Ministerio de Defensa y sometido en un plazo de seis meses al presidente de la República para su emisión.
