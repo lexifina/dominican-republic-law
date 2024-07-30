@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de tarja. Se ordena la colocación de una tarja identificativa con los datos biográficos de Orlando Jorge Mera, en el sitio designado como la entrada del mirador ubicado dentro del Parque Nacional El Morro, provincia Montecristi.
