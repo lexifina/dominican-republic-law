@@ -1,0 +1,1 @@
+Artículo 86.- Derogación. Esta ley deroga el Decreto núm.262-15, del 03 de septiembre de 2015, que establece el Reglamento de los Centros Logísticos y de las Operaciones de las Empresas Operadoras Logísticas.
