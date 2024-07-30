@@ -1,0 +1,1 @@
+Artículo 6.- Convocatoria. Las convocatorias a las reuniones del Consejo serán realizadas por su presidente o por el secretario, según corresponda, debiéndose reunir al menos una vez cada dos (2) meses.

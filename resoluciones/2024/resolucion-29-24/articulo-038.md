@@ -1,0 +1,1 @@
+Artículo 38.- Consignación o endoso. Las mercancías que ingresen o salgan de las empresas operadoras logísticas también podrán ser consignadas o endosadas en el documento de transporte a nombre del consignatario de la carga, de un proveedor de logística tercerizada o de la empresa operadora logística siempre y cuando dicho documento lo permita.
