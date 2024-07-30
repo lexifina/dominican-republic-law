@@ -1,0 +1,1 @@
+Artículo 9.- Restricciones para incorporar disposiciones no previstas en el ejercicio presupuestario del año 2024. Se autoriza al Poder Ejecutivo, para que, a través del Ministerio de Hacienda, accione y restrinja cualquier disposición administrativa no prevista en el marco de la Ley núm.80-23 y la presente ley que la modifica.
