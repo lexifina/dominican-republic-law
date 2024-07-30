@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de tarja. Se ordena la colocación de una tarja identificativa con datos biográficos de Ricardo Gioriber Arias en la parte frontal del palacio de voleibol ubicado dentro del Centro Olímpico Juan Pablo Duarte, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
