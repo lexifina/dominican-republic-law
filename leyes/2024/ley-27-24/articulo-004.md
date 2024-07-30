@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre. Se ordena la colocación del nombre de Orlando Jorge Mera, en el sitio designado para la entrada del mirador ubicado dentro del Parque Nacional El Morro, provincia Montecristi.
