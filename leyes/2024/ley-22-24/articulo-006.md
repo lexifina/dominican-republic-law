@@ -1,0 +1,1 @@
+Artículo 6.- Jurisdicción sobre juzgados de paz. Los juzgados de paz ordinarios, municipales y especiales de tránsito, ubicados en los distintos municipios de la provincia Santo Domingo, quedan bajo la jurisdicción y ubicación de los distritos judiciales correspondientes, establecidos en esta ley.
