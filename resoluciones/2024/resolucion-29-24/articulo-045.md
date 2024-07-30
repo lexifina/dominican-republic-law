@@ -1,0 +1,1 @@
+Artículo 45.- Traslado de cargas de empresas. Para los fines de traslado de cargas procedentes de empresas de zonas francas hacia empresas operadoras logísticas, estas deben cumplir los mismos requisitos descritos en el artículo 44, además de cumplir con las formalidades y procedimientos establecidos por la Dirección General de Aduanas (DGA).
