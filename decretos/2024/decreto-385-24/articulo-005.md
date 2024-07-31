@@ -1,0 +1,1 @@
+ARTÍCULO 5. Derogaciones. El presente decreto deroga el artículo 4 del Decreto núm. 149-21, que aprueba el Plan General para la Reforma y Modernización de la Administración Pública, de! 11 de marzo de 2021, así como cualquier otra disposición de igual o inferior jerarquía que le sea contraria.
