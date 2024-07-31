@@ -1,0 +1,5 @@
+ARTÍCULO 36. Legitimación activa. De acuerdo con lo establecido en la Ley núm. 10713, el inicio de un procedimiento administrativo sancionador por la comisión de las infracciones administrativas previstas en la Ley núm. 34-23, podrá ser requerido a solicitud de parte. Tendrá legitimación activa para realizar dicho requerimiento, en primer lugar, la persona con Trastorno del Espectro Autista (TEA) afectada por la conducta ilícita.
+
+PÁRRAFO I. La autonomía de la persona con Trastorno del Espectro Autista (TEA) deberá primar en todo momento. Sin embargo, cuando la condición de discapacidad de la persona afectada lo requiera, se permitirá la solicitud de inicio de la acción a cargo de su representante legal. La persona con Trastorno del Espectro Autista (TEA) podrá designar a una persona para que, en su nombre, agote formalidades del procedimiento sancionador, mediante mecanismos simplificados, de modo que no supongan una carga adicional a ésta.
+
+PÁRRAFO II. La representación de los menores de edad con Trastorno del Espectro Autista (TEA) en los procesos sancionadores será realizada por sus padres o tutores, o por las vías legalmente establecidas a falta de éstos.
