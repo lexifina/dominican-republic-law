@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al general de brigada Félix Edwin Santana Morillo, ERD, para que pueda usar la presea “Distinción Militar”, otorgada por la Secretaría de la Defensa Nacional de los Estados Unidos Mexicanos, con motivo a su participación en la sesión inaugural de la Conferencia de los Ejércitos Americanos (CEA).
