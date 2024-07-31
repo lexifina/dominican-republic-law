@@ -1,0 +1,1 @@
+ARTÍCULO 41. Destino de las multas. Las sanciones pecuniarias a las que se refiere la Ley núm. 34-23, impuestas por el ente u órgano administrativo competente, serán recaudadas a favor de CONADIS y del organismo administrativo sancionador que haya impuesto la sanción de que se trate, en una proporción de cincuenta por ciento (50%) para cada organismo.
