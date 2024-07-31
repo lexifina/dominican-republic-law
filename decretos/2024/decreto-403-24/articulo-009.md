@@ -1,0 +1,1 @@
+ARTÍCULO 9. Representación legal. Los miembros de cada comisión podrán representarse por sus respectivos sustitutos legales o por las personas que designen, dentro del marco legal, y ejercerán funciones de manera honorífica, ya sea que se trate de miembros de instituciones gubernamentales o no gubernamentales.
