@@ -1,0 +1,1 @@
+Artículo 18.- Excepción. Quedan exceptuados del régimen administrativo sancionador establecido en esta ley, los miembros del Poder Legislativo, Poder Judicial y de los órganos constitucionales extrapoder, los cuales quedan sometidos a los procedimientos previstos en la Constitución de la República.
