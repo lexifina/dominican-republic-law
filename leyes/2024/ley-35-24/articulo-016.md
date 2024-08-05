@@ -1,0 +1,1 @@
+Artículo 16.- Sanciones por infracciones graves. Los servidores públicos que incurran en las infracciones graves establecidas en el numeral 1) del artículo 15 serán sancionados con la suspensión del puesto público por un periodo de seis (6) meses a dos (2) años, sin disfrute de sueldo.
