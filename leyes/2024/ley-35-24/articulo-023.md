@@ -1,0 +1,1 @@
+Artículo 23.- Regulaciones internas por el Ministerio de Hacienda. El Ministerio de Hacienda, dentro del ámbito de sus competencias, podrá dictar reglamentos y resoluciones internas para la aplicación de esta ley.
