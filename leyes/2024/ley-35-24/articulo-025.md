@@ -1,0 +1,1 @@
+Artículo 25.- Reglamento de aplicación. El Poder Ejecutivo dictará el reglamento de aplicación de esta ley, en un plazo máximo de ciento ochenta (180) días a partir de la fecha de su entrada en vigencia.
