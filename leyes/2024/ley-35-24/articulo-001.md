@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer las condiciones para el logro de una prudente, responsable y transparente gestión financiera del Estado, creando reglas para el comportamiento fiscal, con el fin de garantizar el desarrollo económico y sostenible del país.
