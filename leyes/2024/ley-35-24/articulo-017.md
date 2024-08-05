@@ -1,0 +1,1 @@
+Artículo 17.- Sanciones por infracciones muy graves. Los servidores públicos que incurran en las infracciones muy graves establecidas en el numeral 2) del artículo 15 serán sancionados con la destitución del puesto público y la inhabilitación para prestar servicios al Estado por un periodo de hasta cinco (5) años, contados a partir de la fecha de notificación de la destitución.
