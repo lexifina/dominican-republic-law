@@ -1,0 +1,1 @@
+Artículo 13.- Competencia de determinación de responsabilidad civil. Los procesos y determinación de la responsabilidad civil o patrimonial derivada de las acciones u omisiones antijurídicas imputadas son competencia de la Jurisdicción Contencioso Administrativa, de conformidad con la legislación aplicable.
