@@ -1,0 +1,1 @@
+Artículo 7.- Publicación del escenario de la regla fiscal. El Ministerio de Hacienda elaborará y publicará, cada año, en la fecha que se establecerá mediante reglamento, un Marco Fiscal de Mediano Plazo (MFMP) que incluirá las proyecciones de los principales agregados fiscales de los cuatro años siguientes considerando el cumplimiento de la regla fiscal.
