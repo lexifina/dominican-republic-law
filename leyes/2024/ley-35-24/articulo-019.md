@@ -1,0 +1,1 @@
+Artículo 19.- Sanciones aplicables. En adición a las responsabilidades y sanciones establecidas en esta ley, el servidor o funcionario público será pasible de las sanciones penales y civiles previstas en otras disposiciones legales.
