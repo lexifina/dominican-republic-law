@@ -1,0 +1,1 @@
+Artículo 6.- Gasto de capital. El gasto de capital del Gobierno General Nacional será presupuestado de acuerdo con lo establecido en el Plan Nacional de Inversión Pública y tomando en consideración los techos presupuestarios de cada año en particular.
