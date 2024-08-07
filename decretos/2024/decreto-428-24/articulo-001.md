@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 1 del Decreto núm. 317-13, del 8 de noviembre de 2013, para que en lo adelante donde diga ZONA FRANCA INDUSTRIAL EMIMAR, se lea ZONA FRANCA INDUSTRIAL EMILIO REYES VARGAS.
