@@ -1,0 +1,1 @@
+Artículo 5.- Domicilio social. La sociedad comercial Corporación Turística Cabo Rojo tendrá domicilio social en la República Dominicana, quedando sujeta a la disposición estatutaria su dirección específica, pudiendo establecer sucursales dentro y fuera del país.
