@@ -1,0 +1,1 @@
+Artículo 5.- Ejecución de la ley. El Ministerio de Interior y Policía, el Consejo del Poder Judicial, la Junta Central Electoral, la Liga Municipal Dominicana, el Ministerio de Economía, Planificación y Desarrollo y la Junta del Distrito Municipal de La Caleta, tomarán todas las medidas administrativas necesarias para la ejecución de la presente ley.
