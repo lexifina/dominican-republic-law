@@ -1,0 +1,1 @@
+Artículo 4.- Medios de pruebas. Como medios de pruebas se tomarán en cuenta todos los medios admisibles como publicaciones, videos, audios, localización digital, conversaciones telefónicas, redes sociales, comunicación oficial o reconocimiento, así como todas aquellas referencias, testigos e información dignos de credibilidad.
