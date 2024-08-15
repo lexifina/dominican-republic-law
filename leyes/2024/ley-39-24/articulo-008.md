@@ -1,0 +1,1 @@
+Artículo 8.- Modificación. Esta ley modifica en lo que sea necesario la Ley No.163-01, del 16 de octubre de 2001, que crea la provincia de Santo Domingo, y modifica los artículos 1 y 2 de la Ley No.5220, sobre División Territorial de la República Dominicana;
