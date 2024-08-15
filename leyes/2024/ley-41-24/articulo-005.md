@@ -1,0 +1,1 @@
+Artículo 5.- Transcripción de sentencia. La sentencia que declare dicho fallecimiento será transcrita en la oficialía del Estado Civil de la primera circunscripción del municipio San Cristóbal, provincia San Cristóbal.
