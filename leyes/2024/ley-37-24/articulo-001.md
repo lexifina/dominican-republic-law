@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto garantizar la atención efectiva al requerimiento de los servicios judiciales por parte de los habitantes del municipio Bajos de Haina, provincia San Cristóbal, a través de la creación del Distrito Judicial del Municipio Bajos de Haina, provincia San Cristóbal.
