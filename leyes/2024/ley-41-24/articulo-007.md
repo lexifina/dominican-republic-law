@@ -1,0 +1,1 @@
+Artículo 7.- Reaparición. En caso de que se pruebe la existencia de una persona que haya sido declarada judicialmente fallecida, en acuerdo con esta, regirán las disposiciones contenidas en el Título IV: De los Ausentes. Capítulo I: De la Presunción de Ausencia, del Código Civil de la República Dominicana.
