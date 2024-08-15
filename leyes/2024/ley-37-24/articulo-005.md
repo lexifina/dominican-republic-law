@@ -1,0 +1,1 @@
+Artículo 5.- Jurisdicción sobre juzgados de paz. Los juzgados de paz ordinarios, municipales y especiales de tránsito, ubicados en el municipio Bajos de Haina, de la provincia San Cristóbal, quedan bajo la jurisdicción y ubicación del distrito judicial Bajos de Haina establecido en esta ley.
