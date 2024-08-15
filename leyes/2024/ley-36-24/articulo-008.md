@@ -1,0 +1,3 @@
+Artículo 8.- Aportes del Estado. El Estado dominicano, en calidad de fideicomitente del Fideicomiso Pro-Pedernales, podrá transferir los bienes y derechos del patrimonio fideicomitido que sean necesarios para aportar el capital social requerido para la constitución de la sociedad comercial Corporación Turística Cabo Rojo, previa redacción de un informe de valuación preparado por un comisario de aportes, de conformidad con la ley.
+
+Párrafo.- Como contraprestación por sus aportes, el Estado dominicano recibirá las acciones correspondientes al valor de los bienes aportados a través del Fideicomiso Pro-Pedernales.
