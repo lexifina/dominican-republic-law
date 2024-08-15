@@ -1,0 +1,1 @@
+Artículo 4.- Misión. La misión principal de la sociedad comercial Corporación Turística Cabo Rojo será desarrollar y operar las infraestructuras de servicios, hoteleras, comerciales y otros para la promoción del Proyecto Turístico de Cabo Rojo y sus obras complementarias mediante la construcción, ejecución de proyectos, negocios, inversión, comercialización y administración.
