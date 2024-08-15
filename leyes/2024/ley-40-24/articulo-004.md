@@ -1,0 +1,1 @@
+Artículo 4.- Órganos de ejecución. Las autoridades del Ministerio de Interior y Policía, la Suprema Corte de Justicia, la Junta Central Electoral (JCE), la Liga Municipal Dominicana, tomarán todas las medidas administrativas necesarias para la ejecución de la presente ley.
