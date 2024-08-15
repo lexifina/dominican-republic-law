@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto modificar el artículo 10 de la Ley núm. 15-24, del 2 de julio de 2024, que eleva el distrito municipal La Victoria, provincia Santo Domingo, a la categoría de municipio.
