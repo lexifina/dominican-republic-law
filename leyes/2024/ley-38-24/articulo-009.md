@@ -1,0 +1,1 @@
+Artículo 9.- Efectos de la invocación de la cláusula de conciencia. El ejercicio de la cláusula de conciencia por el periodista tiene por efecto la dimisión, con derecho a una indemnización a cargo del medio de comunicación similar a la que corresponde al desahucio.
