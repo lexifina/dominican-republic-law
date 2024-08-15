@@ -1,0 +1,1 @@
+Artículo 8.- Ejecución de la ley. El Consejo del Poder Judicial y la Procuraduría General de la República tomarán todas las medidas administrativas para la ejecución de esta ley y la Suprema Corte de Justicia designará a los jueces, conforme a la recomendación del Consejo del Poder Judicial.
