@@ -1,0 +1,1 @@
+Artículo 9.- Derogatoria. Se deroga la Ley No.107-04, del 24 de febrero de 2004, que eleva la sección de La Caleta, del municipio de Boca Chica, provincia Santo Domingo, a la categoría de Distrito Municipal.
