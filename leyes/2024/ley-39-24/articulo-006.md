@@ -1,0 +1,1 @@
+Artículo 6.- Elección de autoridades. Las autoridades del Municipio La Caleta serán escogidas en las elecciones municipales del año 2028, que serán convocadas y celebradas por la Junta Central Electoral.
