@@ -1,0 +1,1 @@
+Artículo 7.- Conocimiento de casos a la entrada en vigor de la ley. Los casos que a la entrada en vigor de esta ley estén siendo conocidos en salas o tribunales ubicados en los distritos judiciales San Cristóbal y Villa Altagracia, no obstante puedan ser competencia de otros distritos judiciales, continuarán su curso hasta la finalización correspondiente.
