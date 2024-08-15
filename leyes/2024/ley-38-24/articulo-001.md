@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto crear un marco jurídico que establezca y garantice la cláusula de conciencia como un derecho de los periodistas sobre su independencia en el desempeño de su función profesional y su integridad deontológica frente a hechos producidos en el seno de la empresa o institución periodística a la cual pertenezca.
