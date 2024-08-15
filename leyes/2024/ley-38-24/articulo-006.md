@@ -1,0 +1,1 @@
+Artículo 6.- Sujeto activo de la cláusula de conciencia. La titularidad del ejercicio de este derecho corresponde a los periodistas o los profesionales de la comunicación, que son los sujetos activos que pueden ejercer este derecho en los medios de comunicación, tanto públicos como privados donde laboren y hayan acordado un contrato de trabajo.
