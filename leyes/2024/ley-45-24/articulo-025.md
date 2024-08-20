@@ -1,0 +1,1 @@
+Artículo 25.- Presupuesto inicial. Hasta tanto se realice la asignación presupuestaria dispuesta en el artículo 24, el presidente de la República dispondrá una asignación especial para el inicio de operaciones del Consejo de Desarrollo Ecoturístico de la Provincia Independencia.
