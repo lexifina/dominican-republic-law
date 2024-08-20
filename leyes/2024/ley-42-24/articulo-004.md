@@ -1,0 +1,1 @@
+Artículo 4.- Señalización. El Ministerio de Obras Públicas y Comunicaciones (MOPC) procederá a la señalización del tramo de carretera que va desde el puente sobre el río Bacuí hasta el Alto de Los Rojas, municipio Salcedo, provincia Hermanas Mirabal, según lo dispuesto en esta ley.
