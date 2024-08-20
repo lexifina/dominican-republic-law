@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del señor Juan Bautista Rojas Almánzar, por su trayectoria social, profesional y política, con la designación de su nombre del tramo carretero desde el puente sobre el río Bacuí hasta el Alto de Los Rojas, municipio Salcedo, provincia Hermanas Mirabal.
