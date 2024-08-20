@@ -1,0 +1,1 @@
+Artículo 4.- Ejecución. El Ministerio de Cultura y la alcaldía de San José de Ocoa quedan encargados para ejecutar las medidas correspondientes para la aplicación de la presente ley; así como realizar periódicamente eventos culturales, paneles, tertulias y conferencias para promover el valor del patrimonio histórico, cultural y ecológico de la provincia San José de Ocoa.
