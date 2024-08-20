@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se extiende hasta el 16 de agosto de 2028 la vigencia de la Comisión de Fomento a la Tecnificación del Sistema Nacional de Riego, creada mediante el Decreto núm. 204-21, del 30 de marzo de 2021, para que esta pueda cumplir con los objetivos para los que fue creado.
