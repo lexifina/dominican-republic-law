@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena al Ministerio de Educación colocar el nombre en bronce en la parte frontal del plantel escolar y una tarja que contenga los datos biográficos de la profesora Diana Antonia Rodríguez Guzmán.
