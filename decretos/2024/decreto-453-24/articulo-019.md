@@ -1,0 +1,1 @@
+ARTÍCULO 19. Reparto de los beneficios. El reparto de los beneficios netos potenciales de cada año se realizará conforme a lo que disponga una ley especial aprobada por el Congreso Nacional. Hasta que dicha ley sea aprobada, el reparto se efectuará de acuerdo con las disposiciones de la Ley de Sociedades y las decisiones de la Asamblea General de Accionistas.
