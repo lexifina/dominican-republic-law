@@ -1,0 +1,1 @@
+ARTÍCULO 20. Fondos especiales. Además del Fondo de Reserva Legal, la Empresa Minera Dominicana, S. A., podrá crear Fondos Especiales a los que se destinará un porcentaje de los beneficios netos obtenidos, según lo determine la Asamblea General o lo establezca una ley especial. Estos fondos tendrán objetivos específicos determinados por dichas instancias.
