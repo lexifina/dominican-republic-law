@@ -1,0 +1,1 @@
+Artículo 6.- Fondos. Los fondos para la aplicación de la presente ley provendrán de los recursos asignados al Ministerio de Medio Ambiente y Recursos Naturales en la ley de presupuesto general del Estado.
