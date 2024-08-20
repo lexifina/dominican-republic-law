@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Juan Bautista Rojas Almánzar, el tramo carretero desde el puente sobre el río Bacuí hasta el Alto de Los Rojas, municipio Salcedo, perteneciente a la provincia Hermanas Mirabal.
