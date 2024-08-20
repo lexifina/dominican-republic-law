@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Esta ley es de aplicación específica dentro del ámbito de la sección Palmarito, municipio Salcedo, provincia Hermanas Mirabal; y surtirá efecto en todo el territorio nacional.
