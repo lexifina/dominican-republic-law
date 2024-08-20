@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se extiende hasta el 16 de agosto de 2028 la vigencia del Gabinete para el Desarrollo del Sistema de Transferencia de Competencias desde los Órganos y Entes del Poder Ejecutivo hacia la Administración Local, creado mediante el Decreto núm. 734-22, del 12 de diciembre de 2022, para que este pueda cumplir con los objetivos para los que fue creado.
