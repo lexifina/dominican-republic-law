@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se excluye de la expropiación efectuada mediante el artículo 1, literal h), del Decreto núm. 813, del 28 de abril de 1975, el solar núm. 20, Manzana 349, del D. C. 1, del Distrito Nacional, (matrícula núm. 0100374144), con una extensión superficial de 144.05 m2, ubicada en el Distrito Nacional, propiedad de la empresa Inversiones Leixpa, S. R. L.
