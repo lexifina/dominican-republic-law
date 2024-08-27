@@ -1,0 +1,3 @@
+ARTÍCULO 14. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Severino Antonio Suriel Ortiz, titular de la cédula de identidad y electoral núm. 034-0027300-3, por la suma de ciento siete mil quinientos veinticinco pesos dominicanos con 00/100 (RD$107,525.00), el solar municipal núm. 13, manzana municipal núm. 9, dentro de la parcela catastral núm. 154-A, del distrito catastral núm. 06, con una extensión superficial de noventa y siete punto setenta y cinco metros cuadrados (97.75 m2), ubicado en el sector Gregorio Luperón, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar núm. 12. 2. Al sur, solar núm. 14. 3. Al este, calle O. 4. Al oeste, solares números 40 y 39.
