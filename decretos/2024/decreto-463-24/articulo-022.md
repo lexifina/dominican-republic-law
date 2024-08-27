@@ -1,0 +1,3 @@
+ARTÍCULO 22. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Domingo Rodríguez Fabián, titular de la cédula de identidad y electoral núm. 0220021445-6, por la suma de cuatrocientos veintinueve mil quinientos cuarenta pesos dominicanos con 00/100 (RD$429,540.00), el solar que está dentro del ámbito de la manzana catastral núm. 48, solar núm. 3 (parte), del distrito catastral núm. 01, con una extensión superficial de doscientos ochenta y seis punto treinta y seis metros cuadrados (286.36 m2), ubicado en el municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, solar núm. 2. 2. Al sur, solar núm. 4. 3. Al este, calle San Bartolomé 4. Al oeste, solares números 2, 6 y 7.
