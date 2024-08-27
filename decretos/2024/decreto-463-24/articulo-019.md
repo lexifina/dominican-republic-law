@@ -1,0 +1,3 @@
+ARTÍCULO 19. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Freddy Alfonso Peña Jiménez, titular de la cédula de identidad y electoral núm. 093-0016083-6, por la suma de setecientos diecinueve mil cincuenta y cinco pesos dominicanos con 00/100 (RD$719,055.00), el solar que está dentro del ámbito de la manzana catastral núm. 50, solar núm. 16, del distrito catastral núm. 01, con una extensión superficial de cuatrocientos setenta y nueve punto treinta y siete metros cuadrados (479.37 m2), ubicado en el municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, manzana núm. 50 (resto). 2. Al sur, calle Las Marías. 3. Al este, manzana núm. 50 (resto). 4. Al oeste, manzana núm. 50 (resto).
