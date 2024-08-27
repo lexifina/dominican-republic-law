@@ -1,0 +1,3 @@
+Artículo 1. Se autoriza al Ayuntamiento del municipio Baní, provincia Peravia, a vender a Marina Rafaela de los Ángeles Pimentel de Isa, titular de la cédula de identidad y electoral núm. 001-0072229-7, por la suma de cinco millones trescientos trece mil doscientos pesos dominicanos con 00/100 (RD$5,313,200.00), el solar dentro del ámbito de la parcela catastral núm. 976 (parte), D. C. núm. 5, matrícula núm. 3000496696, con una extensión superficial de mil trescientos veintiocho punto treinta metros cuadrados (1,328.30 m2), ubicado en Salinas, municipio Baní, provincia Peravia, con los siguientes linderos:
+
+1. Al norte, Bahía Las Calderas. 2. Al sur, calle principal. 3. Al este, Sr. Jorge Domeneche. 4. Al oeste, Sr. Octavio Tavera.
