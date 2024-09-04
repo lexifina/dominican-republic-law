@@ -1,0 +1,1 @@
+Artículo 4.- Designación del Pabellón Bajo Techo del Complejo Deportivo de Moca. Se designa con el nombre de doctor Rubén Lulo Gitte, el Pabellón Bajo Techo del Complejo Deportivo de la ciudad de Moca, provincia Espaillat.
