@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto la creación de la Reserva Natural de Flora y Fauna a los Manglares de Las Garitas, ubicados en Las Garitas del municipio Sánchez, provincia Samaná, a fin de garantizar su conservación.
