@@ -1,0 +1,1 @@
+Artículo 6.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en la Ley de Presupuesto General del Estado, en el capítulo correspondiente al Ministerio de Deportes y Recreación (MIDEREC).
