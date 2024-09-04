@@ -1,0 +1,1 @@
+Artículo 4.- Promoción y señalización. El Ayuntamiento del municipio Cevicos instalará las señalizaciones y hará las promociones de lugar, referentes a resaltar al municipio de Cevicos, como Capital de la Piña.
