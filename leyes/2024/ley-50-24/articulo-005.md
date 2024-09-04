@@ -1,0 +1,1 @@
+Artículo 5.- Reservas privadas. El Ministerio de Medio Ambiente y Recursos Naturales podrá declarar las áreas privadas correspondientes, dentro del polígono de Reserva Natural de Flora y Fauna a los Manglares de Las Garitas, con el procedimiento establecido en la Ley núm.202-04, del 30 de julio de 2004, Ley Sectorial de Áreas Protegidas.
