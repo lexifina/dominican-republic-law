@@ -1,0 +1,1 @@
+Artículo 4.- Señalización. El Ministerio de Obras Públicas y Comunicaciones (MOPC) queda encargado de la señalización de la Autopista Circunvalación de Azua, de la provincia Azua, con el nombre de doctor Simón B. Pelletier Lajara.
