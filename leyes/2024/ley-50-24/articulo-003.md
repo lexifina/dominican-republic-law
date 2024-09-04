@@ -1,0 +1,5 @@
+Artículo 3.- Adición del numeral 74.1. Se agrega el numeral 74.1 al artículo 37 de la Ley núm.202-04, del 30 de julio de 2004, Ley Sectorial de Áreas Protegidas, correspondiente a la categoría V: Reservas Naturales, creando la Reserva Natural de flora y fauna a los manglares de Las Garitas, ubicados en el municipio Sánchez, provincia Samaná, que dirá como sigue:
+
+“74.1) Reserva Natural de Flora y Fauna a los Manglares de Las Garitas. Con los límites que se describen a continuación: La primera parcela se estableció en una porción de manglar en la parte oeste, localizada en las coordenadas utm_y-2124517. La segunda parcela se encuentra al este de la primera parcela, a unos 80 metros de distancia en la coordenada utm_x-442867, utm_y-2124518. La tercera parcela en Las Garitas Arriba, con las coordenadas utm_x-444156, utm_y-2124525, llamándosele a esta zona el Manglar de Pedro Aloida.
+
+La primera parcela del manglar tiene un área de 22,976 metros cuadrados, igual a 2.2 hectáreas. La segunda parcela tiene un área aproximada de 20,882.28 metros cuadrados, igual a 2.08 hectáreas. La tercera parcela tiene un área de 27,181 metros cuadrados, igual a 2.71 hectáreas”.
