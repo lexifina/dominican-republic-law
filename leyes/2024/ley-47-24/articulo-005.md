@@ -1,0 +1,1 @@
+Artículo 5.- Promoción. El Ministerio de Salud Pública y Asistencia Social (MISPAS) se encargará de coordinar, con las demás instituciones u organizaciones médicas, todo lo relativo a la celebración del Día Nacional del Endocrinólogo Dominicano.
