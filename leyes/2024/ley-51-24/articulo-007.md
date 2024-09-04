@@ -1,0 +1,1 @@
+Artículo 7.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en el presupuesto correspondiente al Ministerio de Obras Públicas y Comunicaciones (MOPC), a partir del porcentaje asignado en la Ley de Presupuesto General del Estado.
