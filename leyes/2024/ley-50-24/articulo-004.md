@@ -1,0 +1,1 @@
+Artículo 4.- Gestión Reserva Natural de Flora y Fauna a los Manglares de Las Garitas. El área de la Reserva Natural de Flora y Fauna a los Manglares de Las Garitas, en la provincia Samaná, estará gestionada por el Ministerio de Medio Ambiente y Recursos Naturales, según lo establecido en la Ley núm.202-04, del 30 de julio de 2004, Ley Sectorial de Áreas Protegidas.
