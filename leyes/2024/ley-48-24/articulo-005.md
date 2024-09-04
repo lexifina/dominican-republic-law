@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de nombre y tarja. Se ordena que los nombres de José de Jesús Sánchez Pérez y del doctor Rubén Lulo Gitte sean colocados en bronce en la parte frontal del Complejo Deportivo y del Pabellón Bajo Techo de la Ciudad de Moca, provincia Espaillat, así como sendas tarjas con sus datos biográficos.
