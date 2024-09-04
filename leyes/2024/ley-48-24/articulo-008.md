@@ -1,0 +1,1 @@
+Artículo 8.- Derogación. Queda derogada la Ley núm.212-15, del 22 de octubre de 2015, que designa con el nombre de José de Jesús Sánchez Pérez, el Polideportivo de la Ciudad de Moca, provincia Espaillat.
