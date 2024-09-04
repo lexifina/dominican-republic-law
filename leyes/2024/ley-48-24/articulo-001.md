@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto exaltar a José de Jesús Sánchez Pérez y al Dr. Rubén Lulo Gitte, designando con sus nombres al complejo deportivo de la ciudad de Moca y el pabellón bajo techo de dicho complejo, ubicados en la ciudad de Moca, provincia Espaillat.
