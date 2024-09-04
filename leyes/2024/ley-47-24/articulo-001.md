@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto exaltar a los profesionales de la medicina, especializados en la endocrinología, mediante la declaración del 21 de junio como Día Nacional del Endocrinólogo Dominicano y destacar su labor en favor de la nación dominicana.
