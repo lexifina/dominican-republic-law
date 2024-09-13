@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 6 del Decreto núm. 546-20, del 13 de octubre de 2020, que designa a Héctor Fodil Rosa Mercedes como subdirector del Instituto Nacional de Bienestar Estudiantil (INABIE) renunciante.
