@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Marcio Veloz Maggiolo, el edificio que aloja al Ministerio de Cultura, ubicado en la Avenida George Washington, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
