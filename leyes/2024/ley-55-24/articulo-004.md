@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de tarja. Se ordena la colocación de una tarja identificativa con los datos biográficos del doctor Hugo Álvarez Valencia y el nombre en bronce en la parte frontal del edificio que aloja el Palacio de Justicia de la provincia La Vega.
