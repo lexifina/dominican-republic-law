@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del señor Marcio Veloz Maggiolo, con la designación de su nombre al edificio que aloja el Ministerio de Cultura, en la ciudad de Santo Domingo de Guzmán.
