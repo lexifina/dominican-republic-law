@@ -1,0 +1,1 @@
+Artículo 6.- Plazo de ejecución. En un plazo de seis (6) meses, a partir de la entrada en vigencia de esta ley, la Suprema Corte de Justicia y el Consejo del Poder Judicial ejecutarán lo establecido en el artículo 4.
