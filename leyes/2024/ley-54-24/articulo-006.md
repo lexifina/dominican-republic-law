@@ -1,0 +1,1 @@
+Artículo 6.- Identificación de fondos. Los fondos para la ejecución de esta ley deberán ser consignados en el presupuesto del Ministerio de Cultura, a partir de los fondos asignados en la Ley de Presupuesto General del Estado.
