@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al coronel piloto Rubén Guillermo Mejía del Carmen, FARD (DEM), para que pueda aceptar y usar la Medalla de Legión al Mérito Confraternidad Aérea Interamericana, en su clase oficial, otorgada por el jefe del Estado Mayor General de la Fuerza Aérea Argentina, en la ciudad de San Carlos de Bariloche, Argentina.
