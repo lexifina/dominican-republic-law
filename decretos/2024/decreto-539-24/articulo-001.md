@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el numeral IV del párrafo del artículo 1 del Decreto núm. 49820, del 23 de septiembre de 2020, para que en lugar de "Gabinete de Educación y Cultura” disponga “Gabinete de Educación”.
