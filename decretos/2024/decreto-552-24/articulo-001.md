@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al subteniente I (CO) Luis David Veloz Féliz, ARD, para que pueda aceptar y usar la Medalla al Logro del Servicio Conjunto (Joint Service Archievement Medal), otorgada por el Secretario de Defensa del Pentágono de los Estados Unidos, a través del Comando Sur de los EE. UU.
