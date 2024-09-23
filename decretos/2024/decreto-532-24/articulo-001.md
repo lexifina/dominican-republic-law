@@ -1,0 +1,1 @@
+Artículo 1. Se modifica el artículo 1, del Decreto núm. 77-24, del 16 de febrero de 2024, que modifica el artículo 3 del Decreto núm. 276-21, 26 de abril de 2021, modificado a su vez por el Decreto núm. 391 -22, del 15 de julio de 2022, para que la autorización dada en el referido decreto, se extienda hasta el 16 de agosto de 2025, a partir de la emisión del presente decreto.
