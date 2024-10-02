@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la reforma constitucional. La presente ley tiene por objeto declarar la necesidad de la reforma constitucional para modificar los artículos 81, 166, 167, 169, 171, 178, 179, 209, 268, 274 de la Constitución, adicionar una disposición general como artículo 278, revisar y adicionar disposiciones transitorias.
