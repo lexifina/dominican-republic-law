@@ -1,0 +1,1 @@
+Artículo 53. Versionado de los Formatos de Especificación. La DGII informará a través de los canales de comunicación masivos cualquier modificación a la versión de los Formatos de Especificación, otorgando a los contribuyentes los plazos necesarios para su adecuación.

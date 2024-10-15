@@ -1,0 +1,1 @@
+Artículo 15. Procedimiento para la Emisión de Comprobantes Fiscales Electrónicos (eCF). El Emisor Electrónico deberá enviar de forma inmediata los e-CF emitidos a la DGII para su validación, conforme a lo establecido en el formato de especificación de e-CF y sus anexos.
