@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se declara la modificación del derecho de vía de la Avenida Estados Unidos, ubicada en Punta Cana, Higüey, provincia La Altagracia, para que en lo adelante sea de 20.00 metros, es decir 10.00 metros a cada lado de su eje, para preservar dicho espacio para una futura ampliación de la vía a cuatro carriles.
