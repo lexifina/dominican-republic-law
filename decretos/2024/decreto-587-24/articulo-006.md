@@ -1,0 +1,1 @@
+Artículo 6. Contribuyente no clasificado. Se entenderá como contribuyente no clasificado aquella persona física o jurídica que no reúna las características de grandes contribuyentes nacionales, grandes contribuyentes locales, medianos, pequeños y micro, conforme a lo establecido en la Ley núm. 187-17.
