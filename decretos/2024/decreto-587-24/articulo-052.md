@@ -1,0 +1,1 @@
+Artículo 52. Consultas. La DGII dispondrá de una consulta para la validación de los e-CF en la cual se podrá verificar el estado de éstos, también los datos del emisor electrónico y del receptor sea electrónico o no, así como cualquier otra información que la DGII considere necesaria.
