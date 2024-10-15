@@ -1,0 +1,1 @@
+Artículo 18. Del Receptor Electrónico. Todo emisor electrónico será también receptor electrónico y recibirá de manera electrónica los comprobantes fiscales electrónicos, de acuerdo con las disposiciones establecidas por la DGII.
