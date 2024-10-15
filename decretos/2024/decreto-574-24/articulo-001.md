@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al teniente coronel Roenny Catano Martínez, P.N., para que pueda aceptar y usar la Medalla de la Dirección de Investigación Criminal e INTERPOL, ‟Mayor Pedro Alejandro Rojas Betancourt”, otorgada por la Policía Nacional de Colombia.
