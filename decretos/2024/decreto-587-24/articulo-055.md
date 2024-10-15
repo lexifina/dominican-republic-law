@@ -1,0 +1,1 @@
+Artículo 55. Vencimiento de la serie B. La DGII considerará como vencidos los comprobantes fiscales de aquellos contribuyentes que no hayan cumplido con la implementación de la facturación electrónica en el plazo establecido en el artículo 37 de la Ley núm. 32-23.
