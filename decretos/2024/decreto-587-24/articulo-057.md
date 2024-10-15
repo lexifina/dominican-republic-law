@@ -1,0 +1,1 @@
+Artículo 57. Entrada en vigor. Las disposiciones del presente reglamento entrarán en vigor a partir de su promulgación y publicación de acuerdo a las disposiciones de la Constitución dominicana y cumplidos los plazos fijados en el Código Civil.
