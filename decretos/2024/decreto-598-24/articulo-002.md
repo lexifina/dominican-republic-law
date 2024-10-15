@@ -1,0 +1,1 @@
+ARTÍCULO 2. El parque ZONA FRANCA INDUSTRIAL FLOR DE JAMAICA funcionará en una (1) porción de terreno con un área de veinticinco mil ciento veintisiete punto ochenta y ocho metros cuadrados (25,127.88 m²), dentro del ámbito del inmueble con la designación catastral núm. 312584199913, ubicado en el municipio Tamboril, provincia Santiago, República Dominicana.
