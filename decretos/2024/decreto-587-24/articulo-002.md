@@ -1,0 +1,1 @@
+Artículo 2. Alcance. Están alcanzados por el presente reglamento las personas físicas y jurídicas, públicas o privadas, y los entes sin personalidad jurídica domiciliados en la República Dominicana que realicen operaciones de transferencia de bienes, entrega en uso o prestación y locación de servicios a título oneroso o gratuito.
