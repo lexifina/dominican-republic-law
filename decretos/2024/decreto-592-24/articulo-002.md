@@ -1,0 +1,1 @@
+ARTÍCULO 2. El parque de zonas francas BOCA CHICA FREE ZONE PARK funcionará en una porción de terreno con un área de quinientos mil metros cuadrados (500,000.00 m²), dentro del ámbito del inmueble con designación catastral núm. 403433899805, situado en San Andrés, municipio de Boca Chica, provincia de Santo Domingo, República Dominicana.
