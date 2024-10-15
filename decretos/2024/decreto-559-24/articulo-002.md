@@ -1,0 +1,1 @@
+ARTICULO 2. Se autoriza al general de brigada piloto Rafael Candelario Acosta Sena, FARD, para que pueda aceptar y usar la medalla "Honor al Mérito Aéreo", en primera clase, otorgada por el comandante en jefe del Ejército de Nicaragua.
