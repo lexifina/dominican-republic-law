@@ -1,0 +1,1 @@
+Artículo 14. Asignación de secuencias de Comprobantes Fiscales Electrónicos (e-CF). Los contribuyentes autorizados a emitir e-CF deberán solicitar los números de e-CF a través de la Oficina Virtual (OFV) o por cualquier otra vía que pueda disponer la DGII, y cumplir con las disposiciones establecidas a estos fines.
