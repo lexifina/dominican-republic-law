@@ -1,0 +1,1 @@
+Artículo 42. Únicamente los comprobantes no electrónicos emitidos por un emisor electrónico, cuando se encuentre en estado de contingencia, debidamente notificada a la DGII, por los canales establecidos de acuerdo con el numeral 2 del artículo 40 del presente reglamento, serán admitidos para sustentar costos, gastos y crédito fiscal por parte del receptor.
