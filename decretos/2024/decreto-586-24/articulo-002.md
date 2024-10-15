@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes, en todos sus efectos, aquellas disposiciones contendidas en el Decreto núm. 340-10, del 21 de junio de 2010, que no hayan sido modificadas por medio del presente decreto.
