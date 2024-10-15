@@ -1,0 +1,1 @@
+ARTICULO 1. Se autoriza al mayor general técnico de aviación Carlos Ramón Febrillet Rodríguez, FARD, para que pueda aceptar y usar la medalla "Honor al Mérito Aéreo", en primera clase, otorgada por el comandante en jefe del Ejército de Nicaragua.
