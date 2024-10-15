@@ -1,0 +1,1 @@
+Artículo 1. Objeto. El presente reglamento constituye el marco regulatorio para el uso e implementación de la factura electrónica, los comprobantes fiscales electrónicos (e-CF) y el Sistema Fiscal de Facturación Electrónica de la República Dominicana, de conformidad con las disposiciones de la Ley núm. 32-23, de Facturación Electrónica de la República Dominicana.
