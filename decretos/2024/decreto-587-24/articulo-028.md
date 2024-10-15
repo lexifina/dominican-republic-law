@@ -1,0 +1,1 @@
+Artículo 28. Declaración Jurada. El solicitante hará constar mediante la Declaración Jurada para ser Proveedor de Servicios de Facturación Electrónica Certificado, que las pruebas fueron realizadas de manera íntegra y que cumple con los requisitos necesarios y detalles técnicos requeridos.
