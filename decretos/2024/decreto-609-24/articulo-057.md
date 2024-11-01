@@ -1,0 +1,1 @@
+ARTÍCULO 57. Registro de sucursales. Las empresas de envíos de entrega rápida, courier, deberán informar ante la DGA la apertura de sucursales, su domicilio e informaciones de contacto previo al inicio de sus operaciones.
