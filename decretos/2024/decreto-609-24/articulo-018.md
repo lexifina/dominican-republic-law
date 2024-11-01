@@ -1,0 +1,1 @@
+ARTÍCULO 18. En las disposiciones subsiguientes de este reglamento, se establecen de manera específica otras formalidades, condiciones y requisitos obligatorios, de acuerdo a la naturaleza y operatividad de cada tipo de licencia para operadores aduaneros, los cuales podrán ser complementados en ocasiones por la potestad normativa de la Administración Tributaria.
