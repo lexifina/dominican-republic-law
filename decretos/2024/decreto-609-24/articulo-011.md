@@ -1,0 +1,3 @@
+ARTÍCULO 11. Registro de empresas extranjeras como consignatario no residente. Las empresas extranjeras que contraten los servicios de las empresas operadoras logísticas legalmente habilitadas en el país, deberán ser registradas por éstas ante la DGA como consignatario no residente.
+
+PÁRRAFO. Solo las empresas operadoras logísticas debidamente habilitadas podrán hacer el registro de empresas extranjeras, sin Registro Nacional de Contribuyente (RNC), conforme a lo establecido en este reglamento, las demás normativas vigentes que regulan las operaciones logísticas y los procedimientos diseñados por la DGA en los manuales técnicos y operativos.
