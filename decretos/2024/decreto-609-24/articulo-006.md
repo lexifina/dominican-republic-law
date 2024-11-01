@@ -1,0 +1,1 @@
+ARTÍCULO 6. Los operadores aduaneros deberán notificar a la DGA sobre cualquier actualización que realicen a los datos contenidos en su registro, dentro de los diez (10) días hábiles de haber realizado dichos cambios, por medio del formulario destinado a tal efecto.
