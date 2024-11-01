@@ -1,0 +1,1 @@
+ARTÍCULO 16. Aplicación. Los requisitos, formalidades, condiciones y procedimientos establecidos en este capítulo son comunes y aplicables de manera obligatoria a toda solicitud, habilitación y licencia relativa a los operadores aduaneros, salvo disposición contraria.
