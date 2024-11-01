@@ -1,0 +1,1 @@
+ARTÍCULO 31. Efectos de la cancelación de la licencia. La cancelación de la licencia de operador aduanero se hará efectiva una vez notificada la resolución por parte de la DGA, sin perjuicio del derecho a recurrir.
