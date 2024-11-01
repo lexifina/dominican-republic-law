@@ -1,0 +1,3 @@
+ARTÍCULO 7. Monitoreo y seguimiento de la Estrategia Nacional de Ciberseguridad 2030. La Comisión Técnica Especializada en Ciberseguridad del Centro Nacional de Ciberseguridad será responsable de monitorear y supervisar el desarrollo e implementación de la Estrategia Nacional de Ciberseguridad 2030, asegurando el cumplimiento de sus objetivos y la ejecución del plan de acción, basándose en los indicadores y metas aprobados por la Comisión.
+
+PÁRRAFO. El monitoreo y seguimiento de los indicadores y metas de la Estrategia Nacional de Ciberseguridad 2030 se realizarán trimestralmente. Los avances se presentarán trimestralmente a la Comisión Técnica Especializada en Ciberseguridad del Centro Nacional de Ciberseguridad, y semestralmente al Gabinete de Transformación Digital.
