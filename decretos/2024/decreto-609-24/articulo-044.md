@@ -1,0 +1,1 @@
+ARTÍCULO 44. De los depositarios de mercancías. Los depositarios de mercancías son las personas jurídicas autorizadas por la DGA para recibir y custodiar mercancías en un recinto habilitado para tales fines, de conformidad con la Ley de Aduanas de la República Dominicana y sus reglamentos.
