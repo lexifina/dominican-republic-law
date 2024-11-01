@@ -1,0 +1,1 @@
+ARTÍCULO 53. Procedimiento de registro. A partir de la presentación de la solicitud, la DGA procederá a validar el cumplimiento de los requisitos y de las condiciones de admisibilidad de la misma, de conformidad con el presente reglamento.
