@@ -1,0 +1,1 @@
+ARTÍCULO 48. Requisitos para operar como empresas de envíos de entrega rápida (courier). La DGA otorgará una licencia de empresa de envío de entrega rápida, courier, a las personas jurídicas que lo soliciten y cumplan con los requisitos y procedimientos establecidos en este reglamento.
