@@ -1,0 +1,7 @@
+ARTÍCULO 23. Otorgamiento y vigencia de la licencia. El Director General de Aduanas mediante resolución motivada otorgará la licencia al operador aduanero postulante que haya cumplido con los requisitos previstos en la Ley núm. 168-21, de Aduanas de la República Dominicana, y sus reglamentos, emitiendo además un certificado de registro cuya vigencia será por los años que corresponda, conforme al tipo de licencia, pudiendo ser renovable a su vencimiento.
+
+PÁRRAFO I. No podrán, en ningún caso, otorgarse licencias de manera provisional o temporal.
+
+PÁRRAFO II. La DGA se reserva el derecho de comprobar el cumplimiento continuo de las condiciones y requisitos por parte del titular de una licencia. Asimismo, la DGA, durante la vigencia de ésta, podrá realizar las visitas de verificación de cumplimiento que considere necesarias, sin perjuicio del establecimiento de mecanismos distintos de comprobación que pudieren ser utilizados, incluyendo el requerimiento de actualización de datos y revisión del historial de riesgo del titular y reincidencias.
+
+PÁRRAFO III. En caso de que un operador aduanero no cumpla con sus obligaciones para la actualización o renovación de licencia, la DGA podrá revocar la licencia en cuestión, reservando siempre el derecho a audiencia al operador aduanero para que, en un plazo de quince (15) días hábiles, pueda acreditar que cumple con las obligaciones precitadas.
