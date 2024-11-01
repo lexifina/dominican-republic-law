@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente reglamento tiene por objeto regular y establecer las normas para la adecuada aplicación del Título III, sobre las Personas Vinculadas a la Actividad Aduanera, de la Ley núm. 168-21, de Aduanas de la República Dominicana.

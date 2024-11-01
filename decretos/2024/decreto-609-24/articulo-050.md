@@ -1,0 +1,1 @@
+ARTÍCULO 50. Las empresas de envíos de entrega rápida, courier, no podrán prestar sus servicios a empresas o personas físicas que no sean los destinatarios finales de los envíos, solo podrán brindar estos servicios los “courier” debidamente autorizados por la DGA.
