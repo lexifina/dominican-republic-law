@@ -1,0 +1,3 @@
+ARTÍCULO 8. Monitoreo y seguimiento de las estrategias complementarias. Los órganos responsables de las estrategias complementarias de ciberdelincuencia, ciberdefensa y ciberterrorismo serán los encargados de monitorear y supervisar su desarrollo e implementación, asegurando el logro de sus objetivos y la ejecución de sus respectivos planes de acción.
+
+PÁRRAFO. El monitoreo y seguimiento de los indicadores y metas de las estrategias complementarias de ciberdelincuencia, ciberdefensa y ciberterrorismo se realizarán trimestralmente. Los avances se presentarán trimestralmente a la Comisión Técnica Especializada en Ciberseguridad del Centro Nacional de Ciberseguridad, y semestralmente al Gabinete de Transformación Digital.
