@@ -1,0 +1,3 @@
+ARTÍCULO 29. Caducidad de la licencia. La licencia para ejercer la actividad del operador aduanero de que se trate caducará en caso de que el titular de ésta no se hubiese sometido al proceso de renovación en el plazo establecido para tales fines, y hubiera expirado su vigencia, o por otras causales establecidas en la ley, que comporten una caducidad del título habilitante.
+
+PÁRRAFO. Una vez caducada la licencia será registrada en el sistema de la DGA y automáticamente quedará sin efecto. De no renovar la misma en el periodo establecido en la ley y en los reglamentos, se iniciará el procedimiento de cancelación definitiva de la licencia.
