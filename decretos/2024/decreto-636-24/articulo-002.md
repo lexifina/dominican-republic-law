@@ -1,0 +1,1 @@
+ARTÍCULO 2. Conclusión de programas de la comisión. El Ministerio de Educación será el responsable de concluir los programas que estén en curso y ejecución por la Comisión Internacional Asesora de Ciencia y Tecnología.
