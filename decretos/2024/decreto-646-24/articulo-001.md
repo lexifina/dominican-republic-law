@@ -1,0 +1,1 @@
+ARTÍCULO 1. Supresión de la Dirección de Fomento y Desarrollo de la Artesanía Nacional (FODEARTE). Se dispone la supresión de la Dirección de Fomento y Desarrollo de la Artesanía Nacional (FODEARTE), en consecuencia, se deroga el Decreto núm. 3-02, del 2 de enero de 2002, FODEARTE.
