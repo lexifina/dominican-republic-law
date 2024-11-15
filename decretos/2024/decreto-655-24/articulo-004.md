@@ -1,0 +1,3 @@
+ARTÍCULO 4.El Ministerio de Cultura, mediante resolución ministerial, aprobará las bases de la premiación, que incluirá el perfil de los jurados, monto del premio, plazo del proceso del premio desde su convocatoria hasta su premiación, descripción de las categorías, los requisitos necesarios para participar, los criterios de evaluación y selección del o los ganadores, así como el tratamiento de la imagen y derechos de autor del o los ganadores, entre otros requisitos necesarios para su correcta ejecución.
+
+PÁRRAFO. El Premio Nacional de Buenas Prácticas para la Conservación y Restauración de Bienes Culturales será convocado cada dos años y su premiación será el 15 de marzo.
