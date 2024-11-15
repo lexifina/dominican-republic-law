@@ -1,0 +1,1 @@
+ARTÍCULO 3. Continuador jurídico. El Ministerio de Salud Pública y Asistencia Social será el continuador jurídico de los derechos, créditos, compromisos contractuales y litigios pendientes del Consejo Nacional de Población y Familia (CONAPOFA).
