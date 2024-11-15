@@ -1,0 +1,1 @@
+ARTÍCULO 1. Supresión del Consejo Nacional de Población y Familia (CONAPOFA). Se dispone la supresión del Consejo Nacional de Población y Familia (CONAPOFA), en consecuencia, se deroga el Decreto núm. 2091, del 14 de febrero de 1968, que crea el CONAPOFA.
