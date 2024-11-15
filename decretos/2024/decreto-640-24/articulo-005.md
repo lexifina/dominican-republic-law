@@ -1,0 +1,1 @@
+ARTÍCULO 5. Del personal. El Ministerio de Administración Pública (MAP) prestará su colaboración en la reubicación, cesación y en la indemnización del personal del Consejo Nacional de Población y Familia (CONAPOFA), en los casos que correspondan, de conformidad con la Ley núm. 41-08, de Función Pública.
