@@ -1,0 +1,1 @@
+ARTÍCULO 3. Continuadora jurídica. La Autoridad Portuaria Dominicana será la continuadora jurídica de los derechos, créditos, compromisos contractuales y pasivos litigiosos de la Comisión Presidencial para la Modernización y Seguridad Portuaria.
