@@ -1,0 +1,1 @@
+ARTÍCULO 3. Continuador jurídico. El Ministerio de Educación será el continuador jurídico de los derechos, créditos, compromisos contractuales y litigios pendientes de la Comisión Internacional Asesora de Ciencia y Tecnología.
