@@ -1,0 +1,1 @@
+ARTÍCULO 20. Derogaciones. Queda derogado el Decreto núm. 371-24. del 9 de julio de 2024, que establece los principios rectores, los lineamientos generales y la gobernanza del proceso de reforma, modernización y transformación policial, así como cualquier otra disposición de igual o inferior jerarquía contraria al presente decreto.
