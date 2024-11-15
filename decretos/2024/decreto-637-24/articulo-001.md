@@ -1,0 +1,1 @@
+ARTÍCULO 1. Supresión de la Comisión Presidencial para la Modernización y Seguridad Portuaria. Queda derogado el Decreto núm. 144-05, del 21 de marzo de 2005, que crea la Comisión Presidencial para la Modernización y Seguridad Portuaria, y, en consecuencia, queda suprimida dicha comisión.
