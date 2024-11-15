@@ -1,0 +1,1 @@
+ARTÍCULO 4. La Superintendencia de Salud y Riesgos Laborales (SISALRIL) emitirá las disposiciones administrativas o resoluciones correspondientes, en caso de que sea necesario, para el adecuado funcionamiento del Seguro de Salud para Pensionados y Jubilados del Estado.
