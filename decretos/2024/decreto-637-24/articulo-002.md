@@ -1,0 +1,1 @@
+ARTÍCULO 2. Continuidad de funciones a la Autoridad Portuaria Dominicana. La Autoridad Portuaria Dominicana será la responsable de dar continuidad a las funciones que venían siendo desarrolladas por la Comisión Presidencial para la Modernización y Seguridad Portuaria.
