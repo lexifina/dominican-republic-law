@@ -1,0 +1,3 @@
+Artículo 9.- Adición de los artículos 17.1, 17.2 y 17.3, a la Ley núm.589-16. Se agregan los artículos 17.1, 17.2 y 17.3, a la Ley núm.589-16, del 5 de julio de 2016, que crea el Sistema Nacional para la Soberanía y Seguridad Alimentaria y Nutricional en la República Dominicana, para que digan:
+
+“Artículo 17.1. Propuesta de medidas especiales. El Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN) estará facultado para proponer al presidente de la República medidas especiales, en materia de productos sensibles, para preservar los intereses esenciales del Estado en materia de seguridad, de conformidad con el párrafo del artículo 21 de esta ley.
