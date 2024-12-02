@@ -1,0 +1,1 @@
+ARTÍCULO 8. El Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) gestionará, según sea necesario, la asistencia técnica de organismos internacionales, así como otras modalidades de cooperación técnica que contribuyan con la creación de capacidades para el desarrollo e implementación del Plan Nacional de Seguridad Vial 2025-2030.
