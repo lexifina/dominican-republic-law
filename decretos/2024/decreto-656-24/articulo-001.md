@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del presente decreto. Se declara de alto interés la seguridad vial en todo el territorio de la República Dominicana. El Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) iniciará, tras la promulgación de este decreto, el proceso de elaboración e implementación del Plan Nacional de Seguridad Vial 2025-2030.
