@@ -1,0 +1,1 @@
+ARTÍCULO 2. El parque AGROPROCESS MONTE PLATA funcionará en una (1) porción de terreno con un área de cuarenta mil metros cuadrados (40,000 m²), dentro del ámbito del inmueble con designación catastral núm. 400860320084, ubicado en la sección El Dian, Cruce de Pajón, municipio y provincia de Monte Plata, República Dominicana.
