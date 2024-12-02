@@ -1,0 +1,1 @@
+Artículo 1. Objeto. El presente decreto tiene por objeto la reestructuración de la Comisión Nacional del Cacao, creada mediante el Decreto núm. 2280, del 19 de agosto de 1976, así como la modificación de sus atribuciones.
