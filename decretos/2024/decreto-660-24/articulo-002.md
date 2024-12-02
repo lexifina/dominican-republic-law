@@ -1,0 +1,1 @@
+ARTÍCULO 2. El PARQUE ZONA FRANCA INDUSTRIAL AGRIPARK funcionará en una (1) porción de terreno con un área de setenta y dos mil setecientos treinta y nueve punto treinta y seis metros cuadrados (72,739.36 m²), dentro del ámbito del inmueble con designación catastral núm. 307596827938, ubicado en el municipio de Pedro Brand, provincia Santo Domingo, República Dominicana.
