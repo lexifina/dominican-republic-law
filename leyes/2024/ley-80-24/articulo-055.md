@@ -1,0 +1,219 @@
+Artículo 55.- Programas prioritarios y programas presupuestarios orientados a resultados. Se aprueban los programas presupuestarios prioritarios, así como los orientados a resultados (PPoR), conforme al detalle del cuadro núm. 14:
+
+CUADRO NÚM. 14
+
+Programas prioritarios y programas presupuestarios orientados a resultados con financiamiento protegido 2025
+
+(En RD$)
+
+I) PROGRAMAS PRIORITARIOS
+
+No.
+
+DETALLE
+
+CAPÍTULO EJECUTOR
+
+1 Atención Primaria
+
+5180 - DIRECCIÓN CENTRAL DEL SERVICIO NACIONAL DE SALUD
+
+2 Desarrollo Rural
+
+0210- MINISTERIO DE AGRICULTURA
+
+3 Reducción integral de violencia de género e intrafamiliar
+
+0215 - MINISTERIO DE LA MUJER 5151 - CONSEJO NACIONAL PARA LA NIÑEZ Y LA ADOLESCENCIA
+
+0206 - MINISTERIO DE EDUCACIÓN
+
+4 Formulación para la empleabilidad
+
+0219 - MINISTERIO DE EDUCACIÓN SUPERIOR CIENCIA Y TECNOLOGÍA
+
+5155 - INSTITUTO DE FORMACIÓN TÉCNICO PROFESIONAL (INFOTEP)
+
+5 Gestión por Resultados
+
+0220 - MINISTERIO DE ECONOMÍA, PLANIFICACIÓN Y DESARROLLO
+
+6 Oportunidad 14-24
+
+0201 - PRESIDENCIA DE LA REPÚBLICA
+
+7 Política de Cuidados
+
+0201 - PRESIDENCIA DE LA REPÚBLICA
+
+8 Sostenibilidad ambiental
+
+0218- MINISTERIO DE MEDIO AMBIENTE Y RECURSOS NATURALES
+
+SUBTOTAL
+
+II) PROGRAMAS PRESUPUESTARIOS ORIENTADOS A RESULTADOS
+
+No.
+
+DETALLE
+
+CAPÍTULO EJECUTOR
+
+1 Desarrollo infantil para niños y niñas de 0 a 4 años y 11 meses
+
+5188 - INSTITUTO NACIONAL DE ATENCIÓN INTEGRAL A LA PRIMERA INFANCIA (INAIPI)
+
+2 Salud materno neonatal
+
+5180 - DIRECCION CENTRAL DEL SERVICIO NACIONAL DE SALUD
+
+3 Desarrollo integral y protección al adulto mayor
+
+0201 - PRESIDENCIA DE LA REPÚBLICA
+
+4 Alfabetización de estudiantes del primer ciclo del nivel primario 0206 - MINISTERIO DE EDUCACIÓN
+
+5
+
+Reducción ciudadana
+
+de
+
+crímenes
+
+y
+
+delitos
+
+que
+
+afectan
+
+a
+
+la
+
+seguridad 0202 - MINISTERIO DE
+
+INTERIOR Y POLICÍA
+
+6 Prevención, diagnóstico y tratamiento VIH/SIDA
+
+0207 - MINISTERIO DE SALUD PÚBLICA Y ASISTENCIA SOCIAL 5180 - DIRECCION CENTRAL DEL SERVICIO NACIONAL DE SALUD
+
+7 Aumento del empleo
+
+0209 - MINISTERIO DE TRABAJO
+
+0206 - MINISTERIO DE EDUCACIÓN
+
+8 Salud escolar
+
+0207 - MINISTERIO DE SALUD PÚBLICA Y ASISTENCIA SOCIAL
+
+5180 - DIRECCION CENTRAL DEL SERVICIO NACIONAL DE SALUD
+
+0201 - PRESIDENCIA DE LA REPÚBLICA
+
+9 Prevención y atención de la tuberculosis
+
+0207 - MINISTERIO DE SALUD PÚBLICA Y ASISTENCIA SOCIAL
+
+5180 - DIRECCION CENTRAL DEL SERVICIO NACIONAL DE SALUD
+
+10 Detección oportuna y atención al cáncer
+
+0207 - MINISTERIO DE SALUD PÚBLICA Y ASISTENCIA SOCIAL 5180 - DIRECCION CENTRAL DEL SERVICIO NACIONAL DE SALUD
+
+0201 - PRESIDENCIA DE LA REPÚBLICA
+
+11 Reducción de embarazo en adolescentes
+
+0207 - MINISTERIO DE SALUD PÚBLICA Y ASISTENCIA SOCIAL 0215 - MINISTERIO DE LA MUJER
+
+5151 - CONSEJO NACIONAL PARA LA NIÑEZ Y LA ADOLESCENCIA
+
+12
+
+Detección años
+
+oportuna
+
+y
+
+atención
+
+al
+
+déficit
+
+auditivo
+
+en
+
+niños
+
+hasta
+
+5
+
+5180
+
+-
+
+DIRECCION
+
+CENTRAL
+
+DEL
+
+SERVICIO
+
+NACIONAL
+
+DE
+
+SALUD
+
+13 Prevención y control de enfermedades bovinas
+
+0210 - MINISTERIO DE AGRICULTURA
+
+14
+
+Fomento y desarrollo de la producción de leche bovina
+
+productividad
+
+de
+
+los
+
+sistemas
+
+de 0210 - MINISTERIO DE AGRICULTURA
+
+SUBTOTAL II)
+
+TOTAL I+II
+
+MONTO 9,691,998,533 75,407,611 432,045,650 521,249,562 11,388,058,973 2,698,690,895 5,130,994,896 44,260,000 811,546,320 112,471,764 896,648,705 31,803,372,909
+
+MONTO
+
+10,770,275,416
+
+2,180,334,224 1,932,937,781 1,832,135,918
+
+1,798,000,000
+
+1,637,212,024 100,000,000 847,227,483 247,373,669 22,370,579 318,307,516 81,102,960 135,536,158 244,171,832 26,900,000 400,303,339 40,000,000 30,000,000 24,820,000 87,754,340
+
+100,000,000
+
+49,679,102
+
+21,229,880
+
+22,927,672,221 54,731,045,130
