@@ -1,0 +1,9 @@
+Artículo 3.- Modificación artículos 1 y 2. Se modifican los artículos 1 y 2 de la Ley núm.118-21, del 31 de mayo de 2021, sobre terminación de obras viales, escuelas y hospitales que se encuentran suspendidas. Encarga al Ministerio de Obras Públicas y Comunicaciones de actualizar los precios generales de dichas obras, para que digan:
+
+“Artículo 1.- Objeto. Esta ley tiene por objeto permitir y garantizar que las obras de construcción de escuelas, hospitales, obras viales, presas y otras infraestructuras públicas que se encuentran suspendidas por falta de partidas presupuestarias que permitan la cubicación, con carácter transitorio, debido a que las mismas superan el veinticinco por ciento del monto inicial contratado o aquellas que no han iniciado, puedan ser concluidas por los entes contratantes.
+
+- 33 -
+
+Párrafo.- La entidad contratante tendrá la facultad, sin perjuicio de las condiciones que estuvieren en los pliegos de condiciones, o en la documentación contractual, de modificar, disminuir o aumentar el contrato original de la obra, siempre y cuando se mantenga el objeto, cuando se presenten circunstancias que fueron imprevisibles en el momento de iniciarse el proceso de contratación, y esa sea la única forma de satisfacer plenamente el interés público”.
+
+“Artículo 2.- Autorización. Se autoriza al Ministerio de Educación (MINERD), al Ministerio de Obras Públicas y Comunicaciones (MOPC) y al Servicio Nacional de Salud (SNS), al Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED) y a la Empresa de Generación Hidroeléctrica Dominicana (EGEHID), a desarrollar el plan de terminación de las obras que conllevan una ejecución superior al tope límite del veinticinco por ciento del presupuesto base, que complete la inversión pública, y a las entidades correspondientes para contratar las adendas, conforme a las disposiciones de la presente ley”.
