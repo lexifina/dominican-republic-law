@@ -1,0 +1,7 @@
+Artículo 8.- Modificación artículo 14. Se modifica el artículo 14 de la Ley núm. 118-21, del 31 de mayo de 2021, sobre terminación de obras viales, escuelas y hospitales que se encuentran suspendidas. Encarga al Ministerio de Obras Públicas y Comunicaciones de actualizar los precios generales de dichas obras, para que diga:
+
+“Artículo 14.- Exclusiones. Las contrataciones con autorización para sobrepasar excepcionalmente el umbral del veinticinco por ciento del presupuesto base establecido en el artículo 31, numeral 2), de la Ley núm.340-06, y sus modificaciones, serán exclusivamente edificaciones escolares contratadas mediante los sorteos de obras del Programa Nacional de Edificaciones Escolares especificados en esta ley, veintinueve hospitales identificados el Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED) indicados en esta ley, cuatro presas indicadas por la Empresa de Generación Hidroeléctrica Dominicana (EGEHID), los que no cuentan con partidas disponibles presupuestarias que permitan las cubicaciones; de las trece obras viales listadas en el numeral 1 del artículo 13 y otras obras de infraestructuras públicas listadas en el numeral 5 del mismo artículo.
+
+- 40 -
+
+Párrafo. - Para fines de la actualización de los precios generales de los presupuestos, se excluyen las obras terminadas, las cuales serán saldadas en base a los presupuestos contratados y aquellas donde los organismos contratantes hayan notificado la decisión de terminación anticipada del contrato”.
