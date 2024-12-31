@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se dispone aplicar a los productos de arroz (S.A. 1006.10.00, 1006.20.00, 1006.30.00 y 1006.40.00), el trato arancelario establecido en la Lista XXIII de República Dominicana ante la Organización Mundial del Comercio (OMC), que dispone un 20% ad valorem dentro del contingente y 99% ad valorem fuera de éste.
