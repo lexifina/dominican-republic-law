@@ -1,0 +1,1 @@
+Artículo 8.- Convocatoria. El Consejo para el Desarrollo Ecoturístico de la provincia María Trinidad Sánchez es convocado por su presidente y deberá sesionar en la forma que establezca su reglamento interno.
