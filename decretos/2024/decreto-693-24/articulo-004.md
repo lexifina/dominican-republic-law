@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las medidas adoptadas en el presente decreto mantendrán su vigencia hasta tanto el Consejo Nacional para la Soberanía y Seguridad Alimentaria y Nutricional (CONASSAN) recomiende lo contrario, basado en las consideraciones presentadas en un nuevo informe por la Secretaría Técnica de Soberanía y Seguridad Alimentaria y Nutrición.
