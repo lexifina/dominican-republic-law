@@ -1,0 +1,1 @@
+Artículo 5.- Adscripción del Consejo. El Consejo para el Desarrollo Ecoturístico de la provincia María Trinidad Sánchez está adscrito al Ministerio de Turismo, quien ejerce sobre éste vigilancia, a los fines de verificar que su funcionamiento se ajuste a las disposiciones legales establecidas.
