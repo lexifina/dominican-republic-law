@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se modifica el artículo 9 del Decreto núm. 289-24 del 21 de mayo de 2024 y se ordena el inicio de los trabajos de administración y cuidado de las referidas instalaciones deportivas de forma inmediata con la promulgación del presente Decreto.
