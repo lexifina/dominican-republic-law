@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se establece una cuota preferencial de 23,300 Toneladas Métricas (TM) con 0% de arancel ad valorem para los productos de arroz (S.A. 1006.10.00, 1006.20.00, 1006.30.00 y 1006.40.00) originarios de los Estados Unidos de América, y fuera de esta cuota se aplicará el arancel Nación Más Favorecida (NMF), equivalente a un 99% ad valorem.
