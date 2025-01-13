@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto modificar la Ley núm.138-11, del 21 de junio de 2011, Ley Orgánica del Consejo Nacional de la Magistratura, a los fines de su adecuación y regular la escogencia del Procurador General de la República y los procuradores adjuntos.
