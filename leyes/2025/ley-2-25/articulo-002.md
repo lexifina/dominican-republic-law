@@ -1,0 +1,3 @@
+Artículo 2.- Ámbito de aplicación. Esta ley tiene una aplicación material a la relación contractual entre un equipo de Ligas Mayores de Baseball de los Estados Unidos (MLB) y un jugador de béisbol asignado exclusivamente a la Liga Dominicana de Verano (DSL), para su entrenamiento, capacitación y participación en torneos entre academias en la República Dominicana y rige en todo el territorio nacional.
+
+Párrafo.- Esta ley dejará de ser aplicable tan pronto el jugador asignado a la Liga Dominicana de Verano (DSL) ingrese al sistema de Ligas Menores de Estados Unidos, dentro del sistema de las Ligas Mayores de Béisbol de los Estados Unidos (MLB).
