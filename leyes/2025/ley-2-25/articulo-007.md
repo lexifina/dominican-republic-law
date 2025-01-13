@@ -1,0 +1,1 @@
+Artículo 7.- Dieta. Durante la duración de la Liga Dominicana de Verano (DSL) los equipos estarán obligados a entregar a los jugadores una suma de dinero, para cubrir su dieta diaria y necesidades básicas, según lo establecido en el contrato.
