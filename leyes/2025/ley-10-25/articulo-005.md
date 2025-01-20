@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de tarjas. Se dispone que el Ministerio de Cultura coloque una tarja con los datos biográficos más emblemáticos del señor Anthony Ríos, en la entrada de Hato Mayor, con su nombre.

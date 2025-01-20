@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Bulevar Anthony Ríos, el tramo de la Carretera Mella que va desde la entrada de Los Hatillos, distrito municipal Guayabo Dulce, hasta la calle San Antonio del municipio Hato Mayor, provincia Hato Mayor.
