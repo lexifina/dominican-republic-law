@@ -1,0 +1,1 @@
+Artículo 6.- Identificación de fondos. Los fondos para la ejecución de esta ley provendrán de los recursos económicos asignados en la partida correspondiente al Ministerio de Obras Públicas y Comunicaciones (MOPC), en la Ley de Presupuesto General del Estado.
