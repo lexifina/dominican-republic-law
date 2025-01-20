@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la Ley. Esta ley tiene por objeto honrar a Luz Mirla Javier Reyes, al designar con su nombre el Liceo El Valle, de la comunidad El Valle, perteneciente a la provincia Hato Mayor.
