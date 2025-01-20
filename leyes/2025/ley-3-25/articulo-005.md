@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de tarja. Se dispone que el Ayuntamiento del Distrito Nacional coloque una tarja con los datos biográficos más emblemáticos del señor Freddy Reinaldo Antonio Beras Goico, al inicio de la avenida con su nombre.
