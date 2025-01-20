@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de doctor Juan Belarminio Rodríguez Álvarez (Chiquitín), la calle ubicada en la margen oeste del Palacio de Justicia de la ciudad San Fernando de Montecristi tramo comprendido desde la calle Pimentel hasta la calle Proyecto, en el barrio Las Colinas, del municipio Montecristi, provincia Montecristi.
