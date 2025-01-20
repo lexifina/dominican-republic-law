@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre. Se ordena la colocación en bronce del nombre de Fausto Hernández Ramírez y una tarja identificativa con sus datos biográficos, en la parte frontal del Liceo del distrito municipal La Gina, del municipio Miches, provincia El Seibo.
