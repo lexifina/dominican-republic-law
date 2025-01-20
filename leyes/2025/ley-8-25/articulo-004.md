@@ -1,0 +1,1 @@
+Artículo 4.- Señalización y tarja. El Ministerio de Obras Públicas y Comunicaciones (MOPC) señalizará con el nombre de doctor Juan Belarminio Rodríguez Álvarez (Chiquitín), el tramo comprendido desde la calle Pimentel hasta la calle Proyecto, en el barrio Las Colinas, de la ciudad San Fernando de Montecristi y colocará una tarja con sus datos biográficos.
