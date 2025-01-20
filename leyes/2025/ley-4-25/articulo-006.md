@@ -1,0 +1,1 @@
+Artículo 6.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en el presupuesto del Ministerio de Educación, a partir de las asignaciones consignadas en el Presupuesto General del Estado.
