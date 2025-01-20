@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación en bronce del nombre de José Loweski Paulino (Quiquín) y una tarja identificativa con sus datos biográficos, en la parte frontal del edificio que aloja la oficina de la Gobernación Provincial Elías Piña.
