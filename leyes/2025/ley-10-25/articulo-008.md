@@ -1,0 +1,1 @@
+Artículo 8.- Plazo de ejecución. Dentro de los seis meses a partir de la entrada en vigencia de esta ley, los órganos de ejecución procederán a la señalización de la carretera y a la colocación de la tarja correspondiente.
