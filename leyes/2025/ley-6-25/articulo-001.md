@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del doctor Norman Augusto de Castro Cotes, por su destacada trayectoria como doctor en medicina, designando con su nombre la calle 1ra., comprendida entre la calle profesor León Beras y la calle 26 de Febrero de la ciudad Santa Cruz de El Seibo, provincia del mismo nombre.
