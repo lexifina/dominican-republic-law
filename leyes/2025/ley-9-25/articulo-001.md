@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene como objeto promover y preservar la Banda de Música del municipio San Cristóbal, así como fomentar su consolidación, declarándola Patrimonio Artístico de la nación dominicana.
