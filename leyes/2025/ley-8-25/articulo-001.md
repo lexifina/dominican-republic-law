@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del doctor Juan Belarminio Rodríguez Álvarez (Chiquitín), con la designación de su nombre a la calle ubicada en el tramo comprendido desde la calle Pimentel hasta la calle Proyecto, en el barrio Las Colinas, de la ciudad San Fernando de Montecristi, municipio Montecristi, provincia del mismo nombre.
