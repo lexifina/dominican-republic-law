@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de doctor Norman Augusto de Castro Cotes, la calle 1ra., comprendida entre la calle profesor León Beras y la calle 26 de Febrero de la ciudad de Santa Cruz de El Seibo, provincia del mismo nombre.
