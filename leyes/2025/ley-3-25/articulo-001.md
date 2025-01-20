@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto honrar la memoria del señor Freddy Reinaldo Antonio Beras Goico, con la designación de su nombre a la avenida de la Salud, ubicada en el Parque Mirador Sur presidente Joaquín Balaguer, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
