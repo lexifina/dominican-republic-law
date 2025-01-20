@@ -1,0 +1,3 @@
+Artículo 5.- Responsabilidad del Ministerio de Cultura. El Ministerio de Cultura establecerá programas generales de apoyo, protección, salvaguarda y promoción a la Banda de Música del municipio San Cristóbal, como Patrimonio Artístico y Cultural de la nación dominicana, en el ámbito nacional e internacional, con la obligación de disponer de partidas presupuestarias que sean necesarias para su fomento, así como el desarrollo de actividades de fortalecimiento de capacidades y sustento.
+
+Párrafo.- Para el desarrollo de los mandatos establecidos en este artículo, el Ministerio de Cultura podrá coordinar con el Ayuntamiento del municipio San Cristóbal, actividades conjuntas de fomento, sostenimiento y promoción de la banda de música.
