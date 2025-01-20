@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación en bronce del nombre de Luz Mirla Javier Reyes en la parte frontal del indicado plantel escolar del municipio El Valle y una tarja identificativa con sus datos biográficos.
