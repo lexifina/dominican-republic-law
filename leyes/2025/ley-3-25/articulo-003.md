@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Freddy Beras Goico, la avenida de la Salud, ubicada en el Parque Mirador Sur presidente Joaquín Balaguer, de la ciudad de Santo Domingo de Guzmán, Distrito Nacional.
