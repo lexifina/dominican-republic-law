@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se crea una comisión integrada por los señores Minerva del Risco, Guido Gómez Mazara y Rafael Peralta Romero, para que encabecen los actos correspondientes a la ejecución del presente decreto.
