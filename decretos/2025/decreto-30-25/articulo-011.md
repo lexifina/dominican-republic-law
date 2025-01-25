@@ -1,0 +1,1 @@
+ARTÍCULO 11. Rectificativas. Los proveedores no residentes ni domiciliados en la República Dominicana o agentes de percepción designados podrán realizar rectificativas de la declaración especial, previa autorización de la DGII.
