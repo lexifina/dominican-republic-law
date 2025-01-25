@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto declarar a San Pedro de Macorís como “Provincia Ecoturística” para velar por la conservación y uso sostenible de los recursos naturales y el fomento de las manifestaciones culturales en beneficio del desarrollo económico y social de los habitantes de la provincia.
