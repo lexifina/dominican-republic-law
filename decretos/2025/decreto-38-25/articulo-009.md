@@ -1,0 +1,17 @@
+ARTÍCULO 9. Se modifica el artículo 22 del Decreto núm. 20-17, del 14 de febrero de 2017, que dicta el Reglamento de Aplicación de la Ley núm. 141-15, de Reestructuración y Liquidación de Empresas y Personas Físicas Comerciales, para que en lo adelante se lea de la siguiente manera:
+
+“ARTÍCULO 22. Régimen de remuneración. Las labores de los Verificadores, Conciliadores y Liquidadores serán remuneradas según lo establecido en el artículo 12 de la Ley núm. 141-15. La remuneración de estos funcionarios se considerará como gasto del procedimiento, conforme lo establece el Artículo 12 y con los alcances del numeral ii) del párrafo del artículo 86 de la Ley núm. 141-15, y se determinará según las reglas establecidas en los artículos 23 y siguientes de este Reglamento.
+
+PÁRRAFO I: La remuneración de los Auxiliares Expertos se determinará de común acuerdo entre ellos y el Verificador, Conciliador o Liquidador a quien auxilien, a cuyo cargo estará la obligación de pagarla. A falta de acuerdo sobre el importe, el Tribunal lo fijará atendiendo a la labor realizada y a la legislación aplicable a la profesión o actividad del Auxiliar Experto. Si el Tribunal considera imprescindible la labor de un Auxiliar Experto, podrá resolver que la remuneración es un costo asociado al proceso que debe ser asumido por el Deudor, según lo establece el artículo 36 de la Ley núm. 141-15.
+
+PÁRRAFO II: Al designarse al Asesor de los Acreedores o al Asesor de los Trabajadores de la manera establecida en los artículos 15 y 20 de la Ley núm. 141-15, se establecerá expresamente si tendrán o no derecho a remuneración y, en su caso, el importe de ésta. A falta de previsión expresa sobre el derecho a remuneración, se presumirá que la labor es no remunerada. Si se contempla derecho a remuneración y no se establece su importe, el Tribunal lo fijará atendiendo a la labor realizada y a la legislación aplicable a la profesión o actividad del respectivo Asesor. Estas remuneraciones serán a cargo de los Acreedores o de los Trabajadores, según lo establecido en los artículos 15 y 20 de la Ley núm. 141-15.
+
+- 111 -
+
+PÁRRAFO III: Al momento de designar al Verificador, Conciliador o Liquidador, el Tribunal podrá entregar los documentos que hayan sido depositados con la solicitud de reestructuración, así como el informe del verificador, en casos de la designación de un conciliador, de manera que estos puedan determinar la complejidad del caso, las competencias que se requieran y los auxiliares expertos que pudieran considerar necesarios.
+
+PÁRRAFO IV: Al momento de aceptar su designación y haber analizado la complejidad del caso, el Verificador, el Conciliador y el Liquidador podrán presentar al Tribunal una lista debidamente motivada de los Auxiliares Expertos que consideren imprescindibles, para la debida ejecución de sus funciones con un estimado de los honorarios. Para el pago de los Auxiliares Expertos considerados imprescindibles en el Tribunal, requerirá dicho monto al Deudor junto con los demás gastos del procedimiento.
+
+PÁRRAFO V: Si durante el ejercicio de sus funciones estos auxiliares expertos determinan que necesitan las competencias de otros auxiliares para ejecutar sus funciones podrán solicitar al Tribunal que estos sean considerados imprescindibles.
+
+PÁRRAFO VI: Si el Verificador, el Conciliador o el Liquidador solicita al Tribunal Auxiliares Expertos que consideren imprescindibles, deberán motivar por qué es imprescindible y por qué se escapa de las competencias del propio funcionario.”
