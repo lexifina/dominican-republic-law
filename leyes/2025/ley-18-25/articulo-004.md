@@ -1,0 +1,1 @@
+Artículo 4.- Jornadas médicas. Se ordena la celebración de jornadas médicas gratuitas durante el mes de febrero en todos los centros públicos de salud del territorio nacional, para la consulta y detección de cualquier condición de salud mental.
