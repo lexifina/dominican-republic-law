@@ -1,0 +1,1 @@
+Artículo 7.- Identificación de fondos. Los fondos para la ejecución de la presente ley provendrán de los recursos asignados al Ministerio de Salud Pública y Asistencia Social (MISPAS) en la Ley de Presupuesto General del Estado.
