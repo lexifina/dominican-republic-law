@@ -1,0 +1,1 @@
+Artículo 25.- Inicio de operaciones. El Consejo de Desarrollo Ecoturístico de la Provincia San Pedro de Macorís iniciará sus operaciones dentro de los noventa días a partir de la entrada en vigencia de esta ley.
