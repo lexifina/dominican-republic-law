@@ -1,0 +1,9 @@
+ARTICULO 3. Administración y Operación. La gestión de los Centros de Retención Vehicular será compartida por el Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) y por la Dirección General de Seguridad de Tránsito y Transporte Terrestre (DIGESETT). La gestión administrativa de los centros estará a cargo del INTRANT y la gestión técnico-operativa estará a cargo de la DIGESETT. Los aspectos relativos al funcionamiento y a la gestión administrativa y técnico-operativa serán dispuestos por INTRANT y DIGESETT mediante resolución conjunta suscrita por sus máximas autoridades.
+
+- 96 -
+
+PÁRRAFO I. El Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) y la Dirección General de Seguridad de Tránsito y Transporte Terrestre (DIGESETT), someterán ante el Ministerio de Administración Pública (MAP) la aprobación de la estructura administrativa y funcional de los Centros de Retención Vehicular.
+
+PARRAFO II. Los Centros de Retención Vehicular deberán contar con instalaciones adecuadas que permitan la custodia segura y organizada de los vehículos retenidos, garantizando el respeto a los derechos de los propietarios y el cumplimiento del debido proceso, conforme lo establecido en la normativa aplicable. Además, se implementarán medidas de control y seguridad, como el uso de sellos de seguridad y registros digitales detallados para asegurar la trazabilidad y transparencia en la gestión de los vehículos retenidos.
+
+PÁRRAFO III. El Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) y la Dirección General de Seguridad de Tránsito y Transporte Terrestre (DIGESETT), conjuntamente con el Ministerio de la Presidencia, coordinarán el establecimiento y presencia en los Centros de Retención Vehicular de instituciones gubernamentales requeridas para la tramitación de la liberación de los vehículos de motor retenidos.
