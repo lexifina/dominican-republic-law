@@ -1,0 +1,1 @@
+Artículo 4.- Ejecución. El Ministerio de Cultura, en coordinación con la Comisión Nacional de Efemérides Patrias, serán responsables de la ejecución de esta ley, organizando y realizando actos en honor al día de la democracia y a los padres de la democracia dominicana.
