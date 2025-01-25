@@ -1,0 +1,1 @@
+Artículo 24.- Reglamento interno. En un plazo de noventa días a partir de la entrada en vigencia de esta ley, el Consejo de Desarrollo Ecoturístico de la Provincia San Pedro de Macorís debe elaborar su reglamento interno.
