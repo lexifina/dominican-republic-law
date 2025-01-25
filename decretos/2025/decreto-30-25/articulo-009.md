@@ -1,0 +1,15 @@
+ARTÍCULO 9. Requisitos de inscripción al RNC. Los proveedores no domiciliados ni residentes en territorio dominicano deberán completar en línea el “Formulario de Procedimiento Especial para el Registro, Administración, Liquidación y Pago del ITBIS para Servicios provistos a través de plataformas digitales” que al efecto se dispondrá en el portal web de la DGII y cuyo contenido se desplegará en idioma inglés y español.
+
+PÁRRAFO I. Al momento de la inscripción en línea para la obtención del Registro Nacional de Contribuyente (RNC), el proveedor no residente ni domiciliado en la República Dominicana deberá aportar certificación de la existencia y constitución de la empresa de su país de origen. Además, la DGII podrá solicitar información adicional, como denominación de la empresa, incluida su denominación comercial, dirección postal y/o el domicilio social de la empresa y persona de contacto, número de teléfono de la persona de contacto, dirección de correo electrónico de la persona de contacto, URL de los sitios web a través de los cuales se realizan actividades económicas en la jurisdicción fiscal y el número de identificación fiscal.
+
+- 82 -
+
+PÁRRAFO II. La DGII validará los requisitos indicados por los proveedores no residentes ni domiciliados en la República Dominicana o agentes de percepción designados y dará respuesta en un plazo de cinco (05) días hábiles. Durante dicho proceso de inscripción al RNC y posterior a la aprobación por parte de la DGII, el proveedor no residente ni domiciliado en la República Dominicana tendrá habilitada su Oficina Virtual (OFV), aceptando así las políticas de uso establecidas en las normativas correspondientes a uso de medios telemáticos de la DGII.
+
+PÁRRAFO III. La inscripción y registro no implica en caso alguno la constitución de un establecimiento permanente en República Dominicana, ni genera más obligaciones que las que expresamente se indican en el presente Reglamento.
+
+PÁRRAFO IV. Los proveedores no residentes ni domiciliados en la República Dominicana deberán cumplir con la inscripción establecida en el presente artículo en un plazo no mayor de noventa (90) días calendarios, contados a partir de la entrada en vigor del presente Reglamento. En el caso de proveedores no residentes ni domiciliados en la República Dominicana que incursionen en el mercado local una vez concluido el plazo indicado, contarán con un plazo no mayor de cuarenta y cinco (45) días calendarios contados a partir del inicio de sus operaciones, para inscribirse conforme a las disposiciones del presente Reglamento.
+
+PÁRRAFO V. El listado de los proveedores no residentes ni domiciliados en la República Dominicana que cumplen con sus obligaciones tributarias mediante su inscripción en el presente régimen será publicado en el sitio web de la Dirección General de Impuestos Internos (DGII). De igual forma, será publicado el listado de aquellos proveedores no residentes m domiciliados en la República Dominicana que no han cumplido con la obligación de registro.
+
+Sección II. Declaración y Pago
