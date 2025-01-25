@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a la República de Chile del nacional dominicano Welington Martínez Concepción, por motivo de los delitos contenidos en la causa núm. 65056-2024 y núm. 5001-2024, del Juzgado de Garantía de Colina, los cuales son los siguientes:
+
+Homicidio simple del artículo 391 del Código Penal, y porte de arma de fuego del artículo 9 en relación con el artículo 2 letra b) de la Ley núm. 17.798, atribuyéndosele la participación en calidad de autor conforme al artículo 15 del Código Penal en calidad de autor y en grado de ejecución de frustrado y consumado respectivamente.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Welington Martínez Concepción, bajo ninguna circunstancia se le juzgará por una infracción diferente a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la República Dominicana, ni la pena de muerte, en el caso de que se comprobare su culpabilidad respecto del hecho por el cual se dispone su extradición y deberá ser juzgado.
