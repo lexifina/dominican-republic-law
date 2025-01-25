@@ -1,0 +1,1 @@
+ARTÍCULO 3. En relación con las operaciones y actividades contempladas en este decreto, la terminal de combustibles deberá ser considerada, en lo adelante, como Zona Primaria Aduanera, sujeta al régimen de supervisión y fiscalización que establezca la Dirección General de Aduanas (DGA) para tales fines.
