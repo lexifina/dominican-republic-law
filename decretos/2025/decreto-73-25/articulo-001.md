@@ -1,0 +1,1 @@
+ARTICULO 1. Se autoriza al mayor paracaidista Leonardo Alfredo Castillo Mejía, FARD, para que pueda aceptar y usar la "Medalla de Legión al Mérito Confraternidad Aérea Interamericana", clase oficial, otorgada por el Secretario General del Sistema de Cooperación entre las Fuerzas Aéreas Americanas (SICOFAA).
