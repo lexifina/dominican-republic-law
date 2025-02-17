@@ -1,0 +1,1 @@
+ARTÍCULO 1. Supresión de la Comisión Sectorial de la Reforma y Modernización del Sector Agropecuario. Se dispone la supresión de la Comisión Sectorial para la Reforma y Modernización del Sector Agropecuario, en consecuencia, se deroga el Decreto núm. 21399, del 13 de mayo de 1999, que crea e integra la Comisión Sectorial para la Reforma y Modernización del Sector Agropecuario.
