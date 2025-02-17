@@ -1,0 +1,1 @@
+ARTÍCULO 7. Derogaciones. Queda derogado el Decreto núm. 213-99, del 13 de mayo de 1999, que crea e integra la Comisión Sectorial para la Reforma y Modernización del Sector Agropecuario, así como cualquier disposición de igual o menor jerarquía que sea contraria al presente decreto.
