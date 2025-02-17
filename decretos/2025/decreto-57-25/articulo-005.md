@@ -1,0 +1,1 @@
+ARTÍCULO 5. Del personal. El Ministerio de Administración Pública (MAP) prestará su colaboración en la reubicación, cesación e indemnización del personal de la Comisión Sectorial para la Reforma y Modernización del Sector Agropecuario, en los casos que correspondan, de conformidad con la Ley núm. 41-08, de Función Pública.
