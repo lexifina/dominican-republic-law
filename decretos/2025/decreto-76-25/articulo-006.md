@@ -1,0 +1,1 @@
+Artículo 6. La Comisión Presidencial de Transparencia y Anticorrupción podrá requerir la colaboración de cualquier institución de la sociedad civil ligada al fortalecimiento de la transparencia y la institucionalidad, con el fin de ser consultadas sobre cualquier asunto y recabar sus aportes, que contribuyan al logro de los fines y propósitos establecidos en el presente decreto.

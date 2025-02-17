@@ -1,0 +1,5 @@
+ARTÍCULO 1. Creación de la Comisión Presidencial de Transparencia y Anticorrupción (CPTA). Se crea la Comisión Presidencial de Transparencia y Anticorrupción con el objetivo de integrar y coordinar las distintas estrategias gubernamentales de prevención, transparencia, acceso a la información pública, auditoría y recuperación de activos ilícitamente obtenidos, garantizando la eficiencia en la ejecución de las políticas públicas contra la corrupción, a través de mecanismos de supervisión e indicadores de cumplimiento (KPI).
+
+PARRAFO I. La comisión estará presidida por la Dirección General de Ética e Integridad Gubernamental (DIGEIG) y contará con una Dirección Ejecutiva a cargo de la Dirección General de Contrataciones Públicas (DGCP). Esta Comisión estará adscrita al Ministerio de la Presidencia.
+
+PÁRRAFO II. La Comisión Presidencial de Transparencia y Anticorrupción deberá reunirse periódicamente y remitir un informe mensual al presidente de la República sobre la implementación de las políticas de transparencia y lucha contra la corrupción.
