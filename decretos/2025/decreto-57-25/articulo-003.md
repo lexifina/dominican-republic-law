@@ -1,0 +1,1 @@
+ARTÍCULO 3. Continuador jurídico. El Ministerio de Agricultura será el continuador jurídico de los derechos, créditos, compromisos contractuales y litigios pendientes de la Comisión Sectorial para la Reforma y Modernización del Sector Agropecuario.
