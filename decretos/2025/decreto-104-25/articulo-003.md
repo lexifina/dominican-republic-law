@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye a los organismos de inteligencia y seguridad del Estado a tomar las providencias apropiadas para prevenir las incursiones de los grupos antes indicados en el territorio nacional, o en contra de intereses dominicanos en el exterior.
