@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las exoneraciones y exenciones de vehículos de motor deberán autorizarse de conformidad con lo dispuesto en las leyes que rigen la materia. Se denegará toda solicitud de exoneración o exención que no tenga base en la ley correspondiente.
