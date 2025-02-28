@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 6 del Decreto núm. 356-22, del 6 de julio de 2022, que establece el Reglamento de Aplicación del Código Internacional para la Protección de Buques e Instalaciones Portuarias, para que en lo adelante se lea de la manera siguiente:
