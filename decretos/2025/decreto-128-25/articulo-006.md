@@ -1,0 +1,1 @@
+ARTÍCULO 6. Solicitud. Los operadores aéreos, nacionales o extranjeros, que cumplan con las características descritas en el artículo 2 del presente Reglamento y deseen beneficiarse de los incentivos fiscales contenidos en la Ley núm. 57-23, deben realizar una solicitud dirigida a la Junta de Aviación Civil (JAC) que contenga los requisitos establecidos por esta.
