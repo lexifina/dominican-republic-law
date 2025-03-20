@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto constituir el Plan Integrado de Santo Domingo (PISD), así como establecer la estructura organizativa y las funciones generales de su órgano de gestión, con la finalidad de garantizar su correcto funcionamiento.
