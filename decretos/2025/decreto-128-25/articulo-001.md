@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente Reglamento tiene por objeto establecer las disposiciones técnicas y administrativas necesarias para la correcta aplicación de los procedimientos e incentivos dispuestos en la Ley núm. 57-23, que crea un régimen de incentivos fiscales a la aviación civil comercial nacional e internacional.
