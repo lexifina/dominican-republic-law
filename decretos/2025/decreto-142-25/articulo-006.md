@@ -1,0 +1,3 @@
+ARTÍCULO 6. Coordinación del Comité Ejecutivo. Los miembros que conforman el Comité Ejecutivo del Plan Integrado de Santo Domingo (PISD) acordarán entre sí la frecuencia, el lugar para la convocatoria de sesiones, la agenda temática a discutir, los voceros públicos, el formato de solicitud de información y documentación necesaria para el ejercicio de sus funciones, y la conformación de comisiones de trabajo acorde a la temática en cuestión.
+
+PÁRRAFO. El Comité Ejecutivo podrá solicitar la comparecencia de expertos o autoridades en alguna temática o sector para participar, con voz, pero sin voto en las sesiones de trabajo.
