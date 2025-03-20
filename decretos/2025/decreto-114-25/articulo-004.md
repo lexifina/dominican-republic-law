@@ -1,0 +1,1 @@
+ARTÍCULO 4. El Ministerio de la Presidencia y el Ministerio de la Vivienda, Hábitat y Edificaciones llevarán a cabo las coordinaciones y gestiones administrativas y legales correspondientes que sean necesarias para la ejecución del presente decreto.
