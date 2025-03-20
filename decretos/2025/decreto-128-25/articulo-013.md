@@ -1,0 +1,3 @@
+ARTÍCULO 13. Informe técnico. La Junta de Aviación Civil (JAC) realizará anualmente un informe técnico sobre el desarrollo y evolución de las rutas estratégicas implementadas, que permita evaluar el cumplimiento de las líneas aéreas con respecto a los compromisos asumidos que motivaron el otorgamiento de los incentivos, partiendo del análisis estadístico de los pasajeros transportados y operaciones aéreas realizadas, así como del factor de ocupación utilizado.
+
+PÁRRAFO. La JAC deberá compartir con la Administración Tributaria y el Ministerio de Hacienda el informe técnico de cada empresa acogida a los incentivos de la Ley núm. 57-23, bajo carácter de confidencialidad o reserva.
