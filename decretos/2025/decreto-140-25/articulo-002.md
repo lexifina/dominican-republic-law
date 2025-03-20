@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Parque de Zona Franca Puerto de Arroyo Barril funcionará en una (1) porción de terreno con un área de sesenta y siete mil cuatrocientos sesenta y ocho metros cuadrados (67,468.40 m²), ubicada en el municipio Santa Bárbara de Samaná, provincia Samaná, República Dominicana.
