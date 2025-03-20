@@ -1,0 +1,1 @@
+ARTICULO 1. Se autoriza al coronel de defensa aérea Edgar Manuel Tiburcio Peralta, FARD, para que pueda aceptar y usar la medalla “Servicio Meritorio de Defensa" y el “Pin”, del Comando de la Fuerza de Tarea Conjunta e Interagencial Sur (JIATF-S, por sus siglas en inglés), otorgados por el Comando Sur de los Estado Unidos de América.
