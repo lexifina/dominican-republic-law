@@ -1,0 +1,1 @@
+ARTÍCULO 2. Objeto. La Comisión Presidencial tiene por objeto la coordinación, promoción y ejecución de todas las actividades relacionadas con la preparación de la X Cumbre de las Américas, que será celebrada en diciembre de 2025, en Punta Cana, República Dominicana.
