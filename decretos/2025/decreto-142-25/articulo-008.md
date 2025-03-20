@@ -1,0 +1,1 @@
+ARTÍCULO 8. Vigencia del presente decreto. El Plan Integrado de Santo Domingo (PISD), en cumplimiento al artículo 36 de la Ley núm. 247-12, Orgánica de Administración Pública, cesará sus funciones cuando se logren los objetivos para los que fue creado o, en su defecto, a más tardar el 15 agosto de 2028.
