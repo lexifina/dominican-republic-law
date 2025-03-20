@@ -1,0 +1,1 @@
+ARTICULO 6. Contratación de servicios. La Comisión para la Planeación y Coordinación de la Disolución del Instituto Agrario Dominicano (IAD) podrá ordenar la contratación de los servicios técnicos y logísticos necesarios para el cumplimiento efectivo de lo dispuesto en el presente decreto, con cargo al Presupuesto del Instituto Agrario Dominicano (IAD).
