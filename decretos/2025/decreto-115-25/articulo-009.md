@@ -1,0 +1,1 @@
+ARTÍCULO 9. Vigencia. El presente decreto tendrá vigencia hasta la aprobación y promulgación de la ley que formalice la disolución del Instituto Agrario Dominicano (IAD) y el traspaso de sus competencias, atribuciones y funciones al Ministerio de Agricultura.
