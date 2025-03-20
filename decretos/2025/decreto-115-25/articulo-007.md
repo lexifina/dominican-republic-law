@@ -1,0 +1,1 @@
+ARTICULO 7. Comunicación y diálogo. La Comisión para la Planeación y Coordinación de la Disolución del Instituto Agrario Dominicano (IAD) deberá establecer un programa de diálogo y comunicación permanente con los líderes comunitarios del sector reformado que asegure su involucramiento efectivo en la iniciativa, así como la transparencia del proceso.
