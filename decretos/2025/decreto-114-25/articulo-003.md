@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Director General del Instituto para el Fomento, Acceso y Garantía para mi Casa (INFAMICASA) ejercerá, simultáneamente, el cargo de Director Ejecutivo del Fideicomiso FONVIVIENDA, sin recibir remuneración adicional por esta función.
