@@ -1,0 +1,3 @@
+ARTICULO 2. Se autoriza al Ayuntamiento del municipio Santa Cruz de Barahona, provincia Barahona, a vender a Angela Beatriz Rivas Espinosa, titular de la cédula de identidad y electoral núm. 018-0036495-0, una porción de terreno con un área superficial de setecientos treinta y ocho punto cuarenta y ocho metros cuadrados (738.48 m2), matrícula núm. 0600002797, dentro del ámbito de la parcela núm. 51 (parte), del Distrito Catastral núm. 02, con designación municipal del solar núm. 19 y 20, manzana núm. 10, ubicado en la Urbanización Los Blanquisales, municipio Santa Cruz de Barahona, provincia Barahona, con los siguientes linderos:
+
+1. Al norte, solar núm. 18 2. Al sur, solar núm. 21. 3. Al este, calle Laurel. 4. Al oeste, solar núm. 3 y 4.
