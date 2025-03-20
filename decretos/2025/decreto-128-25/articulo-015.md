@@ -1,0 +1,1 @@
+ARTÍCULO 15. Remisión a organismos competentes. La Junta de Aviación Civil (JAC), en caso de iniciar un proceso de notificación por incumplimiento, cancelación o suspensión de los incentivos, deberá mantener informados al Ministerio de Hacienda y a la Dirección General de Impuestos Internos (DGII) para que éstos tomen las medidas correspondientes, según sea necesario.
