@@ -1,0 +1,1 @@
+ARTÍCULO 8. Continuidad de servicios. Las disposiciones contenidas en el presente decreto no afectarán la continuidad de los servicios ofrecidos a los beneficiarios de los programas agropecuarios y de reforma agraria, que actualmente ofrece el IAD.
