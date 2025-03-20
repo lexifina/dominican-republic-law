@@ -1,0 +1,3 @@
+ARTÍCULO 9. Remisión del informe de la JAC. La Junta de Aviación Civil (JAC), luego de agotar la evaluación descrita en el artículo 8 de este Reglamento, remitirá la resolución al Ministerio de Hacienda, para que este último elabore en un plazo de hasta diez (10) días hábiles, un análisis costo-beneficio de los incentivos que se solicitan y presente su objeción o no al otorgamiento de los mismos, o las observaciones que estime pertinentes.
+
+PÁRRAFO. El Ministerio de Hacienda podrá requerir al solicitante las informaciones o documentos adicionales que razonablemente pueda solicitar la administración, necesarios para realizar el análisis antes indicado, a través de la Junta de Aviación Civil (JAC) o de forma directa.
