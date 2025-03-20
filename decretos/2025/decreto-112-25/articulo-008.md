@@ -1,0 +1,1 @@
+ARTÍCULO 8. Recursos económicos. Los recursos económicos de la Dirección de Desarrollo Social estarán constituidos por los recursos de la Tesorería Nacional que le asigne la Ley General de Presupuesto del Estado, fondos provenientes de acuerdos interinstitucionales, donaciones y préstamos de organismos internacionales.
