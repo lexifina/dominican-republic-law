@@ -1,0 +1,1 @@
+ARTÍCULO 1. Declaratoria de prioridad nacional. Se declara de interés público y de prioridad nacional el relanzamiento y fortalecimiento de la política nacional de reforma agraria, como pilar esencial para el desarrollo sostenible del sector agropecuario y la erradicación de la pobreza en las zonas rurales.
