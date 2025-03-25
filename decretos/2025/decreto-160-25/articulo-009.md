@@ -1,0 +1,1 @@
+ARTÍCULO 9. Sede y oficinas regionales. La Dirección de Desarrollo Social Supérate tendrá su sede en la ciudad de Santo Domingo, Distrito Nacional y podrá establecer oficinas regionales y municipales según lo requiera su gestión.
