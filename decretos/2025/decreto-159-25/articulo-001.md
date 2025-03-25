@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el Decreto núm. 113-25, del 10 de marzo de 2025, que dispone la fusión del Programa Supérate y la Administradora de Subsidios Sociales (ADESS) y crea la Dirección de Desarrollo Social.
