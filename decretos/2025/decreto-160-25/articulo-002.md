@@ -1,0 +1,5 @@
+ARTÍCULO 2. Objetivo de la Dirección de Desarrollo Social Supérate. La Dirección de Desarrollo Social Supérate será un órgano desconcentrado responsable de la ejecución y gestión de los programas nacionales de lucha contra la pobreza, a través de una estrategia integral orientada a la garantía de derechos y la mejora sostenida de la calidad de vida de los hogares beneficiarios.
+
+PÁRRAFO I. Para cumplir con este propósito, se impulsará la inclusión social, el fortalecimiento de capacidades para la empleabilidad y el emprendimiento, y la atención prioritaria a los grupos en situación de vulnerabilidad. Asimismo, se establecerá un sistema articulado de apoyo y acompañamiento, que facilite la conexión de los hogares con servicios esenciales, promoviendo su autonomía, resiliencia económica y empoderamiento.
+
+PÁRRAFO II. Todas las acciones de la Dirección de Desarrollo Social Supérate se regirán bajo los principios de transparencia, equidad y eficiencia, garantizando una gestión eficaz de los recursos y un impacto medible en el bienestar de la población.
