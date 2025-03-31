@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza de manera temporal la importación de municiones para armas de uso civil, en beneficio de empresas de seguridad privada y de polígonos de tiro, a través de empresas importadoras debidamente registradas y habilitadas para tales fines.
