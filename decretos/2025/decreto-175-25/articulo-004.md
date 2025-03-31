@@ -1,0 +1,1 @@
+ARTÍCULO 4. Una vez transcurrido un plazo de seis meses, contado a partir de la entrada en vigencia del presente decreto, quedará nuevamente prohibida la importación de municiones para armas de uso civil, hasta que el Poder Ejecutivo disponga lo contrario de conformidad con la ley.
