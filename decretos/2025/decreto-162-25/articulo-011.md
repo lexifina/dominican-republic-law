@@ -1,0 +1,3 @@
+ARTÍCULO 11. Relación con el Patronato Teleférico de Puerto Plata. Con el objetivo de asegurar que el Patronato Teleférico de Puerto Plata pueda cumplir sus funciones, tanto en el proceso de transición como luego de ese período, el Fideicomiso Público para la Gestión del Teleférico de Puerto Plata (FI-TEPP) establecerá los acuerdos y contratos pertinentes para asignar una partida, en calidad de aportes no reembolsables, a dicha institución.
+
+PÁRRAFO. Los acuerdos suscritos con el Patronato Teleférico de Puerto Plata deberán establecer claramente los requisitos para poder acceder a dichos fondos, dentro de los cuales se requiere al menos la presentación de presupuestos y plan de actividades, así como el mecanismo de transparencia y rendición de cuenta en el uso de estos.
