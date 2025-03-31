@@ -1,0 +1,3 @@
+ARTÍCULO 12. Instrucciones a instituciones gubernamentales. Se otorga poder especial al Ministro del Ministerio de Turismo para realizar todos los actos necesarios en los términos de las disposiciones legales aplicables para formalizar el fideicomiso público objeto del presente decreto, lo cual incluye negociar, convenir y suscribir el acto constitutivo del fideicomiso con Fiduciaria Reservas, S.A. Asimismo, se instruye a todas las instituciones gubernamentales competentes, a través de sus dependencias, a realizar todos los trámites correspondientes para transferir los activos, bienes muebles e inmuebles, y derechos afectados al Fideicomiso Público para la Gestión del Teleférico de Puerto Plata (FI-TEPP), en cumplimiento de las normas legales aplicables.
+
+- 16 -
