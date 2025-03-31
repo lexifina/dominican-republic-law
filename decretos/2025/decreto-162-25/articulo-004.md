@@ -1,0 +1,3 @@
+ARTÍCULO 4. Funcionamiento. El contrato de fideicomiso público establecerá la manera en que el Fideicomiso Público FI-TEPP se vincula al Fideicomiso Público para el Desarrollo del Sistema de Transporte Masivo de la República Dominicana (FITRAM), siendo este último quien tendrá la responsabilidad expresa del desarrollo infraestructural del nuevo Teleférico de Puerto Plata.
+
+PARRÁFO. El contrato de fideicomiso público contemplará una estructura matriz que permitirá apoyar el cumplimiento del objeto del Fideicomiso Público FI-TEPP con la incorporación de otros fideicomisos, públicos o privados, de conformidad con la Ley núm. 28-23, sobre Fideicomiso Público.
