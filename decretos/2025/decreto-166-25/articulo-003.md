@@ -1,0 +1,1 @@
+ARTÍCULO 3. Evaluación de cumplimiento de las transparencias activas y pasivas. La Dirección General de Ética e Integridad Gubernamental (DIGEIG) evaluará mensualmente el cumplimento de las transparencias activa y pasiva de los órganos y entes de la Administración Pública Central y Descentralizada bajo la dependencia del Poder Ejecutivo.
