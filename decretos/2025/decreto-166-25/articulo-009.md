@@ -1,0 +1,1 @@
+ARTÍCULO 9. Afectación de compensación extraordinaria. El servidor público que forme parte de la matriz de responsabilidad informacional de las instituciones y no cumpla con su responsabilidad individual será excluido ese año de la compensación extraordinaria anual.
