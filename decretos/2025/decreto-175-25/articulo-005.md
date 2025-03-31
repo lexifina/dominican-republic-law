@@ -1,0 +1,1 @@
+ARTÍCULO 5. Con excepción de lo establecido en el presente decreto, se mantiene la prohibición general de importación de armas de fuego, sus partes y municiones para el comercio con particulares dispuesta en el artículo 3 del Decreto núm. 30-23, del 7 de febrero de 2023.
