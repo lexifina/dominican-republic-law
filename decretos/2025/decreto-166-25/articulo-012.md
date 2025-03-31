@@ -1,0 +1,1 @@
+ARTÍCULO 12. Publicidad y posicionamiento positivo. Las instituciones que logren puntajes destacados en las evaluaciones de la Dirección General de Ética e Integridad Gubernamental (DIGEIG) serán promovidas a través del Portal Oficial de Transparencia y cualquier otro medio de comunicación.
