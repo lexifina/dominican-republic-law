@@ -1,0 +1,1 @@
+ARTÍCULO 10. Sanciones administrativas. El incumplimiento de lo dispuesto en el presente decreto podrá ser sancionado administrativamente de conformidad con las disposiciones de la Ley núm. 200-04, General de Libre Acceso a la Información Pública, y la Ley núm. 41-08, de Función Pública.
