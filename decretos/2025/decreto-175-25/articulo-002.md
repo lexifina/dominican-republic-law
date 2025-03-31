@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para beneficiarse de lo dispuesto en el presente decreto, tanto las empresas importadoras como las de seguridad privada y los polígonos de tiro deberán contar con las correspondientes licencias y autorizaciones, de conformidad con la Ley núm. 631-16, para el Control y Regulación de Armas, Municiones y Materiales Relacionados.
