@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 1 del Decreto núm. 161-97, del 24 de marzo de 1997, para que en lo adelante donde diga OPERADORA ZONA FRANCA VILLA GONZÁLEZ, S. A., se lea OPERADORA ZONA FRANCA VG., S.R.L.
