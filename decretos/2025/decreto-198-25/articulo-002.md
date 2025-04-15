@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables en todos sus efectos aquellas disposiciones contenidas en el Decreto núm. 161-97, del 24 de marzo de 1997, que no hayan sido modificadas mediante el presente decreto.
