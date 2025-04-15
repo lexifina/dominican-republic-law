@@ -1,0 +1,1 @@
+ARTICULO 1. Se extiende el duelo declarado mediante el Decreto núm. 194-25, del 8 de abril de 2025 y en consecuencia se declaran de duelo oficial los días 1 1, 12 y 13 de abril de 2025, por motivo de la trágica situación ocurrida en la madrugada del 8 de abril de 2025 en el Distrito Nacional.
