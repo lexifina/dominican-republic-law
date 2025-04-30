@@ -1,0 +1,1 @@
+ARTÍCULO 5. Domicilio social. El domicilio social o principal establecimiento de Industria Militar Dominicana, S.A., será en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, pudiendo mantener y establecer representaciones en cualquier lugar de la República Dominicana.

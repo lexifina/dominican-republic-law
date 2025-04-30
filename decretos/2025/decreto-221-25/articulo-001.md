@@ -1,0 +1,1 @@
+ARTÍCULO 1. De la Industria Militar Dominicana. Se dispone la constitución de la entidad Industria Militar Dominicana, S.A., como una empresa pública de capital único estatal, en la forma de sociedad anónima, de conformidad con las disposiciones de la Ley núm. 479-08, General de Sociedades Comerciales y Empresas Individuales de Responsabilidad Limitada y sus modificaciones.
