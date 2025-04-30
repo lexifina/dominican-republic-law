@@ -1,0 +1,3 @@
+ARTÍCULO 9. Reuniones del Consejo de Administración. El Consejo de Administración deberá reunirse por lo menos una vez al mes en el domicilio social de la Industria Militar Dominicana, S.A., o en cualquiera de las otras oficinas, incluyendo las establecidas en la ciudad de Santo Domingo de Guzmán, Distrito Nacional u otro lugar de la República Dominicana, o de manera virtual, según lo establezcan sus estatutos sociales. Tomará sus decisiones por mayoría de votos.
+
+PÁRRAFO. El presidente del Consejo podrá convocar a reuniones extraordinarias, si existiera, a su juicio, motivo fundado para ello, ya sea por iniciativa propia o por solicitud de alguno de los miembros del Consejo de Administración.
