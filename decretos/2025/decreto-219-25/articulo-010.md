@@ -1,0 +1,3 @@
+ARTÍCULO 10. Derogaciones. El presente decreto deroga el Decreto núm. 2052, que regula el funcionamiento de los Comedores Económicos, de fecha el veintidós (22) de julio del año mil novecientos cuarenta y cuatro (1944); el Decreto núm. 54-89, del siete (07) de febrero del año mil novecientos ochenta y nueve (1989), que crea el Departamento de Asistencia Social, adscrito al Poder Ejecutivo; el Decreto núm. 179-05, del veintiuno (21) de marzo del año dos mil cinco (2005), que dispone que, el Plan Presidencial contra la Pobreza se denominará nueva vez Plan de Asistencia Social de la Presidencia; y cualquier otra disposición de igual o menor jerarquía que le sea contraria.
+
+- 61 -
