@@ -1,0 +1,1 @@
+ARTÍCULO 2. Cualquier referencia en el Decreto núm. 581-23, del 14 de noviembre de 2023, relativa al Ministerio de Economía, Planificación y Desarrollo o a su ministro, según aplique, deberá ser entendida como una referencia al Ministerio de Obras Públicas y Comunicaciones o a su ministro, según aplique.
