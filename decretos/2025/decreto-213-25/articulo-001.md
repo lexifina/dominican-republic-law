@@ -1,0 +1,1 @@
+ARTICULO 1. Se declaran de emergencia nacional las compras y contrataciones de bienes, servicios y obras para la gestión, recolección, transporte y disposición final de residuos sólidos del Distrito Nacional, como prevención a la inminente crisis sanitaria que se generaría en caso de no realizarse la contratación de manera oportuna.
