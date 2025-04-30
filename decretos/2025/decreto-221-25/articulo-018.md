@@ -1,0 +1,1 @@
+ARTÍCULO 18. Reparto de los beneficios. El reparto de los beneficios netos potenciales de cada año se realizará conforme con las disposiciones de la Ley de Sociedades y las decisiones de la Asamblea General de Accionistas.
