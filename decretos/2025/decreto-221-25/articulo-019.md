@@ -1,0 +1,1 @@
+ARTÍCULO 19. Fondos especiales. Además del Fondo de Reserva Legal, la Industria Militar Dominicana, S.A., podrá crear fondos especiales a los que se destinará un porcentaje de los beneficios netos obtenidos, según lo determine la Asamblea General. Estos fondos tendrán objetivos específicos determinados por dichas instancias.
