@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Programa Nacional de Pignoración se nutrirá de las asignaciones presupuestarias otorgadas en el Presupuesto General del Estado a través del Ministerio de Agricultura, de conformidad con las disposiciones y las normativas vigentes.
