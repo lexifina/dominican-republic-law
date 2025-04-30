@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Ayuntamiento del Distrito Nacional (ADN) queda autorizado para realizar los procesos de compras y contrataciones de bienes, servicios y obras a través de la excepción de emergencia nacional.
