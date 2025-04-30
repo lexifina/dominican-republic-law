@@ -1,0 +1,1 @@
+ARTÍCULO 5. Sede y oficinas regionales. La Dirección de Asistencia Social y Alimentación Comunitaria tendrá su sede en la ciudad de Santo Domingo, Distrito Nacional. En coordinación con el Ministerio de la Presidencia y el Gabinete de Política Social podrá establecer oficinas regionales y municipales según lo requiera la gestión.
