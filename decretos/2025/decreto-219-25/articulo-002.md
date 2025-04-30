@@ -1,0 +1,5 @@
+ARTICULO 2. Objeto. La Dirección de Asistencia Social y Alimentación Comunitaria será el órgano responsable de la ejecución y gestión de programas de asistencia social directa orientados a la provisión de alimentos y artículos básicos de primera necesidad, a fin de mejorar las condiciones de vida de las personas y comunidades en situación de vulnerabilidad, mediante acciones de respuesta oportuna y solidaria.
+
+PARRAFO I. Para cumplir con este propósito, la Dirección de Asistencia Social y Alimentación Comunitaria desarrollará mecanismos de distribución de alimentos crudos y cocidos, donaciones de enseres esenciales, asistencia en casos de emergencia y programas especiales vinculados a fechas significativas, priorizando la atención de personas y grupos vulnerables en todo el territorio nacional.
+
+PÁRRAFO II. Todas las acciones de la Dirección de Asistencia Social y Alimentación Comunitaria se regirán por los principios de eficiencia, transparencia, equidad y oportunidad, garantizando un uso racional de los recursos y una intervención social alineada con los objetivos de bienestar comunitario.
