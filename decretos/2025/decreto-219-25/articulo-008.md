@@ -1,0 +1,7 @@
+ARTICULO 8. Coordinación de la transición. Se instruye al Ministerio de Administración Pública (MAP) a gestionar de manera directa todas las acciones necesarias para la transición administrativa, operativa y de personal derivada de la unificación de los Comedores Económicos del Estado Dominicano (CEED) y el Plan de Asistencia Social de la Presidencia (PASP).
+
+PARRAFO I. Se garantizará que los servidores públicos no incorporados a la nueva Dirección reciban las prestaciones laborales y derechos adquiridos que les correspondan, conforme a lo establecido en la Ley núm. 41-08, de Función Pública. Asimismo, se gestionarán los procesos de jubilación y pensión, en coordinación con el Ministerio de Administración Pública y de conformidad con la normativa aplicable.
+
+PÁRRAFO II. Se otorga un plazo de noventa (90) días, contado a partir de la emisión del presente decreto, para la culminación de los trabajos de transición. Los Comedores Económicos del Estado Dominicano (CEED) y el Plan de Asistencia Social de la Presidencia (PASP) deberán presentar al Ministerio de Administración Pública un informe detallado sobre los procesos realizados y los resultados obtenidos durante dicho período.
+
+PÁRRAFO III. Hasta tanto se complete el proceso de transición, los Comedores Económicos del Estado Dominicano (CEED) y el Plan de Asistencia Social de la Presidencia (PASP) continuarán operando con normalidad, a fin de garantizar la prestación ininterrumpida de los servicios a su cargo.
