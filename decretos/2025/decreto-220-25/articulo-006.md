@@ -1,0 +1,1 @@
+ARTÍCULO 6. El Ministerio de Agricultura, a través de la Unidad Técnica de Pignoraciones (UTEPI) queda facultado para establecer, mediante resolución, los procedimientos necesarios para la pignoración y liberación de los productos comprendidos en el Programa Nacional de Pignoración, de conformidad con la normativa vigente.
