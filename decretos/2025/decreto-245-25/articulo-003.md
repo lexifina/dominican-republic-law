@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las instituciones mencionadas en el artículo 2 del presente decreto, deberán gestionar los procedimientos de excepción por emergencia nacional a través del Portal Transaccional administrado por la Dirección General de Contrataciones Públicas.
