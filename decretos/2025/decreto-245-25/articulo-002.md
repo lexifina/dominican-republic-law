@@ -1,0 +1,3 @@
+ARTÍCULO 2. El Ministerio de Obras Públicas y Comunicaciones (MOPC), el Instituto Nacional de Recursos Hidráulicos (INDHRI), Ministerio de Agricultura, el Ministerio Administrativo de la Presidencia (MAPRE), el Instituto Nacional de Aguas Potables y Alcantarillados (INAPA), el Ministerio de Vivienda, Habitat y Edificaciones (MIVHED) y el Plan de Asistencia Social de la Presidencia (PASP), quedan autorizados para realizar los procesos de compras y contrataciones de bienes, servicios y obras a través de la excepción de emergencia nacional.
+
+PÁRRAFO. Estos procedimientos de contratación por excepción deberán realizarse acorde con las disposiciones de la Constitución de la República y la normativa vigente en la materia de contrataciones públicas.
