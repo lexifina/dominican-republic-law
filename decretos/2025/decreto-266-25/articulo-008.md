@@ -1,0 +1,1 @@
+ARTÍCULO 8. El Ministerio de Medioambiente y Recursos Naturales deberá implementar los programas de educación ambiental, divulgación y concienciación para generar cambios de actitudes en la población, tendentes a propiciar la protección y la preservación de las familias de peces herbívoros arrecifales.
