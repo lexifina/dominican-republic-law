@@ -1,0 +1,1 @@
+Artículo 1.- Esta ley tiene por objeto modificar la Ley núm.511-05, del 22 de noviembre de 2005, que declara la Provincia El Seibo como Provincia Ecoturística, a los fines de adecuar la integración del Consejo, sus atribuciones y competencias y crear un director ejecutivo del mismo.
