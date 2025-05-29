@@ -1,0 +1,1 @@
+ARTÍCULO 7. Se ordena al Ministerio de Medioambiente y Recursos Naturales, como órgano rector del medioambiente, los ecosistemas y los recursos naturales, a presentar ante el Poder Ejecutivo un informe sobre el estado actual de las especies de las familias incluidas en el artículo 1 del presente decreto, a más tardar el primero (lero.) de enero del dos mil veintiséis (2026).
