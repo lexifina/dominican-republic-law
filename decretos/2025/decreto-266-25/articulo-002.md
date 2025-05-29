@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se reitera la prohibición permanente de la pesca de anguillidae (anguila rosatrata) en todas las etapas de su desarrollo (incluyendo las anguilas) y de cualquier otra especie de fauna dentro de las unidades de Sistema de Nacional de Áreas Protegidas y sus zonas de amortiguamiento.
