@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a la República Italiana del ciudadano dominicano Genaro Peña, sobre la base de la orden de ejecución para encarcelamiento dictada por la Fiscalía del Tribunal de Verbania, el 9 de febrero de 2018, en el marco del procedimiento SIEP núm. 25/2018, para la ejecución de la sentencia dictada el 14 de abril de 2011, la cual establece lo siguiente:
+
+Condenado a la pena de 7 años de detención por los delitos de violencia sexual y actos sexuales con un menor cometidos en Druogno en abril de 2008 y en Brovello Carpugnino, el 9 de diciembre de 2008.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al ciudadano dominicano Genaro Peña, bajo ninguna circunstancia se le juzgará por sanciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
