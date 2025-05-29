@@ -1,0 +1,1 @@
+ARTÍCULO 8. El voluntariado, una vez incorporado, se regirá por los principios de solidaridad, compromiso social, equidad, participación y transparencia, conforme al artículo 6 del Reglamento de Aplicación de la Ley núm. 61-13.
