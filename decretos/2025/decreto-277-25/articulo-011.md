@@ -1,0 +1,1 @@
+ARTÍCULO 11. Se instruye a la Dirección General de Bienes Nacionales a regularizar la titularidad del terreno donde opera la Plaza a nombre del Estado dominicano, con el fin de salvaguardar la propiedad del Estado y garantizar su uso para fines públicos y comunitarios.
