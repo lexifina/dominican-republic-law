@@ -1,0 +1,1 @@
+ARTÍCULO 2. Hasta tanto sea incorporado el voluntariado, el Comité para la Gestión de la Plaza del Pueblo de los Pescadores tendrá a su cargo la administración, cuidado, preservación y promoción de dicho espacio, en coordinación con el Ministerio de Turismo y el Ayuntamiento de Las Terrenas, procurando el desarrollo turístico sostenible y la participación comunitaria.

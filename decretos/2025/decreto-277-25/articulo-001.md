@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea, de manera provisional, el Comité para la Gestión de la Plaza del Pueblo de los Pescadores, hasta tanto sea formalmente incorporado como voluntariado en el Registro de Voluntariados en Instituciones Públicas, de conformidad con la Ley núm. 61-13 y su Reglamento de Aplicación aprobado mediante el Decreto núm. 237-22.
