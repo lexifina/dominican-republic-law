@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se aprueba el Plan Nacional de Gestión Integral de los Residuos Sólidos (PLANGIR) 2025-2035, propuesto por el Ministerio de Medio Ambiente y Recursos Naturales mediante Resolución 0014/2024, y modificado mediante Resolución 0017/2025, en cumplimiento con la Ley núm. 225-20, General de Gestión Integral y Coprocesamiento de Residuos Sólidos.
