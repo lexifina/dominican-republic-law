@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Plan Nacional de Gestión Integral de Residuos Sólidos tendrá un periodo de ejecución e implementación de diez (10) años, comprendido entre 2025 y 2035, y deberá ser revisado, al menos, cada tres (3) años.
