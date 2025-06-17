@@ -1,0 +1,3 @@
+Artículo 7. Se autoriza al Ayuntamiento municipal de Santiago de los Caballeros, provincia Santiago, a vender a Víctor Manuel Bautista Sosa, titular de la cédula de identidad y electoral núm. 031-0494689-6, el solar municipal núm. 657, manzana municipal núm. 31, dentro de la parcela núm. 2-B-2, Porción C, del distrito catastral núm. 01, con una extensión superficial de ciento doce punto ochenta metros cuadrados (112.80 m2), ubicado en el sector Pueblo Nuevo, del municipio de Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle Luis Bogaert. 2. Al sur, solar municipal núm. 656. 3. Al este solar municipal núm. 659. 4. Al oeste, solares municipales núms. 653 y 652.
