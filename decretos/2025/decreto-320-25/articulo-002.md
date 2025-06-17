@@ -1,0 +1,1 @@
+ARTÍCULO 2. El parque CIBAO FREE TRADE PARK funcionará en una (1) porción de terreno con un área de cuarenta mil metros cuadrados (264,123.90 m²), ubicado en el municipio y provincia de Santiago de los Caballeros, República Dominicana.
