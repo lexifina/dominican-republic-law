@@ -1,0 +1,3 @@
+Artículo 5. Se autoriza al Ayuntamiento municipal de Santiago de los Caballeros, provincia Santiago, a vender a Abraham Arsenio Cerda y Carolina Confesora Díaz, portadores del pasaportes números 573699234 y 596935348, respectivamente, el solar municipal núm. 1A-1-B-3, manzana municipal núm. 293, dentro de la parcela núm. 1-C-1, porción D, del distrito catastral núm. 01, con una extensión superficial de sesenta y cinco punto cincuenta y cinco metros cuadrados (65.55 m2), ubicado en el sector Mejoramiento Social, del municipio de Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle Los Buenos. 2. Al sur, parcela núm. 336-F-2. 3. Al este, solar municipal núm. 1-A-1-B-2. 4. Al oeste, solar municipal núm. 1-A-1-B-4.
