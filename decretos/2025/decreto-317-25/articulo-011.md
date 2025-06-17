@@ -1,0 +1,3 @@
+Artículo 11. Se autoriza al Ayuntamiento municipal de Moca, provincia Espaillat, a vender a Pascal Moise, portador del pasaporte núm. 541516170, el solar municipal núm. 07, manzana municipal núm. 02, una porción de terreno con una extensión superficial de doscientos cuarenta metros cuadrados (240.00 m2), dentro de la designación catastral núm. 313484117905, ubicado en la Urbanización Villa Italia, del municipio de Moca, provincia Espaillat, con los siguientes linderos:
+
+1. Al norte, calle L. 2. Al sur, área institucional P. núm. 313484117905. 3. Al este, área institucional P. núm. 313484117905. 4. Al oeste, área institucional P. núm. 313484117905.
