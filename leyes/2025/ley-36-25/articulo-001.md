@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto declarar la ciudad de Baní, cabecera del municipio del mismo nombre y de la Provincia Peravia, como “Capital del Mango” e impulsar su reconocimiento como destino, sede de la feria del mango, reconociendo la notable producción de esta fruta.
