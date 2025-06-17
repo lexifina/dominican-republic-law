@@ -1,0 +1,3 @@
+Artículo 2. Se autoriza al Ayuntamiento municipal de Santiago de los Caballeros, provincia Santiago, a vender a Adriana Elena Almonte, titular de la cédula de identidad y electoral núm. 402-2830553-4, el solar municipal núm. 30, manzana municipal núm. 01, parcela catastral 201, del distrito catastral núm. 06, con una extensión superficial de doscientos setenta y un punto cero uno metros cuadrados (271.01 m2), ubicado en el sector La Pepsicola, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 31. 2. Al sur, calle Peatonal 6. 3. Al este, solar municipal núm. 29. 4. Al oeste, calle Padre Las Casas.
