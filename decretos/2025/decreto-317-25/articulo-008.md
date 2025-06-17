@@ -1,0 +1,3 @@
+Artículo 8. Se autoriza al Ayuntamiento municipal de Santiago de los Caballeros, provincia Santiago, a vender a Manuel Beliar, titular de la cédula de identidad y electoral núm. 0310190076-3, el solar municipal núm. 08, manzana municipal núm. 03, dentro de la parcela núm. 201, del distrito catastral núm. 06, con una extensión superficial de trescientos cuarenta y seis punto diez metros cuadrados (346.10 m2), ubicado en el sector Pepsicola, del municipio de Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle Peatón 5-A. 2. Al sur, solares municipales núms 49 y 50. 3. Al este, solares municipales núms 9, 11, 12 y 12. 4. Al oeste, solares municipales núms 6 y 7.
