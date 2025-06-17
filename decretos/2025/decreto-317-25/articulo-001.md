@@ -1,0 +1,3 @@
+Artículo 1. Se autoriza al Ayuntamiento municipal de Santiago de los Caballeros, provincia Santiago, a vender a Marisol Rijo Anderson, titular de la cédula de identidad y electoral núm. 031-0278331-7, el solar municipal núm. 35, manzana municipal núm. 39, dentro de la parcela núm. 56, distrito catastral núm. 08, con una extensión superficial de setenta y siete punto sesenta y ocho metros cuadrados (77.68 m2), ubicado en el sector Los Héroes, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 36. 2. Al sur, solar municipal núm. 34. 3. Al este, solar municipal núm. 6. 4. Al oeste, calle Pablo A. Rojas.
