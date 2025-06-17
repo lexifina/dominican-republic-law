@@ -1,0 +1,3 @@
+Artículo 4. Se autoriza al Ayuntamiento municipal de Santiago de los Caballeros, provincia Santiago, a vender a María Antonia Jiménez, titular de la cédula de identidad y electoral núm. 031-0238845-5, el solar municipal núm. 08, manzana municipal núm. 70, dentro de la parcela núm. 154-A, del distrito catastral núm. 06, con una extensión superficial de ciento cuarenta punto cero seis (140.06 m2), ubicado en el sector Francis Caamaño, del municipio de Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 7. 2. Al sur, solar municipal núm. 9. 3. Al este, carretera Jacagua. 4. Al oeste, terreno propio.
