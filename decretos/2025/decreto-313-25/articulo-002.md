@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 111-24, del 26 de febrero de 2024, que no hayan sido modificadas por medio del presente decreto.
