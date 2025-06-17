@@ -1,0 +1,3 @@
+Artículo 12. Se autoriza al Ayuntamiento municipal de San Felipe de Puerto Plata, provincia Puerto Plata, a vender a Evangelista Acevedo Tejada, titular de la cédula de identidad y electoral núm. 037-0022470-6, una porción de terreno con una extensión superficial de treinta y ocho punto ochenta y ocho metros cuadrados (38.88 m2), dentro de la parcela núm. 35, del distrito catastral núm. 09, ubicado en el sector Ensanche Miramar, del municipio de San Felipe de Puerto Plata, provincia Puerto Plata, con los siguientes linderos:
+
+1. Al norte, calle Primera. 2. Al sur, solar municipal. 3. Al este, solar municipal. 4. Al oeste, solar municipal.
