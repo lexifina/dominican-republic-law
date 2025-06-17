@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el parque de zonas francas que se denominará CIBAO FREE TRADE PARK, bajo la administración técnica y operativa de la compañía CIBAO FREE TRADE PARK, S.R.L., el cual se beneficiará del régimen de incentivos y obligaciones contenidos en la Ley núm. 8-90, del 15 de enero de 1990, sobre Zonas Francas de Exportación.
