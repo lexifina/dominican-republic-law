@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el artículo 2 del Decreto núm. 111-24, del 26 de febrero de 2024, para que en lo adelante se lea de la siguiente manera:
+
+“ARTÍCULO 2. El parque de zona franca denominado PARQUE INDUSTRIAL DASSTORAGE funcionará en tres (3) porciones de terrenos que en conjunto totalizaran un área de dieciocho mil novecientos setenta punto treinta y seis metros cuadrados (18,970.36 m2), dentro del ámbito de los inmuebles con designación catastral núm. 30945980669 (5,051.81 m2); 309454986353 (13,465.92 m2) y 309454997193 (452.63 m2), ubicados en el km. 11, de la Autopista Duarte, municipio Santo Domingo Oeste, provincia Santo Domingo, República Dominicana.
