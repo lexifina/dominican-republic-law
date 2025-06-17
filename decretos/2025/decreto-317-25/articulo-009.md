@@ -1,0 +1,3 @@
+Artículo 9. Se autoriza al Ayuntamiento municipal de Santiago de los Caballeros, provincia Santiago, a vender a Felicia Payamps Sánchez, titular de la cédula de identidad y electoral núm. 031-0330016-0, el solar municipal núm. 17, manzana municipal núm. 59, dentro de la parcela núm. 129-A, del distrito catastral núm. 06, con una extensión superficial de cincuenta y ocho punto veintiséis metros cuadrados (58.26 m2), ubicado en el sector Manolo Tavárez, del municipio de Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 16. 2. Al sur, solar municipal núm. 18. 3. Al este, calle núm. 2. 4. Al oeste, solar municipal núm. 28.
