@@ -1,0 +1,3 @@
+Artículo 4.- Carácter del Tribunal Superior Electoral. El Tribunal Superior Electoral es un órgano constitucional, de derecho público, de carácter autónomo, con personalidad jurídica e independencia funcional, administrativa, presupuestaria y financiera, con patrimonio propio inembargable, con capacidad para realizar todos los actos jurídicos que fueren útiles para el cumplimiento de sus fines, en la forma y en las condiciones que la Constitución, las leyes y sus reglamentos determinen.
+
+Párrafo.- El presupuesto ordinario del Tribunal Superior Electoral es presentado al Poder Ejecutivo dentro del período destinado para ello y de conformidad con lo dispuesto por la Ley núm. 423-06, del 17 de noviembre de 2006, Ley Orgánica de Presupuesto para el Sector Público.
