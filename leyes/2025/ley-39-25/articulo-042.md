@@ -1,0 +1,1 @@
+Artículo 42.- Pasaportes. Los jueces del Tribunal Superior Electoral, sus respectivos cónyuges e hijos menores de edad, tendrán derecho al uso de pasaportes diplomáticos durante su permanencia en el servicio.
