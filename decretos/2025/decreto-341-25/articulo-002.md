@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 25-24, del 15 de enero de 2024, que no hayan sido modificadas por medio del presente decreto.
