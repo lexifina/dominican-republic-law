@@ -1,0 +1,1 @@
+Artículo 21.- Decisiones. Cuando las Juntas Electorales de cada municipio y el Distrito Nacional sean apoderadas de asuntos contenciosos, estarán obligadas a notificar a las partes que pudieren ser afectadas con sus decisiones, a fin de que las mismas puedan hacer los reparos de lugar.

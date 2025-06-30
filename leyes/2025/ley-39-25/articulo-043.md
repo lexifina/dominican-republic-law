@@ -1,0 +1,1 @@
+Artículo 43.– Porte de Armas. Todos los jueces del Tribunal Superior Electoral tendrán derecho a que el Estado les suministre un arma corta de cualquier calibre para su defensa personal, así como una custodia personal y familiar con carácter permanente, conforme la reglamentación interna del Tribunal.
