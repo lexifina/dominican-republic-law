@@ -1,0 +1,1 @@
+Artículo 5.- Máxima Autoridad. El Tribunal Superior Electoral es la máxima autoridad en materia contenciosa electoral y sus decisiones no son objeto de recurso de apelación, y pueden ser revisadas por el Tribunal Constitucional, de conformidad con la Ley núm. 137-11, del 13 de junio de 2011, Ley Orgánica del Tribunal Constitucional y de los Procedimientos Constitucionales.
