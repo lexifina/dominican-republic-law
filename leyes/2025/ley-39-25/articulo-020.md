@@ -1,0 +1,11 @@
+Artículo 20.- Competencias. Las Juntas Electorales de cada municipio y del Distrito Nacional tendrán competencias y categoría de Tribunales Electorales de primer grado, en los siguientes casos:
+
+1) Anulación de las elecciones en uno o varios colegios electorales cuando concurran las causas establecidas en esta ley.
+
+- 19 -
+
+2) Dictar medidas cautelares para garantizar la protección del derecho al sufragio de uno o más ciudadanos.
+
+3) Las tramitaciones al Tribunal Superior Electoral de las acciones de rectificación de carácter judicial que sean sometidas en las Juntas Electorales de cada municipio y del Distrito Nacional.
+
+4) Las demás competencias contenciosas-electorales que atribuyen a las Juntas Electorales, la Ley Electoral y otras leyes adjetivas.
