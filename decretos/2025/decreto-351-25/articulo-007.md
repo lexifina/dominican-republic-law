@@ -1,0 +1,1 @@
+ARTICULO 7.- Sesiones del CONABIOS. El CONABIOS como órgano colegiado, se regirá en todo lo concerniente a la dinámica de sus sesiones, por las disposiciones establecidas en el artículo 55 de la Ley núm. 107-13 del 2013, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo.
