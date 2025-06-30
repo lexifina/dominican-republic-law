@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a la República Italiana de la ciudadana dominicana Carmen Julia Verigüette Berigüette, sobre la base de la orden de encarcelamiento dictada por la Fiscalía ante el Tribunal de Apelación de Roma el 9 de junio de 2014, en el marco del procedimiento penal núm. SIEP. 566/2014 para la ejecución de la pena restante que se le impuso en la sentencia dictada por el Tribunal de Apelación de Roma el 19 de diciembre de 2012 firme el 6 de mayo de 2014, a saber:
+
+4 años, 11 meses y 20 días de prisión como resto por cumplir respecto de la pena mayor de 8 años de prisión en relación con el delito continuado agravado de tráfico ilícito de una cantidad ingente de sustancia estupefaciente, cometido en participación con otros individuos con varias acciones ejecutivas del mismo plan criminal en Roma, Nápoles y en provincia de Caserta, los días 24 y 25 de abril de 2003 y el día 3 de mayo de 2003.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que a la ciudadana dominicana Carmen Julia Verigüette Berigüette, bajo ninguna circunstancia se le juzgará por sanciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgada.
+
+- 61 -
