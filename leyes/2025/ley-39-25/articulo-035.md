@@ -1,0 +1,1 @@
+Artículo 35.- Suplentes. Son funciones de los jueces suplentes el reemplazar a los principales en su ausencia y cumplir las obligaciones designadas por el Pleno del Tribunal y las normas reglamentarias.
