@@ -1,0 +1,3 @@
+ARTICULO 6.- Miembros del CONABIOS. El Consejo Nacional de Bioética en Salud (CONABIOS) estará integrado por las siguientes personas:
+
+1. Aura Celeste Fernández Rodríguez., quien lo presidirá. 2. José Placido Montero Ramos., quien fungirá como Director Ejecutivo. 3. Jennie Marie Adorno Rivera, miembro. 4. Carlos Rodríguez Taveras, miembro. 5. Fernando Sánchez Martínez, miembro. 6. Josefina Zaiter, miembro. 7. Padre Diego López Luján, miembro. 8. María Irene Danna de Corral, miembro. 9. Dolores Inmaculada Estévez, miembro. 10. Karen Alexandra Tamariz Ortiz, miembro. 11. José Raymundo A. Jiménez Hernández, miembro.
