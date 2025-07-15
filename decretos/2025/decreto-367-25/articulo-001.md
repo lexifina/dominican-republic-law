@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se ratifica el permiso otorgado por el Consejo Nacional de Zonas francas de Exportación a la compañía PARQUE ZONA FRANCA SAN FRANCISCO MSA, S.A.S., como operador de parques de zonas francas.
