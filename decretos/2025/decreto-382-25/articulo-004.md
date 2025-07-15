@@ -1,0 +1,1 @@
+ARTÍCULO 4. Elaboración de organigrama. El Organigrama de la Unidad Antifraude será elaborado en coordinación entre la Contraloría General de la República y el Ministerio de Administración Pública (MAP).
