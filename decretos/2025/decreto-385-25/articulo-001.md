@@ -1,0 +1,1 @@
+ARTÍCULO 1. Declaración de interés nacional. Se declara de interés nacional el fortalecimiento de la administración y gestión de inventarios de bienes de consumo por parte de los entes y órganos de la Administración Pública, con el objetivo de promover la transparencia en las adquisiciones, la eficiencia en el gasto público y la trazabilidad de los bienes.
