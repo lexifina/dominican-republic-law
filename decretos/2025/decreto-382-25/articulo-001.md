@@ -1,0 +1,3 @@
+ARTÍCULO 1. Objeto. Se dispone la formalización de la estructura orgánica de la Unidad Antifraude, como órgano desconcentrado de la Contraloría General de la República, con el propósito de fortalecer las labores de detección, prevención e investigación administrativa previstas en el artículo 14, numerales 7 y 8, y el artículo 18, numeral 15, de la Ley núm. 1007, que instituye el Sistema Nacional de Control Interno y de la Contraloría General de la República.
+
+PÁRRAFO. La Unidad Antifraude estará dirigida por un responsable designado por el presidente de la República, quien dependerá funcionalmente del Contralor General de la República.
