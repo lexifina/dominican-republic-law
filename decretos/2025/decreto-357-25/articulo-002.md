@@ -1,0 +1,3 @@
+ARTÍCULO 2. Alcance del Decreto. Las disposiciones del presente decreto serán aplicables a todos los entes y órganos que conforman la Administración Pública Central, Desconcentrada y organismos autónomos y descentralizados.
+
+PÁRRAFO I. Los órganos y entes que formen parte de los poderes Legislativos y Judicial, así como órganos de carácter constitucional, pueden incorporar voluntariamente sus aplicaciones y servicios al Sistema Integrado de Servicios Centrales de la Función Pública (SISC), para lo cual deberán cumplir con los mecanismos de integración establecidos por el Ministerio de Administración Pública (MAP).
