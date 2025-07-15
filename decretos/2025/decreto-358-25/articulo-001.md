@@ -1,0 +1,1 @@
+ARTÍCULO 1. El Consejo Nacional para el Cambio Climático y Mecanismo de Desarrollo Limpio en lo adelante se denominará Consejo Nacional para el Cambio Climático y Mercado de Carbono (CNCCMC), y estará adscrito al Ministerio de la Presidencia.
