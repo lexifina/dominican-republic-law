@@ -1,0 +1,1 @@
+ARTÍCULO 9. Asignación presupuestaria. Se instruye al Ministerio de Hacienda y a la Dirección General de Presupuesto (DIGEPRES) a prever los recursos presupuestarios necesarios para la implementación y cumplimiento de las disposiciones contenidas en el presente decreto.
