@@ -1,0 +1,3 @@
+ARTÍCULO 15. Autenticación Digital. El Sistema Integrado de Servicios Centrales de la Función Pública (SISC) deberá integrarse con la plataforma única de autenticación digital vigente, la cual se basa en estándares abiertos y mecanismos de múltiples factores de verificación para garantizar el acceso seguro de los servidores públicos a los sistemas de información y de gestión de recursos administrativos y financieros del Estado.
+
+PÁRRAFO. El Ministerio de Administración Pública (MAP) establecerá los lineamientos técnicos y operativos para su implementación progresiva con el apoyo técnico de la Oficina Gubernamental de Tecnologías de la Información y Comunicación (OGTIC).
