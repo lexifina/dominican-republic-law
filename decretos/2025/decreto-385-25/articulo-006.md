@@ -1,0 +1,5 @@
+ARTÍCULO 6. Elaboración de reportes de consumo y rotación. Una vez implementado el Sistema de Gestión de Inventarios y sus herramientas asociadas, los entes y órganos de la Administración Pública deberán elaborar reportes de consumo y rotación de bienes de consumo, conforme a las políticas y directrices establecidas.
+
+PÁRRAFO I. Dichos reportes deberán ser presentados conforme a los plazos y lineamientos definidos por la Mesa Técnica, bajo la coordinación de la Dirección General de Contrataciones Públicas (DGCP), y estarán sujetos a los mecanismos de control y auditoría establecidos por la Contraloría General de la República (CGR).
+
+PÁRRAFO II. La DGCP y la DIGECOG presentarán un informe anual al Poder Ejecutivo con los resultados obtenidos en términos de ahorro, eficiencia en la gestión de inventarios y mejoras alcanzadas en la administración de bienes de consumo, sin perjuicio de los reportes que deban ser remitidos directamente a la Contraloría General de la República, conforme a las disposiciones que esta emita.
