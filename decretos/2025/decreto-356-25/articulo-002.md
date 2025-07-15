@@ -1,0 +1,3 @@
+ARTÍCULO 2. Rol de acompañamiento. La Dirección de Desarrollo Social Supérate prestará colaboración técnica y operativa en la implementación de programas y proyectos sociales coordinados y financiados por otros órganos y entes del Estado. Este acompañamiento se realizará mediante mecanismos de articulación interinstitucional, orientación a los hogares participantes, canalización hacia servicios esenciales, seguimiento del cumplimiento de corresponsabilidades y apoyo en la activación oportuna de intervenciones sociales, contribuyendo así a la eficacia de la política social integral del Estado.
+
+- 34 -
