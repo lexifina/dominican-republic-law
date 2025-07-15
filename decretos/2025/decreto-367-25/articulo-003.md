@@ -1,0 +1,1 @@
+ARTÍCULO 3. El parque ZONA FRANCA SAN FRANCISCO MSA funcionará en una (1) porción de terreno con un área de cincuenta y seis mil metros cuadrados (56,000.00 m2), dentro del ámbito del inmueble con designación catastral núm. 316314592751, ubicado en el municipio de San Francisco de Macorís, provincia Duarte, República Dominicana.
