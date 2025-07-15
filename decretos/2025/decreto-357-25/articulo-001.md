@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del Decreto. El objeto del presente decreto es establecer y regular el Sistema Integrado de Servicios Centrales de la Función Pública (SISC), de conformidad con lo dispuesto en la Constitución de la República y las leyes que rigen la administración y la función pública.
