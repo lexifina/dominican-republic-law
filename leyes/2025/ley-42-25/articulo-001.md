@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto salvaguardar el Carnaval de Cotuí, provincia Sánchez Ramírez e impulsar su protección y sostenimiento, mediante su declaratoria como Patrimonio Cultural Inmaterial de la nación dominicana.
