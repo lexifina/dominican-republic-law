@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto exaltar a Frank Rainieri Marranzini, con la designación del Boulevard Turístico del Este como “Boulevard Frank Rainieri”, desde el Aeropuerto Internacional de Punta Cana, provincia La Altagracia, hasta la entrada del municipio Miches, provincia El Seibo.
