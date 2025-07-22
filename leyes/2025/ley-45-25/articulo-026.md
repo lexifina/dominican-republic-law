@@ -1,0 +1,1 @@
+Artículo 26.- Gestión de convenio BIRF 9490-DO. Todos los bienes adquiridos bajo el Convenio de Préstamo BIRF 9490-DO, tanto con recursos externos como mediante fondos de contrapartida, continuarán siendo gestionados por la Unidad de Gestión y Coordinación del Programa (UGCP) en el Ministerio de Hacienda y Economía.
