@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre “Boulevard Frank Rainieri” el Boulevard Turístico del Este, comprendido desde el Aeropuerto Internacional de Punta Cana, provincia La Altagracia, hasta la entrada del municipio Miches, provincia El Seibo.
