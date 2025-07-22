@@ -1,0 +1,1 @@
+Artículo 4.- Obligación del Estado. Es obligación del Estado, proteger conservar, salvaguardar y promover el Carnaval de Cotuí, provincia Sánchez Ramírez, como Patrimonio Cultural Inmaterial de la nación.
