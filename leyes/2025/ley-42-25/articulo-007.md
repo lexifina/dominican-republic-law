@@ -1,0 +1,1 @@
+Artículo 7.- Recursos. Los recursos para la implementación de esta ley serán consignados en los presupuestos del Ministerio de Cultura, del Ministerio de Turismo y del Ayuntamiento de la provincia Sánchez Ramírez, a partir de los fondos dispuestos en la Ley de Presupuesto General del Estado.
