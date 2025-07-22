@@ -1,0 +1,1 @@
+Artículo 3.- Supresión del Ministerio de Economía, Planificación y Desarrollo (MEPyD). Se suprime el Ministerio de Economía, Planificación y Desarrollo (MEPyD) y sus atribuciones y competencias en materia de planificación, inversión pública y economía pasan al Ministerio de Hacienda y Economía.
