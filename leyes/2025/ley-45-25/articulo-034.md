@@ -1,0 +1,1 @@
+Artículo 34.- Derogaciones parciales de la Ley núm.494-06. Quedan derogados los artículos 5, 12, 13, 14 y el párrafo II del artículo 28 de la Ley núm.494-06, del 27 de diciembre de 2006, de Organización de la Secretaría de Estado de Hacienda.
