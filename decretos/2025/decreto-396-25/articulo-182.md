@@ -1,0 +1,1 @@
+Artículo 182. Adopción de la Terminología de las Autorizaciones Administrativas. A partir de la entrada en vigencia del presente reglamento, se adoptará la terminología de certificado de no objeción, certificado de uso de suelo, licencias de lotificación y licencia de urbanización por parte de todos los gobiernos locales competentes y las entidades sectoriales.
