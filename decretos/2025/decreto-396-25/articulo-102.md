@@ -1,0 +1,1 @@
+Artículo 102. Sentido del Silencio Administrativo. Los plazos de los distintos procedimientos regulados por este capítulo se establecen en cada caso. En ningún caso se presumirán emitidas autorizaciones administrativas por el silencio administrativo de los órganos competentes.
