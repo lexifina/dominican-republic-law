@@ -1,0 +1,1 @@
+Artículo 168. Inicio del Procedimiento. El procedimiento administrativo sancionador será iniciado de oficio por la autoridad competente o a solicitud de parte, sea a través de denuncia anónima o no. La decisión de inicio del procedimiento será debidamente motivada por el funcionario instructor.
