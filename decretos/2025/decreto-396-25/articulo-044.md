@@ -1,0 +1,1 @@
+Artículo 44. Procedimiento para la Revisión. En los supuestos de revisión de los Planes Especiales de Impacto Supramunicipal (PEISM) se seguirá el mismo procedimiento establecido en el art. 42 y los plazos previstos podrán ser acortados en hasta un cincuenta por ciento (50%), atendiendo a las circunstancias.
