@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición al Reino de España del nacional dominicano Jordany Muñoz Muñoz, para la ejecución de la sentencia firme dictada el 22 de enero de 2024, por la Sección Tercera de la Audiencia Provincial de Oviedo, España, que dispone lo siguiente:
+
+- 114 -
+
+Condenado a las penas de 10 años de prisión, con inhabilitación especial para el ejercicio del derecho de sufragio pasivo durante el tiempo de la condena; prohibiciones de aproximación, a menos de 500 metros, de M.A.V, su domicilio, lugar de trabajo o cualquier otro que frecuente y comunicación con ella por cualquier medio, por plazo de 8 años; e inhabilitación especial para cualquier profesión, oficio o actividades, sean o no retribuidos, que conlleve contacto regular y directo con personas menores de edad, por un tiempo de 15 años; e imposición de la medida de libertad vigilada por 7 años, que se ejecutará con posterioridad a la pena privativa de libertad, y cuya concreción se hará por el procedimiento específico dos meses antes del cumplimiento de la pena de prisión.
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Jordany Muñoz Muñoz, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de las infracciones por las cuales se dispone su extradición y deberá ser juzgado.
