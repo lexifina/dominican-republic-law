@@ -1,0 +1,3 @@
+Artículo 140. Publicación de Extracto de la Solicitud. Admitida la solicitud, la Oficina de Planeamiento Urbano (OPU) publicará un extracto de esta en la página web del gobierno local y además será obligación de la persona interesada colocar un cartel, según el formato predeterminado, en el lugar donde se pretenda desarrollar la actuación. A partir de dicha publicación cualquier persona interesada podrán presentar consideraciones en un plazo de un (1) mes.
+
+Párrafo. Por igual, si las circunstancias del caso así lo justifican, se podrán realizar vistas públicas sobre la solicitud cursada, debiendo convocarse con al menos cinco (5) días de anticipación.
