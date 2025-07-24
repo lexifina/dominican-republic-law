@@ -1,0 +1,1 @@
+Artículo 100. Régimen Jurídico General de las Autorizaciones Administrativas. Las autorizaciones administrativas estarán sujetas en general a la legislación de procedimiento administrativo, así como al régimen especial previsto en la Ley núm. 368-22, en este reglamento y en el resto del ordenamiento jurídico aplicable en cada caso.
