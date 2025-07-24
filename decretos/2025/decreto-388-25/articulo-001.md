@@ -1,0 +1,1 @@
+ARTÍCULO 1. Declaratoria de Seguridad Nacional. Se declara de interés estratégico para la seguridad nacional la identificación, protección, regulación y control soberano de los recursos minerales críticos y las tierras raras existentes en el territorio de la República Dominicana.
