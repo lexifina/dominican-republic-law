@@ -1,0 +1,1 @@
+Artículo 167. Separación de Funciones Instructora y Sancionadora. El órgano competente deberá designar al funcionario responsable de instruir el procedimiento administrativo sancionador, sin que este pueda ser el mismo funcionario responsable de aplicar las sanciones que correspondan.
