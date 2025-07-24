@@ -1,0 +1,1 @@
+Artículo 171. Plazo Inicial para Depositar Pruebas y Alegatos de Defensa. En un plazo no mayor de diez (10) días hábiles y francos luego de la notificación del acta de inspección, la persona presunta responsable podrá aportar ante el funcionario instructor pruebas y alegatos de defensa a su favor.

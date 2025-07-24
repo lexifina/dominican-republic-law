@@ -1,0 +1,1 @@
+Artículo 158. Independencia Respecto de las Sanciones Administrativas. Las medidas establecidas en este capítulo son independientes y se aplicarán sin perjuicio de las sanciones administrativas que pudiesen ser aplicables ante la comprobación de las infracciones administrativas previstas en la Ley núm. 368-22.
