@@ -1,0 +1,3 @@
+Artículo 131. Evaluación Preliminar. Una vez presentada la solicitud, la Oficina de Planeamiento Urbano (OPU) realizará en un plazo no mayor de quince (15) días una evaluación preliminar a fin de determinar si cumple o no con los requisitos legales y reglamentarios establecidos. En caso de incumplimiento, notificará a la persona solicitante un requerimiento para completar o corregir su solicitud en un plazo no mayor de diez (10) días.
+
+Párrafo. Si luego del plazo para completar o corregir la solicitud se mantienen o presentan incumplimientos, la Oficina de Planeamiento Urbano (OPU) procederá al rechazo de la solicitud y la persona interesada deberá iniciar un nuevo procedimiento si este desea obtener la licencia de urbanización.
