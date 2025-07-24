@@ -1,0 +1,1 @@
+Artículo 48. Vigencia. Los Planes Municipales de Ordenamiento Territorial tendrán una vigencia de diez (10) años, aunque estarán sujetos a las revisiones y actualizaciones correspondientes de conformidad con las condiciones previstas en este reglamento.

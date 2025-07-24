@@ -1,0 +1,1 @@
+Artículo 169. Actuaciones Iniciales. Una vez declarado el inicio del procedimiento, el funcionario instructor dispondrá que el personal técnico designado al efecto realice una inspección del lugar donde se alegue que se ha producido la infracción.
