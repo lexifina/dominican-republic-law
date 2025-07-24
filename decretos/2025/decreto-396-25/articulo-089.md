@@ -1,0 +1,1 @@
+Artículo 89. Cuantificación de la Contribución Especial. El establecimiento y los límites de la contribución especial serán fijados a través de ordenanzas, cumpliendo las disposiciones previstas en la Ley núm. 176-07 del Distrito Nacional y los Municipios, que regula la imposición de arbitrios municipales.
