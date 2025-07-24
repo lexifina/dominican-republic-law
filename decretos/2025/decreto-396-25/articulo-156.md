@@ -1,0 +1,1 @@
+Artículo 156. Finalidad de las Medidas de Protección de Legalidad Urbanística. Las medidas establecidas en este capítulo tienen como finalidad la protección de la legalidad urbanística aplicable a un determinado territorio, así como su restablecimiento en caso de incumplimiento.
