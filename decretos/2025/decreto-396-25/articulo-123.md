@@ -1,0 +1,1 @@
+Artículo 123. Contenido de la Certificación. La certificación expresará la no objeción del gobierno local correspondiente a la obtención de las demás autorizaciones administrativas correspondientes, por resultar el proyecto o las actuaciones propuestas, compatibles con los instrumentos de planificación territorial.

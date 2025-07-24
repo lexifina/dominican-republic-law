@@ -1,0 +1,1 @@
+Artículo 178. Manuales. El órgano coordinador del Sistema Nacional de Ordenamiento Territorial, en un plazo no mayor de un (1) año, elaborará las guías y manuales necesarios para la formulación e implementación de los distintos instrumentos del Sistema Nacional de Ordenamiento Territorial acorde con lo establecido en la Ley núm. 368-22 y este reglamento.
