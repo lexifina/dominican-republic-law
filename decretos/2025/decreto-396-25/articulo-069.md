@@ -1,0 +1,1 @@
+Artículo 69. Principios Aplicables a la Evaluación Ambiental Estratégica. Durante el proceso de Evaluación Ambiental Estratégica de los Planes de Ordenamiento Territorial, se deberá cumplir con el principio ético establecido por la Ley núm. 107-13 y el principio de participación, establecido en la Ley núm. 368- 22.
