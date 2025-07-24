@@ -1,0 +1,7 @@
+Artículo 87. Preexistencia de Ordenanzas de Edificación. En caso de que el gobierno local contase con ordenanzas que regulan el derecho a edificar aprobadas previo a la promulgación de la Ley núm. 368-22, a la entrada en vigencia del presente reglamento, del Plan Municipal de Ordenamiento Territorial, del Instrumento de Delimitación del Suelo Urbano (IDSU) o de las Normas Subsidiarias Regionales de Planificación (NSRP), estas se continuarán aplicando siempre y cuando no resulten contrarias a lo previsto en las nuevas normas indicadas, sin perjuicio del debido respeto de las autorizaciones y derechos otorgados conforme a la normativa anterior.
+
+Párrafo. En caso de que dichas ordenanzas sean contrarias a lo establecido en el presente reglamento, las Normas Subsidiarias Regionales de Planificación (NSRP) o al Instrumento de Delimitación de Suelo Urbano (IDSU), si este último existiese, el gobierno local dispondrá
+
+- 78 -
+
+de un plazo de un (1) año, desde la entrada en vigor del presente reglamento o de, en su caso las Normas Subsidiarias Regionales de Planificación (NSRP) o el Instrumento de Delimitación de Suelo Urbano (IDSU), para proceder a su adaptación. En ningún caso podrán aplicarse dichas ordenanzas aun estando pendientes de su adaptación. Vencido este plazo sin que se haya aprobado y publicado la adaptación o sustitución de las referidas ordenanzas preexistentes, no podrán aplicarse para futuras actuaciones de gestión o autorización del uso de suelo.
