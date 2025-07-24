@@ -1,0 +1,1 @@
+Artículo 79. Competencias sobre los Planes Municipales de Ordenamiento Territorial (PMOT). Serán competentes para la gestión de los Planes Municipales de Ordenamiento Territorial (PMOT), todos los ayuntamientos, y las juntas de distrito municipales mencionadas en el artículo 83 del presente reglamento.
