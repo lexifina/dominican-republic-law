@@ -1,0 +1,1 @@
+Artículo 103. Plazos para Prórrogas. A solicitud motivada de la persona interesada los plazos de tramitación podrán ser prorrogados en función de su complejidad, las cargas de trabajo, la urgencia u otras circunstancias según lo establecido por la Ley núm. 107-13.

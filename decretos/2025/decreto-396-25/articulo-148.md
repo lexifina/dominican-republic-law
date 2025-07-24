@@ -1,0 +1,1 @@
+Artículo 148. Asentamientos Humanos. Los asentamientos humanos solo podrán desarrollarse bajo las normas e instrumentos previstos por la Ley núm. 368-22, por la Ley núm. 160-21 que crea el Ministerio de Vivienda, Hábitat y Edificaciones y por la Ley núm. 64-00 que crea la Secretaría de Estado de Medio Ambiente y Recursos Naturales.

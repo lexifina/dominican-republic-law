@@ -1,0 +1,3 @@
+Artículo 164. Suspensión de Autorizaciones Administrativas que no se han Ejecutado. La autoridad ejecutiva del gobierno local correspondiente podrá disponer la suspensión de la eficacia de una autorización administrativa siguiendo el debido proceso y, consiguientemente, la paralización o el cese inmediato de los actos de edificación o usos del suelo iniciados o desarrollados a su amparo, cuando el contenido de aquellos actos administrativos constituya manifiestamente una infracción administrativa grave.
+
+Párrafo. La decisión de suspensión se acordará de manera cautelar como parte de un procedimiento administrativo sancionador, de conformidad con los requisitos y procedimientos establecidos en este reglamento.
