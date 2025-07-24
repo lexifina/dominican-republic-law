@@ -1,0 +1,1 @@
+Artículo 129. Plazo del Procedimiento. El plazo total del procedimiento de obtención de la licencia de urbanización será de cuatro (4) meses contados desde la solicitud de la persona interesada hasta la notificación de la respuesta.
