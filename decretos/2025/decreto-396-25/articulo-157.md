@@ -1,0 +1,3 @@
+Artículo 157. Carácter Real de las Medidas. Las medidas establecidas en este Capítulo, así como en el siguiente tendrán carácter real y no personal, por lo que serán aplicadas con independencia de los posibles cambios de titularidad de la propiedad de los terrenos respecto de los que se realicen actuaciones relativas al ejercicio de la potestad sancionadora.
+
+Párrafo. La entidad encargada de establecer las medidas procederá a comunicar al Registro de Títulos, si el inmueble fuese registrado, o a la Conservaduría de Hipotecas, si el inmueble no fuese registrado, a fines de que dichos órganos procedan a dar publicidad a las medidas impuestas para prevenir afectaciones a terceros.
