@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto. El presente decreto tiene por objeto crear el Premio Anual al Mérito Laboral, como forma de reconocimiento público a los trabajadores que, por su trayectoria, dedicación y aportes al desarrollo económico y social del país, sean merecedores de dicha distinción.
