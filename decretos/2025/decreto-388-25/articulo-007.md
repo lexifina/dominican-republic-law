@@ -1,0 +1,5 @@
+ARTÍCULO 7. Reglamento Interno de Contrataciones Públicas de la Empresa Minera Dominicana, S. A. (EMIDOM). Independientemente de las excepciones al régimen general de contrataciones públicas establecidas en el artículo 6 del presente decreto, la Empresa Minera Dominicana, S.A. (EMIDOM) deberá elaborar y adoptar un reglamento interno de compras y contrataciones, de conformidad con lo dispuesto en el artículo 2, párrafo III, de la Ley núm. 340-06, sobre Compras y Contrataciones de Bienes, Servicios y Obras, y el artículo 252 de su Reglamento de Aplicación.
+
+PÁRRAFO I. El reglamento interno deberá regirse por los principios generales de contrataciones públicas y contener los procedimientos especiales adaptados a la naturaleza estratégica, sensible y de seguridad nacional de los bienes y servicios a ser contratados, incluyendo protocolos de evaluación reforzada, análisis de riesgo y mecanismos de control y supervisión interinstitucional, de conformidad con las directrices emitidas por la Dirección General de Contrataciones Públicas.
+
+PÁRRAFO II. El reglamento interno deberá ser aprobado por la Dirección General de Contrataciones Públicas.
