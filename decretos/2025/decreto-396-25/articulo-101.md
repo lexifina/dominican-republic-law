@@ -1,0 +1,3 @@
+Artículo 101. Vigencia. Las autorizaciones administrativas tendrán la vigencia establecida por el presente reglamento en el marco del ordenamiento jurídico aplicable en cada caso. De no ejecutarse las actuaciones habilitadas en el plazo de vigencia, se considerarán caducas y la persona interesada deberá iniciar una nueva solicitud si desea contar con una autorización para poder hacer efectiva la realización de su proyecto.
+
+Párrafo. La administración correspondiente, antes de declarar caduca la autorización administrativa, deberá verificar el cómputo del plazo a partir de cualquier método válido de notificación conforme a la Ley núm. 107-13.
