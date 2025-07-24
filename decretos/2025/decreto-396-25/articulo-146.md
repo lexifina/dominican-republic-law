@@ -1,0 +1,1 @@
+Artículo 146. Actuación Mediante Expropiación. Cuando no sea posible la adquisición de suelo por parte del gobierno local competente para la dotación de áreas verdes o de equipamientos educativos y sociales, se podrá aplicar la expropiación forzosa, conforme a la legislación vigente y la correspondiente compensación económica o material.
