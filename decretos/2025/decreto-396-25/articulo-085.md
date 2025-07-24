@@ -1,0 +1,1 @@
+Artículo 85. El derecho a Edificar en Suelo Urbanizable. En el suelo urbanizable la obtención del derecho a edificar presupone que antes exista la urbanización del suelo mediante la ejecución de la correspondiente licencia de urbanización.
