@@ -1,0 +1,1 @@
+Artículo 106. Plazo del Procedimiento. El plazo total del procedimiento de obtención del certificado de uso de suelo será de máximo dos (2) meses contados desde la solicitud de la persona interesada hasta la notificación de la respuesta.
