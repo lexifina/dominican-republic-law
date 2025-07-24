@@ -1,0 +1,3 @@
+Artículo 108. Evaluación Preliminar. Una vez presentada la solicitud, la Oficina de Planeamiento Urbano (OPU) realizará en un plazo no mayor de cinco (5) días una evaluación preliminar a fin de determinar si cumple o no con los requisitos legales y reglamentarios establecidos. En caso de incumplimiento, notificará a la persona solicitante un requerimiento para completar o corregir su solicitud en un plazo no mayor de diez (10) días.
+
+Párrafo. Si transcurrido el plazo de subsanación se mantienen los incumplimientos, el órgano tramitador procederá al rechazo de la solicitud declarándola caducada y notificando tal hecho a la persona interesada. Éste, en ese supuesto, deberá formular otra solicitud si desea conseguir el otorgamiento del certificado de uso de suelo.
