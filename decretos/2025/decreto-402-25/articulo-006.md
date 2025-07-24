@@ -1,0 +1,1 @@
+ARTÍCULO 6. Fiscalización de Recursos Públicos. Los recursos públicos transferidos a las Asociaciones sin Fines de Lucro mediante convenios de gestión serán fiscalizados a través del Sistema de Información del Control Externo de Entidades Públicas (SICEEP), interconectado al Sistema Integrado de Gestión de las Asociaciones sin Fines de Lucro (SIGASFL).
