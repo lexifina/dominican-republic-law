@@ -1,0 +1,5 @@
+Artículo 116. Definición y Alcance. El certificado de no objeción es un acto administrativo a través del cual se verifica que el proyecto o la actuación que pretende desarrollarse en un solar o parcela cumple con el uso y las condiciones previstas en el Plan Municipal de Ordenamiento Territorial, el Instrumento de Delimitación de Suelo Urbano (IDSU) o los criterios establecidos en las Normas Subsidiarias Regionales de Planificación para tales fines, según corresponda.
+
+Párrafo I. El certificado de no objeción no exime de la obligación de cumplir con las demás autorizaciones administrativas requeridas en la normativa nacional y/o sectorial para el desarrollo del proyecto o la actuación verificada.
+
+Párrafo II. Los proyectos de vocación turística requieren un permiso sectorial emitido por el Ministerio de Turismo, con base en la normativa sectorial correspondiente, luego de obtener el certificado de uso de suelo y como requisito para solicitar el certificado de no objeción emitido por el Gobierno Local competente.
