@@ -1,0 +1,1 @@
+Artículo 208.- Plazo para la interposición del recurso. El recurso jerárquico impropio deberá ser presentado en un plazo máximo de diez (10) días hábiles, contados a partir de la fecha en que la resolución impugnada sea notificada, de conformidad con las mismas reglas aplicables al recurso de reconsideración.
