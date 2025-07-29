@@ -1,0 +1,3 @@
+Artículo 237.- Acuerdos prohibidos. El servidor o funcionario público que en un procedimiento de contratación pacte con potenciales oferentes las condiciones técnicas o económicas a ser fijadas en los pliegos de condiciones, con el interés de colocarlo en una situación de ventaja frente a otros oferentes, será sancionado a una pena de dos (2) a cinco (5) años de prisión e inhabilitación para el ejercicio de cualquier función pública por un plazo no menor de cinco (5) años.
+
+Párrafo.- En la misma pena incurrirá el particular que, comprobadamente haya incurrido en la conducta descrita en este artículo.
