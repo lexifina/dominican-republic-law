@@ -1,0 +1,1 @@
+Artículo 154.- Extinción de los contratos. Los contratos administrativos, sin perjuicio de las causas de invalidez previstas en la presente ley, se extinguirán por el mutuo acuerdo de las partes, por su cumplimiento o por su rescisión.
