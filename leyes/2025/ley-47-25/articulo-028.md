@@ -1,0 +1,1 @@
+Artículo 28.- Efectos de los actos administrativos. Los actos administrativos válidamente dictados en el marco de la aplicación de la presente ley y sus reglamentos de aplicación serán ejecutivos y ejecutorios cuando se cumplan sus condiciones de eficacia, con excepción de aquellos casos en que expresamente se consigne su suspensión.

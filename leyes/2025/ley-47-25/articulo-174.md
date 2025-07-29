@@ -1,0 +1,1 @@
+Artículo 174.- Anticipo de pago a MIPYMES. Las instituciones contratantes deberán otorgar un treinta por ciento (30%) de anticipo con la suscripción del contrato, orden de compra o de servicio correspondiente, en todas las contrataciones con Micro, Pequeñas y Medianas Empresas (MIPYMES), sin necesidad de que sea presentada factura alguna.
