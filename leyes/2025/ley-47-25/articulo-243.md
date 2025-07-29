@@ -1,0 +1,1 @@
+Artículo 243.- Reglamentos de aplicación. El Poder Ejecutivo cuenta con un plazo no mayor a ciento veinte (120) días a partir de la promulgación y publicación para dictar los reglamentos de aplicación, de la presente ley.

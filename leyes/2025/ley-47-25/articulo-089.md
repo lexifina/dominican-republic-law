@@ -1,0 +1,3 @@
+Artículo 89.- Actuaciones prohibidas. La institución contratante no podrá solicitar o aceptar asesoramiento para preparar o adoptar especificaciones técnicas de un procedimiento de contratación, cuando la persona pueda tener un interés comercial en este.
+
+Párrafo.- Quedará prohibido que, como consecuencia de actuaciones preparatorias a un procedimiento de contratación, la institución contratante pacte con potenciales interesados las condiciones de calidad y precio que se habrán de tomar en cuenta para la evaluación de las propuestas, en estos casos se aplicarán las sanciones previstas en la presente ley.
