@@ -1,0 +1,3 @@
+Artículo 162.- Garantías. Con la finalidad de asegurar el cumplimiento de las obligaciones generadas por la participación y adjudicación en los procedimientos de contratación, las instituciones contratantes deberán exigir a los oferentes y adjudicatarios, mediante los pliegos de condiciones correspondientes, las garantías en la forma y montos definidos en la presente ley y sus reglamentos de aplicación.
+
+Párrafo.- Las garantías deberán estar vinculadas a las etapas del procedimiento de contratación para las cuales son requeridas y no podrán constituirse en recaudos excesivos para la participación.
