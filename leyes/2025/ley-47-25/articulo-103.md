@@ -1,0 +1,5 @@
+Artículo 103.- Reunión técnica para aclaraciones. La institución contratante puede, cuando la complejidad de los pliegos de condiciones así lo amerite, de oficio o a solicitud de parte, convocar a una reunión técnica con los interesados, ya sea bajo modalidad virtual o presencial, para aclarar y responder las inquietudes que presenten.
+
+Párrafo I.- La reunión técnica para aclaraciones será obligatoria cuando lo soliciten al menos el sesenta por ciento (60%) de quienes hayan manifestado interés, de la reunión técnica se levantará acta en la que se consignarán las consultas y las respuestas, teniendo únicamente valor aclaratorio y será publicada en el portal de la institución contratante y el Sistema Electrónico de Contrataciones Públicas, para conocimiento de todos los potenciales oferentes, hayan o no participado de la reunión.
+
+Párrafo II.- La reunión técnica deberá celebrarse dentro del tiempo que dispone la institución para dar respuesta a las solicitudes de información en el plazo detallado en el artículo 102 de la presente ley que corresponde al setenta y cinco por ciento (75%) del plazo previsto para la presentación de propuestas.

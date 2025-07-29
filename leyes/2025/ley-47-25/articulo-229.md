@@ -1,0 +1,1 @@
+Artículo 229.- Responsabilidad solidaria. Las personas físicas o jurídicas que hayan consorciado en el procedimiento de contratación donde se haya producido la infracción administrativa serán solidariamente responsables de dicha infracción.
