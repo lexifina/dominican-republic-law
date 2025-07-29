@@ -1,0 +1,5 @@
+Artículo 145.- Plazo de ejecución y penalidades por demora. Las prestaciones previstas en el contrato deberán ejecutarse en los plazos parciales de su ejecución sucesiva y dentro del plazo total fijado.
+
+Párrafo I.- Ante incumplimiento con los plazos previstos exclusivamente atribuibles al proveedor, la institución contratante deberá ponerlo en mora, en caso de que el retraso persista, la institución contratante podrá aplicar penalidades diarias mediante la deducción de las cantidades que por concepto de pago total o parcial deban abonarse al proveedor; la proporción y determinación de estas penalidades serán determinadas en los pliegos de condiciones y el contrato.
+
+Párrafo II.- En todo caso, si las penalidades por demora alcanzan un veinte por ciento (20%) del precio del contrato, la institución contratante podrá proceder a la rescisión unilateral del contrato agotando el procedimiento previsto, en este caso se hace ejecutable la garantía de fiel cumplimiento del contrato, sin perjuicio de la determinación de una indemnización por los daños y perjuicios ocasionados.
