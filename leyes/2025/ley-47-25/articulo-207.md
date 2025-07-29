@@ -1,0 +1,1 @@
+Artículo 207.- Recurso jerárquico impropio. El medio de impugnación contra las resoluciones que decidan recursos de reconsideración es el recurso jerárquico impropio ante la Dirección General de Contrataciones Públicas.
