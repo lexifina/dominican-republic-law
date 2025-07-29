@@ -1,0 +1,3 @@
+Artículo 67.- Contratación directa sujeta al umbral. La contratación pública directa sujeta al umbral es el procedimiento de selección que podrá ser utilizado para la contratación de bienes y servicios comunes y estandarizados, cuando el valor estimado se encuentre por debajo del umbral mínimo establecido para la contratación menor.
+
+Párrafo.- Los reglamentos de aplicación de la presente ley determinarán el procedimiento para realizar las contrataciones de bienes y servicios comunes y estandarizados que se encuentren por debajo del umbral mínimo de contratación menor, garantizando que sea de manera pública y transparente, respetando los principios rectores de la contratación pública que le sean aplicables.
