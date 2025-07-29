@@ -1,0 +1,3 @@
+Artículo 79.- Justificación de las excepciones. El uso de cualquiera de las excepciones a los procedimientos ordinarios de selección deberá estar siempre justificado y debidamente motivado mediante resolución del Comité de Contrataciones Públicas de la institución contratante para aprobar el inicio de su ejecución, previo informes técnicos y jurídicos que motiven y justifiquen su uso.
+
+Párrafo.- Los principios rectores de la contratación pública son aplicables a los procedimientos de contratación mediante excepción, de conformidad con la naturaleza y características específicas que correspondan.
