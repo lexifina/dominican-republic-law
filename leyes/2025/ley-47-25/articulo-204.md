@@ -1,0 +1,1 @@
+Artículo 204.- Recurso de reconsideración. Toda actuación recurrible en virtud de la presente ley deberá, en primer lugar, ser impugnada mediante un recurso de reconsideración ante el órgano responsable del proceso.
