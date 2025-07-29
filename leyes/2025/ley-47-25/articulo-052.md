@@ -1,0 +1,1 @@
+Artículo 52.- Régimen jurídico aplicable a los contratos del sector público. Los contratos del sector público podrán ser sometidos a un régimen jurídico de derecho administrativo o de derecho privado.
