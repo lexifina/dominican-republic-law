@@ -1,0 +1,1 @@
+Artículo 218.- Medidas para la instrucción. La Dirección General de Contrataciones Públicas podrá llevar a cabo cualquier actuación para tomar una decisión bien informada y podrá recabar u ordenar a las partes la presentación de todas las pruebas necesarias para adoptar la mejor decisión.

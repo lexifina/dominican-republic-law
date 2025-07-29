@@ -1,0 +1,3 @@
+Artículo 232.- Reglamentación del procedimiento administrativo sancionador. Los reglamentos de aplicación de la presente ley podrán ampliar el procedimiento administrativo sancionador para que regule con mayor detalle la especificación o graduación de las infracciones y sanciones administrativas previstas en la presente ley, atendiendo a criterios de proporcionalidad y posibles circunstancias atenuantes o agravantes, así como los demás aspectos vinculados al procedimiento, desde su forma de inicio e instrucción, la posibilidad de presentar alegatos, pruebas de defensa y decisión.
+
+CAPÍTULO III DE LAS SANCIONES PENALES
