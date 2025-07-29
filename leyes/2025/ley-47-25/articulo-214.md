@@ -1,0 +1,3 @@
+Artículo 214.- Derecho a denunciar. Toda persona física y jurídica que no haya manifestado interés o presentado propuestas en el procedimiento de contratación de que se trate, podrá denunciar violaciones a la presente ley y sus reglamentos de aplicación ante la Dirección General de Contrataciones Públicas.
+
+Párrafo.- La Dirección General de Contrataciones Públicas notificará el acto que decida sobre el inicio de la investigación o la denuncia interpuesta a la institución contratante o personas denunciadas, quienes tendrán derecho a estar informados en el curso del procedimiento de la investigación y sus resultados, salvo la reserva que sea declarada.
