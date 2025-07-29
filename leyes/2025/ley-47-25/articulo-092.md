@@ -1,0 +1,1 @@
+Artículo 92.- Presupuesto estimado. La institución contratante determinará el presupuesto estimado de la contratación a fin de establecer el procedimiento de selección correspondiente y gestionar la asignación presupuestaria necesaria.
