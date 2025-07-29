@@ -1,0 +1,1 @@
+Artículo 95.- Aprobación del procedimiento de selección y de los pliegos de condiciones. Previo a la publicación de la convocatoria, la institución contratante deberá aprobar, mediante acto administrativo, el procedimiento de selección y los pliegos de condiciones que hayan sido elaborados; el cual dará inicio al procedimiento de selección.
