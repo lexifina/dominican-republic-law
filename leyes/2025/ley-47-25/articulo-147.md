@@ -1,0 +1,3 @@
+Artículo 147.- Incumplimiento parcial o cumplimiento defectuoso. La institución contratante, ante incumplimiento parcial de las prestaciones fijadas en el contrato o cumplimiento defectuoso de este, podrá aplicar las penalidades que hayan sido establecidas en los pliegos de condiciones y el contrato.
+
+Párrafo.- Las penalidades impuestas deben ser proporcionales al incumplimiento y las cuantías de cada una no podrán superar el diez por ciento (10%) del precio del contrato, ni el total de ellas superar el treinta por ciento (30%) del mismo y, estas se hacen efectivas mediante la deducción de las cantidades que por concepto de pago total o parcial deban abonarse al proveedor.

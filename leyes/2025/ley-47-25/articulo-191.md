@@ -1,0 +1,1 @@
+Artículo 191.- Control social en las contrataciones públicas. El control social ejercido mediante las acciones de fiscalización ciudadana sobre los procedimientos de contratación constituye un eje transversal en la aplicación de la presente ley.
