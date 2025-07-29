@@ -1,0 +1,3 @@
+Artículo 184.- Responsabilidad por información. La Dirección General de Contrataciones Públicas no será responsable de la naturaleza y el contenido de la información generada por los usuarios del Sistema Electrónico de Contrataciones Públicas, en consecuencia, su responsabilidad se limita, única y exclusivamente, a mantener la integridad, inalterabilidad, fidelidad, disponibilidad y conservación de los documentos electrónicos, por lo que el contenido de los documentos consolidados en soporte digital y generados por los usuarios, así como las acciones derivadas del contenido de estos documentos no serán imputables a esta.
+
+CAPÍTULO X DE LA PREVENCIÓN Y MONITOREO EN LOS PROCEDIMIENTOS DE CONTRATACIÓN PÚBLICA
