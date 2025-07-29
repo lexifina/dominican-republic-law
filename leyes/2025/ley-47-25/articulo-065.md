@@ -1,0 +1,1 @@
+Artículo 65.- Contratación simplificada. La contratación simplificada es el procedimiento de selección que podrá ser utilizado para la contratación de bienes y servicios comunes y estandarizados y no comunes ni estandarizados, así como obras no complejas y reparaciones menores, cuando el valor estimado no exceda el umbral establecido.
