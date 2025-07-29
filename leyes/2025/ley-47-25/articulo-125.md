@@ -1,0 +1,1 @@
+Artículo 125.- Adjudicación del contrato. La adjudicación deberá hacerse en favor del oferente calificado cuya propuesta cumpla con los requisitos establecidos en el pliego de condiciones y sea considerada como la más conveniente, de conformidad con los criterios de adjudicación aplicados.

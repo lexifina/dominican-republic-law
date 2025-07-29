@@ -1,0 +1,1 @@
+Artículo 245.- Transición. Los procedimientos de contratación iniciados antes de la entrada en vigencia de la presente ley, así como la celebración y ejecución de sus contratos, se sujetarán a lo establecido en las leyes vigentes al momento de la convocatoria, incluidas las recepciones, liquidación y solución de controversias.
