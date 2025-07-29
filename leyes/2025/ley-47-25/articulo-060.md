@@ -1,0 +1,1 @@
+Artículo 60.- Licitación pública. La licitación pública es un procedimiento de selección que requerirá de una convocatoria pública y obligatoria a un número indeterminado de interesados y que podrá ser utilizado para la contratación de todo tipo de bienes, servicios y obras.

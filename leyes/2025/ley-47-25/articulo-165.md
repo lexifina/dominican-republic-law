@@ -1,0 +1,1 @@
+Artículo 165.- Vigencia, monto y devolución. Los aspectos relativos a la vigencia, monto y devolución de las garantías que deberán prestar los oferentes o adjudicatarios en las distintas etapas del procedimiento de contratación serán especificados en los reglamentos de aplicación de la presente ley.

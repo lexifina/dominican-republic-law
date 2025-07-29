@@ -1,0 +1,1 @@
+Artículo 69.- Contrataciones conjuntas. En caso de que dos o más instituciones contratantes requieran de la misma prestación podrán realizar una contratación conjunta unificando la gestión del procedimiento de contratación y así obtener mejores condiciones de las que tendrían individualmente.
