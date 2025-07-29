@@ -1,0 +1,3 @@
+Artículo 189.- Oficiales de cumplimiento público. La Dirección General de Contrataciones Públicas designará un oficial de cumplimiento en las instituciones establecidas en el numeral 1) del artículo 2 de la presente ley, exclusivamente para liderar la Unidad de Cumplimiento en la contratación pública, para lo cual contará con autonomía e independencia de las demás áreas del sujeto obligado. El oficial de cumplimiento rendirá informes de cumplimiento únicamente ante la mesa técnica y pondrá en conocimiento al Comité de Contrataciones de cada institución, en los términos que se dispongan en reglamentación especial.
+
+Párrafo.- Los reglamentos de aplicación de la presente ley desarrollarán todos los aspectos vinculados al rol de los oficiales de cumplimiento.
