@@ -1,0 +1,3 @@
+Artículo 219.- Acceso a información para la investigación. El libre acceso a las instalaciones físicas y electrónicas, tales como libros de acta y registros contables, entre otros, en donde se realicen las investigaciones en relación con un oferente o contratista, o una institución contratante, se puede efectuar con el consentimiento de los proveedores o funcionarios o mediante mandamiento compulsivo y por escrito de la autoridad judicial competente, emitido a solicitud de la Dirección General de Contrataciones Públicas.
+
+Párrafo.- Toda información obtenida en el curso de la investigación será confidencial hasta tanto sea emitido el informe sobre los resultados de las indagatorias.
