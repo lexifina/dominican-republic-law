@@ -1,0 +1,1 @@
+Artículo 73.- Requerimiento de bienes y servicios. Los bienes y servicios incluidos en la tienda virtual serán requeridos por las instituciones contratantes a través de órdenes de compras amparadas bajo los convenios marco.
