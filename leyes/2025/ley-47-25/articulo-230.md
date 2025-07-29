@@ -1,0 +1,1 @@
+Artículo 230.- Prescripciones. Las infracciones administrativas sancionadas con una inhabilitación temporal de uno (1) a cinco (5) años, prescribirán a los cinco (5) años del hecho que las haya generado; mientras, que para las infracciones administrativas sancionadas con una inhabilitación temporal de cinco (5) a diez (10) años, el plazo para prescripción será de diez (10) años.
