@@ -1,0 +1,1 @@
+Artículo 30.- Utilización de medios electrónicos. Las actuaciones de las instituciones contratantes, oferentes y proveedores, tales como convocatorias, solicitudes de aclaraciones, respuestas, presentación de propuestas, entre otras, podrán ejecutarse completa o parcialmente a través de medios electrónicos.
