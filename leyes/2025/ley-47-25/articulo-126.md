@@ -1,0 +1,3 @@
+Artículo 126.- Notificación de la adjudicación. El acto de adjudicación deberá notificarse a todos los oferentes dentro de un plazo de cinco (5) días hábiles a partir de su dictado y deberá contener los resultados de la evaluación técnica y económica, incluyendo el informe técnico que justifique la decisión, conforme a lo establecido en los pliegos de condiciones, así como las razones de selección del oferente adjudicado y la información relativa a las evaluaciones de los demás oferentes.
+
+Párrafo.- La publicación del acto de adjudicación podrá sustituir la notificación cuando previamente se haya identificado la fecha y el medio a través del cual esta se producirá.
