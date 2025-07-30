@@ -1,0 +1,1 @@
+ARTÍCULO 7. Colaboración interinstitucional. Los entes y órganos de la Administración Pública prestarán la colaboración necesaria, dentro del marco de sus competencias y facultades, y de conformidad con la ley y la Constitución, para la consecución del objetivo de adhesión de República Dominicana a la Organización para la Cooperación y el Desarrollo Económicos (OCDE).
