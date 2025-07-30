@@ -1,0 +1,1 @@
+Artículo 24.- Inicio de asignación presupuestaria. Se dispone asignar en la Ley de Presupuesto General del Estado, la partida presupuestaria correspondiente, establecida en el artículo 21, a partir del presupuesto del año siguiente a la entrada en vigencia de esta ley.
