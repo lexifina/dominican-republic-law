@@ -1,0 +1,1 @@
+ARTÍCULO 9. Presentación de informes. La comisión presidencial deberá reportar periódicamente al Poder Ejecutivo el avance de los trabajos que se realicen en el proceso de adhesión a la Organización para la Cooperación y el Desarrollo Económicos (OCDE) y el progreso alcanzado con miras a que República Dominicana sea parte de dicha organización.

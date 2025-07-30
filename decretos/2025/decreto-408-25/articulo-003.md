@@ -1,0 +1,1 @@
+ARTÍCULO 3. Objeto de la comisión presidencial. La comisión presidencial tiene por objeto planificar, coordinar y supervisar las acciones y políticas necesarias para el proceso de adhesión de la República Dominicana a la OCDE.
