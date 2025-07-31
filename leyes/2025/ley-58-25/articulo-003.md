@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de “Ciudad Ganadera Dr. Julio Antonio Brache Arzeno”, el recinto de la Ciudad Ganadera ubicado en la Autopista 30 de Mayo, Santo Domingo de Guzmán, Distrito Nacional.
