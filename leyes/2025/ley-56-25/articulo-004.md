@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación de una tarja en bronce con los datos biográficos del Profesor César Augusto Gómez Ozuna “Pupilo”, en la parte frontal del polideportivo Jardines del Norte, ubicado en el sector Los Jardines, ciudad de Santo Domingo de Guzmán, Distrito Nacional.
