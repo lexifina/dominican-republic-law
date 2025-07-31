@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Profesor César Augusto Gómez Ozuna “Pupilo”, el Polideportivo Jardines del Norte, ubicado en el sector Los Jardines, ciudad de Santo Domingo de Guzmán, Distrito Nacional.
