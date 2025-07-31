@@ -1,0 +1,1 @@
+Artículo 7.- Plazo de ejecución. En un plazo no mayor de seis meses a partir de la entrada en vigencia de esta ley, el Ministerio de Agricultura, en coordinación con el Patronato Nacional de Ganaderos, colocará el nombre y la tarja a la que hace referencia el artículo 5 de la presente ley.
