@@ -1,0 +1,1 @@
+Artículo 1. Se modifica el artículo 3 del Decreto núm. 276-21, del 26 de abril de 2021, modificado a su vez por el Decreto núm. 532-24, del 16 de septiembre de 2024, para que la autorización dada en el referido decreto, se extienda hasta el 16 de agosto de 2026, a partir de la emisión del presente decreto.
