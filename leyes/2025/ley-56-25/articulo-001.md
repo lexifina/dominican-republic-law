@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto designar con el nombre de Profesor César Augusto Gómez Ozuna “Pupilo”, el Polideportivo Jardines del Norte, ubicado en el sector Los Jardines, ciudad de Santo Domingo de Guzmán, Distrito Nacional.
