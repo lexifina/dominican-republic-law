@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto exaltar al deportista José Rafael Valverde, designando con su nombre el Estadio de Béisbol de Paso Cibao, ubicado en la carretera Hato Mayor-El Seibo, provincia Hato Mayor.
