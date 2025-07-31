@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación del nombre de José Valverde y una tarja con sus datos biográficos, en el Estadio de Béisbol de Paso Cibao, ubicado en la carretera Hato Mayor-El Seibo, de la provincia Hato Mayor.
