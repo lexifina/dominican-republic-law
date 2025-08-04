@@ -1,0 +1,1 @@
+Artículo 4.- Señalización. El Ministerio de Obras Públicas y Comunicaciones (MOPC) procederá a la señalización y rotulación del tramo carretero San Víctor-Jamao al Norte, que inicia en la calle 27 de Febrero, del pueblo San Víctor, en la provincia Espaillat, hasta el cruce del distrito municipal Sabaneta de Yásica, en la provincia Puerto Plata.
