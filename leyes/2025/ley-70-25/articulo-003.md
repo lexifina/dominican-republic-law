@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Theodore Chasseriau el Bulevar Turístico del Atlántico, comprendido desde el Cruce de El Catey, en el municipio Sánchez, hasta el Cruce de El Limón/Samaná, de la provincia Samaná.
