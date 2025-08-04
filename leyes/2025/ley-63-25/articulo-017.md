@@ -1,0 +1,1 @@
+Artículo 17.- Creación de la Certificación Ecoturística. Se crea la Certificación Ecoturística Lago Enriquillo, bajo la tutela directa del Consejo para el Desarrollo Ecoturístico de la Provincia Bahoruco, la cual será desarrollada con apoyo de organizaciones nacionales, internacionales y los ministerios representados en el Consejo.
