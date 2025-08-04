@@ -1,0 +1,1 @@
+Artículo 10.- Solicitud de convocatoria. Cuando un miembro solicitare la reunión del Consejo y el presidente del Consejo no lo convocare dentro de un término de diez días contados a partir de la solicitud, seis de los miembros del Consejo podrán tramitar válidamente la convocatoria.

@@ -1,0 +1,1 @@
+Artículo 9.- Convocatoria. El Consejo de Desarrollo Ecoturístico de la provincia Dajabón será convocado por su presidente, y deberá sesionar en la forma que establezca el reglamento de aplicación de esta ley.
