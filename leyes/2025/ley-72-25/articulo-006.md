@@ -1,0 +1,1 @@
+Artículo 6.- Fuentes. Los recursos económicos para la realización de la promoción y exaltación del pueblo de Zambrana Abajo como “Capital del Oro y la Plata”, se hará con cargo al presupuesto del Ministerio de Energía y Minas y al Ayuntamiento del municipio Cotuí, a partir de lo asignado en el Presupuesto General del Estado.
