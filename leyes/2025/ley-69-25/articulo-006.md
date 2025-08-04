@@ -1,0 +1,1 @@
+Articulo 6.- Identificación de fondos. Los fondos para la ejecución de esta ley provendrán de los recursos asignados al Ministerio de Deportes y Recreación en la Ley de Presupuesto General del Estado.
