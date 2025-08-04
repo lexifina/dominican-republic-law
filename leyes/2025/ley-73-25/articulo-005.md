@@ -1,0 +1,1 @@
+Artículo 5.- Actuación de los ministerios. El Ministerio de Cultura y el Ministerio de Turismo, podrán realizar actividades de promoción turística y sostenimiento cultural como destino identificativo de espacios asociados a la identidad literaria vernácula, que permita impulsar el conocimiento de los valores sociales.
