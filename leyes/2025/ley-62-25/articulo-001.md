@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta Ley tiene por objeto honrar la memoria del doctor Rafael Augusto Cuello Brito y designar con su nombre al nuevo Hospital Traumatológico de Azua, Taiwán 19 de Marzo, de la provincia Azua, ubicado en la Avenida Independencia núm. 10, inaugurado el 26 de febrero de 2025.
