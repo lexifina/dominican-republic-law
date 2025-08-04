@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se dispone que el Ministerio de Salud Pública y Asistencia Social (MISPAS) coloque el nombre y tarja en bronce con los datos biográficos más emblemáticos del doctor Ángel María Gatón en la parte frontal del edificio que aloja el nuevo hospital regional de la ciudad de San Francisco de Macorís.
