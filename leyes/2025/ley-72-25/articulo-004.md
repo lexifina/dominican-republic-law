@@ -1,0 +1,1 @@
+Artículo 4.- Promoción y señalización. El Ayuntamiento del municipio Cotuí instalará las señalizaciones y hará las promociones de lugar, referentes a resaltar el pueblo de Zambrana Abajo como “Capital del Oro y la Plata”.
