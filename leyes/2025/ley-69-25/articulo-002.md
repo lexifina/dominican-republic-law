@@ -1,0 +1,1 @@
+Articulo 2.- Ámbito de aplicación. Esta ley es de alcance nacional y de aplicación para todos los centros y ligas deportivas en todo el territorio del país y debe promoverse en embajadas y consulados de la República Dominicana.
