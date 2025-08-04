@@ -1,0 +1,1 @@
+Artículo 6.- Presupuesto. Los fondos para la ejecución de esta ley serán consignados en el presupuesto correspondiente al Ministerio de Salud Pública y Asistencia Social (MISPAS), a partir de la partida presupuestaria asignada en la Ley de Presupuesto General del Estado.
