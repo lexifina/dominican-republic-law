@@ -1,0 +1,1 @@
+Artículo 6.- Fondos. Los fondos para la ejecución de esta ley provendrán de los recursos económicos asignados al Ayuntamiento del municipio Matanzas, y a los ministerios de Turismo y Cultura, a partir de las partidas presupuestarias dispuestas en el Presupuesto General del Estado.
