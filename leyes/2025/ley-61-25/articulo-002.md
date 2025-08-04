@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Las disposiciones de la presente ley se aplican al Ayuntamiento del Distrito Nacional, y los ayuntamientos de los municipios y las juntas de los distritos municipales que integran el territorio nacional.
