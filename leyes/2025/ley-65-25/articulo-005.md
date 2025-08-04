@@ -1,0 +1,1 @@
+Artículo 5.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en el presupuesto del Ministerio de Interior y Policía, a partir de la partida presupuestaria asignada en el Presupuesto General del Estado.
