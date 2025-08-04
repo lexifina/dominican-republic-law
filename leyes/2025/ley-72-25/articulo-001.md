@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto enaltecer el pueblo de Zambrana Abajo, cabecera del distrito municipal del mismo nombre, provincia Sánchez Ramírez, declarándolo como “Capital del Oro y la Plata”.
