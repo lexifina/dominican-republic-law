@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto declarar los sitios de Las Pozas, El Tablazo y La Rosita como áreas de protección natural, histórico y cultural del municipio Matanzas y de la nación dominicana, impulsando su puesta en valor y utilidad social, a los fines de cimentar la identidad cultural del pueblo de Matanzas.
