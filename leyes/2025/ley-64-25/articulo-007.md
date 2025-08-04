@@ -1,0 +1,1 @@
+Artículo 7.- Plazo de ejecución. Dentro de los seis meses, a partir de la entrada en vigencia de esta ley, el órgano de ejecución procederá a la colocación del nombre y tarja correspondiente, conforme lo establece el artículo 4.
