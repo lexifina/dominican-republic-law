@@ -1,0 +1,1 @@
+Artículo 6.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en el presupuesto correspondiente al Ministerio de Salud Pública y Asistencia Social (MISPAS), a partir de las partidas presupuestarias asignadas en la Ley de Presupuesto General del Estado.
