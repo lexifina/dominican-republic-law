@@ -1,0 +1,1 @@
+Artículo 22.- Reglamento de aplicación. El presidente de la República deberá aprobar el reglamento de aplicación de esta ley en un plazo no mayor de ciento ochenta (180) días a partir de la entrada en vigencia de esta ley.
