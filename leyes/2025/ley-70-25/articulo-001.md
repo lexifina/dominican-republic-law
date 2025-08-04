@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria de Théodore Chassériau, con la designación de su nombre al Bulevar Turístico del Atlántico comprendido desde el cruce de El Catey, en el municipio Sánchez, hasta el cruce de El Limón, con la carretera de Samaná.
