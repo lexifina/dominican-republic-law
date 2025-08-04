@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de tarja. Se ordena la colocación de una tarja identificativa con el nombre del presbítero Antonio Gutiérrez, en la parte frontal del edificio del Palacio de la Gobernación Civil de la Provincia Samaná.
