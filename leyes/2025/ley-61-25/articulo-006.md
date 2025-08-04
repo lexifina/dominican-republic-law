@@ -1,0 +1,1 @@
+Artículo 6.- Transitorio. A partir de la promulgación y publicación de la presente ley, en toda ley, decreto o resolución donde diga “síndico o vice síndico”, en lo adelante se entenderá: “alcalde o alcaldesa y vicealcalde o vicealcaldesa.”
