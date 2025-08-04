@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto impulsar el turismo ecológico y cultural, contribuyendo con la conservación y uso sostenible de los recursos naturales, en beneficio del desarrollo económico y social de sus habitantes, mediante la declaratoria de la provincia Puerto Plata como Provincia Ecoturística.
