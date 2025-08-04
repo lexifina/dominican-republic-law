@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto declarar la provincia Bahoruco como provincia ecoturística, para fomentar el turismo ecológico como motor de la economía de la provincia Bahoruco, mediante el impulso de un modelo de desarrollo turístico sostenible e innovador que permita contribuir con el crecimiento de la calidad de vida de la población.
