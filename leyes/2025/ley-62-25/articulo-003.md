@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de doctor Rafael Augusto Cuello Brito, el nuevo Hospital Traumatológico de Azua Taiwán 19 de Marzo, de la provincia Azua, ubicado en la Avenida Independencia núm. 10, inaugurado el 26 de febrero de 2025, el Hospital Regional Taiwán conserva su mismo nombre.
