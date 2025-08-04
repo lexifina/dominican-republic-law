@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del expresidente Silvestre Antonio Guzmán Fernández, con la designación de su nombre al tramo carretero San VíctorJamao al Norte, que inicia en la calle 27 de Febrero, del pueblo de San Víctor, en la provincia Espaillat, hasta el cruce del distrito municipal Sabaneta de Yásica, en la provincia Puerto Plata.
