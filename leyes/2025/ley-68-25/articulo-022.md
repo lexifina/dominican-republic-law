@@ -1,0 +1,1 @@
+Artículo 22.- Comités municipales. La integración, atribuciones y funcionamiento de los comités municipales de desarrollo ecoturístico que se deben crear en cada municipio serán establecidos en el reglamento de aplicación de esta ley.
