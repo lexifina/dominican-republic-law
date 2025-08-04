@@ -1,0 +1,1 @@
+Articulo 5.- Órgano encargado de la conmemoración. El Ministerio de Deportes y Recreación se encargará de coordinar con las instituciones deportivas y demás organizaciones que trabajan en favor del béisbol todo lo relativo para la conmemoración de este día.
