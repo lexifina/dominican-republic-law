@@ -1,0 +1,1 @@
+Artículo 5.- Creación. Se crea el Consejo de Desarrollo Ecoturístico de la provincia Bahoruco, como órgano rector de la promoción y regulación de las actividades ecoturísticas de la provincia Bahoruco.
