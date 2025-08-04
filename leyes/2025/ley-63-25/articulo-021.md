@@ -1,0 +1,1 @@
+Artículo 21.- Administración del Fondo. El Consejo de Desarrollo Ecoturístico de la Provincia Bahoruco tendrá a su cargo la recaudación, administración, inversión y custodia de los bienes y recursos del Fondo.
