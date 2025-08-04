@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto declarar a Dajabón como Provincia Ecoturística para impulsar y fomentar el uso racional y sostenible de los recursos naturales en esta demarcación.
