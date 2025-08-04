@@ -1,0 +1,1 @@
+Artículo 5.- Construcción de estatua. El Ministerio de Obras Públicas y Comunicaciones (MOPC) queda encargado de la construcción de una estatua con la figura del señor Theodore Chasseriau, en una de las rotondas del Bulevar Turístico del Atlántico.
