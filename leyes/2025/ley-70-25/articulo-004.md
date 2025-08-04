@@ -1,0 +1,1 @@
+Artículo 4.- Rotulación. El Ministerio de Obras Públicas y Comunicaciones (MOPC) procederá a la señalización y rotulación del Bulevar Theodore Chasseriau, en la estación de peaje de El Catey, del municipio Sánchez, provincia Samaná.
