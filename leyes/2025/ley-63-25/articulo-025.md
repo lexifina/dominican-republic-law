@@ -1,0 +1,1 @@
+Artículo 25.- Reglamento interno. El Consejo de Desarrollo Ecoturístico de la Provincia Bahoruco elaborará su reglamento operativo interno en un plazo de noventa días a partir de la entrada en vigencia de esta ley.
