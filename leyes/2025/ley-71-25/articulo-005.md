@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de tarja. El Ministerio de Obras Públicas y Comunicaciones (MOPC) colocará una tarja con el nombre y los datos biográficos más destacados del expresidente Silvestre Antonio Guzmán Fernández, en el cruce del municipio San Víctor, provincia Espaillat.

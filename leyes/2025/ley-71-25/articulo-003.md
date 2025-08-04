@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de “Presidente Silvestre Antonio Guzmán Fernández” el tramo carretero San Víctor-Jamao al Norte, que inicia en la calle 27 de Febrero, del pueblo de San Víctor, en la provincia Espaillat, hasta el cruce del distrito municipal Sabaneta de Yásica, en la provincia Puerto Plata.
