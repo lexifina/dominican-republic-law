@@ -1,0 +1,1 @@
+Artículo 24.- Presupuesto anual. Se dispone asignar de la Ley de Presupuesto General del Estado, la suma de cuarenta millones de pesos (RD$40,000,000.00) anuales, a partir del presupuesto del año siguiente a la entrada en vigencia de esta ley.
