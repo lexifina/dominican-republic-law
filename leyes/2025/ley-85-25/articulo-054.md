@@ -1,0 +1,1 @@
+Artículo 54.- Transitorio. Reducción de mora judicial. El Consejo del Poder Judicial, adoptará, con carácter de urgencia, en un plazo no mayor de seis meses las medidas que fueren necesarias, entre ellas la habilitación del juez liquidador, para reducir y eliminar la mora judicial en materia de alquileres y desahucios en las demarcaciones o tribunales que correspondan.

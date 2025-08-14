@@ -1,0 +1,1 @@
+Artículo 8.- Reajuste del precio de alquiler. El reajuste del precio de alquiler del inmueble estará sujeto al acuerdo entre las partes. Párrafo.- En el caso de que el inmueble esté destinado a vivienda y el reajuste no se haya acordado expresamente, este no podrá exceder del diez por ciento (10%) del monto de la renta.
