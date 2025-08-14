@@ -1,0 +1,1 @@
+Artículo 26.- Uso del inmueble. El inquilino o arrendatario se limitará al uso, goce y destino del inmueble según lo estipulado en el contrato, salvo autorización expresa y por escrito del propietario.

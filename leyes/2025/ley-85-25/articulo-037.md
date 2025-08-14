@@ -1,0 +1,1 @@
+Artículo 37.- Carácter sumario. El recurso de apelación que conozca la Cámara Civil y Comercial del Juzgado de Primera Instancia o la Corte de Apelación, según sea el caso, será instruido sumariamente conforme al principio de celeridad.
