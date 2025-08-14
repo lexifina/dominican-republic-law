@@ -1,0 +1,1 @@
+Artículo 38.- Recurso de oposición. La sentencia pronunciada en defecto solo será susceptible del recurso de oposición cuando el demandado no haya sido citado a persona o si justifica que se ha encontrado en la imposibilidad de comparecer o de hacerse representar.
