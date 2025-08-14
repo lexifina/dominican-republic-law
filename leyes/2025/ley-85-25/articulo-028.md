@@ -1,0 +1,1 @@
+Artículo 28.- Juzgado de paz en atribuciones especiales de alquileres y desahucios. El juzgado de paz, en atribuciones especiales de alquileres y desahucios del lugar donde se encuentra el inmueble, conocerá en primer grado de todas las demandas que surjan de la violación del contrato de alquiler de viviendas.
