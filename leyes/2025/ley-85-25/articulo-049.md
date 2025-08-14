@@ -1,0 +1,1 @@
+Artículo 49.- Ejecución de desalojo no autorizado. Quienes realicen o ejecuten desalojos sin las formalidades dispuestas en la presente ley, se sancionarán de conformidad con Ley núm. 396-19, del 26 de septiembre de 2019, que regula el otorgamiento de la fuerza pública para llevar a cabo las medidas conservatorias y ejecutorias.
