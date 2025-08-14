@@ -1,0 +1,1 @@
+Artículo 25.- Prohibición de subalquilar. El inquilino o arrendatario no podrá subalquilar el inmueble alquilado sin la autorización expresa y escrita del propietario o arrendador. Tampoco podrá cederlo a título gratuito o por simple tolerancia. En caso de violación, el propietario o arrendador podrá invocar la terminación del contrato sin ninguna formalidad.
