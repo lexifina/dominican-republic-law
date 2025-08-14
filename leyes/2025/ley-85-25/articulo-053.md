@@ -1,0 +1,1 @@
+Artículo 53.- Transitorio. Demanda en proceso de instrucción o estado de fallo. Las demandas en proceso de instrucción o en estado de fallo, en sede judicial a la entrada en vigencia de la presente ley, continuarán conociéndose al amparo de las disposiciones legales vigentes al momento del apoderamiento de los tribunales.
