@@ -1,0 +1,1 @@
+Artículo 55.- Transitorio. Reglamento. El Consejo de Poder Judicial cuenta con un plazo no mayor de tres meses, a partir de la entrada en vigencia de la presente ley, para aprobar el reglamento de otorgamiento de protección al juez de paz o al juez de primera instancia en atribuciones de alquileres y desahucios, según corresponda. CAPÍTULO XVII DE LAS DISPOSICIONES FINALES
