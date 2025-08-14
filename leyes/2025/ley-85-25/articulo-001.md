@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto regular las relaciones, condiciones y obligaciones jurídicas que se originen en el alquiler de bienes inmuebles destinados a la vivienda, al comercio o actividades sin fines de lucro.
