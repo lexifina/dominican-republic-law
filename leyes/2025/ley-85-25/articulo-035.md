@@ -1,0 +1,1 @@
+Artículo 35.- Recursos. La sentencia dictada en primer grado podrá ser recurrida en oposición o apelación dentro de un plazo de quince días. Los plazos se computan a partir de la notificación de la sentencia.
