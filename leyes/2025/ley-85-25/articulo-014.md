@@ -1,0 +1,1 @@
+Artículo 14.- Registro del contrato de alquiler. El propietario o arrendador o el inquilino o arrendatario, registrará el contrato de alquiler en la Oficina de Registro Civil y Conservaduría de Hipotecas del ayuntamiento del lugar donde esté radicado el inmueble, para fines de oponibilidad a terceros.
