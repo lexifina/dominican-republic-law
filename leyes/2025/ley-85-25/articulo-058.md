@@ -1,0 +1,1 @@
+Artículo 58.- Entrada en vigencia. La presente ley entrará en vigencia una vez promulgada y publicada, de conformidad con la Constitución de la República, y transcurridos los plazos dispuestos por el Código Civil Dominicano.
