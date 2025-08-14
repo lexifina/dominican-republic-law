@@ -1,0 +1,1 @@
+Artículo 13.- Garantía de obligaciones y pago de alquileres. El propietario o arrendador de inmueble destinado a vivienda podrá exigir al inquilino o arrendatario, como depósito, un monto no mayor de dos meses del precio del alquiler. Párrafo.- En el caso de inmuebles destinados a comercio o actividad sin fines de lucro, la cuantía de los depósitos será acordada entre las partes.
