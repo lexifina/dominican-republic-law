@@ -1,0 +1,1 @@
+Artículo 56.- Disposiciones supletorias. Para lo no previsto en la presente ley, se aplicarán supletoriamente las disposiciones del Código Civil y el Código de Procedimiento Civil de la República Dominicana.

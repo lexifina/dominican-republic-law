@@ -1,0 +1,1 @@
+Artículo 22.- Oferta pública de alquileres. Los avisos de prensa o de cualquier otro medio de publicidad, a través de los cuales se ofrezcan inmuebles en alquiler, tendrán carácter de oferta pública. Párrafo.- Queda prohibida cualquier tipo de publicidad que establezca condiciones o limitaciones discriminatorias.
