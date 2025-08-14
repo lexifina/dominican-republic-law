@@ -1,0 +1,1 @@
+Artículo 44.- Responsabilidad civil del alguacil. El alguacil acreditado por el persiguiente o el alguacil comisionado por el juez responde civilmente por las personas auxiliares que le acompañarán en el proceso verbal de ejecución de la sentencia.
