@@ -1,0 +1,1 @@
+Artículo 34.- Procedimiento para las invitaciones. Las invitaciones proceden cuando así lo decide una de las cámaras legislativas, a petición de uno o más senadores o diputados, o una comisión, con el voto favorable de la mayoría de sus miembros presentes, en cualquier caso, en que amerite la presencia de funcionarios, a los fines de tratar un tema bajo estudio o de interés.
