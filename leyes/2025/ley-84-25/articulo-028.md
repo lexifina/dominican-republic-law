@@ -1,0 +1,1 @@
+Artículo 28.- Procedimiento de pedido de informes. El pedido de informes de políticas públicas será acordado por la mayoría de los miembros presentes del Pleno de la cámara legislativa que corresponda o de sus comisiones permanentes y especiales, y tramitados conforme los procedimientos reglamentarios.
