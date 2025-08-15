@@ -1,0 +1,1 @@
+Artículo 102.- Actualización de los reglamentos internos de las cámaras legislativas. El Senado de la República y la Cámara de Diputados realizarán las actualizaciones que correspondan para la aplicación de la presente ley.
