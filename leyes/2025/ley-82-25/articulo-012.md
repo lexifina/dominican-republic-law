@@ -1,0 +1,1 @@
+Artículo 12.- Inscripción del acto constitutivo. La copia certificada del acto auténtico constitutivo de bien de familia se inscribirá en el Registro de Títulos competente por la ubicación del inmueble, acompañado de los demás documentos complementarios.
