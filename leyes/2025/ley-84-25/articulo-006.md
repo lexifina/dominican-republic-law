@@ -1,0 +1,1 @@
+Artículo 6.- Remisión al Congreso Nacional. El estado de recaudación e inversión de las rentas será sometido por el Poder Ejecutivo a través de una de las cámaras legislativas del Congreso Nacional, durante la primera legislatura ordinaria, conforme lo establecido por la Constitución de la República.
