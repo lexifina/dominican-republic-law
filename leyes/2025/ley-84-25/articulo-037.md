@@ -1,0 +1,3 @@
+Artículo 37.- Contenido de la comunicación de invitación. El documento contentivo de la invitación identificará a la persona a la que va dirigida y el cargo que desempeña, el Pleno de la cámara legislativa o la comisión que la remite, la fecha y hora de la reunión, conforme lo establece el artículo 36 de la presente ley, lista de invitados, si la hay y, el o los temas que serán tratados.
+
+Párrafo.- En caso de ausencia justificada de la persona invitada, al Pleno de la cámara legislativa o la comisión, según corresponda, si considera necesaria la asistencia, le reiterará la invitación con indicación del plazo requerido, el cual no será mayor al establecido en el artículo 36 de la presente ley.
