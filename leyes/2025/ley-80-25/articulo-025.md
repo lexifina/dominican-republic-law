@@ -1,0 +1,1 @@
+Artículo 25.- Organización del Consejo Nacional de Derechos Humanos. Se organiza el Consejo Nacional de Derechos Humanos para la coordinación interinstitucional de las políticas públicas en materia de derechos humanos.
