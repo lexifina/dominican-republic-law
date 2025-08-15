@@ -1,0 +1,1 @@
+Artículo 58.- Denuncia del voto de censura. El voto de censura es una resolución del pleno de una de las cámaras legislativas, mediante la cual se recomienda al presidente de la República o al superior jerárquico correspondiente, la destitución del cargo por incumplimiento en sus funciones, debidamente argumentadas.
