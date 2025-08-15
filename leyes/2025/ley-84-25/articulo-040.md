@@ -1,0 +1,1 @@
+Artículo 40.- Participación de legisladores. El funcionario público que asista, después de ofrecer informaciones y explicaciones, puede ser interrogado por los senadores o diputados, de acuerdo a los turnos previamente solicitados al presidente de la cámara legislativa o de la comisión actuante, conforme sea el caso.
