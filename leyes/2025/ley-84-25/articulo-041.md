@@ -1,0 +1,3 @@
+Artículo 41.- Consecuencia por renuencia a presentarse o comparecer de los funcionarios públicos designados. La renuencia a asistir o comparecer de ministros, viceministros, directores y demás funcionarios y funcionarias de la Administración Pública, así como de cualquier persona física o jurídica ante el Pleno de la Cámara Legislativa o la comisión correspondiente, no obstante haberse agotado los procedimientos y plazos establecidos en los artículos 35,36 y 37 de la presente ley, será sancionada por los tribunales penales de la República con la pena que establezcan las disposiciones legales vigentes para los casos de desacato a las autoridades públicas, a requerimiento de la cámara correspondiente.
+
+CAPÍTULO V DE LAS CITACIONES A LA COMISIÓN ESPECIAL DE INVESTIGACIÓN

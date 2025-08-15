@@ -1,0 +1,1 @@
+Artículo 13.- Depósito ante el Congreso Nacional. El Informe de Análisis y Evaluación de la Ejecución del Presupuesto General del Estado emitido por la Cámara de Cuentas será presentado al Congreso Nacional y depositado en ambas cámaras legislativas, a más tardar el 30 de abril del año siguiente de que se trate.
