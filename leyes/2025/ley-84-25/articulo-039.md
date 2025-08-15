@@ -1,0 +1,1 @@
+Artículo 39.- Procedimiento. Todo el proceso asumido por los plenos de las cámaras legislativas y las comisiones, la forma de la invitación y las preguntas realizadas están sujetas a las normas y garantías constitucionales, legales y reglamentarias del debido proceso congresual, garantizando la participación equilibrada de todos los senadores o diputados presentes.

@@ -1,0 +1,1 @@
+Artículo 66.- Remisión a comisiones. Las memorias de los ministerios son distribuidas a las comisiones permanentes o especiales correspondientes en cada cámara legislativa para su estudio y ponderación.
