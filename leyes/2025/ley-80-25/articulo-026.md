@@ -1,0 +1,1 @@
+Artículo 26.- Naturaleza del Consejo Nacional de Derechos Humanos. El Consejo Nacional de Derechos Humanos es un espacio común de intercambio, de carácter consultivo y de asesoría, que reúne a las instituciones públicas y las organizaciones de la sociedad civil vinculadas al sector.

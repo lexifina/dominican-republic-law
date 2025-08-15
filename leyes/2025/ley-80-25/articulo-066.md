@@ -1,0 +1,5 @@
+Artículo 66.- Plazo para puesta en funcionamiento del Ministerio de Justicia. A partir de la designación del ministro de Justicia, se dispondrá de un plazo máximo de doce meses para la puesta en funcionamiento definitiva del Ministerio de Justicia y los organismos autónomos y descentralizados que les son adscritos.
+
+Párrafo I.- De manera transversal, el Ministerio de Justicia deberá coordinar su puesta en funcionamiento con el Ministerio de Administración Pública, la Dirección General de Presupuesto y la Dirección General de Bienes Nacionales, para la asignación y el traspaso del personal, el presupuesto y los bienes que le correspondan, respectivamente.
+
+Párrafo II.- El Ministerio de Justicia deberá realizar una estrecha coordinación con cada una de las instituciones de las cuales asume algún tipo de función, tales como el Ministerio Público, la Consultoría Jurídica del Poder Ejecutivo, el Ministerio de Industria, Comercio y Mipymes, el Ministerio de Relaciones Exteriores y cualquier otra institución que corresponda.
