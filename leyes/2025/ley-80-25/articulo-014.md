@@ -1,0 +1,1 @@
+Artículo 14.- Titularidad de los viceministerios de Justicia. Los viceministerios de Justicia quedan a cargo de los viceministros de Justicia, quienes serán designados por el presidente de la República.

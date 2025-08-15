@@ -1,0 +1,1 @@
+Artículo 70.- Menciones en la Ley núm.113-21. Cualquier otra mención que la Ley núm.113-21, del 20 de abril de 2021, que regula el Sistema Penitenciario y Correccional en la República Dominicana. Deroga la Ley núm.224 del 26 de junio del 1984, haga al procurador general de la República, deberá entenderse como referida al ministro de Justicia.
