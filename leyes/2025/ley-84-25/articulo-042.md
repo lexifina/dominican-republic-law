@@ -1,0 +1,1 @@
+Artículo 42.- Citación. El requerimiento a una persona física o jurídica para comparecer ante una comisión especial de investigación, una vez aprobado por esta, se tramitará mediante citación, a través del ministerio de alguacil.
