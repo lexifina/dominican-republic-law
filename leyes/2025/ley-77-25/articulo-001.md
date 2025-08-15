@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto exaltar la Gesta Patriótica del 2 de Mayo de 1861 escenificada en Moca, mediante la declaración de este día como “Día de la Defensa de la Soberanía” en la República Dominicana.
