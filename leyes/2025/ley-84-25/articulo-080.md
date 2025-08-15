@@ -1,0 +1,1 @@
+Artículo 80.- Independencia de la investigación. La intervención del Ministerio Público o el inicio de una acción judicial en los asuntos de interés público que son objeto de investigación por parte de las cámaras legislativas no impiden ni interrumpen el trabajo de las comisiones especiales de investigación.
