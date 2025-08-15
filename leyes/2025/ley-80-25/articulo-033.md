@@ -1,0 +1,3 @@
+Artículo 33.- Funciones del Abogado General de la Administración Pública. Corresponde al Abogado General de la Administración Pública representar por sí o, si procede, por los abogados que se designen a la Administración Pública ante la Jurisdicción Contencioso Administrativa, de conformidad con la Constitución de la República y las leyes que rijan la materia.
+
+Párrafo.- El Abogado General de la Administración Pública podrá asumir, a solicitud del ministro de Justicia, la representación de la Administración ante otra jurisdicción que no esté reservada al Ministerio Público u otro funcionario en particular.
