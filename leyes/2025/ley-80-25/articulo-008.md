@@ -1,0 +1,3 @@
+Artículo 8.- Gabinete Ministerial. Para asegurar la coordinación, planificación, seguimiento, evaluación y control de las políticas públicas a su cargo, el ministro de Justicia convocará a las sesiones regulares de trabajo del Gabinete Ministerial a los viceministros y a los titulares de organismos autónomos y descentralizados y de órganos desconcentrados del Ministerio de Justicia.
+
+Párrafo.- La continuidad de la agenda ministerial, la preparación de las reuniones del Gabinete Ministerial y el seguimiento de las tareas de coordinación estarán a cargo del director de gabinete, quien será un funcionario de libre nombramiento y remoción del ministro.
