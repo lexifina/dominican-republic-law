@@ -1,0 +1,1 @@
+Artículo 27.- Transitorio. Los inmuebles que hayan sido transferidos por el Estado dominicano y sus organismos autónomos en favor de particulares, con anterioridad a la entrada en vigencia de la presente ley y que no hayan sido afectados al régimen del bien de familia al momento de ejecución de la transferencia no se reputan como tal.
