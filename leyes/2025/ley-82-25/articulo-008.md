@@ -1,0 +1,1 @@
+Artículo 8.- Requisitos para la constitución. La constitución de un bien de familia requiere que el constituyente sea el titular del derecho de propiedad del inmueble, o que actúe válidamente en nombre de quien se constituye cuando se trate de menores de edad, interdictos o pródigos.
