@@ -1,0 +1,1 @@
+Artículo 90.- Presentación de denuncia. La denuncia contra un funcionario público pasible de juicio político se presenta ante la Cámara de Diputados, por uno o más diputados, acompañada de la documentación que la sustenta y que justifique la necesidad de abrir una investigación.
