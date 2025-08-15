@@ -1,0 +1,1 @@
+Artículo 25.- Reiteración de solicitud. La solicitud de información no respondida en el plazo establecido en el artículo 24 de la presente ley, será reiterada con la advertencia de las consecuencias legales que se derivan de su incumplimiento, en cuyo caso, la entidad u organismo responderá en el plazo de tres días hábiles.
