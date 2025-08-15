@@ -1,0 +1,1 @@
+Artículo 18.- Competencia para ejercer el control político. El Congreso Nacional es el competente para ejercer el control y la determinación de la responsabilidad política de los funcionarios públicos sujetos al ámbito de aplicación de la presente ley por los actos y actividades derivadas del ejercicio de sus funciones.
