@@ -1,0 +1,1 @@
+Artículo 84.- Órganos competentes. Los órganos competentes para llevar a cabo un juicio político son la Cámara de Diputados, que presenta la acusación, y el Senado de la República, que conoce la acusación formulada por la Cámara de Diputados, conforme lo dispone la Constitución de la República.
