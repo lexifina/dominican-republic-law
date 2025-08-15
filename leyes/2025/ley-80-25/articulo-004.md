@@ -1,0 +1,1 @@
+Artículo 4.- Sistema de Justicia. Para la aplicación de esta ley y sus normas complementarias, se entenderá por Sistema de Justicia al conjunto de órganos y entes del Estado vinculados al sector justicia.
