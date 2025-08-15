@@ -1,0 +1,1 @@
+Artículo 4.- Finalidad. El Ministerio de Cultura y la Comisión Permanente de Efemérides Patrias realizarán actividades tendentes a difundir la gesta patriótica del 2 de mayo de 1861 o Grito de Moca como el “Día de la Defensa de la Soberanía”, como una de las primeras resistencias en contra de la anexión de la República.
