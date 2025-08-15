@@ -1,0 +1,1 @@
+Artículo 3.- Protección cultural. Se dispone la protección cultural del Festival Cultural de la provincia Hermanas Mirabal por parte del Estado, a los fines de su promoción, sostenimiento y salvaguardia.
