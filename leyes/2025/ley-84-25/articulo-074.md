@@ -1,0 +1,1 @@
+Artículo 74.- Requisito de número de proponentes. La iniciativa de fiscalización o control legislativo que propone la creación de una comisión especial de investigación, debe contar al menos con la firma de tres senadores o diputados, la cual se conocerá por el Pleno, conforme a los procedimientos reglamentarios.
