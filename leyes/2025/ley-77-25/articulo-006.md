@@ -1,0 +1,1 @@
+Artículo 6.- Fondos. Los fondos para la ejecución de esta ley serán consignados en los presupuestos del Ministerio de Cultura y de la Comisión Permanente de Efemérides Patrias, a partir de las organizaciones consignadas en la Ley de Presupuesto General del Estado.
