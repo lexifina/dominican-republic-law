@@ -1,0 +1,1 @@
+Artículo 62.- Examen anual de los actos del Poder Ejecutivo. Corresponde al Congreso Nacional examinar anualmente todos los actos del Poder Ejecutivo y aprobarlos si son ajustados a la Constitución de la República y las leyes.

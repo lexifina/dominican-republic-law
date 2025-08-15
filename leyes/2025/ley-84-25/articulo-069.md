@@ -1,0 +1,1 @@
+Artículo 69.- Informe de fiscalización y control. Cada comisión podrá presentar al Pleno un informe de fiscalización y control de las dependencias gubernamentales que competa al objeto de sus funciones reglamentarias.
