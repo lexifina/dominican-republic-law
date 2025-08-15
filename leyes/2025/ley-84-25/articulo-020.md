@@ -1,0 +1,1 @@
+Artículo 20.- Alcance del control político. Los mecanismos de control político se emplean para valorar críticamente la administración gubernamental por la acción u omisión de los funcionarios en el ejercicio de sus atribuciones, propenso a establecer la responsabilidad política.
