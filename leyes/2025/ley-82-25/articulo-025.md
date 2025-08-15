@@ -1,0 +1,7 @@
+Artículo 25.- Excepciones. La parte interesada podrá solicitar ante el Registro de Títulos correspondiente, mediante instancia, la desafectación de la inscripción de bien de familia en aquellos inmuebles que fueron constituidos como tales por transferencias a particulares realizadas por el Estado dominicano o por sus organismos autónomos, en los casos registrados con anterioridad a la entrada en vigencia de la presente ley, donde el contrato no especificaba que eran viviendas edificadas con fondos públicos o proyectos destinados a la reforma agraria.
+
+Párrafo I.- Para la desafectación del bien de familia en los casos en los que no se pueda verificar en la documentación que origina la transferencia y que reposa en los archivos del Registro de Títulos correspondientes, se hace necesario que el solicitante presente al Registro de Títulos una certificación o comunicación suscrita por la máxima autoridad o apoderado de la institución que realizó la transferencia, donde especifique que en ella no se trató de un inmueble con vivienda edificada con fondos públicos o dentro de asentamientos de la reforma agraria.
+
+Párrafo II.- En los casos que el solicitante no pueda demostrar las causas establecidas en los artículos 22 y 23 de la presente ley respecto de la cancelación de bien de familia por la vía administrativa, la homologación del acto auténtico contentivo de la renuncia al bien de familia será sometida al tribunal de primera instancia, en materia civil, del lugar donde radique el inmueble.
+
+CAPÍTULO V DISPOSICIONES FINALES Y TRANSITORIAS
