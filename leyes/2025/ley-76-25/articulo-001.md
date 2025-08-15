@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto impulsar la protección cultural del Festival Cultural de la provincia Hermanas Mirabal, propugnando por su desarrollo, promoción y sostenibilidad en el tiempo.
