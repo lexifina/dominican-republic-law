@@ -1,0 +1,5 @@
+Artículo 8.- Procedimiento de apoderamiento. La cámara legislativa que reciba el estado de recaudación e inversión de las rentas, lo hará consignar en la orden del día de la próxima sesión que proceda y una vez tomado en consideración, se remitirá a la comisión correspondiente u otras instancias competentes, para su estudio, deliberación e informe en el plazo correspondiente, conforme a esta ley y los reglamentos de las cámaras legislativas.
+
+Párrafo I.- Las cámaras legislativas aprobarán o rechazarán el estado de recaudación e inversión de las rentas en un tiempo razonable, conforme lo establecido en la Constitución de la República, cumpliendo con los parámetros y objetivos de las necesidades de fiscalización del Estado de cada año.
+
+Párrafo II.- Para el análisis, estudio, conocimiento y decisión del estado de recaudación e inversión de las rentas se tomará como base el Informe de Análisis y Evaluación de la Ejecución del Presupuesto General del Estado rendido por la Cámara de Cuentas, conforme a lo establecido en la Constitución de la República.
