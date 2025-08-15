@@ -1,0 +1,1 @@
+Artículo 67.- Personal. El Ministerio de Justicia absorberá en su justa proporción al personal, las partidas presupuestarias y los bienes que en la actualidad se destinan al cumplimiento de las funciones que asumirá en virtud de esta ley.
