@@ -1,0 +1,1 @@
+Artículo 87.- Autonomía del juicio político. El juicio político es autónomo e independiente de la responsabilidad civil, penal, administrativa o disciplinaria que puede exigírsele al funcionario público.
