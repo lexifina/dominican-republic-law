@@ -1,0 +1,1 @@
+Artículo 76.- Delegación excepcional a las comisiones permanentes. Los plenos de las cámaras legislativas, de manera excepcional pueden investir a la comisión permanente responsable del sector o asunto a investigar para cumplir con el mandato de la investigación, conforme a lo establecido en los respectivos reglamentos de las cámaras legislativas.

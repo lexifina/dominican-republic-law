@@ -1,0 +1,1 @@
+Artículo 7.- Falta grave del presidente de la República. El incumplimiento del presidente de la República a la remisión del estado de recaudación e inversión de las rentas al Congreso Nacional, será considerado como falta grave en el desempeño de su cargo y activa todos los mecanismos de control político del Congreso Nacional.

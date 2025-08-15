@@ -1,0 +1,1 @@
+Artículo 75.- Integración. Las comisiones especiales de investigación se integran por no más de siete senadores o diputados y adoptarán, en la primera reunión que celebren, la metodología, el procedimiento y la calendarización de los trabajos asignados.
