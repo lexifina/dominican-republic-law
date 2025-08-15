@@ -1,0 +1,1 @@
+Artículo 64.- Depósito de las memorias. Las memorias de los ministerios deben ser depositadas por el presidente de la República el 27 de febrero de cada año, al inicio de la primera legislatura ordinaria.

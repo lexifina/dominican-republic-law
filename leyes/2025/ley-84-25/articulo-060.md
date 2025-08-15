@@ -1,0 +1,1 @@
+Artículo 60.- Plazo de remisión. El voto de censura, en caso de aprobarse la resolución que lo sustenta, se remite al presidente de la República, al superior jerárquico correspondiente u otras instancias procedentes, dentro de los dos días hábiles posteriores a su aprobación, y se hará acompañar de las actas de la sesión correspondiente a la interpelación.
