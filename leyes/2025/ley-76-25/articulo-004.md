@@ -1,0 +1,1 @@
+Artículo 4.- Medidas administrativas. El Ministerio de Cultura establecerá programas generales de apoyo, protección y promoción del Festival Cultural de la provincia Hermanas Mirabal, en el ámbito nacional e internacional, con la obligación de crear condiciones e inversiones para su fomento, celebración y conservación.
