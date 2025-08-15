@@ -1,0 +1,1 @@
+Artículo 88.- Sanción política. La sanción aplicable por la declaratoria de culpabilidad en un juicio político es la destitución del cargo y la inhabilitación para ejercer cualquier función pública, por elección o designación, durante diez años.
