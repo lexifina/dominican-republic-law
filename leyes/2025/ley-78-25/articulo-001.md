@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto exaltar a los profesionales de la oftalmología, mediante la declaración de un día específico del año, que permita destacar y promover su labor en favor de la nación dominicana.
