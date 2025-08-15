@@ -1,0 +1,1 @@
+Artículo 2.- Ámbito de aplicación. Las disposiciones de la presente ley constituyen un marco normativo unificado aplicable en todo el territorio nacional, tanto a los particulares como a órganos y entes que conforman el Estado dominicano.

@@ -1,0 +1,1 @@
+Artículo 21.- Cancelación de registro de bien de familia. Para la cancelación del asiento de bien de familia inscrito sobre los inmuebles transferidos a través de los planes de mejoramiento social del Estado dominicano, destinados a viviendas edificadas con fondos públicos, se seguirá el procedimiento de desafectación establecido en la presente ley.
