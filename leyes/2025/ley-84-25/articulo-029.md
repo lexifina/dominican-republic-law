@@ -1,0 +1,1 @@
+Artículo 29.- Plazo para pedido de informes. El informe solicitado será remitido en un plazo no mayor de diez días hábiles a partir de su recepción, pudiendo ser extendido a solicitud por cinco días hábiles, en caso de que se refiera a un asunto que requiera de mayor estudio e investigación.
