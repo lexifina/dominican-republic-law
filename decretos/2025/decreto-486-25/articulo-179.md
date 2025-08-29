@@ -1,0 +1,1 @@
+Artículo 179. Adecuación de Planes Municipales de Ordenamiento Territorial (PMOT). Los gobiernos locales con Planes Municipales de Ordenamiento Territorial (PMOT) aprobados previos a la entrada en vigencia del presente reglamento, deberán adaptar sus contenidos conforme a lo establecido en la Ley núm. 368-22 y el presente reglamento.
