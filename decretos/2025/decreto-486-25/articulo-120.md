@@ -1,0 +1,1 @@
+Artículo 120. En Relación con las Licencias de Construcción. La institución responsable de la emisión de las licencias de construcción deberá remitir una comunicación al gobierno local correspondiente informando sobre la aprobación o rechazo de la solicitud vinculada al certificado de no objeción emitido.
