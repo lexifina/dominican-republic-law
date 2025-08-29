@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Edwin Rodríguez Grullón, por motivo de los cargos que se le imputan en la acusación suplementaria en el Caso núm. (S1) 23 CRIM 441 presentada el 24 de agosto de 2023, en el Tribunal del Distrito de los Estados Unidos para el Distrito Sur de Nueva York, los cuales son los siguientes:
+
+Cargo uno. Asociación delictuosa para distribuir y poseer con intención de distribuir cinco kilogramos o más de mezclas y sustancias que contienen una cantidad detectable de cocaína, en violación del título 21, Código de los Estados Unidos, secciones 846, 841 (a)(1), y 841 (b) (1) (A).
+
+Cargo dos. Asociación delictuosa para importar a los Estados Unidos desde un lugar fuera del mismo una sustancia controlada, es decir: cinco kilogramos y más de mezclas y sustancias que contienen una cantidad detectable de cocaína, en violación del título 21, Código de los Estados Unidos, secciones 963, 952 (a), 959(a), 960(a)(1), 960(a) (3), y 960(b)(1)(B)(ii).
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Edwin Rodríguez Grullón, bajo ninguna circunstancia se le juzgará por infracciones diferentes a las que motivan su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
