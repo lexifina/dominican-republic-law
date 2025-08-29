@@ -1,0 +1,1 @@
+Artículo 44. Vigencia. Los Planes Municipales de Ordenamiento Territorial tendrán una vigencia de diez (10) años, de conformidad con el artículo 23 de la Ley núm. 368-22, aunque estarán sujetos a las revisiones y actualizaciones correspondientes de conformidad con las condiciones previstas en este reglamento.
