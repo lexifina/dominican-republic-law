@@ -1,0 +1,1 @@
+Artículo 173. Integración de Entidades al Sistema Nacional de Ordenamiento Territorial. El Ministerio de la Presidencia en un plazo no mayor de un (1) año conformará los distintos Consejos Consultivos necesarios para el funcionamiento y la articulación eficiente de las entidades que forman parte del Sistema Nacional de Ordenamiento Territorial.

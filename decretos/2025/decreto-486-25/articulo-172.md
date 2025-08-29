@@ -1,0 +1,1 @@
+Artículo 172. Estructura Organizativa del Coordinador del Sistema Nacional de Ordenamiento Territorial. El Ministerio de la Presidencia deberá revisar y adaptar, en caso de ser necesario, su estructura organizacional para responder, en su calidad de órgano rector, a las necesidades de implementación de la Ley núm. 368-22 y el presente reglamento.
