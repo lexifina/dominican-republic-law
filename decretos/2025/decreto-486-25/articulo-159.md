@@ -1,0 +1,11 @@
+Artículo 159. Actuaciones ya Finalizadas. Cuando se trate de una obra cuya construcción hubiere iniciado después de la aprobación del presente reglamento, y siempre que no hubieren transcurrido más de cuatro (4) años desde la culminación la misma, sin contar con las autorizaciones administrativas correspondientes o sin ajustarse a las condiciones señalas en las autorizaciones emitidas, la autoridad del gobierno local competente exigirá la regularización de la obra. A tales fines, el gobierno local en cuestión requerirá las autorizaciones administrativas correspondientes o, en su caso, el ajuste de las obras a lo establecido en las autorizaciones administrativas previamente otorgadas.
+
+- 147 -
+
+Párrafo I. Luego del plazo de cuatro (4) años previsto en la parte capital de este artículo, las obras no podrán ser objeto de las medidas establecidas en esa sección y se considerarán en régimen de edificaciones fuera de ordenación.
+
+Párrafo II. El plazo de cuatro (4) años indicado en este artículo no aplicará para obras que no cuenten con las autorizaciones administrativas correspondientes y que hayan sido realizadas en áreas verdes o suelos no urbanizables. En estos casos, podrá ordenarse la demolición de la obra en cualquier momento, lo cual deberá estar sujeto al dictado de un acto administrativo debidamente motivado, con estricto cumplimiento al debido proceso administrativo, respetando a pena de nulidad del acto el derecho de defensa, el derecho a la proposición de pruebas, el derecho a ser oído y el derecho de contradicción, sin perjuicio de las demás garantías procesales establecidas por la Constitución.
+
+Párrafo III. En los casos de obras ya finalizadas y destinadas a las actividades comerciales a las que se refiere el artículo 40 numeral 6 de la Ley núm. 368-22, y que se hubieren finalizado sin la autorizaciones administrativas del gobierno local competente dentro del plazo a que se refiere la parte capital del presente artículo, deberán proveerse además de los permisos que exigen las normativas sectoriales aplicables a su tipo de actividad para poder regularizar su situación, para lo cual dispondrán de un plazo no mayor de doce (12) meses para completar la permisología sectorial exigible.
+
+Sección II. Medidas de Protección Sobre Usos, Obras y Construcciones con Autorizaciones Administrativas
