@@ -1,0 +1,1 @@
+ARTÍCULO 1. Objeto del decreto. El presente decreto tiene por objeto adecuar la integración del Consejo Académico del Instituto Nacional de Administración Pública (INAP). así como crear la Comisión Presidencial para el apoyo del Instituto Nacional de Administración Pública (INAP).
