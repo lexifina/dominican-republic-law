@@ -1,0 +1,1 @@
+ARTICULO 4. Derogaciones. El presente decreto deroga el Decreto núm. 179-12, que crea e integra el Consejo Académico del Instituto Nacional de Administración Pública, del 5 de abril de 2012. así como cualquier otra disposición de igual o inferior jerarquía que le sea contraria.
