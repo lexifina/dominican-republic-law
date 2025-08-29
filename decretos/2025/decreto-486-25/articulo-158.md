@@ -1,0 +1,5 @@
+Artículo 158. Medidas Frente a la No Legalización. Si transcurrido los dos (2) meses el interesado no hubiere presentado la solicitud de legalización o la misma fuese rechazada, ni hubiere ajustado los usos o las obras a lo establecido en las autorizaciones administrativas, según corresponda, la autoridad ejecutiva del gobierno local previo agotamiento de los procedimientos legales disponibles que garanticen el debido proceso administrativo, gestionará la demolición de las obras a costa del interesado.
+
+Párrafo I. Cuando el acto en ejecución sin autorizaciones administrativas o contraviniendo las existentes consistiera en la demolición de una construcción o edificio de dominio público, la autoridad ejecutiva del gobierno local correspondiente ordenará, si así procede legalmente, la reconstrucción de lo indebidamente demolido a través de un acto administrativo debidamente motivado.
+
+Párrafo II. Si se tratara de una construcción o edificio con valor histórico o cultural, se ordenará el cese definitivo del acto y en caso de que proceda una reconstrucción, esta deberá someterse a las normas establecidas para conservación y restauración que sean aplicables.
