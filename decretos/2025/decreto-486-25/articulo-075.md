@@ -1,0 +1,1 @@
+Artículo 75. Competencias sobre los Planes Municipales de Ordenamiento Territorial (PMOT). Serán competentes para la gestión de los Planes Municipales de Ordenamiento Territorial (PMOT), todos los ayuntamientos, y las juntas de distrito municipales certificadas conforme señala el artículo 78 del presente reglamento.
