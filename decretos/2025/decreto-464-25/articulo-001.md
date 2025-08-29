@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Yenssy Darines Cruz Ortiz, por motivo del cargo que se le imputa en el caso núm. 71546-22 (también referido como IND-71456-22/002) presentado el 13 de abril de 2022, en la Corte Suprema de Nueva York, Ciudad de Nueva York, Cortes Especiales de Narcóticos, el cual es el siguiente:
+
+Venta Criminal de una Sustancia Controlada en Segundo Grado, en violación a la Ley Penal del Estado de Nueva York, sección 220.41(1).
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que al nacional dominicano Yenssy Darines Cruz Ortiz, bajo ninguna circunstancia se le juzgará por ninguna infraccion diferente a la que motiva su extradición, ni se le aplicará una pena mayor a la máxima establecida en la legislación penal de la República Dominicana, ni la pena de muerte, en el caso de que se comprobase su culpabilidad respecto de la infracción por la cual se dispone su extradición y deberá ser juzgado.
