@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Centro de Desarrollo y Competitividad Industrial (PROINDUSTRIA) informará al Poder Ejecutivo, a través del Ministerio de Industria, Comercio y Mipymes, sobre la conclusión del proceso indicado en el artículo 2, remitiendo copia del acuerdo de extinción debidamente suscrito.
