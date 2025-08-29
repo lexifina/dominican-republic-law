@@ -1,0 +1,3 @@
+Artículo 50. Aprobación Definitiva y Adopción del Plan. El órgano normativo del gobierno local correspondiente aprobará mediante ordenanza la versión definitiva del Plan Municipal de Ordenamiento Territorial.
+
+Párrafo. La aprobación del Plan Municipal de Ordenamiento Territorial será anunciado en un medio de circulación nacional. El Plan Municipal de Ordenamiento Territorial y la ordenanza que dispuso su aprobación serán íntegramente publicados en el portal web del gobierno local, en el Registro Único de Mejora Regulatoria y enviados al Ministerio de la Presidencia para su registro en el Sistema Nacional de Información Territorial.
