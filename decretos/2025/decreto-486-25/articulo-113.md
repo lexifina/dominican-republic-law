@@ -1,0 +1,1 @@
+Artículo 113. Plazo del Procedimiento del Certificado de No Objeción. El plazo total del procedimiento para emitir el certificado de no objeción será de cuatro (4) meses contados desde la solicitud de la persona interesada hasta la notificación de la respuesta.
