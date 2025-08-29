@@ -1,0 +1,1 @@
+Artículo 3. Sujeción de los Instrumentos de Planificación. Los instrumentos de planificación del ordenamiento territorial y los instrumentos subsidiarios deberán sujetarse a la Constitución y al resto del ordenamiento jurídico.
