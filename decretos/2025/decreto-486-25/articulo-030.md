@@ -1,0 +1,5 @@
+Artículo 30. Plan Regional de Ordenamiento y Desarrollo Territorial (PRODT). De acuerdo con lo dispuesto en el artículo 22 de la Ley núm. 368-22, el Plan Regional de Ordenamiento y Desarrollo Territorial (PRODT) es el instrumento técnico político para ordenar el desarrollo regional que permite reducir las desigualdades de la región a partir del ordenamiento de los subsistemas territoriales, la definición del modelo de desarrollo y la orientación de la inversión pública y privada.
+
+Párrafo I. El Ministerio de la Presidencia articulará con las diferentes instituciones del Gobierno según su rama de actividad o especialidad dentro del Estado, a través de los Planes Regionales de Ordenamiento y Desarrollo Territorial (PRODT) y el Sistema Nacional de Planificación e Inversión Pública los planes, programas, y proyectos públicos para cada una de las Regiones Únicas de Planificación.
+
+Párrafo II. La articulación que realizará el coordinador se focalizará en la compatibilidad de los planes sectoriales con los del Plan Regional de Ordenamiento y Desarrollo Territorial, la implementación conjunta de aquellos similares y complementarios, y la gestión del financiamiento.
