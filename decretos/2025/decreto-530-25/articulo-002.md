@@ -1,0 +1,1 @@
+ARTICULO 2. Designación del director o directora. La Dirección de Desarrollo Provincial estará dirigida por un director o directora designado (a) por el presidente de la República, que será la máxima autoridad administrativa, ejecutiva y de representación legal de la institución.
