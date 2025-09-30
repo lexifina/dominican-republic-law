@@ -1,0 +1,3 @@
+ARTÍCULO 3. Queda derogado el Decreto núm. 396-22, de fecha 20 de julio de 2022, que modifica el artículo 1 del Decreto núm. 426-07, que crea el Sistema Único de Beneficiarios (SIUBEN), como dependencia del Ministerio de Economía, Planificación y Desarrollo. ARTÍCULO 4. Envíese a la Contraloría General de la República, al Ministerio de Administración Pública, al Ministerio de Hacienda y Economía, a la Dirección General de Presupuesto y a las demás instituciones correspondientes, para su conocimiento y ejecución. DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los veintiséis (26) días del mes de septiembre del año dos mil veinticinco (2025); año 182 de la Independencia y 163 de la Restauración.
+
+LUIS ABINADER
