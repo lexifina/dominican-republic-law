@@ -1,0 +1,1 @@
+Artículo 7.- Identificación de fondos. Los fondos para la ejecución de esta ley provendrán de los recursos asignados al Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT) en la Ley de Presupuesto General del Estado.
