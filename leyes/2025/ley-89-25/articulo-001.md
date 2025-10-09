@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto declarar el día 8 de noviembre de cada año como el “Día Nacional del STEM”, para celebrar e incentivar la importancia de la ciencia, la tecnología, la ingeniería y las matemáticas en el desarrollo integral y la competitividad.
