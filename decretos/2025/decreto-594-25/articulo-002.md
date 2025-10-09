@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Parque Zona Franca Industrial de Bayaguana, funcionará en una porción de terreno con una extensión superficial de ciento ochenta y un mil ciento once punto sesenta y ocho metros cuadrados (181,111.68 m2), dentro del ámbito de la parcela núm. 125, del distrito catastral núm. 2, del municipio de Bayaguana, provincia de Monte Plata, República Dominicana.
