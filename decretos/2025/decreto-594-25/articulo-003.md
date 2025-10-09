@@ -1,0 +1,1 @@
+ARTÍCULO 3. Las empresas que se establezcan en la Zona Franca Industrial de Bayaguana deberán contar con la previa aprobación del Consejo Nacional de Zonas Francas de Exportación y se beneficiarán de los incentivos y exenciones previstos en las leyes, decretos y reglamentos vigentes.
