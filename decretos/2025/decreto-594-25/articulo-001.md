@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea el Parque Zona Franca Industrial de Bayaguana, bajo la administración del Centro de Desarrollo y Competitividad Industrial (PROINDUSTRIA), la cual se beneficiará del régimen de incentivos y obligaciones establecidos en la Ley núm. 890, sobre Zonas Francas de Exportación, y demás disposiciones legales aplicables.
