@@ -1,0 +1,1 @@
+Artículo 3.- Declaratoria. Se declara el 8 de noviembre de cada año “Día Nacional del STEM”, para celebrar e incentivar la importancia de la ciencia, la tecnología, la ingeniería y las matemáticas en el desarrollo integral y la competitividad en el país.
