@@ -1,0 +1,1 @@
+Artículo 4.- Señalización. El Ministerio de Obras Públicas y Comunicaciones (MOPC) procederá a la señalización de la autopista Profesor Juan Bosch y de la avenida Doctor José Francisco Peña Gómez, según lo dispuesto en esta ley.
