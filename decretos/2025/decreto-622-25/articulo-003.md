@@ -1,0 +1,1 @@
+ARTÍCULO 3. El parque de zonas francas LA DELGADA INDUSTRIAL PARK funcionará en una (1) porción de terreno con un área de treinta y tres mil ciento veintiséis punto veintiún metros cuadrados (33,126.21 m²), dentro del ámbito del inmueble con designación catastral núm. 311650500336, ubicado en el municipio Santiago de los Caballeros, provincia Santiago, República Dominicana.
