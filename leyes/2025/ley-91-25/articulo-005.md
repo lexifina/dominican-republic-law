@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de tarjas. El Ministerio de Obras Públicas y Comunicaciones (MOPC) colocará una tarja con los datos biográficos más emblemáticos del profesor Juan Bosch al inicio de la autopista con su nombre, y una tarja con los datos biográficos más emblemáticos, del doctor José Francisco Peña Gómez, al inicio de la avenida con su nombre.
