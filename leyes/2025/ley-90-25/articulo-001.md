@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto declarar el 8 de febrero de cada año como “Día Nacional del Ginecólogo Obstetra Dominicano”, como reconocimiento a los profesionales que durante décadas han transformado la atención de la salud en el ámbito de la obstetricia y la ginecología en el país.
