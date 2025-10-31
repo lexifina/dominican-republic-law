@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto designar con los nombres “Profesor Juan Bosch” la autopista Circunvalación de Santo Domingo, en la provincia Santo Domingo, y “Doctor José Francisco Peña Gómez” la avenida Ecológica, ubicada en la zona este de la provincia Santo Domingo.
