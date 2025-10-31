@@ -1,0 +1,1 @@
+Artículo 8.- Plazo de ejecución. El Ministerio de Obras Públicas y Comunicaciones (MOPC) en un plazo de seis meses, a partir de la entrada en vigencia de esta ley, procederá a la señalización de las avenidas y a la colocación de las tarjas correspondientes.
