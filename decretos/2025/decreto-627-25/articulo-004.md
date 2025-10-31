@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las instituciones indicadas deberán rendir un informe detallado a la Contraloría General de la República y a la Cámara de Cuentas, debiendo difundirlo a través del Portal de la institución, así como en el Portal Transaccional, dentro de los quince (15) días calendarios después de satisfecha la necesidad provocada por la situación de emergencia.
