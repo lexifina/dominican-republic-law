@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Comisión para la Conmemoración del Sesquicentenario del Gobierno de Ulises Francisco Espaillat preparará, organizará y coordinará los actos y actividades conmemorativas, así como realizará publicaciones sobre este acontecimiento histórico y la vida y obra política de dicho prócer.
