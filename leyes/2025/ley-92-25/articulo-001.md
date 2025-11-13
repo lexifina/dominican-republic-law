@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto declarar el 7 de junio de cada año, como “Día Nacional del Médico Neonatólogo Dominicano”, y destacar la labor de los profesionales de la neonatología en favor de la nación dominicana.
