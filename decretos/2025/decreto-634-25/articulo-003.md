@@ -1,0 +1,1 @@
+ARTÍCULO 3. El parque ZONA FRANCA DURÁN VENTURA funcionará en una (1) porción de terreno con un área de veintiocho mil quinientos sesenta punto ochenta y cinco metros cuadrados (28,560.85 m²), dentro del ámbito del inmueble con designación catastral núm. 313561087038, del distrito catastral 12, ubicado en el municipio de Moca, provincia Espaillat, República Dominicana.
