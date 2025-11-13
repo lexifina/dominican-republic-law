@@ -1,0 +1,1 @@
+Artículo 4.- Ejecución de la ley. El Ministerio de Salud Pública y Asistencia Social (MISPAS), en coordinación con la Sociedad Dominicana de Neonatología (SODONE), queda encargado de todo lo relativo a la promoción y celebración del “Día Nacional del Neonatólogo Dominicano”.
