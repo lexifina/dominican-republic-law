@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el artículo 1 del Decreto núm. 174-24, del 25 de marzo de 2024, que designó al coronel Cecilio Franknildo Delgado Agramonte, P.N., rector del Instituto Policial de Educación (IPE).
