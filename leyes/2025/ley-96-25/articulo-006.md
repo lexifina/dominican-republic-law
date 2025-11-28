@@ -1,0 +1,1 @@
+Artículo 6.- Fondos. Los fondos para la ejecución de esta ley provendrán de los recursos asignados a la Comisión Permanente de Efemérides Patrias, a partir de las asignaciones presupuestarias dispuestas en la Ley de Presupuesto General del Estado.
