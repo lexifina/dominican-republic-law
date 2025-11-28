@@ -1,0 +1,1 @@
+Artículo 5.- Ejecución de la ley. La Comisión Permanente de Efemérides Patrias es la responsable de la promoción de Ercilia Pepín como “Prócer de la Patria” y de organizar las actividades correspondientes para la conmemoración del 7 de diciembre de cada año como “Día de Ercilia Pepín” en todo el territorio nacional.
