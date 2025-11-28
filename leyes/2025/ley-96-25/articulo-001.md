@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar a Ercilia Pepín por sus aportes a la Patria, a la educación, a la igualdad de la mujer y a la o discriminación, declarándola como “Prócer de la Patria” y el 7 de diciembre de cada año como “Día de Ercilia Pepín”.
