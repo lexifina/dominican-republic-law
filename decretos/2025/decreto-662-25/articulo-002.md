@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Premio Nacional de Investigación Cultural - Marcio Veloz Maggiolo se otorgará anualmente, a obras inéditas escritas en español en género ensayo de investigación que aborden temas culturales.
