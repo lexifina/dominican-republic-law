@@ -1,0 +1,1 @@
+ARTÍCULO 1. Premio Nacional de Investigación Cultural - Marcio Veloz Maggiolo. Se crea el Premio Nacional de Investigación Cultural - Marcio Veloz Maggiolo, organizado y coordinado por el Ministerio de Cultura, con el objetivo de promover la investigación cultural y estimular la producción literaria sobre temas culturales.
