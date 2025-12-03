@@ -1,0 +1,1 @@
+ARTÍCULO 9. Incorporación al programa. La incorporación al programa por parte de las instituciones se realizará de forma gradual según su nivel de avance respecto a la prestación de servicios. En la metodología correspondiente se definirán dichos niveles y las actividades de cada uno.
