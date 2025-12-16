@@ -1,0 +1,1 @@
+Artículo 23.- Vigencia del numeral 1 artículo 154. Las disposiciones establecidas en el numeral 1 del artículo 154 de la Ley núm. 225-20, del 30 de septiembre de 2020, Ley General de Gestión Integral y Coprocesamiento de Residuos Sólidos, entrarán en vigencia a partir del 1.o de enero de 2026.
