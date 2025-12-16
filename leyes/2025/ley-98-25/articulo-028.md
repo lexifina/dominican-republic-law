@@ -1,0 +1,3 @@
+Artículo 28.- Modificación numeral 3 artículo 172. Se modifica la aplicación del numeral 3 del artículo 172 de la Ley núm. 225-20, del 30 de septiembre de 2020, Ley General de Gestión Integral y Coprocesamiento de Residuos Sólidos y se otorga un nuevo plazo máximo de treinta y seis meses a partir de la entrada en vigencia de esta ley, para que los ayuntamientos y las juntas de distritos municipales promuevan la implementación progresiva de programas de separación en la fuente y la recolección selectiva de los residuos en todo el ámbito de su jurisdicción.
+
+Párrafo.- Las normas serán implementadas y se harán obligatorias, cumplido el plazo establecido en este artículo.
