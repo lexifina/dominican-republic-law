@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto fortalecer el marco normativo para la gestión integral y sostenible de los residuos sólidos, mediante la modificación de la Ley núm. 22520, del 30 de septiembre de 2020, Ley General de Gestión Integral y Coprocesamiento de Residuos Sólidos.
