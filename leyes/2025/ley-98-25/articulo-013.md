@@ -1,0 +1,5 @@
+Artículo 13.- Modificación artículo 133. Se modifica el artículo 133 de la Ley núm. 22520, del 30 de septiembre de 2020, Ley General de Gestión Integral y Coprocesamiento de Residuos Sólidos, para que diga:
+
+- 18 -
+
+“Artículo 133.- Rellenos sanitarios compartidos. Solo se permitirá la construcción de un único y exclusivo relleno sanitario de residuos sólidos urbanos para tres o más municipios o distritos municipales que se agrupen y que sean de una misma región del país, mediante cualquier instrumento legal, no pudiendo reconocer ningún otro durante el plazo de duración de dichos acuerdos, no obstante, sean suscritos con la autoridad competente o de forma privada. Estos acuerdos conjuntos podrán abarcar territorios dentro y fuera de la provincia, municipio y distrito municipal donde se encuentre instalado el relleno sanitario de residuos sólidos urbanos, quedando obligadas las partes suscribientes a mantener el reconocimiento de dichos acuerdos para la disposición final durante toda su vigencia”.
