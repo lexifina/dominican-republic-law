@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al mayor general técnico de aviación Carlos Ramón Febrillet Rodríguez, FARD, para que pueda aceptar y usar la Medalla del Orden del Mérito de la Aeronáutica, en el grado de Gran Oficial, otorgada por el ministerio de Defensa del Comando Aeronáutico, a través de la Embajada de la República Federativa del Brasil, en Santo Domingo, República Dominicana.
