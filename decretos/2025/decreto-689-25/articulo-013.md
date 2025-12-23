@@ -1,0 +1,3 @@
+ARTÍCULO 13. Se autoriza al Ayuntamiento del municipio Comendador, provincia Elías Piña, a vender a Marlenny Nayelis Paulino Ubrí, titular de la cédula de identidad y electoral núm. 001-1796779-4, por la suma de un millón quinientos setenta y siete mil setecientos veinte pesos dominicanos con 00/100 (RD$1,577,720.00), el solar dentro de la manzana catastral núm. 32, solar núm. 1, D. C. núm. 01, con una extensión superficial de doscientos ochenta y nueve punto veintitrés metros cuadrados (289.23 m2), ubicado en el municipio Comendador, provincia Elías Piña, con los siguientes linderos:
+
+1. Al norte, Av. 27 de febrero. 2. Al sur, Tibildo Ogando. 3. Al este, Sra. Francia Lererbours. 4. Al oeste, Tibildo Ogando.
