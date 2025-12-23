@@ -1,0 +1,3 @@
+ARTÍCULO 18. Se autoriza al Ayuntamiento del municipio San Cristóbal, provincia San Cristóbal, a vender a Ana Porfiria Ramírez Alcántara, titular de la cédula de identidad y electoral núm. 002-0019019-7, por la suma un millón ochocientos tres mil seiscientos pesos dominicanos con 00/100 (RD$1,803,600.00), una porción de terreno con un área superficial de cuatrocientos cincuenta metros cuadrados (450.00 m2), ubicada dentro del solar núm. 1, D. C. núm. 01, manzana núm. 89, municipio y provincia San Cristóbal, con los siguientes linderos:
+
+1. Al norte, calle Francisco J. Peynado. 2. Al sur, solar núm. 02. 3. Al este, solar núm. 10. 4. Al oeste, canal cañada.
