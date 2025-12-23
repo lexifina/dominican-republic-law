@@ -1,0 +1,3 @@
+ARTÍCULO 14. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Rafael Leónidas Batista Florián y Rafael Danilo Batista Florián, titulares de las cédulas de identidad y electoral núms. 022-0020569-4 y 022-0002600-9, respectivamente, por la suma de quinientos trece mil novecientos noventa pesos dominicanos con 00/100 (RD$513,990.00), el solar que está dentro de la manzana catastral núm. 33, solar núm. 16, del distrito catastral núm. 01, con una extensión superficial de trescientos cuarenta y dos punto sesenta y seis metros cuadrados (342.66 m2), ubicado en el municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, solar núm. 1. 2. Al sur, solar núm. 15. 3. Al este, solar núm. 2. 4. Al oeste, calle Luis Felipe González.
