@@ -1,0 +1,3 @@
+ARTÍCULO 15. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Osvaldo Aquino Cabral Méndez, titular de la cédula de identidad y electoral núm. 022-0022593-2, por la suma de un millón ciento noventa y cuatro mil cuatrocientos treinta y cinco pesos dominicanos con 00/100 (RD$1,194,435.00), el solar que está dentro de la manzana catastral núm. 02, solar núm. 1, del distrito catastral núm. 01, con una extensión superficial de doscientos sesenta y cinco punto cuarenta y tres metros cuadrados (265.43 m2), ubicado en el municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, calle Alberto Perdomo. 2. Al sur, manzana núm. 02 (resto). 3. Al este, manzana núm. 02 (resto). 4. Al oeste, calle Taveras.

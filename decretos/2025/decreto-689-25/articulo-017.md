@@ -1,0 +1,3 @@
+ARTÍCULO 17. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Junior Francisco Santana Feliz, titular de la cédula de identidad y electoral núm. 225-0025119-8, por la suma de sesenta y siete mil ciento setenta y seis pesos dominicanos con 00/100 (RD$67,176.00), el solar que está dentro de la parcela catastral núm. 1528 (parte), del distrito catastral núm. 03, con una extensión superficial de ciento sesenta y siete punto noventa y cuatro metros cuadrados (167.94 m2), ubicado en el municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, Sra. Denia Peña Medina. 2. Al sur, Sr. Salvador Santana Medina. 3. Al este, calle Cristo Rey. 4. Al oeste, Sr. Salvador Santana Medina.
