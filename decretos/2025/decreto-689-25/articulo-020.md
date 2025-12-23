@@ -1,0 +1,3 @@
+ARTÍCULO 20. Envíese al Ayuntamiento del municipio de Santiago de los Caballeros, provincia Santiago, provincia Comendador, municipio Elías Piña, provincia Bahoruco, municipio Neiba, provincia y municipio San Cristóbal, a la Liga Municipal Dominicana (LMD), al registrador de títulos de Santiago y al Ministerio de Interior y Policía, para su conocimiento y ejecución. DADO en Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los dieciséis (16) días del mes de diciembre del año dos mil veinticinco (2025); año 183 de la Independencia y 162 de la Restauración.
+
+LUIS ABINADER
