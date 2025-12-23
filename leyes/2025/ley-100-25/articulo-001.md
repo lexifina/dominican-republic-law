@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto otorgar la aprobación congresual al Poder Ejecutivo, a través del Ministerio de Hacienda y Economía, para la emisión y colocación de valores de deuda pública.
