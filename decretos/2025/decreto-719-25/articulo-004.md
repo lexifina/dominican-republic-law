@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las empresas que se establezcan en el Parque de Zonas Francas CLIF l – CENTRO LOGÍSTICO Y PARQUE INDUSTRIAL ZONA FRANCA, una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación, se beneficiarán de los incentivos y exenciones contenidas en las leyes, decretos y reglamentos vigentes, y de aquellos que pudiesen decretarse en el futuro.
