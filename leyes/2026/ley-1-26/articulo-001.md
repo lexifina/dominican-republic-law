@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto establecer el marco legal del sistema de inteligencia del Estado, previsto en el artículo 261 de la Constitución de la República, así como crear la Dirección Nacional de Inteligencia (DNI) como órgano rector del sistema.

@@ -1,0 +1,1 @@
+Artículo 39.- Reglamento de aplicación. La Dirección Nacional de Inteligencia (DNI) en un plazo no mayor de noventa días, a partir de la entrada en vigencia, elaborará y propondrá al Poder Ejecutivo el reglamento de aplicación de la presente ley.
