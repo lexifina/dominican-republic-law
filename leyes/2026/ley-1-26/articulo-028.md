@@ -1,0 +1,1 @@
+Artículo 28.- Sanciones penales. Quien, no obstante, la autorización judicial de la autoridad competente, oculte datos o informaciones relativas a la seguridad nacional, requeridas por la Dirección Nacional de Inteligencia (DNI), sobre las cuales tenga conocimiento, será sancionado con prisión menor de dos a tres años y multa de nueve a quince salarios mínimos del sector público.
