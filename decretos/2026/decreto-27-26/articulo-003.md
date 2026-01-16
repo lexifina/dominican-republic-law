@@ -1,0 +1,1 @@
+ARTÍCULO 3. El parque de zonas francas LA RESERVA VAULT SERVICES AND FREE ZONE PARK funcionará en una (1) porción de terreno que totaliza un área de cuarenta y ocho mil ochocientos dieciséis punto ochenta y siete metros cuadrados (42,816.87 m²), ubicada en el municipio de Higüey, provincia La Altagracia, República Dominicana.
