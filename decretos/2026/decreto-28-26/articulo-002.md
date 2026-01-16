@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterados, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 38-23, del 13 de febrero de 2023, que no hayan sido modificadas por medio del presente decreto.
