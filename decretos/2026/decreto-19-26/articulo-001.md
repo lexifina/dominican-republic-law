@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el Decreto núm. 284-91, que aprueba los Reglamentos Técnicos para Estacionamiento Vehicular en Edificaciones, Instalaciones Eléctricas en EdificacionesParte I y para Proyectar sin Barreras Arquitectónicas, del 31 de julio de 1991.
