@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se autoriza a los órganos competentes a inscribir la declaratoria de utilidad pública y las servidumbres de paso, en los registros correspondientes, previa confirmación de cumplimiento de los procedimientos legalmente aplicables, a los fines de permitir la adecuada publicidad y oponibilidad de los derechos afectados.
