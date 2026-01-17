@@ -1,0 +1,1 @@
+Artículo 23.- Reglamento de aplicación. El presidente de la República debe dictar el reglamento de aplicación de esta ley en un plazo no mayor de ciento veinte días, a partir de su entrada en vigencia.
