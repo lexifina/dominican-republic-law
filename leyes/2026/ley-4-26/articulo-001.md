@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto impulsar el turismo ecológico y cultural, y el fomento a la conservación ambiental, mediante la declaratoria de la provincia Monseñor Nouel, como provincia ecoturística, en beneficio del desarrollo económico y social de sus habitantes, y la derogación de la Ley núm. 195-04, del 28 de julio de 2004.
