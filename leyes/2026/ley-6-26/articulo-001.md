@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto honrar la memoria de Fernando Antonio Arturo de Meriño y Ramírez, designando con su nombre un tramo de carretera entre el municipio Santo Domingo Norte, provincia Santo Domingo, y el municipio Yamasá, provincia Monte Plata.
