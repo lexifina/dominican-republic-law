@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de tarjas. Se ordena la colocación del nombre, en bronce, en la parte frontal del edificio que aloja el Palacio de Justicia del distrito judicial de Santiago Rodríguez y una tarja identificativa con los datos biográficos del señor César Octavio SaintHilaire Cabrera.
