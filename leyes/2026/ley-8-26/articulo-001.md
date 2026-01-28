@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar a la señora Leopoldina Taveras Martínez, designando con su nombre el tramo carretero comprendido entre el kilómetro 7 de la carretera que conecta El Seibo-Hato Mayor, pasando por Candelaria Magarín hasta Bejucal.
