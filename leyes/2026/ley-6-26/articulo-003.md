@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Fernando Antonio Arturo de Meriño y Ramírez el tramo de carretera que va desde el término norte de la avenida Hermanas Mirabal, en el municipio Santo Domingo Norte, provincia Santo Domingo, hasta el puente sobre el río Yamasá, municipio del mismo nombre, provincia Monte Plata.
