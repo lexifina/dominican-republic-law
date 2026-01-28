@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de César Octavio Saint-Hilaire Cabrera el Palacio de Justicia del distrito judicial de Santiago Rodríguez, ubicado en la ciudad San Ignacio de Sabaneta, provincia Santiago Rodríguez.
