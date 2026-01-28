@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se instruye al Comité Gestor para que realice las gestiones necesarias a fin de constituir una Asociación sin Fines de Lucro, conforme a la Ley núm. 122-05, sobre Regulación y Fomento de las Asociaciones sin Fines de Lucro, que asuma la administración y manejo de los recursos destinados al Jardín Botánico de San Juan de la Maguana.
