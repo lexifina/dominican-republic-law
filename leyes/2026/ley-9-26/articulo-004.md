@@ -1,0 +1,1 @@
+Artículo 4.- Colocación de nombre y tarja. Se ordena la colocación en bronce del nombre del Padre Joaquín Soler Corominas en el estadio de fútbol del municipio Jarabacoa, perteneciente a la provincia La Vega y una tarja identificativa con sus datos biográficos.
