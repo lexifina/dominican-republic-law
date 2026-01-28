@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre de Leopoldina Taveras Martínez, el tramo comprendido entre el kilómetro 7 de la carretera que conecta El Seibo-Hato Mayor, pasando por Candelaria Magarín hasta Bejucal.
