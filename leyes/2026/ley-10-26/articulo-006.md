@@ -1,0 +1,1 @@
+Artículo 6.- Presupuesto. Los recursos económicos para la realización de actividades relativas al “Día Nacional de la Mujer Médica Dominicana”, su promoción y celebración se harán con cargo al presupuesto del Ministerio de Salud Pública y Asistencia Social, a partir de lo asignado en la ley de presupuesto general del Estado.
