@@ -1,0 +1,1 @@
+Artículo 5.- Colocación de tarja. El Ministerio de Obras Públicas y Comunicaciones (MOPC) colocará una tarja con los datos biográficos del señor Fernando Antonio Arturo de Meriño y Ramírez en la cabeza del puente sobre el río Yamasá.
