@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria del señor César Octavio Saint-Hilaire Cabrera, designando con su nombre el edificio del Palacio de Justicia del distrito judicial de Santiago Rodríguez, ubicado en la ciudad San Ignacio de Sabaneta, provincia Santiago Rodríguez.
