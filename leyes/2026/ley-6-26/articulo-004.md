@@ -1,0 +1,1 @@
+Artículo 4.- Señalización. El Ministerio de Obras Públicas y Comunicaciones (MOPC) colocará las señalizaciones correspondientes en el tramo de carretera Fernando Antonio Arturo de Meriño y Ramírez según dispone el artículo 3 de esta ley.
