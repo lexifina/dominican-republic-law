@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto honrar la memoria de la doctora Evangelina Rodríguez Perozo, declarando el día 10 de noviembre de cada año como “Día Nacional de la Mujer Médica Dominicana”.
