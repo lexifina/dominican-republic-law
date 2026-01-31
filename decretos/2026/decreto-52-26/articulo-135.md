@@ -1,0 +1,1 @@
+Artículo 135.- Apertura de la oferta técnica, subsanación, aclaración, evaluación y aprobación de informes en procedimiento de subasta inversa. Para la apertura, subsanación, aclaración, evaluación y aprobación de informes sobre la oferta técnica en procedimiento de subasta inversa, aplican las reglas generales previstas en la Ley núm. 47-25 y este reglamento.

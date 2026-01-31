@@ -1,0 +1,1 @@
+Artículo 154.- Aplicación de reglas de los procedimientos ordinarios de selección. En todo lo no previsto en las reglas particulares que regulan las modalidades de excepción, aplican las reglas de los procedimientos ordinarios de selección.
