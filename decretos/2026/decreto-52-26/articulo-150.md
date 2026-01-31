@@ -1,0 +1,1 @@
+Artículo 150.- Competencia. El Comité de Contrataciones Públicas constituido en cada institución contratante es el órgano competente para la organización, gestión y ejecución de las modalidades de excepción a los procedimientos ordinarios de selección previstas en la Ley núm. 47-25.
