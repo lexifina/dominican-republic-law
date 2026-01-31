@@ -1,0 +1,3 @@
+Artículo 235.- Régimen jurídico aplicable a los recursos administrativos. El régimen especial de recursos administrativos previsto en la Ley núm. 47-25 es aplicable para la revisión de las actuaciones administrativas producidas en ocasión de los procedimientos de selección de proveedores.
+
+Párrafo. Para el caso de las actuaciones administrativas producidas por la institución contratante en ocasión de la ejecución de un contrato, es aplicable el régimen común de recursos administrativos previsto en la normativa sobre los Derechos de las Personas en sus Relaciones con la Administración y Procedimiento Administrativo.
