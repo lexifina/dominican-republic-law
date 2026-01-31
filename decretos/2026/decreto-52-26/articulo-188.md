@@ -1,0 +1,1 @@
+Artículo 188.- Monitoreo del desempeño. En el monitoreo del desempeño contractual debe evaluarse el cumplimiento de plazos, la calidad de las entregas, la atención de observaciones, la seguridad laboral (en obras), la solvencia técnica durante la ejecución y el cumplimiento de las obligaciones laborales y fiscales del contratista.

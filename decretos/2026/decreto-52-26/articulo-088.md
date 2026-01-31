@@ -1,0 +1,1 @@
+Artículo 88.- Designación de peritos. En todo procedimiento de contratación pública la institución contratante obligatoriamente debe designar los peritos responsables de participar en la elaboración de las especificaciones técnicas, la evaluación de las propuestas y demás funciones que se les asignen conforme a la naturaleza del proceso.
