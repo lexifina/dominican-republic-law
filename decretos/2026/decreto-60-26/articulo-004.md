@@ -1,0 +1,1 @@
+ARTÍCULO 4. Adscripción. La sociedad comercial Empresa Metropolitana de Transporte (EMT), S. A., estará adscrita al Ministerio de Obras Públicas y Comunicaciones, de conformidad con lo dispuesto en la Ley núm. 247-12, Orgánica de la Administración Pública y su Reglamento de Aplicación.
