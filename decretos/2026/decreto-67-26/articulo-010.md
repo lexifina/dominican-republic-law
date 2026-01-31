@@ -1,0 +1,1 @@
+ARTÍCULO 10. Dependencia funcional y adscripción administrativa. La Comisión objeto del presente decreto dependerá funcionalmente del presidente de la República y estará adscrita administrativamente al Ministerio de la Presidencia, conforme a lo dispuesto en el artículo 36 de la Ley núm. 247-12, Orgánica de la Administración Pública.
