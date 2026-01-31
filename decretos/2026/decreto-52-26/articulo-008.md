@@ -1,0 +1,3 @@
+Artículo 8.- Documentos estandarizados. En el marco de la técnica de centralización de las políticas y normas del Sistema Nacional de Contrataciones Públicas, la Dirección General de Contrataciones Públicas debe emitir modelos de pliegos de condiciones, formularios y demás documentos estandarizados de uso obligatorio para las instituciones contratantes y los proveedores. Estos instrumentos tienen por finalidad garantizar la homogeneidad, la trazabilidad y la suficiencia técnica de las actuaciones que integran los expedientes en los procedimientos de selección.
+
+CAPÍTULO II DIRECCIÓN GENERAL DE CONTRATACIONES PÚBLICAS

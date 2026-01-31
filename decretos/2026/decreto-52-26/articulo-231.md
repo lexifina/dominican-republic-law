@@ -1,0 +1,3 @@
+Artículo 231.- Planes anuales de contrataciones municipales. El Plan Anual de Contrataciones Municipales debe ser elaborado por el Comité de Contrataciones Públicas del gobierno local correspondiente, con base en el presupuesto aprobado y en las necesidades identificadas en el Plan Municipal de Desarrollo y en el Plan Local de Inversiones.
+
+Párrafo. El Plan Anual de Contrataciones Municipales debe publicarse y gestionarse en el Sistema Electrónico de Contrataciones Públicas y en los portales institucionales de los gobiernos locales. Toda contratación debe constar en dichos planes y ser consistente con las apropiaciones presupuestarias aprobadas. El plan puede ser modificado para incorporar contrataciones adicionales debidamente justificadas.
