@@ -1,0 +1,1 @@
+Artículo 10.- Ámbito territorial y sede. La Dirección General de Contrataciones Públicas ejerce sus funciones en todo el territorio nacional. Su domicilio principal se encuentra en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, pudiendo establecer oficinas o dependencias en cualesquiera otros lugares del territorio nacional.
