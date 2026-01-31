@@ -1,0 +1,1 @@
+Artículo 149.- Aplicación estricta y prohibición de interpretación extensiva. Las modalidades de excepción a los procedimientos ordinarios de selección previstas en la Ley núm. 47-25 solo pueden aplicarse en los casos y supuestos taxativamente establecidos, los cuales deben ser entendidos de manera estricta y nunca por analogía o interpretación extensiva.
