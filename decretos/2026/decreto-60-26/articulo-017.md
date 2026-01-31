@@ -1,0 +1,1 @@
+ARTÍCULO 17. Atribuciones de los órganos de administración y supervisión. Los órganos de administración y supervisión de la sociedad comercial Empresa Metropolitana de Transporte (EMT), S. A., tendrán las atribuciones conferidas a los mismos por la ley y, en la medida en que esta última lo permita, por los estatutos sociales y los reglamentos internos.
