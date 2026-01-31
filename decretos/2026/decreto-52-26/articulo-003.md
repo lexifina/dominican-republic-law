@@ -1,0 +1,1 @@
+Artículo 3.- Exclusiones. Se excluyen del ámbito de aplicación de este reglamento los procedimientos de contratación indicados en el artículo 3 de la Ley núm. 47-25, así como aquellos otros para los cuales la ley haya reservado expresamente una reglamentación especial .

@@ -1,0 +1,3 @@
+Artículo 244.- Actuaciones objeto de investigación. Sin perjuicio de las posibles infracciones administrativas que justifiquen la apertura de un procedimiento administrativo sancionador, las actuaciones objeto de investigación por parte de la Dirección General de Contrataciones Públicas son aquellas producidas en el marco del procedimiento de selección de proveedores.
+
+Párrafo. Lo establecido en este artículo no impide que, como consecuencia de una decisión adoptada respecto de las actuaciones objeto de investigación, se generen efectos sobre el contrato y sobre las condiciones propias de su ejecución.
