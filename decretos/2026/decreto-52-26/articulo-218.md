@@ -1,0 +1,1 @@
+Artículo 218.- Resarcimiento integral. La ejecución de las garantías o la iniciación de las acciones destinadas a obtener el cobro de estas, tienen lugar sin perjuicio de las acciones judiciales que se ejerzan para obtener el resarcimiento integral de los daños que los incumplimientos de los oferentes o adjudicatarios hubieran ocasionado.
