@@ -1,0 +1,1 @@
+Artículo 209.- Garantía de buen uso del anticipo. La garantía de buen uso de anticipo es la constituida a favor de la institución contratante por el oferente que ha sido adjudicado, y tiene la finalidad de asegurar el uso correcto del monto entregado como adelanto de pago para la buena ejecución del contrato.
