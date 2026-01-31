@@ -1,0 +1,5 @@
+Artículo 39.- Comisiones de Veeduría Ciudadana. De conformidad con lo establecido en la Ley núm. 47-25, pueden establecerse Comisiones de Veeduría Ciudadana para el ejercicio del control social en instituciones contratantes o en agregados de instituciones contratantes. Estas comisiones pueden constituirse de manera voluntaria mediante comunicación escrita a la institución contratante, acompañada de la identificación de sus miembros y del coordinador designado, sin perjuicio del cumplimiento de los requisitos mínimos establecidos en la Ley núm. 47-25 y en el presente reglamento.
+
+Párrafo I. Las Comisiones de Veeduría Ciudadana deben integrarse con un mínimo de tres (3) miembros, y uno de ellos debe fungir como coordinador.
+
+Párrafo II. Son independientes y autónomas, por lo que sus integrantes no tienen relación de dependencia con ninguna institución del Estado. Tienen carácter cívico, voluntario, proactivo y ad honórem, y están orientadas por los principios de autonomía, responsabilidad, moralidad, buena fe, objetividad, transparencia, probidad y reserva.

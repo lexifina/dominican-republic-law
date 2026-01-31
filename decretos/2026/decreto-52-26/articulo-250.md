@@ -1,0 +1,1 @@
+Artículo 250.- Derogación del Reglamento núm. 416-23. A partir de la entrada en vigencia de este reglamento, queda derogado el Reglamento de Aplicación de la Ley núm. 340-06, sobre Compras y Contrataciones de Bienes, Servicios y Obras, y sus modificaciones, establecido mediante el Decreto núm. 416-23.

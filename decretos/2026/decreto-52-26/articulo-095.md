@@ -1,0 +1,1 @@
+Artículo 95.- Compromiso ético. Previo al inicio de sus funciones, los peritos deben suscribir el documento de compromiso ético, estandarizado según los lineamientos de la Dirección General de Contrataciones Públicas, mediante el cual se comprometen a no incurrir en alguna de las prácticas prohibidas previstas en dicho documento.

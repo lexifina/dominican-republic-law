@@ -1,0 +1,1 @@
+Artículo 104.- Propuestas de oferentes consideradas irrecibibles. Cuando, de conformidad con lo dispuesto en el párrafo II del artículo 105 de la Ley núm. 4725, una propuesta se considere irrecibible por haber sido presentada fuera del plazo fijado para su recepción, dicha situación debe hacerse constar mediante acto administrativo.
