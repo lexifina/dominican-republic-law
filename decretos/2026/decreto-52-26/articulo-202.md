@@ -1,0 +1,1 @@
+Artículo 202.- Monto de la garantía de mantenimiento y seriedad de la oferta. El monto de la garantía de mantenimiento y seriedad de la oferta es de un uno por ciento (1 %) del monto de la oferta presentada. Esta es de cumplimiento obligatorio y debe incluirse dentro del sobre que contiene la oferta económica o “Sobre B”.

@@ -1,0 +1,3 @@
+Artículo 207.- Monto de la garantía de fiel cumplimiento. El monto de la garantía de fiel cumplimiento del contrato, orden de compra u orden de servicio debe ser equivalente al cuatro por ciento (4 %) del monto de la adjudicación. Si con posterioridad a la firma del contrato se genera una modificación, el adjudicatario debe ajustar la garantía para que esta sea proporcional al nuevo monto establecido.
+
+Párrafo. Para las micro, pequeñas y medianas empresas (MIPYMES), el monto de la garantía de fiel cumplimiento es equivalente al uno por ciento (1 %) del monto de la adjudicación. En caso de modificación posterior del monto contractual, la garantía debe ajustarse conforme a lo previsto en este artículo.
