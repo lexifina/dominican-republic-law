@@ -1,0 +1,1 @@
+ARTÍCULO 11. Naturaleza de las actuaciones. Las opiniones, informes, conclusiones y recomendaciones emitidas por la Comisión objeto del presente decreto tendrán carácter consultivo y no vinculante, sin perjuicio de las decisiones que, en el ejercicio de sus atribuciones constitucionales y legales, corresponda adoptar al Poder Ejecutivo.
