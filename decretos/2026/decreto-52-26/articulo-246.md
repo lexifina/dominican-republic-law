@@ -1,0 +1,3 @@
+Artículo 246.- Medidas cautelares anticipadas. De conformidad con lo previsto en el artículo 217 de la Ley núm. 47-25, la Dirección General de Contrataciones Públicas puede acordar las medidas cautelares que considere necesarias con carácter previo al inicio de un procedimiento de investigación, sin necesidad de requerir la intervención de las partes involucradas.
+
+Párrafo. En caso de extrema urgencia, la adopción de una medida cautelar anticipada previa al inicio del procedimiento de investigación puede realizarse mediante decisión motivada. De ser confirmada al momento de acordarse formalmente el inicio del procedimiento, dicha decisión debe ratificarse y mantenerse debidamente motivada.
