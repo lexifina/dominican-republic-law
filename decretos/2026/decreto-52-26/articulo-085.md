@@ -1,0 +1,3 @@
+Artículo 85.- Estudios previos. Los estudios previos que sean desarrollados como parte de la planificación contractual de cada institución deben elaborarse por escrito, con la firma de los responsables técnicos, financieros y jurídicos de la institución, y deben formar parte integral del expediente administrativo del procedimiento de contratación. Deben contener, como mínimo, los aspectos establecidos en el artículo 87 de la Ley núm. 47-25.
+
+Párrafo. Cuando se produzcan variaciones sustanciales en las condiciones del mercado, del presupuesto o del objeto contractual, los estudios previos deben ser actualizados antes de la publicación del procedimiento.
