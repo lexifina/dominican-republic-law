@@ -1,0 +1,1 @@
+ARTÍCULO 16. Atribuciones de los órganos de administración y supervisión. Los órganos de administración y supervisión de la sociedad comercial Empresa de Transmisión Eléctrica Dominicana (ETED), S. A., tendrán las atribuciones conferidas a los mismos por la ley y, en la medida en que esta última lo permita, por los estatutos sociales y los reglamentos internos.
