@@ -1,0 +1,1 @@
+Artículo 213.- Monto de la garantía contra vicios ocultos. La presentación de la garantía contra vicios ocultos es obligatoria y es constituida por un monto equivalente al diez por ciento (10 %) del costo total al que hayan ascendido todos los trabajos realizados al concluir la obra.

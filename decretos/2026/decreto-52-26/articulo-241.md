@@ -1,0 +1,1 @@
+Artículo 241.- Alcance de la medida cautelar accesoria al recurso administrativo. Las medidas cautelares decididas por la Dirección General de Contrataciones Públicas pueden suspender los efectos de los actos del procedimiento de contratación pública, incluyendo el acto de adjudicación de un contrato o la ejecución de un contrato ya adjudicado.

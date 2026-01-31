@@ -1,0 +1,5 @@
+Artículo 193.- Ruptura del equilibrio económico y financiero. La ruptura del equilibrio económico y financiero se origina como consecuencia de acontecimientos posteriores a la suscripción del contrato, que generan un desbalance económico y financiero en su ejecución en perjuicio del proveedor o de la institución contratante, siempre que se origine por razones no imputables a la parte que reclama la afectación y que estas razones no hayan sido previsibles.
+
+Párrafo I. Siempre que la ruptura del equilibrio económico y financiero se relacione con riesgos que el proveedor no tiene la obligación legal de soportar, debe procederse de conformidad con las disposiciones relativas a los derechos de los proveedores y la correspondiente modificación del contrato, para restablecer el equilibrio económico y financiero.
+
+Párrafo II. De igual manera, las instituciones contratantes deben proteger el interés público cuando la ruptura del equilibrio económico responda a causas ajenas a las partes y el desequilibrio sea en perjuicio del Estado.

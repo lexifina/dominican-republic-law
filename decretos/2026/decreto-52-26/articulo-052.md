@@ -1,0 +1,1 @@
+Artículo 52.- Rectoría en la estandarización y homologación. La Dirección General de Contrataciones Públicas ejerce la rectoría normativa y metodológica en materia de estandarización y homologación, conforme a la técnica de centralización de políticas y normas prevista en el artículo 6 de la Ley núm. 47-25.
