@@ -1,0 +1,5 @@
+Artículo 5.- Organización del sistema. De conformidad con lo establecido en la Ley núm. 47-25, el Sistema Nacional de Contrataciones Públicas se organiza en función de la técnica de centralización de las políticas y normas, así como de la técnica de descentralización de la gestión operativa.
+
+1. Centralización de las políticas y las normas. Corresponde a la Dirección General de Contrataciones Públicas establecer las regulaciones complementarias — incluyendo políticas, manuales de procedimientos, modelos de pliegos y documentos estandarizados— las cuales son de uso obligatorio para todas las instituciones sujetas al ámbito de aplicación de la Ley núm. 47-25, salvo las excepciones previstas en el artículo 3 de dicha ley.
+
+2. Descentralización de la gestión operativa. Corresponde a las instituciones contratantes ejecutar los procedimientos de contratación desde su planificación, incluyendo las etapas precontractuales, contractuales y postcontractuales, de conformidad con lo dispuesto en la Ley núm. 47-25.

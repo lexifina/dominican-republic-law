@@ -1,0 +1,1 @@
+Artículo 187.- Validación de facturas. Las facturas deben validarse conforme al cronograma contractual, cubicaciones, entregas y especificaciones técnicas. Los responsables deben certificar que las cantidades facturadas correspondan a lo efectivamente ejecutado.

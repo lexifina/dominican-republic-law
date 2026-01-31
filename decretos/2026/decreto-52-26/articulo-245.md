@@ -1,0 +1,1 @@
+Artículo 245.- Denuncia notoriamente infundada. Cuando una denuncia no cumpla con los elementos mínimos previstos en el artículo 215 de la Ley núm. 47-25, la Dirección General de Contrataciones Públicas puede considerarla notoriamente infundada y disponer su archivo sin mayor trámite.
