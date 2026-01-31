@@ -1,0 +1,1 @@
+ARTÍCULO 15. Vigencia y caducidad. La Comisión tendrá carácter temporal y se extinguirá automáticamente una vez cumplida la misión para la cual fue creada, lo que se entenderá verificado con la presentación del informe final al presidente de la República, sin necesidad de acto administrativo adicional.
