@@ -1,0 +1,1 @@
+Artículo 225.- Anticipo de pago a MIPYMES. El desembolso del pago realizado a una MIPYME por concepto de anticipo debe ser registrado obligatoriamente en el Sistema Electrónico de Contrataciones Públicas, así como la constancia de su aplicación en la ejecución contractual.
