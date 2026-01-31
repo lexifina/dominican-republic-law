@@ -1,0 +1,1 @@
+Artículo 186.- Retiro de los bienes. El proveedor está obligado a retirar los bienes rechazados dentro del plazo que fije la institución contratante, el cual no puede ser inferior a cinco (5) días hábiles y puede ampliarse según el lugar y la naturaleza de los bienes. El plazo otorgado inicia a partir de los cinco (5) días hábiles siguientes a la notificación del rechazo.
