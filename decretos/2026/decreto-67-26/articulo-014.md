@@ -1,0 +1,1 @@
+ARTÍCULO 14. Presentación de informes. La Comisión rendirá informes trimestrales al presidente de la República, por conducto del Ministerio de la Presidencia, sobre el estado de avance de las medidas concertadas, los obstáculos identificados y las recomendaciones formuladas, así como cualquier otro informe que le sea requerido.
