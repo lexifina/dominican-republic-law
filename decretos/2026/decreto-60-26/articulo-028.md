@@ -1,0 +1,9 @@
+ARTÍCULO 28. Comisión Especial de Reforma del Transporte Público Masivo. Se crea la Comisión Especial de Coordinación y Seguimiento de la Reforma del Transporte Público Masivo, como un órgano de carácter temporal y de asesoría, destinado a coordinar, dar seguimiento y supervisar de manera integral la ejecución del presente decreto.
+
+PÁRRAFO I. La Comisión tendrá carácter temporal, y ejercerá sus funciones durante todo el período de implementación del presente decreto, hasta la culminación efectiva de los compromisos, condiciones y plazos establecidos. Una vez cumplida la misión para la cual fue creada, lo que se entenderá verificado con el cumplimiento de lo descrito en el artículo 22, párrafo III del presente decreto, esta Comisión será disuelta, lo que se hará constar mediante el decreto del presidente de la República al que se refiere dicho artículo.
+
+PÁRRAFO II. La Comisión no ejercerá funciones operativas ni contará con estructura administrativa propia. Su funcionamiento se apoyará técnica, administrativa y operativamente en los ministerios y entidades que la integran, sin asignación presupuestaria específica. No obstante, las entidades que componen dicha Comisión estarán obligadas a prestar la colaboración institucional necesaria para el cumplimiento de sus funciones, incluyendo el suministro oportuno de información, documentación y reportes de avance.
+
+PÁRRAFO III. La Comisión objeto del presente decreto dependerá funcionalmente del presidente de la República y estará adscrita administrativamente al Ministerio de la Presidencia, conforme a lo dispuesto en el artículo 36 de la Ley núm. 247-12, Orgánica de la Administración Pública.
+
+PÁRRAFO IV. Las opiniones, informes, conclusiones y recomendaciones emitidas por la Comisión objeto del presente decreto tendrán carácter consultivo y no vinculante, sin perjuicio de las decisiones que, en el ejercicio de sus atribuciones constitucionales y legales, corresponda adoptar al Poder Ejecutivo.
