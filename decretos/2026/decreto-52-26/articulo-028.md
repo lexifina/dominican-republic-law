@@ -1,0 +1,5 @@
+Artículo 28.- Monitoreo tecnológico y Sistema de Alerta Preventiva y Reactiva (SAPR). La información del Sistema Electrónico de Contrataciones Públicas debe ser utilizada para medir la eficiencia y eficacia de la gestión de las compras y contrataciones por parte de las instituciones contratantes. A tales fines, la Dirección General de Contrataciones Públicas formaliza y opera el Sistema de Alerta Preventiva y Reactiva (SAPR), el cual recolecta, analiza e interpreta la totalidad de los datos generados en el Sistema Electrónico de Contrataciones Públicas.
+
+Párrafo. Las notificaciones generadas por el Sistema de Alerta Preventiva y Reactiva (SAPR) deben ser remitidas automáticamente a las Unidades Operativas de Contrataciones Públicas y servirán como insumo fundamental para el proceso de debida diligencia. La alerta de dicho sistema no constituye una sanción en sí misma ni justifica la descalificación automática de un proveedor; no obstante, su recepción obliga a la institución contratante a verificar el indicio y a agotar la debida diligencia antes de continuar con el procedimiento.
+
+Sección II Unidades de Cumplimiento Regulatorio

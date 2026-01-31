@@ -1,0 +1,3 @@
+Artículo 58.- Perfil del contratante. El perfil del contratante es el espacio oficial donde cada institución contratante publica toda la información relevante sobre sus procesos de contratación, desde la planificación hasta la adjudicación y la ejecución.
+
+Párrafo. De conformidad con lo establecido en la Ley núm. 47-25, este espacio debe estar integrado en el portal institucional de cada institución contratante, con la finalidad de garantizar que cualquier ciudadano, proveedor u órgano de control pueda acceder a los datos, documentos y decisiones vinculadas con las contrataciones de la institución correspondiente.
