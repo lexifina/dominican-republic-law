@@ -1,0 +1,3 @@
+ARTÍCULO 9. Creación de comisión. Se crea la Comisión de Veeduría y Seguimiento de las Medidas Concertadas en el Marco del Diálogo sobre la Crisis Haitiana y sus Implicaciones para la República Dominicana, como un órgano de carácter temporal y de asesoría, destinado a la veeduría y seguimiento de las medidas concertadas en el marco del referido diálogo nacional, adoptado en el seno del Consejo Económico y Social (CES), y el Documento Integrado de Acuerdos suscrito en fecha 2 de septiembre de 2025.
+
+PÁRRAFO. La Comisión no ejercerá funciones operativas ni contará con estructura administrativa propia. Su funcionamiento se apoyará técnica, administrativa y operativamente en los ministerios y entidades que la integran, sin asignación presupuestaria específica.
