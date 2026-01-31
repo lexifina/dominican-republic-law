@@ -1,0 +1,1 @@
+Artículo 72.- Calificación para contratar. Las condiciones específicas para determinar que un oferente se encuentra calificado para asumir las prestaciones contractuales procuradas por una institución contratante deben estar establecidas en el pliego de condiciones correspondiente, atendiendo a las condiciones generales previstas en el artículo 37 de la Ley núm. 47-25.
