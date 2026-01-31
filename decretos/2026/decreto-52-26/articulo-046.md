@@ -1,0 +1,9 @@
+Artículo 46.- Naturaleza y alcance del Sistema Electrónico de Contrataciones Públicas. El Sistema Electrónico de Contrataciones Públicas constituye la plataforma tecnológica oficial y única para la gestión integral de los procedimientos de contratación pública, desde la planificación hasta el pago y la liquidación de los contratos, conforme a los principios de transparencia, eficiencia, trazabilidad, participación y control ciudadano establecidos en la Ley núm. 47-25.
+
+Párrafo I. El uso del Sistema Electrónico de Contrataciones Públicas es obligatorio para todas las instituciones contratantes sujetas al ámbito de aplicación de la ley, así como para los oferentes, proveedores y contratistas del Estado.
+
+Párrafo II. Los procedimientos de contratación realizados por instituciones incorporadas al Sistema Electrónico de Contrataciones Públicas que no utilicen dicho sistema son susceptibles de ser declarados nulos cuando el incumplimiento afecte los principios de publicidad, transparencia e igualdad previstos en la Ley núm. 47-25, salvo que concurra alguna de las situaciones excepcionales previstas en el párrafo del artículo 182 de la ley.
+
+Párrafo III. Cuando la omisión en el uso del sistema sea atribuible a una acción u omisión injustificada de los funcionarios o servidores responsables, debe promoverse el procedimiento disciplinario correspondiente, conforme al régimen establecido en la Ley núm. 47-25 y a la normativa de función pública.
+
+Párrafo IV. La Dirección General de Contrataciones Públicas es responsable de la administración, mantenimiento, interoperabilidad y actualización tecnológica del sistema, garantizando la seguridad de la información y la continuidad del servicio, de conformidad con los estándares nacionales e internacionales de gobierno digital y seguridad informática.
