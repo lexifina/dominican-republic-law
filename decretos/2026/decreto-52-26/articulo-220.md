@@ -1,0 +1,3 @@
+Artículo 220.- Contratación pública estratégica. La contratación pública estratégica es una figura que trasciende la función tradicional de la contratación pública como simple vía para la satisfacción de las necesidades de bienes y servicios del sector público, poniendo el poder de la contratación pública al servicio de otras políticas públicas consideradas estratégicas.
+
+Párrafo. La contratación pública estratégica puede expresarse bajo la concepción de contratación pública sostenible o sustentable, la cual implica la adopción de criterios económicos, sociales y ambientales como condición para las contrataciones públicas.
