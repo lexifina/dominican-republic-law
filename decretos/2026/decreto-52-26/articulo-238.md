@@ -1,0 +1,3 @@
+Artículo 238.- Alcance de la decisión del recurso jerárquico impropio. La Dirección General de Contrataciones Públicas, en el marco del recurso jerárquico impropio, debe conocer los alegatos planteados por las partes sujetas a su control de legalidad y verificar el respeto al principio de juridicidad en el procedimiento de contratación, pudiendo anular total o parcialmente, o revocar, la decisión de la administración, si se determina que esta ha incurrido en actuaciones contrarias a la normativa vigente.
+
+Párrafo. La Dirección General de Contrataciones Públicas no puede abocarse a conocer y evaluar ofertas, ni ordenar la adjudicación a un determinado proveedor, como consecuencia de la decisión de un recurso jerárquico impropio.
