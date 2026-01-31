@@ -1,0 +1,3 @@
+ARTÍCULO 15. Vicepresidencia Ejecutiva. La Vicepresidencia Ejecutiva obedecerá a las disposiciones de los artículos 25 y siguientes de la Ley núm. 479-08. Será la autoridad ejecutiva y de administración, bajo la dirección estratégica y supervisión del Consejo de Administración. Sus funciones, obligaciones, responsabilidades y organización, así como las del vicepresidente ejecutivo, serán establecidas en los estatutos sociales y los reglamentos internos. Estará dirigida por un vicepresidente ejecutivo, que será designado por la Asamblea General de Accionistas, a indicación del presidente de la República.
+
+PÁRRAFO. El vicepresidente ejecutivo participará en las reuniones del Consejo de Administración con voz, no tendrá capacidad de voto en las deliberaciones del mismo.
