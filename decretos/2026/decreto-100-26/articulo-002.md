@@ -1,0 +1,1 @@
+ARTÍCULO 2. Para acogerse a lo dispuesto en el presente decreto, las empresas importadoras y los polígonos de tiro beneficiarios deberán contar con las licencias, registros y autorizaciones correspondientes, de conformidad con la Ley núm. 631-16.
