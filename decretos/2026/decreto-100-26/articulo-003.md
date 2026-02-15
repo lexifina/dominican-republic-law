@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye al Ministerio de Interior y Policía para que, mediante resolución, establezca las cantidades máximas, los tipos y demás características técnicas de las escopetas, sus municiones y accesorios que podrán ser importados al amparo del presente decreto, así como los mecanismos de supervisión y control aplicables.
