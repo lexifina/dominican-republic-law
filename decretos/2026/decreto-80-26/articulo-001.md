@@ -1,0 +1,7 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Ángel de la Rosa Pacheco, por motivo de los cargos que se le imputan mediante la acusación formal en el caso núm. 3:25-CR-118 (KAD)(RMS) (también conocido como caso núm. 3:25-cr-00118-KAD)(RMS) (también conocido como caso núm. 3:25-cr00118-KAD), presentado el 8 de julio del de 2025 en el Tribunal de Distrito de los Estados Unidos para el Distrito de Connecticut, los cuales son los siguientes:
+
+Cargo uno: Asociación delictuosa para distribuir y poseer con intención de distribuir sustancias controladas, concretamente, 400 gramos o más de una mezcla o sustancia que contiene una cantidad detectable de N-fenil-N-[1-(2-feniletil)-4 piperidinil] propanamida (fentanilo) y una mezcla y sustancia que contiene una cantidad detectable de metanfetamina, sus sales, isómeros y sales de sus isómeros, en violación del Título 21, Código de los Estados Unidos, sección 846, 841 (a) (1), 841 (b) (1) (A)(vi) y 841 (b) (1) (C).
+
+Cargo dos: Asociación delictuosa para traficar con armas de fuego, en violación del Título 18, Código de los Estados Unidos, secciones 933 (a) (3), 933 (b), 932 (a), 933 (a) (1) y 933 (a) (2).
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que la parte requirente cumplirá con la garantía establecida en el artículo 6 del Tratado de Extradición suscrito entre el Gobierno de la República Dominicana y el Gobierno de los Estados Unidos de América, aprobado mediante la Resolución núm. 507-16, del 10 de junio de 2016.
