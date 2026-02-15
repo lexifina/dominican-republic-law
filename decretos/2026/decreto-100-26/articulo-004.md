@@ -1,0 +1,1 @@
+ARTÍCULO 4. Vencido el plazo establecido en el artículo 1 del presente decreto, quedará restablecida la prohibición de importación de escopetas, sus municiones y accesorios para los fines indicados, salvo que el Poder Ejecutivo disponga lo contrario, de conformidad con la ley.
