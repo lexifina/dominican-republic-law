@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se instruye a los entes y órganos de la Administración Pública a priorizar, en el marco de sus respectivas competencias, los procedimientos y actuaciones administrativas vinculadas a lo dispuesto en el presente decreto.
