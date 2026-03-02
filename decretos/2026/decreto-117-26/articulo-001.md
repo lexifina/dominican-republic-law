@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la Comisión para la Conmemoración del Centenario del Natalicio de Minerva Mirabal, cuyo objeto será preparar, organizar y coordinar los actos y actividades tendentes a dimensionar la figura de Minerva Mirabal en sus facetas política e intelectual y a honrar la vida y legado de la heroína.
