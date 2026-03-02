@@ -1,0 +1,1 @@
+ARTÍCULO 1. Declaratoria de prioridad nacional. Se declara de alta prioridad nacional la instalación de puertos espaciales en la República Dominicana como infraestructuras estratégicas para el impulso de la industria aeroespacial y el fortalecimiento de la competitividad nacional, especialmente en el municipio Oviedo en Pedernales.
