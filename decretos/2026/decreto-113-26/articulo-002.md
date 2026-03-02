@@ -1,0 +1,3 @@
+ARTÍCULO 2. Se instruye al Gabinete de Innovación y Desarrollo Digital a crear una mesa de trabajo, presidida por el ministro de la Presidencia y coordinada por el viceministro de Ejecución de Proyectos Presidenciales del Ministerio de la Presidencia, con el objetivo de dar seguimiento al proceso para el establecimiento de puertos de intercambio digital e instalación de los sistemas de cables submarinos y a las solicitudes de permisos y no objeciones necesarias presentadas ante los órganos competentes para el cumplimiento de este objetivo.
+
+PÁRRAFO. La mesa de trabajo podrá integrar instituciones y organismos que no formen parte del Gabinete de Innovación y Desarrollo Digital, ni de la Administración Central, cuando así lo requiera el cumplimiento de sus objetivos.
