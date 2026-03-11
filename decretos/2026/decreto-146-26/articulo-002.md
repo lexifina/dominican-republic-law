@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Instituto Dominicano de Aviación Civil (IDAC) tendrá a su cargo, de conformidad con la ley, fijar los términos y condiciones que regirán la explotación de la infraestructura aeronáutica objeto del presente decreto, así como autorizar y fiscalizar la construcción, puesta en funcionamiento y operación de ésta.
