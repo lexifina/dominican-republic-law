@@ -1,0 +1,3 @@
+ARTÍCULO 3. La aprobación de la infraestructura aeronáutica objeto del presente decreto está condicionada al cumplimiento de todas las exigencias y requisitos contenidos en la normativa vigente, incluyendo la obtención de las certificaciones, permisos, licencias y autorizaciones requeridas por el Instituto Dominicano de Aviación Civil (IDAC), el Cuerpo Especializado en Seguridad Aeroportuaria y de la Aviación Civil (CESAC), el Ministerio de Medio Ambiente y Recursos Naturales, el Ministerio de Obras Públicas y Comunicaciones (MOPC), el Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED), así como las autoridades municipales competentes, y cualquier otra que sea legalmente necesaria.
+
+- 103 -
