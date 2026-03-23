@@ -1,0 +1,1 @@
+ARTÍCULO 9. La actuación del Comité y posteriormente del voluntariado no implicará, en ningún caso, la sustitución de las funciones legalmente atribuidas al Ministerio de Turismo ni del Ayuntamiento del municipio de Santa Cruz de El Seibo, ni afectará las competencias de otras instituciones públicas.
