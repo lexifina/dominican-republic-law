@@ -1,0 +1,1 @@
+ARTÍCULO 3. El Comité para la Gestión del Acceso Público de Playa Esmeralda elaborará y propondrá las normas de uso del acceso, las reglas para la asignación o regulación de los servicios permitidos y las directrices para su operación y aprovechamiento, asegurandola correcta inversión de los ingresos que se generen en labores de mantenimiento, conservación y apoyo comunitario.
