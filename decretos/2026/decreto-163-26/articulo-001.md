@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 47 del Decreto núm. 81-25, del 19 de febrero de 2025, que designó a Rawell Salomón Taveras Arbaje, ministro consejero en el servicio interno del Ministerio de Relaciones Exteriores.
