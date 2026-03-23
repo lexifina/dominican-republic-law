@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes inalteradas, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 720-25, del 29 de diciembre de 2025, que no hayan sido modificadas por medio del presente decreto.
