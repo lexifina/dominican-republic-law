@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Comité para la Gestión de la Plaza Multicultural Seibana tendrá a su cargo la administración, cuidado, preservación, promoción y desarrollo de las instalaciones, edificaciones y áreas comunes que conforman la Plaza Multicultural Seibana, en coordinación con el Ministerio de Turismo y el Ayuntamiento del municipio de Santa Cruz de El Seibo.
