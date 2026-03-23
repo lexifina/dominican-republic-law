@@ -1,0 +1,1 @@
+ARTÍCULO 2. El Comité para la Gestión de la Plaza de Vendedores de Playa Sosúa, tendrá a su cargo la administración, cuidado, preservación, uso ordenado, promoción y mantenimiento de las instalaciones, edificaciones y áreas comunes que conforman dicho espacio, en coordinación con el Ministerio de Turismo y el Ayuntamiento del Municipio de Sosúa.
