@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 15 del Decreto núm. 28-25, del 17 de enero de 2025, que designó a María Gabriela Santoni Bisonó, ministra consejera en el servicio interno del Ministerio de Relaciones Exteriores.
