@@ -1,0 +1,1 @@
+ARTÍCULO 9. La actuación del Comité y del voluntariado no implicará, en ningún caso, la sustitución de las funciones legalmente atribuidas al Ministerio de Turismo y al Ayuntamiento de Sosúa , ni afectará las competencias de otras instituciones públicas.
