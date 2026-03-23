@@ -1,0 +1,1 @@
+ARTÍCULO 3. El parque de zonas francas MC EXPORT HUB & AND FREE ZONE LOGISTICS funcionará en una (1) porción de terreno que totaliza un área de trescientos cuarenta y dos mil cuatrocientos ochenta y siete punto treinta y dos metros cuadrados (342,487.32 m2), ubicada en el municipio Pepillo Salcedo, provincia Montecristi, República Dominicana.
