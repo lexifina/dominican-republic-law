@@ -1,0 +1,1 @@
+ARTÍCULO 10.- Para el establecimiento de las vías de acceso a los “Puertos Secos”, el Estado dominicano cederá el usufructo de las extensiones de terrenos que fueran necesarias cuando tales terrenos sean de propiedad estatal.
