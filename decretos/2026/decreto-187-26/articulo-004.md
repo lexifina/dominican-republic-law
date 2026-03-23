@@ -1,0 +1,1 @@
+ARTÍCULO 4. Una vez incorporado el voluntariado en el Registro de Voluntariados en Instituciones Públicas, éste actuará en los ámbitos social, comunitario y turístico relacionados con la Plaza de Vendedores de Playa Sosúa, en coordinación con el Ministerio de Turismo y el Ayuntamiento de Sosúa.
