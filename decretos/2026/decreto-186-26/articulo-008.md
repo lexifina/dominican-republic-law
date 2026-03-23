@@ -1,0 +1,1 @@
+ARTÍCULO 8. La gestión financiera y las labores de mantenimiento de la Plaza Multicultural Seibana se realizarán a través de los mecanismos legales correspondientes, incluyendo recursos provenientes del presupuesto nacional, contribuciones del sector privado, donaciones, patrocinios y los ingresos que se generen por el uso regulado del espacio.
