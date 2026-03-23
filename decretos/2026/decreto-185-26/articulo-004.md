@@ -1,0 +1,1 @@
+ARTÍCULO 4. Una vez incorporado el voluntariado en el Registro de Voluntariados en Instituciones Públicas, éste actuará en los ámbitos social, ambiental, comunitario y turístico relacionados con el acceso público de Playa Esmeralda, en coordinación con el Ministerio de Turismo y la Junta Distrital El Cedro.
