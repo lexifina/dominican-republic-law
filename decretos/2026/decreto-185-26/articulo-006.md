@@ -1,0 +1,1 @@
+ARTÍCULO 6. El Comité designará un coordinador o coordinadora general, quien fungirá además como secretario o secretaria, con voz, pero sin voto, cuyas funciones serán definidas en el reglamento interno de funcionamiento.
