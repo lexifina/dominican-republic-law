@@ -1,0 +1,15 @@
+ARTÍCULO 7.- De la Habilitación de Zona Primaria de Jurisdicción Aduanera para la instalación de Puertos Secos. Cuando una sociedad comercial pretenda construir, instalar, habilitar, equipar, explotar y operar Puertos Secos en República Dominicana, se deberá gestionar y obtener, con carácter previo a la concesión de licencia o habilitación para el inicio de operaciones el correspondiente decreto de habilitación del espacio físico que ocupará el Puerto Seco como zona primaria de Jurisdicción Aduanera.
+
+- 33 -
+
+PÁRRAFO I.- La habilitación de un nuevo paso fronterizo en el espacio físico que ocupará el Puerto Seco como Zona Primaria de Jurisdicción Aduanera solo podrá ser otorgada mediante decreto del Poder Ejecutivo, de conformidad con lo establecido en la Constitución de la República, a solicitud debidamente fundamentada y tramitada por el Consejo Nacional de Logística (CNL), previo cumplimiento de los requisitos y procedimientos establecidos en el presente decreto.
+
+PÁRRAFO II.- Corresponderá al Consejo Nacional de Logística (CNL) evaluar técnica y operativamente la solicitud, verificar el cumplimiento de los requisitos legales, de infraestructura, seguridad, control, trazabilidad y viabilidad operativa, y emitir el informe favorable al presidente de la República solicitando la habilitación de dicho espacio físico como Zona Primaria de Jurisdicción Aduanera, para fines de la emisión del correspondiente decreto.
+
+PÁRRAFO III.- En el mismo informe de solicitud del decreto de habilitación como Zona Primaria de Jurisdicción Aduanera, del espacio físico donde funcionarán las instalaciones del Puerto Seco, el Consejo Nacional de Logística (CNL), solicitará al Poder Ejecutivo la concesión de licencia de explotación y operación del Puerto Seco a favor de la entidad solicitante.
+
+PÁRRAFO IV.- Acompañando el informe favorable de solicitud al Poder Ejecutivo del decreto presidencial para la habilitación como Zona Primaria de Jurisdicción Aduanera, del espacio físico donde funcionarán las instalaciones del Puerto Seco, el Consejo Nacional de Logística (CNL), emitirá una resolución motivada aprobando la solicitud realizada a dicho consejo por la entidad solicitante.
+
+PÁRRAFO V.- Una vez emitido el correspondiente decreto, las áreas del Puerto Seco declaradas como Zona Primaria quedarán sujetas al control, supervisión y fiscalización permanente de la Dirección General de Aduanas (DGA) y las demás autoridades paraaduaneras que así lo requieran, conforme a las competencias que le atribuye la Ley núm. 168-21, el presente decreto y demás normas aplicables.
+
+PÁRRAFO VI.- Cuando la solicitud presentada ante el Consejo Nacional de Logística (CNL) no cumpla con los requisitos establecidos en el presente decreto, la misma será rechazada mediante resolución debidamente motivada emitida por el Consejo Nacional de Logística (CNL). Dicha resolución deberá estar acompañada de un informe técnico fundamentado, en el cual se establezcan de manera expresa las causas, observaciones y fundamentos técnicos y jurídicos que dieron lugar a la decisión adoptada, a los fines de su formal notificación a los interesados.
