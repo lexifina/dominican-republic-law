@@ -1,0 +1,1 @@
+ARTÍCULO 3. La Comisión para la puesta en funcionamiento del Museo Histórico de la Gesta de Abril, es una dependencia funcional del presidente de la República y estará adscrita administrativamente al Ministerio de la Presidencia, de conformidad con el artículo 36 de la Ley 247-12, Orgánica de la Administración Pública.
