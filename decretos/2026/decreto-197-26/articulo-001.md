@@ -1,0 +1,1 @@
+ARTÍCULO 1. Reactivación del plan de regularización. Se instruye la reactivación del plan de regularización de bancas de lotería, puntos de venta o agencias y bancas de apuestas, a los fines de culminar el proceso de depuración, validación y formalización de los operadores del sector.
