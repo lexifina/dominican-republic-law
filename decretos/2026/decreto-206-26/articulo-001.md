@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el numeral 66 del artículo 1 del Decreto núm. 369-13, del 18 de diciembre de 2013, para que en lo adelante se lea de la manera siguiente:
+
+66. inmueble identificado como designación catastral núm. 316697124527, que tiene una extensión superficial de seis mil punto cuarenta y ocho metros cuadrados (6,000.48 m²), ubicado en el municipio de Gaspar Hernandez, provincia Espaillat, amparado mediante Certificado de Título matrícula núm. 1100041689, emitido por el Registro de Títulos de Moca, inscrito a favor César Levin Martínez Martínez, para ser utilizado en la construcción del Centro Educativo Básica Bejuco Blanco.
