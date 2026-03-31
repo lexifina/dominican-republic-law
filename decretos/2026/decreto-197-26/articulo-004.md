@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se instruye al Ministerio de Hacienda y Economía en coordinación con el Consejo Consultivo para el Seguimiento del Plan de Regularización, a elaborar, proponer y adecuar los instrumentos normativos que sean necesarios para la reactivación del Plan de Regularización, a fin de viabilizar la continuación efectiva del mismo.
