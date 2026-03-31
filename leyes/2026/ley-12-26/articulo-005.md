@@ -1,0 +1,1 @@
+Artículo 5.- Fondos. Los fondos para la aplicación de esta ley provendrán de los recursos asignados al Instituto de Desarrollo y Crédito Cooperativo de la República Dominicana en la Ley de Presupuesto General del Estado.
