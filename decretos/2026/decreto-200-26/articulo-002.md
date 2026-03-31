@@ -1,0 +1,1 @@
+ARTÍCULO 2. La Comisión para la puesta en funcionamiento del Museo Histórico de la Gesta de Abril preparará, organizará y coordinará las actividades necesarias conjuntamente con las entidades que integran el Patronato Rector del Museo a los fines de la designación del director general del referido museo, así como para la puesta en marcha de la referida institución.
