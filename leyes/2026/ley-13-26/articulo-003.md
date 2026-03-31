@@ -1,0 +1,1 @@
+Artículo 3.- Derogación. Se derogan los artículos 156, 157 y 158 de la Ley núm.20-23, del 17 de febrero de 2023, Orgánica del Régimen Electoral. Deroga la Ley núm.15-19, Orgánica del Régimen Electoral, y sus modificaciones.
