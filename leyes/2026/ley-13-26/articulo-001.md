@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto derogar los artículos 156, 157 y 158 de la Ley núm.20-23, del 17 de febrero de 2023, Orgánica del Régimen Electoral. Deroga la Ley núm.15-19, Orgánica del Régimen Electoral, y sus modificaciones, a los fines de suprimir del sistema de elecciones a las candidaturas independientes.
