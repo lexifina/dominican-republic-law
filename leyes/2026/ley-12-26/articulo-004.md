@@ -1,0 +1,1 @@
+Articulo 4.- Promoción del cooperativismo. El Instituto de Desarrollo y Crédito Cooperativo, en coordinación con el Sector Cooperativo Organizado de la República Dominicana, realizarán actividades de promoción, educación y celebración durante el día 25 de octubre de cada año.
