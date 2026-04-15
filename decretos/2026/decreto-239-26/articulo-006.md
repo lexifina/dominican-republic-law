@@ -1,0 +1,1 @@
+ARTÍCULO 6. Las instituciones autorizadas en el artículo 2 del presente decreto, deberán gestionar los procedimientos de excepción de emergencia a través del Sistema Electrónico de Contrataciones Públicas (SECP) administrado por la Dirección General de Contrataciones Públicas (DGCP), que cuenta con un circuito diferenciado para este tipo de procesos.
