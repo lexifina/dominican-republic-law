@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se instruye al Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED) a realizar las gestiones necesarias para la readecuación de los instrumentos jurídicos, contractuales y normativos vinculados al Fideicomiso FONVIVIENDA, de conformidad con el ordenamiento jurídico aplicable, para la consecución de los fines del presente decreto.
