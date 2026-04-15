@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el artículo 11 del Decreto núm. 339-22, del 4 de julio de 2022, que designó a Altagracia Amelia Salas Sánchez, consejera en el servicio interno del Ministerio de Relaciones Exteriores (pensionada).
