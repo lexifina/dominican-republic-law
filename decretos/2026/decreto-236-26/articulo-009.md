@@ -1,0 +1,1 @@
+ARTÍCULO 9. Previsión presupuestaria. Se instruye al Ministerio de Hacienda y Economía y a la Dirección General de Presupuesto, a realizar las adecuaciones administrativas necesarias para prever los recursos destinados a la operatividad del Plan San Juan dentro del presupuesto aprobado para el Ministerio de Agricultura correspondiente al ejercicio fiscal 2026.
