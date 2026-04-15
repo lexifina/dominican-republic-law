@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se crea la Comisión para la Conmemoración del Sesquicentenario del Fallecimiento de Juan Pablo Duarte, cuyo objeto será preparar, organizar, coordinar y ejecutar los actos, actividades y programas conmemorativos destinados a honrar la vida, el pensamiento y el legado del Padre de la Patria, así como a promover su difusión a nivel nacional e internacional.
