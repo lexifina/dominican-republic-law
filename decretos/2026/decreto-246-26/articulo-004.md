@@ -1,0 +1,3 @@
+Artículo 4. Envíese al Ministerio de la Presidencia, al Ministerio de Justicia, al Ministerio de Administración Pública, al Ministerio de Hacienda y Economía, a la Dirección General de Presupuesto (DIGEPRES), a la Dirección General de Servicios Penitenciarios y Correccionales, a la Oficina Nacional de Apoyo a la Reforma Penitenciaria (ONAPREP) y a las demás instituciones correspondientes, para su conocimiento y ejecución. Dado en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República, a los quince (15) días del mes de abril del año dos mil veintiséis (2026), año 182 de la Independencia y 163 de la Restauración.
+
+LUIS ABINADER
