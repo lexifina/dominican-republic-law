@@ -1,0 +1,1 @@
+ARTÍCULO 4. Los procedimientos de emergencia son por selección competitiva, por lo que, para las contrataciones realizadas por las instituciones autorizadas mediante el presente decreto, deberán invitar a todos los posibles proveedores que puedan satisfacer la necesidad contractual.
