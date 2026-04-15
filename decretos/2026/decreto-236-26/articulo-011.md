@@ -1,0 +1,1 @@
+ARTÍCULO 11. Quedan derogados los Decretos núm. 64-22, del 10 de febrero de 2022, y núm. 272-22, del 27 de mayo de 2022, que crea el Plan para el Desarrollo Económico de la Provincia de San Juan (Plan San Juan), e integra el Consejo Directivo del Plan para el Desarrollo Económico de la Provincia de San Juan, respectivamente.
