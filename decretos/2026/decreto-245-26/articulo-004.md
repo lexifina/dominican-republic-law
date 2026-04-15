@@ -1,0 +1,1 @@
+ARTÍCULO 4. El ejercicio de las funciones de los miembros de la Comisión tendrá carácter honorífico, por lo que no dará lugar a remuneración ni contraprestación alguna. Asimismo, cualquier gasto en que deba incurrirse para el cumplimiento de sus funciones deberá ser debidamente presupuestado y asumido por el Ministerio de la Presidencia como órgano de adscripción administrativa.
