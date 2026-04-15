@@ -1,0 +1,1 @@
+ARTÍCULO 2. Queda derogado el artículo 9 del Decreto núm. 28-25, del 17 de enero de 2025, que designó a Gina Alessandra D`Alessandro Ricart, ministra consejera en el servicio interno del Ministerio de Relaciones Exteriores (pensionada).
