@@ -1,0 +1,1 @@
+ARTÍCULO 3. La Comisión dependerá funcionalmente del presidente de la República y estará adscrita administrativamente al Ministerio de la Presidencia, el cual le brindará el apoyo técnico y administrativo necesario para el cumplimiento de sus funciones, de conformidad con lo dispuesto en el artículo 36 de la Ley núm. 247-12, Orgánica de la Administración Pública.
