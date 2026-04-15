@@ -1,0 +1,1 @@
+ARTÍCULO 8. Fuente de financiamiento. Las actividades operativas del Plan San Juan serán financiadas con los recursos que le sean asignados en el Presupuesto General del Estado a través del Ministerio de Agricultura, así como con fondos provisionales aportados por el Ministerio Administrativo de la Presidencia hasta su incorporación presupuestaria formal.
