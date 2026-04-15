@@ -1,0 +1,3 @@
+ARTÍCULO 1. Objeto. Creación de la Comisión para la coordinación y dirección del Plan para el Desarrollo Económico de la Provincia de San Juan (Plan San Juan). Se dispone la creación de la Comisión para la Coordinación y Dirección del Plan para el Desarrollo Económico de la Provincia de San Juan (Plan San Juan).
+
+PÁRRAFO. La Comisión para la Coordinación y Dirección del Plan para el Desarrollo Económico de la Provincia de San Juan (Plan San Juan) tendrá dependencia funcional del presidente de la República y estará adscrito administrativamente al Ministerio de la Presidencia, de conformidad con lo dispuesto en la Ley núm. 247-12, Orgánica de la Administración Pública, del 9 de agosto de 2012.
