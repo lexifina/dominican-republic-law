@@ -1,0 +1,1 @@
+ARTÍCULO 3. Principios Rectores. El Manual deberá regirse por los principios generales de legalidad, transparencia, igualdad, competencia, eficiencia y rendición de cuentas establecidos en la Ley núm. 47-25, del 11 de agosto de 2025, de Contrataciones Públicas.
