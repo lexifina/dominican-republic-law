@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el artículo 2 del Decreto núm. 82-26, del 9 de febrero de 2026, que establece las instituciones autorizadas a realizar los procedimientos de excepción por situaciones de seguridad nacional establecidos en el numeral 2 del artículo 78 de la Ley núm. 47-25, para que en lo adelante disponga lo siguiente:
