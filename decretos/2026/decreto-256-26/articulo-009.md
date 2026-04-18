@@ -1,0 +1,7 @@
+ARTÍCULO 9. Envíese al Ministerio de Salud Pública y Asistencia Social, al Ministerio de Educación, al Ministerio de Agricultura, Ministerio de Interior y Policía, Ministerio de Obras Públicas y Comunicaciones (MOPC), Ministerio de la Vivienda, Hábitat y Edificaciones (MIVHED), Ministerio Administrativo de la Presidencia, Ministerio de Turismo, Ministerio de Medio Ambiente y Recursos Naturales, Servicio Nacional de Salud (SNS), Programa de Medicamentos Esenciales (PROMESE-CAL), Dirección de Asistencia Social y Alimentación Comunitaria (DASAC), Comisión Presidencial de Apoyo al Desarrollo Provincial, Comisión Presidencial de Apoyo al Desarrollo Barrial, Instituto Nacional de Aguas Potables y Alcantarillados (INAPA), Instituto Nacional de Recursos Hidráulicos (INDRHI), Instituto Nacional de Estabilización de Precios (INESPRE), Dirección General de Proyectos Estratégicos y Especiales de la Presidencia (PROPEEP), Dirección General de Desarrollo de la Comunidad (DGDC), Corporación del Acueducto y Alcantarillado de Santo Domingo (CAASD), Empresa de Generación Hidroeléctrica Dominicana (EGEHID), Defensa Civil Dominicana, Ayuntamiento Municipal de San Cristóbal, a la Dirección General de Contrataciones Públicas (DGCP) y a la Contraloría General de la República, para su conocimiento y ejecución.
+
+DADO en la ciudad de Santo Domingo de Guzmán, Distrito Nacional, capital de la República Dominicana, a los diecisiete (17) días del mes de abril del año dos mil veintiséis (2026), año 183 de la Independencia y 163 de la Restauración.
+
+LUIS ABINADER
+
+- 78 -
