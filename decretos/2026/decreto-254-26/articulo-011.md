@@ -1,0 +1,5 @@
+ARTÍCULO 11. Se modifica el artículo 7, del Decreto 632-22, del 28 de octubre de 2022, para que en lo adelante diga y disponga de la siguiente manera:
+
+Se autoriza al Ayuntamiento del municipal de Santiago de los Caballeros, vender a los señores Víctor Wilfredo Arias Pimentel y Francia Estela Jiménez Lora, titulares de las cédulas de identidad y electoral núm. 031-0057683-8 y 031-0057982-4, respectivamente, el solar municipal núm. 20, de la manzana municipal núm. 2-NORTE, ubicado dentro del ámbito de la designación catastral parcela núm. 127-A-2, distrito catastral núm. 06, amparado en la constancia anotada matrícula núm. 0200158214, con una extensión superficial doscientos treinta y cinco punto veintitrés metros cuadrados (235.23 m2), ubicado en el sector Ensanche Libertad, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle núm. 5. 2. Al sur, Consorcio La Rotonda, S.R.L. parcela núm. 311595578641. 3. Al este, avenida 7 de Febrero. 4. Al oeste, Consorcio La Rotonda, S.R.L., parcela núm. 127-A-2 (resto).
