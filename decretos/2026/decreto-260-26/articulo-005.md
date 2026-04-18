@@ -1,0 +1,1 @@
+ARTÍCULO 5. Control y Fiscalización. Los procesos de contratación ejecutados por la Industria Militar Dominicana, S.A, estarán sujetos a los mecanismos de control interno, auditoría institucional y fiscalización de los órganos competentes del Estado, conforme al marco jurídico vigente.
