@@ -1,0 +1,1 @@
+ARTÍCULO 4. Supervisión Técnica. La implementación del Manual estará sujeta a la supervisión, acompañamiento técnico y emisión de lineamientos por parte de la Dirección General de Contrataciones Públicas, en su condición de órgano rector del Sistema Nacional de Contrataciones Públicas.
