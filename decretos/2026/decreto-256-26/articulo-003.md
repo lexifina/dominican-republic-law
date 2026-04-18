@@ -1,0 +1,1 @@
+ARTÍCULO 3. Los procedimientos de excepción autorizados mediante el presente decreto deberán realizarse acorde con las disposiciones de la Constitución de la República y la normativa vigente en materia de contrataciones públicas.
