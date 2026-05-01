@@ -1,0 +1,5 @@
+ARTÍCULO 4. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a favor de Miguelina Carmen Morel y Josefina Altagracia Morel, portadores de los pasaportes núms. 590123111 y 473191162, respectivamente, sucesores legales de Enriqueta Jiménez Morel (en virtud del acto núm. 1523, folio núm. 459, libro núm. 455, de la determinación de herederos, del 3 de diciembre de 2010, legalizado por el Notario Público César Bienvenido Suriel Acosta) por la suma de doscientos tres mil novecientos veinticinco pesos dominicanos con 00/100 (RD$203,925.00), el solar municipal núm. 14, manzana municipal núm. 3-R-1, dentro de la parcela catastral núm. 137, D. C. núm. 06, una porción de terreno con una extensión superficial de ciento treinta y cinco punto noventa y cinco metros cuadrados (135.95 m2), ubicada en el sector Ensanche Bermúdez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 5. 2. Al este, solar municipal núm. 13. 3. Al sur, calle núm. 10. 4. Al oeste, calle núm. 11.
+
+- 75 -
