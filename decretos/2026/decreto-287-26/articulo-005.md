@@ -1,0 +1,3 @@
+Articulo 5.- Contingencias laborales protegidas. Las contingencias laborales protegidas por el Seguro de Riesgos Laborales son: 1) Los accidentes de trabajo, 2) Los accidentes en el trayecto o “In Itinere” y 3) Las enfermedades profesionales u ocupacionales.
+
+Párrafo: Se adopta como parte integral de este Reglamento, la Normativa sobre Accidentes en el Trayecto o “In Itinere” aprobada por el CNSS, el Catálogo de Riesgos de las Empresas, según Rama de Actividad Económica, la Normativa que regula la entrega de los Subsidios por Discapacidad Temporal y el Cuadro de Enfermedades Profesionales u Ocupacionales y sus actualizaciones reconocidas en el contexto de las contingencias laborales.
