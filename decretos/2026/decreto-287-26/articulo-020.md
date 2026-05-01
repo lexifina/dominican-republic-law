@@ -1,0 +1,1 @@
+Articulo 20.-Reclamaciòn de incentivos. El empleador podrá reclamar la aplicación de sus incentivos al IDOPPRIL y, en caso de no estar conforme, podrá interponer una reclamación por ante la Superintendencia de Salud y Riesgos Laborales (SISALRIL).
