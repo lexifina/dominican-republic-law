@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 661-24, del 20 de noviembre de 2024, que no hayan sido modificadas por medio del presente decreto.
