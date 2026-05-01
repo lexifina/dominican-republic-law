@@ -1,0 +1,1 @@
+Articulo 26.-Colectivos especiales. Serán considerados colectivos especiales aquellos grupos que, por las particularidades de un trabajo o de su organización, aún bajo relación de dependencia, ser asalariados con capacidad contributiva tienen dificultades para el registro en el SDSS y/o permanencia o estabilidad en su empleo.

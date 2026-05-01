@@ -1,0 +1,1 @@
+Articulo 15.- Responsable de pagar la cotización. El pago por concepto de las cotizaciones al Seguro de Riesgos Laborales (SRL) corresponderá al empleador en su totalidad, sin afectar el salario del trabajador(a).
