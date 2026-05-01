@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el artículo 1, del Decreto núm. 718-25, del 29 de diciembre de 2025, que a su vez modificó el artículo 2 del Decreto núm. 185-16, del 4 de julio de 2016, a los fines de que se excluya la porción de terreno con un área de 69,640.97, identificada con la designación catastral núm. 403339552262, ubicada en el municipio Boca Chica, provincia Santo Domingo, para que en lo adelante se lea de la siguiente manera:
+
+Artículo 1. Se autoriza la ampliación del PARQUE DE INNOVACIÓN LABORAL SAN JUAN, en consecuencia, se modifica el artículo 2, del Decreto núm. 185-16, del 4 de julio de 2016, para que en lo adelante se lea de la siguiente manera:
