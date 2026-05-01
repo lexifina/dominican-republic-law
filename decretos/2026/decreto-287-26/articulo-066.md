@@ -1,0 +1,1 @@
+Articulo 66.- Recurso Jerárquico. La decisión que emita la Superintendencia de Salud y Riesgos Laborales (SISALRIL), con motivo del indicado recurso de inconformidad, podrá ser recurrida mediante un recurso jerárquico por ante el Consejo Nacional de Seguridad Social (CNSS), dentro del plazo de treinta (30) días hábiles, contados a partir de su notificación.

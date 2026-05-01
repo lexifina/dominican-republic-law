@@ -1,0 +1,1 @@
+Artículo 40. Del monto de la pensión por discapacidad. El IDOPPRIL fungirá como agente de retención y deducirá la cotización total del Seguro de Vejez, Discapacidad y Sobrevivencia. Al cumplir la edad de retiro, el afiliado podrá acceder a la pensión por vejez o la devolución del fondo acumulado en su Cuenta de Capitalización Individual (CCI), según corresponda.
