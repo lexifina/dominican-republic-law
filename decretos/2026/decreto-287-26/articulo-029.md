@@ -1,0 +1,3 @@
+Articulo 29.- Autorización de servicios de salud. La ARS del afiliado autorizará los servicios de salud requeridos como consecuencia de un accidente de trabajo y/o enfermedad profesional, procediendo a cubrir los gastos en el marco y alcance del PBS o PDSS cuando la de alta del afiliado en la Prestadora de Servicios de Salud (PSS) se produzca antes de obtener los resultados de la investigación del accidente de trabajo o enfermedad profesional.
+
+Párrafo. La ARS reclamará reembolso por el pago efectuado a la PSS, incluyendo los gastos operacionales al IDOPPRIL en las formas y condiciones establecidas en las normas complementarias y/o administrativas.
