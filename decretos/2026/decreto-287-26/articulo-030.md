@@ -1,0 +1,1 @@
+Articulo 30.- Pago contingencias comunes. La ARS del afiliado pagará a las PSS en los tiempos previstos para las contingencias comunes, conforme lo establecido en la normativa de contratos de gestión.

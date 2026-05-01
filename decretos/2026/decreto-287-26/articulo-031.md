@@ -1,0 +1,3 @@
+Articulo 31.-Reembolso por pagos adelantados. El IDOPPRIL responderá con el pago correspondiente a la reclamación de reembolso de la ARS por el mencionado concepto, en los tiempos establecidos en las normas complementarias. De la misma manera reembolsará al afiliado el copago correspondiente en los casos que así aplicare en el marco de las regulaciones administrativas complementarias de la SISALRIL.
+
+Párrafo. La SISALRIL regulará a través de normas complementarias, en lo que respecta a las relaciones entre ARS, IDOPPRIL y PSS, para garantizar la calidad y oportunidad de las prestaciones establecidas en la Ley núm. 87-01.
