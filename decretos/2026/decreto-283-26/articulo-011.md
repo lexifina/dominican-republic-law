@@ -1,0 +1,5 @@
+ARTÍCULO 11. Queda modificado el artículo 1 del Decreto núm. 783-04, del 9 de agosto de 2004, para que en lo adelante diga y disponga lo siguiente:
+
+ARTÍCULO 1. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a favor de Nereida Antonio Genao Rodríguez, titular de la cédula de identidad y electoral núm. 001-0790655-4, por la suma de cuarenta y cinco mil trescientos treinta y nueve pesos dominicanos con ochenta y cinco centavos 85/100 (RD$45,339.85), el solar municipal núm. 30-U, manzana municipal núm. 4, dentro de la parcela catastral núm. 6-B-41, D. C. núm. 08, una porción de terreno con una extensión superficial de doscientos veintiún punto diecisiete metros cuadrados (221.17 m2), ubicada en el sector Hoya del Caimito, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, calle Proyecto núm. 2. 2. Al este, solar municipal núm. 30-T. 3. Al sur, calle núm. 10. 4. Al oeste, calle Proyecto núm. 1.
