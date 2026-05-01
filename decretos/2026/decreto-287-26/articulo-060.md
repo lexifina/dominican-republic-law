@@ -1,0 +1,3 @@
+Articulo 60.- Responsables de implementación de medidas de prevención. Los empleadores públicos y privados son los responsables de implementar las medidas de prevención de los riesgos laborales y promocionar la salud en las empresas. Deberán llevar conforme a las regulaciones en materia de seguridad y salud en el trabajo, las estadísticas de los accidentes y enfermedades que se presenten en los lugares de trabajo.
+
+Párrafo. Las empresas y/o empleadores proporcionarán al IDOPPRIL y al Ministerio de Trabajo las informaciones y los datos para el cálculo de los índices de frecuencia, de severidad y siniestralidad.
