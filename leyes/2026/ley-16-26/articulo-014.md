@@ -1,0 +1,1 @@
+Artículo 14.- Carácter restrictivo y excepcional. Las disposiciones excepcionales establecidas únicamente serán aplicables a las deudas indicadas, según listado, con carácter restrictivo, no siendo extensivas para otros casos de reclamaciones sin contratación previa, ya sea que daten antes de la vigencia de esta ley, como para los del porvenir.
