@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto autorizar, de manera excepcional, el pago a contratistas del Estado de las deudas derivadas de obras públicas ejecutadas con o sin contrato formal y crear una comisión para la revisión de reclamaciones derivadas de obras ejecutadas con o sin contrato formal.
