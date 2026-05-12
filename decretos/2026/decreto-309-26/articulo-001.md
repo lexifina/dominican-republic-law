@@ -1,0 +1,3 @@
+ARTÍCULO 1. Comisión Ejecutiva para la Transformación Educativa. Se crea la Comisión Ejecutiva para la Transformación Educativa, con el objetivo de diseñar las bases para la conformación de un Sistema Educativo Nacional Integral, orientado a un nuevo modelo educativo y a su articulación con la ciencia, la tecnología y la innovación, así como de elaborar un anteproyecto de ley de educación integral.
+
+PÁRRAFO. La Comisión Ejecutiva coordinará sus trabajos con la Comisión Nacional creada mediante el Decreto núm. 173-16, del 24 de junio de 2016, a los fines de asegurar la coherencia entre el proceso de transformación del sistema educativo y los procesos llevados a cabo por esa comisión.
