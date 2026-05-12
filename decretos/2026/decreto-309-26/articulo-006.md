@@ -1,0 +1,1 @@
+ARTÍCULO 6. En el marco del proceso de transformación educativa, las instituciones del Poder Ejecutivo procurarán la coherencia, articulación y planificación estratégica de las iniciativas normativas vinculadas al sector educativo, a fin de garantizar la integralidad y sostenibilidad de las reformas propuestas.
