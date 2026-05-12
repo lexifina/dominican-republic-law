@@ -1,0 +1,1 @@
+ARTÍCULO 9. Se deroga el Decreto núm. 580-24, del 7 de octubre de 2024, que crea una comisión especial para coordinar los procesos administrativos y legales relativos a la fusión de los ministerios de Educación y de Educación Superior, Ciencia y Tecnología.
