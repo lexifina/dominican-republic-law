@@ -1,0 +1,1 @@
+ARTÍCULO 7. La Comisión Ejecutiva deberá presentar al Poder Ejecutivo el anteproyecto de Ley de Educación y las recomendaciones derivadas del proceso en un plazo no mayor de 6 meses, contados a partir de la fecha del presente decreto.
