@@ -1,0 +1,3 @@
+ARTÍCULO 26. Se autoriza al Ayuntamiento del municipio de Bayaguana, provincia Monte Plata, a vender a favor de Ramón Emilio García Mañón, titular de la cédula de identidad y electoral núm. 004-0019919-6, una porción que se encuentra dentro del ámbito de la parcela catastral núm. 125, D. C. núm. 2, con un área de novecientos punto treinta y cuatro (900.34) tareas, ubicada en el sector El Ejido Cayabón, municipio Bayaguana, provincia Monte Plata, por la suma de cuatrocientos cincuenta mil ciento setenta pesos dominicanos con 00/100 (RD$450,170.00), con los siguientes linderos:
+
+1. Al norte, camino. 2. Al este, camino Bayaguana a Carabela. 3. Al sur, Miguel Polanco. 4. Al oeste, resto de la parcela núm. 125.
