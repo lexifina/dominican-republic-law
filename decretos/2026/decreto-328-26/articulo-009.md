@@ -1,0 +1,3 @@
+ARTÍCULO 9. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a María Antonia Núñez Martínez de Gómez, titular de la cédula de identidad y electoral núm. 031-0336340-8, por la suma de cuatrocientos cincuenta y seis mil pesos dominicanos con 00/100 (RD$456,000.00), el solar municipal núm. 15, manzana municipal núm. 9-A-Sur, dentro de la parcela catastral núm. 127-A-3, D. C. núm. 06, una porción de terreno con una extensión superficial de ciento catorce metros cuadrados (114.00 m2), ubicado en el sector Ensanche Libertad, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 14. 2. Al sur, calle 1. 3. Al este, peatón 1. 4. Al oeste, solar municipal núm. 16.
