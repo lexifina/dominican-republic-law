@@ -1,0 +1,3 @@
+ARTÍCULO 2. Compromiso Institucional con la Salud Mental y el Bienestar Integral de las Fuerzas Armadas. El Centro Integral de Salud Mental de las Fuerzas Armadas (CISMENFFAA) adoptará una postura institucional para brindar atención especializada en salud mental a los miembros de las Fuerzas Armadas, tanto en servicio activo como en retiro, así como a sus familiares directos, en el marco del derecho a una salud integral como base del bienestar, la estabilidad emocional y la capacidad operativa del personal militar.
+
+PÁRRAFO. El Centro Integral de Salud Mental de las Fuerzas Armadas (CISMENFFAA) brindará atención oportuna, especializada y confidencial en salud mental, promoviendo la prevención, el diagnóstico, el tratamiento y el seguimiento, conforme a las necesidades.
