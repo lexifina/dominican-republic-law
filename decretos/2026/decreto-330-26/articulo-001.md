@@ -1,0 +1,1 @@
+ARTICULO 1. Queda modificado el artículo 21 del Decreto núm. 6-19 sobre el Reglamento de Licencias de Conducir, de fecha 4 del mes de enero del año 2019, para que disponga de la siguiente forma al referirse a la vigencia de la licencia y las autorizaciones de conducir:
