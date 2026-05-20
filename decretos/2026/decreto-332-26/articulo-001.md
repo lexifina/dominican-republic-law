@@ -1,0 +1,1 @@
+ARTÍCULO 1. Creación. Se autoriza la creación del Centro Integral de Salud Mental de las Fuerzas Armadas (CISMENFFAA), con el objetivo de atender la salud mental en las Fuerzas Armadas, como un desafío clave de la salud pública por su impacto en la productividad, la seguridad ciudadana y la cohesión social.
