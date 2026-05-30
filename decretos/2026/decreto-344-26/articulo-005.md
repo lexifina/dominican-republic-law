@@ -1,0 +1,1 @@
+ARTÍCULO 5. La garantía de buen uso del anticipo deberá ser constituida a favor de la institución contratante por el oferente que resulte adjudicado, y esta tiene la finalidad de garantizar el uso correcto del monto entregado como avance o adelanto para la buena ejecución del contrato.
