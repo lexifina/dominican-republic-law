@@ -1,0 +1,3 @@
+ARTÍCULO 1. Las instituciones sujetas al ámbito de aplicación de la Ley núm. 47-25 de Contrataciones Públicas, podrán otorgar, de manera facultativa, hasta un máximo del veinte por ciento (20%) del valor del contrato u orden de compra o de servicio correspondiente, por concepto de anticipo, siempre que dicha previsión haya sido establecida expresamente en los pliegos de condiciones de los procedimientos de contratación pública que convoquen.
+
+PÁRRAFO. De conformidad con el artículo 174 de la Ley núm. 47-25, en el caso de la Micro, Pequeñas y Medianas Empresas (MIPYMES), el porcentaje a pagar de anticipo es de un treinta por ciento (30%).
