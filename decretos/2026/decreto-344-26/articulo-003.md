@@ -1,0 +1,1 @@
+ARTÍCULO 3. El desembolso del pago realizado por concepto de anticipo otorgado en virtud del presente decreto, así como la constancia de su aplicación en la ejecución contractual, deberá ser registrado obligatoriamente en el Sistema Electrónico de Contrataciones Públicas (SECP), administrado por la Dirección General de Contrataciones Públicas (DGCP).
