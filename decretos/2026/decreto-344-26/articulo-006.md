@@ -1,0 +1,1 @@
+ARTÍCULO 6. La vigencia de la garantía del buen uso de anticipo se reducirá a medida que el proveedor entregue a la institución contratante los bienes, servicios o cubicaciones de obra, correspondientes, manteniéndose vigente hasta cubrir el equivalente al monto total del anticipo entregado.
