@@ -1,0 +1,3 @@
+ARTÍCULO 1. Estrategia Marítima de la República Dominicana. Se dispone la elaboración de la Estrategia Marítima de la República Dominicana, como instrumento de política pública orientado a la planificación, articulación y coordinación de las acciones del Estado en materia marítima y oceánica, así como a la formulación e implementación de sus planes de acción.
+
+PÁRRAFO. La supervisión de la implantación de la Estrategia Marítima, así como la coordinación y el seguimiento de su ejecución, estarán a cargo de la Autoridad Nacional de Asuntos Marítimos (ANAMAR), a través de su Consejo Directivo, la cual velará por su cumplimiento en coordinación con las instituciones competentes.
