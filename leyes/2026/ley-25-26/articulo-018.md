@@ -1,0 +1,1 @@
+Artículo 18.– Coordinación. La Policía Nacional o el Ministerio Público podrán coordinar con las instituciones públicas y autoridades locales la realización de acciones específicas para la conformación de equipos de búsqueda y localización de la persona desaparecida.
