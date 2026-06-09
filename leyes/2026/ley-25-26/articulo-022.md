@@ -1,0 +1,1 @@
+Artículo 22.- Mecanismos de sometimiento de denuncias. La Policía Nacional o el Ministerio Público habilitarán una vía telefónica e identificarán los canales presenciales para el recibimiento de las denuncias propias del sistema de alertas.
