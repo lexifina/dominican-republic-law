@@ -1,0 +1,3 @@
+Artículo 11.– Activación de Alerta Amber. La Alerta Amber se activará en el caso de que la persona vulnerable sea un niño, niña o adolescente, de acuerdo con los recursos especializados para realizar acciones que aseguren de forma inmediata la restitución del niño desaparecido o sustraído, observando lo establecido en la Ley núm. 136-03, del 7 de agosto de 2003, que crea el Código para el Sistema de Protección y los Derechos Fundamentales de Niños, Niñas y Adolescentes.
+
+Párrafo.- En caso de concurrencia, esta característica se privilegiará sobre cualquiera de las otras contenidas en las demás alertas y, si la edad es indeterminada, se presumirá la minoridad, si las circunstancias lo ameritan.
