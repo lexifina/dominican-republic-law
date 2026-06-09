@@ -1,0 +1,1 @@
+Artículo 37.- Restitución internacional de niños desaparecidos y sustraídos. La Procuraduría General de la República realizará las acciones que aseguren de forma inmediata la restitución de niños desaparecidos o sustraídos que hayan sido trasladados a un Estado distinto al de su residencia habitual.
