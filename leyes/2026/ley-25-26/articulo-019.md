@@ -1,0 +1,1 @@
+Artículo 19.– Elaboración de informes. La Policía Nacional o el Ministerio Público deben elaborar un informe circunstanciado, para uso interno, sobre las acciones ejecutadas en las primeras veinticuatro horas de la desaparición de una persona en estado de vulnerabilidad.
