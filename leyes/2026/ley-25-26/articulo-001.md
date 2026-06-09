@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto crear y regular el funcionamiento de las alertas como mecanismo de búsqueda inmediata a nivel nacional, para la prevención, localización, asistencia y resguardo de las personas desaparecidas.
