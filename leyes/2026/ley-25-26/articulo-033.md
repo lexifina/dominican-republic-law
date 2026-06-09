@@ -1,0 +1,1 @@
+Artículo 33.- Creación del Registro Nacional de Personas Desaparecidas. Se crea el Registro Nacional de Personas Desaparecidas como una base de datos centralizada y de acceso interinstitucional, destinado a recopilar, gestionar y actualizar información sobre personas desaparecidas en el territorio nacional.
