@@ -1,0 +1,1 @@
+Artículo 23.- Justificación de la denuncia. El denunciante facilitará a la Policía Nacional o al Ministerio Público toda la información relevante para justificar su denuncia, por lo que no se requerirán formalidades adicionales para la existencia de la alerta.
