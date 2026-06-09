@@ -1,0 +1,1 @@
+Artículo 27.- Creación del Consejo. Se crea el Consejo Nacional para la Búsqueda de Personas Desaparecidas, dependiente del Ministerio de Interior y Policía, como organismo consultivo en la coordinación, orientación y políticas en la prevención, búsqueda, recuperación y resguardo de personas desaparecidas.
