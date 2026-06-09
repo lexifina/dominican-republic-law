@@ -1,0 +1,1 @@
+Artículo 17.– Protección de informantes. La Policía Nacional o el Ministerio Público deben proteger la identidad, confidencialidad y la integridad física de toda persona que haya dado pistas o piezas de información valiosa para la investigación, evitando posibles represalias.
