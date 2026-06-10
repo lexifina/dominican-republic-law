@@ -1,0 +1,1 @@
+Artículo 122.- Cumplimiento del Reglamento Sanitario Internacional. El Ministerio de Salud Pública cumplirá y hará cumplir, dentro del ámbito de sus competencias, las disposiciones pertinentes del Reglamento Sanitario Internacional (2005) de la Organización Mundial de la Salud, así como la normativa nacional vigente en materia sanitaria.
