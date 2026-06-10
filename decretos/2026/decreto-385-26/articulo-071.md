@@ -1,0 +1,1 @@
+Artículo 71.- Inspección de inmigración. Para facilitar y agilizar las inspecciones migratorias de entrada, la Dirección General de Migración utilizará los medios tecnológicos disponibles y adoptará sistemas de organización del flujo de pasajeros en los aeropuertos en que el volumen del tráfico justifique tales medidas.
