@@ -1,0 +1,1 @@
+Artículo 115.- Procedimiento en caso de breve parada. Si, luego del aterrizaje fuera de aeropuerto, resulta evidente que la aeronave podrá continuar el vuelo tras una breve parada, se aplicará el procedimiento previsto en el Programa Nacional de Facilitación del Transporte Aéreo.
