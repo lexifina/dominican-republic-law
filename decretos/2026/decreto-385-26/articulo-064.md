@@ -1,0 +1,1 @@
+Artículo 64.- Solicitud de visa de turismo. El Ministerio de Relaciones Exteriores establecerá y mantendrá procedimientos para la solicitud de visa de turismo, y procurará que dichas solicitudes se tramiten y decidan con celeridad, dentro de un plazo razonable y conforme a la normativa vigente.
