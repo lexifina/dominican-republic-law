@@ -1,0 +1,1 @@
+Artículo 116.- Procedimiento en caso de interrupción del vuelo. Si resulta evidente que el vuelo de la aeronave sufrirá un retraso considerable o que no podrá reanudarse, se aplicará el procedimiento previsto en el Programa Nacional de Facilitación del Transporte Aéreo.

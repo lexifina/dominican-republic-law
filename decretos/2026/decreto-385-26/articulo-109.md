@@ -1,0 +1,3 @@
+Artículo 109.- Reclamación y custodia de equipaje. Los operadores de aeropuertos y de aeronaves, según corresponda, dispondrán de instalaciones seguras para la custodia del equipaje no reclamado, no identificado o extraviado, hasta que sea reexpedido, reclamado o dispuesto conforme a las leyes, reglamentos y procedimientos gubernamentales aplicables, en particular los de la Dirección General de Aduanas.
+
+Párrafo.- El acceso a dicho equipaje quedará limitado al personal debidamente autorizado del operador aeroportuario, del operador de aeronaves o del proveedor de servicios, durante las horas en que el aeropuerto se encuentre en servicio.

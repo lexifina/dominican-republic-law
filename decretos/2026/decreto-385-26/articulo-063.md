@@ -1,0 +1,1 @@
+Artículo 63.- Reingreso al país. A las personas dominicanas y a las personas extranjeras con permiso de residencia vigente no se les exigirá otro permiso de entrada para reingresar al país, sin perjuicio de los controles migratorios establecidos en la normativa aplicable.

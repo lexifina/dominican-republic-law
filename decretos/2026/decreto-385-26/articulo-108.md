@@ -1,0 +1,1 @@
+Artículo 108.-Permanencia a bordo durante reabastecimiento. El Instituto Dominicano de Aviación Civil permitirá que los pasajeros permanezcan a bordo de la aeronave y autorizará el embarque o desembarque durante el reabastecimiento de combustible, siempre que se adopten las medidas de seguridad operacional y de protección de la aviación exigidas por la normativa vigente.
