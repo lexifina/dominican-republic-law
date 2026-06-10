@@ -1,0 +1,3 @@
+Artículo 14. Gobernanza de datos para servicios proactivos. La gobernanza de datos aplicable a los servicios proactivos se regirá por el marco normativo vigente sobre interoperabilidad, gobernanza de datos, seguridad de la información y demás disposiciones complementarias aplicables a la Administración Pública.
+
+Párrafo. Las entidades participantes deberán identificar, en el ámbito de sus competencias, la fuente autorizada de cada atributo, el responsable funcional del dato, los criterios mínimos de calidad, integridad, vigencia y actualización, así como los mecanismos de corrección, control, trazabilidad y rendición de cuentas aplicables.
