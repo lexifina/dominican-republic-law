@@ -1,0 +1,3 @@
+Artículo 114.- Aterrizaje fuera de aeropuerto habilitado. El Instituto Dominicano de Aviación Civil adoptará las medidas necesarias para que se preste toda la ayuda posible a una aeronave que, por causas ajenas a la voluntad de su comandante, haya aterrizado fuera de un aeropuerto habilitado, y coordinará con los organismos competentes la reducción al mínimo de las formalidades y procedimientos de control aplicables, sin perjuicio de las medidas indispensables de seguridad, migración, aduanas, sanidad y protección.
+
+Párrafo.- El comandante de la aeronave o, en su defecto, el miembro de la tripulación que le siga en jerarquía notificará dicho aterrizaje al Instituto Dominicano de Aviación Civil tan pronto como sea posible.

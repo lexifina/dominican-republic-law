@@ -1,0 +1,1 @@
+Artículo 32.- Sesiones del Comité de Facilitación de Aeropuerto. El Comité de Facilitación de Aeropuerto celebrará sesiones ordinarias y extraordinarias, de conformidad con las reglas de convocatoria y quórum establecidas en este reglamento.
