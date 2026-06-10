@@ -1,0 +1,1 @@
+Artículo 15.- Pleno del Comité. El pleno del Comité Nacional de Facilitación es el órgano deliberativo integrado por los miembros presentes en una reunión válidamente convocada y constituida conforme a este reglamento.
