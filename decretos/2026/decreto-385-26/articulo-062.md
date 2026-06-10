@@ -1,0 +1,1 @@
+Artículo 62.- Requisitos de salida del país. No se exigirá a las personas dominicanas que viajen al extranjero ni a los visitantes que concluyan su permanencia en el país requisitos distintos de los establecidos en la normativa vigente para salir del territorio nacional.
