@@ -1,0 +1,1 @@
+Artículo 82.- Declaración de exportación. La Dirección General de Aduanas limitará el despacho de exportación a la presentación de la declaración de exportación y de los documentos legalmente exigibles, conforme a sus normas y procedimientos, cuando ello sea compatible con la legislación vigente.
