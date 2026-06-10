@@ -1,0 +1,5 @@
+Artículo 120.- Plan nacional de contingencia sanitaria para la aviación. El Ministerio de Salud Pública, la Junta de Aviación Civil y el Instituto Dominicano de Aviación Civil establecerán un plan nacional de contingencia para la aviación civil, destinado a responder a brotes de enfermedades transmisibles que representen un riesgo para la salud pública o constituyan una Emergencia de Salud Pública de Importancia Internacional en coordinación con el Plan de Contingencia para Emergencias de Salud Pública.
+
+Párrafo I.- Los servicios de tránsito aéreo y los aeródromos deberán contar, respectivamente, con planes de contingencia y planes de emergencia de aeródromo para responder a emergencias sanitarias.
+
+Párrafo II.- Los procesos y medidas de respuesta aplicables a brotes o incidentes sanitarios específicos deberán mantenerse coordinados entre el plan nacional y los planes de emergencia de aeródromo, conforme al Programa Nacional de Facilitación del Transporte Aéreo y a la normativa sanitaria vigente.
