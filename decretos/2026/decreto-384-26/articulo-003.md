@@ -1,0 +1,3 @@
+Artículo 3. Ámbito de aplicación. Las disposiciones del presente reglamento son obligatorias para los ministerios, órganos, entes y organismos de la Administración Pública central y descentralizada funcionalmente, bajo dependencia o tutela del Poder Ejecutivo, en cuanto gestionen trámites, servicios, registros, datos o plataformas involucrados en la prestación de servicios proactivos.
+
+Párrafo. Se exhorta a los órganos constitucionalmente autónomos, a los ayuntamientos y a las juntas de distritos municipales a adoptar, en el ámbito de sus competencias, los principios, estándares y mecanismos previstos en este reglamento, conforme a los deberes de coordinación, colaboración y unidad de la actuación administrativa.
