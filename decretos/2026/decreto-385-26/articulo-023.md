@@ -1,0 +1,1 @@
+Artículo 23.-Quórum de constitución. El quórum para la válida celebración de las reuniones del Comité Nacional de Facilitación se integra con la presencia de la mitad más uno de sus miembros habilitados.

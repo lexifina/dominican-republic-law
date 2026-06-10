@@ -1,0 +1,1 @@
+Artículo 123.- Impedimento de entrada por motivos de salud pública. Las autoridades nacionales no podrán negar a una aeronave el acceso a un aeropuerto internacional por motivos de salud pública, salvo que la medida esté debidamente justificada y sea conforme al Reglamento Sanitario Internacional (2005) y a la normativa nacional vigente en materia sanitaria.
