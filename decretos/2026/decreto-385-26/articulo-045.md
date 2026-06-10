@@ -1,0 +1,1 @@
+Artículo 45.-Publicación de requisitos. El Instituto Dominicano de Aviación Civil publicará en la Publicación de Información Aeronáutica de la República Dominicana los requisitos relativos a avisos previos y solicitudes de autorización de ingreso y salida del territorio nacional aplicables a los vuelos de aviación general internacional y a otros vuelos no regulares.
