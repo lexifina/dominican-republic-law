@@ -1,0 +1,3 @@
+Artículo 1. Objeto. El presente reglamento tiene por objeto establecer la Estrategia Nacional de Servicios Proactivos y el marco mínimo obligatorio para el diseño, implementación, operación, seguimiento y evaluación de los servicios proactivos en la Administración Pública bajo dependencia del Poder Ejecutivo.
+
+Párrafo I. La estrategia se articulará mediante un Portafolio Nacional por Eventos de Vida y se ejecutará con base en interoperabilidad, gobernanza de datos, trazabilidad, auditoría, atención omnicanal, mecanismos de corrección y reclamo, y supervisión humana cuando la naturaleza del caso o el ordenamiento jurídico así lo requieran.
