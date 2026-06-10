@@ -1,0 +1,1 @@
+Artículo 125.- Asistencia en la evaluación de documentación sanitaria. El Ministerio de Salud Pública y la Dirección General de Migración asistirán a los operadores de aeronaves en la evaluación de los documentos sanitarios normalizados presentados por las personas viajeras, a fin de prevenir el fraude y el uso indebido de dicha documentación.
