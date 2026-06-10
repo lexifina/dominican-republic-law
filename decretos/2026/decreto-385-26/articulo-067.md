@@ -1,0 +1,1 @@
+Artículo 67.- Verificación de documentos de viaje. La Dirección General de Migración verificará la validez y autenticidad de los documentos de viaje presentados por las personas pasajeras, a fin de prevenir el fraude documental.
