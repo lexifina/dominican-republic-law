@@ -1,0 +1,1 @@
+Artículo 34.- Convocatoria de las sesiones extraordinarias. Las sesiones extraordinarias podrán celebrarse a solicitud motivada de cualquiera de los miembros. La convocatoria deberá cursarse con no menos de cuarenta y ocho horas de antelación e indicar con precisión el asunto a tratar.
