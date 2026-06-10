@@ -1,0 +1,3 @@
+Artículo 8.- Naturaleza y función del Comité Nacional de Facilitación. El Comité Nacional de Facilitación es el órgano de coordinación interinstitucional encargado de promover, articular y dar seguimiento a las medidas y procedimientos necesarios para facilitar la entrada, el tránsito y la salida de aeronaves, tripulaciones, pasajeros, equipaje, carga, correo y suministros en los aeropuertos nacionales al servicio de la aviación civil, de conformidad con el Anexo 9 del Convenio sobre Aviación Civil Internacional, la Ley núm. 491-06 y las demás normas aplicables.
+
+Párrafo.- El Comité Nacional de Facilitación ejercerá sus funciones sin menoscabo de las competencias legales de las autoridades sectoriales.
