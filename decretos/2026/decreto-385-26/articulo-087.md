@@ -1,0 +1,1 @@
+Artículo 87.- Correo aéreo y documentación. Instituto Postal Dominicano ejercerán, dentro del ámbito de sus respectivas competencias, los controles y procedimientos aplicables al correo aéreo y a su documentación, de conformidad con la normativa nacional vigente y con las disposiciones aplicables de la Unión Postal Universal.
