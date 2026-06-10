@@ -1,0 +1,3 @@
+Artículo 131.-Facilidades para familiares y sobrevivientes de accidentes de aviación. La Junta de Aviación Civil coordinará con el Ministerio de Relaciones Exteriores, la Dirección General de Migración, la Dirección General de Aduanas y El Cuerpo Especializado en Seguridad Aeroportuaria y de la Aviación Civil (CESAC) las facilidades de entrada temporal al país para los familiares de las víctimas de accidentes de aviación.
+
+Párrafo.- Los documentos de viaje de emergencia u otros análogos que deban expedirse a nacionales dominicanos sobrevivientes de un accidente aéreo y que se encuentren en el exterior serán emitidos, cuando corresponda, por la oficina consular dominicana competente en el Estado donde haya ocurrido el suceso.
