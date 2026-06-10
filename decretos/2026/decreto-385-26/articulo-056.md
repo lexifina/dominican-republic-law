@@ -1,0 +1,1 @@
+Artículo 56.- Seguridad de los documentos de viaje. La Dirección General de Pasaportes actualizará regularmente los elementos de seguridad incorporados a los documentos de viaje expedidos por el Estado dominicano, a fin de prevenir su uso indebido y facilitar la detección de documentos adulterados, duplicados o emitidos ilegalmente.
