@@ -1,0 +1,3 @@
+Artículo 24.-Adopción de decisiones y actas. Las decisiones del Comité Nacional de Facilitación se adoptarán por el voto favorable de la mayoría simple de los miembros presentes con derecho a voto, salvo que este reglamento establezca una mayoría distinta para casos específicos. De cada reunión se levantará un acta en la que consten los asuntos conocidos, las decisiones adoptadas, los votos disidentes, las abstenciones y, en su caso, la posposición de los asuntos para una sesión posterior.
+
+Párrafo.- La persona titular de la secretaría participará con voz, pero sin voto, cuando no ostente además la condición de miembro con derecho a voto conforme a este reglamento.
