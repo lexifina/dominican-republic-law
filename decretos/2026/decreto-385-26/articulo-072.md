@@ -1,0 +1,1 @@
+Artículo 72.-Retiro de documentación. Salvo en los casos excepcionales previstos en la normativa vigente, no se exigirá el retiro de pasaportes, documentos de viaje u otros documentos de identidad de las personas pasajeras o de la tripulación antes de su llegada al punto de control correspondiente.
