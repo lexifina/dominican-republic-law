@@ -1,0 +1,1 @@
+Artículo 60.- Solicitudes de pasaporte. La Dirección General de Pasaportes establecerá los procedimientos para la expedición, renovación y reemplazo de pasaportes, y pondrá a disposición de las personas solicitantes información clara, actualizada y accesible sobre los requisitos aplicables.
