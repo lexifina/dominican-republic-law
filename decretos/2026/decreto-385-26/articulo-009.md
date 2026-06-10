@@ -1,0 +1,1 @@
+Artículo 9.- Presidencia y secretaría. El Comité Nacional de Facilitación será presidido por la persona que ocupe la presidencia de la Junta de Aviación Civil, y ejercerá la secretaría la persona que ocupe la secretaría de dicho órgano. El Comité contará con el personal de apoyo técnico y administrativo que se le asigne conforme a la disponibilidad institucional y presupuestaria.
