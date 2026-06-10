@@ -1,0 +1,5 @@
+Artículo 18. Prioridades de implementación. Durante el primer año de vigencia de la Estrategia Nacional de Servicios Proactivos, el Ministerio de Administración Pública, en coordinación con las instituciones prestadoras correspondientes, concentrará los esfuerzos de diseño, desarrollo y despliegue en dos servicios proactivos prioritarios, seleccionados con base en criterios de impacto, viabilidad, madurez institucional y disponibilidad de fuentes autorizadas. Estos proyectos iniciales, vinculados a eventos de vida del sector salud y social, servirán como referencia para validar la arquitectura tecnológica, la metodología de implementación y los estándares de interoperabilidad antes de su escalamiento progresivo. Párrafo. Las instituciones prestadoras, rectoras o vinculadas a dichos proyectos asumirán la responsabilidad directa sobre la operación de los servicios y deberán garantizar el gobierno
+
+- 71 -
+
+y la calidad de los datos, la validación de las reglas automatizadas, la gestión de excepciones, los tiempos de respuesta, la trazabilidad del caso, la ruta de apoyo asistido y el derecho de reclamo de las personas usuarias.
