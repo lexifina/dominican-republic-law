@@ -1,0 +1,1 @@
+Artículo 76.- Devolución de documentos. Una vez examinados los pasaportes y demás documentos oficiales de viaje presentados individualmente por las personas pasajeras y la tripulación, los funcionarios inspectores de la Dirección General de Migración los devolverán de inmediato, salvo en los casos excepcionales previstos en la normativa aplicable.
