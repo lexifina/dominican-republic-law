@@ -1,0 +1,1 @@
+Artículo 94.- Obligaciones de retiro. Cuando la Dirección General de Migración ordene y ejecute el traslado de una persona expulsada del territorio nacional, asumirá las obligaciones, responsabilidades y costos directamente relacionados con dicho retiro, conforme a la normativa aplicable.
