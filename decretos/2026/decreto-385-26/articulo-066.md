@@ -1,0 +1,1 @@
+Artículo 66.- Certificado internacional de vacunación o profilaxis. Cuando el Ministerio de Salud Pública exija prueba de vacunación o profilaxis en virtud del Reglamento Sanitario Internacional (2005), aceptará el certificado internacional de vacunación o profilaxis prescrito por la Organización Mundial de la Salud conforme a dicho instrumento.
