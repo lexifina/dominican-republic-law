@@ -1,0 +1,1 @@
+Artículo 20.- Sesiones ordinarias y extraordinarias. El Comité Nacional de Facilitación celebrará sesiones ordinarias dos (2) veces al año y sesiones extraordinarias cuando la urgencia, relevancia o naturaleza de los asuntos a conocer así lo requiera.
