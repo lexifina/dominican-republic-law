@@ -1,0 +1,3 @@
+Artículo 111.- Publicaciones en la Publicación de Información Aeronáutica (AIP). El Instituto Dominicano de Aviación Civil, de conformidad con el Reglamento Aeronáutico Dominicano RAD-15 sobre Servicios de Información Aeronáutica, publicará en la Publicación de Información Aeronáutica (AIP) de la República Dominicana los tipos y horarios de los servicios de despacho y control prestados por las autoridades competentes en los aeropuertos internacionales, incluidos los correspondientes a la Dirección General de Aduanas, la Dirección General de Migración y el Ministerio de Salud Pública.
+
+SECCIÓN II CONDUCTA DE PASAJEROS Y MEDIDAS PREVENTIVAS
