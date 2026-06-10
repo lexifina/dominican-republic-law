@@ -1,0 +1,1 @@
+Artículo 50.- Tiempo mínimo para solicitudes de autorización previa. El Instituto Dominicano de Aviación Civil publicará en la Publicación de Información Aeronáutica de la República Dominicana el plazo mínimo de antelación requerido para tramitar las solicitudes de autorización previa a que se refiere este capítulo.
