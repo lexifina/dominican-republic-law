@@ -1,0 +1,3 @@
+Artículo 40.- Cumplimiento de normas técnicas. Las autorizaciones previstas en este reglamento estarán sujetas al cumplimiento de las regulaciones técnicas vigentes emitidas por el Ministerio de Medio Ambiente y Recursos Naturales para el manejo de residuos prioritarios, incluida la reutilización cuando corresponda.
+
+Párrafo. - En ausencia de regulación técnica nacional específica, la autoridad competente podrá tomar como referencia estándares internacionales pertinentes y mejores prácticas disponibles, siempre que sean compatibles con la Ley núm. 225-20, la Ley núm. 64-00 y el ordenamiento jurídico nacional.
