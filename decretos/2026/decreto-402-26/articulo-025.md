@@ -1,0 +1,3 @@
+Artículo 25.- Definición de metas. El Ministerio de Medio Ambiente y Recursos Naturales establecerá, mediante acto administrativo motivado y con base en el diagnóstico y la línea base correspondientes, las metas de recolección, valorización y, cuando proceda, reutilización, aplicables a cada residuo prioritario. Para ello tomará en cuenta, entre otros factores, la cantidad de productos introducidos en el mercado por cada productor, la capacidad instalada, la factibilidad técnica y económica, la protección de la salud y del ambiente, así como los principios de gradualidad y jerarquía en la gestión de residuos.
+
+CAPÍTULO V METAS, LÍNEA BASE Y REVISIÓN
