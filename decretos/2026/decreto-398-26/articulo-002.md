@@ -1,0 +1,1 @@
+ARTÍCULO 2: Quedan ratificadas las demás disposiciones contenidas en el Decreto núm. 533-23, del 23 de octubre de 2023, en todo aquello que no haya sido expresamente modificado por el presente decreto.
