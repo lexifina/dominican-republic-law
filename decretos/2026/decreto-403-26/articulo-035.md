@@ -1,0 +1,5 @@
+Artículo 35.- Niveles de servicio y continuidad operativa de los servicios interoperables. Los entes y órganos de la Administración Pública que administren servicios interoperables deberán definir, documentar, probar y mantener niveles de servicio, condiciones de disponibilidad, soporte, monitoreo, mantenimiento y continuidad operativa acordes con la criticidad de dichos servicios y con las necesidades de las entidades consumidoras y de los servicios públicos habilitados sobre ellos.
+
+Párrafo I.- Los niveles de servicio deberán contemplar, según corresponda, disponibilidad, tiempos de respuesta, ventanas de mantenimiento, soporte técnico, gestión de errores, tiempos de recuperación, notificación de interrupciones y mecanismos de escalamiento.
+
+Párrafo II.- Los servicios interoperables críticos para la prestación de servicios públicos, la operación de sistemas centrales o el funcionamiento del Estado deberán contar con medidas reforzadas de continuidad operativa, respaldo, recuperación y monitoreo.
