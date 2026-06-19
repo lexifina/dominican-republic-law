@@ -1,0 +1,1 @@
+Artículo 27.- Línea base. Para el establecimiento de las metas se adoptará una línea base derivada del diagnóstico técnico de cada residuo prioritario, la cual servirá como referencia inicial para medir el cumplimiento y la evolución de las variables definidas en el plan específico correspondiente.
