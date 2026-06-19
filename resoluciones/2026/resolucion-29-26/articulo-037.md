@@ -1,0 +1,1 @@
+Artículo 37.- Exención de arancel a la importación. Los camiones de bomberos, recogedores de basura con compactadoras y ambulancias, comprendidos en las subpartidas arancelarias indicadas en el artículo 36 de la presente ley, estarán exentos del pago de los derechos arancelarios, así como de cualesquiera otros impuestos o gravámenes aplicables con ocasión de su importación.
