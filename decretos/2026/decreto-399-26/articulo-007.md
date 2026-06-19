@@ -1,0 +1,5 @@
+ARTÍCULO 7. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Ambrosia Ramona Tineo Mosquea, titular de la cédula de identidad y electoral núm. 031-0273632-3, y Carmen Fernández-Gunzl, Josephine Fernández Montes e Imber Fernández, portadores de los pasaportes norteamericano núms. A31380983, 154946447 y A16909286, respectivamente, por la suma de trescientos sesenta y dos mil novecientos setenta y cinco pesos dominicanos con 00/100 (RD$362,975.00), el solar municipal núm. 36, manzana municipal núm. 29, dentro de la parcela catastral núm. 56, D. C. núm. 08, una porción de terreno con una extensión superficial de ciento cuarenta y cinco punto diecinueve metros cuadrados (145.19 m2), ubicado en el sector Los Héroes, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 37. 2. Al sur, solar municipal núm. 35. 3. Al este, solar municipal núm. 10. 4. Al oeste, calle núm. 21.
+
+- 110 -
