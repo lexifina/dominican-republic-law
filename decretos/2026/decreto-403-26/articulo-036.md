@@ -1,0 +1,3 @@
+Artículo 36.- Trazabilidad, auditoría y base jurídica del tratamiento. Toda operación de interoperabilidad deberá ser trazable, auditable y registrable. Cuando el intercambio involucre datos personales, datos sensibles o categorías especialmente protegidas, deberá observarse, además, el marco jurídico aplicable en materia de protección de datos y, según corresponda, el consentimiento, la habilitación legal o la demás base jurídica exigible.
+
+Párrafo.- Los registros de auditoría deberán conservarse, protegerse y mantenerse disponibles durante el plazo que establezca el ordenamiento jurídico aplicable, de manera que permitan verificar la licitud del acceso, la operación realizada y la determinación de responsabilidades.
