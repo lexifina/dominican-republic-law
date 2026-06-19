@@ -1,0 +1,1 @@
+ARTÍCULO 2.- Responsabilidad de pagos. El Ministerio de Justicia pasa a ser el órgano responsable de procesar, garantizar y ejecutar los pagos correspondientes a los honorarios, el fondo de gastos de procedimiento y los gastos operativos convenidos con los abogados que integran el Equipo de Recuperación del Patrimonio Público (ERPP).
