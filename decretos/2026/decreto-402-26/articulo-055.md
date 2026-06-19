@@ -1,0 +1,5 @@
+Artículo 55.- Estrategia de comunicación para la recuperación de residuos prioritarios. Los sistemas de gestión individuales y colectivos y los comercializadores, en coordinación con el Ministerio de Medio Ambiente y Recursos Naturales y con apoyo de los gobiernos locales, deberán diseñar e implementar una estrategia de comunicación para la recuperación de los residuos prioritarios, orientada a promover la participación informada de la población y la correcta devolución, separación y entrega de dichos residuos. Esta estrategia deberá guardar coherencia con el plan de comunicación para la educación y la participación social previsto en la Ley núm. 225-20.
+
+Párrafo I.- La estrategia incluirá, como mínimo, objetivos, público destinatario, contenidos, medios de difusión, cronograma, presupuesto e indicadores de evaluación.
+
+Párrafo II.- La estrategia será revisada al menos cada tres (3) años, a fin de ajustarla a los resultados obtenidos, al grado de cumplimiento de las metas y a los cambios observados en el comportamiento de la población.
