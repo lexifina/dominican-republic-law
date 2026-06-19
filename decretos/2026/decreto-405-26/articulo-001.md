@@ -1,0 +1,5 @@
+ARTÍCULO 1. Se dispone la entrega en extradición de la nacional dominicana Emely Paredes Sosa, por motivo del cargo que se le imputa mediante acusación en el Caso Criminal caso 23 CRIM 208 (también denominado 1:23-cr-00208-JMF y 1:23-CR-208 (JMF)), presentado el 19 de abril del 2023, ante el Tribunal del Distrito de los Estados Unidos para el Distrito Sur de Nueva York, el cual es el siguiente:
+
+Cargo uno: asociación delictuosa para distribuir y poseer con intención de distribuir 500 gramos o más de mezclas y sustancias que contienen una cantidad detectable de metanfetamina, sus sales, isómeros o sales de sus isómeros, en violación del Título 21, Código de los Estados Unidos, secciones 846 y 841(b)(1)(A).
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que la parte requirente cumplirá con la garantía establecida en el artículo 6 del Tratado de Extradición suscrito entre el Gobierno de la República Dominicana y el Gobierno de los Estados Unidos de América, aprobado mediante la Resolución núm. 507-16, del 10 de junio de 2016.
