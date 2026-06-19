@@ -1,0 +1,3 @@
+Artículo 51.- Criterios para la tarifa de recolección. En los planes específicos podrá establecerse un sistema de tarifas o compensaciones para quienes entreguen residuos prioritarios a los sistemas de gestión, especialmente recicladores de base certificados, organizaciones sociales vinculadas y negocios de compra y venta autorizados y registrados. La definición de estas tarifas deberá sustentarse en criterios objetivos, transparentes, no discriminatorios y compatibles con las condiciones del mercado, previa consulta de los actores involucrados.
+
+CAPÍTULO X INFORMACIÓN, COMUNICACIÓN Y EDUCACIÓN
