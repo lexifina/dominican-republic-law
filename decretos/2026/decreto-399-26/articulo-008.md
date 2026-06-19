@@ -1,0 +1,3 @@
+ARTÍCULO 8. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Eridannia Tavera de Santana, titular de la cédula de identidad y electoral núm. 0220002569-6, por la suma de cuatrocientos ochenta y dos mil quinientos noventa y cinco pesos dominicanos con 00/100 (RD$482,595.00), el solar que está dentro de la manzana núm. 47, solar núm. 3, D. C. núm. 01, con una extensión superficial de trescientos veintiún punto setenta y tres metros cuadrados (321.73 m2), ubicado en el sector El Tanque, subsector La Cuaba, municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, calle general Reyes. 2. Al sur, P. núm. manzana núm. 47 (resto). 3. Al este, calle Duarte. 4. Al oeste, parcela núm. manzana núm. 47 (resto).
