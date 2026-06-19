@@ -1,0 +1,3 @@
+ARTÍCULO 9. Se autoriza al Ayuntamiento del municipio Neiba, provincia Bahoruco, a vender a Teodora María Medina Mateo, titular de la cédula de identidad y electoral núm. 022-0001518-4, por la suma de ciento ochenta y tres mil ochocientos cincuenta y ocho pesos dominicanos con 00/100 (RD$183,858.00), el solar que está dentro de la manzana núm. 22, solar núm. 4, D. C. núm. 01, con una extensión superficial de seiscientos doce punto ochenta y seis metros cuadrados (612.86 m2), ubicado en el sector Las Malvinas, subsector Los Cocos, municipio Neiba, provincia Bahoruco, con los siguientes linderos:
+
+1. Al norte, calle Cambronal. 2. Al sur, Sr. Luis Bartolo Batista, solar núm. 5. 3. Al este, Sra. Rosaura Flores. 4. Al oeste, Sucs. Ernastina, solar núm. 3.
