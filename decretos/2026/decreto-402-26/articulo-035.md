@@ -1,0 +1,1 @@
+Artículo 35.- Registro y habilitación de los sistemas de gestión. Los sistemas de gestión individuales y colectivos quedarán habilitados para operar una vez el Ministerio de Medio Ambiente y Recursos Naturales apruebe y registre el plan de manejo de responsabilidad extendida correspondiente, de conformidad con los requisitos establecidos en este Reglamento.

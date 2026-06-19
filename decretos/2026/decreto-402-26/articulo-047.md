@@ -1,0 +1,5 @@
+Artículo 47.- Contenido mínimo de los informes de cumplimiento. Los informes anuales de cumplimiento deberán contener, como mínimo:
+
+1) Identificación del sistema de gestión y de sus integrantes. 2) Cantidades de productos puestos en el mercado. 3) Cantidades de residuos recolectados, reutilizados, valorizados, tratados y dispuestos. 4) Grado de cumplimiento de las metas. 5) Cobertura territorial y mecanismos de recolección habilitados. 6) Prestadores autorizados vinculados al sistema. 7) Ejecución financiera básica del plan. 8) Acciones de comunicación, educación e inclusión social implementadas. 9) Principales incidencias y medidas de mejora.
+
+Párrafo. - El Ministerio de Medio Ambiente y Recursos Naturales podrá requerir información complementaria mediante acto administrativo motivado, indicando de forma precisa las deficiencias advertidas y el plazo para su subsanación, el cual no excederá de veinte (20) días hábiles, prorrogable excepcionalmente hasta por diez (10) días hábiles adicionales por razón de complejidad.
