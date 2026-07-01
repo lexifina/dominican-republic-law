@@ -1,0 +1,3 @@
+Artículo 83.- Régimen disciplinario y recursos. El personal de la Carrera Sanitaria estará sujeto al régimen disciplinario previsto en la Ley núm. 41-08 y en sus reglamentos de aplicación.
+
+Párrafo.- En materia de recursos administrativos y contencioso-administrativos, además de lo dispuesto en la Ley núm. 395-14, sobre Carrera Especial Sanitaria y en las demás normas aplicables, se observará lo establecido en la Ley núm. 107-13, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo, con pleno respeto del debido proceso, el derecho de defensa y la motivación de los actos administrativos.
