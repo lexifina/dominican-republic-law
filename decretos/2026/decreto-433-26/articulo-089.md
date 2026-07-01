@@ -1,0 +1,1 @@
+Artículo 89.- Derogaciones. Queda derogado el Decreto núm. 732-04, de 3 de agosto de 2004, que aprueba el Reglamento de los Recursos Humanos del Sistema Nacional de Salud, así como toda norma de igual o inferior jerarquía que se oponga al presente reglamento.
