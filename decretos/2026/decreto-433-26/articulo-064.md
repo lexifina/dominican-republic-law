@@ -1,0 +1,1 @@
+Artículo 64.- Principios del proceso de evaluación. En el proceso de evaluación del desempeño se observarán, entre otros, los principios de integralidad, corresponsabilidad, cooperación, transparencia, equidad, objetividad y ética pública, a fin de promover resultados compartidos, mejora continua y trato justo en la valoración del servidor.
