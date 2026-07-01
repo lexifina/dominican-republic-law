@@ -1,0 +1,1 @@
+Artículo 77.- Régimen de movilidad territorial. La movilidad territorial de los integrantes de la Carrera Sanitaria se regirá por la Ley núm. 395-14, sobre Carrera Especial Sanitaria, por este reglamento y por las demás normas aplicables, con observancia de los principios de motivación, razonabilidad, proporcionalidad y respeto a los derechos del servidor.
