@@ -1,0 +1,1 @@
+Artículo 8.- Comisiones de Personal. Para conocer los conflictos laborales que surjan en el lugar de trabajo, así como las quejas, reclamos, peticiones y acuerdos conciliatorios relativos al personal de la Carrera Sanitaria, se integrarán Comisiones de Personal de conformidad con la Ley núm. 41-08, de Función Pública, y sus normas de aplicación.
