@@ -1,0 +1,1 @@
+Artículo 66.- Diseño técnico de los instrumentos. Los instrumentos de evaluación se diseñarán para cada puesto o grupo ocupacional, según las competencias técnicas y la formación exigidas. Dichos instrumentos deberán garantizar estandarización metodológica, validez, confiabilidad y consistencia en su aplicación, corrección e interpretación.
