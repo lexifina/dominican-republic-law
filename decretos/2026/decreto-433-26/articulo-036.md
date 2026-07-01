@@ -1,0 +1,1 @@
+Artículo 36.- Protección del derecho de reserva. Los cargos de Carrera Sanitaria cuyos titulares conserven derecho de reserva conforme a la Ley núm. 41-08, de Función Pública no podrán ser declarados vacantes para fines de convocatoria a concurso.
