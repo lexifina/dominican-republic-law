@@ -1,0 +1,1 @@
+Artículo 72.- Movilidad funcional vertical. La movilidad funcional vertical consiste en la promoción desde cargos básicos hacia cargos de jefatura o directivos, conforme a los mapas de puestos, perfiles de cargo y criterios de reclutamiento y selección establecidos en la Ley núm. 395-14, sobre Carrera Especial Sanitaria y en este reglamento.
