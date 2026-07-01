@@ -1,0 +1,3 @@
+Artículo 40.- Diseño e implementación del curso-concurso. El Ministerio de Salud Pública y Asistencia Social coordinará el diseño e implementación de los cursos-concurso, con la asesoría técnica del Ministerio de Administración Pública, conforme a las necesidades debidamente identificadas del Sistema Nacional de Salud. Esta modalidad podrá utilizarse cuando exista una necesidad institucional objetiva de cubrir múltiples vacantes o de conformar registro de elegibles, en los términos establecidos por la normativa aplicable y por las bases de la convocatoria. La duración de los programas especiales de capacitación y formación no será inferior a cincuenta (50) horas.
+
+- 43 -
