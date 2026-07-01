@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se instruye al Ministerio de Administración Pública a facilitar los arreglos administrativos y de función pública de rigor, para el cumplimiento de las responsabilidades del coordinador general del proceso de adhesión de la República Dominicana a la Organización para la Cooperación y el Desarrollo Económicos (OCDE).
