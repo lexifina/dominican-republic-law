@@ -1,0 +1,1 @@
+Artículo 63.- Definición previa de objetivos, metas e indicadores. Los objetivos de desempeño aplicables a los servidores de la Carrera Sanitaria deberán definirse previamente en términos claros, operativos, medibles y verificables. Las metas e indicadores correspondientes deberán ser puestos en conocimiento del servidor antes del inicio del período de evaluación.
