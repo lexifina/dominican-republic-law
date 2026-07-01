@@ -1,0 +1,3 @@
+Artículo 79.- Movilidad territorial por conveniencia del servicio. La movilidad territorial por conveniencia del servicio es el traslado temporal de un integrante de la Carrera Sanitaria a otro programa o establecimiento del Sistema Nacional de Salud, incluso en un ámbito territorial distinto, por un período no menor de treinta (30) días ni mayor de doce (12) meses, cuando exista necesidad objetiva del servicio debidamente explicada, motivada y notificada.
+
+Párrafo.- Esta modalidad se regirá por la Ley núm. 395-14, sobre Carrera Especial Sanitaria, por este reglamento y por los instructivos que se dicten para su ejecución, sin menoscabo de las garantías legales del servidor.
