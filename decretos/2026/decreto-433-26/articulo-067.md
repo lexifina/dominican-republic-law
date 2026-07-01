@@ -1,0 +1,1 @@
+Artículo 67.- Cálculo de resultados y puntuación mínima. Los resultados de la evaluación del desempeño se calcularán conforme a los criterios establecidos en la normativa general aplicable sobre evaluación y promoción en la Administración Pública. La puntuación mínima exigible al servidor de la Carrera Sanitaria en cada factor de evaluación será de setenta por ciento (70%).
