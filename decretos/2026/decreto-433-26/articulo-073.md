@@ -1,0 +1,3 @@
+Artículo 73.- Movilidad funcional horizontal. La movilidad funcional horizontal es el mecanismo de desarrollo profesional que permite progresar dentro de categorías profesionales o técnicas sin cambio de nivel jerárquico, conforme a las categorías que establezcan el Ministerio de Salud Pública y Asistencia Social y el órgano competente del Servicio Nacional de Salud, en coordinación con el Ministerio de Administración Pública.
+
+Párrafo.- Esta modalidad se aplicará especialmente a categorías profesionales cuyo mapa de competencias requiera mayor perfeccionamiento técnico o especialización para mejorar el desempeño institucional.

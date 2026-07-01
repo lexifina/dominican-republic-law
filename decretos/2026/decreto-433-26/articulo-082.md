@@ -1,0 +1,3 @@
+Artículo 82.- Inducción sobre relaciones laborales y deberes deontológicos. Las instituciones del sector salud responsables de aplicar la Carrera Especial Sanitaria, en coordinación con el Ministerio de Administración Pública, deberán velar por el cumplimiento de la Ley núm. 395-14, sobre Carrera Especial Sanitaria y asegurar que, en los procesos de inducción y formación, se impartan contenidos sobre jornada laboral, derechos, deberes y régimen aplicable al personal de la Carrera Sanitaria.
+
+Párrafo.- Asimismo, deberán aplicarse metodologías de información, educación y comunicación que fortalezcan el conocimiento de los principios deontológicos vinculados al ejercicio de las actividades sanitarias reguladas por este reglamento.
