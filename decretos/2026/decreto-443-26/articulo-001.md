@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se autoriza al mayor general Delio Buenaventura Colón Rosario, ERD, para que pueda aceptar y usar la ‟Medalla Grand Knight (CISM)”, otorgada por el Consejo Internacional de Deportes Militares (CISM), Principado de Mónaco.
