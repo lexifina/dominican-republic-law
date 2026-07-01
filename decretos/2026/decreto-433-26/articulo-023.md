@@ -1,0 +1,1 @@
+Artículo 23.- Régimen retributivo aplicable. El sistema retributivo de la Carrera Sanitaria se regirá por lo dispuesto en la Ley núm. 395-14, de Carrera Especial Sanitaria; en la Ley núm. 105-13, sobre Regulación Salarial del Estado dominicano; y en las demás normas vigentes aplicables, con sujeción a los principios de mérito, equidad, coherencia y sostenibilidad financiera.
