@@ -1,0 +1,1 @@
+Artículo 20.- Contenido del Plan de Desarrollo de los Recursos Humanos en Salud. El Plan de Desarrollo de los Recursos Humanos en Salud deberá contener, como mínimo, los componentes previstos en el artículo 9 de la Ley núm. 395-14, de Carrera Especial Sanitaria, y servir de base para la planificación, dotación y desarrollo del personal comprendido en la Carrera Sanitaria.
