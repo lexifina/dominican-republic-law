@@ -1,0 +1,3 @@
+Artículo 37.- Concurso de mérito. Para el ingreso a la Carrera Sanitaria en los casos legalmente previstos, así como para la promoción horizontal, los aspirantes deberán someterse a concurso de mérito y demostrar su idoneidad para desempeñar el cargo al que aspiran.
+
+Párrafo. - Las vacantes que deban cubrirse mediante concurso se proveerán, en primer término, por concurso de mérito cuando así corresponda conforme a la ley y a este reglamento. Solo en caso de declararse desierto, o mediante decisión debidamente motivada por razones objetivas del servicio, podrá convocarse concurso de oposición.
