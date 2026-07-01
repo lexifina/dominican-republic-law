@@ -1,0 +1,1 @@
+Artículo 87.- Implementación institucional. Los órganos y unidades responsables de la gestión de recursos humanos en salud implementarán, dentro del ámbito de sus competencias y en coordinación con el Ministerio de Administración Pública, las normas e instructivos aplicables a la Carrera Especial Sanitaria emitidos conforme al ordenamiento jurídico.
