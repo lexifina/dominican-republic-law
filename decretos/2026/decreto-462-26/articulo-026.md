@@ -1,0 +1,5 @@
+Artículo 26.- Dirección y formalización del acto de subasta. El acto de subasta será público, dirigido por el servidor público designado por el Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT), para fungir como subastador y documentado en el expediente administrativo correspondiente.
+
+Párrafo I.- El Comité de Subastas velará por la regularidad del acto y por el cumplimiento de las formalidades previstas en este reglamento.
+
+Párrafo II.- El Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) requerirá la intervención de notario público para instrumentar el acta de comprobación de las incidencias esenciales del acto para reforzar la fe pública y la seguridad jurídica del procedimiento. El notario público designado para tales fines será escogido de un listado que proporcionará el Colegio Dominicano de Notarios, el cual contendrá los datos de los notarios acreditados por dicha entidad para ejercer sus funciones en la jurisdicción en que será realizada la subasta.
