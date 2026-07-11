@@ -1,0 +1,1 @@
+Artículo 5.- Tarja conmemorativa. Se ordena la colocación de una tarja conmemorativa en la parte frontal del edificio del Centro Cívico Provincial indicado en el artículo 4, que contenga una síntesis biográfica y los principales aportes de Vicente Sánchez Baret a la vida política y social de la República Dominicana.
