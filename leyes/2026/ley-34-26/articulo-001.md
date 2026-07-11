@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. La presente ley tiene por objeto honrar la memoria del destacado servidor público y líder político Vicente Sánchez Baret, designando con su nombre el Centro Cívico Provincial para Oficinas Gubernamentales de la provincia Sánchez Ramírez, ubicado en la ciudad de Cotuí.
