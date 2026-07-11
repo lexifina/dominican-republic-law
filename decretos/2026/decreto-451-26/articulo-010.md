@@ -1,0 +1,1 @@
+ARTÍCULO 10. La Comisión tendrá carácter temporal y se extinguirá automáticamente una vez cumplida la misión para la cual fue creada, conforme a lo dispuesto en el artículo 36 de la Ley núm. 247-12, Orgánica de la Administración Pública.
