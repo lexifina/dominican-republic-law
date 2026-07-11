@@ -1,0 +1,1 @@
+Artículo 7.- Transitoriedad de la fecha de pago. Por excepción a la aplicación del párrafo IV del artículo 36 de esta ley, las personas jurídicas de naturaleza privada y entidades que no hayan realizado el pago, lo harán en los meses de julio y diciembre de 2026.
