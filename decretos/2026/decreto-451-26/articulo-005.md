@@ -1,0 +1,1 @@
+ARTÍCULO 5. Secretaría Técnica. El Centro de Análisis para Políticas Públicas (CAPP) ejercerá la Secretaría Técnica de la Comisión Organizadora y tendrá a su cargo la coordinación técnica y administrativa de sus trabajos, así como el apoyo necesario para el cumplimiento de las decisiones adoptadas por la Comisión.
