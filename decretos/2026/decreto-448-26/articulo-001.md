@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se modifica el Decreto núm. 592-24, del 11 de octubre de 2024, en lo relativo a la denominación del parque de zonas francas, para que, en lo adelante, donde dice BOCA CHICA FREE ZONE PARK, se lea SAVANNA FREE ZONE PARK.
