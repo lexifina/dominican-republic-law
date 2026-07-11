@@ -1,0 +1,1 @@
+Artículo 5.- Modificación implícita. Se dispone que cualquier otra referencia al artículo 61 contenida en la Ley núm. 30-26, del 18 de junio de 2026, o en sus reglamentos de aplicación, queda sin efecto a partir de la entrada en vigencia de la presente ley.
