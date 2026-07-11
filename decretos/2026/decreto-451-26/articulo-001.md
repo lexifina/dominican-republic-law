@@ -1,0 +1,1 @@
+ARTÍCULO 1. Declaratoria de interés nacional. Se declara de alto interés nacional la celebración del Diálogo Regional del World Governments Summit para América Latina y el Caribe (WGS-LAC Dialogue), a celebrarse los días 20 y 21 de noviembre de 2026, en Cap Cana, provincia La Altagracia.
