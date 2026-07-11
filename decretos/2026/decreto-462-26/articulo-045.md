@@ -1,0 +1,3 @@
+Artículo 45.- Supletoriedad e integración normativa. En todo lo no previsto expresamente en este reglamento se aplicarán, en cuanto resulten compatibles con su naturaleza y finalidad, la Constitución de la República Dominicana, proclamada el 27 de octubre de 2024, la Ley núm. 63-17, del 21 de febrero de 2017, sobre Movilidad, Transporte Terrestre, Tránsito y Seguridad Vial, la Ley núm. 107-13, del 6 de agosto de 2013, sobre los Derechos de las Personas en sus Relaciones con la Administración y de Procedimiento Administrativo y las demás normas del ordenamiento jurídico administrativo aplicables.
+
+CAPITULO X DISPOSICIONES TRANSITORIAS
