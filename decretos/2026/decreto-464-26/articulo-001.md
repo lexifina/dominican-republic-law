@@ -1,0 +1,37 @@
+ARTÍCULO 1. Se aumentan las pensiones que le fueron asignadas por el Estado dominicano a los siguientes servidores públicos del sector salud:
+
+Núm.
+
+Nombres y apellidos
+
+1 GERMANIA CID DE PEREZ
+
+2 MARIA DEL PILAR BALLESTER LOPEZ
+
+3
+
+MARGARITA ALCANTARA CASTILLO DE DIAZ
+
+4 JOSE MIGUEL HERRERA
+
+5 FELIX JOAQUIN GONZALEZ
+
+6 ESMERALDA VARGAS ACEVEDO
+
+7 JUAN ALBERTO ACOSTA CID
+
+Cédula de identidad y
+
+electoral 001-0533102-9
+
+001-0140756-7
+
+Monto RD$
+
+115,059.06 118,009.30
+
+001-0750238-7 123,909.76
+
+064-0001873-2 060-0008156-9 086-0000436-3 001-1186517-6
+
+107,387.69 103,257.40 115,059.06 107,387.69
