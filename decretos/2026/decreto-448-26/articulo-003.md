@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se mantienen vigentes e inalterables, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 592-24, del 11 de octubre de 2024, que no hayan sido modificadas por medio del presente decreto.
