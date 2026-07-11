@@ -1,0 +1,1 @@
+Artículo 4.- Colocación del nombre. Se ordena la colocación, en letras de bronce, del nombre "Vicente Sánchez Baret" en la parte frontal del Centro Cívico Provincial para Oficinas Gubernamentales de la provincia Sánchez Ramírez.
