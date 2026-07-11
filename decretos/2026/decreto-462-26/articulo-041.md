@@ -1,0 +1,13 @@
+Artículo 41.- Reclamación administrativa de sobrantes. Cuando, luego de cubrir los gastos legalmente autorizados por remolque, depósito, publicación y demás conceptos permitidos por la Ley núm. 63-17, del 21 de febrero de 2017, sobre Movilidad, Transporte Terrestre, Tránsito y Seguridad Vial, resultare un sobrante a favor del propietario, titular registral o persona con derecho sobre el vehículo subastado, el Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) deberá habilitar un procedimiento administrativo simplificado para su reclamación y pago.
+
+Párrafo I.- El Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) pondrá a disposición de los interesados, en formato físico y digital, un formulario simplificado de reclamación de sobrantes, el cual deberá requerir, como mínimo, la identificación del solicitante, los datos del vehículo, la calidad en que actúa, los documentos que acrediten su derecho y la información necesaria para efectuar el pago correspondiente.
+
+Párrafo II.- La existencia del sobrante deberá ser comunicada al propietario, titular registral o interesado legítimo mediante medio fehaciente de notificación o medios tecnológicamente verificables, cuando sus datos consten en los registros disponibles, sin perjuicio de su publicación en el portal institucional del Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT), con observancia de la normativa sobre protección de datos personales.
+
+Párrafo III.- Recibida la solicitud completa, el Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) deberá verificar la calidad del reclamante y decidir administrativamente la procedencia del pago dentro de un plazo máximo de quince (15) días hábiles. Si la solicitud estuviere incompleta, requerirá su subsanación por una sola vez, indicando con precisión los documentos o informaciones faltantes.
+
+Párrafo IV.- Aprobada la solicitud, el pago del sobrante deberá gestionarse dentro de los diez (10) días hábiles siguientes, mediante los mecanismos administrativos y financieros aplicables, dejando constancia en el expediente.
+
+Párrafo V.- La reclamación administrativa de sobrantes no requerirá autorización judicial previa, salvo que exista controversia sobre la titularidad del derecho, oposición formal, medida judicial vigente, conflicto entre reclamantes o cualquier otra causa legal que impida determinar administrativamente a quién corresponde el pago.
+
+Párrafo VI.- La denegación de la solicitud, la suspensión del pago o la remisión del caso a la vía competente deberá realizarse mediante acto motivado, notificado al interesado, con indicación de los recursos administrativos o jurisdiccionales disponibles.
