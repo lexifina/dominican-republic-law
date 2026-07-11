@@ -1,0 +1,5 @@
+Artículo 33.- Destino de los fondos. Los fondos recaudados por las subastas públicas de vehículos retenidos serán depositados en un plazo no mayor de 48 (cuarenta y ocho) horas laborables en la cuenta del Tesoro Nacional de conformidad con lo dispuesto en el numeral 5 del artículo 8 de la Ley de Tesorería Nacional.
+
+Párrafo I.- La Tesorería Nacional, procederá a cubrir los gastos relativos al servicio de remolque, depósito y publicación, y el gasto de recargo, conforme a lo establecido en los artículos 242 y 243 de la Ley Núm. 63-17 de Movilidad, Transporte Terrestre, Tránsito y Seguridad Vial. Los montos correspondientes dichos conceptos, serán fijados por el Consejo de Dirección del Instituto Nacional de Tránsito y Transporte Terrestre (CODINTRANT) y la Dirección General de Seguridad de Tránsito y Transporte Terrestre (DIGESETT), según sus atribuciones.
+
+Párrafo II.- Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) establecerá un sistema contable que permita identificar y registrar adecuadamente los gastos asociados a cada lote subastado para garantizar la correcta aplicación de los fondos.
