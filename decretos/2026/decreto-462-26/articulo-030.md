@@ -1,0 +1,3 @@
+Artículo 30.- Acta de subasta. Concluido el acto, se levantará un acta de subasta firmada por los miembros del Comité de Subastas presentes, el subastador y el secretario técnico. El acta contendrá, como mínimo, la identificación del proceso, fecha, hora y lugar de celebración, miembros presentes, lotes ofertados, precio base, ofertas formuladas, adjudicaciones provisionales, incidencias relevantes, ofertas rechazadas con indicación sucinta de su causa y la identificación de los adjudicatarios provisionales.
+
+Párrafo.- El acto instrumentado por el notario actuante se incorporará al expediente como documento complementario del acta del Comité de Subastas.
