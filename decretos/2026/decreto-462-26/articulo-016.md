@@ -1,0 +1,9 @@
+Artículo 16.- Levantamiento e individualización de los vehículos. Antes de incluir un vehículo en un proceso de subasta, el Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) deberá conformar su expediente administrativo y verificar su individualización material y registral. A tales fines, realizará un levantamiento técnico y documental que contendrá, como mínimo, los datos disponibles relativos a placa, registro, tipo, marca, modelo, año de fabricación, color, número de chasis, número de motor, fuerza motriz, estado físico y datos del propietario o del último titular registral conocido. En caso de que la conformación de este expediente no sea posible, se dejará constancia expresa y motivada de esta circunstancia.
+
+- 137 -
+
+Párrafo I.- El Comité de Subastas podrá requerir, cuando lo estime necesario por razones de fe pública o seguridad jurídica, la instrumentación de actas notariales de comprobación respecto de uno o varios vehículos o lotes debidamente numerados.
+
+Párrafo II.- Cuando del levantamiento técnico y documental resulten indicios razonables de deterioro avanzado, pérdida de funcionalidad, imposibilidad técnica de reparación, ausencia o alteración de elementos de identificación, imposibilidad de registro o imposibilidad legal de circulación, el Instituto Nacional de Tránsito y Transporte Terrestre (INTRANT) podrá requerir una evaluación técnica especializada, realizada por personal técnico competente, peritos acreditados o entidades públicas o privadas con competencia técnica en la materia, a fin de determinar si el vehículo debe ser clasificado como no apto para circular o destinado a chatarrización.
+
+Párrafo III.- Ningún vehículo podrá ser incluido en convocatoria sin constancia documental de su condición jurídica, de su permanencia en custodia y del cumplimiento de los requisitos previos establecidos en este reglamento.
