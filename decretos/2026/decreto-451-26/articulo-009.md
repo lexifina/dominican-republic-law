@@ -1,0 +1,1 @@
+ARTÍCULO 9. Rendición de informes. La Comisión Organizadora rendirá informes periódicos al presidente de la República sobre el estado de avance de los preparativos y de las acciones desarrolladas para la organización del evento.
