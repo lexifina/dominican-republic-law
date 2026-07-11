@@ -1,0 +1,3 @@
+Artículo 3.- Modificación párrafo III del artículo 17. Se modifica el párrafo III del artículo 17 de la Ley General de Gestión Integral y Coprocesamiento de Residuos Sólidos, núm. 22520, del 30 de septiembre de 2020, modificado por la Ley núm. 98-25, del 15 de diciembre de 2025, para que diga:
+
+“Párrafo III.- En el caso de que se contraten los servicios de manejo y disposición final de residuos con gestores autorizados, los residuos podrán ser entregados debidamente separados en materia orgánica e inorgánica. De igual manera, el generador podrá hacer uso directo de los mismos para procesos de valorización o aprovechamiento”.
