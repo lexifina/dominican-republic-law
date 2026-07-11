@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto modificar el artículo 13 de la Ley núm. 11821, del 31 de mayo de 2021, sobre terminación de obras viales, escuelas y hospitales que se encuentran suspendidas, la cual fue modificada por la Ley núm. 83-24, del 13 de diciembre de 2024, a fin de incorporar una nueva obra al listado establecido en dicha disposición.
