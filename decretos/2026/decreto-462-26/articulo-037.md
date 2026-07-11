@@ -1,0 +1,1 @@
+Artículo 37.- Destino de los vehículos no aptos para circulación. Los vehículos clasificados de manera motivada como no aptos para circular, no identificables o irregularmente ensamblados solo podrán ser adjudicados para fines de chatarrización, desguace, reciclaje o aprovechamiento de materiales, y no para circulación vehicular.
