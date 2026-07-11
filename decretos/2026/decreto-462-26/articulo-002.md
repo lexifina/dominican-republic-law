@@ -1,0 +1,1 @@
+Artículo 2.- Finalidad. La finalidad del presente reglamento es establecer un régimen jurídico y procedimental claro, transparente y garantista para la subasta pública de los vehículos removidos y retenidos en los Centros de Retención Vehicular que no hayan sido reclamados dentro del plazo legal.
