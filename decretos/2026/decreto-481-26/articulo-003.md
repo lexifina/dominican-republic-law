@@ -1,0 +1,1 @@
+ARTÍCULO 3. Vigencia de las demás disposiciones. Se mantienen vigentes e inalterables las demás disposiciones contenidas en el Decreto núm. 156-25, del 24 de marzo de 2025, en cuanto no resulten modificadas por el presente decreto.
