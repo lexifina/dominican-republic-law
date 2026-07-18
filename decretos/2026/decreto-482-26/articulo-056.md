@@ -1,0 +1,5 @@
+Artículo 56.- Control del régimen fiscal y de los gastos tributarios. Todo proyecto de acto constitutivo, contrato de fideicomiso público o adenda que contemple la creación, modificación, ampliación o reconocimiento de un gasto tributario, incluyendo exenciones, exoneraciones, devoluciones, deducciones, tasas reducidas, tratamientos preferenciales u otros beneficios fiscales no previstos expresamente por la ley, deberá ser sometido previamente al Ministerio de Hacienda y Economía para la emisión de la no objeción fiscal correspondiente, conforme a la legislación vigente.
+
+Párrafo I.- La no objeción fiscal deberá valorar el impacto de la medida propuesta, su compatibilidad con la política fiscal, su incidencia presupuestaria y su conformidad con el régimen de gastos tributarios aplicable.
+
+Párrafo II.- La no objeción técnica fiscal no sustituye la aprobación del Congreso Nacional cuando esta sea exigida por la Constitución o por la ley, ni limita las competencias de fiscalización y control de la Dirección General de Impuestos Internos.
