@@ -1,0 +1,3 @@
+Artículo 38.- Régimen procedimental supletorio. El ejercicio de la potestad sancionadora por la Superintendencia de Bancos se regirá, en primer término, por la Ley núm. 28-23 y, en lo no previsto por esta, por la Ley núm. 183-02 Monetaria y Financiera, por el reglamento sancionador vigente dictado por la autoridad competente y, supletoriamente, por la Ley núm. 107-13, en cuanto resulte compatible con la naturaleza del procedimiento.
+
+Párrafo.- La aplicación de este régimen se entiende sin perjuicio de la potestad sancionadora que corresponda a la Superintendencia del Mercado de Valores conforme a la Ley núm. 24917 y al artículo 16, párrafo II, de la Ley núm. 28-23.
