@@ -1,0 +1,3 @@
+Artículo 23.- Articulación presupuestaria de los aportes públicos. La entidad fideicomitente deberá incorporar en su presupuesto anual los aportes públicos comprometidos a favor de los fideicomisos públicos que haya constituido o suscrito, y gestionar oportunamente las apropiaciones correspondientes conforme al calendario, lineamientos, clasificadores y procedimientos aplicables al Presupuesto General del Estado.
+
+Párrafo.- Cuando el fideicomiso dependa total o parcialmente de aportes públicos, el órgano de gobernanza competente deberá remitir a la entidad fideicomitente la programación financiera estimada para el ejercicio fiscal correspondiente, a fin de facilitar su incorporación en el ciclo presupuestario.
