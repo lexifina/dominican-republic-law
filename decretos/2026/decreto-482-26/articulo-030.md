@@ -1,0 +1,3 @@
+Artículo 30.- Publicidad de las adjudicaciones. Toda adjudicación de contratos realizada por un fideicomiso público deberá publicarse, en la forma, plazo y condiciones establecidos por la normativa aplicable, en el portal administrado por la Dirección General de Contrataciones Públicas y en los medios institucionales de transparencia del fideicomitente y del fideicomiso en los casos que aplique, incluyendo al menos la identificación del procedimiento, del adjudicatario, del monto adjudicado y del objeto contractual, en observancia de los principios de transparencia y rendición de cuentas, con respeto a las reservas legales y a la protección de datos personales.
+
+CAPÍTULO IX RENDICIÓN DE CUENTAS
