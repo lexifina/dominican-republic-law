@@ -1,0 +1,1 @@
+Artículo 3.- Designación. Se designa con el nombre “Boulevard Turístico Rafael de Jesús Perelló Abréu” la circunvalación de Baní, en el tramo carretero comprendido desde Ojo de Agua en el Distrito Municipal Paya, hasta la sección Galeón, municipio Matanzas, provincia Peravia.
