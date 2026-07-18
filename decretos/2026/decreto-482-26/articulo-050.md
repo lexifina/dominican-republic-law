@@ -1,0 +1,1 @@
+Artículo 50.- Reglas para la imposición de sanciones. En la imposición de las sanciones deberán observarse los criterios y principios previstos en la Ley núm. 107-13, en especial los relativos a legalidad, proporcionalidad, razonabilidad, responsabilidad y graduación de la sanción.
