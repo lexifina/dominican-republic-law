@@ -1,0 +1,1 @@
+Artículo 29.- Principios aplicables a la contratación. Los procesos de contratación de los fideicomisos públicos deberán observar los principios de transparencia, publicidad, igualdad, libre competencia, eficiencia, economía, rendición de cuentas y demás principios establecidos en la normativa de compras y contrataciones públicas.
