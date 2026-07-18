@@ -1,0 +1,1 @@
+Artículo 47.- Sanciones por infracciones leves. A las fiduciarias que incurran en infracciones leves tipificadas por la ley podrá imponérseles multa de veinte (20) a cincuenta (50) salarios mínimos del sector público, según la gravedad del hecho y los criterios de graduación legalmente aplicables.
