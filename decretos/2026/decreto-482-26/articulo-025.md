@@ -1,0 +1,3 @@
+Artículo 25.- Compras y contrataciones. Los procesos de selección de proveedores, adjudicación y contratación de obras, bienes y servicios con cargo al patrimonio fideicomitido de los fideicomisos públicos se regirán obligatoriamente por la Ley núm. 4725, sobre Compras y Contrataciones Públicas, su reglamento de aplicación y las normas, directrices y criterios emitidos por la Dirección General de Contrataciones Públicas.
+
+Párrafo.- Los procesos de contratación deberán tramitarse a través del sistema electrónico administrado por la Dirección General de Contrataciones Públicas, salvo las excepciones expresamente previstas en la normativa aplicable.
