@@ -1,0 +1,3 @@
+Artículo 7.- Naturaleza del cargo. El Director Ejecutivo es el órgano unipersonal de apoyo operativo encargado de coordinar y ejecutar las actuaciones que le sean atribuidas por la ley, este reglamento y el acto constitutivo, bajo las directrices del fideicomitente o del órgano de gobernanza competente, cuando el acto constitutivo o el acto que autorice la constitución del fideicomiso así lo prevean.
+
+Párrafo.- El Director Ejecutivo no tendrá facultades de administración fiduciaria, representación de la fiduciaria ni disposición del patrimonio fideicomitido, salvo las actuaciones materiales o instrumentales expresamente autorizadas por el acto constitutivo y siempre dentro del marco legal aplicable.
