@@ -1,0 +1,3 @@
+Artículo 32.- Concepto y alcance de la rendición de cuentas. La rendición de cuentas consiste en la presentación de información comprobada, documentada y detallada sobre la gestión realizada por la fiduciaria para el cumplimiento del objeto del fideicomiso público, conforme a la Ley núm. 189-11, la Ley núm. 28-23, este reglamento y el acto constitutivo.
+
+Párrafo.- La fiduciaria deberá informar de manera oportuna al fideicomitente y, cuando corresponda, a los fideicomisarios o beneficiarios, sobre cualquier hecho económico, jurídico, administrativo o contable relevante que afecte el desarrollo normal del fideicomiso, indicando las medidas adoptadas o propuestas para su corrección o mitigación.
