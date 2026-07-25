@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene por objeto declarar el día 28 de noviembre de cada año como “Día Nacional del Médico Geriatra Dominicano”, con el propósito de reconocer y homenajear la labor de los profesionales de la geriatría en la República Dominicana y el legado del doctor Tabaré Rafael de los Santos Báez.
