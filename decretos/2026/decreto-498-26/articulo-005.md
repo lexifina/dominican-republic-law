@@ -1,0 +1,1 @@
+ARTÍCULO 5. Compromiso ético. Los miembros de la Comisión, antes de asumir sus funciones, deberán suscribir un compromiso ético, declarando su independencia, la inexistencia de conflictos de interés y su deber de confidencialidad.
