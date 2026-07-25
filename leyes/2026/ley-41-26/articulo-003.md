@@ -1,0 +1,1 @@
+Artículo 3.- Declaratoria. Se declara el 28 de noviembre de cada año como “Día Nacional del Médico Geriatra Dominicano”.
