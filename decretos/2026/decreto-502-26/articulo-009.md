@@ -1,0 +1,3 @@
+ARTÍCULO 9. Tramitación de denuncias internacionales. Las denuncias o informaciones de origen internacional recibidas a través de canales diplomáticos serán canalizadas por el Ministerio de Relaciones Exteriores, que las remitirá de inmediato al Ministerio de Trabajo y al Ministerio de Industria, Comercio y Mipymes para su valoración preliminar, dentro del ámbito de sus respectivas competencias.
+
+Cuando de dicha valoración resulten indicios razonables que ameriten la aplicación del procedimiento previsto en el presente decreto, las informaciones correspondientes serán remitidas de inmediato a la Dirección General de Aduanas para su tramitación conforme a los artículos 6 y siguientes, sin perjuicio de los mecanismos de cooperación internacional legalmente establecidos.
