@@ -1,0 +1,15 @@
+ARTÍCULO 6. Inicio del procedimiento administrativo. En ejercicio de la potestad aduanera conferida en la Ley núm. 168-21, de Aduanas, la Dirección General de Aduanas será la institución responsable de la tramitación del procedimiento administrativo previsto en el presente decreto. Cuando la naturaleza del caso lo requiera, podrá solicitar la colaboración técnica de las instituciones competentes, conforme al deber de coordinación previsto en el artículo 25 de la referida ley.
+
+PÁRRAFO I. El procedimiento administrativo podrá iniciarse de oficio por la Dirección General de Aduanas o como consecuencia de una denuncia presentada por cualquier persona física o jurídica, cuando existan indicios razonables de que una mercancía, producto o bien destinado a ser importado al territorio aduanero de la República Dominicana ha sido producido, fabricado, extraído, procesado o elaborado, total o parcialmente, mediante trabajo forzoso. Las denuncias deberán contener información objetiva, verificable y suficientemente
+
+- 135 -
+
+circunstanciada que permita identificar la mercancía, el productor, proveedor o la cadena de suministro respecto de la cual se alegue la existencia de trabajo forzoso.
+
+PÁRRAFO II. Una vez iniciado el procedimiento, la Dirección General de Aduanas podrá requerir al importador la información y documentación que resulte pertinente para la tramitación del expediente, otorgándole un plazo de treinta (30) días hábiles para su presentación, prorrogable por una sola vez, por el mismo período, cuando existan causas debidamente justificadas, garantizando en todo momento el ejercicio de su derecho de defensa y el debido proceso administrativo.
+
+PÁRRAFO III. Cuando de la información recabada se desprendan indicios razonables sobre la posible utilización de trabajo forzoso, la Dirección General de Aduanas solicitará al Ministerio de Trabajo la emisión de un informe técnico especializado dentro del ámbito de sus competencias, respecto de los hechos objeto de evaluación, en el que determine si existen elementos suficientes para determinar que la mercancía, producto o bien objeto del procedimiento ha sido producido, fabricado, extraído, procesado o elaborado, total o parcialmente, mediante trabajo forzoso. La determinación técnica contenida en dicho informe servirá de fundamento para la decisión administrativa que corresponda adoptar a la Dirección General de Aduanas conforme al presente decreto. La decisión administrativa firme que disponga la prohibición de importación dará lugar a su incorporación en el registro administrativo previsto en el artículo 12.
+
+PÁRRAFO IV. La Dirección General de Aduanas podrá requerir información a las demás instituciones públicas competentes cuando ello resulte necesario para la adecuada tramitación del procedimiento administrativo.
+
+PÁRRAFO V. Cuando de las actuaciones realizadas se desprendan elementos que puedan constituir infracciones administrativas o penales ajenas al ámbito de competencia de la Dirección General de Aduanas, esta remitirá las informaciones correspondientes a las autoridades competentes para los fines legales que correspondan.
