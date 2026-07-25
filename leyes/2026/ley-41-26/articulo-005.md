@@ -1,0 +1,1 @@
+Artículo 5.- Promoción. El Ministerio de Salud Pública y Asistencia Social (MISPAS), con la colaboración del Consejo Nacional de la Persona Envejeciente (CONAPE), organizará y promoverá actividades que resalten la importancia de la geriatría y fomenten el cuidado integral de la salud de los adultos mayores.
