@@ -1,0 +1,1 @@
+Artículo 1.- Estimación de ingresos. Se aprueba una nueva estimación de los ingresos del Gobierno Central para el ejercicio presupuestario del año 2026, por un monto de un millón de millones trescientos ochenta y tres mil doscientos treinta y seis millones cuatrocientos cincuenta y tres mil quinientos cuarenta y seis pesos dominicanos (RD$1,383,236,453,546.00).
