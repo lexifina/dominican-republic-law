@@ -1,0 +1,1 @@
+Artículo 8.- Restricciones para incorporar disposiciones no previstas en el ejercicio presupuestario del año 2026. Se autoriza al Poder Ejecutivo, para que, a través del Ministerio de Hacienda y Economía, accione y restrinja cualquier disposición administrativa no prevista en el marco de la Ley núm.99-25 y la presente ley que la modifica.
