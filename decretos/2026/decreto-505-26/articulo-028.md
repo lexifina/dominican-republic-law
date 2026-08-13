@@ -1,0 +1,3 @@
+ARTÍCULO 28. Se autoriza al Ayuntamiento municipal de Moca, provincia Espaillat, a vender a Felicia Antonia Henríquez García, titular de la cédula de identidad y electoral núm. 054-0072295-4, por la suma de trescientos veintidós mil ciento diez pesos dominicanos con 00/100 (RD$322,110.00), una porción de terreno con una extensión superficial de ciento siete punto treinta y siete metros cuadrados (107.37 m2), ubicada dentro del solar municipal núm. 03 (parte), manzana municipal núm. 160, D. C. núm. 01, ubicado en sector Guachupita, del municipio de Moca, provincia Espaillat, con los siguientes linderos:
+
+1. Al norte, solar núm. 3 (resto). 2. Al sur, solar núm. 3 (resto). 3. Al este, solar núm. 4. 4. Al oeste, calle Tunti Cáceres.
