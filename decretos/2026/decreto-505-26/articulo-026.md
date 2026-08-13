@@ -1,0 +1,3 @@
+ARTÍCULO 26. Se autoriza al Ayuntamiento municipal de Moca, provincia Espaillat, a vender a Reyna Narcisa Castro Jiménez, titular de la cédula de identidad y electoral núm. 054-0065777-0, por la suma de doscientos cincuenta y cinco mil cuatrocientos dos pesos dominicanos con 86/100 (RD$255,402.86), una porción de terreno con una extensión superficial de sesenta y cinco punto noventa y siete metros cuadrados (65.97 m2), ubicada dentro del solar municipal núm. 1-Pro. (parte), porción E, D. C. núm. 01, ubicado en el barrio San José, sector Quija Quieta, del municipio de Moca, provincia Espaillat, con los siguientes linderos:
+
+1. Al norte, Peatonal A. 2. Al sur, solar núm. 1-Pro. 3. Al este, solar núm. 1-Pro. 4. Al oeste, solar núm. 1-Pro.
