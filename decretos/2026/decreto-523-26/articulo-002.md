@@ -1,0 +1,5 @@
+ARTÍCULO 2. La Autoridad Portuaria Dominicana, a través de su Consejo de Administración, regularizará y determinará, mediante contrato, las condiciones técnicas y legales para la operación del puerto de que se trata, velando por que las actividades y operaciones se circunscriban a lo establecido en el artículo 1 del presente decreto, así como lo dispuesto en las leyes y reglamentos vigentes.
+
+PÁRRAFO I. El Consorcio Energético Palenque, LTD, deberá obtener las autorizaciones y permisos que sean necesarios para el desarrollo de las operaciones del puerto que puedan requerirse en los diferentes modelos de negocios para sus operaciones, con el fin de que se realicen de forma adecuada y en cumplimiento a las leyes nacionales vigentes.
+
+PÁRRAFO II. En caso de incumplimiento, las autoridades correspondientes podrán suspender, en la forma que indique la ley, las operaciones del puerto de que se trata hasta tanto el Consorcio Energético Palenque, LTD regularice cualquier situación en referencia a dichos permisos.
