@@ -1,0 +1,5 @@
+ARTÍCULO 23. Queda modificado el artículo 12 del Decreto núm. 263-09, del 27 de marzo de 2009, para que en lo adelante diga y disponga lo siguiente:
+
+ARTÍCULO 12. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Milagros Lugo Hidalgo de Reinoso, titular de la cédula de identidad y electoral núm. 031-0302717-7, única heredera de la finada Gloria María Hidalgo, según acto de determinación de herederos núm. 242, folio 250, del 6 de febrero de 2024, por la suma de cuarenta y nueve mil setecientos cincuenta y siete pesos dominicanos con 50/100 (RD$49,757.50), el solar municipal núm. 3, manzana municipal núm. 10, dentro de la parcela catastral núm. 199, D. C. núm. 06, una porción de terreno con una extensión superficial de ciento cincuenta y tres punto diez metros cuadrados (153.10 m2), ubicado en el sector Fernández Domínguez, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 2. 2. Al sur, solar municipal núm. 4. 3. Al este, calle núm. 4. 4. Al oeste, solar municipal núm. 7.
