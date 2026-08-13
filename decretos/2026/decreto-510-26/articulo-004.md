@@ -1,0 +1,1 @@
+ARTÍCULO 4. Vigencia. La presente delegación permanecerá vigente por un período de doce (12) meses, y se prorrogará automáticamente hasta tanto sea modificada o dejada sin efecto mediante otro decreto del Poder Ejecutivo.
