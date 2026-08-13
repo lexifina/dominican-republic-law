@@ -1,0 +1,1 @@
+ARTÍCULO 4. Funcionamiento. En el contrato de fideicomiso público se establecerá una estructura matriz que permita apoyar el cumplimiento del objeto del Fideicomiso Público de Viviendas para Maestros con la posibilidad de incorporación de otros fideicomisos públicos, de conformidad con la Ley núm. 28-23, sobre Fideicomiso Público.
