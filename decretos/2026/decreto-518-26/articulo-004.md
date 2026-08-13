@@ -1,0 +1,1 @@
+ARTÍCULO 4. Se exhorta al Banco Central de la República Dominicana y al Ayuntamiento del Municipio de Boca Chica, a adoptar, en el ámbito de sus respectivas atribuciones legales, las medidas administrativas necesarias para la ejecución del presente decreto y la adecuación de sus actuaciones al ordenamiento jurídico vigente.
