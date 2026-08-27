@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deroga el artículo 15 del Decreto núm. 330-20, del 16 de agosto de 2020, que designó al Viceministro Administrativo y Financiero del antiguo Ministerio de Economía, Planificación y Desarrollo, como consecuencia de la supresión del referido cargo.
