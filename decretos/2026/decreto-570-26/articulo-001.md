@@ -1,0 +1,11 @@
+ARTÍCULO 1. Se autoriza al Ayuntamiento del municipio Monte Plata, provincia Monte Plata a vender los siguientes inmuebles a:
+
+1. Publilatina, S. R. L, entidad comercial constituida de conformidad con las leyes de la República Dominicana e inscrita en el Registro Nacional de Contribuyentes (RNC) bajo el núm. 1-30-80065-2, debidamente representada para estos fines por el señor Diego Carbonell Thielen, venezolano, mayor de edad, soltero, titular de la cédula de identidad núm. 402-2191406-8, respecto de una porción de terreno ubicada dentro del ámbito de la parcela núm. 41, distrito catastral núm. 64-B, amparada en la constancia anotada matrícula núm. 1200001822, emitida por el Registro de Títulos de Monte Plata, con una extensión superficial de ochenta y siete mil veintisiete punto noventa y cuatro metros cuadrados (87,027.94 m2), ubicada en el municipio Monte Plata, provincia Monte Plata, por el monto de dos millones trescientos seis mil doscientos cuarenta pesos dominicanos con 41/100 (RD$2,306,240.41), con los siguientes linderos:
+
+1. Al norte, Carlito Alvarado. 2. Al sur, Suc. Hernández. 3. Al este, Suc. Hernández. 4. Al oeste, Carlito Alvarado.
+
+- 121 -
+
+2. Publilatina, S. R. L, entidad comercial constituida de conformidad con las leyes de la República Dominicana e inscrita en el Registro Nacional de Contribuyentes (RNC) bajo el núm. 1-30-80065-2, debidamente representada para estos fines por el señor Diego Carbonell Thielen, venezolano, mayor de edad, soltero, titular de la cédula de identidad núm. 402-2191406-8, respecto de una porción de terreno ubicada dentro del ámbito de la parcela núm. 41, distrito catastral núm. 64-B, amparada en la constancia anotada matrícula núm. 1200001822, emitida por el Registro de Títulos de Monte Plata, con una extensión superficial de trescientos seis mil ciento tres punto ochenta y nueve metros cuadrados (306,103.89 m2), ubicada en el municipio Monte Plata, provincia Monte Plata, por el monto de siete millones cuatrocientos noventa y nueve mil quinientos cuarenta y cinco pesos dominicanos con 30/100 (RD$7,499,545.30), con los siguientes linderos:
+
+1. Al norte, Lorenzo Monegro. 2. Al sur, Suc. Hernández. 3. Al este, Lorenzo Monegro. 4. Al oeste, Coronel Justo de la Cruz.
