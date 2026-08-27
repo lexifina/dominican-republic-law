@@ -1,0 +1,9 @@
+ARTÍCULO 1. Se dispone la entrega en extradición a los Estados Unidos de América del nacional dominicano Fidel Antonio Knight Cerda, en virtud de la acusación sustitutiva con el número de causa penal 22-452 (DRD) (también conocida como 3:22-cr-00452-RAM), presentada el 7 de septiembre del 2023 en el Tribunal de Distrito de los Estados Unidos para el Distrito de Puerto Rico, mediante la cual se le acusa de los siguientes delitos:
+
+Cargo uno: asociación delictuosa para distribuir cinco kilogramos o más de una mezcla o sustancia que contenga una cantidad detectable de cocaína, con la intención, el conocimiento y motivos razonables para creer que dicha sustancia sería importada ilegalmente a los Estados Unidos, en violación del Título 21, Código de los Estados Unidos, secciones 963, 959(a) y 960;
+
+Cargo dos: complicidad y encubrimiento entre ellos y con terceros, distribuyendo a sabiendas e intencionadamente cinco kilogramos o más de una mezcla o sustancia que contenía una cantidad detectable de cocaína, con la intención, el conocimiento y motivos razonables para creer que dicha sustancia sería importada ilegalmente a los Estados Unidos, en violación del Título 21, Código de los Estados Unidos, secciones 959(a) y 960, y del Título 18, Código de los Estados Unidos, Sección 2; y
+
+Cargo tres: asociación delictuosa para cometer delitos de lavado de activos, en violación del Título 18, Código de los Estados Unidos, secciones 1956(h), 1956(a)(1)(B)(i) y 1956(a)(1)(A)(i).
+
+PÁRRAFO. Dicha entrega en extradición se dispone bajo la condición de que la parte requirente cumplirá con la garantía establecida en el artículo 6 del Tratado de Extradición suscrito entre el Gobierno de la República Dominicana y el Gobierno de los Estados Unidos de América, aprobado mediante la Resolución núm. 507-16, del 10 de junio de 2016.
