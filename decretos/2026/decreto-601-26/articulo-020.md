@@ -1,0 +1,3 @@
+Artículo 20.- Registro o habilitación de agencias de jugadores. Las agencias de jugadores que intermedien o participen en operaciones vinculadas al béisbol profesional sujetas a este reglamento deberán inscribirse en el registro administrativo o cumplir el régimen de habilitación que se establezca conforme a la normativa vigente.
+
+Párrafo.- La Dirección Ejecutiva determinará, mediante acto administrativo motivado, el procedimiento, los requisitos, la vigencia, las obligaciones y las causas de suspensión o cancelación, con sujeción a los principios de legalidad, razonabilidad y debido procedimiento administrativo.
