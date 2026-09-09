@@ -1,0 +1,3 @@
+Artículo 24.- Supervisión del béisbol recreativo. La Dirección Ejecutiva coordinará la supervisión de práctica del béisbol recreativo en la República Dominicana, con la finalidad de promover su desarrollo ordenado, la seguridad de los participantes, la equidad en la competición y la formación en valores deportivos.
+
+Párrafo.- La supervisión comprenderá, dentro del ámbito de competencia de la Dirección del Comisionado Nacional de Béisbol, y en coordinación con las entidades rectoras correspondientes, a las ligas, asociaciones y demás organizaciones que desarrollen béisbol recreativo en el territorio nacional, incluidas las categorías infantiles y juveniles.
