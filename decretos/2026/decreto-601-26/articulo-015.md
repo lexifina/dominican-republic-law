@@ -1,0 +1,3 @@
+Artículo 15.- Transparencia contractual y consentimiento informado. Los contratos, acuerdos, autorizaciones, consentimientos o documentos vinculados a la participación, representación, entrenamiento, evaluación, promoción, transferencia o contratación de jugadores deberán redactarse de forma clara, comprensible y suficiente, conforme a la naturaleza de la relación jurídica de que se trate.
+
+Párrafo.- Cuando el documento involucre a menores de edad, deberá constar la intervención de sus padres, madres, tutores o responsables legales, sin perjuicio de la participación progresiva del atleta conforme a su edad, madurez y normativa aplicable.
