@@ -1,0 +1,3 @@
+Artículo 30.- Condiciones de la infraestructura deportiva. La Dirección del Comisionado Nacional de Béisbol, a través de la Dirección Técnica de Béisbol, velará por que las instalaciones destinadas a la práctica del béisbol recreativo reúnan condiciones adecuadas de seguridad, higiene, funcionalidad y calidad, conforme a los estándares técnicos aplicables y sin perjuicio de las competencias de otras autoridades administrativas.
+
+Párrafo.- La Dirección podrá emitir recomendaciones técnicas, promover mejoras y coordinar apoyos institucionales para el acondicionamiento de campos de béisbol, de conformidad con la normativa vigente, la disponibilidad presupuestaria y las competencias de las autoridades responsables.
