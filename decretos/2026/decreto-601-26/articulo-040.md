@@ -1,0 +1,1 @@
+Artículo 40.- Idoneidad del personal técnico. Los entrenadores y demás miembros del personal técnico de las academias deberán acreditar su formación, experiencia o competencias necesarias para el desempeño de sus funciones, conforme a los criterios que establezca la Dirección Ejecutiva mediante resolución motivada.
