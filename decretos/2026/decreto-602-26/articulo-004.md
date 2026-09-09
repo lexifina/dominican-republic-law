@@ -1,0 +1,1 @@
+ARTÍCULO 4. Las empresas que se establezcan en el parque de zonas francas PARQUE INDUSTRIAL SAN ANTONIO DE GUERRA, una vez aprobadas por el Consejo Nacional de Zonas Francas de Exportación (CNZFE), se beneficiarán de los incentivos, exenciones y demás beneficios contenidos en las leyes, decretos y reglamentos vigentes, así como de aquellos que pudiesen dictarse en el futuro.
