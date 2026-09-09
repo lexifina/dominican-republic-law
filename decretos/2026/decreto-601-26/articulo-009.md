@@ -1,0 +1,3 @@
+Artículo 9.- Supervisión del béisbol profesional. La Dirección Ejecutiva coordinará la supervisión de la práctica del béisbol profesional en la República Dominicana, de conformidad con la Ley núm. 356-05, General de Deportes, el Decreto núm. 691-23 y las demás normas aplicables, a fin de promover la integridad de la competición, la transparencia de las operaciones y la protección de los derechos de los jugadores y de los equipos.
+
+Párrafo.- Esta supervisión comprenderá a las ligas y organizaciones de béisbol profesional que operen en el territorio nacional, dentro del ámbito de competencia de la Dirección del Comisionado Nacional de Béisbol.
