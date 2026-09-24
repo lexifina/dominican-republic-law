@@ -1,0 +1,5 @@
+Artículo 16.- Alcance internacional del pasaporte diplomático y oficial. El pasaporte diplomático y el pasaporte oficial son documentos oficiales de viaje del Estado dominicano destinados a identificar en el exterior la condición funcional, institucional o representativa de su titular, en los términos previstos en este reglamento y en la normativa aplicable.
+
+Párrafo I.- La expedición de estos documentos tiene por finalidad facilitar el ejercicio de funciones, cargos, comisiones o misiones oficiales en el exterior, así como acreditar la vinculación de su titular con el Estado dominicano en el marco de sus relaciones internacionales.
+
+Párrafo II.- El reconocimiento, aceptación y efectos del pasaporte diplomático u oficial en el exterior estarán sujetos al derecho internacional aplicable, a la legislación del Estado receptor y a las prácticas internacionalmente admitidas, sin perjuicio de la competencia soberana del Estado dominicano para regular su expedición, uso, control y devolución.
