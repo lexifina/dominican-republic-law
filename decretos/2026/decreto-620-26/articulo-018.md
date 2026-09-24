@@ -1,0 +1,3 @@
+Artículo 18.- Categorías de personas beneficiarias. Podrán ser personas beneficiarias de pasaporte diplomático u oficial aquellas que, en razón de su cargo, función, misión, designación, condición institucional o habilitación expresa prevista en la ley o en este reglamento, reúnan los presupuestos materiales y formales que justifiquen su otorgamiento. La determinación de la categoría del pasaporte corresponderá a la naturaleza de la función o misión que motive su expedición.
+
+Párrafo.- La condición de persona beneficiaria deberá apreciarse de manera estricta y conforme a las categorías expresamente previstas en este reglamento, sin que puedan extenderse sus efectos por analogía, mera conveniencia administrativa o criterio discrecional no motivado.
