@@ -1,0 +1,1 @@
+ARTÍCULO TERCERO: Los asuntos oficiales serán despachados por la vía ordinaria. Los interesados deberán dirigirse a los ministerios y dependencias correspondientes, y estos, a su vez, tramitarán ante la Presidencia de la República los asuntos que requieran la intervención del Presidente, a través de los canales regulares de comunicación institucional designados para tales fines.
