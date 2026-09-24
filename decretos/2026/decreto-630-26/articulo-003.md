@@ -1,0 +1,3 @@
+ARTÍCULO 3: Con carácter excepcional, en el marco de situaciones de emergencia nacional en las que exista un peligro o amenaza evidente de pérdida de vidas humanas, con especial atención a las crisis sanitarias, la institución autorizada mediante el presente decreto, podrá realizar la contratación de emergencia mediante procedimiento de selección directa, previo informe justificativo con motivación reforzada, que explique por qué no resulta viable o proporcional realizar el procedimiento de manera competitiva, de conformidad con lo establecido en el párrafo I del artículo 78 de la Ley núm. 47-25, del 28 de julio de 2025, y en los párrafos I y II del artículo 156 del Decreto núm. 52-26.
+
+- 122 -
