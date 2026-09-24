@@ -1,0 +1,1 @@
+Artículo 7.- Entrada en vigencia. Esta ley entrará en vigencia después de su promulgación y publicación según lo establecido en la Constitución, y una vez transcurridos los plazos señalados en el Código Civil de la República Dominicana.
