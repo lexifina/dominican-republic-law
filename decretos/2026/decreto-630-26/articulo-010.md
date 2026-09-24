@@ -1,0 +1,1 @@
+ARTÍCULO 10. Se designa formalmente al Consejo Unificado de las Empresas Distribuidoras de Electricidad (CUED) como la instancia de coordinación de la aplicación del presente decreto y de la supervisión de las contrataciones que se realicen en el marco del mismo.
