@@ -1,0 +1,3 @@
+ARTÍCULO 3. El Parque de Zonas Francas ZONA FRANCA CIRCUNVALACIÓN KM 22 funcionará en tres (3) porciones de terrenos colindantes que en conjunto totalizan ciento cuarenta y cuatro mil seiscientos cincuenta y nueve punto noventa metros cuadrados (144,659.90 m2), dentro del ámbito de las parcelas identificadas como 11-A (14,658.50 m2), 11-B (80,001.40 m2) y 30 (50,000.00 m2) todas pertenecientes al distrito catastral 21, sector Arroyo Indio, municipio Pedro Brand, provincia Santo Domingo, República Dominicana, correspondiéndoles los siguientes linderos:
+
+Al norte: parcelas núms. 30 (resto) y 11-B (resto) Al sur: parcela núm. 11-B (resto) y carretera Pedregal – La Cuaba Al este: carretera Pedregal – La Cuaba Al oeste: parcela núm. 11-A (resto)
