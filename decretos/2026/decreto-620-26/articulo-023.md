@@ -1,0 +1,3 @@
+Artículo 23.- Solicitud de expedición o renovación. La expedición o renovación de pasaportes diplomáticos y oficiales se solicitará por escrito ante el Ministerio de Relaciones Exteriores, por conducto de la máxima autoridad de la institución a la que pertenezca la persona beneficiaria, con el cumplimiento de los requisitos establecidos en este reglamento y en las normas complementarias aplicables.
+
+Párrafo.- Las personas expresamente exceptuadas por este reglamento podrán formular su solicitud directamente ante el Ministerio de Relaciones Exteriores, sin perjuicio del cumplimiento de los requisitos de emisión o renovación correspondientes.
