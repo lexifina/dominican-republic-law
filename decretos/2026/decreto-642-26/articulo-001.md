@@ -1,0 +1,1 @@
+ARTÍCULO PRIMERO: Cambiar temporalmente la residencia oficial del presidente de la República de la ciudad de Santo Domingo de Guzmán, Capital de la República Dominicana, a la ciudad de Santiago de los Caballeros, por el período comprendido entre el 14 y el 16 de septiembre de 2026.
