@@ -1,0 +1,1 @@
+Artículo 4.- Actividades. El Ministerio de Agricultura, en coordinación con las autoridades provinciales y municipales, desarrollará programas, proyectos e incentivos destinados a fomentar la productividad, innovación, tecnificación, procesamiento, comercialización y exportación del tomate producido en Azua.
