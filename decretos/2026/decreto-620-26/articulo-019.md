@@ -1,0 +1,3 @@
+Artículo 19.- Beneficiarios por vínculo familiar y dependencia. La expedición de pasaporte diplomático u oficial a cónyuge, compañero o compañera permanente, hijos menores o personas en situación de dependencia legalmente acreditada, solo procederá siempre que el vínculo, la convivencia, la dependencia o la situación jurídica correspondiente se acrediten de manera suficiente y guarden relación directa con la condición de la persona titular principal.
+
+Párrafo I.- La vigencia, conservación y uso del pasaporte expedido por vínculo familiar o dependencia quedarán subordinados a la subsistencia de la causa que justificó su otorgamiento y a la permanencia de la situación jurídica o material que le sirve de fundamento.
