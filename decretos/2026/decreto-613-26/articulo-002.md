@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes e inalterables, en todos sus efectos, aquellas disposiciones contenidas en el Decreto núm. 64-20, del 29 de enero de 2020, que no hayan sido modificadas por medio del presente decreto.
