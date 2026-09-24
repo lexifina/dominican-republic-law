@@ -1,0 +1,1 @@
+Artículo 15.- Controles. Las personas titulares de estos pasaportes estarán sujetas a los controles aduanales, migratorios y de seguridad legalmente aplicables, sin perjuicio de las facilidades protocolares que procedan conforme a la normativa vigente.
