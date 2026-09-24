@@ -1,0 +1,3 @@
+ARTÍCULO 8. Los procedimientos de contratación iniciados al amparo del Decreto núm. 517-25, del 8 de septiembre de 2025, con anterioridad a la entrada en vigor de la Ley núm. 47-25, del 28 de julio de 2025, de Contrataciones Públicas, continuarán rigiéndose, hasta su conclusión, por las disposiciones legales y reglamentarias vigentes al momento de su convocatoria, de conformidad con lo establecido en el artículo 245 de la referida ley.
+
+PÁRRAFO. Los procedimientos de contratación que se inicien al amparo del presente decreto se regirán por las disposiciones de la Ley núm. 47-25, del 28 de julio de 2025, de Contrataciones Públicas, su Reglamento de Aplicación aprobado mediante el Decreto núm. 52-26 y las demás normas complementarias aplicables.
