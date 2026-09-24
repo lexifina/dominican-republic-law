@@ -1,0 +1,3 @@
+Artículo 33.- Deber de informar cambios relevantes. La persona titular y, cuando corresponda, la institución solicitante estará obligadas a informar al Ministerio de Relaciones Exteriores, de manera inmediata o dentro del plazo que administrativamente se establezca, cualquier cambio de cargo, función, destino, misión, vínculo familiar, condición de dependencia, estado civil, guarda legal o cualquier otra circunstancia relevante que pueda incidir en la vigencia, control, uso o procedencia del pasaporte diplomático u oficial.
+
+Párrafo.- El incumplimiento de este deber podrá ser valorado para fines de control administrativo, cancelación del documento, determinación de responsabilidades o denegación de nuevas solicitudes, según la gravedad del caso.
