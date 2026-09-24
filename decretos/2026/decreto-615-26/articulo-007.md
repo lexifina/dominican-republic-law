@@ -1,0 +1,1 @@
+Artículo 7. Informes periódicos. El Ministerio de Medio Ambiente y Recursos Naturales, al igual que el Ministerio de Defensa, presentarán periódicamente al presidente de la República, informes sobre riesgos, amenazas, incidentes y resultados de las acciones implementadas en cumplimiento del presente decreto.
