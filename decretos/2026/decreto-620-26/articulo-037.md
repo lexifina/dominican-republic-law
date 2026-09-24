@@ -1,0 +1,5 @@
+Artículo 37.- Características y seguridad del documento. Los pasaportes diplomáticos y oficiales deberán cumplir con las características físicas, lógicas, gráficas, documentales y funcionales que garanticen su autenticidad, integridad, durabilidad, identificación, trazabilidad y resistencia frente a alteraciones, falsificaciones, reproducciones no autorizadas o cualquier otra forma de uso indebido.
+
+Párrafo I.- El diseño, formato, contenido visible, elementos de validación y mecanismos generales de seguridad de los pasaportes diplomáticos y oficiales serán definidos conforme a los requerimientos técnicos e institucionales aplicables, sin perjuicio de la reserva que corresponda respecto de la información sensible vinculada a su fabricación, personalización, control o verificación.
+
+Párrafo II.- Las medidas de seguridad documental deberán ser administradas y actualizadas de manera coordinada por las autoridades competentes, atendiendo a los principios de seguridad documental, prevención del fraude, continuidad del servicio y protección del interés público.
