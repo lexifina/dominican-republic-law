@@ -1,0 +1,1 @@
+ARTÍCULO SEGUNDO: Los ministros, viceministros, directores generales y demás funcionarios que dependan directamente del Poder Ejecutivo permanecerán al frente de sus respectivos despachos y dispondrán lo necesario para que la marcha administrativa no sufra alteración alguna con motivo del presente decreto.
