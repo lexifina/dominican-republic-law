@@ -1,0 +1,1 @@
+ARTÍCULO 5. Cada procedimiento realizado al amparo del presente decreto deberá estar sustentado en un informe técnico justificativo que plasme las causas de la emergencia declarada y acredite que los bienes, servicios u obras objeto de contratación resultan indispensables para atender las circunstancias que motivan la aplicación del procedimiento de excepción.
