@@ -1,0 +1,1 @@
+Artículo 44.- Derogaciones. Quedan derogados los decretos núm. 956, del 9 de junio de 1975; núm. 217, del 18 de septiembre de 1978; y núm. 971, del 13 de abril de 1983, así como cualquier otra disposición reglamentaria de igual o inferior jerarquía que les sea contraria.
