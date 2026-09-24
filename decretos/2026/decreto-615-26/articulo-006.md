@@ -1,0 +1,1 @@
+Artículo 6. Participación ciudadana y denuncia. Las instituciones competentes habilitarán plataformas tecnológicas y mecanismos de denuncia confidencial para reportar actividades que amenacen los recursos naturales estratégicos, garantizando la protección de denunciantes y colaboradores de buena fe.
