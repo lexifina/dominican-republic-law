@@ -1,0 +1,1 @@
+Artículo 3. Planes operativos. Se instruye al Comité Nacional Antiterrorista y a la Dirección Nacional Antiterrorista (DNA) a incorporar dentro de sus planes operativos prioritarios la identificación, prevención y neutralización de amenazas vinculadas al terrorismo medioambiental, en contra de las infraestructuras ecológicas estratégicas del país.
