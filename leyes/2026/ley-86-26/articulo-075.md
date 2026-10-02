@@ -1,0 +1,1 @@
+Artículo 75.- Licencia de operación de juegos de azar por internet. Los juegos de azar por internet solo serán operados por personas jurídicas a las cuales se les haya otorgado una licencia de operación emitida por el Consejo de Juegos de Azar.

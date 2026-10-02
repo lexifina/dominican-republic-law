@@ -1,0 +1,1 @@
+Artículo 189.- Régimen provisional de la Comisión Hípica Nacional. Hasta tanto sea sometido y aprobado el nuevo reglamento de la Comisión Hípica Nacional, esta continuará siendo regida por las normativas vigentes al momento de la entrada en vigencia de esta ley, excepto aquellas que resulten derogadas o modificadas por la misma.

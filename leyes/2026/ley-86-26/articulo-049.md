@@ -1,0 +1,1 @@
+Artículo 49.- Instalación y operación de casinos en hoteles. Los casinos únicamente podrán ser instalados y operados en hoteles en funcionamiento que hayan sido clasificados con cuatro estrellas o más por la autoridad competente.
