@@ -1,0 +1,3 @@
+Artículo 182.- Proceso de adecuación de los contratos de concesión vigentes. En un plazo de un año, a partir de la entrada en vigencia de esta ley, aquellas empresas de apuestas o de juegos de azar con las que el Estado haya suscrito contratos de concesión u otro tipo de acto jurídico similar, deberá someterse, dentro del año siguiente a la entrada en vigencia de esta ley, a este proceso de adecuación para el otorgamiento de una nueva licencia de operación, sustitutiva del contrato de concesión, previo pago de impuestos y tasas, depósitos de documentos y enlace a las soluciones tecnológicas establecidas en esta ley.
+
+Párrafo.- La adecuación a que se refiere este artículo no implicará perjuicio alguno para los derechos adquiridos y la situación jurídica consolidada.

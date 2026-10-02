@@ -1,0 +1,1 @@
+Artículo 139.- Solicitud de registro. La solicitud para el registro o cambio de algún dato en el Sistema Único de Registro de Apuestas y Juegos de Azar podrá realizarse directamente en las oficinas o a través de los formularios colocados en el sitio de internet de la Dirección General de Juegos de Azar (DGJA).
