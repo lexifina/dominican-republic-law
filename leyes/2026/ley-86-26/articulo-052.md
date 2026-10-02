@@ -1,0 +1,1 @@
+Artículo 52.- Vigencia licencia salas de máquinas tragamonedas en casinos. La licencia de estas salas de máquinas tragamonedas para casinos tendrá una vigencia de diez años contados a partir de la fecha de su emisión.

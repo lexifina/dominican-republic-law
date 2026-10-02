@@ -1,0 +1,1 @@
+Artículo 125.- Condiciones de auditoría y control. Las condiciones de auditoría, fiscalización y control de las máquinas tragamonedas fabricadas en República Dominicana serán establecidas mediante resolución dictada por el Consejo de Juegos de Azar.
