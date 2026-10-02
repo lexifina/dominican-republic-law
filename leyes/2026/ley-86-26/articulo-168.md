@@ -1,0 +1,1 @@
+Artículo 168.- No exclusión de responsabilidad. La imposición de sanciones a la persona jurídica no excluye la responsabilidad penal, civil o administrativa de sus administradores, representantes, socios o propietarios cuando hayan participado en la comisión de la infracción.
