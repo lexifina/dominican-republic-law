@@ -1,0 +1,1 @@
+Artículo 174.- Indexación de tasas y tarifas administrativas. La Dirección General de Impuestos Internos (DGII) y la Dirección General de Juegos de Azar (DGJA) ajustarán las tasas y tarifas administrativas conforme los índices de precios al consumidor que dispone esta ley y tomando como base sus competencias y atribuciones.
