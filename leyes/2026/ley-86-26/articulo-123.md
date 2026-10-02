@@ -1,0 +1,1 @@
+Artículo 123.- Estándares de calidad y seguridad de las máquinas tragamonedas. Las fábricas de máquinas tragamonedas establecidas en la República Dominicana deberán cumplir con estándares de calidad y seguridad en la fabricación de estos aparatos, con el fin de garantizar que los dispositivos sean justos, seguros, auditables y operados correctamente.
