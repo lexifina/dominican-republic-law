@@ -1,0 +1,3 @@
+Artículo 133.- Alianzas para la comercialización de productos. Las licenciatarias de loterías electrónicas podrán realizar alianzas de comercialización con otros operadores de loterías electrónicas o titulares de licencias de bancas de lotería, relativas exclusivamente a sus respectivos productos autorizados.
+
+Párrafo.- Las empresas titulares de licencias tendrán la obligación de notificar formalmente a la Dirección General de Juegos de Azar (DGJA) la suscripción o formalización de cualquier alianza o acuerdo comercial entre ellas, en el plazo y forma que determine el reglamento de aplicación de esta ley, a los fines de su registro, fiscalización y control.
