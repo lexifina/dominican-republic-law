@@ -1,0 +1,3 @@
+Artículo 192.- Régimen especial de descuentos. Durante el proceso de regularización y registro, la Dirección de Juegos de Azar (DGJA), mediante resolución del Consejo de Juegos de Azar, por excepción y en coordinación con el Ministerio de Hacienda y Economía y la Dirección General de Impuestos Internos, establecerá un régimen especial de descuentos para las deudas acumuladas por atrasos de pago de impuestos y tasas adeudados por los distintos operadores de juegos de azar, hasta diciembre de 2025, siempre que estos se hayan regularizado y registrado, con los descuentos previstos en la Ley núm.30-26 del 18 de junio de 2026.
+
+SECCIÓN II DE LAS DISPOSICIONES REGLAMENTARIAS

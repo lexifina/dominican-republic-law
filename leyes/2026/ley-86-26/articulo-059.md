@@ -1,0 +1,1 @@
+Artículo 59.- Administración responsable de los casinos. Los casinos designarán una administración responsable para su operación, la cual deberá ser inscrita y aprobada en el registro de la Dirección General de Juegos de Azar (DGJA), conforme a los requerimientos de la normativa aplicable.
