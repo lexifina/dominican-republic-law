@@ -1,0 +1,1 @@
+Artículo 53.- Requisitos y tasas para solicitar licencia de operación de casino. Los requisitos y tasas administrativas para la instalación de un casino, así como sus respectivas modificaciones, serán establecidos mediante resolución aprobada por el Consejo de Juegos de Azar.
