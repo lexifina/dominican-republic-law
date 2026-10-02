@@ -1,0 +1,1 @@
+Artículo 179.- Excepción de infracción penal. La persona jurídica o licenciatario que se encuentre en proceso de renovación de licencia de operación de cualquier establecimiento de juego de azar y que lo haya iniciado antes de su vencimiento, no le será aplicable la sanción penal establecida en el artículo 162 por violación del numeral 1) del mismo artículo.

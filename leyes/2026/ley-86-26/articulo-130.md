@@ -1,0 +1,1 @@
+Artículo 130.- Plazo de pago del impuesto por operación de loterías electrónicas. El impuesto establecido en el artículo 129 deberá ser pagado a la Dirección General de Impuestos Internos (DGII) dentro de los primeros diez días hábiles de cada mes, en una doceava (1/12) parte del importe señalado en la parte capital del artículo 129.
