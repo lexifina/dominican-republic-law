@@ -1,0 +1,1 @@
+Artículo 40.- Órgano competente. Toda licencia prevista en esta ley será decidida por el Consejo de Juegos de Azar, a propuesta del director general, y expedida por la Dirección General de Juegos de Azar (DGJA).
