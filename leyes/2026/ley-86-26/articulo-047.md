@@ -1,0 +1,1 @@
+Artículo 47.- Licencia de operación de casinos. Los casinos solo podrán ser operados por personas jurídicas habilitadas mediante una licencia de operación otorgada por la Dirección General de Juegos de Azar (DGJA).
