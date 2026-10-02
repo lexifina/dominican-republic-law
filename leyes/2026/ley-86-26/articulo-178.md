@@ -1,0 +1,1 @@
+Artículo 178.- Exclusión de aplicación de distancia. Lo establecido en el artículo 26 no será aplicable a los establecimientos de juegos de azar autorizados conforme a la ley, a la entrada en vigencia de esta ley.

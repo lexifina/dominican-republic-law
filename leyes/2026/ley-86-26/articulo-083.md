@@ -1,0 +1,1 @@
+Artículo 83.- Bancas de lotería. Las bancas de lotería serán operadas por personas físicas o jurídicas habilitadas a través de una licencia de operación otorgada por la Dirección General de Juegos de Azar (DGJA).

@@ -1,0 +1,3 @@
+Artículo 105.- Remisión de listados de licencias hípicas. La Comisión Hípica Nacional deberá remitir a la Dirección General de Juegos de Azar (DGJA) un listado actualizado de las licencias emitidas a empresas licenciatarias, agencias hípicas y de jugadas hípicas virtuales o afines, correspondientes a las modalidades de jugadas y apuestas hípicas, galgos y tracción animal.
+
+Párrafo.- El listado deberá estar debidamente detallado, incluyendo la numeración de la licencia, el nombre de la agencia hípica, el representante o propietario, la dirección geolocalizada y demás informaciones que disponga la Dirección General de Juegos de Azar (DGJA).
