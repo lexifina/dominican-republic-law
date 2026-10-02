@@ -1,0 +1,1 @@
+Artículo 114.- Licencia de importación de máquinas tragamonedas y sus accesorios. La importación de máquinas tragamonedas y de sus partes, piezas, repuestos y equipos accesorios será autorizada mediante una licencia de importación otorgada por el Consejo de Juegos de Azar.
