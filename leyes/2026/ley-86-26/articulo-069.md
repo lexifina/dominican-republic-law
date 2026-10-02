@@ -1,0 +1,1 @@
+Artículo 69.- Prohibición de instalación de salas de máquinas tragamonedas. Se prohíbe la instalación y operación de las salas de juegos de máquinas tragamonedas en lugares distintos a los indicados en el artículo 68.
