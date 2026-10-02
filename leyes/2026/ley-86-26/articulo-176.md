@@ -1,0 +1,1 @@
+Artículo 176.- Remisión de información estadística. Los titulares de licencias de juegos de azar deberán presentar a la Dirección General de Juegos de Azar (DGJA), a más tardar diez días hábiles posteriores a la finalización de cada semestre, la información que le sea requerida mediante resolución que será emitida por la Dirección General de Juegos de Azar (DGJA).
