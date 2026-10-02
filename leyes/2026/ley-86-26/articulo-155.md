@@ -1,0 +1,1 @@
+Artículo 155.- Inicio del procedimiento. El procedimiento para la aplicación de las sanciones administrativas previstas en los artículos 146, 147, 148 y 151, se iniciará de oficio o por denuncia presentada ante la Dirección General de Juegos de Azar (DGJA).

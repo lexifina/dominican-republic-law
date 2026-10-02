@@ -1,0 +1,3 @@
+Artículo 144.- Infracciones administrativas. Constituye infracción administrativa toda acción u omisión que implique el incumplimiento de las obligaciones o la comisión de las infracciones establecidas en los artículos 146, 147 y 148, que sean cometidas por los licenciatarios o por las personas físicas responsables de las actividades y establecimientos de juegos de azar.
+
+Párrafo.- Cuando un mismo hecho esté previsto simultáneamente como infracción administrativa y como causal de suspensión o revocación, se aplicará una sola consecuencia, conforme a los criterios de graduación establecidos en el artículo 150. La revocación de la licencia solo procederá previa instrucción del procedimiento establecido en este capítulo.
