@@ -1,0 +1,1 @@
+Artículo 165.- Sanción penal a las personas jurídicas. Las personas jurídicas que hayan cometido una de las infracciones establecidas en los artículos 162, 163 y 164 serán sancionadas con el pago de las multas correspondientes a cada infracción.
