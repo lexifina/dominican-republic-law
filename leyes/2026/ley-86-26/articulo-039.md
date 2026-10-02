@@ -1,0 +1,1 @@
+Artículo 39.- Licencia de operación para juegos de azar. Todo juego de azar y toda actividad de apuestas solo podrán ser operados dentro de un establecimiento físico o plataforma digital una vez hayan sido autorizados por la Dirección General de Juegos de Azar (DGJA), mediante el otorgamiento de la correspondiente licencia de operación.

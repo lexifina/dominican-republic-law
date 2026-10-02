@@ -1,0 +1,3 @@
+Artículo 80.- Sistema de inspección de juegos de azar por internet. La Dirección General de Juegos de Azar (DGJA) realizará procesos de supervisión, seguimiento, vigilancia y control directo sobre las actividades de los juegos de azar por internet.
+
+Párrafo.- Los procesos de supervisión, seguimiento, vigilancia y control directo sobre las actividades de los juegos de azar por internet a que se refiere este artículo se harán conforme a la Ley núm. 172-13, del 13 de diciembre de 2013, que tiene por objeto la protección integral de los datos personales asentados en archivos, registros públicos, bancos de datos u otros medios técnicos de tratamiento de datos destinados a dar informes, sean estos públicos o privados.
