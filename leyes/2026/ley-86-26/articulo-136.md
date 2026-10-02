@@ -1,0 +1,1 @@
+Artículo 136.- Sistema Único de Registro. La Dirección General de Juegos de Azar (DGJA) creará el Sistema Único de Registro de Apuestas y Juegos de Azar, destinado a consolidar la información del sector.
