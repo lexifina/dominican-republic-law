@@ -1,0 +1,1 @@
+Artículo 28.- Presentación de documento oficial. Para ingresar en los establecimientos destinados a juegos de azar, todo usuario deberá presentar, antes de entrar, un documento oficial de identificación válido y vigente que acredite su mayoría de edad.
