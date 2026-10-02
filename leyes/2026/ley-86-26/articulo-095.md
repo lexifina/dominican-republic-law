@@ -1,0 +1,1 @@
+Artículo 95.- Licencia para juegos de azar virtuales. Los juegos de azar virtuales solo pueden ser operados por personas jurídicas habilitadas mediante una licencia de operación otorgada por el Consejo de Juegos de Azar.
