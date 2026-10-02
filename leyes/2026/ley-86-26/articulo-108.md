@@ -1,0 +1,1 @@
+Artículo 108.- Licencias de bingos tradicionales y electrónicos. Los bingos tradicionales y electrónicos serán operados por personas jurídicas habilitadas mediante una licencia de operación otorgada por el Consejo de Juegos de Azar.
