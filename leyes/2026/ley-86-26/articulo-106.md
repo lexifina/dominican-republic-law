@@ -1,0 +1,1 @@
+Artículo 106.- Tasas, requisitos y condiciones para licencias hípicas. Las tasas, requisitos y condiciones para el otorgamiento de las licencias indicadas en el artículo 103, serán establecidos mediante resolución aprobada por el Consejo de Juegos de Azar.
