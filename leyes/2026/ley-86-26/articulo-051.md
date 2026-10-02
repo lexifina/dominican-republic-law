@@ -1,0 +1,1 @@
+Artículo 51.- Salas de máquinas tragamonedas dentro de casinos. Las salas de máquinas tragamonedas que funcionen dentro de los casinos requieren de licencia de operación adicional, otorgada por la Dirección General de Juegos de Azar (DGJA).
