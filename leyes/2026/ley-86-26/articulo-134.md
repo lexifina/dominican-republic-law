@@ -1,0 +1,3 @@
+Artículo 134.- Comercialización autorizada de productos de loterías electrónicas. Las loterías electrónicas y las bancas de loterías solo podrán comercializar aquellos juegos de los que sean titulares o que cuenten con la autorización expresa de la Dirección General de Juegos de Azar (DGJA); con excepción de quinielas o terminales de quiniela de la Lotería Nacional.
+
+Párrafo.- La Dirección General de Juegos de Azar (DGJA) podrá fungir como intermediario entre los titulares de bancas de loterías y los concesionarios de loterías que deseen comercializar dichos productos en el país. Para tales fines, la DGJA verificará los acuerdos de comercialización que cumplan con los requisitos establecidos en esta ley.
