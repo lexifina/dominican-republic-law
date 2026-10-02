@@ -1,0 +1,1 @@
+Artículo 65.- Operación de sala de juego de máquinas tragamonedas. Las salas de juego de máquinas tragamonedas solo podrán ser operadas por personas jurídicas a las cuales se les haya otorgado una licencia de operación emitida por el Consejo de Juegos de Azar.
