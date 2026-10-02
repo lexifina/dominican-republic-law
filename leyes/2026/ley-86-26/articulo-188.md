@@ -1,0 +1,3 @@
+Artículo 188.- Tasas y tarifas administrativas aplicables. La Dirección General de Juegos de Azar (DGJA), dispondrá de un plazo de seis meses, contados a partir de la entrada en vigencia de esta ley, para dictar las resoluciones que establezcan los nuevos montos de las tasas y tarifas administrativas aplicables a los solicitantes y titulares de licencias de juegos de azar y apuestas.
+
+Párrafo.- Hasta tanto las indicadas resoluciones sean emitidas, continuarán aplicándose las tasas y tarifas vigentes para las licencias de juegos de azar y apuestas al momento de la entrada en vigencia de esta ley.

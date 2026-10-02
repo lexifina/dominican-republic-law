@@ -1,0 +1,1 @@
+Artículo 23.- Operación de juegos de azar. Ningún juego de azar podrá ser operado fuera de los establecimientos indicados en el artículo 21, y deberá ajustarse a los parámetros y condiciones establecidos en su licencia de operación.
