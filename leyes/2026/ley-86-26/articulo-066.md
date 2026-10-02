@@ -1,0 +1,1 @@
+Artículo 66.- Licencia de sala de juego de máquinas tragamonedas. Las licencias de operación de sala de juego de máquinas tragamonedas tendrán una vigencia de diez años a partir de su fecha de emisión.
