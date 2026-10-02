@@ -1,0 +1,1 @@
+Artículo 177.- Actualización de registros. Los licenciatarios deberán remitir a la DGJA, a más tardar el treinta (30) de mayo de cada año, los documentos corporativos vigentes de la razón social, conforme la Ley núm.479-08, del 11 de diciembre de 2008, Ley General de Sociedades Comerciales y Empresas Individuales de Responsabilidad Limitada.

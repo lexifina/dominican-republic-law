@@ -1,0 +1,1 @@
+Artículo 127.- Requisitos para el otorgamiento de licencia a loterías electrónicas. Las loterías electrónicas solo serán operadas por personas jurídicas habilitadas a través de una licencia de operación otorgada por el Consejo de Juegos de Azar.
