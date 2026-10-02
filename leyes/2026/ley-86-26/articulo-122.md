@@ -1,0 +1,1 @@
+Artículo 122.- Tasas, requisitos y condiciones para licencia de tragamonedas. Los montos de las tasas, requisitos y condiciones para el otorgamiento de la licencia de fabricación de máquinas tragamonedas serán establecidos mediante resolución aprobada por el Consejo de Juegos de Azar.

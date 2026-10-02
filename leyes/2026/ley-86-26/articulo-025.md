@@ -1,0 +1,1 @@
+Artículo 25.- Juegos de azar virtuales y electrónicos. Las apuestas y juegos de azar podrán realizarse también a través de medios virtuales o electrónicos, para cuya operación la Dirección General de Juegos de Azar (DGJA) otorgará la respectiva licencia, conforme a lo dispuesto en esta ley y sus reglamentos complementarios.

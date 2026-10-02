@@ -1,0 +1,1 @@
+Artículo 56.- Autorización de nuevos juegos. Luego de la emisión de la licencia de operación, cualquier solicitud de juego de azar no incluido en el catálogo aprobado deberá contar con la autorización del Consejo de Juegos de Azar y ser incorporado en dicho catálogo.
