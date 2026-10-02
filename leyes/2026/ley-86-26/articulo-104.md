@@ -1,0 +1,1 @@
+Artículo 104.- Autorización de agencias de jugadas y apuestas hípicas. Las agencias de jugadas y apuestas hípicas, de galgos y de tracción animal solo tendrán autorización para operar bajo la modalidad correspondiente a su estructura.
