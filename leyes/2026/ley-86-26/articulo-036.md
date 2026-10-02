@@ -1,0 +1,1 @@
+Artículo 36.- Instalación de relojes oficiales. Todos los establecimientos y locales donde se desarrollen apuestas o juegos de azar en la República Dominicana deberán instalar, en lugares visibles, relojes que indiquen la hora oficial.
