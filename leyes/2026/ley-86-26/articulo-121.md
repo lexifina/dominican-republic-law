@@ -1,0 +1,1 @@
+Artículo 121.- Renovación de licencias de fabricación. La licencia de fabricación podrá ser renovada por cinco años más, previo cumplimiento de los requisitos vigentes a la fecha de la solicitud y mediante el pago del cincuenta por ciento (50%) de la tasa administrativa vigente.
