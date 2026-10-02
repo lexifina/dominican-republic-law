@@ -1,0 +1,1 @@
+Artículo 112.- Licencias de organización de rifas benéficas y no benéficas. Las rifas benéficas y no benéficas serán efectuadas por personas físicas o personas jurídicas habilitadas mediante una licencia otorgada por el Consejo de Juegos de Azar por el tiempo de duración de la rifa.
