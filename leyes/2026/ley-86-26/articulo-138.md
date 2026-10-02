@@ -1,0 +1,1 @@
+Artículo 138.- Finalidad del Sistema Único de Registro. El Sistema Único de Registro tendrá por finalidad garantizar una gestión efectiva de las actividades del sector, así como asegurar la recaudación eficiente de los impuestos, tasas y contribuciones aplicables a la explotación de las apuestas y juegos de azar.
