@@ -1,0 +1,1 @@
+Artículo 187.- Temporalidad de Tasas y Tarifas para Lotería Electrónica. Hasta tanto sean dictadas las resoluciones que establezcan las nuevas tasas o tarifas administrativas a cargo de solicitantes de licencias o licenciatarios, para la operación de lotería electrónica, seguirán rigiendo las tasas o tarifas vigentes a la fecha de entrada en vigencia de esta ley.
