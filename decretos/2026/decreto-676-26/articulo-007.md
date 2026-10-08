@@ -1,0 +1,3 @@
+Artículo 7.- Protocolos de atención y separación de perfiles. El Servicio Nacional de Atención Residencial (SENAR), en coordinación con el Consejo Nacional para la Niñez y la Adolescencia (CONANI). adoptará y aplicará los protocolos necesarios para garantizar la atención adecuada y la separación efectiva de perfiles en los hogares de paso o centros residenciales cuya gestión le sea delegada.
+
+Párrafo.- Los protocolos deberán considerar la edad. sexo, etapa de desarrollo, nivel de riesgo, situación de protección, necesidades de salud física o mental, discapacidad, consumo de sustancias psicoactivas, perfiles conductuales complejos y cualquier otra condición relevante para proteger el interés superior del niño, niña y adolescente.
