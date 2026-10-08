@@ -1,0 +1,1 @@
+ARTÍCULO 16. Se instruye a la Dirección de Estrategia y Comunicación Gubernamental de la Presidencia de la República a formular una estrategia comunicacional, en coordinación con el Ministerio de Industria, Comercio y Mipymes, a promover el consumo de los bienes y servicios que producen y prestan las micro, pequeñas y medianas industrias.
