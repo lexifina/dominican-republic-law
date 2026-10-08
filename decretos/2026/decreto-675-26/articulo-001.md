@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda modificado el artículo 21 del Decreto núm. 6-19, sobre el Reglamento de Licencias de Conducir, del 4 enero de 2019, modificado por el Decreto núm. 330-26. del 15 de mayo de 2026. para que disponga lo siguiente:
