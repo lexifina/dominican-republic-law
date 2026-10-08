@@ -1,0 +1,1 @@
+ARTÍCULO 7. Las instituciones sujetas al presente decreto deberán cumplir con las disposiciones de la Ley núm. 47-25, de Contrataciones Públicas y su Reglamento de aplicación aprobado mediante el Decreto núm. 52-26, y demás normas vinculadas según aplique.
