@@ -1,0 +1,1 @@
+Artículo 13.- Personal técnico y administrativo. El personal técnico y administrativo del Servicio Nacional de Atención Residencial (SENAR) será incorporado, designado, evaluado, promovido o desvinculado conforme a la Ley núm. 41-08. sus reglamentos de aplicación, el manual de cargos y perfiles, y las demás normativas dictadas por el Ministerio de Administración Pública.
