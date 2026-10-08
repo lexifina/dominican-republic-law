@@ -1,0 +1,1 @@
+Artículo 3.- Obligaciones. El Servicio Nacional de Atención Residencial (SENAR) cumplirá, en su condición de organismo gubernamental y en el ejercicio de las atribuciones que le sean delegadas por el Consejo Nacional para la Niñez y la Adolescencia (CONANI), las obligaciones previstas en el artículo 458 de la Ley núm. 136-03 y en las demás normativas aplicables.

@@ -1,0 +1,1 @@
+Artículo 4.- Supervisión. El Servicio Nacional de Atención Residencial (SENAR) estará sometido a la regulación y fiscalización del Consejo Nacional para la Niñez y la Adolescencia (CONANI) en su condición de ente delegante y rector del Sistema Nacional de Protección, conforme a las previsiones de los artículos 459 y 485 de la Ley núm. 136-03.
