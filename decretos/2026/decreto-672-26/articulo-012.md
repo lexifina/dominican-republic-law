@@ -1,0 +1,5 @@
+ARTÍCULO 12. A los fines de poder participar en los procedimientos de contratación pública previstos en este decreto, las micro, pequeñas y medianas industrias manufactureras deberán contar con un registro industrial emitido por el Centro de Desarrollo y Competitividad Industrial (PROINDUSTRIA), en cumplimiento a lo dispuesto en el artículo 15 de la Ley núm. 542-14 que modifica el artículo 41 de la Ley núm. 392-07.
+
+PÁRRAFO I. El registro industrial se exigirá como credencial indispensable para ser habilitado como oferente en las contrataciones de los bienes y servicios que apliquen, en atención a la naturaleza industrial de la actividad productiva del oferente, debiendo validarse mediante consulta interoperable con el Registro de Proveedores del Estado, sin duplicar documentación que ya se encuentre disponible en los sistemas públicos.
+
+PÁRRAFO II. Las Mipymes deberán contar además con la Certificación MIPYMES, y a su vez, las Mipymes lideradas por mujeres deberán contar con la Certificación MIPYMES Mujer, ambas otorgadas por el Ministerio de Industria, Comercio y Mipymes.
