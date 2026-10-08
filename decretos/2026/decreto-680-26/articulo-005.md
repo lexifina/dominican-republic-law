@@ -1,0 +1,5 @@
+ARTÍCULO 5. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Ramón de Jesús Infante Reyes, titular de la cédula de identidad y electoral núm. 402-1804564-5, por la suma de seis millones novecientos cuarenta y tres mil seiscientos cincuenta pesos dominicanos con 00/100 (RD$6,943,650.00), el solar municipal núm. 84-D-1-D-1, manzana municipal núm. 2, dentro de la parcela catastral núm. 213-B-1, una porción de terreno con una extensión superficial de treinta y ocho punto cuarenta y dos metros cuadrados (38.42 m2), y cuatrocientos veintinueve punto cuarenta y nueve metros cuadrados (429.49 m2), dentro de la parcela catastral núm. 213-B-2, D. C. núm. 06, para un total de una porción de terreno con una extensión superficial de cuatrocientos sesenta y dos punto noventa y un metros cuadrados (462.91 m2), ubicado en el sector Los Jardines Metropolitanos, municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, Av. Bartolomé Colón. 2. Al sur, solar municipal núm. 84-D-1-C. 3. Al este, solar municipal núm. 84-D-1-D-2. 4. Al oeste, solar municipal núm. 84-D-1-E.
+
+- 183 -
