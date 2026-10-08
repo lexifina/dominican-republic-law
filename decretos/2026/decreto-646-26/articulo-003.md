@@ -1,0 +1,1 @@
+ARTÍCULO 3. Se modifica el numeral 1, del literal B) “Licenciadas/Licenciados en Contabilidad”, del artículo 1 del Decreto núm. 457-26, del 8 julio de 2026, en lo que respecta a ANA VALERIE MELO PEREZ, cédula de identidad y electoral núm. 402-1445293-2, para que en lo adelante se lea y sea lo correcto: a ANA VALERIE MELO PEREZ, cédula de identidad y electoral núm. 402-1845293-2.
