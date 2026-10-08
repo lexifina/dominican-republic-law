@@ -1,0 +1,9 @@
+ARTÍCULO 9. Con el propósito de determinar las contrataciones de bienes y servicios que podrán ser dirigidas a Mipymes industriales de producción nacional en el marco de las contrataciones especiales, las instituciones deberán verificar en la consulta en el Registro de Proveedores del Estado a través del Sistema Electrónico de Contrataciones Públicas (SECP), si existen proveedores pertenecientes a dicho régimen especial, con las actividades comerciales registradas a las que pertenezca la Subclase correspondiente al bien o servicio a adquirir.
+
+PÁRRAFO I. En caso de que en el Registro de Proveedores del Estado no sean identificadas Mipymes industriales que puedan ofrecer el bien o servicio a adquirir, la entidad contratante deberá publicar en el SECP y en el portal de la institución, en los plazos y formas establecidos en la ley, un llamado a manifestación de interés, a fines de determinar si existen otras Mipymes que puedan ofrecerlos y que estén interesadas en inscribirse en el RPE. Esta publicación deberá incluir la cantidad y especificación de los bienes o servicios con interés de adquirir.
+
+PÁRRAFO II. Cuando las instituciones sujetas a la aplicación del presente decreto realicen un procedimiento de contratación y no reciban ofertas ni expresiones de interés por parte de
+
+- 138 -
+
+empresas, o en caso de que las mismas no puedan demostrar tener capacidad para suministrar los productos y servicios objeto del procedimiento de contratación de que se trate, la institución procederá podrá emitir una declaratoria de desierto. En caso de una segunda declaratoria de desierto, la entidad podrá realizar ajustes al pliego de condiciones para iniciar un nuevo procedimiento de contratación, conforme las disposiciones de la Ley de Contrataciones Públicas y su reglamento de aplicación.
