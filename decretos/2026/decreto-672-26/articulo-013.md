@@ -1,0 +1,1 @@
+ARTÍCULO 13. Se instruye al Centro de Desarrollo y Competitividad Industrial (PROINDUSTRIA) y al Ministerio de Industria, Comercio y Mipymes (MICM) a conceder asistencia a las micro, pequeñas y medianas industrias, y a garantizar que los procesos del registro industrial y de certificación MIPYMES se realicen de forma ágil y oportuna.
