@@ -1,0 +1,5 @@
+Artículo 16.- Financiamiento y ejecución presupuestaria. Los recursos financieros para el funcionamiento del Servicio Nacional de Atención Residencial (SENAR) provendrán de la partida presupuestaria que al efecto le sea consignada en la Ley de Presupuesto General del Estado. Podrá recibir aportes, donaciones, legados y transferencias de personas físicas o jurídicas, nacionales o internacionales, previa autorización del Ministerio de la Presidencia.
+
+Párrafo I. Se instruye al Ministerio de la Presidencia, al Ministerio de Hacienda y Economía y al Ministerio de Administración Pública para que, en el ámbito de sus respectivas competencias y conforme a las regulaciones vigentes, realicen las coordinaciones necesarias para habilitar al Servicio Nacional de Atención Residencial (SENAR) como unidad ejecutora presupuestaria.
+
+Párrafo II.- La administración de los recursos asignados al Servicio Nacional de Atención Residencial (SENAR) se realizará conforme a las normas de presupuesto, contabilidad gubernamental, control interno, compras y contrataciones públicas, transparencia, rendición de cuentas y el resto de las disposiciones aplicables al sector público.
