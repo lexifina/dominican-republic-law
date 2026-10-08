@@ -1,0 +1,3 @@
+ARTÍCULO 3. Los procedimientos de contratación pública realizados por las instituciones en el marco de los programas especiales referidos en el artículo 1, deberán ser destinados exclusivamente a adquirir productos nacionales agroindustriales y manufactureros, de origen nacional, localizados en territorio dominicano, sin intermediación, salvo que esta sea autorizada por escrito de forma directa, previa y reciente por parte del productor.
+
+PÁRRAFO. Estas contrataciones dirigidas a productores nacionales industriales se realizarán siempre que exista la posibilidad de satisfacer en cantidad y calidad adecuada los requerimientos de las entidades contratantes.
