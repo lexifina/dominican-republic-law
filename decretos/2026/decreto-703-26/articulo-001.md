@@ -1,0 +1,1 @@
+ARTÍCULO 1. Queda derogado el artículo 1 del Decreto núm. 661-20, del 23 de noviembre de 2020, que designó al señor Carlos Enrique Arias Florián, subdirector de la Oficina Metropolitana de Servicios de Autobuses (OMSA), en razón de su fallecimiento ocurrido el 5 de septiembre de 2026.
