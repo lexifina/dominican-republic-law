@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se mantienen vigentes las demás disposiciones del Decreto núm. 608-12, del 5 de octubre de 2012, modificado por el Decreto núm. 168-13, del 21 de junio de 2013, así como sus modificaciones posteriores, en cuanto no sean modificadas expresamente por el presente decreto.
