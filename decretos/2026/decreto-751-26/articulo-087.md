@@ -1,0 +1,1 @@
+Artículo 87.- Derogación. El presente Reglamento deroga y sustituye en todas sus partes el Reglamento para el Otorgamiento de las Concesiones Portuarias, aprobado mediante el Decreto núm. 309-98, del 18 de agosto de 1998, así como cualquier otra disposición reglamentaria de igual o menor jerarquía que le sea contraria
