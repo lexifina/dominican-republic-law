@@ -1,0 +1,3 @@
+Artículo 46.- Plazo para la suscripción del contrato. El contrato de concesión deberá suscribirse dentro del plazo establecido en el pliego de condiciones, el cual, como regla general, no excederá de diez (10) días hábiles contados a partir de la fecha en que APORDOM obtenga el poder especial o autorización especial del Poder Ejecutivo previsto en el artículo 45 del presente Reglamento.
+
+Párrafo.- El pliego de condiciones podrá establecer un plazo mayor cuando la naturaleza, complejidad, estructura financiera, condiciones precedentes o autorizaciones requeridas para la concesión lo justifiquen. La prórroga del plazo deberá ser autorizada mediante acto motivado del órgano competente de APORDOM y constará en el expediente administrativo.
