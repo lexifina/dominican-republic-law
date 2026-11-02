@@ -1,0 +1,3 @@
+Artículo 32.- Adecuación normativa. La ejecución del Programa RD Inteligente se ajustará a las disposiciones legales y reglamentarias que entren en vigor y resulten aplicables a la administración digital, inteligencia artificial, interoperabilidad, protección de datos personales, ciberseguridad, educación, contratación pública y demás materias relacionadas con su funcionamiento.
+
+Párrafo.- Cuando una disposición posterior modifique la distribución de competencias institucionales relevante para la ejecución del Programa RD Inteligente, el Consejo Directivo adoptará las medidas de adecuación que se encuentren dentro de sus atribuciones y someterá a la autoridad competente las modificaciones normativas que resulten necesarias.
