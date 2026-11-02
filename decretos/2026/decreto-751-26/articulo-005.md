@@ -1,0 +1,1 @@
+Artículo 5.- Autoridad de aplicación. La Autoridad Portuaria Dominicana será la institución encargada de la aplicación, administración, supervisión y fiscalización del presente Reglamento, sin perjuicio de las competencias constitucionales y legales de otros órganos del Estado.
