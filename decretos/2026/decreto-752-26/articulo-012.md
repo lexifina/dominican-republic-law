@@ -1,0 +1,15 @@
+Artículo 12.- Alcance y población objetivo. El Programa RD Inteligente tendrá como meta de cobertura de su primera etapa capacitar a un millón (1,000,000) de personas dominicanas mediante rutas de aprendizaje diferenciadas conforme a los segmentos previstos en este artículo.
+
+Párrafo I.- Segmentos poblacionales. Las rutas de aprendizaje estarán dirigidas a los siguientes segmentos:
+
+1) Servidores públicos y funcionarios. 2) Estudiantes de secundaria y educación superior. 3) Docentes y personal educativo del nivel secundario y de educación superior. 4) Miembros de las Fuerzas Armadas. 5) Miembros de la Policía Nacional. 6) Empleados del sector privado. 7) Madres solteras y amas de casa. 8) Jóvenes que no estudian ni trabajan. 9) Emprendedores y micro, pequeñas y medianas empresas (mipymes). 10) Trabajadores de zonas francas. 11) Trabajadores del sector turismo. 12) Dominicanos residentes en el exterior.
+
+- 175 -
+
+13) Personas con discapacidad. 14) Profesionales de la salud. 15) Productores agropecuarios y población rural. 16) Adultos mayores. 17) Trabajadores de la economía informal. 18) Profesionales del Derecho y la justicia. 19) Comunicadores y periodistas. 20) Atletas, técnicos y personal del sector deportivo. 21) Adolescentes bajo protección del Estado. 22) Trabajadores y gestores del sector cultural. 23) Personal de los gobiernos locales. 24) Legisladores y personal técnico del Congreso Nacional. 25) Sector transporte. 26) Comunidades religiosas. 27) Arquitectos, ingenieros y agrónomos. 28) Público en general.
+
+Párrafo II.- Inclusión prioritaria y focalización. El Programa RD Inteligente priorizará el acceso de las personas con discapacidad, los adultos mayores, la población rural y las comunidades con menores niveles de conectividad o competencias digitales a las oportunidades de formación en inteligencia artificial. El plan operativo establecerá criterios objetivos de focalización territorial y poblacional, metas para los grupos prioritarios y, cuando resulte necesario, modalidades presenciales, asistidas o mecanismos de acompañamiento que contribuyan a evitar que las modalidades tecnológicas utilizadas reproduzcan las brechas que el Programa RD Inteligente procura reducir.
+
+Párrafo III.- Accesibilidad. Las rutas, plataformas, contenidos y mecanismos de participación dirigidos a personas con discapacidad y adultos mayores se diseñarán conforme a criterios de accesibilidad universal y ajustes razonables, en coordinación con las instituciones competentes.
+
+Párrafo IV.- Planificación y cómputo de la meta. El plan operativo de la primera etapa establecerá su plazo de ejecución, la línea base, la distribución territorial y poblacional de la meta y criterios uniformes para distinguir entre personas inscritas, participantes activos, personas que culminen la formación y personas certificadas. Para el cómputo de la meta de cobertura se evitará la duplicidad de participantes que cursen más de una ruta y se identificarán separadamente los indicadores de inscripción, participación, culminación y certificación.
