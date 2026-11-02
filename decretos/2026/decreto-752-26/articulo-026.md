@@ -1,0 +1,5 @@
+Artículo 26.- Obligaciones de los proveedores tecnológicos. Los contratos y convenios mediante los cuales terceros suministren plataformas, sistemas de inteligencia artificial, infraestructura, almacenamiento, contenidos o servicios tecnológicos al Programa RD Inteligente deberán establecer, según corresponda, obligaciones de confidencialidad, seguridad, continuidad del servicio, cooperación, trazabilidad, portabilidad, devolución o supresión de información y acceso a la documentación necesaria para verificar el cumplimiento de las obligaciones asumidas.
+
+Párrafo I.- Los instrumentos contractuales deberán identificar las responsabilidades de las partes respecto de la protección de datos personales, gestión de incidentes, continuidad operativa, acceso a la información y terminación del servicio.
+
+Párrafo II.- La terminación del contrato o convenio no podrá impedir al Estado recuperar la información y los activos cuya titularidad, custodia o disponibilidad le corresponda conforme al ordenamiento jurídico y al instrumento contractual aplicable.
