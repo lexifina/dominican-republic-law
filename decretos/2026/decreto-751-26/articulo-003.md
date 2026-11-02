@@ -1,0 +1,3 @@
+Artículo 3.- Ámbito de aplicación. El presente Reglamento se aplica a las concesiones portuarias vinculadas con puertos, terminales, muelles, marinas e instalaciones portuarias legalmente incorporadas al ámbito portuario sujeto a la administración, control o competencia de APORDOM, conforme al ordenamiento jurídico vigente o a disposición válida del Poder Ejecutivo.
+
+Párrafo.-El Reglamento comprende las concesiones relativas al uso, ocupación, aprovechamiento, explotación, operación, administración, construcción, reconstrucción, ampliación, rehabilitación, mantenimiento o prestación de servicios en bienes, obras, áreas, instalaciones, infraestructuras o actividades portuarias sujetas al régimen sectorial de la Ley núm. 70, del 17 de diciembre de 1970.
