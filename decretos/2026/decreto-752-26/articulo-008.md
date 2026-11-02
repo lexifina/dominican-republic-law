@@ -1,0 +1,3 @@
+Artículo 8.- Integridad y conflictos de interés. Los miembros del Consejo Directivo, de sus comités y las personas que intervengan en la evaluación, recomendación o adopción de decisiones relativas a alianzas, contrataciones, proveedores, certificaciones u otras actuaciones que involucren intereses particulares deberán actuar con objetividad e imparcialidad y observar las reglas de abstención que establezca el ordenamiento jurídico.
+
+Párrafo. - La existencia de una circunstancia que pueda comprometer la imparcialidad deberá ser comunicada oportunamente y quedar documentada en el acta o expediente correspondiente, sin perjuicio de las consecuencias previstas por el ordenamiento jurídico.
