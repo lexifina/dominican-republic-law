@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se modifica el numeral 1, literal E) “Licenciadas en Farmacia”, del artículo 1, del Decreto núm. 494-26, del 21 de julio de 2026, en lo que respecta a BERCALIG MARY HENRIQUEZ MEJIA, cédula de identidad y electoral núm. 402-1863255-5, para que en lo adelante se lea y sea lo correcto: BERCALIG MARY HENRIQUEZ MEJIA, cédula de identidad y electoral núm. 402-1862555-2.
