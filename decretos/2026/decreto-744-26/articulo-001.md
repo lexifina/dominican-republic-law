@@ -1,0 +1,1 @@
+ARTÍCULO 1. Se deja sin efecto el artículo 12 del Decreto núm. 102-22, del 1 de marzo de 2022, mediante el cual se dispuso la colocación en honrosa situación de retiro, con disfrute de pensión, del general José Delio Mora Reynoso, P.N.
