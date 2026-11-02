@@ -1,0 +1,5 @@
+Artículo 74.- Transparencia financiera. Todos los concesionarios deberán llevar contabilidad separada de las actividades de la concesión, conforme a las normas contables aplicables, al contrato y a las instrucciones razonables de supervisión financiera de APORDOM. Deberán presentar a APORDOM estados financieros auditados, reportes de ingresos, costos, inversiones, endeudamiento, pagos de canon, obligaciones financieras y demás informaciones económicas vinculadas a la concesión, con la periodicidad establecida en el contrato.
+
+Párrafo I.- APORDOM podrá requerir auditorías, certificaciones, conciliaciones, soportes documentales e informaciones adicionales necesarias para verificar el cumplimiento del régimen económico de la concesión, la correcta determinación de la contraprestación y la protección de los ingresos públicos.
+
+Párrafo II.- La información financiera estará sujeta a los principios de transparencia, trazabilidad, control y rendición de cuentas, sin perjuicio de la protección de la confidencialidad legítima, secretos comerciales, datos personales e información reservada conforme a la ley.
