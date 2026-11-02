@@ -1,0 +1,9 @@
+Artículo 31.- Presentación de ofertas. Las ofertas se presentarán en los términos, plazo y forma establecidos en el pliego de condiciones, mediante dos (2) sobres cerrados y separados que garanticen la confidencialidad, integridad y trazabilidad de su contenido hasta el acto de apertura correspondiente.
+
+Párrafo I.- El primer sobre, denominado Sobre A o sobre técnico y de credenciales, contendrá los documentos que acrediten la solvencia, idoneidad y capacidad jurídica, técnica, financiera y operativa del oferente, junto con su oferta técnica. El segundo sobre, denominado Sobre B o sobre económico, contendrá la oferta económica y la garantía de seriedad de la oferta, y solo será abierto respecto de los oferentes habilitados en la primera etapa de evaluación, a fin de determinar la oferta más conveniente conforme a los criterios de evaluación y adjudicación establecidos en el presente Reglamento y en el pliego de condiciones.
+
+- 131 -
+
+Párrafo II.- Los requisitos de habilitación y los criterios de evaluación técnica, jurídica, financiera, operativa y económica, con sus respectivas ponderaciones cuando correspondan, serán los establecidos conforme al pliego de condiciones. Estos no podrán ser variados, sustituidos ni modificados después de la publicación del pliego, salvo mediante enmienda válida adoptada antes de la presentación de ofertas y comunicada en igualdad de condiciones a todos los interesados.
+
+Párrafo III.- Las ofertas tendrán validez durante el período establecido en el pliego de condiciones. Una vez abiertas, se considerarán promesas irrevocables de contrato durante dicho período y no podrán ser retiradas ni modificadas en sus aspectos sustanciales. Si el oferente retira injustificadamente su oferta, APORDOM ejecutará la garantía de seriedad de la oferta, sin perjuicio de las demás consecuencias previstas en el pliego de condiciones y en la normativa aplicable.
