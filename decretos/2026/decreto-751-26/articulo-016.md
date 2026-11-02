@@ -1,0 +1,5 @@
+Artículo 16.- Coordinación interinstitucional. APORDOM coordinará con las autoridades competentes las actuaciones necesarias para la estructuración, autorización, ejecución, supervisión y control de las concesiones portuarias, cuando dichas actuaciones incidan en materias ambientales, aduaneras, marítimas, fiscales, urbanísticas, laborales, de seguridad, orden público, protección civil, comercio exterior u otras sujetas a competencia legal de terceros órganos o entes públicos.
+
+Párrafo I.- La coordinación interinstitucional no implicará delegación de competencias ni sustitución de permisos, licencias, autorizaciones, certificaciones o no objeciones que deban ser emitidas por la autoridad competente conforme a la ley.
+
+Párrafo II.- APORDOM incorporará al expediente administrativo las comunicaciones, opiniones, permisos, autorizaciones, no objeciones o certificaciones emitidas por los órganos competentes, cuando resulten necesarias para la validez, ejecución o supervisión de la concesión.
