@@ -1,0 +1,3 @@
+Artículo 6.- Adscripción y conducción del Programa RD Inteligente. - El Programa RD Inteligente dependerá funcionalmente del presidente de la República y quedará adscrito administrativamente al Ministerio de la Presidencia (MINPRE), al cual corresponderán su coordinación estratégica, articulación interinstitucional y seguimiento, conforme al ordenamiento jurídico aplicable.
+
+Párrafo.- El Instituto Tecnológico de las Américas (ITLA), dentro del ámbito de sus competencias, ejercerá la conducción técnica, académica, administrativa y operativa del Programa RD Inteligente, así como su Dirección Ejecutiva y la Secretaría Técnica del Consejo Directivo, sin perjuicio de las competencias constitucionales, legales y reglamentarias atribuidas a otros órganos y entes públicos.
