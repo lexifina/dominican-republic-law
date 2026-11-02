@@ -1,0 +1,5 @@
+Artículo 80.- Presentación, contenido y admisibilidad. Los recursos administrativos deberán presentarse por escrito ante el órgano competente y cumplir las condiciones de admisibilidad previstas en la Ley núm. 107-13, en cuanto al plazo, contenido, forma de presentación, identificación del acto impugnado, voluntad de recurrir, motivos de inconformidad y calidad del recurrente.
+
+Párrafo I.- El órgano competente admitirá y tramitará el recurso cuando de su contenido pueda deducirse razonablemente la actuación administrativa recurrida, la voluntad de impugnación y los motivos concretos de inconformidad.
+
+Párrafo II.- Antes de notificar el recurso a las demás partes interesadas, el órgano competente podrá declarar de oficio su inadmisibilidad mediante decisión motivada, cuando advierta falta manifiesta de legitimación, extemporaneidad, inexistencia de acto recurrible, ausencia de interés legítimo o incumplimiento de requisitos esenciales no subsanables. Cuando el defecto sea subsanable, deberá otorgar al recurrente un plazo razonable para corregirlo, conforme a la Ley núm. 107-13.
