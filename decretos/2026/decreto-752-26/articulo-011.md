@@ -1,0 +1,3 @@
+Artículo 11.- Apoyo tecnológico de la OGTIC. La Oficina Gubernamental de Tecnologías de la Información y Comunicación (OGTIC) prestará apoyo técnico al Programa RD Inteligente, dentro del ámbito de sus competencias legales y reglamentarias, en materia de infraestructura tecnológica del Estado, servicios tecnológicos gubernamentales, interoperabilidad y demás componentes técnicos que le correspondan.
+
+Párrafo. - La OGTIC coordinará sus actuaciones con el Instituto Tecnológico de las Américas (ITLA), el Centro Nacional de Ciberseguridad (CNCS) y las demás autoridades competentes, según la materia de que se trate, sin perjuicio de las atribuciones legal o reglamentariamente conferidas a cada institución.
