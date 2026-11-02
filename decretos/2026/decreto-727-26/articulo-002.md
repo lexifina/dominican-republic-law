@@ -1,0 +1,1 @@
+ARTÍCULO 2. Se modifica el numeral 224, literal A) “Licenciados/Licenciadas en Derecho”, del artículo 1, del Decreto núm. 493-26, del 21 de julio de 2026, en lo que respecta a YURANNY CIRIANO MARTINEZ, cédula de identidad y electoral núm. 402-34087936, para que en lo adelante se lea y sea lo correcto: YURANNY CIRIACO MARTINEZ, cédula de identidad y electoral núm. 402-3408793-6.
