@@ -1,0 +1,15 @@
+ARTÍCULO 1. Se aumentan las pensiones otorgadas por el Estado dominicano a los siguientes servidores públicos del sector salud:
+
+Núm.
+
+Nombres y apellidos
+
+1 ANA LUCIA ACOSTA FAMILIA 2 WALTER GIOVANNY LOPEZ PIMENTEL 3 APOLONIA MARTINEZ DE CABRERA 4 RITA RAFAELA POLANCO DIAZ 5 MADELIN TRINIDAD VENTURA PORTORREAL
+
+Cédula de identidad y
+
+electoral 001-0695956-2 003-0048840-0 001-0824517-6 031-0096320-0 001-0111309-0
+
+Monto RD$
+
+109,580.06 115,648.28 238,968.82 219,160.12 115,059.06
