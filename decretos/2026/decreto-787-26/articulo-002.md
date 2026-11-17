@@ -1,0 +1,7 @@
+ARTÍCULO 2. Ámbito institucional de aplicación. Las disposiciones contenidas en el Código de Ética de la Inteligencia Artificial serán de aplicación para todos los órganos, entes, organismos, instituciones, empresas públicas y demás entidades que integran la Administración Pública, centralizada y descentralizada, cuando diseñen, desarrollen, adquieran, contraten, implementen, administren, supervisen o utilicen sistemas de inteligencia artificial en la prestación de servicios públicos, el ejercicio de funciones administrativas o la producción de actos administrativos.
+
+PÁRRAFO I. Las instituciones contratantes deberán incluir en los pliegos de condiciones, términos de referencia y contratos relativos a la adquisición, desarrollo, licenciamiento, implementación o utilización de sistemas de inteligencia artificial las cláusulas necesarias para garantizar el cumplimiento del Código, de la normativa sobre protección de datos personales, de los estándares de seguridad aplicables y de las obligaciones de auditoría, trazabilidad y supervisión correspondientes.
+
+PÁRRAFO II. La Dirección General de Contrataciones Públicas (DGCP), en el ámbito de las atribuciones que le confiere la Ley núm. 47-25 del 28 de julio de 2025, de Contrataciones Públicas, velará por el cumplimiento de lo dispuesto en el párrafo anterior y podrá emitir los lineamientos, guías y modelos de cláusulas necesarios para su aplicación.
+
+- 24 -
