@@ -1,0 +1,1 @@
+ARTÍCULO 3. La formalización de la donación y las actuaciones técnicas, catastrales y registrales que resulten necesarias para su ejecución deberán realizarse por las autoridades y representantes legalmente competentes, con observancia de las disposiciones legales y reglamentarias aplicables.
