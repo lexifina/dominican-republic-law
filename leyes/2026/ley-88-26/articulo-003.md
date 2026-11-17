@@ -1,0 +1,3 @@
+Artículo 3.- Modificación. Se modifica el artículo 31 de la Ley núm. 44-26 del 27 de julio de 2026, que modifica varias disposiciones de la Ley Orgánica que instituye el Código Penal de la República Dominicana núm. 74-25 del 3 de agosto de 2025, para que diga:
+
+“Artículo 31.- Entrada en vigencia diferida de los artículos 8, 9, 10 y 11 de la Ley núm. 74-25 del 3 de agosto de 2025. Los artículos 8 y 11, modificados por la Ley núm. 44-26, y los artículos 9 y 10 de la Ley núm. 74-25, Ley Orgánica que instituye el Código Penal de la República Dominicana, por excepción a lo dispuesto en su artículo 393, entrarán en vigencia a los dieciocho meses contados a partir del 5 de noviembre de 2026, que permita que las personas jurídicas se adecuen a lo dispuesto en el Código Penal”.
