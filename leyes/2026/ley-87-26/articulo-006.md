@@ -1,0 +1,3 @@
+Artículo 6.- Adición del artículo 12.1 a la Ley núm.339-22. Se adiciona el artículo 12.1 a la Ley núm.339-22 del 21 de julio de 2022, de uso de Medios Digitales en el Poder Judicial, para que en lo adelante diga:
+
+“Artículo 12.1. Georreferenciación y trazabilidad digital de las notificaciones. Los actos de alguacil, serán respaldados y documentados mediante un sistema digital de georreferenciación ministerial administrado por el Poder Judicial. Este sistema registrará en tiempo real las coordenadas geoespaciales precisas (latitud y longitud), fecha, la hora oficial y el lugar exacto en que se lleve a cabo la diligencia procesal, a fin de asegurar la trazabilidad y verificación de su ejecución.”
