@@ -1,0 +1,5 @@
+ARTÍCULO 12. Queda modificado el numeral 18 del artículo 1 del Decreto núm. 546-05, del 11 de octubre de 2005, el cual fue modificado por el artículo 11 del Decreto núm. 47319, del 13 de diciembre de 2019, para que en lo adelante diga y disponga lo siguiente:
+
+18. Se autoriza al Ayuntamiento del municipio Santiago de los Caballeros, provincia Santiago, a vender a Jaironson José Mejía Curiel, titular de la cédula de identidad y electoral núm. 031-0368326-8, por la suma de veintiocho mil trescientos sesenta y cinco pesos dominicanos con 00/100 (RD$28,365.00), el solar municipal núm. 4, manzana municipal núm. 1, ubicado dentro de la parcela catastral núm. 155, del distrito catastral núm. 06, una porción de terreno con una extensión superficial de ciento cuarenta y seis punto ochenta y tres metros cuadrados (146.83 m2), ubicado en el municipio Santiago de los Caballeros, provincia Santiago, con los siguientes linderos:
+
+1. Al norte, solar municipal núm. 2. 2. Al este, solar municipal núm. 5. 3. Al sur, camino El Ejido. 4. Al oeste, solar municipal núm. 3.
