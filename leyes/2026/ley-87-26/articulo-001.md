@@ -1,0 +1,1 @@
+Artículo 1.- Objeto de la ley. Esta ley tiene por objeto modificar los artículos 4, 5, 12, 14 y adicionar un artículo 12.1 a la Ley núm. 339-22 del 21 de julio de 2022, de uso de Medios Digitales en el Poder Judicial; a los fines de optimizar la prestación del servicio judicial digital, fortalecer su eficiencia y garantizar un acceso a la justicia más ágil, transparente y seguro.
