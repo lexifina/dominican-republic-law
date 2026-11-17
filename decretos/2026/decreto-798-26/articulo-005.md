@@ -1,0 +1,1 @@
+ARTÍCULO 5. La autorización establecida en el presente decreto no modifica las competencias atribuidas por la Ley núm. 63-17 a la DIGESETT, al Ministerio Público, a la Dirección General de Impuestos Internos ni a ninguna otra institución; tampoco autoriza por sí misma el tratamiento o cesión de datos fuera de las finalidades y habilitaciones legalmente aplicables.
