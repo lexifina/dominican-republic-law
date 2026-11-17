@@ -1,0 +1,1 @@
+ARTÍCULO 1. Aprobación. Se aprueba el Código de Ética de la Inteligencia Artificial para los Servicios Públicos de la República Dominicana, el cual se anexa al presente decreto y forma parte integral del mismo, de conformidad con el ámbito de aplicación, las condiciones y los mecanismos de implementación establecidos en el presente decreto.
