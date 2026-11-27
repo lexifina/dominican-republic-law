@@ -1,0 +1,3 @@
+ARTÍCULO 1. Se modifica el párrafo I del artículo 1 del Decreto núm. 407-23 del 6 de septiembre de 2023, para incluir a la Junta de Aviación Civil (JAC) entre las instituciones exceptuadas del procedimiento centralizado para la solicitud de emisión de boletos aéreos destinados a viajes oficiales al exterior, para que en lo adelante disponga lo siguiente:
+
+“PÁRRAFO I. Quedan exceptuados de la presente disposición el Ministerio de Relaciones Exteriores, el Ministerio de Turismo, el Ministerio de Defensa y sus dependencias, el Instituto Dominicano de Aviación Civil (IDAC) y la Junta de Aviación Civil (JAC), los cuales deberán mantener registros actualizados al respecto”.
