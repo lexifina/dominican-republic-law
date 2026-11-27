@@ -1,0 +1,1 @@
+Artículo 3. Ciclo anual de conferencias magistrales. La Biblioteca Nacional escogerá e invitará cada año una figura de relieve internacional (académico, investigador independiente o estudioso) a dictar una conferencia magistral sobre un tema de interés investigativo, vinculado a la obra de Pedro Henríquez Ureña.

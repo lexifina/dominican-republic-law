@@ -1,0 +1,1 @@
+Artículo 4. Planificación de las actividades de la Cátedra. La Dirección de la Biblioteca Nacional Pedro Henríquez Ureña, con sus técnicos y especialistas, se encargará de elaborar todo lo concerniente a la planificación, organización y ejecución de las actividades de la Cátedra.
