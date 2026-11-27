@@ -1,0 +1,3 @@
+ARTÍCULO 6. Reuniones y mesas técnicas. La Fuerza de Tarea Interinstitucional para la Integridad Comercial y el Combate al Comercio Ilícito se reunirá con la periodicidad establecida en su reglamento interno, sin perjuicio de las reuniones extraordinarias que convoque su coordinador, y podrá conformar las mesas técnicas interinstitucionales necesarias para el diseño de las acciones de coordinación y el seguimiento de su ejecución por las instituciones competentes, determinando su integración, coordinación y ámbito de trabajo conforme a su reglamento interno.
+
+PÁRRAFO. Las decisiones de la Fuerza de Tarea Interinstitucional para la Integridad Comercial y el Combate al Comercio Ilícito serán adoptadas de conformidad con los lineamientos de su reglamento interno.
