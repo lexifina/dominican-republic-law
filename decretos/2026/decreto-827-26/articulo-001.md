@@ -1,0 +1,1 @@
+Artículo 1. Objeto. Se crea la Cátedra Biblioteca Nacional Pedro Henríquez Ureña, la cual será desarrollada y costeada por la Biblioteca Nacional Pedro Henríquez Ureña, contando con la colaboración de auspiciadores cuyos aportes ayuden a sostener este proyecto, bajo las disposiciones establecidas por las leyes de la República Dominicana.
