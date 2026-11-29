@@ -103,3 +103,5 @@ Del repositorio [lexifina/global-law](https://github.com/lexifina/global-law) (p
 - [performance/](https://github.com/lexifina/global-law/tree/main/performance): la rapidez de las herramientas, medida
 - [visualisations/](https://github.com/lexifina/global-law/tree/main/visualisations): gráficos y conexiones a través del derecho de todo el mundo
 - [Vulnerabilidades](https://github.com/lexifina/global-law/tree/main/vulnerabilities): errores en las normas tal como se publicaron
+
+Copias de la Internet Archive de consultoria.gov.do (el sitio vivo no se consulta): 74 instrumentos llevan la línea `Source-copy: Internet Archive`; el historial se reconstruyó una vez para insertarlos por fecha.
