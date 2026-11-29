@@ -23,3 +23,5 @@
 - The CJPE terms of use, section 4: "Los textos legales, decretos, resoluciones y gacetas publicadas en este portal son
   documentos de dominio público." (https://www.consultoria.gov.do/terminos)
 - The copyright law's exclusion for official texts (Ley n.º 65-00 sobre Derecho de Autor) was not read for this record:
+
+consultoria.gov.do through the Internet Archive: laws, decrees and resolutions with normative content; individual measures, scans without a text layer (except core codes) and texts without a readable day are held.
