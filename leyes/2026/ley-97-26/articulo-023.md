@@ -1,0 +1,1 @@
+Artículo 23.- Disposición transitoria primera. Los procedimientos administrativos iniciados bajo el Decreto núm.502-26 antes de la entrada en vigor de la presente ley continuarán tramitándose conforme a las disposiciones de dicho decreto hasta su conclusión, salvo que el importador solicite expresamente la aplicación de la presente ley.
