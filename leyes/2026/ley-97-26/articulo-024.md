@@ -1,0 +1,3 @@
+Artículo 24.- Disposición transitoria segunda. Implementación del Registro Público. La Dirección General de Aduanas habilitará el Registro Público de Prohibiciones de Importación por Trabajo Forzoso en línea, a través de su portal institucional, dentro de los ciento ochenta (180) días siguientes a la entrada en vigor de la presente ley.
+
+Párrafo.- Hasta que el registro en línea esté habilitado, la información sobre las prohibiciones vigentes estará disponible mediante solicitud escrita dirigida a la Dirección General de Aduanas, que deberá responder en un plazo máximo de quince (15) días hábiles, con las reservas establecidas en la presente ley.
