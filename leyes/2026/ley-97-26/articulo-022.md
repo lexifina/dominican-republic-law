@@ -1,0 +1,3 @@
+Artículo 22.- Normas complementarias. El Ministerio de Hacienda y Economía, la Dirección General de Aduanas y las demás instituciones competentes podrán adoptar, dentro del ámbito de las atribuciones que les confieren las leyes, las normas generales, medidas administrativas, operativas y técnicas necesarias para la ejecución de la presente ley, siempre que dichas medidas no impliquen la creación de nuevas obligaciones, restricciones o prohibiciones distintas de las previstas en el ordenamiento jurídico vigente, ni alteren el contenido esencial de los derechos reconocidos por las leyes.
+
+Párrafo.- El Poder Ejecutivo dictará el reglamento de aplicación de la presente ley dentro de los ciento ochenta (180) días siguientes a su entrada en vigor.

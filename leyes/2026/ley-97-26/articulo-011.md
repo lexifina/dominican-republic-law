@@ -1,0 +1,9 @@
+Artículo 11.- Informe técnico del Ministerio de Trabajo. Cuando de la información recabada se desprendan indicios razonables sobre la posible utilización de trabajo forzoso, la Dirección General de Aduanas deberá solicitar al Ministerio de Trabajo la emisión de un informe técnico especializado respecto de los hechos objeto de evaluación.
+
+Párrafo I.- El Ministerio de Trabajo realizará, dentro del ámbito de sus competencias, la evaluación técnica correspondiente para determinar si existen evidencias suficientes que permitan concluir que la mercancía ha sido producida mediante trabajo forzoso. Para el cumplimiento de sus funciones, podrá requerir las informaciones y documentos que estime pertinente al importador, a la Dirección General de Aduanas, a otras instituciones públicas o a cualquier persona física o jurídica, así como realizar las actuaciones de verificación que resulten necesarias, conforme a la normativa nacional y a los estándares internacionales aplicables.
+
+Párrafo II.- El informe técnico será remitido a la Dirección General de Aduanas dentro del plazo establecido en la presente ley, y contendrá los elementos de hecho evaluados, la metodología empleada, las fuentes consultadas y las conclusiones respecto de la existencia o no de trabajo forzoso.
+
+Párrafo III.- Cuando el informe técnico del Ministerio de Trabajo determine que existen evidencias suficientes para concluir que la mercancía ha sido producida mediante trabajo forzoso, la Dirección General de Aduanas adoptará su decisión de prohibición de importación con fundamento en dicho informe.
+
+Párrafo IV.- Copia del informe técnico será remitida por el Ministerio de Trabajo al Ministerio de Hacienda y Economía, al Ministerio de Industria, Comercio y Mipymes y, cuando corresponda, al Ministerio de Relaciones Exteriores, para el ejercicio de sus respectivas competencias.

@@ -1,0 +1,3 @@
+Artículo 20.- Garantías del debido proceso administrativo. En todas las actuaciones realizadas al amparo de la presente ley se garantizará a los importadores, suplidores y demás personas interesadas el derecho de defensa, el acceso al expediente administrativo, la presentación de alegaciones y medios de prueba, así como la emisión de decisiones debidamente motivadas, de conformidad con los principios que rigen la actuación administrativa establecidos en los artículos 5 y 6 de la Ley núm.107-13.
+
+Párrafo.- Las medidas administrativas adoptadas en virtud de la presente ley estarán sujetas a los recursos administrativos y jurisdiccionales previstos en el ordenamiento jurídico vigente, conforme al artículo 44 de la Ley núm.107-13.
