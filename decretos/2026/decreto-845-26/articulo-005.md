@@ -1,0 +1,1 @@
+ARTÍCULO 5. Se modifica el numeral 28, “Doctor (a) en Medicina”, del artículo 1, del Decreto núm. 481-99 del 1 de noviembre de 1999, en lo que respecta a SANDRA DORIS DE LOS SANTOS RINCON, para que en lo adelante se lea y sea lo correcto: SANDRA DORIS DE LOS SANTOS MUÑAGORRI, “Doctora en Medicina”.
