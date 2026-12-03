@@ -1,0 +1,1 @@
+Artículo 25.- Disposición final primera: Derogación. Se deroga expresamente el Decreto núm. 502-26 del 23 de julio de 2026, a la entrada en vigor de la presente ley, sin perjuicio de lo establecido en el artículo 23.
