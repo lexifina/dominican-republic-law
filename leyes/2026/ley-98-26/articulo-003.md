@@ -1,0 +1,1 @@
+Artículo 3.- Declaratoria. Se declara la Reserva Antropológica Cuevas de Borbón o del Pomier como "Capital Rupestre de la República Dominicana", por su concentración excepcional, arte rupestre y manifestaciones culturales de la prehistoria de la Nación dominicana.
