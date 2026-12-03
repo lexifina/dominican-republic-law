@@ -1,0 +1,1 @@
+Artículo 5.- Identificación de fondos. Los fondos para la ejecución de esta ley serán consignados en los presupuestos correspondientes al Ministerio de Turismo, al Ministerio de Cultura y al Ayuntamiento del municipio San Cristóbal, a partir de las partidas presupuestarias consignadas en la Ley de Presupuesto General del Estado.

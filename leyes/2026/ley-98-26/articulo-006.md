@@ -1,0 +1,1 @@
+Artículo 6.- Colocación de nombre. Se dispone que el Ministerio de Cultura coloque en la parte frontal de la Reserva Antropológica Cuevas de Borbón o del Pomier, un amplio letrero en bronce con el nombre "Reserva Antropológica Cuevas de Borbón o del Pomier, Capital Rupestre de la República Dominicana".

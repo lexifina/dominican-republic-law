@@ -1,0 +1,1 @@
+Artículo 1.- Objeto. Esta ley tiene como objeto promover, a nivel mundial, el patrimonio cultural de la Reserva Antropológica Cuevas de Borbón o del Pomier, localizada en la sección Borbón de la provincia San Cristóbal, a través de su declaratoria como "Capital Rupestre de la República Dominicana".

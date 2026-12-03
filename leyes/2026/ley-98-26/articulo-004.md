@@ -1,0 +1,1 @@
+Artículo 4.- Promoción. El Ministerio de Turismo, el Ministerio de Cultura y el Ayuntamiento del municipio San Cristóbal, realizarán campañas para promocionar, en el ámbito nacional e internacional, el valor cultural e histórico de la Reserva Antropológica Cuevas de Borbón o del Pomier como "Capital Antropológica de la República Dominicana".
