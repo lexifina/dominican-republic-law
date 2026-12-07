@@ -17,6 +17,7 @@
 | FAOLEX, NATLEX | secondary copies | NATLEX: Cloudflare challenge; FAOLEX: not searched for this record |
 | WIPO Lex: Ley 76-02 (Código Procesal Penal), Ley 11-92 as enacted, Leyes 340-06, 3-02, 126-02 | OCR text layers | held: recognition errors |
 | Gaceta Oficial (print) | authoritative | not online as consolidated text |
+| [Biblioteca del Congreso Nacional: Colección de leyes, decretos y resoluciones, 1844-1984](https://www.bibliotecadelcongreso.gob.do/leyes.htm) | the official bound edition of the laws, decrees and resolutions of the legislative and executive powers (107 scanned volumes); read by OCR (Tesseract 5.4, Spanish), not corrected; normative acts only, individual measures left out; each act's commit names its volume in Source-collection (from 2026-12-07) or Source / Source-status | used (2026-12-07, newest volumes first) |
 
 ## Legal basis for reuse
 
