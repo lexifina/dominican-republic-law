@@ -50,8 +50,8 @@ reader), git 2.46 (fast-import). Builder blob hashes (`git hash-object`):
 
 ## Decisions by hand, and AI
 
-No model wrote legal text or ran at build time. The code was written by Claude Code with Claude Opus 5.5
-(`claude-opus-5-5`), which also ran the gate checks (Cuba, Haiti and Puerto Rico failed; see the lexifina triage
+No model wrote legal text or ran at build time. The code was written by an AI model
+, which also ran the gate checks (Cuba, Haiti and Puerto Rico failed; see the lexifina triage
 notes) and read the in-force rule. Decisions by hand:
 - the record starts in 2010: the 2002 text is an image scan and older texts are OCR scans with recognition errors;
 - the whole proclaimed text of each reform is credited to that reform, including the wording-only differences, which

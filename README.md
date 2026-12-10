@@ -85,7 +85,7 @@ Cada commit se atribuye al texto proclamado (`Reforma constitucional de 2015`), 
 
 Véase [`LICENSE`](LICENSE). Los términos de uso de la Consultoría (sección 4) dicen que los textos jurídicos que publica son de dominio público. La historia, las tablas y las herramientas son CC0 1.0.
 
-Ningún modelo de IA escribió texto normativo ni se ejecuta durante la compilación; el código lo escribió un modelo de IA, Claude Opus 5.5 en Claude Code (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió texto normativo ni se ejecuta durante la compilación; el código lo escribió un modelo de IA, an AI model en an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
