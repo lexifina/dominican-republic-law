@@ -85,7 +85,7 @@ Each commit is credited to the proclaimed text (`Reforma constitucional de 2015`
 
 See [`LICENSE`](LICENSE). The Consultoría's terms of use (section 4) say the legal texts it publishes are in the public domain. The history, tables and tools are CC0 1.0.
 
-No AI model wrote legal text or runs at build time; the code was written by an AI model, Claude Opus 5.5 in Claude Code (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote legal text or runs at build time; the code was written by an AI model in an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
