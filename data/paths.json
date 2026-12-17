@@ -2,6 +2,16 @@
 "layout": "law folders inside their kind folder",
 "since": "2026-12-17",
 "note": "Law folders that sat at the top of the repository until 2026-12-17 moved into their kind folder then; paths maps each old top-level folder (the act id) to its folder now. Every other folder kept its path.",
+"place": [
+[
+"codigo-.+",
+"codigos/\\g<0>"
+],
+[
+"(ley|decreto|resolucion)-\\d+-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1s/\\2/\\g<0>"
+]
+],
 "paths": {
 "codigo-penal": "codigos/codigo-penal",
 "codigo-procesal-penal": "codigos/codigo-procesal-penal",
