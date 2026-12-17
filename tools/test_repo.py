@@ -32,12 +32,12 @@ F124 = 'constitucion/articulo-124.md'
 F81 = 'constitucion/articulo-081.md'
 
 
-DOC_TOP = ('REPRODUCE.md', 'LICENSE', 'PLAN.md', 'SOURCES.md', '.gitattributes', '.gitignore')
+DOC_TOP = ('REPRODUCE.md', 'STRUCTURE.md', 'LICENSE', 'PLAN.md', 'SOURCES.md', '.gitattributes', '.gitignore')
 DOC_DIRS = ('data/', 'tools/', 'visualisations/', 'vulnerabilities/', 'registry/', 'monitoring/')
 
 
 def is_doc_file(path):
-    """A file a documentation commit may touch, never law text: README*, REPRODUCE.md, LICENSE, PLAN.md, SOURCES.md,
+    """A file a documentation commit may touch, never law text: README*, REPRODUCE.md, STRUCTURE.md, LICENSE, PLAN.md, SOURCES.md,
     *.csv and *.json at the top; anything under data/, tools/, visualisations/, vulnerabilities/, registry/, monitoring/;
     an act folder's README.md (no law text file is named README.md)."""
     if '/' not in path:
