@@ -15,7 +15,18 @@ import re
 import subprocess
 import sys
 
-FOLDER = 'constitucion'  # or the first part of the path given (e.g. codigo-penal)
+FOLDER = 'constitucion'  # or the first part of the path given (e.g. codigos/codigo-penal)
+
+
+def moved() -> dict:
+    """{old folder: folder now} from data/paths.json on main: the codes moved from the top of the repository into
+    codigos/ on 2026-12-17, so commits before then hold them at their old folders ({} without the file)."""
+    import json
+    p = subprocess.run(['git', 'show', 'main:data/paths.json'], capture_output=True, text=True, encoding='utf-8')
+    try:
+        return (json.loads(p.stdout).get('paths') or {}) if p.returncode == 0 else {}
+    except ValueError:
+        return {}
 
 
 def git(*args: str) -> str:
@@ -66,6 +77,11 @@ def main():
     c, since = commit_on(day)
     if not c:
         sys.exit(f'{FOLDER} is not in the record on {day}.')
+    paths = moved()
+    FOLDER = paths.get(FOLDER, FOLDER)  # an old folder name reads as the folder now
+    old = {v: k for k, v in paths.items()}.get(FOLDER)
+    if old and not git('ls-tree', '--name-only', c, FOLDER + '/').strip():
+        FOLDER = old  # a commit before the move holds the folder at its old name
     if not git('ls-tree', '--name-only', c, FOLDER + '/').strip():
         sys.exit(f'{FOLDER} is not in the record on {day}.')
     if one:

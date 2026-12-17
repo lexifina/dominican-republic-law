@@ -5923,7 +5923,7 @@
  },
  "tool": "tools/in_force_on.py",
  "citation": {
-  "file": "(constitucion|codigo-penal|codigo-procesal-penal|codigo-tributario|(?:leyes|decretos|resoluciones)/[0-9]{4}/[a-z0-9-]+)/articulo-0*([0-9]+)\\.md",
+  "file": "(constitucion|(?:codigos/)?codigo-penal|(?:codigos/)?codigo-procesal-penal|(?:codigos/)?codigo-tributario|(?:leyes|decretos|resoluciones)/[0-9]{4}/[a-z0-9-]+)/articulo-0*([0-9]+)\\.md",
   "cites": "([Aa]rtículo|[Aa]rtículos|[Aa]rt\\.) {n}([^0-9]|$)"
  }
 }
